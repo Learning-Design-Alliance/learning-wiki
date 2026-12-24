@@ -1,0 +1,849 @@
+# Ögren, Nyström & Jarodzka (2017): vector calculus problems solved with or without a graph, with eye
+# tracking and thinking aloud. 36 engineering-physics students, random assignment, one session.
+# It measures problem solving, not later learning.
+#
+# The regressions print a coefficient for the condition WITHOUT graphs, so they use the comparison
+# `without-vs-with` and a negative value means more with a graph. Raw differences are printed the other
+# way round and use `with-vs-without`.
+# P3 and P4 are the two most extreme of eight problems, chosen by the authors after seeing the results.
+# The PDF text garbles some symbols: "=" is "¼", a decimal point is sometimes ":" (0:44 is 0.44).
+# Quotes keep them; SDs printed that way are in the notes, not in the `sd` field.
+
+schema_version: 2
+study:
+  key: ogren-2017
+  citation: 'Ögren, M., Nyström, M., & Jarodzka, H. (2017). There''s more to the multimedia effect than
+    meets the eye: is seeing pictures believing? Instructional Science, 45, 263–287.'
+  doi: 10.1007/s11251-016-9397-6
+  design:
+    family: randomized-controlled-trial
+    design_detail: 'Laboratory experiment, not called a trial by the authors: students randomly assigned
+      to one of two conditions in a between-subject design, both solving the same eight problems in random
+      order.'
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: graph-attention-away-from-statement
+  bearing: supports
+  anchor: ögren-2017
+- claim: graph-helpful-harmful-contrasting-cases
+  bearing: supports
+  anchor: ögren-2017
+- claim: graph-helpful-harmful-contrasting-cases
+  bearing: supports
+  anchor: ögren-2017-2
+- claim: graphs-increase-mental-effort-silence
+  bearing: supports
+  anchor: ögren-2017
+- claim: no-overall-multimedia-effect-vector-calculus
+  bearing: supports
+  anchor: ögren-2017
+- claim: picture-bias-graphs-confirm-statements
+  bearing: supports
+  anchor: ögren-2017
+- claim: picture-bias-graphs-confirm-statements
+  bearing: supports
+  anchor: ögren-2017-2
+evidence_base:
+  unit: participants
+  size:
+    value: 36
+    unit: participants
+  additional_sizes:
+  - value: 8
+    unit: items
+    note: problems each participant solved; the statement was true in three and false in five
+  population:
+    description: Engineering physics students (three women), two weeks into a basic vector calculus course.
+    age:
+      unit: years
+      mean: 21.5
+      sd: 3.0
+  context:
+    setting: Lund Institute of Technology, Sweden; individual computer session with eye tracking and concurrent
+      thinking aloud, at most 120 seconds a problem, no pen and paper, problems not in the students' native
+      language.
+  arms:
+  - id: with-graph
+    description: Each problem shown as text and formula, a statement to confirm or reject, and a graph
+      made by a lecturer to illustrate a related concept.
+    size:
+      value: 20
+      unit: participants
+    elements:
+    - term: graph accompanying a mathematics problem
+    dose:
+      amount: 8
+      unit: problems
+    implementation_notes:
+    - The graph was on a different part of the screen from the text.
+    - Every problem could be solved without the graph.
+  - id: without-graph
+    description: The same eight problems without the graph.
+    size:
+      value: 16
+      unit: participants
+    dose:
+      amount: 8
+      unit: problems
+comparisons:
+- id: without-vs-with
+  kind: between-groups
+  index_arm: without-graph
+  reference_arm: with-graph
+  description: Without graphs against with graphs, the direction of the printed regression coefficients.
+- id: with-vs-without
+  kind: between-groups
+  index_arm: with-graph
+  reference_arm: without-graph
+  description: With graphs against without graphs, the direction of the printed differences.
+- id: dwell-association
+  kind: none
+  description: Association between where students looked and whether they answered correctly, over both
+    conditions; no contrast of arms.
+observations:
+- id: correctness-condition
+  sample:
+    value: 36
+    unit: participants
+  comparison_ref: without-vs-with
+  outcome:
+    construct: Correctness of judgements on vector calculus statements
+    source_language: correctly confirming or rejecting a problem statement
+    measure: Eight problems, up to 120 s each while thinking aloud; statement judged true or false
+    scale: correct or incorrect
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during problem solving, single session
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.1641
+    standard_error: 0.2622
+    statistic: z = -0.626
+    p_value: '.531'
+    model: Multi-level logistic regression, participants and problems as random factors; the coefficient
+      is for the condition without graphs
+    interpretation: No overall multimedia effect on correctness.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Withoutgraph -0.1641 0.2622 -0.626 0.531
+  source_location: Table 1
+- id: mean-correct-with-graph
+  sample:
+    value: 20
+    unit: participants
+  arm_ref: with-graph
+  outcome:
+    construct: Correctness of judgements on vector calculus statements
+    source_language: correctly confirming or rejecting a problem statement
+    measure: Eight problems, up to 120 s each while thinking aloud; statement judged true or false
+    scale: correct or incorrect
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during problem solving, single session
+  result:
+    measure_type: mean
+    estimate: 56
+    unit: percent of problems answered correctly
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Participants solving problems with graphs answered correctly to 56 % of the problems compared
+    to 52 % for participants without graphs.
+  source_location: Results, Multimedia effect (H1)
+- id: mean-correct-without-graph
+  sample:
+    value: 16
+    unit: participants
+  arm_ref: without-graph
+  outcome:
+    construct: Correctness of judgements on vector calculus statements
+    source_language: correctly confirming or rejecting a problem statement
+    measure: Eight problems, up to 120 s each while thinking aloud; statement judged true or false
+    scale: correct or incorrect
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during problem solving, single session
+  result:
+    measure_type: mean
+    estimate: 52
+    unit: percent of problems answered correctly
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Participants solving problems with graphs answered correctly to 56 % of the problems compared
+    to 52 % for participants without graphs.
+  source_location: Results, Multimedia effect (H1)
+- id: correctness-condition-by-truth
+  sample:
+    value: 36
+    unit: participants
+  comparison_ref: without-vs-with
+  outcome:
+    construct: Correctness of judgements on vector calculus statements
+    source_language: correctly confirming or rejecting a problem statement
+    measure: Eight problems, up to 120 s each while thinking aloud; statement judged true or false
+    scale: correct or incorrect
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during problem solving, single session
+  result:
+    measure_type: regression_coefficient
+    estimate: -1.4762
+    standard_error: 0.5625
+    statistic: z = -2.624
+    p_value: '.008'
+    model: Multi-level logistic regression, participants and problems as random factors; the coefficient
+      is for the condition without graphs; whether the statement is true added as a factor
+    interpretation: 'Interaction of condition with the truth of the statement: with a graph, true statements
+      were judged correctly more often than false ones; without a graph truth made no difference.'
+  moderators:
+    reported:
+    - variable: Whether the problem statement is true or false
+      relationship: The effect of having a graph on correctness depended on whether the statement was
+        true.
+      source_quote: there is a signiﬁcant interaction between presentation condition and whether the answer
+        is true or false
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Withoutgraph:answerTrue -1.4762 0.5625 -2.624 0.008
+  source_location: Table 2
+- id: correctness-true-statements
+  sample:
+    value: 36
+    unit: participants
+  comparison_ref: with-vs-without
+  outcome:
+    construct: Correctness of judgements on vector calculus statements
+    source_language: correctly confirming or rejecting a problem statement
+    measure: Eight problems, up to 120 s each while thinking aloud; statement judged true or false
+    scale: correct or incorrect
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during problem solving, single session
+  result:
+    measure_type: other
+    p_value: '.056'
+    model: Post-hoc Tukey contrasts on the interaction model
+    interpretation: 'Marginal and not significant at .05: with a graph against without, when the statement
+      was true.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: revealed only one marginally signiﬁcant difference, which occurred between the two conditions
+    when the answer is true (p ¼ 0:056)
+  source_location: Results, Picture bias (H2)
+- id: confirmation-condition
+  sample:
+    value: 36
+    unit: participants
+  comparison_ref: without-vs-with
+  outcome:
+    construct: Tendency to confirm a problem statement (picture bias)
+    source_language: confirmatory answer
+    measure: True/false answer to each of eight problem statements
+    scale: confirm or reject
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during problem solving, single session
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.6366
+    standard_error: 0.2859
+    statistic: z = -2.226
+    p_value: '.0260'
+    model: Multi-level logistic regression, participants and problems as random factors; the coefficient
+      is for the condition without graphs
+    interpretation: Statements were confirmed more often when a graph was present.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Withoutgraph -0.6366 0.2859 -2.226 0.0260
+  source_location: Table 3
+- id: dwell-input-and-statement
+  sample:
+    value: 36
+    unit: participants
+  comparison_ref: with-vs-without
+  outcome:
+    construct: Visual attention to the problem text and statement
+    source_language: proportion of total dwell time on both the input and problem statement
+    measure: Eye tracking at 250 Hz, dwell time in areas of interest
+    scale: proportion of total dwell time
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during problem solving, single session
+  result:
+    measure_type: other
+    statistic: two-sample t test, value not printed
+    p_value: <.001
+    interpretation: Shorter with a graph on both areas; the proportions are shown only in a figure. The
+      ratio of input to statement did not differ (p > .05).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The proportion of total dwell time on both the input and problem statement was signiﬁcantly
+    shorter when the graph was present, according to a two sample t test
+  source_location: Results, Search and selection (H3a)
+- id: dwell-on-graph
+  sample:
+    value: 20
+    unit: participants
+  arm_ref: with-graph
+  outcome:
+    construct: Visual attention to the graph
+    source_language: proportion of the total time viewing the graphs
+    measure: Eye tracking at 250 Hz, dwell time in areas of interest
+    scale: proportion of total dwell time
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during problem solving, single session
+  result:
+    measure_type: mean
+    estimate: 19.0
+    unit: percent of total time
+    note: Printed as 19.0 ± 10.2 %; the article does not say what the ± is.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the students spend a fairly large proportion of the total time viewing the graphs (19.0
+    ± 10.2 %)
+  source_location: Results, Search and selection (H3a)
+- id: silence-condition
+  sample:
+    value: 36
+    unit: participants
+  comparison_ref: without-vs-with
+  outcome:
+    construct: Silence while thinking aloud, used as an indicator of mental effort
+    source_language: proportion of silence
+    measure: Share of the recorded think-aloud signal not detected as speech
+    scale: proportion of silence
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during problem solving, single session
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.044
+    standard_error: 0.023
+    statistic: t = -1.86
+    p_value: '.071'
+    model: Multi-level regression, participants and problems as random factors; the coefficient is for
+      the condition without graphs
+    interpretation: 'Marginal and not significant at .05: less silence without a graph.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Withoutgraph -0.044 0.023 -1.86 0.071
+  source_location: Table 8
+- id: mean-silence-with-graph
+  sample:
+    value: 20
+    unit: participants
+  arm_ref: with-graph
+  outcome:
+    construct: Silence while thinking aloud, used as an indicator of mental effort
+    source_language: proportion of silence
+    measure: Share of the recorded think-aloud signal not detected as speech
+    scale: proportion of silence
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during problem solving, single session
+  result:
+    measure_type: mean
+    estimate: 66.3
+    unit: percent of time silent
+    note: SD printed as 9:1 (9.1).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the proportion of silence increases from 62.3 % (SD ¼ 7:0) to 66.3 % (SD ¼ 9:1) for participants
+    in the multimedia condition
+  source_location: Results, Mental effort (H3c)
+- id: mean-silence-without-graph
+  sample:
+    value: 16
+    unit: participants
+  arm_ref: without-graph
+  outcome:
+    construct: Silence while thinking aloud, used as an indicator of mental effort
+    source_language: proportion of silence
+    measure: Share of the recorded think-aloud signal not detected as speech
+    scale: proportion of silence
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during problem solving, single session
+  result:
+    measure_type: mean
+    estimate: 62.3
+    unit: percent of time silent
+    note: SD printed as 7:0 (7.0).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the proportion of silence increases from 62.3 % (SD ¼ 7:0) to 66.3 % (SD ¼ 9:1) for participants
+    in the multimedia condition
+  source_location: Results, Mental effort (H3c)
+- id: p3-correct-with-graph
+  sample:
+    value: 20
+    unit: participants
+  arm_ref: with-graph
+  outcome:
+    construct: Correctness of judgements on vector calculus statements
+    source_language: correctly confirming or rejecting a problem statement
+    measure: Problem P3 only, one of the two most extreme of eight problems, picked after seeing the results
+    scale: correct or incorrect
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during problem solving, single session
+  result:
+    measure_type: mean
+    estimate: 0.7
+    unit: proportion of correct answers
+    note: SD printed as 0:47 (0.47).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: In P3, the graph increased the proportion of correct answers from 0.25 ðSD ¼ 0:44Þ to
+    0.70 (SD ¼ 0:47)
+  source_location: 'Results, verbal data: two contrasting cases (RQ1)'
+- id: p3-correct-without-graph
+  sample:
+    value: 16
+    unit: participants
+  arm_ref: without-graph
+  outcome:
+    construct: Correctness of judgements on vector calculus statements
+    source_language: correctly confirming or rejecting a problem statement
+    measure: Problem P3 only, one of the two most extreme of eight problems, picked after seeing the results
+    scale: correct or incorrect
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during problem solving, single session
+  result:
+    measure_type: mean
+    estimate: 0.25
+    unit: proportion of correct answers
+    note: SD printed as 0:44 (0.44).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: In P3, the graph increased the proportion of correct answers from 0.25 ðSD ¼ 0:44Þ to
+    0.70 (SD ¼ 0:47)
+  source_location: 'Results, verbal data: two contrasting cases (RQ1)'
+- id: p4-correct-with-graph
+  sample:
+    value: 20
+    unit: participants
+  arm_ref: with-graph
+  outcome:
+    construct: Correctness of judgements on vector calculus statements
+    source_language: correctly confirming or rejecting a problem statement
+    measure: Problem P4 only, one of the two most extreme of eight problems, picked after seeing the results
+    scale: correct or incorrect
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during problem solving, single session
+  result:
+    measure_type: mean
+    estimate: 0.1
+    unit: proportion of correct answers
+    note: SD printed as 0:31 (0.31).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the graph in P4 decreased the proportion of correct answers from 0.38 (SD ¼ 0:50) to 0.10
+    (SD ¼ 0:31)
+  source_location: 'Results, verbal data: two contrasting cases (RQ1)'
+- id: p4-correct-without-graph
+  sample:
+    value: 16
+    unit: participants
+  arm_ref: without-graph
+  outcome:
+    construct: Correctness of judgements on vector calculus statements
+    source_language: correctly confirming or rejecting a problem statement
+    measure: Problem P4 only, one of the two most extreme of eight problems, picked after seeing the results
+    scale: correct or incorrect
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during problem solving, single session
+  result:
+    measure_type: mean
+    estimate: 0.38
+    unit: proportion of correct answers
+    note: SD printed as 0:50 (0.50).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the graph in P4 decreased the proportion of correct answers from 0.38 (SD ¼ 0:50) to 0.10
+    (SD ¼ 0:31)
+  source_location: 'Results, verbal data: two contrasting cases (RQ1)'
+- id: p3-key-concept
+  sample:
+    value: 36
+    unit: participants
+  comparison_ref: with-vs-without
+  outcome:
+    construct: Use of the key concept (sphere or circle) while solving P3
+    source_language: used the keyword while reasoning about the problem
+    measure: Transcribed think-aloud from problems P3 and P4, coded into idea units; two raters on 10%
+      of the data agreed above 70%
+    scale: codes per participant, P3 and P4 summed
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during problem solving, single session
+  result:
+    measure_type: other
+    descriptives: 50% of participants with the graph, 6% without
+    note: No significance test reported.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: partial
+  source_quote: In the multimedia condition 50 % of the participants used the keyword while reasoning
+    about the problem, and 90 % of these gave the correct answer ‘true’. In the control group only 6 %
+    uttered the keyword.
+  source_location: 'Results, verbal data: two contrasting cases (RQ1)'
+- id: p4-must-be-correct
+  sample:
+    value: 36
+    unit: participants
+  comparison_ref: with-vs-without
+  outcome:
+    construct: Saying that the false statement in P4 must be correct
+    source_language: said (something similar to) this must be correct
+    measure: Transcribed think-aloud from problems P3 and P4, coded into idea units; two raters on 10%
+      of the data agreed above 70%
+    scale: codes per participant, P3 and P4 summed
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during problem solving, single session
+  result:
+    measure_type: other
+    descriptives: 60% of participants with the graph, 19% without
+    note: No significance test reported.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: partial
+  source_quote: 60 % in the multimedia condition said (something similar to) this must be correct, while
+    in the control condition such statements were uttered only by 19 % of the participants.
+  source_location: 'Results, verbal data: two contrasting cases (RQ1)'
+- id: verbal-graph-selection
+  sample:
+    value: 36
+    unit: participants
+  comparison_ref: with-vs-without
+  outcome:
+    construct: Selecting information from the graph
+    source_language: selected more information from the graph
+    measure: Transcribed think-aloud from problems P3 and P4, coded into idea units; two raters on 10%
+      of the data agreed above 70%
+    scale: codes per participant, P3 and P4 summed
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during problem solving, single session
+  result:
+    measure_type: mean_difference
+    estimate: 1.25
+    unit: codes per participant, with graph minus without graph
+    descriptives: 1.25 with a graph, 0.00 without
+    note: No significance test reported.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: participants selected more information from the graph (1.25)
+  source_location: 'Results, verbal data: two contrasting cases (RQ1), Table 9'
+- id: verbal-graph-mental-models
+  sample:
+    value: 36
+    unit: participants
+  comparison_ref: with-vs-without
+  outcome:
+    construct: Building mental models based on the graph
+    source_language: built more mental models based on the graph
+    measure: Transcribed think-aloud from problems P3 and P4, coded into idea units; two raters on 10%
+      of the data agreed above 70%
+    scale: codes per participant, P3 and P4 summed
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during problem solving, single session
+  result:
+    measure_type: mean_difference
+    estimate: 0.65
+    unit: codes per participant, with graph minus without graph
+    descriptives: 0.65 with a graph, 0.00 without
+    note: No significance test reported.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: they built more mental models based on the graph (0.65)
+  source_location: 'Results, verbal data: two contrasting cases (RQ1), Table 9'
+- id: verbal-prior-knowledge
+  sample:
+    value: 36
+    unit: participants
+  comparison_ref: with-vs-without
+  outcome:
+    construct: Use of prior knowledge
+    source_language: used less prior knowledge
+    measure: Transcribed think-aloud from problems P3 and P4, coded into idea units; two raters on 10%
+      of the data agreed above 70%
+    scale: codes per participant, P3 and P4 summed
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during problem solving, single session
+  result:
+    measure_type: mean_difference
+    estimate: -1.09
+    unit: codes per participant, with graph minus without graph
+    descriptives: 6.35 with a graph, 7.44 without
+    note: No significance test reported.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: they used less prior knowledge (-1.09)
+  source_location: 'Results, verbal data: two contrasting cases (RQ1), Table 9'
+- id: verbal-integration-input-statement
+  sample:
+    value: 36
+    unit: participants
+  comparison_ref: with-vs-without
+  outcome:
+    construct: Integrating the input with the statement
+    source_language: integrated information with the input and the statement less frequently
+    measure: Transcribed think-aloud from problems P3 and P4, coded into idea units; two raters on 10%
+      of the data agreed above 70%
+    scale: codes per participant, P3 and P4 summed
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during problem solving, single session
+  result:
+    measure_type: mean_difference
+    estimate: -0.5
+    unit: codes per participant, with graph minus without graph
+    descriptives: 0.75 with a graph, 1.25 without
+    note: No significance test reported.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: they integrated information with the input and the statement less frequently (-0.50)
+  source_location: 'Results, verbal data: two contrasting cases (RQ1), Table 9'
+- id: statement-dwell-and-correctness
+  sample:
+    value: 36
+    unit: participants
+  comparison_ref: dwell-association
+  outcome:
+    construct: Correctness of judgements on vector calculus statements
+    source_language: correctly confirming or rejecting a problem statement
+    measure: Eight problems, up to 120 s each while thinking aloud; statement judged true or false
+    scale: correct or incorrect
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during problem solving, single session
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.55821
+    standard_error: 0.21766
+    statistic: z = 2.565
+    p_value: '.01033'
+    model: Multi-level logistic regression on logit-transformed proportion of dwell time on the statement,
+      truth of the statement and their interaction
+    interpretation: A larger share of time on the problem statement went with a correct answer; an association
+      within the experiment, not a manipulated contrast.
+    note: The coefficient applies when the statement is false; the interaction with a true statement was
+      -1.09686 (SE 0.41480, z = -2.644, p = .00818).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Logit (propDwellTime) 0.55821 0.21766 2.565 0.01033
+  source_location: Table 6
+not_yet_extracted:
+- Dwell time on the graph (Table 4) and on the input (Table 5) as predictors of a correct answer; transitions
+  between graph and statement, p = .0829 (Table 7).
+- The other verbal codes in Table 9 and the contrast of P3 with P4 within the graph condition.
+- Confidence in answers to P3 and P4 by correctness and condition.
+- 'Solution times: 91.1 s with and 90.5 s without graphs, p = 0.76.'

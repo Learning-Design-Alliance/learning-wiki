@@ -41,7 +41,7 @@ The article's forward-looking design recommendation is that the dynamic-frame re
 
 ## Claims
 
-- [Alternative conceptions persist alongside scientific conceptions and resist change even after instruction](../claims/alternative-conceptions-persist-coexist.md) [+W]
+- [A theoretical review of earlier behavioural and brain-imaging work argues that learning science suppresses earlier intuitions rather than replacing them](../claims/alternative-conceptions-persist-coexist.md) [+W]
 - [Novelty of quantum measurement and probability-distribution tasks may explain fragile, context-dependent reasoning after instruction](../claims/novel-quantum-tasks-explain-fragile-context-dependent-reasoning.md) [+W]
 
 ## Related Strategies

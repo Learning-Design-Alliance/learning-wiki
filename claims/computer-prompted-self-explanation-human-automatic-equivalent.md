@@ -62,10 +62,11 @@ In the same study learners were prompted about 16 times and generated an average
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning gains from worked-out examples are substantially predicted by qualitative differences in self-explanation characteristics even when time-on-task is controlled](self-explanation-quality-predicts-learning-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Automatic prompting was as effective as human prompting for learning with the computer interface](automatic-prompting-equivalent-to-human-prompting.md) — possibly the same claim (merge candidate)
 - [Prompted students typed more self-explanations than unprompted students in a separate experiment, and both prompted groups scored higher on vocabulary after the session than before](prompting-increases-typed-self-explanation-and-learning.md) — related
 - [Content-free prompting to self-explain produced larger learning gains for eighth graders reading a circulatory-system passage](content-free-prompted-self-explanation-gains-eighth-graders.md) — related
-- [Self-explanation beats unguided studying for equal time, but instructional explanations, problem solving and retrieval practice can be equally or more effective](instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) — related
+- [Self-explanation prompts beat unguided studying for equal time, but show no overall advantage over instructional explanations and can be weaker than repeated testing](instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) — related
 - [The assisting self-explanation prompt effect: assisting prompts elicit high-quality self-explanations and deep understanding](assisting-self-explanation-prompt-effect.md) — related

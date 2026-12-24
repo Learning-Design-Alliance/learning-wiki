@@ -62,12 +62,17 @@ Study 2 randomized between-subjects experiment (N=113) comparing scaffolded, sta
 
 ## Discussion
 
-
 ## Learner Variables
 - [Metacognition](../learner-variables/metacognition.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — a broader claim this one bears on
+
+- [A self-explanation instruction during rereading improves monitoring accuracy for all readers above mere rereading (Experiment 2)](self-explanation-improves-metacomprehension-accuracy.md) — the general claim this finding bears on, with the studies behind it
+
+- [The assisting self-explanation prompt effect: assisting prompts elicit high-quality self-explanations and deep understanding](assisting-self-explanation-prompt-effect.md) — the general claim this finding bears on, with the studies behind it
+
+- [Assisting self-explanation prompts particularly foster conceptual knowledge, an effect mediated by self-explanations on the rationale of a principle](assisting-prompts-foster-conceptual-knowledge.md) — the general claim this finding bears on, with the studies behind it
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](metacognitive-prompts-improve-learning.md) — a broader claim this one bears on
 - [Visualizing support—provided diagrams or learner-generated drawings—facilitates higher-quality explanations and better comprehension than explaining text alone](visualizing-support-facilitates-explaining.md) — related
 - [Drawing after learning, both from scratch and with spatial scaffolds, improves absolute monitoring accuracy (calibration) compared with a time-matched mental reactivation control condition](drawing-after-learning-improves-absolute-monitoring-accuracy.md) — related
 - [Reflective Practice Improves Outcomes When Structured](reflective-practice-improves-outcomes-when-structured.md) — related

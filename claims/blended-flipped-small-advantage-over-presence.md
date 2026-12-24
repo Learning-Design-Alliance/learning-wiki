@@ -46,6 +46,6 @@ The review's own synthesis across the N = 44 included meta-analyses, stated in t
 
 ## Related Claims
 - [Flipped classroom meta-analyses report predominantly small effect sizes, with six outlier meta-analyses showing high effects, most restricted to Chinese nursing education samples](flipped-classroom-small-effects-chinese-nursing-outliers.md) — a narrower finding that bears on this claim
-- [Blended Learning Improves Outcomes](blended-learning-improves-outcomes.md) — a narrower finding that bears on this claim
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](blended-learning-improves-outcomes.md) — a narrower finding that bears on this claim
 - [Meta-analyses indicate the flipped classroom approach has a small effect on learning outcomes, which the authors argue may be partly due to varying design quality](fc-meta-analyses-small-effect-size.md) — a narrower finding that bears on this claim
 - [Pure online teaching shows no effect compared with face-to-face teaching in half of the reviewed meta-analyses, with mostly small effects in the other half](online-vs-presence-half-no-effect.md) — related

@@ -44,8 +44,9 @@ Subgroup analysis dividing studies into three duration groups: 2 weeks and less,
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The learning stations technique has a large positive effect on academic achievement compared to traditional teaching](learning-stations-large-effect-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [The effect of drama on social studies achievement does not differ significantly by duration of application (1–4 vs 5–10 weeks)](drama-effect-no-duration-difference.md) — related
 - [Effect of learning stations differs significantly by course type, highest in science and technology](learning-stations-course-type-moderator.md) — related
 - [The effect of the 7E learning cycle does not differ significantly by school level, publication type, or intervention duration](7e-effect-no-difference-school-level-publication-duration.md) — related

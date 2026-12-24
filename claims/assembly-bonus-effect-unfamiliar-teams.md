@@ -45,12 +45,12 @@ Discussion-section interpretation of the tRAT-over-iRAT correctness difference f
 
 
 ## Related Claims
-- [Team composition shows no relevant effect on iRAT or tRAT correctness or on iRAT-to-tRAT gain](team-composition-no-effect-irat-trat-correctness.md) — related
+- [Team composition shows no relevant effect on iRAT or tRAT correctness or on iRAT-to-tRAT gain](assembly-bonus-effect-in-unfamiliar-teams.md) — related
 - [TBL sessions improved knowledge acquisition: tRAT and end-of-session test scores were significantly higher than iRAT scores (p < 0.0001).](tbl-improved-knowledge-acquisition-irat-comparison.md) — a broader claim this one bears on
 - [The voluntary survey subgroup (n = 25) also showed a significant knowledge gain from IRAT to TRAT (r = .85)](tbl-sbl-clinic-knowledge-gain-subgroup.md) — related
 - [Students perform significantly higher on the team portion of the Readiness Assessment Test than on the individual portion in a TBL laboratory module](team-rat-scores-higher-than-individual-rat.md) — a broader claim this one bears on
 - [In TBL ethics courses, teams scored higher on group readiness assurance tests than individuals did on individual readiness assurance tests](tbl-grat-outperforms-irat.md) — a broader claim this one bears on
 - [In both TBL formats, tRAT and iSAT scores significantly improve over preceding iRAT scores](tbl-trat-isat-improve-over-irat.md) — a broader claim this one bears on
-- [In online TBL, temporary teams submit discordant tRAT votes more frequently than permanent teams](temporary-teams-more-discordant-trat-votes.md) — related
+- [In online TBL, temporary teams submit discordant tRAT votes more frequently than permanent teams](discordant-trat-more-frequent-temporary-teams.md) — related
 - [Discordant tRAT votes are more frequent for incorrect than for correct majority decisions](discordant-votes-more-frequent-incorrect-majority.md) — related
 - [Temporary teams report a poorer learning climate than permanent teams, with intrinsic motivation similar between team types](temporary-teams-poorer-learning-climate-similar-motivation.md) — related

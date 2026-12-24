@@ -43,8 +43,9 @@ Regression on transfer scores in the same Study 1 sample of 191 students; the ov
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Coherence Principle Irrelevant Material Hurts Learning](coherence-principle-irrelevant-material-hurts-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [Seductive detail amount did not increase learners' intrinsic motivation in either study](sd-amount-no-motivation-effect.md)
 - [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](seductive-details-effect.md) — a broader claim this one bears on

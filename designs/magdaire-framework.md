@@ -39,7 +39,7 @@ MAGDAIRE is a four-phase cyclic framework, "abridged from modeled analysis, guid
 
 ### Claims
 - [Magdaire Course Improves Kodu Proficiency](../claims/magdaire-course-improves-kodu-proficiency.md) [+M]
-- [Magdaire More Positive Dgbl Opinions](../claims/magdaire-more-positive-dgbl-opinions.md) [+M]
+- [Magdaire More Positive Dgbl Opinions](../claims/magdaire-more-positive-dgbl-opinions.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

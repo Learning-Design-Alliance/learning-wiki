@@ -44,8 +44,9 @@ Intent-to-treat analysis of the preregistered field experiment with 120 instruct
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students of treatment teachers perceived more positive relationships with their teachers (Cohen's d = 0.82)](spt-induction-raises-student-tsr-positivity.md) — the general claim this finding bears on, with the studies behind it
 - [ISR perceptions predict objectively graded final exam performance, and instructor ISR perceptions predict subsequent-semester reenrollment](isr-perceptions-predict-final-exams-and-persistence.md) — related
 - [A similarity feedback intervention increased college students' perceived similarity with their instructors immediately and at semester's end, but instructors did not report feeling more similar](similarity-intervention-increased-student-not-instructor-perceived-similarity.md) — reports the opposite
 - [The similarity intervention's effect was moderated by class size, becoming less effective as enrollment increased](class-size-moderates-similarity-intervention-effect.md) — related

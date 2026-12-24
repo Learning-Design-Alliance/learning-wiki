@@ -43,8 +43,11 @@ Pre–postintervention study of nine bronchoscopists (27 pre and 27 post broncho
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — the general claim this finding bears on, with the studies behind it
+
+- [Skills lab training shows transfer of procedural skills to clinical practice, though transfer evidence is limited](skills-lab-transfer-to-clinical-practice.md) — the general claim this finding bears on, with the studies behind it
 - [Experienced bronchoscopists outperformed intermediates on diagnostic completeness, structured progress and procedure efficiency but not procedure time](experienced-outperform-intermediates-bronchoscopy-dc-sp-efficiency.md) — related
 - [AI outcome measures DC80, SP80 and procedure efficiency80 provide validity evidence for assessing clinical bronchoscopy performance](dc-sp-efficiency-validity-evidence-clinical-bronchoscopy.md) — related
 - [Even experienced bronchoscopists miss bronchial segments when instructed to inspect all segments](experienced-bronchoscopists-miss-segments.md) — related

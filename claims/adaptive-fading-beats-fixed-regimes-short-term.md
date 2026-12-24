@@ -63,9 +63,10 @@ The authors state plainly that "there is no evidence for longer-term effects of 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In two experiments with high school geometry students, adaptively faded worked examples lead to better delayed test scores than fixed fading or tutored problem solving, though not on the classroom study's immediate test](adaptive-fading-worked-examples-benefits.md) — the general claim this finding bears on, with the studies behind it
 - [Adaptive fading with periodic reinforcement yields higher independence than fixed-high or linear-decay scaffolding in simulation](adaptive-fading-beats-fixed-and-linear-scaffolding.md) — related
 - [Fading of instructional support in collaborative argumentation has produced mixed results, with effectiveness depending on the fading criterion used](fading-collaborative-argumentation-mixed-results.md) — related
-- [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md) — a broader claim this one bears on
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](contingent-scaffolding-improves-learning.md) — a broader claim this one bears on
 - [Effects of fading external collaboration scripts are mixed and depend on securing continuous application of the scripted strategy](fading-external-scripts-mixed-effects.md) — related

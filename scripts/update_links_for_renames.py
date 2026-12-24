@@ -172,10 +172,16 @@ def main() -> int:
     print(f"Rename map: {len(renames)} page(s)\n")
 
     rewritten, skipped, touched = 0, [], {}
+    # A page naming none of the old files is skipped at once, however long the map: the stem's plain runs of letters
+    # and digits appear in every spelling of a link to it, percent-encoded or not.
+    runs = {max(re.findall(r"[A-Za-z0-9_-]+", Path(o).stem) or [""], key=len) for o in renames}
+    names_one = re.compile("|".join(map(re.escape, sorted(runs, key=len, reverse=True))))
     for page in all_pages():
         try:
             text = original = page.read_text(encoding="utf-8")
         except (OSError, UnicodeDecodeError):
+            continue
+        if not names_one.search(text):
             continue
         from_folder = page.parent.name if page.parent != WIKI_ROOT else ""
         for old_path, new_path in renames.items():

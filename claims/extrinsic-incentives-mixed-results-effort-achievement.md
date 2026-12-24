@@ -64,6 +64,8 @@ Field experiment reported by the review: Levitt et al. (2012) rewarded improveme
 Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
+
+- [No reliable difference in GCSE Maths, English or Science was detected when Year 11 pupils were paid for effort](financial-effort-incentives-no-gcse-attainment-impact.md) — the general claim this finding bears on, with the studies behind it
 - [All program types show positive effects when controlling for other influences, with attendance monitoring and incentives, child care, community service, and school restructuring producing the best results](dropout-program-type-effectiveness.md) — related
 - [Expected tangible rewards reduce later free-choice engagement with a rewarded task, while verbal praise does not](rewards-undermine-intrinsic-motivation.md) — related
 - [Higher-value intentions are more likely to be offloaded than lower-value ones](value-drives-offloading-selection.md) — related

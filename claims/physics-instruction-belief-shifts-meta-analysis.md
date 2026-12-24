@@ -42,6 +42,25 @@ Meta-analysis of 24 published CLASS/MPEX studies synthesizing pre-to-post shifts
 
 > "We report that in typical physics classes, students' beliefs deteriorate or at best stay the same. There are a few types of interventions, including an explicit focus on model-building and/or developing expert-like beliefs that lead to significant improvements in beliefs."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do science courses move students' beliefs about knowledge toward an expert's, and does it depend on the kind of course?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **10 distinct studies** (3 design, 3 causal, 2 associational, 1 quant-synthesis, 1 qualitative), `q2`–`q3`, 1 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Adrian Madsen 2014 | q3 · quant-synthesis · r2 | i? | this claim; [Teaching method is the strongest predictor of CLASS/MPEX belief shifts, with modeling and ](teaching-method-strongest-predictor-belief-shifts.md) (supports) |
+| [Kelsey Funkhouser 2019](https://doi.org/10.1088/1361-6404/ab2f0d) | q3 · design · r2 | i? | [Traditional introductory laboratory courses showed small decreases in expert-like attitude](traditional-labs-e-class-decreases.md) (supports) |
+| [S. B. McKagan 2007](https://doi.org/10.1063/1.2508685) | q2 · design · r2 | i? | [Traditional modern physics courses produced large statistically significant shifts toward ](reformed-course-eliminates-belief-decline.md) (supports) |
+| [Abhilash Nair and Vashti Sawtelle 2019](https://doi.org/10.1103/physrevphyseducres.15.020121) | q3 · qualitative · r? | i? | [MPEX Reality Link scores typically deteriorate over a semester of physics instruction](mpex-reality-link-negative-shift-instruction.md) (supports) |
+| [Potter 2012](https://doi.org/10.48550/arxiv.1205.6970) | q2 · design · r2 | i? | [CLASP students' expert-like epistemologies (MPEX-II) were statistically unchanged over the](clasp-mpex-epistemologies-unchanged.md) (qualifies) |
+| [Michael C. Wittmann 2002](https://doi.org/10.48550/arxiv.physics/0209006) | q2 · associational · r1 | i? | [MPEX responses in the advanced course started more favorable than typical introductory seq](mpex-favorable-no-deterioration-advanced-course.md) (qualifies) |
+| [Crouch 2001](https://doi.org/10.1119/1.1374249) | q2 · causal · r1 | i? | [Student attitudes (MPEX) showed very little change over the semester in the algebra-based ](pi-mpex-attitudes-little-change.md) (qualifies) |
+| [Amangul Sagatbek 2024](https://doi.org/10.3390/educsci14121280) | q3 · causal · r1 | i? | [PBL did not significantly change 10th-grade students' attitudes and beliefs toward physics](pbl-no-significant-class-attitude-change.md) (qualifies) |
+| [D. J. Webb 2016](https://doi.org/10.1119/1.4991371) | q3 · causal · r1 | i? | [Attitudes toward science measured by the CLASS survey showed no significant differences be](class-attitudes-no-section-differences.md) (qualifies) |
+| [Teemu Hynninen 2023](https://doi.org/10.1103/physrevphyseducres.19.010101) | q2 · associational · r1 | i1 | [Full contact teaching had little effect on expert-like thinking, with effect sizes at most](full-contact-teaching-little-attitude-effect.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

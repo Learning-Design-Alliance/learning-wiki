@@ -1,0 +1,765 @@
+# Theobald et al. (2020): individual-participant data meta-analysis of whether active learning narrows
+# exam and passing-rate gaps between undergraduates from minoritized groups in STEM (MGS:
+# underrepresented minority or low-income) and their classmates.
+#
+# Every estimate is a GAP (MGS minus non-MGS), so the arms are student group by teaching approach. The gap
+# under each approach is one observation; the printed percentage reduction is another, since it is the
+# article's own figure and is not computed here. No overall effect of active learning on all students'
+# scores is estimated, which is why active-learning-improves-exam-performance is `qualifies`.
+#
+# Read from the PMC copy of the published article. The SI Appendix was not read: the number of studies per
+# intensity level and the statistics of the class size, level, discipline and type moderators are there.
+# The article prints "Bayesian CIs"; they are credible intervals. Its percentage changes for passing rates
+# by intensity (16% up, 76% down) do not follow from the overall 7.1% lecture gap, and are kept as printed.
+
+schema_version: 2
+study:
+  key: theobald-2020
+  citation: Theobald, E. J., Hill, M. J., Tran, E., Agrawal, S., Arroyo, E. N., Behling, S., … Freeman,
+    S. (2020). Active learning narrows achievement gaps for underrepresented students in undergraduate
+    science, technology, engineering, and math. Proceedings of the National Academy of Sciences, 117(12),
+    6476–6483.
+  doi: 10.1073/pnas.1916903117
+  design:
+    family: meta-analysis
+    design_detail: Systematic review and individual-participant data meta-analysis of published and unpublished
+      studies comparing active learning with traditional lecturing in the same undergraduate STEM course
+      at the same institution. Primary studies were randomized or quasirandom, the latter with evidence
+      that groups were equivalent or that active-learning students were less well prepared. Exam scores
+      were modelled per student and passing rates per section.
+    preregistration:
+      status: unreported
+  synthesis:
+    model: One-step hierarchical Bayesian regression models with a course-section random effect (rstanarm,
+      R 3.5.3), weakly informative priors
+    reporting_guideline: PRISMA-P protocol, in the SI Appendix
+    search:
+      databases:
+      - Hand-searching of journals
+      - Database searches (named in the SI Appendix)
+      - Snowballing
+      - Mining of reviews and bibliographies
+      - Contacting researchers and listservs
+      date_range: January 1, 2010 to June 30, 2016; earlier studies from a previous meta-analysis
+      records_screened: 1659
+      records_included: 41
+    inclusion:
+    - Contrasts any form and intensity of active learning with traditional lecturing in the same undergraduate
+      course at the same institution
+    - Undergraduates in a regularly scheduled course
+    - Intervention during class time or recitation or discussion sections
+    - A STEM course on the listed disciplines
+    - Data on course assessments or failure rates, separable by minoritized status
+    exclusion:
+    - More class time per week in the active-learning treatment
+    - Average class size differing by more than 25% of the larger class, unless the active-learning section
+      was larger
+    data_handling:
+    - Two coauthors coded each paper independently and met to reach consensus
+    - Raw student data requested from authors; 297 studies met the other criteria and data by minoritized
+      status came from 41
+    - Exams had to be identical, formally equivalent or drawn from a common bank; relaxed for studies
+      of failure rates
+    - Instructors identical, drawn at random from a pool, or a team of four or more in both treatments
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: active-learning-gap-effects-vary-across-studies
+  bearing: supports
+  anchor: theobald-elli-j-et-al-2020
+- claim: active-learning-gap-variation-across-studies-ipd
+  bearing: supports
+  anchor: theobald-elli-j-et-al-2020
+- claim: active-learning-gap-variation-across-studies-ipd
+  bearing: supports
+  anchor: theobald-elli-j-et-al-2020-2
+- claim: active-learning-improves-exam-performance
+  bearing: qualifies
+  anchor: theobald-et-al-2020
+- claim: active-learning-narrows-passing-rate-gap-45-percent
+  bearing: supports
+  anchor: theobald-elli-j-et-al-2020
+- claim: active-learning-reduces-exam-achievement-gaps-33-percent
+  bearing: supports
+  anchor: theobald-elli-j-et-al-2020
+- claim: class-size-level-discipline-not-significant-moderators
+  bearing: supports
+  anchor: theobald-elli-j-et-al-2020
+- claim: high-intensity-active-learning-narrows-gaps
+  bearing: supports
+  anchor: theobald-elli-j-et-al-2020
+- claim: moderators-class-size-level-discipline-null-ipd
+  bearing: supports
+  anchor: theobald-elli-j-et-al-2020
+- claim: moderators-class-size-level-discipline-null-ipd
+  bearing: supports
+  anchor: theobald-elli-j-et-al-2020-2
+evidence_base:
+  unit: studies
+  size:
+    value: 41
+    unit: studies
+  additional_sizes:
+  - value: 15
+    unit: studies
+    note: studies with exam score data, from 51 course sections in five STEM disciplines
+  - value: 9238
+    unit: participants
+    note: student records with exam scores
+  - value: 26
+    unit: studies
+    note: studies with passing or failure rate data, from 174 course sections in six STEM disciplines
+  - value: 44606
+    unit: participants
+    note: student records with passing or failure data
+  population:
+    description: Undergraduates in regularly scheduled STEM courses. MGS combines underrepresented racial
+      and ethnic minority students with low-income students (for example by Pell Grant eligibility), as
+      each primary study reported them.
+    age_or_stage: Undergraduate; introductory and upper-division courses
+    age: unreported
+  context:
+    setting: Undergraduate STEM courses in class time or recitation; research-intensive institutions overrepresented
+      and little evidence from community colleges, as the authors say
+  variation:
+  - dimension: Intensity of active learning
+    distribution: Coded as the reported percentage of class time in student-centered activities; the cut-offs
+      and the number of studies at each level are in the SI Appendix, not in the article
+  arms:
+  - id: mgs-lecture
+    description: 'Students from minoritized groups in STEM (underrepresented minority or low-income) under
+      traditional lecturing: continuous exposition by the instructor, student involvement limited to occasional
+      questions.'
+    elements:
+    - term: traditional lecturing
+      anchors:
+      - elements/lectures
+  - id: nonmgs-lecture
+    description: 'Other students under traditional lecturing: continuous exposition by the instructor,
+      student involvement limited to occasional questions.'
+    elements:
+    - term: traditional lecturing
+      anchors:
+      - elements/lectures
+  - id: mgs-active
+    description: 'Students from minoritized groups in STEM (underrepresented minority or low-income) under
+      active learning: any approach that engages students through in-class activities, with an emphasis
+      on higher-order thinking and group work.'
+    elements:
+    - term: active learning
+      anchors:
+      - principles/active-learning
+  - id: nonmgs-active
+    description: 'Other students under active learning: any approach that engages students through in-class
+      activities, with an emphasis on higher-order thinking and group work.'
+    elements:
+    - term: active learning
+      anchors:
+      - principles/active-learning
+  - id: mgs-low-intensity
+    description: Students from minoritized groups in STEM (underrepresented minority or low-income) in
+      low-intensity active learning, a small reported share of class time spent in active-learning activities.
+    elements:
+    - term: active learning
+      anchors:
+      - principles/active-learning
+  - id: nonmgs-low-intensity
+    description: Other students in low-intensity active learning, a small reported share of class time
+      spent in active-learning activities.
+    elements:
+    - term: active learning
+      anchors:
+      - principles/active-learning
+  - id: mgs-high-intensity
+    description: Students from minoritized groups in STEM (underrepresented minority or low-income) in
+      high-intensity active learning, a large reported share of class time spent in active-learning activities.
+    elements:
+    - term: active learning
+      anchors:
+      - principles/active-learning
+  - id: nonmgs-high-intensity
+    description: Other students in high-intensity active learning, a large reported share of class time
+      spent in active-learning activities.
+    elements:
+    - term: active learning
+      anchors:
+      - principles/active-learning
+comparisons:
+- id: mgs-vs-nonmgs-lecture
+  kind: between-groups
+  index_arm: mgs-lecture
+  reference_arm: nonmgs-lecture
+  description: MGS minus non-MGS performance under traditional lecturing. A difference between groups
+    of students, not an effect of belonging to a group.
+- id: mgs-vs-nonmgs-active
+  kind: between-groups
+  index_arm: mgs-active
+  reference_arm: nonmgs-active
+  description: MGS minus non-MGS performance under active learning. A difference between groups of students,
+    not an effect of belonging to a group.
+- id: mgs-vs-nonmgs-low-intensity
+  kind: between-groups
+  index_arm: mgs-low-intensity
+  reference_arm: nonmgs-low-intensity
+  description: MGS minus non-MGS performance in low-intensity active learning. A difference between groups
+    of students, not an effect of belonging to a group.
+- id: mgs-vs-nonmgs-high-intensity
+  kind: between-groups
+  index_arm: mgs-high-intensity
+  reference_arm: nonmgs-high-intensity
+  description: MGS minus non-MGS performance in high-intensity active learning. A difference between groups
+    of students, not an effect of belonging to a group.
+- id: gap-active-vs-lecture
+  kind: other
+  index_arm:
+  - mgs-active
+  - nonmgs-active
+  reference_arm:
+  - mgs-lecture
+  - nonmgs-lecture
+  contrast:
+    method: difference between gaps
+    note: 'the MGS x treatment interaction: (MGS minus non-MGS under active learning) against (MGS minus
+      non-MGS under lecturing)'
+  description: How the MGS versus non-MGS gap changes between traditional lecturing and active learning
+    in the same course.
+observations:
+- id: exam-gap-lecture
+  sample:
+    value: 9238
+    unit: participants
+  comparison_ref: mgs-vs-nonmgs-lecture
+  outcome:
+    construct: Exam score gap between students from minoritized groups in STEM (MGS) and other students
+    source_language: standardized achievement gap between MGS and non-MGS students on identical or formally
+      equivalent examinations
+    measure: Examination scores standardized (z scores) by course; gap is MGS minus non-MGS
+    scale: SDs of exam score; negative means MGS students score lower
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: course examinations, at the time each primary study gave them
+  result:
+    measure_type: standardized_mean_difference
+    estimate: -0.62
+    unit: SDs
+    ci_lower: -0.69
+    ci_upper: -0.55
+    interval_type: credible
+    k:
+      value: 15
+      unit: studies
+    model: One-step hierarchical Bayesian regression (rstanarm) on individual student records, course-section
+      random effect; posterior mean with 95% credible interval
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: 'was −0.62 SDs in courses based on traditional lecturing (95% CI: −0.69 to −0.55).'
+  source_location: Results, with Fig. 1
+- id: exam-gap-active
+  sample:
+    value: 9238
+    unit: participants
+  comparison_ref: mgs-vs-nonmgs-active
+  outcome:
+    construct: Exam score gap between students from minoritized groups in STEM (MGS) and other students
+    source_language: standardized achievement gap between MGS and non-MGS students on identical or formally
+      equivalent examinations
+    measure: Examination scores standardized (z scores) by course; gap is MGS minus non-MGS
+    scale: SDs of exam score; negative means MGS students score lower
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: course examinations, at the time each primary study gave them
+  result:
+    measure_type: standardized_mean_difference
+    estimate: -0.42
+    unit: SDs
+    ci_lower: -0.48
+    ci_upper: -0.35
+    interval_type: credible
+    k:
+      value: 15
+      unit: studies
+    model: One-step hierarchical Bayesian regression (rstanarm) on individual student records, course-section
+      random effect; posterior mean with 95% credible interval
+  moderators:
+    reported:
+    - variable: Active-learning intensity (reported share of class time spent in active-learning activities)
+      relationship: Smaller gap with high-intensity (-0.36) than low-intensity (-0.48) active learning
+      source_quote: 'In terms of SDs in examination scores, students from MGS vs. non-MGS average a difference
+        of −0.48 (95% CI: −0.60 to −0.37) with low-intensity active learning, but only −0.36 (95% CI:
+        −0.45 to −0.27) with high-intensity active learning'
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: 'In courses that included active learning, this gap was −0.42 SDs (95% CI: −0.48 to −0.35)'
+  source_location: Results, with Fig. 1
+- id: exam-gap-reduction
+  sample:
+    value: 9238
+    unit: participants
+  comparison_ref: gap-active-vs-lecture
+  outcome:
+    construct: Exam score gap between students from minoritized groups in STEM (MGS) and other students
+    source_language: standardized achievement gap between MGS and non-MGS students on identical or formally
+      equivalent examinations
+    measure: Examination scores standardized (z scores) by course; gap is MGS minus non-MGS
+    scale: SDs of exam score; negative means MGS students score lower
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: course examinations, at the time each primary study gave them
+  result:
+    measure_type: other
+    estimate: 33
+    unit: percent change in the size of the gap
+    k:
+      value: 15
+      unit: studies
+    interpretation: The exam gap was 33% smaller under active learning; no interval or p value is printed
+      in the article for the reduction.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: Across many courses and sections, this represents a 33% reduction in achievement gaps
+    on examinations in the STEM disciplines.
+  source_location: Results, with Fig. 1
+- id: passing-gap-lecture
+  sample:
+    value: 44606
+    unit: participants
+  comparison_ref: mgs-vs-nonmgs-lecture
+  outcome:
+    construct: Course passing rate gap between students from minoritized groups in STEM (MGS) and other
+      students
+    source_language: students from MGS pass at lower rates than students from non-MGS
+    measure: Percentage passing per section, usually 1 minus the proportion of D or F grades and withdrawals;
+      gap is MGS minus non-MGS
+    scale: percentage points; negative means MGS students pass less often
+    direction: higher-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of course
+  result:
+    measure_type: mean_difference
+    estimate: -7.1
+    unit: percentage points (printed as %)
+    ci_lower: -8.4
+    ci_upper: -6.6
+    interval_type: credible
+    k:
+      value: 26
+      unit: studies
+    model: Hierarchical Bayesian regression on section-level passing percentages weighted by number of
+      students, author effect, section random effect; posterior mean with 95% credible interval
+    note: The article writes the gap as "lower ... by 7.1%" with a negative interval; the estimate is
+      given the sign of its interval and of its companion, -3.9%.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: 'on average, students from MGS pass at lower rates than students from non-MGS by 7.1%
+    (95% CI: −8.4% to −6.6%) with traditional lecturing.'
+  source_location: Results, with Fig. 1
+- id: passing-gap-active
+  sample:
+    value: 44606
+    unit: participants
+  comparison_ref: mgs-vs-nonmgs-active
+  outcome:
+    construct: Course passing rate gap between students from minoritized groups in STEM (MGS) and other
+      students
+    source_language: students from MGS pass at lower rates than students from non-MGS
+    measure: Percentage passing per section, usually 1 minus the proportion of D or F grades and withdrawals;
+      gap is MGS minus non-MGS
+    scale: percentage points; negative means MGS students pass less often
+    direction: higher-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of course
+  result:
+    measure_type: mean_difference
+    estimate: -3.9
+    unit: percentage points (printed as %)
+    ci_lower: -5.2
+    ci_upper: -2.5
+    interval_type: credible
+    k:
+      value: 26
+      unit: studies
+    model: Hierarchical Bayesian regression on section-level passing percentages weighted by number of
+      students, author effect, section random effect; posterior mean with 95% credible interval
+  moderators:
+    reported:
+    - variable: Active-learning intensity (reported share of class time spent in active-learning activities)
+      relationship: Smaller gap with high-intensity (-2.0%) than low-intensity (-9.6%) active learning
+      source_quote: 'differences in passing rates for students from MGS vs. non-MGS are −9.6% (95% CI:
+        −11.0% to −8.2%) with low-intensity active learning, but only −2.0% (95% CI: −3.3 to 0.63%) with
+        high-intensity active learning'
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: 'The difference in passing is reduced to only −3.9% (95% CI: −5.2% to −2.5%) with active
+    learning'
+  source_location: Results, with Fig. 1
+- id: passing-gap-reduction
+  sample:
+    value: 44606
+    unit: participants
+  comparison_ref: gap-active-vs-lecture
+  outcome:
+    construct: Course passing rate gap between students from minoritized groups in STEM (MGS) and other
+      students
+    source_language: students from MGS pass at lower rates than students from non-MGS
+    measure: Percentage passing per section, usually 1 minus the proportion of D or F grades and withdrawals;
+      gap is MGS minus non-MGS
+    scale: percentage points; negative means MGS students pass less often
+    direction: higher-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of course
+  result:
+    measure_type: other
+    estimate: 45
+    unit: percent change in the size of the gap
+    k:
+      value: 26
+      unit: studies
+    interpretation: The passing rate gap was 45% smaller under active learning; no interval or p value
+      is printed in the article for the reduction.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: active learning reduced the gap in probability of passing between students from MGS versus
+    students from non-MGS by 45%.
+  source_location: Results, with Fig. 1
+- id: exam-gap-low-intensity
+  comparison_ref: mgs-vs-nonmgs-low-intensity
+  outcome:
+    construct: Exam score gap between students from minoritized groups in STEM (MGS) and other students
+    source_language: standardized achievement gap between MGS and non-MGS students on identical or formally
+      equivalent examinations
+    measure: Examination scores standardized (z scores) by course; gap is MGS minus non-MGS
+    scale: SDs of exam score; negative means MGS students score lower
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: course examinations, at the time each primary study gave them
+  result:
+    measure_type: standardized_mean_difference
+    estimate: -0.48
+    unit: SDs
+    ci_lower: -0.6
+    ci_upper: -0.37
+    interval_type: credible
+    model: Bayesian model with a treatment x MGS x intensity interaction
+    interpretation: The authors print a 22% reduction relative to traditional lecturing.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: unreported
+  source_quote: 'In terms of SDs in examination scores, students from MGS vs. non-MGS average a difference
+    of −0.48 (95% CI: −0.60 to −0.37) with low-intensity active learning, but only −0.36 (95% CI: −0.45
+    to −0.27) with high-intensity active learning'
+  source_location: Results, with Fig. 4
+- id: exam-gap-high-intensity
+  comparison_ref: mgs-vs-nonmgs-high-intensity
+  outcome:
+    construct: Exam score gap between students from minoritized groups in STEM (MGS) and other students
+    source_language: standardized achievement gap between MGS and non-MGS students on identical or formally
+      equivalent examinations
+    measure: Examination scores standardized (z scores) by course; gap is MGS minus non-MGS
+    scale: SDs of exam score; negative means MGS students score lower
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: course examinations, at the time each primary study gave them
+  result:
+    measure_type: standardized_mean_difference
+    estimate: -0.36
+    unit: SDs
+    ci_lower: -0.45
+    ci_upper: -0.27
+    interval_type: credible
+    model: Bayesian model with a treatment x MGS x intensity interaction
+    interpretation: The authors print a 42% reduction relative to traditional lecturing.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: unreported
+  source_quote: 'In terms of SDs in examination scores, students from MGS vs. non-MGS average a difference
+    of −0.48 (95% CI: −0.60 to −0.37) with low-intensity active learning, but only −0.36 (95% CI: −0.45
+    to −0.27) with high-intensity active learning'
+  source_location: Results, with Fig. 4
+- id: passing-gap-low-intensity
+  comparison_ref: mgs-vs-nonmgs-low-intensity
+  outcome:
+    construct: Course passing rate gap between students from minoritized groups in STEM (MGS) and other
+      students
+    source_language: students from MGS pass at lower rates than students from non-MGS
+    measure: Percentage passing per section, usually 1 minus the proportion of D or F grades and withdrawals;
+      gap is MGS minus non-MGS
+    scale: percentage points; negative means MGS students pass less often
+    direction: higher-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of course
+  result:
+    measure_type: mean_difference
+    estimate: -9.6
+    unit: percentage points (printed as %)
+    ci_lower: -11.0
+    ci_upper: -8.2
+    interval_type: credible
+    model: Bayesian model with a treatment x MGS x intensity interaction
+    interpretation: The authors print a 16% increase in the gap relative to lecturing.
+    note: The lecture gap this 16% is taken from is not printed in the article; it does not follow from
+      the overall 7.1%.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: unreported
+  source_quote: 'differences in passing rates for students from MGS vs. non-MGS are −9.6% (95% CI: −11.0%
+    to −8.2%) with low-intensity active learning, but only −2.0% (95% CI: −3.3 to 0.63%) with high-intensity
+    active learning'
+  source_location: Results, with Fig. 4
+- id: passing-gap-high-intensity
+  comparison_ref: mgs-vs-nonmgs-high-intensity
+  outcome:
+    construct: Course passing rate gap between students from minoritized groups in STEM (MGS) and other
+      students
+    source_language: students from MGS pass at lower rates than students from non-MGS
+    measure: Percentage passing per section, usually 1 minus the proportion of D or F grades and withdrawals;
+      gap is MGS minus non-MGS
+    scale: percentage points; negative means MGS students pass less often
+    direction: higher-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of course
+  result:
+    measure_type: mean_difference
+    estimate: -2.0
+    unit: percentage points (printed as %)
+    ci_lower: -3.3
+    ci_upper: 0.63
+    interval_type: credible
+    model: Bayesian model with a treatment x MGS x intensity interaction
+    interpretation: The authors print a 76% reduction relative to lecturing; the interval for the remaining
+      gap includes zero.
+    note: The lecture gap this 76% is taken from is not printed in the article.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: unreported
+  source_quote: 'differences in passing rates for students from MGS vs. non-MGS are −9.6% (95% CI: −11.0%
+    to −8.2%) with low-intensity active learning, but only −2.0% (95% CI: −3.3 to 0.63%) with high-intensity
+    active learning'
+  source_location: Results, with Fig. 4
+- id: exam-studies-gap-narrowed
+  sample:
+    value: 15
+    unit: studies
+  comparison_ref: gap-active-vs-lecture
+  outcome:
+    construct: Exam score gap between students from minoritized groups in STEM (MGS) and other students
+    source_language: standardized achievement gap between MGS and non-MGS students on identical or formally
+      equivalent examinations
+    measure: Examination scores standardized (z scores) by course; gap is MGS minus non-MGS
+    scale: SDs of exam score; negative means MGS students score lower
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: course examinations, at the time each primary study gave them
+  result:
+    measure_type: count
+    estimate: 10
+    unit: studies of 15
+    interpretation: In 10 of 15 studies MGS students gained more than others under active learning; in
+      8 of those 10 they still scored lower in both treatments. In the other five, non-MGS students gained
+      more.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: In 10 of the 15 studies with examination score data, students from MGS showed disproportionate
+    gains under active learning relative to students from non-MGS
+  source_location: Results, with Fig. 2A
+- id: passing-studies-gap-narrowed
+  sample:
+    value: 26
+    unit: studies
+  comparison_ref: gap-active-vs-lecture
+  outcome:
+    construct: Course passing rate gap between students from minoritized groups in STEM (MGS) and other
+      students
+    source_language: students from MGS pass at lower rates than students from non-MGS
+    measure: Percentage passing per section, usually 1 minus the proportion of D or F grades and withdrawals;
+      gap is MGS minus non-MGS
+    scale: percentage points; negative means MGS students pass less often
+    direction: higher-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of course
+  result:
+    measure_type: count
+    estimate: 15
+    unit: studies of 26
+    interpretation: In the remaining 11 studies active learning lowered failure rates more for non-MGS
+      than for MGS students.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: students from MGS showing a disproportionate reduction in failure rates in 15 of the 26
+    studies
+  source_location: Results, with Fig. 2B
+- id: moderators-class-size-level-discipline-null
+  comparison_ref: gap-active-vs-lecture
+  outcome:
+    construct: Change in the MGS versus non-MGS gap under active learning
+    source_language: how achievement gaps changed
+    measure: Exam scores and passing rates
+    scale: not printed in the article (SI Appendix, Tables S9-S11)
+    direction: contextual
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of course
+  result:
+    measure_type: other
+    interpretation: Class size, course level and discipline did not explain a significant amount of the
+      variation. No statistic is printed in the article, and the authors urge caution because these analyses
+      depend strongly on sample size.
+    model: Bayesian models with a treatment x MGS x moderator interaction
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: unreported
+  observability_notes: The SI Appendix was not read.
+  source_quote: class size, course level, and discipline—for fields represented by more than one study
+    in our dataset—did not explain a significant amount of variation in how achievement gaps changed (SI
+    Appendix, Tables S9–S11).
+  source_location: Results, after Fig. 4
+- id: moderator-active-learning-type
+  comparison_ref: gap-active-vs-lecture
+  outcome:
+    construct: Change in the MGS versus non-MGS gap under active learning
+    source_language: significant heterogeneity based on the type of active learning implemented
+    measure: Exam scores and passing rates
+    scale: not printed in the article (SI Appendix, Tables S12 and S13)
+    direction: contextual
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of course
+  result:
+    measure_type: other
+    interpretation: 'Results differed significantly by type of active learning, but the authors urge caution:
+      the types are defined by the original authors and rarely backed by quantitative data on the course
+      design.'
+    model: Bayesian models with a treatment x MGS x moderator interaction
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: unreported
+  observability_notes: The SI Appendix was not read.
+  source_quote: Although regression models indicated significant heterogeneity based on the type of active
+    learning implemented, we urge caution in interpreting this result (SI Appendix, Tables S12 and S13).
+  source_location: Results, after Fig. 4
+not_yet_extracted:
+- Per-study changes in the gaps (Fig. 2) and funnel plots (Fig. 3), shown only in figures
+- 'Sensitivity analyses: leave-one-study-out and funnel plot symmetry gave no sign that single studies
+  or missing small effects drove the results; no statistic printed'
+- Everything in the SI Appendix, which was not read

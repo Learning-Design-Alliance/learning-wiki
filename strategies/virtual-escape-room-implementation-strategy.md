@@ -17,7 +17,7 @@ sources:
 # Use virtual escape rooms as a low-cost synchronous alternative or complement to didactic lectures
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 review), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The authors conclude that delivering a virtual escape room "may be a feasible way" to adapt to virtual settings, offering knowledge delivery comparable to lecture "while creating a fun, motivating, and interactive environment for learning with minimal to no cost". Implementation follows their recipe: faculty-developed objectives guided by a practice model, multimedia-designed lecture slides per Mayer's principles, team-based online puzzles with hints and a time limit, and a closing debrief.

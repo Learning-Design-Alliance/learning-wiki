@@ -44,8 +44,9 @@ Quasi-experimental pre-test/post-test control group study of 60 Grade 11 Xhosa-s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reading Strategy Instruction Improves Comprehension](reading-strategy-instruction-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Grade 11 ESL learners given explicit reading strategy instruction reported using some reading strategies more often than control-group learners](explicit-instruction-increases-reading-strategy-use.md) — related
 - [Reading strategy instruction in L2 (English) produced significantly greater gains in English reading comprehension than regular instruction](l2-strategy-instruction-improves-english-reading-comprehension.md) — possibly the same claim (merge candidate)
 - [EFL preparatory students explicitly taught four reading comprehension strategies with short stories scored higher on a reading comprehension post-test than a non-randomised group following the regular syllabus, in a study with no pre-test](explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) — related

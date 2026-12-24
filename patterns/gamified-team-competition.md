@@ -14,7 +14,7 @@ grain_size: unit
 # Gamified Team Competition
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 27 claims (17 for, 9 mixed, 1 against) · 20 studies (11 causal, 3 review, 3 design, 2 associational, 1 qualitative), `q1`–`q3` · 1 of 20 report an effect size · 27 claims rest on one study
+> **Evidence** · 28 claims (17 for, 10 mixed, 1 against) · 21 studies (11 causal, 3 review, 3 design, 2 associational, 1 quant-synthesis, 1 qualitative), `q1`–`q3` · 1 of 21 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -81,6 +81,14 @@ Ask for three facts when the brief omits them: **what the learners need to be ab
 | Teams with mixed languages, personalities or skills | Set roles and answering rules before round one, and watch for friction in the first rounds | [Game jam challenges include language barriers and personality](../claims/game-jam-challenges-4c-affected.md) [~M] |
 | Learners may be uncomfortable being ranked in public | Use anonymous usernames or team labels, show only the top teams, and keep names out of the display | [Residents valued anonymous usernames alongside the leaderboard](../claims/leaderboard-top-motivator-residents-kaizen-im.md) [+W] |
 
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do learning games and quizzes teach more when players compete than when they do not?* [Single noncollaborative, noncompetitive play shows the largest learning effects; single competitive play shows no benefit relative to nongame conditions](../claims/single-noncompetitive-play-largest-media-effects.md) [~M]
+- *Do team tournaments and competitive quiz games raise test scores compared with ordinary teaching or not taking part?* [In one trial, Grade 11 students taught with Teams-Games-Tournament score higher in mathematics understanding after five weeks than a conventionally taught group](../claims/tgt-improves-mathematics-understanding.md) [+W]
+- *Does adding competition or a leaderboard raise learners' motivation?* [In one study, students who played an instructional game with competition reported somewhat higher motivation than students who played it without](../claims/competition-increases-motivation-imms.md) [+M]
+
 ## Elements and limits
 
 [Conceptual Overviews](../elements/conceptual-overviews.md), [Gamification](../elements/gamification.md), [Immediate Feedback](../elements/immediate-feedback.md), [Debrief](../elements/debrief.md), [Quizzes](../elements/quizzes.md), [Simulation](../elements/simulation.md), [Practice](../elements/practice.md), [Assess performance](../elements/assess-performance.md) and [In-Class Activities](../elements/in-class-activities.md). Principles the pattern draws on: [Gamification](../principles/gamification.md), [Game-based Learning](../principles/game-based-learning.md), [Debriefing](../principles/debriefing.md), [Cooperative Learning](../principles/cooperative-learning.md) and [Active Learning](../principles/active-learning.md).
@@ -101,7 +109,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 
 ## Claims
 
-- [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics understanding than a conventionally taught group, but not five weeks after it stopped](../claims/tgt-improves-mathematics-understanding.md) [+W]
+- [In one trial, Grade 11 students taught with Teams-Games-Tournament score higher in mathematics understanding after five weeks than a conventionally taught group](../claims/tgt-improves-mathematics-understanding.md) [+W]
 - [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics communication than a conventionally taught group, but the two groups' mean scores were almost equal five weeks after it stopped](../claims/tgt-improves-mathematics-communication.md) [+W]
 - [Five weeks after cooperative Teams-Games-Tournament lessons stopped, Grade 11 students' lead over a conventionally taught group in mathematics understanding and communication had gone](../claims/tgt-gains-not-sustained-after-withdrawal.md) [~W]
 

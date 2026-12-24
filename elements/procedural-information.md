@@ -31,7 +31,7 @@ Procedural information provides step-by-step instructions — "how-to" guidance 
 
 ## Design Implications
 
-Procedural information reduces the working-memory burden of executing routine task steps, freeing capacity for the non-recurrent reasoning that constitutes real learning [Chunking reduces working memory load.](../claims/chunking-reduces-working-memory-load.md) [+S]. It is most effective when delivered at the moment of need — embedded in the task interface or available on demand — rather than as a pre-task lecture, which forces learners to hold steps in memory before they can apply them [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](../claims/worked-examples-with-practice-improve-transfer.md) [+M]. Presenting steps as small, ordered units with clear conditions for each action supports encoding into automated schemas [Worked examples reduce unnecessary search for novices.](../claims/worked-examples-reduce-novice-search.md) [+M].
+Procedural information reduces the working-memory burden of executing routine task steps, freeing capacity for the non-recurrent reasoning that constitutes real learning [Chunking reduces working memory load.](../claims/chunking-reduces-working-memory-load.md) [+S]. It is most effective when delivered at the moment of need — embedded in the task interface or available on demand — rather than as a pre-task lecture, which forces learners to hold steps in memory before they can apply them [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](../claims/worked-examples-with-practice-improve-transfer.md) [+M]. Presenting steps as small, ordered units with clear conditions for each action supports encoding into automated schemas [Worked examples reduce unnecessary search for novices.](../claims/worked-examples-reduce-novice-search.md) [+M].
 
 ### Context
 #### Requirements
@@ -70,9 +70,9 @@ Procedural information reduces the working-memory burden of executing routine ta
 
 ## The evidence by question
 
-- *Do novices learn more from studying worked examples than from solving the same problems unaided?* [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](../claims/worked-examples-with-practice-improve-transfer.md) [+S]
+- *Do novices learn more from studying worked examples than from solving the same problems unaided?* [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](../claims/worked-examples-with-practice-improve-transfer.md) [+S]
 - *For whom: how does the benefit change with prior knowledge?* [Worked-example guidance becomes less effective as learner expertise increases.](../claims/worked-examples-less-effective-with-expertise.md) [~S]
-- *Should support be withdrawn, and in what order?* [Fading support promotes the transfer of responsibility from instructor to learner.](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M]
+- *Should support be withdrawn, and in what order?* [Fading worked steps improves near transfer over fixed example-problem pairs, while the idea that fading hands responsibility to the learner is a concept that studies have not isolated](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M]
 
 ## Related Elements
 - [Worked Examples](worked-examples.md) — procedural information instantiated in a fully worked demonstration

@@ -43,7 +43,8 @@ Chicago randomized trial in 20 low-performing high schools: ninth graders paid $
 
 ## Discussion
 
-
 ## Related Claims
+
+- [No reliable difference in GCSE Maths, English or Science was detected when Year 11 pupils were paid for effort](financial-effort-incentives-no-gcse-attainment-impact.md) — the general claim this finding bears on, with the studies behind it
 - [Paying students for performance on standardized tests or for course grades does not increase achievement test scores in urban public schools](output-incentives-no-achievement-gains.md) — a broader claim this one bears on
 - [Paying second-grade students to read books increases reading comprehension by roughly 0.18–0.25 standard deviations in Dallas](dallas-reading-incentive-comprehension-gains.md) — related

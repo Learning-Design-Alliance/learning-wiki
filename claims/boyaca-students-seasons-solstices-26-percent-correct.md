@@ -43,8 +43,9 @@ Question 2 of the exploratory questionnaire asked students to relate translation
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Astronomy misconceptions are numerous and persistent, yet student preconceptions can serve as resources for cognitive growth](astronomy-misconceptions-persistent-yet-productive.md) — the general claim this finding bears on, with the studies behind it
 - [Widespread misconceptions persist among Belgian respondents about seasons, lunar phases, the Moon's light and the Moon's rotation](astronomy-misconceptions-seasons-moon-phases.md) — related
 - [Many preservice teachers explain the seasons with the proximity theory](proximity-theory-seasons-preservice-teachers.md) — related
 - [Among about 40 viewers who joined a live astronomy quiz, 23% thought summer comes from the Sun being closer and 25% put the polar day and night down to Earth's rotation](general-public-astronomy-misconceptions-kahoot-2020.md) — related

@@ -1,0 +1,922 @@
+# Weidlich et al. (2025): one written assignment, revised after feedback from a teacher, a peer or a
+# custom GPT-4 system. Randomised field experiment, 90 bachelor's students, University of Zurich.
+#
+# Every student also WROTE feedback on a peer's text, so the contrast is about receiving feedback only,
+# and there was no group without feedback. Students did not know the source of what they received.
+# Contrasts come from models fitted to all three groups, so their sample is the 90 analysed; the group
+# sizes (31, 30, 29) are on the arms. Peer against teacher on formal quality has means but no printed
+# test, so it is recorded only as the two means. The content and peer-argumentation means are only in a
+# figure and are not read off it.
+# The Discussion says willingness did not differ by source; the Results print significant contrasts,
+# and the Results are what is recorded.
+
+schema_version: 2
+study:
+  key: weidlich-2025
+  citation: Weidlich, J., Gotsch, F., Schudel, K., Marusic-Würscher, C., Mazzarella, J., Bolten, H., Bütler,
+    D., Luger, S., Wohlfender, B., & Maag Merki, K. (2025). Teacher, peer, or AI? Comparing effects of
+    feedback sources in higher education. Computers and Education Open, 9, 100300.
+  doi: 10.1016/j.caeo.2025.100300
+  design:
+    family: randomized-controlled-trial
+    design_detail: 'The article calls it a randomized field experiment: three between-subjects conditions,
+      students randomised within each of five discussion courses (stratified), blinded to the feedback
+      source. Clustering by discussion course was left out of the primary models and checked by adding
+      course as a predictor.'
+    preregistration:
+      status: preregistered
+      registry: Open Science Framework
+      id: 10.17605/OSF.IO/EZANP
+      source_quote: including a preregistration of our method and analysis
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: instructor-feedback-greater-lab-score-improvements-than-ai-feedback
+  bearing: supports
+  anchor: weidlich-et-al-2025
+- claim: peer-assessment-improves-performance
+  bearing: qualifies
+  anchor: weidlich-et-al-2025
+evidence_base:
+  unit: participants
+  size:
+    value: 90
+    unit: participants
+  additional_sizes:
+  - value: 138
+    unit: participants
+    note: students enrolled in the lecture course
+  - value: 5
+    unit: classes
+    note: discussion courses within which students were randomised
+  - value: 72
+    unit: participants
+    note: students who had finished revising before the second questionnaire, used in a robustness check
+  population:
+    description: Bachelor's students in an educational processes and school lecture course; 87% women;
+      38% education and 44% psychology majors.
+    age:
+      unit: years
+      mean: 23.9
+  context:
+    setting: University of Zurich, Switzerland; first of two graded written assignments, applying course
+      concepts on school quality to a fictitious school evaluation. A raffle of gift cards rewarded taking
+      part.
+  arms:
+  - id: teacher-feedback
+    description: Written feedback from an instructor, roughly 30 minutes per submission, using the shared
+      criteria, instructions and template.
+    size:
+      value: 31
+      unit: participants
+    elements:
+    - term: teacher feedback on a draft
+    delivery:
+      grouping: individual
+      role: core-curriculum
+      basis: inferred
+  - id: peer-feedback
+    description: Written feedback from an anonymous, randomly assigned fellow student, using the same
+      criteria, instructions and template.
+    size:
+      value: 30
+      unit: participants
+    elements:
+    - term: peer feedback received
+    implementation_notes:
+    - No review training beyond an initial briefing.
+    - 21% of students reported minor generative AI use in writing peer feedback.
+  - id: llm-feedback
+    description: Written feedback from a custom GPT-4 system given course materials, the assignment brief
+      and the rubric; output copied by hand into the shared template.
+    size:
+      value: 29
+      unit: participants
+    elements:
+    - term: LLM-generated feedback
+comparisons:
+- id: source-omnibus
+  kind: between-groups
+  index_arm:
+  - teacher-feedback
+  - peer-feedback
+  reference_arm: llm-feedback
+  description: 'Omnibus test across all three feedback sources. The sides carry no meaning here: the test
+    asks only whether the three groups differ, or whether a student characteristic changes how they differ.'
+- id: teacher-vs-llm
+  kind: between-groups
+  index_arm: teacher-feedback
+  reference_arm: llm-feedback
+  description: Teacher feedback against LLM feedback.
+- id: llm-vs-teacher
+  kind: between-groups
+  index_arm: llm-feedback
+  reference_arm: teacher-feedback
+  description: LLM feedback against teacher feedback, the direction in which the perception contrast is
+    printed.
+- id: teacher-vs-peer
+  kind: between-groups
+  index_arm: teacher-feedback
+  reference_arm: peer-feedback
+  description: Teacher feedback against peer feedback.
+- id: peer-vs-teacher
+  kind: between-groups
+  index_arm: peer-feedback
+  reference_arm: teacher-feedback
+  description: Peer feedback against teacher feedback, the direction in which the perception contrasts
+    are printed.
+- id: peer-vs-llm
+  kind: between-groups
+  index_arm: peer-feedback
+  reference_arm: llm-feedback
+  description: Peer feedback against LLM feedback.
+observations:
+- id: argumentation-omnibus
+  sample:
+    value: 90
+    unit: participants
+  comparison_ref: source-omnibus
+  outcome:
+    construct: Argumentation quality of a revised academic text
+    source_language: argumentation quality
+    measure: Four coders applied the assignment rubric to the initial and revised texts; two criteria;
+      interrater kappa 0.65
+    scale: 0 to 4 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: revised assignment, uploaded in the one-week window after feedback was received
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.11
+    statistic: F(2, 84) = 4.02
+    p_value: '.009'
+    model: General linear model with the centred initial quality score as covariate; Tukey-adjusted comparisons
+    note: F, df and p are given as printed; the printed p is smaller than this F and df would ordinarily
+      give. No source-by-initial-score interaction, F(2, 84) = 1.71, p = .14.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: the omnibus test yielded a main effect of feedback source, F(2, 84) = 4.02, p = .009,
+    η2p = 0.11
+  source_location: 4.2 Effects on achievement
+- id: argumentation-teacher-vs-llm
+  sample:
+    value: 90
+    unit: participants
+  comparison_ref: teacher-vs-llm
+  outcome:
+    construct: Argumentation quality of a revised academic text
+    source_language: argumentation quality
+    measure: Four coders applied the assignment rubric to the initial and revised texts; two criteria;
+      interrater kappa 0.65
+    scale: 0 to 4 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: revised assignment, uploaded in the one-week window after feedback was received
+  result:
+    measure_type: cohens_d
+    estimate: 0.82
+    p_value: '.006'
+    statistic: t(84) = 3.15
+    model: General linear model with the centred initial quality score as covariate; Tukey-adjusted comparisons
+    descriptives: 'adjusted means: teacher 3.04 [2.84, 3.24], LLM 2.59 [2.38, 2.79]'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Tukey-adjusted comparisons showed a significant difference between teacher feedback (M
+    = 3.04, 95 % CI [2.84, 3.24]) and LLM feedback (M = 2.59, 95 % CI [2.38, 2.79]), t (84) = 3.15, p
+    = .006, Cohen’s d = 0.82.
+  source_location: 4.2 Effects on achievement
+- id: argumentation-teacher-vs-peer
+  sample:
+    value: 90
+    unit: participants
+  comparison_ref: teacher-vs-peer
+  outcome:
+    construct: Argumentation quality of a revised academic text
+    source_language: argumentation quality
+    measure: Four coders applied the assignment rubric to the initial and revised texts; two criteria;
+      interrater kappa 0.65
+    scale: 0 to 4 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: revised assignment, uploaded in the one-week window after feedback was received
+  result:
+    measure_type: other
+    model: General linear model with the centred initial quality score as covariate; Tukey-adjusted comparisons
+    interpretation: Not statistically significant; no statistic, p-value or peer mean is printed in the
+      text.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The study was powered for medium to large effects only (f = 0.32), so this is no
+    detection, not equivalence.
+  source_quote: The remaining comparisons were not statistically significant.
+  source_location: 4.2 Effects on achievement
+- id: formal-omnibus
+  sample:
+    value: 90
+    unit: participants
+  comparison_ref: source-omnibus
+  outcome:
+    construct: Formal quality of a revised academic text (APA style, errors, formal requirements)
+    source_language: formal quality
+    measure: Four coders applied the assignment rubric to the initial and revised texts; three criteria;
+      interrater kappa 0.77
+    scale: 0 to 6 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: revised assignment, uploaded in the one-week window after feedback was received
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.09
+    statistic: F(2, 84) = 3.91
+    p_value: '.024'
+    model: General linear model with the centred initial quality score as covariate; Tukey-adjusted comparisons
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: the omnibus test yielded a main effect of feedback source, F(2, 84) = 3.91, p = .024,
+    η2p = 0.09
+  source_location: 4.2 Effects on achievement
+- id: formal-peer-vs-llm
+  sample:
+    value: 90
+    unit: participants
+  comparison_ref: peer-vs-llm
+  outcome:
+    construct: Formal quality of a revised academic text (APA style, errors, formal requirements)
+    source_language: formal quality
+    measure: Four coders applied the assignment rubric to the initial and revised texts; three criteria;
+      interrater kappa 0.77
+    scale: 0 to 6 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: revised assignment, uploaded in the one-week window after feedback was received
+  result:
+    measure_type: cohens_d
+    estimate: 0.65
+    p_value: '.041'
+    statistic: t(84) = 2.47
+    model: General linear model with the centred initial quality score as covariate; Tukey-adjusted comparisons
+    descriptives: 'adjusted means: peer 4.65 [4.39, 4.92], LLM 4.17 [3.89, 4.45]'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: peer feedback (M = 4.65, 95 % CI [4.39, 4.92]) and LLM feedback (M = 4.17, 95 % CI [3.89,
+    4.45]), t(84) = 2.47, p = .041, Cohen’s d = 0.65.
+  source_location: 4.2 Effects on achievement
+- id: formal-teacher-vs-llm
+  sample:
+    value: 90
+    unit: participants
+  comparison_ref: teacher-vs-llm
+  outcome:
+    construct: Formal quality of a revised academic text (APA style, errors, formal requirements)
+    source_language: formal quality
+    measure: Four coders applied the assignment rubric to the initial and revised texts; three criteria;
+      interrater kappa 0.77
+    scale: 0 to 6 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: revised assignment, uploaded in the one-week window after feedback was received
+  result:
+    measure_type: cohens_d
+    estimate: 0.63
+    p_value: '.049'
+    statistic: t(84) = 2.39
+    model: General linear model with the centred initial quality score as covariate; Tukey-adjusted comparisons
+    descriptives: 'adjusted means: teacher 4.64 [4.37, 4.91], LLM 4.17 [3.89, 4.45]'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: teacher feedback (M = 4.64, 95 % CI [4.37, 4.91]) led to higher formal quality than LLM
+    feedback, t(84) = 2.39, p = .049, Cohen’s d = 0.63.
+  source_location: 4.2 Effects on achievement
+- id: content-omnibus
+  sample:
+    value: 90
+    unit: participants
+  comparison_ref: source-omnibus
+  outcome:
+    construct: Content quality of a revised academic text
+    source_language: content quality
+    measure: Four coders applied the assignment rubric to the initial and revised texts; three criteria;
+      interrater kappa 0.71 after one inconsistently scored criterion was dropped
+    scale: 0 to 18 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: revised assignment, uploaded in the one-week window after feedback was received
+  result:
+    measure_type: other
+    statistic: F(2, 83) = 0.53
+    p_value: '.591'
+    model: General linear model with the centred initial quality score as covariate; Tukey-adjusted comparisons
+    interpretation: No main effect of feedback source on content quality; group means are shown only in
+      a figure.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: For content quality, the omnibus tests yielded no main effect of feedback source, F(2,
+    83) = 0.53, p = .591
+  source_location: 4.2 Effects on achievement
+- id: mean-argumentation-teacher
+  sample:
+    value: 31
+    unit: participants
+  arm_ref: teacher-feedback
+  outcome:
+    construct: Argumentation quality of a revised academic text
+    source_language: argumentation quality
+    measure: Four coders applied the assignment rubric to the initial and revised texts; two criteria;
+      interrater kappa 0.65
+    scale: 0 to 4 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: revised assignment, uploaded in the one-week window after feedback was received
+  result:
+    measure_type: mean
+    estimate: 3.04
+    ci_lower: 2.84
+    ci_upper: 3.24
+    interval_type: confidence
+    unit: points, estimated marginal mean adjusted for the initial score
+    model: General linear model with the centred initial quality score as covariate; Tukey-adjusted comparisons
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Tukey-adjusted comparisons showed a significant difference between teacher feedback (M
+    = 3.04, 95 % CI [2.84, 3.24]) and LLM feedback (M = 2.59, 95 % CI [2.38, 2.79]), t (84) = 3.15, p
+    = .006, Cohen’s d = 0.82.
+  source_location: 4.2 Effects on achievement
+- id: mean-argumentation-llm
+  sample:
+    value: 29
+    unit: participants
+  arm_ref: llm-feedback
+  outcome:
+    construct: Argumentation quality of a revised academic text
+    source_language: argumentation quality
+    measure: Four coders applied the assignment rubric to the initial and revised texts; two criteria;
+      interrater kappa 0.65
+    scale: 0 to 4 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: revised assignment, uploaded in the one-week window after feedback was received
+  result:
+    measure_type: mean
+    estimate: 2.59
+    ci_lower: 2.38
+    ci_upper: 2.79
+    interval_type: confidence
+    unit: points, estimated marginal mean adjusted for the initial score
+    model: General linear model with the centred initial quality score as covariate; Tukey-adjusted comparisons
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Tukey-adjusted comparisons showed a significant difference between teacher feedback (M
+    = 3.04, 95 % CI [2.84, 3.24]) and LLM feedback (M = 2.59, 95 % CI [2.38, 2.79]), t (84) = 3.15, p
+    = .006, Cohen’s d = 0.82.
+  source_location: 4.2 Effects on achievement
+- id: mean-formal-teacher
+  sample:
+    value: 31
+    unit: participants
+  arm_ref: teacher-feedback
+  outcome:
+    construct: Formal quality of a revised academic text (APA style, errors, formal requirements)
+    source_language: formal quality
+    measure: Four coders applied the assignment rubric to the initial and revised texts; three criteria;
+      interrater kappa 0.77
+    scale: 0 to 6 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: revised assignment, uploaded in the one-week window after feedback was received
+  result:
+    measure_type: mean
+    estimate: 4.64
+    ci_lower: 4.37
+    ci_upper: 4.91
+    interval_type: confidence
+    unit: points, estimated marginal mean adjusted for the initial score
+    model: General linear model with the centred initial quality score as covariate; Tukey-adjusted comparisons
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: teacher feedback (M = 4.64, 95 % CI [4.37, 4.91]) led to higher formal quality than LLM
+    feedback, t(84) = 2.39, p = .049, Cohen’s d = 0.63.
+  source_location: 4.2 Effects on achievement
+- id: mean-formal-peer
+  sample:
+    value: 30
+    unit: participants
+  arm_ref: peer-feedback
+  outcome:
+    construct: Formal quality of a revised academic text (APA style, errors, formal requirements)
+    source_language: formal quality
+    measure: Four coders applied the assignment rubric to the initial and revised texts; three criteria;
+      interrater kappa 0.77
+    scale: 0 to 6 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: revised assignment, uploaded in the one-week window after feedback was received
+  result:
+    measure_type: mean
+    estimate: 4.65
+    ci_lower: 4.39
+    ci_upper: 4.92
+    interval_type: confidence
+    unit: points, estimated marginal mean adjusted for the initial score
+    model: General linear model with the centred initial quality score as covariate; Tukey-adjusted comparisons
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: peer feedback (M = 4.65, 95 % CI [4.39, 4.92]) and LLM feedback (M = 4.17, 95 % CI [3.89,
+    4.45]), t(84) = 2.47, p = .041, Cohen’s d = 0.65.
+  source_location: 4.2 Effects on achievement
+- id: mean-formal-llm
+  sample:
+    value: 29
+    unit: participants
+  arm_ref: llm-feedback
+  outcome:
+    construct: Formal quality of a revised academic text (APA style, errors, formal requirements)
+    source_language: formal quality
+    measure: Four coders applied the assignment rubric to the initial and revised texts; three criteria;
+      interrater kappa 0.77
+    scale: 0 to 6 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: revised assignment, uploaded in the one-week window after feedback was received
+  result:
+    measure_type: mean
+    estimate: 4.17
+    ci_lower: 3.89
+    ci_upper: 4.45
+    interval_type: confidence
+    unit: points, estimated marginal mean adjusted for the initial score
+    model: General linear model with the centred initial quality score as covariate; Tukey-adjusted comparisons
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: peer feedback (M = 4.65, 95 % CI [4.39, 4.92]) and LLM feedback (M = 4.17, 95 % CI [3.89,
+    4.45]), t(84) = 2.47, p = .041, Cohen’s d = 0.65.
+  source_location: 4.2 Effects on achievement
+- id: argumentation-source-by-feedback-attitudes
+  sample:
+    value: 90
+    unit: participants
+  comparison_ref: source-omnibus
+  outcome:
+    construct: Argumentation quality of a revised academic text
+    source_language: argumentation quality
+    measure: Four coders applied the assignment rubric to the initial and revised texts; two criteria;
+      interrater kappa 0.65
+    scale: 0 to 4 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: revised assignment, uploaded in the one-week window after feedback was received
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.17
+    statistic: F(2,80) = 7.95
+    p_value: <.001
+    model: Model adding feedback attitudes and practices and their interactions with feedback source;
+      fit improved, delta R2 = 0.05, p = .009
+    note: The interaction with feedback practices was not significant, F(2,80) = 1.97, p = .15.
+  moderators:
+    reported:
+    - variable: Feedback attitudes (feedback literacy)
+      relationship: The advantage of teacher feedback for argumentation quality was largest at +1 SD feedback
+        attitudes and absent at -1 SD.
+      source_quote: This effect was particularly pronounced for students with +1SD feedback attitudes,
+        F(2,80) = 12.31, p < .001, η2p = 0.24 (see Fig 5, left), and decreased with lower values of the
+        moderator, then disappearing for -1SD feedback attitudes.
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The interaction with feedback attitudes was significant, F(2,80) = 7.95, p < .001, η2p
+    = 0.17, a large effect
+  source_location: 4.3.1.2
+- id: achievement-source-by-motivation
+  sample:
+    value: 90
+    unit: participants
+  comparison_ref: source-omnibus
+  outcome:
+    construct: Revision quality on all three dimensions
+    source_language: all dimensions of the revision quality
+    measure: Four coders applied the assignment rubric to the initial and revised texts
+    scale: rubric points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: revised assignment, uploaded in the one-week window after feedback was received
+  result:
+    measure_type: other
+    model: Model adding intrinsic and extrinsic motivation and their interactions with feedback source
+    interpretation: No significant improvement in fit for any of the three dimensions; no statistics printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: no significantly increased model fit was observed for all dimensions of the revision quality.
+    Thus, motivational orientation did not influence these effects of feedback sources.
+  source_location: 4.3.2.2
+- id: fairness-llm-vs-teacher
+  sample:
+    value: 90
+    unit: participants
+  comparison_ref: llm-vs-teacher
+  outcome:
+    construct: Perceived fairness of the feedback
+    source_language: fairness perceptions
+    measure: FPQ self-report scale, three items
+    scale: 10-point Likert
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: second questionnaire, after feedback was received (open for ten days)
+  result:
+    measure_type: cohens_d
+    estimate: 0.68
+    p_value: '.004'
+    model: Robust ANOVA (modified one-step M-estimator, 1000 bootstrap samples); d translated by the authors
+      from psi-hat using winsorized means and SDs
+    descriptives: 'winsorized means: LLM 8.49 (SE 0.32), teacher 6.69 (SE 0.61); psi-hat 1.79'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: p = .004, ψ = 1.79, translated to Cohen’s d = 0.68
+  source_location: 4.1 Feedback perceptions
+- id: fairness-peer-vs-teacher
+  sample:
+    value: 90
+    unit: participants
+  comparison_ref: peer-vs-teacher
+  outcome:
+    construct: Perceived fairness of the feedback
+    source_language: fairness perceptions
+    measure: FPQ self-report scale, three items
+    scale: 10-point Likert
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: second questionnaire, after feedback was received (open for ten days)
+  result:
+    measure_type: cohens_d
+    estimate: 0.56
+    p_value: '.034'
+    model: Robust ANOVA (modified one-step M-estimator, 1000 bootstrap samples); d translated by the authors
+      from psi-hat using winsorized means and SDs
+    descriptives: 'winsorized means: peer 8.07 (SE 0.34), teacher 6.69 (SE 0.61); psi-hat 1.49'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: p = .034, ψ = 1.49, translated to Cohen’s d = 0.56
+  source_location: 4.1 Feedback perceptions
+- id: usefulness-omnibus
+  sample:
+    value: 90
+    unit: participants
+  comparison_ref: source-omnibus
+  outcome:
+    construct: Perceived usefulness of the feedback
+    source_language: usefulness perceptions
+    measure: FPQ self-report scale, three items
+    scale: 10-point Likert
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: second questionnaire, after feedback was received (open for ten days)
+  result:
+    measure_type: other
+    statistic: F = 1.52
+    p_value: '.25'
+    model: Robust ANOVA (modified one-step M-estimator, 1000 bootstrap samples); d translated by the authors
+      from psi-hat using winsorized means and SDs
+    interpretation: No significant effect of feedback source on perceived usefulness.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The model for usefulness perceptions did not yield a significant feedback factor, F =
+    1.52, p = .25.
+  source_location: 4.1 Feedback perceptions
+- id: acceptance-peer-vs-teacher
+  sample:
+    value: 90
+    unit: participants
+  comparison_ref: peer-vs-teacher
+  outcome:
+    construct: Acceptance of the feedback
+    source_language: acceptance
+    measure: FPQ self-report scale, three items
+    scale: 10-point Likert
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: second questionnaire, after feedback was received (open for ten days)
+  result:
+    measure_type: cohens_d
+    estimate: 0.81
+    p_value: '.002'
+    model: Robust ANOVA (modified one-step M-estimator, 1000 bootstrap samples); d translated by the authors
+      from psi-hat using winsorized means and SDs
+    descriptives: 'winsorized means: peer 9.08 (SE 0.16), teacher 7.6 (SE 0.46); psi-hat 1.47'
+    note: The remaining comparisons for acceptance were not significant.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: p = .002, ψ = 1.47, translated to Cohen’s d = 0.81.
+  source_location: 4.1 Feedback perceptions
+- id: willingness-peer-vs-teacher
+  sample:
+    value: 90
+    unit: participants
+  comparison_ref: peer-vs-teacher
+  outcome:
+    construct: Willingness to improve on the basis of the feedback
+    source_language: willingness perceptions
+    measure: FPQ self-report scale, three items
+    scale: 10-point Likert
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: second questionnaire, after feedback was received (open for ten days)
+  result:
+    measure_type: cohens_d
+    estimate: 0.53
+    p_value: '.04'
+    model: Robust ANOVA (modified one-step M-estimator, 1000 bootstrap samples); d translated by the authors
+      from psi-hat using winsorized means and SDs
+    descriptives: 'winsorized means: peer 8.39 (SE 0.23), teacher 7.37 (SE 0.48); psi-hat 1.03'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: p = .04, ψ = 1.03, translated to Cohen’s d = 0.53.
+  source_location: 4.1 Feedback perceptions
+- id: willingness-peer-vs-llm
+  sample:
+    value: 90
+    unit: participants
+  comparison_ref: peer-vs-llm
+  outcome:
+    construct: Willingness to improve on the basis of the feedback
+    source_language: willingness perceptions
+    measure: FPQ self-report scale, three items
+    scale: 10-point Likert
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: second questionnaire, after feedback was received (open for ten days)
+  result:
+    measure_type: cohens_d
+    estimate: 0.64
+    p_value: '.044'
+    model: Robust ANOVA (modified one-step M-estimator, 1000 bootstrap samples); d translated by the authors
+      from psi-hat using winsorized means and SDs
+    descriptives: 'winsorized means: peer 8.39 (SE 0.23), LLM 7.55 (SE 0.26); psi-hat 0.84'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: p = .044, ψ = 0.84, translated to Cohen’s d = 0.64
+  source_location: 4.1 Feedback perceptions
+- id: fairness-source-by-feedback-attitudes
+  sample:
+    value: 90
+    unit: participants
+  comparison_ref: source-omnibus
+  outcome:
+    construct: Perceived fairness of the feedback
+    source_language: fairness perceptions
+    measure: FPQ self-report scale, three items
+    scale: 10-point Likert
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: second questionnaire, after feedback was received (open for ten days)
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.11
+    statistic: F(2,78) = 5.24
+    p_value: '.007'
+    model: Model adding feedback literacy and its interactions with feedback source; delta R2 = 0.14,
+      p = .027
+    note: 'Feedback practices also interacted with source: F(2,78) = 3.82, p = .026, partial eta squared
+      0.09.'
+  moderators:
+    reported:
+    - variable: Feedback attitudes (feedback literacy)
+      relationship: Teacher feedback was rated less fair at -1 SD and average feedback attitudes; no difference
+        between sources at +1 SD.
+      source_quote: the effect disappeared with +1SD feedback attitudes, where there was no difference
+        between feedback sources
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: due to significant interactions with feedback attitudes, F(2,78) = 5.24, p = .007, η2p
+    = 0.11
+  source_location: 4.3.1.1
+- id: willingness-source-by-intrinsic-motivation
+  sample:
+    value: 90
+    unit: participants
+  comparison_ref: source-omnibus
+  outcome:
+    construct: Willingness to improve on the basis of the feedback
+    source_language: willingness perceptions
+    measure: FPQ self-report scale, three items
+    scale: 10-point Likert
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: second questionnaire, after feedback was received (open for ten days)
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.18
+    statistic: F(2,72) = 7.75
+    p_value: <.001
+    model: Model adding intrinsic and extrinsic motivation and their interactions with feedback source;
+      delta R2 = 0.19, p = .009
+  moderators:
+    reported:
+    - variable: Intrinsic motivation
+      relationship: 'Willingness to revise varied with intrinsic motivation only after LLM feedback: higher
+        at +1 SD, lower at -1 SD.'
+      source_quote: it is only the LLM-feedback for which students’ willingness to revise their work was
+        moderated by intrinsic motivation
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: there was a significant interaction of intrinsic motivation with feedback source, F(2,72)
+    = 7.75, p < .001, η2p = 0.18.
+  source_location: 4.3.2.1
+not_yet_extracted:
+- 'Improvement from first to revised draft over all 90 students: content d = 0.61, argumentation d = 0.52,
+  formal d = 0.39 (Table 3).'
+- Simple effects at -1 SD, mean and +1 SD of each moderator.
+- Interrater kappas and the reliabilities of the self-report scales (Tables 2 and 3).

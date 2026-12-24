@@ -43,8 +43,9 @@ Meta-regression of the PD teaching approach moderator: content-and-pedagogy PD s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Professional development focused on teachers' content knowledge, pedagogical content knowledge, or how students learn is associated with larger student outcomes](pd-focus-content-knowledge-how-students-learn-larger-effects.md) — the general claim this finding bears on, with the studies behind it
 - [STeLLA content-plus-pedagogy PD produced greater student science gains than content-only training](stella-outperformed-content-only-pd.md) — a narrower finding that bears on this claim
 - [STeLLA® has potentially positive effects on science achievement, with a statistically significant effect size of 0.68 and an improvement index of +25 percentile points](stella-potentially-positive-science-achievement.md) — a narrower finding that bears on this claim
 - [Professional development focused on teachers' understanding of mathematics content and pedagogy had little impact on student achievement](pd-content-pedagogy-little-impact-elementary-math.md) — reports the opposite

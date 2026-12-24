@@ -14,7 +14,7 @@ grain_size: lesson
 # Staged Inquiry Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 25 claims (11 for, 14 mixed) · 24 studies (8 causal, 6 qualitative, 5 review, 2 associational, 2 design, 1 quant-synthesis), `q1`–`q4` · 3 of 24 report an effect size · 21 claims rest on one study
+> **Evidence** · 27 claims (13 for, 14 mixed) · 29 studies (10 causal, 6 qualitative, 5 review, 4 quant-synthesis, 2 associational, 2 design), `q1`–`q4` · 8 of 29 report an effect size · 22 claims rest on one study
 
 ## Description and scope
 
@@ -92,6 +92,14 @@ Ask for three facts when the brief omits them: **what learners already know abou
 | The `classroom` has only one short lesson | Run Orient to Explore in one lesson and Investigate to Conclude in the next, or give prepared data for Analyze and Conclude and say that Investigate was skipped | untested proposal |
 | Learners work in `classroom` groups | Ask each learner for an individual conclusion after the group report; look for grounding and testing in the group's talk | [One group's high-level grounding and testing](../claims/pisg-case-high-level-grounding-testing-linked-high-inquiry.md) [+W] |
 | The cycle is graded or high-stakes | Grade individual evidence-based conclusions, not completion of phases or group products | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does inquiry-based teaching raise science achievement over the usual instruction?* [Inquiry Based Teaching Improves Science Achievement](../claims/inquiry-based-teaching-improves-science-achievement.md) [+S]
+- *Does teaching through inquiry stages raise science process and inquiry skills over the usual teaching?* [In a meta-analysis of six Turkish studies, students taught with the 5E learning model scored much higher on science process skills than students taught traditionally](../claims/5e-model-large-effect-science-process-skills.md) [+M]
+- *Does adding guidance to the stages of an inquiry improve what learners learn?* [Guidance during inquiry learning improves post-inquiry learning outcomes (d = 0.50)](../claims/guidance-improves-inquiry-learning-outcomes.md) [+M]
 
 ## Elements and limits
 

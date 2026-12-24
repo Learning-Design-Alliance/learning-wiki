@@ -46,8 +46,7 @@ Experiment 1, a randomized two-condition experiment with 39 college students (20
 
 
 ## Related Claims
-- [Analyzing a problem before reading facilitates overall free recall of a relevant expository text](exp2-problem-analysis-total-recall-gain.md) — related
-- [Analyzing a problem before reading facilitates subsequent recall of a relevant text for both novices and experts](problem-analysis-facilitates-text-recall.md) — related
+- [Analyzing a problem before reading facilitates overall free recall of a relevant expository text](problem-analysis-facilitates-text-recall.md) — related
 - [Problem-based tutorial discussion of a relevant problem before studying an expository text increases the number of accurate propositions recalled from that text](pbl-discussion-prior-to-text-increases-free-recall.md) — related
 - [Problem analysis through small-group discussion particularly stimulates the production of explanatory propositions, via a significant treatment-by-proposition-type interaction](problem-analysis-favors-explanatory-propositions.md) — related
 - [The recall benefit of prior problem-based discussion applies to both explanatory and descriptive propositions, with no interaction between treatment and proposition type](pbl-recall-benefit-general-not-explanation-specific.md) — related

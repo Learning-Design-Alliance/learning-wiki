@@ -43,8 +43,9 @@ Random-effects meta-analysis of 38 studies meeting nine inclusion criteria (40 i
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cognitive training produces no far-transfer effect once publication bias and control-group type are corrected for](cognitive-training-far-transfer-null.md) — the general claim this finding bears on, with the studies behind it
 - [Music training shows no significant effect on academic skills (literacy and mathematics)](music-training-no-academic-skill-effect.md) — a narrower finding that bears on this claim
 - [Chess, music, and working memory training show small to moderate overall far-transfer effect sizes in typically developing children and young adolescents](chess-music-wm-training-small-moderate-overall-effects.md) — a broader claim this one bears on
 - [Music training shows slightly greater effects on intelligence (d = 0.35) and memory (d = 0.34) than on other outcome measures](music-training-intelligence-memory-effects.md) — related

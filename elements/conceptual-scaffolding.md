@@ -41,7 +41,7 @@ Conceptual scaffolding is the element in which learners are given temporary stru
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Multiple representations improve learning](../claims/multiple-representations-improve-learning.md) [+M]
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](../claims/multiple-representations-improve-learning.md) [+M]
 - [Sequencing worked examples with practice problems improves learning for novices](../claims/worked-example-problem-sequences.md) [+W]
 - [Comparing cases side by side improves learning and transfer by a moderate average amount, though in one algebra study it raised procedural knowledge and flexibility but not conceptual knowledge](../claims/comparing-contrasting-cases-improves-learning.md) [+M]
 - [Presenting multiple cases from different perspectives supports transfer in ill-structured domains](../claims/cognitive-flexibility-theory-multiple-cases.md) [+M]
@@ -50,9 +50,9 @@ Conceptual scaffolding is the element in which learners are given temporary stru
 - [Students explicitly referenced the \"light speed is the same\" agreement item when articulating wavefront ordering in the tape player scenario](../claims/tape-player-light-speed-item-referencing.md) [+W] — attached 2026-11-21 from Rachel E. Scherr et al. (2026), which proposed "Proposed Physics Agreement box on tutorial worksheets".
 
 ## The evidence by question
-- *Does support during an attempt improve later learning compared with attempting unsupported, and for which learners, contexts and outcomes?* [Scaffolding improves learning](../claims/scaffolding-improves-learning.md) [+S]
-- *Should support be withdrawn, and in what order?* [Fading support promotes the transfer of responsibility from instructor to learner.](../claims/fading-support-promotes-transfer-of-responsibility.md) [+S]
-- *Does adding a second representation of the same idea help, and when?* [Multiple representations improve learning](../claims/multiple-representations-improve-learning.md) [+M]
+- *Does support during an attempt improve later learning compared with attempting unsupported, and for which learners, contexts and outcomes?* [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](../claims/scaffolding-improves-learning.md) [+S]
+- *Should support be withdrawn, and in what order?* [Fading worked steps improves near transfer over fixed example-problem pairs, while the idea that fading hands responsibility to the learner is a concept that studies have not isolated](../claims/fading-support-promotes-transfer-of-responsibility.md) [+S]
+- *Does adding a second representation of the same idea help, and when?* [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](../claims/multiple-representations-improve-learning.md) [+M]
 - *Does comparing analogous cases improve transfer more than studying cases one at a time?* [Comparing cases side by side improves learning and transfer by a moderate average amount, though in one algebra study it raised procedural knowledge and flexibility but not conceptual knowledge](../claims/comparing-contrasting-cases-improves-learning.md) [+S]
 
 ## Related Elements

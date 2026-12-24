@@ -44,8 +44,11 @@ Delayed post-test conducted 52–56 days after the intervention ended in the sam
 
 ## Discussion
 
-
 ## Related Claims
+
+- [SRSD intervention effects on elements and words decrease from posttest to maintenance but remain statistically significant](srsd-effects-decay-but-maintain.md) — the general claim this finding bears on, with the studies behind it
+
+- [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
 - [Planning-strategy instruction improves first-graders' episodic narrative content, sustained at follow-up](episode-measure-gains-first-grade.md) — related
 - [Strategy-focused planning instruction improves first-graders' narrative structure, coherence, and holistic quality immediately after intervention](planning-strategy-instruction-first-grade-holistic-gains.md) — related
 - [Writing quality gains from Tekster are maintained eight weeks after the intervention ends](tekster-writing-gains-maintained-8-weeks.md) — related

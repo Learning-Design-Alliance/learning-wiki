@@ -43,7 +43,8 @@ Within the prompted biology group, high explainers (averaging 87 SEIs) "answered
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning gains from worked-out examples are substantially predicted by qualitative differences in self-explanation characteristics even when time-on-task is controlled](self-explanation-quality-predicts-learning-gains.md) — the general claim this finding bears on, with the studies behind it
 - [College students who generated more self-explanations while studying worked-out problems solved more transfer problems than those who generated few (the self-explanation effect)](self-explanation-effect-transfer-worked-examples.md) — related
 - [Elaborative interrogation produced greater pretest-to-posttest gains on items about common misbeliefs than reading control in Experiment 2](elaborative-interrogation-improves-misbelief-items-pretest-posttest.md) — related

@@ -43,8 +43,9 @@ Questionnaire Part 4 compared the WeChat mode with classroom teaching. Q17 (not 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [After experiencing exclusive e-learning, a majority of Croatian health sciences students preferred a future combination of classroom and e-learning over either alone](students-prefer-blended-future.md) — the general claim this finding bears on, with the studies behind it
 - [Students using WeChat public account based mobile learning achieved significantly higher final test scores than control group students](wechat-mobile-learning-higher-final-scores.md) — related
 - [Most students held a positive impression of and adapted well to the WeChat public account based mobile learning mode](wechat-mobile-learning-positive-impression.md) — related
 - [The WeChat mobile learning mode helped students learn literature in interest stimulation, ability improvement, and content learning](wechat-mobile-learning-literature-benefits.md) — related

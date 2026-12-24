@@ -44,8 +44,9 @@ Publication-bias assessment within the meta-analysis: an Egger-type meta-regress
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a review's highest-rated studies, all seven that addressed it found that gamification improves intrinsic motivation](gamification-improves-intrinsic-motivation-review.md) — the general claim this finding bears on, with the studies behind it
 - [Evidence of publication bias exists, but the pooled video effects are robust to it](publication-bias-present-but-effects-robust.md) — related
 - [The pooled self-efficacy–partnership correlation appears robust to the file-drawer problem](publication-bias-robustness.md) — related
 - [The ratio–interactive-skills association may be partly or entirely attributable to small-study publication bias](publication-bias-ratio-association.md) — related

@@ -43,8 +43,9 @@ Alfredo R. Paloyo, Sally Rogan, Peter Siminski. (2016). The Effect of Supplement
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Drop-in one-to-one tutorial attendees improved P1X-to-P1Y marks while the class average declined](drop-in-tutorials-improve-p1y-marks.md) — the general claim this finding bears on, with the studies behind it
 - [Pass Impact Larger First Semester Suggestive](pass-impact-larger-first-semester-suggestive.md)
 - [OLS estimates associate one hour of PASS attendance with a 0.07 increase in standardized grades, with no evidence of selection on observables into participation](ols-pass-attendance-grade-association.md) — related
 - [The randomized incentive increased PASS attendance by an estimated 0.474 sessions, with point estimates more than twice as large for low-SES students](pass-incentive-first-stage-attendance-effect.md) — related

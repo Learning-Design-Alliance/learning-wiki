@@ -45,13 +45,13 @@ The synthesis reports that "views of nature from the classroom" and sunlight boo
 
 ## Discussion
 
-
 ## Related Claims
-- [Classroom Design Affects Learning Progress](classroom-design-affects-learning-progress.md) — a broader claim this one bears on
+
+- [Short-term passive exposure to nature produces cognitive benefits in 12 of 14 reviewed studies across educational levels, mainly as directed attention restoration](short-term-green-exposure-restores-attention-12-of-14.md) — the general claim this finding bears on, with the studies behind it
+- [In English primary schools, pupils' yearly progress is associated with the physical features of their classrooms](classroom-design-affects-learning-progress.md) — a broader claim this one bears on
 - [Higher temperatures most strongly affect math scores on test days](heat-most-strongly-affects-math-scores.md) — related
 - [Research reviewed in a WestEd brief links natural light to better mood, concentration and sleep, and window views of green space to better test performance and faster recovery from stress](daylight-green-views-benefit-students.md) — possibly the same claim (merge candidate)
 - [Nature exposure relieves stress in learners, including experimentally demonstrated reductions in heart rate and self-reported stress](nature-exposure-reduces-learner-stress.md) — a narrower finding that bears on this claim
-- [Classroom views of greenery improve children's concentration compared with built views or windowless classrooms](green-classroom-views-boost-concentration.md) — a narrower finding that bears on this claim
-- [In secondary school students, breaks with green views or walks in larger green spaces improve attention performance](green-exposure-secondary-school-attention.md) — a narrower finding that bears on this claim
+- [Classroom views of greenery improve children's concentration compared with built views or windowless classrooms](green-exposure-secondary-school-attention.md) — a narrower finding that bears on this claim
 - [Most students connected heating time, heat transfer, temperature variation and state changes to the ebulliometer's working, but few linked the mixture boiling-point data to the device's non-linear scale](ebulliometer-path-partial-conceptual-gains.md) — related
 - [Students found direct cloudless-sunlight illumination optimal for most experiments, while artificial light required an added lens and different prisms served different experiments](experimental-conditions-findings-prism-replications.md) — related

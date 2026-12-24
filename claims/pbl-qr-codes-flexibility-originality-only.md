@@ -62,8 +62,9 @@ Null result from the same t-test analysis: fluency and details showed no signifi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Hybrid-PjBL produces significantly higher creative thinking skills than conventional instruction in preservice teacher education](hybrid-pjbl-higher-creative-thinking.md) — the general claim this finding bears on, with the studies behind it
 - [Tenth graders taught English with brainstorming scored higher than conventionally taught students on fluency, flexibility and originality after instruction](brainstorming-improves-fluency-flexibility-originality.md) — related
 - [Blended learning improves the flexibility skill of verbal creative thinking](blended-learning-improves-flexibility-skill.md) — related
 - [Blended learning improves the fluency skill of verbal creative thinking](blended-learning-improves-fluency-skill.md) — related

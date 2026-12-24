@@ -46,7 +46,7 @@ This is the authors' Discussion interpretation, not a separately tested result: 
 
 ## Related Claims
 - [The authors of a pharmacology games study attribute its knowledge gains to rules and goals alone, having left out competition over anxiety concerns, but tested no other game element](rules-and-goals-element-attributed-gains-competition-omitted.md) — related
-- [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — related
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](collaborative-learning-improves-outcomes.md) — related
 - [Competition was a constant source of enjoyment for math circle participants, with evaluation focused on the task rather than the individual](competition-enjoyment-task-focused-evaluation.md) — related
 - [The article argues, on theoretical grounds, that PBL + CBL stimulates motivation, judgment, collaboration, and interdisciplinary integration in lymphoma training](pbl-cbl-theoretical-advantages-lymphoma.md) — related
 - [During classroom observation, think-talk-write students appeared more enthusiastic and confident in mathematics than expository-taught students](ttw-classroom-observation-enthusiasm-confidence.md) — related

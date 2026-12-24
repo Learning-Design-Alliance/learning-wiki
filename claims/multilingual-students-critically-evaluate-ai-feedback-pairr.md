@@ -51,7 +51,7 @@ Case-study analysis of three multilingual international students (Pengxi, Haoyu,
 - [After PAIRR, most students prefer combined peer and AI feedback over either source alone](pairr-builds-confidence-in-ai-while-affirming-human-feedback.md) — related
 - [Writers reported that suggestions from a synchronous AI agent shaped what they wrote next, giving new ideas but risking their own voice and argument](synchronous-suggestions-shape-subsequent-writing.md) — related
 - [Students encountered usability obstacles: text-recognition errors, feedback-generation delays, and overly complex vocabulary](ai-helper-usability-obstacles.md) — related
-- [AI and peer feedback differed in complementary ways: AI gave general, rubric-driven, actionable feedback while peers gave more specific, contextual feedback](ai-and-peer-feedback-complementary.md) — related
+- [In one study, students often described AI feedback as generic and peer feedback as more specific, contextual and supportive](ai-and-peer-feedback-complementary.md) — related
 - [One focal student exhibited a critical-pragmatic humanistic AI literacy, conceptualizing AI as a manipulable tool and evaluating it by rhetorical efficiency](zhimo-critical-pragmatic-humanistic-ai-literacy.md) — a narrower finding that bears on this claim
 - [Four doctoral students who compared AI output with their own observations reported learning that AI is not infallible](ai-comparative-evaluation-critical-reading.md) — related
 - [Script&Shift rated marginally higher than chat on maintaining original voice, with no significant difference on the AI-did-not-replace-my-writing item](voice-preservation-marginal-no-difference-replacement.md) — related

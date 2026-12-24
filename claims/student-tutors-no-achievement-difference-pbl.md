@@ -43,8 +43,9 @@ Quasi-experimental comparison in a first-year PBL law curriculum: students were 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a re-analysis of PBL tutor-background data, neither a meta-regression nor subgroup comparisons found that tutor expertise predicts student learning](tutor-background-meta-regression-not-predictive.md) — the general claim this finding bears on, with the studies behind it
 - [First-year students do not attach great importance to the tutor's domain specific expertise, which may explain why staff tutors' extra expertise does not yield achievement advantages](domain-expertise-less-important-first-year-pbl.md) — related
 - [Student perceptions of tutors are generally positive for both staff and student tutors, with significant differences appearing in only one course and not consistently across courses](tutor-perceptions-positive-inconsistent-differences.md) — related
 - [Staff-tutored tutorial groups achieve slightly but significantly higher marks than peer-tutored groups in problem-based learning](staff-tutoring-small-achievement-advantage-pbl.md) — reports the opposite

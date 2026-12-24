@@ -43,8 +43,9 @@ Cross-year comparison of an 11-question exam marked by the same individual: 2013
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a low-certainty meta-analysis of 44 studies with very high heterogeneity (I² = 98%), undergraduate health professional students in flipped classes score higher than those in traditional classes (SMD = 0.57)](flipped-classroom-improves-academic-performance-hpe.md) — the general claim this finding bears on, with the studies behind it
 - [2013 NextGenU/flipped classroom students rated their overall course experience more highly (4.7/5) than students in prior lecture-based years (3.7–4.3)](flipped-course-ratings-higher-than-lecture-years.md) — related
 - [Theoretical examination scores did not differ between flipped classroom and lecture-based residents](fc-lb-theoretical-exam-no-difference.md) — related
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](boppps-higher-final-exam-process-assessment.md) — reports the opposite

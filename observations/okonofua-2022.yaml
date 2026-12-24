@@ -1,0 +1,777 @@
+# Okonofua et al. (2022): a preregistered field experiment of an online
+# empathic-mindset exercise for middle school math teachers, with their
+# students' suspensions as the outcome.
+#
+# Teachers were randomized and students analysed, so it is recorded as cluster
+# randomized; the article's own label is "active placebo-controlled,
+# longitudinal field experiment". The unit list has no "teachers", so
+# `allocation` 66 (30 treatment, 36 control) is teachers under unit `other`.
+#
+# The article prints b as a POSITIVE number when suspensions were lower in the
+# treatment group. The estimates keep that sign: the scale is the reduction in
+# the probability of suspension, so higher is better. Percentages are the
+# article's MT and MC. Which model gave b (linear or marginal effects) is in
+# the supplement, which was not read.
+#
+# The text is inconsistent on students with no prior suspension: 10.6% against
+# 12.1% in Results, a 1.3 point reduction in the Discussion. Not recorded.
+
+schema_version: 2
+
+study:
+  key: okonofua-2022
+  citation: Okonofua, J. A., Goyer, J. P., Lindsay, C. A., Haugabrook, J., & Walton, G. M. (2022). A scalable
+    empathic-mindset intervention reduces group disparities in school suspensions. Science Advances, 8(12),
+    eabj0691.
+  doi: 10.1126/sciadv.abj0691
+  design:
+    family: cluster-randomized-controlled-trial
+    design_detail: Described by the authors as an active placebo-controlled, longitudinal field experiment.
+      Math teachers were randomized to an online empathic-mindset exercise or an active control exercise;
+      outcomes are their students' suspensions. A second, nonrandomized comparison uses students of eligible
+      teachers who were not assigned.
+    preregistration:
+      status: preregistered
+      registry: Open Science Framework
+      id: https://osf.io/8x9jv/
+      source_quote: The preregistration prioritized the main effect of condition and the student race-ethnicity
+        × condition interaction.
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: brief-intervention-empathic-discipline-cuts-suspensions
+    bearing: qualifies
+    anchor: okonofua-et-al-2022
+
+evidence_base:
+  unit: participants
+  size:
+    value: 5822
+    unit: participants
+  allocation:
+    value: 66
+    unit: other
+  additional_sizes:
+    - value: 13210
+      unit: participants
+      note: students of all 173 eligible teachers in the full sample, assigned or not
+    - value: 20
+      unit: schools
+      note: middle schools in 17 cities, one district
+    - value: 5533
+      unit: participants
+      note: students with discipline records from the prior year
+    - value: 2712
+      unit: participants
+      note: students tracked into the following school year
+  population:
+    description: 'Seventh- and eighth-grade students: 16.5% Black, 14.7% Hispanic, 57.8% white, 6.2% Asian,
+      4.5% two or more races; 49.4% female. Their math teachers were predominantly white and female.'
+    age_or_stage: Grades 7 and 8
+    age:
+      unit: years
+      mean: 13.05
+      sd: 0.66
+  context:
+    setting: 20 middle schools in one large public district in the southeastern United States, 2017-2018.
+      The district limits out-of-school suspensions.
+  arms:
+    - id: empathic-mindset
+      description: Teachers completed an online reading and reflection exercise about understanding students'
+        perspectives and sustaining positive relationships when they misbehave, ending with a letter to
+        a new teacher.
+      allocation:
+        value: 30
+        unit: other
+      elements:
+        - term: empathic-mindset intervention
+      dose:
+        amount: 45 to 70
+        unit: minutes
+        detail: Online, fall semester; most teachers completed only the initial 45-minute session
+      delivery:
+        grouping: self-paced
+        role: add-on
+        basis: inferred
+    - id: active-control
+      description: Teachers completed an online module similar in length and exercises, about how technology
+        can enhance their capacity to engage students.
+      allocation:
+        value: 36
+        unit: other
+    - id: unassigned-teachers
+      description: Eligible math teachers who did not take part in the fall semester and were not randomized.
+
+comparisons:
+
+  - id: treatment-vs-control
+    kind: between-groups
+    index_arm: empathic-mindset
+    reference_arm: active-control
+    description: Students with a fall-semester math teacher randomized to the empathic-mindset exercise
+      against students whose teacher was randomized to the active control exercise.
+
+  - id: treatment-vs-unassigned
+    kind: other
+    index_arm: empathic-mindset
+    reference_arm: unassigned-teachers
+    description: 'Quasi-experimental: students of treatment teachers against students of eligible teachers
+      who did not take part and were not assigned.'
+
+observations:
+
+  - id: main-effect-full-sample
+    sample:
+      value: 13210
+      unit: participants
+    comparison_ref: treatment-vs-control
+    outcome:
+      construct: Student suspension during the school year
+      source_language: suspension rates (probability of one or more days on suspension)
+      measure: 'District school-record discipline data: any suspension, in-school or out-of-school unless
+        stated, given by any staff member'
+      scale: reduction in the probability of suspension, comparison minus treatment (printed as a positive
+        b)
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: intervention school year (2017-2018)
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.031
+      unit: probability of one or more suspension days
+      ci_lower: -0.0
+      ci_upper: 0.061
+      interval_type: confidence
+      standard_error: 0.016
+      p_value: '.051'
+      statistic: z = 1.95
+      descriptives: 'Suspended: treatment 17.3%, active control 20.4%'
+      model: Regression controlling for student race-ethnicity, gender and previous-year suspension, and
+        previous-year suspension rates of the course and the teacher; details in the Supplementary Materials
+      note: 'The sample is the full model: 173 eligible teachers, assigned or not, with their 13,210 students.'
+      interpretation: Preregistered main effect; not significant at .05 two-tailed. One-tailed P = .025
+        is also printed.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: '(MT = 17.3%), both as compared with students whose math teacher was randomized to the
+      active control condition (MC = 20.4%), b = 0.031, 95% confidence interval (CI) (−0.000 to 0.061),
+      SE = 0.016, z = 1.95, P = 0.051 (one-tailed: P = 0.025)'
+    source_location: Results, Main effect (preregistered)
+
+  - id: main-effect-vs-unassigned
+    sample:
+      value: 13210
+      unit: participants
+    comparison_ref: treatment-vs-unassigned
+    outcome:
+      construct: Student suspension during the school year
+      source_language: suspension rates (probability of one or more days on suspension)
+      measure: 'District school-record discipline data: any suspension, in-school or out-of-school unless
+        stated, given by any staff member'
+      scale: reduction in the probability of suspension, comparison minus treatment (printed as a positive
+        b)
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: intervention school year (2017-2018)
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.053
+      unit: probability of one or more suspension days
+      ci_lower: 0.025
+      ci_upper: 0.08
+      interval_type: confidence
+      standard_error: 0.014
+      p_value: <.001
+      statistic: z = 3.76
+      descriptives: 'Suspended: treatment 17.3%, unassigned teachers 22.6%'
+      model: Regression controlling for student race-ethnicity, gender and previous-year suspension, and
+        previous-year suspension rates of the course and the teacher; details in the Supplementary Materials
+      note: Nonrandomized comparison.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: as compared to otherwise similar students with unassigned teachers, (MU = 22.6%), b
+      = 0.053, 95% CI (0.025 to 0.080), SE = 0.014, z = 3.76, P < 0.001
+    source_location: Results, Main effect (preregistered)
+
+  - id: main-effect-randomized-sample
+    sample:
+      value: 5822
+      unit: participants
+    comparison_ref: treatment-vs-control
+    outcome:
+      construct: Student suspension during the school year
+      source_language: suspension rates (probability of one or more days on suspension)
+      measure: 'District school-record discipline data: any suspension, in-school or out-of-school unless
+        stated, given by any staff member'
+      scale: reduction in the probability of suspension, comparison minus treatment (printed as a positive
+        b)
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: intervention school year (2017-2018)
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.024
+      unit: probability of one or more suspension days
+      ci_lower: -0.007
+      ci_upper: 0.055
+      interval_type: confidence
+      standard_error: 0.016
+      p_value: '.130'
+      statistic: z = 1.51
+      descriptives: Percentages by arm are not printed for this sample
+      model: Regression controlling for student race-ethnicity, gender and previous-year suspension, and
+        previous-year suspension rates of the course and the teacher; details in the Supplementary Materials
+      interpretation: Not statistically significant; the pure experimental test.
+    moderators:
+      reported:
+        - variable: Student race-ethnicity (Black or Hispanic against other)
+          relationship: Larger reduction for Black and Hispanic students; preregistered interaction
+          source_quote: The race-ethnicity × condition interaction was significant, b = 0.047, 95% CI
+            (0.011 to 0.083), SE = 0.019, z = 2.55, P = 0.011
+        - variable: Prior suspension
+          relationship: Larger reduction for students suspended the year before; not preregistered
+          source_quote: The prior suspension × condition interaction was significant, b = 0.050, 95% CI
+            (0.005 to 0.095), SE = 0.023, z = 2.20, P = 0.028.
+        - variable: Special education status
+          relationship: Larger reduction for students with special education status; not preregistered
+          source_quote: The special education status × condition interaction was significant, b = 0.082,
+            95% CI (0.016 to 0.147), SE = 0.033, z = 2.45, P = 0.014
+        - variable: Gender
+          relationship: No moderation; not preregistered
+          source_quote: Neither the gender × condition interaction, b = 0.012, 95% CI (−0.019 to 0.043),
+            SE = 0.016, z = 0.75, P = 0.454
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: 'with the smaller sample including only those students with assigned teacher(s) (Nteachers
+      = 66; Nstudents = 5,822), b = 0.024, 95% CI (−0.007 to 0.055), SE = 0.016, z = 1.51, P = 0.130 (one-tailed:
+      P = 0.065)'
+    source_location: Results, Main effect (preregistered)
+
+  - id: in-school-suspension
+    sample:
+      value: 5822
+      unit: participants
+    comparison_ref: treatment-vs-control
+    outcome:
+      construct: In-school suspension during the school year
+      source_language: suspension rates (probability of one or more days on suspension)
+      measure: 'District school-record discipline data: any suspension, in-school or out-of-school unless
+        stated, given by any staff member'
+      scale: reduction in the probability of suspension, comparison minus treatment (printed as a positive
+        b)
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: intervention school year (2017-2018)
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.048
+      unit: probability of one or more suspension days
+      ci_lower: 0.019
+      ci_upper: 0.076
+      interval_type: confidence
+      standard_error: 0.014
+      p_value: '.001'
+      statistic: z = 3.29
+      descriptives: Treatment 9.4%, control 14.2%
+      model: Regression controlling for student race-ethnicity, gender and previous-year suspension, and
+        previous-year suspension rates of the course and the teacher; details in the Supplementary Materials
+      note: The analysed n is not printed beside this test; the randomized sample is recorded, on the
+        statement that the remaining results use it.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: During the intervention year, students with a teacher randomized to the treatment were
+      significantly less likely to receive an in-school suspension ... (MT = 9.4%) ... (MC = 14.2%), b
+      = 0.048, 95% CI (0.019 to 0.076), SE = 0.014, z = 3.29, P = 0.001.
+    source_location: Results, Main effect (preregistered)
+
+  - id: out-of-school-suspension
+    sample:
+      value: 5822
+      unit: participants
+    comparison_ref: treatment-vs-control
+    outcome:
+      construct: Out-of-school suspension during the school year
+      source_language: suspension rates (probability of one or more days on suspension)
+      measure: 'District school-record discipline data: any suspension, in-school or out-of-school unless
+        stated, given by any staff member'
+      scale: reduction in the probability of suspension, comparison minus treatment (printed as a positive
+        b)
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: intervention school year (2017-2018)
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.008
+      unit: probability of one or more suspension days
+      ci_lower: -0.018
+      ci_upper: 0.033
+      interval_type: confidence
+      standard_error: 0.013
+      p_value: '.553'
+      statistic: z = 0.59
+      descriptives: Treatment 9.3%, control 10.1%
+      model: Regression controlling for student race-ethnicity, gender and previous-year suspension, and
+        previous-year suspension rates of the course and the teacher; details in the Supplementary Materials
+      note: The analysed n is not printed beside this test; the randomized sample is recorded, on the
+        statement that the remaining results use it.
+      interpretation: Not statistically significant.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: The condition effect on out-of-school suspensions was not significant (MT = 9.3%; MC
+      = 10.1%), b = 0.008, 95% CI (−0.018 to 0.033), SE = 0.013, z = 0.59, P = 0.553.
+    source_location: Results, Main effect (preregistered)
+
+  - id: black-hispanic-students
+    sample:
+      value: 5822
+      unit: participants
+    comparison_ref: treatment-vs-control
+    outcome:
+      construct: Student suspension during the school year
+      source_language: suspension rates (probability of one or more days on suspension)
+      measure: 'District school-record discipline data: any suspension, in-school or out-of-school unless
+        stated, given by any staff member'
+      scale: reduction in the probability of suspension, comparison minus treatment (printed as a positive
+        b)
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: intervention school year (2017-2018)
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.056
+      unit: probability of one or more suspension days
+      ci_lower: 0.017
+      ci_upper: 0.096
+      interval_type: confidence
+      standard_error: 0.02
+      p_value: '.005'
+      statistic: z = 2.79
+      descriptives: Treatment 20.8%, control 26.5%
+      model: Regression controlling for student race-ethnicity, gender and previous-year suspension, and
+        previous-year suspension rates of the course and the teacher; details in the Supplementary Materials
+      note: Simple effect among Black and Hispanic students. The number of students in this subgroup is
+        not printed beside the test; the sample is the randomized sample the model was fitted to.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: (MT = 20.8% versus MC = 26.5%), b = 0.056, 95% CI (0.017 to 0.096), SE = 0.020, z =
+      2.79, P = 0.005.
+    source_location: Results, Students' race-ethnicity (preregistered)
+
+  - id: other-race-ethnicity-students
+    sample:
+      value: 5822
+      unit: participants
+    comparison_ref: treatment-vs-control
+    outcome:
+      construct: Student suspension during the school year
+      source_language: suspension rates (probability of one or more days on suspension)
+      measure: 'District school-record discipline data: any suspension, in-school or out-of-school unless
+        stated, given by any staff member'
+      scale: reduction in the probability of suspension, comparison minus treatment (printed as a positive
+        b)
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: intervention school year (2017-2018)
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.009
+      unit: probability of one or more suspension days
+      p_value: '.584'
+      descriptives: Treatment 14.9%, control 15.9%
+      model: Regression controlling for student race-ethnicity, gender and previous-year suspension, and
+        previous-year suspension rates of the course and the teacher; details in the Supplementary Materials
+      note: Simple effect among students who are not Black or Hispanic; no interval is printed. The number
+        of students in this subgroup is not printed beside the test; the sample is the randomized sample
+        the model was fitted to.
+      interpretation: Not statistically significant.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: The suspension rate did not differ among students of other race-ethnicities by condition
+      (MT = 14.9% versus MC = 15.9%), b = 0.009, P = 0.584.
+    source_location: Results, Students' race-ethnicity (preregistered)
+
+  - id: race-by-condition-interaction
+    sample:
+      value: 5822
+      unit: participants
+    comparison_ref: treatment-vs-control
+    outcome:
+      construct: Racial-ethnic disparity in suspension
+      source_language: suspension rates (probability of one or more days on suspension)
+      measure: 'District school-record discipline data: any suspension, in-school or out-of-school unless
+        stated, given by any staff member'
+      scale: treatment effect on the probability of suspension, difference between groups (printed as
+        a positive b)
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: intervention school year (2017-2018)
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.047
+      unit: probability of one or more suspension days
+      ci_lower: 0.011
+      ci_upper: 0.083
+      interval_type: confidence
+      standard_error: 0.019
+      p_value: '.011'
+      statistic: z = 2.55
+      descriptives: 'Black and Hispanic minus other students: 10.6 percentage points in control, 5.9 in
+        treatment'
+      model: Regression controlling for student race-ethnicity, gender and previous-year suspension, and
+        previous-year suspension rates of the course and the teacher; details in the Supplementary Materials
+      note: Preregistered interaction.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: This was reduced to a 5.9 percentage point disparity in the treatment condition. The
+      race-ethnicity × condition interaction was significant, b = 0.047, 95% CI (0.011 to 0.083), SE =
+      0.019, z = 2.55, P = 0.011, reflecting a 45% reduction in the racial disparity
+    source_location: Results, Students' race-ethnicity (preregistered)
+
+  - id: prior-suspension-students
+    sample:
+      value: 5533
+      unit: participants
+    comparison_ref: treatment-vs-control
+    outcome:
+      construct: Student suspension during the school year
+      source_language: suspension rates (probability of one or more days on suspension)
+      measure: 'District school-record discipline data: any suspension, in-school or out-of-school unless
+        stated, given by any staff member'
+      scale: reduction in the probability of suspension, comparison minus treatment (printed as a positive
+        b)
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: intervention school year (2017-2018)
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.065
+      unit: probability of one or more suspension days
+      ci_lower: 0.017
+      ci_upper: 0.113
+      interval_type: confidence
+      standard_error: 0.024
+      p_value: '.008'
+      statistic: z = 2.67
+      descriptives: Treatment 49.6%, control 56.1%
+      model: Regression controlling for student race-ethnicity, gender and previous-year suspension, and
+        previous-year suspension rates of the course and the teacher; details in the Supplementary Materials
+      note: Students with one or more suspensions the previous year; not preregistered. The sample is
+        the 5533 students with prior-year records (Fig. 1), not the subgroup, whose size is not printed
+        as a count.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: (MT = 49.6% versus MC = 56.1%), b = 0.065, 95% CI (0.017 to 0.113), SE = 0.024, z =
+      2.67, P = 0.008.
+    source_location: Results, Prior suspensions (not preregistered)
+
+  - id: one-prior-suspension-students
+    sample:
+      value: 5533
+      unit: participants
+    comparison_ref: treatment-vs-control
+    outcome:
+      construct: Student suspension during the school year
+      source_language: suspension rates (probability of one or more days on suspension)
+      measure: 'District school-record discipline data: any suspension, in-school or out-of-school unless
+        stated, given by any staff member'
+      scale: reduction in the probability of suspension, comparison minus treatment (printed as a positive
+        b)
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: intervention school year (2017-2018)
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.103
+      unit: probability of one or more suspension days
+      ci_lower: 0.041
+      ci_upper: 0.164
+      interval_type: confidence
+      standard_error: 0.031
+      p_value: '.001'
+      statistic: z = 3.27
+      descriptives: Treatment 30.7%, control 41.0%
+      model: Regression controlling for student race-ethnicity, gender and previous-year suspension, and
+        previous-year suspension rates of the course and the teacher; details in the Supplementary Materials
+      note: Exploratory. The subgroup is 8.3% of students with available data.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: students with one prior suspension (MT = 30.7% versus MC = 41.0%), b = 0.103, 95% CI
+      (0.041 to 0.164), SE = 0.031, z = 3.27, P = 0.001
+    source_location: Results, Prior suspensions (not preregistered)
+
+  - id: two-plus-prior-suspensions-students
+    sample:
+      value: 5533
+      unit: participants
+    comparison_ref: treatment-vs-control
+    outcome:
+      construct: Student suspension during the school year
+      source_language: suspension rates (probability of one or more days on suspension)
+      measure: 'District school-record discipline data: any suspension, in-school or out-of-school unless
+        stated, given by any staff member'
+      scale: reduction in the probability of suspension, comparison minus treatment (printed as a positive
+        b)
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: intervention school year (2017-2018)
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.016
+      unit: probability of one or more suspension days
+      p_value: '.59'
+      descriptives: Treatment 67.5%, control 69.1%
+      model: Regression controlling for student race-ethnicity, gender and previous-year suspension, and
+        previous-year suspension rates of the course and the teacher; details in the Supplementary Materials
+      note: Exploratory. The subgroup is 8.7% of students with available data; no interval is printed.
+      interpretation: Not statistically significant.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: not significantly effective for students with two or more prior suspensions (MT = 67.5%
+      versus MC = 69.1%), b = 0.016, P = 0.59
+    source_location: Results, Prior suspensions (not preregistered)
+
+  - id: special-education-students
+    sample:
+      value: 5822
+      unit: participants
+    comparison_ref: treatment-vs-control
+    outcome:
+      construct: Student suspension during the school year
+      source_language: suspension rates (probability of one or more days on suspension)
+      measure: 'District school-record discipline data: any suspension, in-school or out-of-school unless
+        stated, given by any staff member'
+      scale: reduction in the probability of suspension, comparison minus treatment (printed as a positive
+        b)
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: intervention school year (2017-2018)
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.1
+      unit: probability of one or more suspension days
+      ci_lower: 0.032
+      ci_upper: 0.168
+      interval_type: confidence
+      standard_error: 0.035
+      p_value: '.004'
+      statistic: z = 2.87
+      descriptives: Treatment 13.7%, control 23.7%
+      model: Regression controlling for student race-ethnicity, gender and previous-year suspension, and
+        previous-year suspension rates of the course and the teacher; details in the Supplementary Materials
+      note: Not preregistered. The number of students in this subgroup is not printed beside the test;
+        the sample is the randomized sample the model was fitted to.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: (13.7%), as compared with the control condition (23.7%), b = 0.100, 95% CI (0.032 to
+      0.168), SE = 0.035, z = 2.87, P = 0.004.
+    source_location: Results, Students with special education status (not preregistered)
+
+  - id: next-year-students
+    sample:
+      value: 2712
+      unit: participants
+    comparison_ref: treatment-vs-control
+    outcome:
+      construct: Student suspension during the school year
+      source_language: suspension rates (probability of one or more days on suspension)
+      measure: 'District school-record discipline data: any suspension, in-school or out-of-school unless
+        stated, given by any staff member'
+      scale: reduction in the probability of suspension, comparison minus treatment (printed as a positive
+        b)
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: school year after the intervention year
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.042
+      unit: probability of one or more suspension days
+      ci_lower: 0.002
+      ci_upper: 0.081
+      interval_type: confidence
+      standard_error: 0.02
+      p_value: '.040'
+      statistic: z = 2.06
+      descriptives: Treatment 16.7%, control 20.9%
+      model: Regression controlling for student race-ethnicity, gender and previous-year suspension, and
+        previous-year suspension rates of the course and the teacher; details in the Supplementary Materials
+      note: Not preregistered. The 47% of students who could be tracked, from 56 of the randomized teachers;
+        94% no longer had the same math teacher.
+    moderators:
+      reported:
+        - variable: Student race-ethnicity (Black or Hispanic against other)
+          relationship: Larger reduction for Black and Hispanic students, persisting into the next year
+          source_quote: as did the race-ethnicity × condition interaction, b = 0.057, 95% CI (0.002 to
+            0.112), SE = 0.028, z = 2.03, P = 0.042
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: (MT = 16.7% versus MC = 20.9%), b = 0.042, 95% CI (0.002 to 0.081), SE = 0.020, z =
+      2.06, P = 0.040
+    source_location: Results, Subsequent-year suspensions for students (not preregistered)
+
+  - id: next-year-new-students-of-teachers
+    sample:
+      value: 2000
+      unit: participants
+    comparison_ref: treatment-vs-control
+    outcome:
+      construct: Student suspension during the school year
+      source_language: suspension rates (probability of one or more days on suspension)
+      measure: 'District school-record discipline data: any suspension, in-school or out-of-school unless
+        stated, given by any staff member'
+      scale: reduction in the probability of suspension, comparison minus treatment (printed as a positive
+        b)
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: school year after the intervention year
+    result:
+      measure_type: regression_coefficient
+      estimate: -0.005
+      unit: probability of one or more suspension days
+      p_value: '.754'
+      descriptives: Treatment 20.2%, control 19.7%
+      model: Regression controlling for student race-ethnicity, gender and previous-year suspension, and
+        previous-year suspension rates of the course and the teacher; details in the Supplementary Materials
+      note: New students taught by the randomized teachers (48 teachers); not preregistered and less powered.
+      interpretation: No effect; the benefit did not carry over to teachers' next cohort.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: we found no effect of previous-year treatment (MT = 20.2% versus MC = 19.7%), b = −0.005,
+      P = 0.754
+    source_location: Results, Subsequent-year suspensions for teachers (not preregistered)
+
+not_yet_extracted:
+  - Black (b = 0.057) and Hispanic (b = 0.054) students separately.
+  - Students with no prior suspension (b = 0.016, P = 0.352) and without special education status (b =
+    0.019, P = 0.238).
+  - Prior suspension, special education and gender interactions as observations of their own (quoted as
+    moderators).
+  - Intervention-year effect and race-ethnicity effects in the longitudinal subsample.
+  - Supplementary tables S1 to S37, not read.

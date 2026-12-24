@@ -43,8 +43,9 @@ Subgroup analysis of the knowledge-acquisition meta-analysis by assessment timin
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Immediate task success does not establish learning that persists without AI support](immediate-performance-not-evidence-of-independent-learning.md) — the general claim this finding bears on, with the studies behind it
 - [IVR simulation significantly improves nursing students' knowledge acquisition with a small-to-medium effect](ivr-improves-nursing-knowledge-acquisition.md) — a broader claim this one bears on
 - [IVR simulation significantly improves nursing students' self-efficacy but not satisfaction or confidence](ivr-improves-self-efficacy-not-satisfaction-confidence.md) — related
 - [A marginal exam advantage for deep-processing over shallow-processing prompts was gone at a 5-month follow-up](deep-prompt-advantage-fades-at-follow-up.md) — related

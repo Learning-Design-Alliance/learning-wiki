@@ -43,9 +43,10 @@ Pairwise comparison within the low prior knowledge group of the randomized betwe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](worked-examples-with-practice-improve-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [High prior knowledge students learned most conceptual understanding from questions plus arguments; answering questions alone was least effective](high-prior-knowledge-arguments-best-conceptual-understanding.md) — related
-- [Erroneous examples improve conceptual understanding by forcing comparison with correct models.](erroneous-examples-build-conceptual-knowledge.md) — related
+- [Comparing incorrect with correct examples can improve understanding more than studying correct examples only, as in one experiment on decimals](erroneous-examples-build-conceptual-knowledge.md) — related
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](self-explanation-improves-conceptual-understanding.md) — related
-- [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) — related
+- [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](argumentation-improves-reasoning.md) — related

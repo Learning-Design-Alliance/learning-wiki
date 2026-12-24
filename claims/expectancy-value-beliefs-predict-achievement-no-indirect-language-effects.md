@@ -50,7 +50,7 @@ Mediation analysis within the same path model found "neither significant partial
 ## Related Claims
 - [Under linguistically difficult instruction, higher language ability is associated with lower expectancies of success — the opposite direction of the hypothesized moderation](difficult-instruction-higher-language-ability-lower-expectancies.md) — related
 - [Students’ language abilities positively predict their expectancies of success while learning from an instructional video, but not their intrinsic task value](language-abilities-positive-effect-expectancies-of-success.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [Instruction should present the learning task as engaging and meaningful and promote positive expectations of success, because effort requires that learners value the task and believe they can succeed](effort-requires-task-value-and-expectation-of-success-arcs-rationale.md) — a broader claim this one bears on
 - [Linguistically varying an instructional video into easy, moderate, and difficult versions does not significantly affect students’ expectancies of success or intrinsic task value compared with the moderate version](linguistic-condition-no-effect-expectancy-value-beliefs.md) — related
 - [Expectancies for success predict academic achievement more strongly than task values](expectancy-success-predicts-achievement.md) — related

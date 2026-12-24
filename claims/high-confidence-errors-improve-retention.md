@@ -61,13 +61,27 @@ Fazio, L. K., & Marsh, E. J. (2009). Surprising feedback improves later memory. 
 
 Two experiments with undergraduates (46 analysed in Experiment 1, after 17 performing at chance on the source test were excluded; 72 in Experiment 2, 50 in a source-test condition and 22 in a retest condition, after 7 were excluded) found better memory for the appearance of feedback (its font colour or voice) when it did not match their expectation (feedback on a high-confidence error or on a low-confidence correct answer), and Experiment 2 also showed the hypercorrection effect itself. The authors read this as consistent with the surprise hypothesis, using memory for the feedback's appearance as a measure of attention; attention was not manipulated directly.
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*After corrective feedback, are errors learners were sure of more likely to be put right than ones they were unsure of?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 review), `q2`–`q3`, 2 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Metcalfe 2017](https://doi.org/10.1146/annurev-psych-010416-044022) | q2 · review · r? | i? | this claim |
+| [Fazio & Marsh 2009](https://doi.org/10.3758/pbr.16.1.88) | q3 · causal · r? | i? | this claim |
+| [Metcalfe and & Eich 2019](https://doi.org/10.1186/s41235-019-0153-8) | q3 · causal · r1 | i? | [Participants hypercorrect high-confidence errors: feedback following high-confidence error](hypercorrection-effect-high-confidence-errors-true-feedback.md) (supports) |
+| [Butler 2011](https://doi.org/10.3758/s13423-011-0173-y) | q3 · causal · r2 | i3; i?; i2 | [The hypercorrection effect persists over a 1-week delay: higher-confidence errors are more](hypercorrection-effect-persists-one-week.md) (supports); [High-confidence errors are more likely than low-confidence errors to be reproduced on a fi](high-confidence-errors-reproduced-after-delay.md) (qualifies) |
+| [Metcalfe 2012](https://doi.org/10.1016/j.learninstruc.2011.10.004) | q2 · causal · r1 | i2; i? | [Given corrective feedback, children in Grades 3 to 6 are more likely to correct errors the](grade-3-6-children-hypercorrect-high-confidence-errors.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 The effect is dependent on receiving immediate, non-punitive, and clear corrective feedback; without feedback, errors can be reinforced as misconceptions.
 
 ## Related Claims
 
-- [Pretesting enhances learning](pretesting-enhances-learning.md) — the general claim this finding bears on, with the studies behind it
-- [Erroneous examples improve conceptual understanding by forcing comparison with correct models.](erroneous-examples-build-conceptual-knowledge.md)
+- [Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong](pretesting-enhances-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Comparing incorrect with correct examples can improve understanding more than studying correct examples only, as in one experiment on decimals](erroneous-examples-build-conceptual-knowledge.md)
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](self-explanation-improves-conceptual-understanding.md)
 - [How students' displayed emotions during problem-solving correlate with posttest scores depends on the scaffolding design](emotion-dynamics-during-problem-solving-predict-learning-outcomes-context-dependently.md) — related
 - [Feedback Enhances Retrieval Practice](feedback-enhances-retrieval-practice.md) — related

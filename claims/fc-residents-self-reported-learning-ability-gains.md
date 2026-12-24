@@ -64,7 +64,7 @@ Anonymous questionnaire completed by all 127 residents (100% response rate) afte
 - [Student self-ratings exceeded instructor expectations in four competency domains but fell short in professional knowledge-skills and teamwork](self-ratings-versus-instructor-expectations-gap.md) — related
 - [Students' self-reported mastery of knowledge improved after the flipped classroom across all four measured knowledge factors](flipped-classroom-knowledge-mastery-improvement-radiology.md) — related
 - [Students rated the FC-TCLEBL class higher than the LBC class on teamwork ability, analytical skills, and problem-solving skills](fc-tclebl-student-questionnaire-skill-ratings.md) — a narrower finding that bears on this claim
-- [PBL shows significant pooled advantages over LBL on learning attitude, problem-solving skill, self-directed learning skill and collaborative skill](pbl-attitude-skills-outcomes-china.md) — related
+- [In a few questionnaire studies, students in problem-based learning rate their attitude, problem solving and self-directed learning higher than lecture students; the difference in collaborative skill is uncertain](pbl-attitude-skills-outcomes-china.md) — related
 - [The flipped classroom model has been proposed to support high-level cognitive skills, critical thinking, motivation, and interactions in nursing education](flipped-classroom-high-level-cognitive-skills-nursing.md) — related
 - [The FC with TBL blended learning group showed a much larger improvement in problem-solving ability than the traditional lecture group](fc-tbl-improved-problem-solving.md) — related
 - [The FC with TBL blended learning group reported higher learning satisfaction than the traditional lecture group](fc-tbl-improved-learning-satisfaction.md) — related

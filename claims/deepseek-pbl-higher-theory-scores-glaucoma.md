@@ -44,8 +44,9 @@ Randomized pilot study of 74 fourth-year medical students (37 per group) at a si
 
 ## Discussion
 
-
 ## Related Claims
+
+- [AI-powered PBL/CBL outperforms traditional lectures for knowledge acquisition, but shows no significant advantage over AI-free PBL/CBL](ai-pbl-cbl-knowledge-subgroups.md) — the general claim this finding bears on, with the studies behind it
 - [PBL-DeepSeek students show higher Mini-CEX clinical competence across all seven domains than traditionally taught students](deepseek-pbl-minicex-clinical-gains.md) — related
 - [Integrated PBL and medical humanities teaching produced no significant between-group difference in post-intervention theoretical examination scores compared with LBL](integrated-pbl-humanities-no-difference-theoretical-scores.md) — reports the opposite
 - [TBL students achieve significantly higher post-test final scores than LBL students in medical education](tbl-higher-post-test-scores-than-lbl.md) — a broader claim this one bears on
@@ -56,7 +57,7 @@ Randomized pilot study of 74 fourth-year medical students (37 per group) at a si
 - [Fourth-year dental undergraduates taught with the REPs-VS platform scored significantly higher on the post-intervention theory examination than peers taught traditionally, from a comparable baseline](reps-vs-higher-theory-exam-scores.md) — a narrower finding that bears on this claim
 - [Students taught with the interactive P&E method achieved higher didactic test scores than students taught traditionally](2010-posttest-means-experimental-vs-control.md) — related
 - [Immediate post-test scores rose from traditional video instruction to AI-augmented video instruction in a pilot within-subjects study](ai-augmented-video-higher-immediate-post-test-pilot.md) — a narrower finding that bears on this claim
-- [Differentiated instruction in a 16-week calculus program produced significantly higher final-exam scores than traditional teaching for Taiwanese college freshmen](differentiated-instruction-improves-calculus-achievement-college.md) — related
+- [Taiwanese college freshmen given 16 weeks of differentiated calculus instruction scored higher on the final exam than traditionally taught freshmen, but they had also scored much higher on the pre-test (51.70 against 31.03)](differentiated-instruction-improves-calculus-achievement-college.md) — related
 - [DPC group outperformed the traditional group on the post-quiz (P < 0.01)](dpc-postclass-quiz-outperformed-traditional.md) — related
 - [Post-class quiz scores were significantly higher in the DDBOO group than in the LBL group](ddboo-higher-post-quiz-scores.md) — related
 - [DeepSeek-assisted teaching was associated with significantly higher technical scores than traditional teaching in an 8-week college sports dance experiment](deepseek-higher-technical-scores-sports-dance.md) — related

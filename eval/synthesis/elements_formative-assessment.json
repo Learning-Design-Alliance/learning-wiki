@@ -81,6 +81,58 @@
         [
           "probing-feedback-revise-resubmit-evidence",
           "~"
+        ],
+        [
+          "formative-assessment-positive-effect-turkey-meta-analysis",
+          "+"
+        ],
+        [
+          "formative-assessment-increased-achievement-fifth-grade-social-studies",
+          "+"
+        ],
+        [
+          "formative-evaluation-raises-adult-esl-achievement",
+          "+"
+        ],
+        [
+          "formative-assessment-effect-estimates-vary-across-reviews",
+          "~"
+        ],
+        [
+          "fa-intervention-no-achievement-effect",
+          "-"
+        ],
+        [
+          "using-data-no-year1-math-achievement-effect",
+          "-"
+        ],
+        [
+          "teacher-feedback-polling-improves-learning-gains",
+          "+"
+        ],
+        [
+          "mfas-grade1-student-effect-024",
+          "+"
+        ],
+        [
+          "parlo-0-33-sd-algebra-geometry-achievement",
+          "+"
+        ],
+        [
+          "acuity-grades-3-8-significant-math-effects-uniform",
+          "+"
+        ],
+        [
+          "efa-raises-third-grade-science-understanding",
+          "+"
+        ],
+        [
+          "mfas-kindergarten-student-effect-020",
+          "+"
+        ],
+        [
+          "facts-improve-inquiry-skills-teacher-centred",
+          "+"
         ]
       ]
     },

@@ -46,6 +46,8 @@ Second measurement taken after the 11-week peer tutoring intervention, comparing
 Problems in the article itself, found on checking this page against it: Printing slips in the article: initial-grade z is given as -5.76 with p = .564 (it must be about -0.58), and the final-grade z is -7.491 in the text but -7.481 in Table 7. The conclusions do not change.
 
 ## Related Claims
+
+- [Peer Tutoring Improves Achievement](peer-tutoring-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Low-performing high school students who received peer tutoring obtained significantly higher first partial exam grades in English than low-performing students who did not](peer-tutoring-first-partial-grade-advantage.md) — related
 - [Within the tutored group, grades rose significantly from baseline to both the first partial and final exams, then held steady between the two intervention measurements](tutee-within-group-grade-gains.md) — a narrower finding that bears on this claim
 - [Assignment to BookNook tutoring produces a small but statistically significant increase in reading growth on the NWEA MAP for grade 1-4 students](booknook-small-positive-map-reading-growth.md) — a broader claim this one bears on

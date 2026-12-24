@@ -1,0 +1,1334 @@
+# Pacaci, Ustun & Ozdemir (2024): a random-effects meta-analysis of 218 studies comparing
+# conceptual change strategies with traditional instruction in science.
+#
+# Read from the publisher's PDF as held in the METU repository (online first, 2023). The text layer keeps
+# the tables' rows intact, so results are quoted from the text or from the row of Table 4, 5 or 6.
+#
+# Points in the article that do not agree with each other, recorded as printed:
+#   - The cognitive conflict interval is [0.99, 1.21] in the abstract and [1.00, 1.21] in the Results
+#     and Tables 3, 4 and 6; the Results value is used. Table 5 prints [1.10, 1.21] for the same row.
+#   - The selection-model estimate is 0.93 in the text and 0.92 in Table 6, with the same interval.
+#   - Table 6 gives the trim-and-fill (fixed-random) estimate 0.71 the interval [0.75, 1.11], which does
+#     not contain it and repeats the selection model's; that estimate is not recorded.
+#   - The overall prediction interval is [0.19, 2.38] throughout; it is not centred on 1.10.
+#   - The text says p < 0.622 for the test between strategy types and "did not yield a statistically
+#     insignificant result"; Table 7 prints p = 0.622, and the discussion says they do not differ.
+#
+# Subgroup rows of Table 5 are each stratum's own mean effect against traditional instruction. The tests
+# between strata are simple meta-regressions, one moderator at a time, and are given under moderators.
+
+schema_version: 2
+
+study:
+  key: pacaci-2024
+  citation: 'Pacaci, C., Ustun, U., & Ozdemir, O. F. (2024). Effectiveness of conceptual change strategies in science
+    education: A meta-analysis. Journal of Research in Science Teaching, 61(6), 1263–1325.'
+  doi: 10.1002/tea.21887
+  design:
+    family: meta-analysis
+    design_detail: Meta-analysis of experimental studies making a between-subjects comparison of a conceptual change
+      strategy with traditional instruction, science achievement as the dependent variable. One effect size per
+      study. The article classes the primary studies as poor experiments (23), quasi-experiments (162) and true
+      experiments (33).
+  synthesis:
+    model: Random-effects model in Comprehensive Meta-Analysis v3, DerSimonian and Laird method; one effect size
+      per study, independent subgroups within a study averaged by variance; simple and hierarchical multiple meta-regression
+      for moderators
+    heterogeneity_statistic: I2
+    reporting_guideline: MARS and PRISMA
+    search:
+      databases:
+        - University Library search engine (Web of Science, EBSCOhost, Scopus, ERIC, Academic Search Ultimate, Science
+          Direct, Taylor and Francis Online Journals, Wiley Online Library, African Journals Online, Teacher Reference
+          Center, ULAKBIM, DergiPark)
+        - ProQuest
+        - Turkish National Thesis Center
+        - Turkish Education Index
+        - Google Scholar
+      date_range: Studies published or reported after 1983; the included studies date from 1989 to 2020
+      records_screened: 11697
+      records_included: 218
+    inclusion:
+      - Experimental design with a between-subjects comparison of a conceptual change strategy and traditional instruction
+      - Dependent variable is science achievement
+      - Published or reported after 1983
+      - Reported in English or Turkish
+      - Enough data to calculate an effect size
+    data_handling:
+      - One author coded all studies; others coded randomly selected studies for agreement
+      - Where a study reported multiple outcomes for different strategy types, only one was included
+      - Dissertations preferred over journal articles of the same study
+      - records_screened is the number of studies assessed for eligibility, after 22,815 of 17,474 and 20,665 identified
+        records were excluded
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-repository-copy
+  verification: unverified
+
+appears_in:
+  - claim: cognitive-disequilibrium-motivates-conceptual-change
+    bearing: supports
+    anchor: pacaci-et-al-2024
+
+evidence_base:
+  unit: studies
+  size:
+    value: 218
+    unit: studies
+  additional_sizes:
+    - value: 18051
+      unit: participants
+      note: students across the 218 studies
+  population:
+    description: Students in science classes, from elementary school to undergraduate level. Study samples ranged
+      from 16 to 396 students, 81% of them below 100; mostly public schools (76%), high schools (46%) and urban
+      areas (72%).
+    age_or_stage: Elementary, middle, high school and undergraduate; the article prints no age figures
+    age: unreported
+  context:
+    setting: Physics, chemistry and biology instruction; 147 of the 218 studies were conducted in Turkey
+    duration: Intervention length reported for 144 studies, 8 to 48 course hours, mean 11
+    fidelity: About half the studies (111) reported treatment verification; the authors say the primary studies
+      hardly provide evidence about fidelity
+  variation:
+    - dimension: Strategy type (studies)
+      distribution: Cognitive conflict 150, cognitive bridging 30, ontological category shift 9, unclassified 29
+    - dimension: Experimental design (studies)
+      distribution: Poor 23, quasi 162, true 33
+    - dimension: Region (studies)
+      distribution: Turkey 147, America 28, Asia 23, Europe 12, Africa 8
+    - dimension: Education level (studies)
+      distribution: Elementary 13, middle 50, high school 101, undergraduate 54
+    - dimension: Publication type (studies)
+      distribution: Journal articles 133, doctoral dissertations 40, master theses 35, proceedings 10
+    - dimension: Outcome measured (studies)
+      distribution: Conceptual change 192, general achievement 16, mixed 10
+  arms:
+    - id: conceptual-change-strategy
+      description: Any conceptual change strategy (all 218 studies, including 29 not classed as one of the three
+        types).
+      size:
+        value: 218
+        unit: studies
+    - id: cognitive-conflict
+      description: 'Cognitive conflict: students meet anomalous data or knowledge that conflicts with their prior
+        conceptions, so that they become dissatisfied with them; often delivered by conceptual change or refutation
+        text.'
+      size:
+        value: 150
+        unit: studies
+      elements:
+        - term: cognitive conflict
+          anchors:
+            - elements/cognitive-conflict
+    - id: cognitive-bridging
+      description: 'Cognitive bridging: instruction builds on students'' productive knowledge, commonly through
+        anchoring and bridging analogies.'
+      size:
+        value: 30
+        unit: studies
+    - id: ontological-category-shift
+      description: 'Ontological category shift: students are helped to see that a concept belongs to a different
+        ontological category from the one they put it in, with ontological training where the category is missing.'
+      size:
+        value: 9
+        unit: studies
+    - id: traditional-instruction
+      description: Traditional instruction, as each primary study defined its comparison group; the article does
+        not describe it further.
+
+comparisons:
+  - id: ccs-vs-traditional
+    kind: between-groups
+    index_arm: conceptual-change-strategy
+    reference_arm: traditional-instruction
+    description: Any conceptual change strategy versus traditional instruction, between subjects.
+  - id: conflict-vs-traditional
+    kind: between-groups
+    index_arm: cognitive-conflict
+    reference_arm: traditional-instruction
+    description: Cognitive conflict versus traditional instruction.
+  - id: bridging-vs-traditional
+    kind: between-groups
+    index_arm: cognitive-bridging
+    reference_arm: traditional-instruction
+    description: Cognitive bridging versus traditional instruction.
+  - id: ontological-vs-traditional
+    kind: between-groups
+    index_arm: ontological-category-shift
+    reference_arm: traditional-instruction
+    description: Ontological category shift versus traditional instruction.
+  - id: between-strategy-types
+    kind: other
+    index_arm: cognitive-conflict
+    reference_arm:
+      - cognitive-bridging
+      - ontological-category-shift
+    description: Differences between the three strategy types' mean effects, across studies (simple meta-regression);
+      not a head-to-head comparison within studies.
+  - id: coding-agreement
+    kind: none
+    description: Agreement between coders on the classification of strategies; no contrast between configurations.
+  - id: ccs-vs-traditional-design-true
+    kind: between-groups
+    index_arm: conceptual-change-strategy
+    reference_arm: traditional-instruction
+    description: 'Any conceptual change strategy versus traditional instruction, stratum: true experiments (random
+      assignment).'
+  - id: ccs-vs-traditional-design-quasi
+    kind: between-groups
+    index_arm: conceptual-change-strategy
+    reference_arm: traditional-instruction
+    description: 'Any conceptual change strategy versus traditional instruction, stratum: quasi-experiments.'
+  - id: ccs-vs-traditional-design-poor
+    kind: between-groups
+    index_arm: conceptual-change-strategy
+    reference_arm: traditional-instruction
+    description: 'Any conceptual change strategy versus traditional instruction, stratum: poor experiments.'
+  - id: ccs-vs-traditional-teacher-training-stated
+    kind: between-groups
+    index_arm: conceptual-change-strategy
+    reference_arm: traditional-instruction
+    description: 'Any conceptual change strategy versus traditional instruction, stratum: studies stating that teachers
+      were trained in the intervention.'
+  - id: ccs-vs-traditional-teacher-training-unstated
+    kind: between-groups
+    index_arm: conceptual-change-strategy
+    reference_arm: traditional-instruction
+    description: 'Any conceptual change strategy versus traditional instruction, stratum: studies not stating any
+      teacher training.'
+  - id: ccs-vs-traditional-subject-biology
+    kind: between-groups
+    index_arm: conceptual-change-strategy
+    reference_arm: traditional-instruction
+    description: 'Any conceptual change strategy versus traditional instruction, stratum: biology.'
+  - id: ccs-vs-traditional-subject-chemistry
+    kind: between-groups
+    index_arm: conceptual-change-strategy
+    reference_arm: traditional-instruction
+    description: 'Any conceptual change strategy versus traditional instruction, stratum: chemistry.'
+  - id: ccs-vs-traditional-subject-physics
+    kind: between-groups
+    index_arm: conceptual-change-strategy
+    reference_arm: traditional-instruction
+    description: 'Any conceptual change strategy versus traditional instruction, stratum: physics.'
+  - id: ccs-vs-traditional-material-hands-on
+    kind: between-groups
+    index_arm: conceptual-change-strategy
+    reference_arm: traditional-instruction
+    description: 'Any conceptual change strategy versus traditional instruction, stratum: hands-on material.'
+  - id: ccs-vs-traditional-material-text
+    kind: between-groups
+    index_arm: conceptual-change-strategy
+    reference_arm: traditional-instruction
+    description: 'Any conceptual change strategy versus traditional instruction, stratum: text-based material.'
+  - id: ccs-vs-traditional-material-computer
+    kind: between-groups
+    index_arm: conceptual-change-strategy
+    reference_arm: traditional-instruction
+    description: 'Any conceptual change strategy versus traditional instruction, stratum: computer-based material.'
+  - id: ccs-vs-traditional-level-elementary
+    kind: between-groups
+    index_arm: conceptual-change-strategy
+    reference_arm: traditional-instruction
+    description: 'Any conceptual change strategy versus traditional instruction, stratum: elementary school.'
+  - id: ccs-vs-traditional-level-high-school
+    kind: between-groups
+    index_arm: conceptual-change-strategy
+    reference_arm: traditional-instruction
+    description: 'Any conceptual change strategy versus traditional instruction, stratum: high school.'
+  - id: ccs-vs-traditional-level-undergraduate
+    kind: between-groups
+    index_arm: conceptual-change-strategy
+    reference_arm: traditional-instruction
+    description: 'Any conceptual change strategy versus traditional instruction, stratum: undergraduate.'
+  - id: ccs-vs-traditional-questions-objective
+    kind: between-groups
+    index_arm: conceptual-change-strategy
+    reference_arm: traditional-instruction
+    description: 'Any conceptual change strategy versus traditional instruction, stratum: studies testing with objective-type
+      questions.'
+  - id: ccs-vs-traditional-questions-open-ended
+    kind: between-groups
+    index_arm: conceptual-change-strategy
+    reference_arm: traditional-instruction
+    description: 'Any conceptual change strategy versus traditional instruction, stratum: studies testing with open-ended
+      questions.'
+
+observations:
+  - id: ccs-overall
+    sample:
+      value: 218
+      unit: studies
+    comparison_ref: ccs-vs-traditional
+    outcome:
+      construct: Science achievement
+      source_language: science achievement
+      measure: 'Each study''s science achievement measure: misconception or conceptual change tests in most (192
+        of 218)'
+      scale: Hedges' g, conceptual change strategy minus traditional instruction
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after instruction; the timing of the tests is not reported, and the authors leave delayed effects to
+        further studies
+    result:
+      measure_type: hedges_g
+      estimate: 1.1
+      ci_lower: 1.01
+      ci_upper: 1.19
+      interval_type: confidence
+      p_value: <0.001
+      k:
+        value: 218
+        unit: studies
+      heterogeneity:
+        statistic: I2
+        value: 84.8
+        unit: '%'
+        interpretation: Q[217] = 1428.10, p < 0.001; T2 = 0.35
+      prediction_interval:
+        lower: 0.19
+        upper: 2.38
+        source: Reported in Table 4; estimated by the authors with the CMA Prediction Intervals Program
+      publication_bias:
+        method: Orwin's fail-safe N, funnel plot, Egger's regression, trim and fill, selection model, robust Bayesian
+          meta-analysis
+        finding: Egger's test showed asymmetry, t(216) = 8.21, two-tailed p < 0.001; fail-safe N 1853. The authors
+          read this as a small-study bias that may or may not be publication bias, and conclude it does not change
+          their interpretation of the mean effect.
+      model: Random-effects model
+      interpretation: The authors call it a large effect, and say it may be over-estimated because most studies
+        are quasi-experiments
+    moderators:
+      reported:
+        - variable: Region
+          relationship: Significant moderator, R2 23.5%, the largest of any variable; studies in Turkey g = 1.28
+            (k = 147), America 0.68, Asia 0.79, Europe 0.66, Africa 0.88
+          source_quote: Only the region variable yielded a statistically significant result (Q[4] = 48.33, p < 0.001).
+            The studies conducted in Turkey (g = 1.28) considerably differ from those in other regions/countries.
+        - variable: Publication year
+          relationship: Significant moderator, R2 12%; largest for 2006 to 2010 (g = 1.30), smallest for 1989 to
+            2000 (g = 0.56)
+          source_quote: The publication year alone explains 12% of the between-study variance.
+        - variable: Intervention length
+          relationship: Significant moderator, R2 11.2% (144 studies); the effect rises with length
+          source_quote: As the intervention length increases, so does the effect of CCS on science achievement.
+        - variable: Class size
+          relationship: Not a significant moderator
+          source_quote: Class size 5.74 0.219
+        - variable: Outcome measured (conceptual change or general achievement)
+          relationship: Not a significant moderator; g = 1.12 for conceptual change measures and 0.87 for general
+            achievement
+          source_quote: Type of outcome measure 2.04 0.165
+        - variable: Six moderators together
+          relationship: Experimental design, teacher training, publication type, publication year, subject domain
+            and region together explain 35.1% of the heterogeneity
+          source_quote: The final model includes six variables that explain 35.1% of the heterogeneity.
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    observability_notes: The prediction interval is recorded as printed; it is not centred on the estimate.
+    source_quote: CCS on science achievement yielded a large overall effect size (Hedges' g = 1.10, p <0.001, 95%
+      CI [1.01, 1.19], k = 218)
+    source_location: Section 3.2, p. 20; heterogeneity and prediction interval from Table 4, p. 21
+  - id: ccs-overall-robust-bayesian
+    sample:
+      value: 218
+      unit: studies
+    comparison_ref: ccs-vs-traditional
+    outcome:
+      construct: Science achievement
+      source_language: science achievement
+      measure: 'Each study''s science achievement measure: misconception or conceptual change tests in most (192
+        of 218)'
+      scale: Hedges' g, conceptual change strategy minus traditional instruction
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after instruction; the timing of the tests is not reported, and the authors leave delayed effects to
+        further studies
+    result:
+      measure_type: hedges_g
+      estimate: 0.93
+      ci_lower: 0.68
+      ci_upper: 1.07
+      interval_type: other
+      k:
+        value: 218
+        unit: studies
+      model: Robust Bayesian meta-analysis averaging 36 models (JASP), adjusting for publication bias
+      interpretation: Printed as a 95% CI on a Bayesian model-averaged estimate; the article does not say whether
+        it is a credible interval
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: effect (adjusted g = 0.93, 95% CI [0.68, 1.07], k = 218)
+    source_location: Abstract, p. 1; the estimate also in Section 3.4 and Table 6
+  - id: ccs-overall-selection-model
+    sample:
+      value: 218
+      unit: studies
+    comparison_ref: ccs-vs-traditional
+    outcome:
+      construct: Science achievement
+      source_language: science achievement
+      measure: 'Each study''s science achievement measure: misconception or conceptual change tests in most (192
+        of 218)'
+      scale: Hedges' g, conceptual change strategy minus traditional instruction
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after instruction; the timing of the tests is not reported, and the authors leave delayed effects to
+        further studies
+    result:
+      measure_type: hedges_g
+      estimate: 0.93
+      ci_lower: 0.75
+      ci_upper: 1.11
+      interval_type: confidence
+      k:
+        value: 218
+        unit: studies
+      model: Selection model, random effects, adjusting for publication bias
+      interpretation: Table 6 prints 0.92 for the same estimate
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: an adjusted g = 0.93, 95% CI [0.75, 1.11] for random effects estimate
+    source_location: Section 3.4, p. 24
+  - id: conflict
+    sample:
+      value: 150
+      unit: studies
+    comparison_ref: conflict-vs-traditional
+    outcome:
+      construct: Science achievement
+      source_language: science achievement
+      measure: 'Each study''s science achievement measure: misconception or conceptual change tests in most (192
+        of 218)'
+      scale: Hedges' g, conceptual change strategy minus traditional instruction
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after instruction; the timing of the tests is not reported, and the authors leave delayed effects to
+        further studies
+    result:
+      measure_type: hedges_g
+      estimate: 1.1
+      ci_lower: 1.0
+      ci_upper: 1.21
+      interval_type: confidence
+      p_value: <0.001
+      k:
+        value: 150
+        unit: studies
+      heterogeneity:
+        statistic: I2
+        value: 85.35
+        unit: '%'
+        interpretation: Q[149] = 1017.18, p < 0.001; T2 = 0.36
+      prediction_interval:
+        lower: 0.18
+        upper: 2.03
+        source: Reported in Table 4; estimated by the authors with the CMA Prediction Intervals Program
+      model: Random-effects model
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    observability_notes: The effect is on achievement. The article says anomalous data cannot guarantee a meaningful
+      conflict, so whether students felt one is not known.
+    source_quote: The same analysis for the studies using only cognitive conflict resulted in the same effect size
+      with a similar confidence interval (Hedges' g = 1.10, p < 0.001, 95% CI [1.00, 1.21], k = 150).
+    source_location: Section 3.2, p. 20; heterogeneity and prediction interval from Table 4, p. 21
+  - id: conflict-robust-bayesian
+    sample:
+      value: 150
+      unit: studies
+    comparison_ref: conflict-vs-traditional
+    outcome:
+      construct: Science achievement
+      source_language: science achievement
+      measure: 'Each study''s science achievement measure: misconception or conceptual change tests in most (192
+        of 218)'
+      scale: Hedges' g, conceptual change strategy minus traditional instruction
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after instruction; the timing of the tests is not reported, and the authors leave delayed effects to
+        further studies
+    result:
+      measure_type: hedges_g
+      estimate: 0.94
+      k:
+        value: 150
+        unit: studies
+      model: Robust Bayesian meta-analysis, adjusting for publication bias; no interval printed
+      interpretation: The selection model gives 0.93 [0.71, 1.15]
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Cognitive conflict 150 1.10, [1.00,1.21] 0.94 0.93, [0.71,1.15]
+    source_location: Table 6, p. 26 (RoBMA column; the next column is the selection model)
+  - id: bridging
+    sample:
+      value: 30
+      unit: studies
+    comparison_ref: bridging-vs-traditional
+    outcome:
+      construct: Science achievement
+      source_language: science achievement
+      measure: 'Each study''s science achievement measure: misconception or conceptual change tests in most (192
+        of 218)'
+      scale: Hedges' g, conceptual change strategy minus traditional instruction
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after instruction; the timing of the tests is not reported, and the authors leave delayed effects to
+        further studies
+    result:
+      measure_type: hedges_g
+      estimate: 1.06
+      ci_lower: 0.84
+      ci_upper: 1.28
+      interval_type: confidence
+      p_value: <0.001
+      k:
+        value: 30
+        unit: studies
+      heterogeneity:
+        statistic: I2
+        value: 81.39
+        unit: '%'
+        interpretation: Q[29] = 155.83, p < 0.001; T2 = 0.30
+      prediction_interval:
+        lower: 0.2
+        upper: 1.92
+        source: Reported in Table 4; estimated by the authors with the CMA Prediction Intervals Program
+      model: Random-effects model
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: bridging was also large, with a wider confidence interval due to the smaller sample size (Hedges'
+      g = 1.06, p < 0.001, 95% CI [0.84, 1.28], k = 30)
+    source_location: Section 3.2, p. 20; heterogeneity and prediction interval from Table 4, p. 21
+  - id: ontological
+    sample:
+      value: 9
+      unit: studies
+    comparison_ref: ontological-vs-traditional
+    outcome:
+      construct: Science achievement
+      source_language: science achievement
+      measure: 'Each study''s science achievement measure: misconception or conceptual change tests in most (192
+        of 218)'
+      scale: Hedges' g, conceptual change strategy minus traditional instruction
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after instruction; the timing of the tests is not reported, and the authors leave delayed effects to
+        further studies
+    result:
+      measure_type: hedges_g
+      estimate: 0.88
+      ci_lower: 0.5
+      ci_upper: 1.26
+      interval_type: confidence
+      p_value: <0.001
+      k:
+        value: 9
+        unit: studies
+      heterogeneity:
+        statistic: I2
+        value: 72.62
+        unit: '%'
+        interpretation: Q[8] = 29.21, p < 0.001; T2 = 0.22
+      prediction_interval:
+        lower: 0.07
+        upper: 1.69
+        source: Reported in Table 4; estimated by the authors with the CMA Prediction Intervals Program
+      model: Random-effects model
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: corresponds to a large effect size (Hedges' g = 0.88, p < 0.001, 95% CI [0.50, 1.26], k = 9)
+    source_location: Section 3.2, p. 20; heterogeneity and prediction interval from Table 4, p. 21
+  - id: strategy-type-difference
+    comparison_ref: between-strategy-types
+    outcome:
+      construct: Science achievement
+      source_language: science achievement
+      measure: 'Each study''s science achievement measure: misconception or conceptual change tests in most (192
+        of 218)'
+      scale: Hedges' g per study
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after instruction; the timing of the tests is not reported, and the authors leave delayed effects to
+        further studies
+    result:
+      measure_type: other
+      statistic: Q[2] = 0.95
+      p_value: '0.622'
+      model: Simple meta-regression on strategy type; the 29 unclassified studies left out
+      interpretation: No significant difference between the three types; the authors say they do not significantly
+        differ in their effect on science achievement
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: partial
+      pooled_k: unreported
+    source_quote: Type of CCS 0.95 0.622 0.35 84.53 <0.01
+    source_location: Table 7, p. 27; Section 3.5.4, p. 28
+  - id: design-true
+    sample:
+      value: 33
+      unit: studies
+    comparison_ref: ccs-vs-traditional-design-true
+    outcome:
+      construct: Science achievement
+      source_language: science achievement
+      measure: 'Each study''s science achievement measure: misconception or conceptual change tests in most (192
+        of 218)'
+      scale: Hedges' g, conceptual change strategy minus traditional instruction
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after instruction; the timing of the tests is not reported, and the authors leave delayed effects to
+        further studies
+    result:
+      measure_type: hedges_g
+      estimate: 0.64
+      ci_lower: 0.49
+      ci_upper: 0.79
+      interval_type: confidence
+      k:
+        value: 33
+        unit: studies
+      model: 'Random-effects model, subgroup by experimental design: true experiments (random assignment)'
+    moderators:
+      reported:
+        - variable: Experimental design
+          relationship: Significant moderator, R2 8.1%; also significant with the other five moderators controlled
+          source_quote: the mean effect size for the studies using the true-experimental design is nearly half of
+            the one estimated by the quasi-experimental studies in this meta-analysis
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: True 33 15 0.64 [0.49, 0.79]
+    source_location: Table 5, pp. 22-24; test between strata in Table 7, p. 27
+  - id: design-quasi
+    sample:
+      value: 162
+      unit: studies
+    comparison_ref: ccs-vs-traditional-design-quasi
+    outcome:
+      construct: Science achievement
+      source_language: science achievement
+      measure: 'Each study''s science achievement measure: misconception or conceptual change tests in most (192
+        of 218)'
+      scale: Hedges' g, conceptual change strategy minus traditional instruction
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after instruction; the timing of the tests is not reported, and the authors leave delayed effects to
+        further studies
+    result:
+      measure_type: hedges_g
+      estimate: 1.23
+      ci_lower: 1.12
+      ci_upper: 1.33
+      interval_type: confidence
+      k:
+        value: 162
+        unit: studies
+      model: 'Random-effects model, subgroup by experimental design: quasi-experiments'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Quasi 162 74 1.23 [1.12, 1.33]
+    source_location: Table 5, pp. 22-24
+  - id: design-poor
+    sample:
+      value: 23
+      unit: studies
+    comparison_ref: ccs-vs-traditional-design-poor
+    outcome:
+      construct: Science achievement
+      source_language: science achievement
+      measure: 'Each study''s science achievement measure: misconception or conceptual change tests in most (192
+        of 218)'
+      scale: Hedges' g, conceptual change strategy minus traditional instruction
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after instruction; the timing of the tests is not reported, and the authors leave delayed effects to
+        further studies
+    result:
+      measure_type: hedges_g
+      estimate: 0.84
+      ci_lower: 0.63
+      ci_upper: 1.06
+      interval_type: confidence
+      k:
+        value: 23
+        unit: studies
+      model: 'Random-effects model, subgroup by experimental design: poor experiments'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Poor 23 11 0.84 [0.63, 1.06]
+    source_location: Table 5, pp. 22-24
+  - id: teacher-training-stated
+    sample:
+      value: 107
+      unit: studies
+    comparison_ref: ccs-vs-traditional-teacher-training-stated
+    outcome:
+      construct: Science achievement
+      source_language: science achievement
+      measure: 'Each study''s science achievement measure: misconception or conceptual change tests in most (192
+        of 218)'
+      scale: Hedges' g, conceptual change strategy minus traditional instruction
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after instruction; the timing of the tests is not reported, and the authors leave delayed effects to
+        further studies
+    result:
+      measure_type: hedges_g
+      estimate: 1.29
+      ci_lower: 1.16
+      ci_upper: 1.42
+      interval_type: confidence
+      k:
+        value: 107
+        unit: studies
+      model: 'Random-effects model, subgroup by teacher training: studies stating that teachers were trained in
+        the intervention'
+    moderators:
+      reported:
+        - variable: Teacher training
+          relationship: Significant moderator, R2 9.5%, larger where training is stated
+          source_quote: teacher training (Q[1] = 16.68, p < 0.001)
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Stated 107 49 1.29 [1.16, 1.42]
+    source_location: Table 5, pp. 22-24; test between strata in Table 7, p. 27
+  - id: teacher-training-unstated
+    sample:
+      value: 111
+      unit: studies
+    comparison_ref: ccs-vs-traditional-teacher-training-unstated
+    outcome:
+      construct: Science achievement
+      source_language: science achievement
+      measure: 'Each study''s science achievement measure: misconception or conceptual change tests in most (192
+        of 218)'
+      scale: Hedges' g, conceptual change strategy minus traditional instruction
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after instruction; the timing of the tests is not reported, and the authors leave delayed effects to
+        further studies
+    result:
+      measure_type: hedges_g
+      estimate: 0.92
+      ci_lower: 0.81
+      ci_upper: 1.03
+      interval_type: confidence
+      k:
+        value: 111
+        unit: studies
+      model: 'Random-effects model, subgroup by teacher training: studies not stating any teacher training'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Unstated 111 51 0.92 [0.81, 1.03]
+    source_location: Table 5, pp. 22-24
+  - id: subject-biology
+    sample:
+      value: 42
+      unit: studies
+    comparison_ref: ccs-vs-traditional-subject-biology
+    outcome:
+      construct: Science achievement
+      source_language: science achievement
+      measure: 'Each study''s science achievement measure: misconception or conceptual change tests in most (192
+        of 218)'
+      scale: Hedges' g, conceptual change strategy minus traditional instruction
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after instruction; the timing of the tests is not reported, and the authors leave delayed effects to
+        further studies
+    result:
+      measure_type: hedges_g
+      estimate: 0.82
+      ci_lower: 0.64
+      ci_upper: 0.99
+      interval_type: confidence
+      k:
+        value: 42
+        unit: studies
+      model: 'Random-effects model, subgroup by subject: biology'
+    moderators:
+      reported:
+        - variable: Subject
+          relationship: Significant moderator, R2 14.1%; larger in chemistry than in physics and biology
+          source_quote: The studies in Chemistry reveal a larger mean effect size than those in Physics and Biology.
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Biology 42 19 0.82 [0.64, 0.99]
+    source_location: Table 5, pp. 22-24; test between strata in Table 7, p. 27
+  - id: subject-chemistry
+    sample:
+      value: 85
+      unit: studies
+    comparison_ref: ccs-vs-traditional-subject-chemistry
+    outcome:
+      construct: Science achievement
+      source_language: science achievement
+      measure: 'Each study''s science achievement measure: misconception or conceptual change tests in most (192
+        of 218)'
+      scale: Hedges' g, conceptual change strategy minus traditional instruction
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after instruction; the timing of the tests is not reported, and the authors leave delayed effects to
+        further studies
+    result:
+      measure_type: hedges_g
+      estimate: 1.37
+      ci_lower: 1.23
+      ci_upper: 1.51
+      interval_type: confidence
+      k:
+        value: 85
+        unit: studies
+      model: 'Random-effects model, subgroup by subject: chemistry'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Chemistry 85 39 1.37 [1.23, 1.51]
+    source_location: Table 5, pp. 22-24
+  - id: subject-physics
+    sample:
+      value: 91
+      unit: studies
+    comparison_ref: ccs-vs-traditional-subject-physics
+    outcome:
+      construct: Science achievement
+      source_language: science achievement
+      measure: 'Each study''s science achievement measure: misconception or conceptual change tests in most (192
+        of 218)'
+      scale: Hedges' g, conceptual change strategy minus traditional instruction
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after instruction; the timing of the tests is not reported, and the authors leave delayed effects to
+        further studies
+    result:
+      measure_type: hedges_g
+      estimate: 0.98
+      ci_lower: 0.86
+      ci_upper: 1.1
+      interval_type: confidence
+      k:
+        value: 91
+        unit: studies
+      model: 'Random-effects model, subgroup by subject: physics'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Physics 91 42 0.98 [0.86, 1.10]
+    source_location: Table 5, pp. 22-24
+  - id: material-hands-on
+    sample:
+      value: 69
+      unit: studies
+    comparison_ref: ccs-vs-traditional-material-hands-on
+    outcome:
+      construct: Science achievement
+      source_language: science achievement
+      measure: 'Each study''s science achievement measure: misconception or conceptual change tests in most (192
+        of 218)'
+      scale: Hedges' g, conceptual change strategy minus traditional instruction
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after instruction; the timing of the tests is not reported, and the authors leave delayed effects to
+        further studies
+    result:
+      measure_type: hedges_g
+      estimate: 1.23
+      ci_lower: 1.07
+      ci_upper: 1.39
+      interval_type: confidence
+      k:
+        value: 69
+        unit: studies
+      model: 'Random-effects model, subgroup by material: hands-on material'
+    moderators:
+      reported:
+        - variable: Material
+          relationship: Marginally significant moderator, p = 0.046; hands-on larger than text-based and computer-based
+          source_quote: the material used during the intervention is marginally significant (Q[2] = 6.16, p = 0.046).
+            Hands-on materials are more effective than text-based and computer-based materials.
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Hands-on 69 32 1.23 [1.07, 1.39]
+    source_location: Table 5, pp. 22-24; test between strata in Table 7, p. 27
+  - id: material-text
+    sample:
+      value: 117
+      unit: studies
+    comparison_ref: ccs-vs-traditional-material-text
+    outcome:
+      construct: Science achievement
+      source_language: science achievement
+      measure: 'Each study''s science achievement measure: misconception or conceptual change tests in most (192
+        of 218)'
+      scale: Hedges' g, conceptual change strategy minus traditional instruction
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after instruction; the timing of the tests is not reported, and the authors leave delayed effects to
+        further studies
+    result:
+      measure_type: hedges_g
+      estimate: 1.09
+      ci_lower: 0.97
+      ci_upper: 1.21
+      interval_type: confidence
+      k:
+        value: 117
+        unit: studies
+      model: 'Random-effects model, subgroup by material: text-based material'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Text-based 117 54 1.09 [0.97, 1.21]
+    source_location: Table 5, pp. 22-24
+  - id: material-computer
+    sample:
+      value: 32
+      unit: studies
+    comparison_ref: ccs-vs-traditional-material-computer
+    outcome:
+      construct: Science achievement
+      source_language: science achievement
+      measure: 'Each study''s science achievement measure: misconception or conceptual change tests in most (192
+        of 218)'
+      scale: Hedges' g, conceptual change strategy minus traditional instruction
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after instruction; the timing of the tests is not reported, and the authors leave delayed effects to
+        further studies
+    result:
+      measure_type: hedges_g
+      estimate: 0.87
+      ci_lower: 0.7
+      ci_upper: 1.12
+      interval_type: confidence
+      k:
+        value: 32
+        unit: studies
+      model: 'Random-effects model, subgroup by material: computer-based material'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Computer-based 32 15 0.87 [0.70, 1.12]
+    source_location: Table 5, pp. 22-24
+  - id: level-elementary
+    sample:
+      value: 13
+      unit: studies
+    comparison_ref: ccs-vs-traditional-level-elementary
+    outcome:
+      construct: Science achievement
+      source_language: science achievement
+      measure: 'Each study''s science achievement measure: misconception or conceptual change tests in most (192
+        of 218)'
+      scale: Hedges' g, conceptual change strategy minus traditional instruction
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after instruction; the timing of the tests is not reported, and the authors leave delayed effects to
+        further studies
+    result:
+      measure_type: hedges_g
+      estimate: 0.96
+      ci_lower: 0.64
+      ci_upper: 1.29
+      interval_type: confidence
+      k:
+        value: 13
+        unit: studies
+      model: 'Random-effects model, subgroup by education level: elementary school'
+    moderators:
+      reported:
+        - variable: Education level
+          relationship: Flagged significant in Table 7 (Q = 9.27, p = 0.026, R2 0.02), though Section 3.5.2 says
+            only region was significant among sample characteristics
+          source_quote: Education levela 9.27 0.026
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Elementary 13 6 0.96 [0.64, 1.29]
+    source_location: Table 5, pp. 22-24; test between strata in Table 7, p. 27
+  - id: level-high-school
+    sample:
+      value: 101
+      unit: studies
+    comparison_ref: ccs-vs-traditional-level-high-school
+    outcome:
+      construct: Science achievement
+      source_language: science achievement
+      measure: 'Each study''s science achievement measure: misconception or conceptual change tests in most (192
+        of 218)'
+      scale: Hedges' g, conceptual change strategy minus traditional instruction
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after instruction; the timing of the tests is not reported, and the authors leave delayed effects to
+        further studies
+    result:
+      measure_type: hedges_g
+      estimate: 1.24
+      ci_lower: 1.1
+      ci_upper: 1.39
+      interval_type: confidence
+      k:
+        value: 101
+        unit: studies
+      model: 'Random-effects model, subgroup by education level: high school'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: High school 101 46 1.24 [1.10, 1.39]
+    source_location: Table 5, pp. 22-24
+  - id: level-undergraduate
+    sample:
+      value: 54
+      unit: studies
+    comparison_ref: ccs-vs-traditional-level-undergraduate
+    outcome:
+      construct: Science achievement
+      source_language: science achievement
+      measure: 'Each study''s science achievement measure: misconception or conceptual change tests in most (192
+        of 218)'
+      scale: Hedges' g, conceptual change strategy minus traditional instruction
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after instruction; the timing of the tests is not reported, and the authors leave delayed effects to
+        further studies
+    result:
+      measure_type: hedges_g
+      estimate: 0.93
+      ci_lower: 0.76
+      ci_upper: 1.12
+      interval_type: confidence
+      k:
+        value: 54
+        unit: studies
+      model: 'Random-effects model, subgroup by education level: undergraduate'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Undergraduate 54 25 0.93 [0.76, 1.12]
+    source_location: Table 5, pp. 22-24
+  - id: questions-objective
+    sample:
+      value: 113
+      unit: studies
+    comparison_ref: ccs-vs-traditional-questions-objective
+    outcome:
+      construct: Science achievement
+      source_language: science achievement
+      measure: 'Each study''s science achievement measure: misconception or conceptual change tests in most (192
+        of 218)'
+      scale: Hedges' g, conceptual change strategy minus traditional instruction
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after instruction; the timing of the tests is not reported, and the authors leave delayed effects to
+        further studies
+    result:
+      measure_type: hedges_g
+      estimate: 1.21
+      ci_lower: 1.09
+      ci_upper: 1.33
+      interval_type: confidence
+      k:
+        value: 113
+        unit: studies
+      model: 'Random-effects model, subgroup by question type: studies testing with objective-type questions'
+    moderators:
+      reported:
+        - variable: Question type
+          relationship: Significant moderator, R2 13.5%; larger with objective-type questions than open-ended ones
+          source_quote: the studies using objective-type questions to measure the outcome report a larger mean effect
+            size than those using open-ended questions
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Objective 113 52 1.21 [1.09, 1.33]
+    source_location: Table 5, pp. 22-24; test between strata in Table 7, p. 27
+  - id: questions-open-ended
+    sample:
+      value: 32
+      unit: studies
+    comparison_ref: ccs-vs-traditional-questions-open-ended
+    outcome:
+      construct: Science achievement
+      source_language: science achievement
+      measure: 'Each study''s science achievement measure: misconception or conceptual change tests in most (192
+        of 218)'
+      scale: Hedges' g, conceptual change strategy minus traditional instruction
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after instruction; the timing of the tests is not reported, and the authors leave delayed effects to
+        further studies
+    result:
+      measure_type: hedges_g
+      estimate: 0.75
+      ci_lower: 0.55
+      ci_upper: 0.94
+      interval_type: confidence
+      k:
+        value: 32
+        unit: studies
+      model: 'Random-effects model, subgroup by question type: studies testing with open-ended questions'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Open ended 32 15 0.75 [0.55, 0.94]
+    source_location: Table 5, pp. 22-24
+  - id: strategy-coding-kappa
+    sample:
+      value: 22
+      unit: studies
+    comparison_ref: coding-agreement
+    outcome:
+      construct: Agreement on classifying the strategy each study used
+      source_language: inter-rater reliability
+      measure: Classification of the conceptual change strategy by three coders
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: final coding round
+    result:
+      measure_type: reliability
+      estimate: 0.81
+      reliability:
+        statistic: cohens_kappa
+        over: raters
+        form: arithmetic mean of Cohen's kappa across three coders
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: The arithmetic mean of κ was 0.81
+    source_location: Section 2.3, p. 16
+
+not_yet_extracted:
+  - Subgroup means in Table 5 for middle school (1.03, k = 50), publication type and year, region, sample and class
+    size, school location and type, sampling method, researcher and teacher effect, treatment verification, instrument
+    type, number of tiers and outcome type
+  - Trim-and-fill estimates in Table 6, and the bias-adjusted estimates for cognitive bridging (RoBMA 0.87) and
+    ontological category shift (RoBMA 0.69)
+  - 'One-study-removed sensitivity analysis: the mean effect stays between 1.09 and 1.11'
+  - 'Other coding agreement: kappa 0.84 with the primary authors'' own classification (84 studies), 0.82 for six
+    coders on 40 studies, 0.85 intra-rater'

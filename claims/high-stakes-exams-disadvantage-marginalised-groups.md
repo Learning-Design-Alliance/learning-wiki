@@ -1,7 +1,7 @@
 ---
 type: claim
-title: High-stakes examinations can disadvantage marginalised groups, including gendered performance differences in STEM
-description: High-stakes examinations can disadvantage marginalised groups, including gendered performance differences in STEM
+title: "Some studies find women score lower than men on examinations but not on other assessment, while others find no such gap"
+description: "Some studies find women score lower than men on examinations but not on other assessment, while others find no such gap"
 id: high-stakes-exams-disadvantage-marginalised-groups
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# High-stakes examinations can disadvantage marginalised groups, including gendered performance differences in STEM
+# Some studies find women score lower than men on examinations but not on other assessment, while others find no such gap
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
@@ -59,6 +59,21 @@ Sarah French, Ashton Dickerson, Raoul A. Mulder. (2024). A review of the benefit
 The review reports countervailing evidence: citing Woodfield et al. (2005), "women outperformed men by a small margin on both coursework assignments and final examinations". Some studies cited found no gender-based differential performance.
 
 > "a study at the University of Sussex (Woodfield et al., 2005) found that women outperformed men by a small margin on both coursework assignments and final examinations and that students of both sexes performed better on coursework than examinations"
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Are score gaps between groups larger on high-stakes exams than on other kinds of assessment?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (3 associational, 1 review, 1 design, 1 causal), `q2`–`q3`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [French et al. 2024](https://doi.org/10.1007/s10734-023-01148-z) | q2 · review · r3 | i? | this claim |
+| [Bruce A. Schumm 2022](https://doi.org/10.48550/arxiv.2202.07091) | q2 · design · r2 | i? | [In one physics course, the score gap between URG and non-URG students was near zero on a s](problem-project-reduces-urg-score-gap.md) (supports) |
+| [Alysa Malespina 2024](https://doi.org/10.3390/educsci14101092) | q3 · associational · r2 | i2; i? | [Gender differences in high-stakes exam scores appear in Physics 1 but not Physics 2, with ](gender-exam-gaps-physics1-not-physics2.md) (qualifies) |
+| [Johansen M O 2026](https://doi.org/10.1186/s13104-026-07788-5) | q2 · associational · r1 | i? | [Gender differences in grading outcomes within one pedagogy program are not uniform across ](assessment-format-moderates-gender-grade-gap.md) (qualifies) |
+| [Harris Rebecca B. 2019](https://doi.org/10.1187/cbe.18-05-0083) | q2 · causal · r2 | i? | [No gender gap in exam points, but women earned more non-exam points, in the control sectio](no-gender-gap-exam-points-women-more-nonexam-points.md) (qualifies) |
+| [Hinton Daniel P. 2017](https://doi.org/10.1371/journal.pone.0182711) | q2 · associational · r2 | i? | [Post-implementation group differences are only slightly larger for written examinations th](exam-coursework-difference-magnitude-small-h2-unsupported.md) (counts against) |
+<!-- synthesis:end -->
 
 ## Discussion
 

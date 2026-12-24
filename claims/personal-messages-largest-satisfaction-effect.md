@@ -62,8 +62,9 @@ Survey analysis compared the prevalence of motivation as a major problem across 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching presence is moderately positively correlated with actual learning in online and blended courses (r = .353)](teaching-presence-moderate-correlation-actual-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Staying motivated was the most pervasive challenge of learning remotely, and students missed instructor feedback, peer collaboration, and hands-on experiences](motivation-and-lost-interaction-challenges-remote.md) — related
 - [Undergraduate course satisfaction dropped sharply after courses moved fully online during COVID-19, with very satisfied students falling from 51 percent to 19 percent](satisfaction-drop-sudden-online-covid.md) — related
 - [The number of research-recommended online instructional practices used predicted student satisfaction, rising from 43 percent net satisfaction with 0–2 practices to 74 percent with 6–8](recommended-practices-count-predict-satisfaction.md) — related

@@ -14,7 +14,7 @@ grain_size: course
 # Evidence-Informed Inquiry Cycle (Ask–Acquire–Appraise–Apply)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 27 claims (10 for, 16 mixed, 1 against) · 21 studies (11 causal, 4 review, 3 design, 1 quant-synthesis, 1 associational, 1 qualitative), `q1`–`q3` · 3 of 21 report an effect size · 26 claims rest on one study
+> **Evidence** · 30 claims (12 for, 17 mixed, 1 against) · 23 studies (12 causal, 5 review, 3 design, 1 quant-synthesis, 1 associational, 1 qualitative), `q1`–`q3` · 4 of 23 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 
@@ -94,6 +94,15 @@ Ask for three facts when the brief omits them: **the decision learners will make
 | `workplace` learners who can bring cases from their own practice | Move to learner-supplied triggers in the late cycles | [Tutors saw relevance to learners' own practice as key](../claims/tutors-relevance-to-clinical-practice-key.md) [+W] |
 | Learners work in small groups and the final product is a recommendation | Give an argument template and require a source-to-claim map; assess each learner's own justification as well as the group's | [Scaffolded group gave more argumentation in the decision-making stage](../claims/structuring-supports-argumentation-decision-making-stage.md) [+W] |
 | The course is training teachers of EBM | Build the evaluation locally; do not assume a validated tool exists | [No specific assessment tools found for EBM teaching-the-teachers courses](../claims/no-specific-assessment-tools-ebm-ttt-courses.md) [~W]; [a telephone-interview questionnaire may form a basis for one](../claims/scherrer-questionnaire-basis-ttt-assessment-tool.md) [~W] |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does a course in finding and using evidence raise scores on tests of evidence knowledge and skill?* [Some courses in evidence-based practice show large effects on total test scores that combine knowledge and skills](../claims/ebp-teaching-large-effects-total-test-scores-some-studies.md) [+M]
+- *Does teaching the evidence cycle change what people do with evidence and how they feel about it, beyond test scores?* [Teaching evidence-based practice to postgraduate health professionals has small to moderate effects on skills, behavior and attitudes measured separately](../claims/ebp-teaching-small-moderate-effects-skills-behavior-attitudes.md) [+M]
+- *Does online, blended or flipped teaching of evidence-based practice beat lectures on tested skill?* [In one cluster trial of 147 third-year medical students, blended and didactic teaching of evidence-based medicine showed no reliable difference on the Berlin Questionnaire a month later](../claims/bl-vs-dl-no-competency-difference-berlin.md) [~M]
+- *Which steps of the cycle do learners still do poorly after they have been taught?* [After an evidence-based practice course, scores for searching, choosing sources and judging internal validity rise but stay low](../claims/modest-search-appraisal-gains.md) [~M]
 
 ## Elements and limits
 

@@ -43,8 +43,9 @@ Primary outcome of a three-arm trial that randomised 55 schools (19 to Literacy 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](morphological-instruction-improves-literacy.md) — the general claim this finding bears on, with the studies behind it
 - [The trial found a statistically significant negative literacy impact for FSM-eligible pupils, treated with caution](pbl-negative-fsm-literacy-impact.md) — related
 - [School programmes tested by the Education Endowment Foundation gave pupils on free school meals a very small average gain in literacy (0.06 SD)](eef-interventions-fsm-literacy-pooled-006.md) — related
 - [A year of Learning through REAL Projects had no clear impact on Year 7 pupils' literacy attainment](pbl-real-projects-no-literacy-impact.md) — related

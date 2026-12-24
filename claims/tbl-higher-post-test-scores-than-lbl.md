@@ -42,6 +42,33 @@ Meta-analysis of 28 studies comparing TBL and LBL final examination scores in me
 
 > "We found that students with TBL method had significantly higher post-test scores than students with LBL (SMD = 0.96, 95%CI 0.70 to 1.22, I2 = 93.4%, random-effects model)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do students taught with team-based learning score higher on knowledge exams than students taught by lecture?* This table gathers the studies behind this claim and the 19 narrower claims that bear on it: **18 distinct studies** (9 quant-synthesis, 5 causal, 4 review), `q2`–`q3`, 5 of 18 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Xie Zhi-Bo 2025](https://doi.org/10.1186/s12909-025-07175-x) | q2 / q3 · quant-synthesis · r3 | i3; i? | this claim; [TBL effects on scores differ by academic standing: in one study high achievers outperforme](tbl-benefits-vary-by-academic-standing.md) (qualifies) |
+| [Alizadeh Maryam 2024](https://doi.org/10.1186/s12909-024-06147-x) | q2 · quant-synthesis · r2 | i? | [TBL outperforms lecture-based learning on short-term cognitive outcomes such as theoretica](tbl-superior-lecture-short-term-cognitive.md) (supports) |
+| [Zhang Q 2023](https://doi.org/10.3389/fpubh.2022.1044014) | q3 · quant-synthesis · r2 | i? | [TBL produces significantly higher academic knowledge or clinical performance scores than L](tbl-higher-academic-knowledge-clinical-performance-nursing.md) (supports) |
+| [Chen Minjian 2018](https://doi.org/10.1186/s12909-018-1179-1) | q3 · quant-synthesis · r3 | i3; i? | [Medical students taught with TBL scored higher on theoretical examinations than those taug](tbl-increases-theoretical-examination-scores-china.md) (supports); [In a meta-analysis of team-based learning in China, randomization and students' program le](heterogeneity-sources-tbl-meta-regression.md) (qualifies) |
+| [Fu Jie 2026](https://doi.org/10.1186/s12909-026-09468-1) | q3 · quant-synthesis · r3 | i3 | [TBL is associated with higher theoretical knowledge scores than LBL in Chinese neurology e](tbl-higher-theoretical-knowledge-scores-neurology-china.md) (supports) |
+| [Lang Bingchen 2019](https://doi.org/10.1186/s12909-019-1724-6) | q3 · quant-synthesis · r2 | i3 | [TBL pedagogy yields higher objective theoretical test scores than traditional LBL in Chine](tbl-higher-theoretical-test-scores-than-lbl-chinese-pharmacy.md) (supports) |
+| Alberti 2021 | q3 · quant-synthesis · r2 | i? | [TBL produces significant results in favour of academic performance and skills development ](tbl-effective-learning-outcomes-nursing.md) (supports) |
+| [Joshi Tilak 2022](https://doi.org/10.7759/cureus.21252) | q2 · quant-synthesis · r2 | i? | [More than two-thirds of included studies report improved academic performance with team-ba](tbl-improves-academic-performance-health-professions.md) (supports) |
+| [Firouzabadi Maryam 2026](https://doi.org/10.1186/s12909-026-10118-9) | q2 · review · r2 | i? | [Studies comparing TBL with traditional lectures consistently reported better learning outc](tbl-iran-better-learning-outcomes-vs-lecture.md) (qualifies) |
+| [Sterpu Irene 2024](https://doi.org/10.1186/s12909-023-04975-x) | q2 · review · r3 | i? | [TBL in clinical disciplines is associated with increased knowledge acquisition in many stu](tbl-clinical-knowledge-acquisition-mixed-retention.md) (qualifies) |
+| [Mansoor Javeria 2026](https://doi.org/10.1136/bmjopen-2025-108317) | q2 · review · r2 | i? | [Two controlled studies found significantly higher examination scores and satisfaction in T](tbl-exam-scores-higher-than-lecture-two-studies.md) (supports) |
+| [Lee Sunhee 2021](https://doi.org/10.4069/kjwhn.2021.11.16) | q2 · causal · r2 | i? | [Nursing students in TBL classes scored higher on a high-risk pregnancy knowledge posttest ](tbl-improves-nursing-knowledge-analysis-items.md) (qualifies) |
+| [Qu Meng 2024](https://doi.org/10.1186/s12909-024-06450-7) | q3 · causal · r2 | i3 | [FC-TBL students achieved significantly higher molecular biology laboratory exam scores tha](fc-tbl-higher-lab-exam-scores.md) (supports) |
+| [Kang 2021](https://doi.org/10.1186/s12909-021-02508-y) | q3 · causal · r2 | i? | [Blended learning (flipped classroom with team-based learning) improved nursing students' k](fc-tbl-improved-knowledge-nursing.md) (supports) |
+| [Zhang Z 2024](https://doi.org/10.1097/md.0000000000041008) | q3 · quant-synthesis · r2 | i? | [Team-based learning shows no clear difference in multiple-choice question scores from trad](team-based-learning-no-significant-difference-mcq-scores.md) (qualifies) |
+| [Kehrli Kelsey F. 2026](https://doi.org/10.1186/s12909-026-09452-9) | q2 · causal · r2 | i? | [TBL and lecture-based instruction show no statistically significant difference in PA stude](tbl-noninferior-lecture-chest-radiograph-interpretation.md) (counts against) |
+| [Zeng Rui 2017](https://doi.org/10.2147/amep.s127626) | q3 · causal · r2 | i? | [TBL and lecture-based learning showed no significant difference in immediate post-class te](tbl-itt1-no-immediate-advantage.md) (counts against) |
+| [Astroth C 2026](https://doi.org/10.1080/10872981.2026.2708427) | q2 · review · r2 | i? | [Active learning and team-based learning interventions have not consistently improved shelf](active-learning-no-consistent-shelf-improvement.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -42,6 +42,24 @@ OLS regression on the classroom study's post-test scores with cognitive-load que
 
 > "In an OLS model adjusting for prior math knowledge (teacher-reported),extraneouscognitive load was the only significant predictor of post-test (b=−.034,p=.025)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners who report less extraneous load, or designs that lower it, actually learn more?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **9 distinct studies** (7 causal, 1 associational, 1 theoretical), `q2`–`q3`, 0 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Rania Abdelghani 2026](https://doi.org/10.48550/arxiv.2606.08568) | q2 · associational · r2 | i? | this claim |
+| [Hsu 2025](https://doi.org/10.1007/s10639-025-13807-y) | q2 · causal · r2 | i? | [Extraneous cognitive load in IVR negatively predicted learning outcomes: environmental loa](extraneous-load-negatively-predicts-ivr-outcomes.md) (supports) |
+| [Julia Kienzler 2023](https://doi.org/10.1007/s11251-023-09627-7) | q3 · causal · r2 | i? | [Higher germane load and lower extraneous load mediate the effect of instructional guidance](cognitive-load-mediates-guidance-effect.md) (supports) |
+| [Tang 2026](https://doi.org/10.3389/fpsyg.2026.1944626) | q3 · causal · r2 | i? | [Reduced extraneous load and higher perceived personalization fit both statistically mediat](parallel-cognitive-motivational-pathways.md) (qualifies) |
+| [Ruf 2023](https://doi.org/10.1007/s11423-023-10275-4) | q2 · causal · r2 | i? | [Lower cognitive load mediates the effect of tool type on conceptual understanding, support](cognitive-load-mediates-conceptual-understanding.md) (supports) |
+| [Kienitz 2023](https://doi.org/10.1007/s11251-023-09632-w) | q3 · causal · r2 | i? | [Extraneous cognitive load did not mediate the detrimental effect of seductive details in t](ecl-mediation-not-replicated-online.md) (counts against) |
+| [Bender 2026](https://doi.org/10.1111/bjep.70080) | q3 · causal · r2 | i? | [Extraneous cognitive load did not explain the lower transfer caused by irrelevant humour, ](humour-mediation-cognitive-load-unsupported.md) (counts against) |
+| [Bas Kolloffel 2009](https://doi.org/10.1007/s11251-008-9056-7) | q2 · causal · r2 | i? | [Learners given tree diagrams with equations rated their cognitive load lower than learners](adding-equations-to-diagrams-reduced-load-not-outcomes.md) (counts against) |
+| [Daiki Nakamura 2026](https://doi.org/10.1007/s10648-026-10224-6) | q2 · theoretical · r3 | i? | [LLM-supported socio-scientific inquiry lowered cognitive load but produced lower-quality r](llm-inquiry-lower-load-lower-reasoning.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 ## Learner Variables

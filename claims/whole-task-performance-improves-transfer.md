@@ -38,7 +38,7 @@ newest_evidence: 2022
 
 <!-- deprecated (2026-10-05, overstated its evidence): Engaging in authentic, integrated tasks during training better prepares learners for the complexity and coordination required in professional practice compared to isolated part-task practice. -->
 
-The one source recorded here, van Merriënboer, Kester & Paas (2006), is a training-design article, not a study: drawing on prior research, it argues that methods inducing germane load (high variability, limited guidance) during whole-task practice favour transfer, and that intrinsic load should be lowered early for novices. No experiment comparing whole-task with part-task practice is recorded on this page, so the effect is proposed, not shown.
+One of the two sources recorded here, van Merriënboer, Kester & Paas (2006), is a training-design article, not a study: drawing on prior research, it argues that methods inducing germane load (high variability, limited guidance) during whole-task practice favour transfer, and that intrinsic load should be lowered early for novices. No experiment comparing whole-task with part-task practice is recorded on this page, so the effect is proposed, not shown.
 
 ## Subclaims
 `q2 i?` A design argument, not an experiment, holds that whole-task practice leads to better transfer for complex cognitive skills. [→ van Merriënboer et al. 2006](#van-merrienboer-et-al-2006)
@@ -69,20 +69,23 @@ This meta-analysis pooled 12 studies of courses built with the 4C/ID model, whic
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does organising training around whole tasks (4C/ID) produce better learning and transfer than lectures or part- and topic-centred instruction?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **10 distinct studies** (4 causal, 3 theoretical, 1 quant-synthesis, 1 review, 1 qualitative), `q1`–`q3`, 2 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does organising training around whole tasks (4C/ID) produce better learning and transfer than lectures or part- and topic-centred instruction?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **13 distinct studies** (6 causal, 3 theoretical, 2 review, 1 quant-synthesis, 1 qualitative), `q1`–`q3`, 3 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [van Merriënboer et al. 2006](https://doi.org/10.1002/acp.1250) | q2 · theoretical · r? | i? | this claim |
 | [Costa et al. 2022](https://doi.org/10.1007/s10984-021-09373-y) | q3 · quant-synthesis · r2 | i2 · medium effect, d = 0.79 | this claim |
 | [Khan Abdus Salam 2025](https://doi.org/10.7759/cureus.94133) | q2 · causal · r1 | i2; i? | [The 4C/ID group scored higher on consent-taking OSCEs than the lecture group, but the diff](osce-advantage-4cid-not-significant.md) (qualifies); [Lecture-based and 4C/ID-based training produced comparable immediate post-test knowledge s](no-knowledge-difference-lecture-vs-4cid-consent-training.md) (qualifies) |
-| [Pollock et al. 2002](<https://doi.org/10.1016/s0959-4752(01)00016-0>) | q3 · causal · r? | i? | [Part-task practice reduces cognitive load for absolute novices during initial skill acquis](part-task-practice-reduces-load-for-novices.md) (qualifies) |
-| [Sass 2016](https://doi.org/10.17077/etd.bilmdkma) | q2 · causal · r2 | i? | [Part-task practice reduces cognitive load for absolute novices during initial skill acquis](part-task-practice-reduces-load-for-novices.md) (qualifies) |
-| [Huang 2018](https://doi.org/10.29333/ejmste/90264) | q3 · causal · r2 | i? | [Part-task practice reduces cognitive load for absolute novices during initial skill acquis](part-task-practice-reduces-load-for-novices.md) (qualifies) |
+| [Pollock et al. 2002](<https://doi.org/10.1016/s0959-4752(01)00016-0>) | q3 · causal · r? | i? | [Learners new to a complex task tend to rate its load or complexity lower when they study i](part-task-practice-reduces-load-for-novices.md) (qualifies) |
+| [Sass 2016](https://doi.org/10.17077/etd.bilmdkma) | q2 · causal · r2 | i? | [Learners new to a complex task tend to rate its load or complexity lower when they study i](part-task-practice-reduces-load-for-novices.md) (qualifies) |
+| [Huang 2018](https://doi.org/10.29333/ejmste/90264) | q3 · causal · r2 | i? | [Learners new to a complex task tend to rate its load or complexity lower when they study i](part-task-practice-reduces-load-for-novices.md) (qualifies) |
 | [Bill VanPatten 2010](https://doi.org/10.6018/ijes/2010/1/113951) | q1 · theoretical · r3 | i? | [Skill develops through engaging in the target activity itself; drill of isolated component](skill-develops-through-engagement-not-drill.md) (supports) |
 | M. David Merrill 2007 | q1 · theoretical · r3 | i? | [In one trial, task-centered Entrepreneur course students analyzed a new business as well a](entrepreneur-course-trial-matches-business-majors.md) (supports) |
 | [Faramarz Samifanni 2020](https://doi.org/10.5539/elt.v13n3p100) | q1 · review · r2 | i? | [Meaningful L2 learning is achieved through a conducive environment and authentic tasks and](authentic-tasks-meaningful-l2-learning.md) (supports) |
 | [Liang 2026](https://doi.org/10.3389/fneur.2026.1915268) | q2 · qualitative · r3 | i? | [Specialty nurses and their trainers reported that the closer training content is to authen](contextualized-teaching-facilitates-transfer.md) (supports) |
+| [Melo 2018](https://doi.org/10.12973/iji.2018.1118a) | q2 · causal · r2 | i? | [9th-grade students taught electrical circuits with a 4C/ID-based digital learning environm](4cid-digital-environment-better-transfer-than-conventional.md) (supports) |
+| [Sabitova 2026](https://doi.org/10.3390/educsci16101617) | q2 · causal · r2 | i2; i? | [IT undergraduates taught with Challenge-Based Learning combined with the 4C/ID model score](cbl-4cid-improves-case1-performance-kazakhstan.md) (supports) |
+| [Leppink 2015](https://doi.org/10.1007/s40037-015-0192-x) | q2 · review · r2 | i? | [A whole-task hypothesis-driven physical examination with somewhat higher intrinsic cogniti](hdpe-whole-task-higher-intrinsic-load-better-diagnostic-reasoning.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -97,7 +100,7 @@ The meta-analysis is indirect evidence. It compares complete 4C/ID courses with 
 - [Chicago classrooms with high-quality authentic intellectual assignments showed greater one-year ITBS gains than classrooms with low-quality assignments](authentic-assignments-greater-itbs-gains.md) — the general claim this finding bears on, with the studies behind it
 
 - [In one experiment with 18 class sections (256 undergraduates), computer-based lesson versions that included practice with feedback produced significantly higher posttest scores than versions without practice](practice-presence-raises-cbi-posttest-achievement.md) — the general claim this finding bears on, with the studies behind it
-- [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](part-task-practice-reduces-load-for-novices.md)
+- [Learners new to a complex task tend to rate its load or complexity lower when they study its parts before the whole, with mixed results on tests](part-task-practice-reduces-load-for-novices.md)
 - [Pretraining learners on a system's key parts and terms before the main lesson improved knowledge and real-world transfer in one VR experiment, and is reported second-hand to improve learning in multimedia studies](pretraining-improves-transfer.md) — related
 - [Skill develops through engaging in the target activity itself; drill of isolated components serves only to perfect what is already in place](skill-develops-through-engagement-not-drill.md) — related
 - [Four interrelated components are essential in blueprints for complex learning](four-components-essential-complex-learning-blueprints.md) — related

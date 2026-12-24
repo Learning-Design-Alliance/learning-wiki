@@ -44,8 +44,9 @@ Visual analysis of the teams' Making-Process-Rugs in Fig. 1, a hedges-level obse
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In engineering and technology courses, small-group learning showed larger average gains over lecture in studies with self-selected or random groups than in those with ability groups, and with groups of three to five than with pairs](group-formation-and-size-moderate-small-group-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Student teams differed markedly in their application of computer engineering and product design practices and in their share of off-task activity](claim-team-variation-off-task.md) — related
 - [In seventh-grade teams' collaborative making, talk and work with materials were intertwined, an editorial reports of a qualitative study](making-team-success-coordination-entanglement.md) — related
 - [A shared epistemic object let a team with substantial off-task time (UrPo) still complete a successful co-invention](shared-object-regrouping-after-off-task.md) — related

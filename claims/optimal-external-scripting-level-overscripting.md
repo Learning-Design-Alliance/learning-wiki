@@ -43,8 +43,9 @@ Study supporting the optimal external scripting level principle: "Forty-eight st
 
 ## Discussion
 
-
 ## Related Claims
+
+- [CSCL scripts have a small significant positive effect on domain learning compared to unstructured collaborative learning](cscl-scripts-small-positive-domain-learning-effect.md) — the general claim this finding bears on, with the studies behind it
 - [External collaboration scripts improve CSCL discourse and knowledge building compared to unstructured CSCL](external-scripts-improve-cscl-discourse.md) — related
 - [The script level a CSCL script mainly targets does not significantly moderate its effects on domain-specific knowledge or collaboration skills](script-level-moderator-not-significant.md) — reports the opposite
 - [Effects of fading external collaboration scripts are mixed and depend on securing continuous application of the scripted strategy](fading-external-scripts-mixed-effects.md) — related

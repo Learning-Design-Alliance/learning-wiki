@@ -46,5 +46,5 @@ Problems in the article itself, found on checking this page against it: The abst
 
 ## Related Claims
 - [Subject-verb agreement scores were significantly higher after five days of ChatGPT practice than before it, in one group with no comparison (Wilcoxon p < .001)](wilcoxon-significant-improvement-chatgpt-grammar.md) — possibly the same claim (merge candidate)
-- [CG-based form-focused instruction is at least moderately effective in fostering mostly explicit grammatical knowledge of the English present tense/progressive](cg-instruction-effective-explicit-grammar-knowledge.md) — related
+- [Cognitive-grammar-based instruction raised Polish senior high school students' mostly explicit knowledge of the English present simple and progressive, but the traditionally taught group gained more by the first posttest](cg-instruction-effective-explicit-grammar-knowledge.md) — related
 - [EFL learners' oral-proficiency interview scores rose significantly from pretest to posttest within the flipped, unplugged, and textbook-based groups](all-three-instructions-improved-oral-proficiency.md) — related

@@ -45,8 +45,9 @@ End-of-year CLASS observations in the REDI randomized controlled trial of 44 Hea
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Only three reviewed SEL studies measured classroom-level outcomes, and effects on CLASS-measured classroom environments ranged from moderate to large](sel-classroom-level-class-effects.md) — the general claim this finding bears on, with the studies behind it
 - [REDI intervention effects on teaching quality are similar for lead and assistant teachers.](redi-effects-similar-lead-assistant-teachers.md) — related
 - [The REDI intervention improves classroom management, especially proactive-preventive strategies.](redi-improves-classroom-management.md) — related
 - [The REDI preschool SEL enrichment reduced high school behavior problems (d = 0.27) and emotional symptoms (d = 0.41) 14 years later in an RCT of Head Start classrooms.](redi-preschool-sel-reduced-high-school-symptoms.md) — related

@@ -61,6 +61,20 @@ Qualitative transcript excerpts from the think-aloud activity "span four diﬀer
 
 > "Examples are provided that span four diﬀerent aspects of model- ing in relation to the measurement tools: construction, identiﬁcation of assumptions and limitations, interpretation of data, and revision."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do physics students reason with models while they work with equipment and data?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (5 qualitative), `q1`–`q2`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Benjamin M. Zwickl 2014](https://doi.org/10.48550/arxiv.1410.0881) | q2 · qualitative · r2 | i? | this claim |
+| [Dimitri R. Dounas-Frazer 2016](https://doi.org/10.1103/physrevphyseducres.12.010137) | q1 · qualitative · r3 | i? | [All eight student pairs repairing a faulty circuit used model-based reasoning, whether in ](model-based-reasoning-during-troubleshooting.md) (supports) |
+| [A. M. Phillips 2023](https://doi.org/10.1103/physrevphyseducres.19.010121) | q1 · qualitative · r2 | i? | [Content analysis of student work shows students engaged in complex, non-linear maneuvers b](students-engage-nonlinear-computational-modeling-practices.md) (supports) |
+| [Laura Ríos 2019](https://doi.org/10.1103/physrevphyseducres.15.010140) | q2 · qualitative · r3 | i? | [Upper-division students working on an op-amp circuit spent the most time making measuremen](students-most-time-measurements-comparisons-revisions.md) (qualifies) |
+| [Jacob T. Stanley 2017](https://doi.org/10.1103/physrevphyseducres.13.020127) | q2 · qualitative · r3 | i? | [In two of three lab activities the comparison step was the least documented component of t](comparison-step-least-documented-unsophisticated-criteria.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
@@ -68,7 +82,7 @@ Qualitative transcript excerpts from the think-aloud activity "span four diﬀer
 - [Measurement](../learner-variables/measurement.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Troubleshooting in the lab can become rapid model-based reasoning cycles of qualitative prediction and test](model-based-troubleshooting-episodes.md) — related
+- [In think-aloud interviews, some physics students' troubleshooting in the lab took the form of rapid cycles of qualitative prediction and measurement](model-based-troubleshooting-episodes.md) — related
 - [Preliminary observation: in a short lab activity students spent about twice as much time on measurement tools as on the physical system, and students who did not articulate model simplifications struggled to connect to limitations](preliminary-measurement-tool-time-twice-physical-system.md) — related
 - [The framework reliably captures and differentiates students' model-based reasoning in think-aloud lab interviews](framework-captures-and-differentiates-student-reasoning.md) — a broader claim this one bears on
 - [An explicit emphasis on modeling gives labs a natural way to integrate systematic-error analysis through model assumptions, idealizations, and refinement](modeling-integrates-systematic-error-analysis.md) — related

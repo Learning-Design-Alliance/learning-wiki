@@ -43,8 +43,9 @@ Randomised controlled two-armed simulation trial (Study 1, primary endpoint) wit
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Video-based teaching interventions significantly improved surgical knowledge or skills in 14 of 22 included studies](video-based-surgical-education-improves-skills-14-of-22.md) — the general claim this finding bears on, with the studies behind it
 - [Combining instructional video and self-study immediately before testing yields equally high scores regardless of sequence](immediate-video-self-study-combination-sequence-null.md) — related
 - [Skill scores decline within seven days after video-based acquisition, while self-study after an initial low score raises performance](skill-decline-seven-days-after-video.md) — related
 - [Watching a five-minute instructional video immediately before the first clinical UC performance does not significantly improve performance compared with no preparation](pre-performance-video-no-significant-gain-uc.md) — related

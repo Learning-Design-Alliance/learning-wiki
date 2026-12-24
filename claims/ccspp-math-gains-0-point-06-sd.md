@@ -43,8 +43,9 @@ Matched difference-in-differences analysis of first-cohort CCSPP schools versus 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reformed elementary schools made significant test-score improvements versus matched comparison schools, with gains growing gradually over four years](chicago-turnaround-elementary-test-score-gains-gradual.md) — the general claim this finding bears on, with the studies behind it
 - [By 2023–24, CCSPP Cohort 1 community schools' math and ELA scores exceeded their prepandemic achievement levels, an outcome not observed in comparable non-CCSPP schools](ccspp-cohort1-exceeded-prepandemic.md) — related
 - [ELA gains in CCSPP schools (0.05 SD) were not statistically significant overall but were significant for English learners and, at p < 0.10, for socioeconomically disadvantaged and Black students](ccspp-ela-gains-subgroup-significant-only.md) — related
 - [Schools with the greatest chronic absence reductions showed the largest achievement gains, with attendance improvement associated with a near doubling of the math effect](ccspp-attendance-gains-linked-achievement.md) — related

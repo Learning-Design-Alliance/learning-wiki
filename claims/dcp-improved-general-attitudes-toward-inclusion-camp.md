@@ -43,8 +43,9 @@ A 2x2 repeated measures ANOVA on general attitude scores of 387 campers found si
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Korean elementary students' perceptions, attitudes and behavior toward people with disabilities improved after disability simulation programs, with a pooled d of .80 drawn mostly from pre-post comparisons without a control group](disability-simulation-elementary-korea-overall-effect-d-080.md) — the general claim this finding bears on, with the studies behind it
 - [Simulated disability sport activities (wheelchair basketball, wheelchair rugby, boccia) were perceived by the authors as the most important activities leading to positive attitude change](simulated-disability-sports-most-important-activity.md) — related
 - [Adapted basketball sessions significantly increase empathy scores in adolescent girls with overweight, while classic basketball produces no significant change](adapted-basketball-empathy-increase-overweight-girls.md) — related
 - [Self-reported empathy was higher after a 12-week values-guided basketball program than after conventional physical education, where it did not change significantly](basketball-intervention-improves-empathy.md) — related

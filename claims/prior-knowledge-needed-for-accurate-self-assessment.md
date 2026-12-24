@@ -104,7 +104,7 @@ Open questions: how much prior knowledge is "enough" for calibration in a given 
 - [Self-regulated learning](../theories/self-regulated-learning.md) — the theoretical frame in which accurate monitoring drives effective study decisions
 - [Expertise reversal effect](../theories/expertise-reversal-effect.md) — the competence-dependent meaning of self-assessment cues explains why calibration fails for novices
 - [Only a minority of self-reported CLT-familiar teachers could identify the three types of cognitive load](minority-identify-three-load-types.md) — a narrower finding that bears on this claim
-- [Self Assessment Accuracy Is Low Without Training](self-assessment-accuracy-is-low-without-training.md) — related
+- [Students' self-assessments vary widely in accuracy, and studying modeled examples of self-assessment makes them more accurate](self-assessment-accuracy-is-low-without-training.md) — related
 - [Metacognitive strategy instruction, which includes comprehension monitoring, improves academic performance by a medium amount, and in one non-randomised study comprehension-monitoring training raised low achievers' reading scores](self-monitoring-comprehension-improves-learning.md) — related
 - [Self-efficacy judgments correspond less well to behavior in learning settings than in performance settings](self-efficacy-accuracy-lower-in-learning-settings.md) — related
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](self-monitoring-improves-self-regulation.md) — related

@@ -13,6 +13,38 @@
         [
           "brief-intervention-empathic-discipline-cuts-suspensions",
           "~"
+        ],
+        [
+          "low-teacher-contact-motivation-decline",
+          "~"
+        ],
+        [
+          "teacher-relationships-moderate-displaced-student-gains",
+          "+"
+        ],
+        [
+          "tcb-emotion-performance-correlations",
+          "+"
+        ],
+        [
+          "strong-student-tutor-relationships-key-to-tutoring-success",
+          "+"
+        ],
+        [
+          "teacher-conflict-undermines-achievement",
+          "~"
+        ],
+        [
+          "closeness-benefits-concurrent-not-prospective",
+          "~"
+        ],
+        [
+          "blueprint-larger-groups-scores-up-relationships-weaker",
+          "~"
+        ],
+        [
+          "teacher-emotional-support-stress-only",
+          "-"
         ]
       ]
     },
@@ -63,6 +95,14 @@
         [
           "reward-effects-hold-across-individual-tasks",
           "~"
+        ],
+        [
+          "superfluous-extrinsic-incentives-undermine-later-interest",
+          "+"
+        ],
+        [
+          "post-training-near-transfer-effort-vs-performance-only",
+          "~"
         ]
       ]
     },
@@ -89,6 +129,194 @@
         [
           "auto-updates-drew-users-from-explanations",
           "+"
+        ]
+      ]
+    },
+    {
+      "hub": "overall-engagement-achievement-r269",
+      "question": "Do students who are more engaged also achieve more?",
+      "members": [
+        [
+          "engagement-and-study-process-predict-gpa-pes-students",
+          "+"
+        ],
+        [
+          "full-participation-predicts-final-scores",
+          "+"
+        ],
+        [
+          "content-engagement-predicts-learning-outcome",
+          "+"
+        ],
+        [
+          "participation-preparatory-exercises-predicts-exam-grade",
+          "+"
+        ],
+        [
+          "engaged-concentration-frustration-positive-outcomes",
+          "+"
+        ],
+        [
+          "active-engagement-achiever-most-courses",
+          "~"
+        ],
+        [
+          "relative-weights-engagement-correlates",
+          "~"
+        ],
+        [
+          "deep-learning-scale-no-caap-critical-thinking-relationship",
+          "-"
+        ],
+        [
+          "no-correlation-motivation-learning-gain",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "game-engagement-higher-without-learning-gain",
+      "question": "Does a lesson that learners find more engaging or enjoyable also teach them more?",
+      "members": [
+        [
+          "emotional-feedback-engaging-not-performance",
+          "+"
+        ],
+        [
+          "tbl-engagement-not-better-outcomes",
+          "+"
+        ],
+        [
+          "instructor-presence-effect-liking-learning-dissociation",
+          "+"
+        ],
+        [
+          "clickers-raise-attendance-not-scores-astronomy",
+          "+"
+        ],
+        [
+          "immersion-cost-benefit-transfer-motivation",
+          "~"
+        ],
+        [
+          "alc-engagement-increased",
+          "~"
+        ],
+        [
+          "engagement-satisfaction-correlate-with-vr-skill-gains",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "tbl-higher-engagement-than-lbl",
+      "question": "Are students more engaged in team-based, flipped or project classes than in lectures?",
+      "members": [
+        [
+          "tbl-higher-student-engagement-than-lectures",
+          "+"
+        ],
+        [
+          "tbl-improves-engagement",
+          "+"
+        ],
+        [
+          "tbl-higher-engagement-peer-interaction-than-lecture",
+          "+"
+        ],
+        [
+          "spoc-eil-higher-engagement-than-lbl",
+          "+"
+        ],
+        [
+          "flipped-classroom-higher-engagement-gondar",
+          "+"
+        ],
+        [
+          "fpbl-total-engagement-significant-effects",
+          "+"
+        ],
+        [
+          "ai-flipped-classroom-behavioral-engagement-null",
+          "~"
+        ],
+        [
+          "flipped-classroom-pe-qualitative-gains-null-quantitative",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "goal-setting-improves-performance",
+      "question": "Does a specific, challenging goal raise performance over no goal or a vague 'do your best'?",
+      "members": [
+        [
+          "specific-difficult-goals-lead-to-higher-performance",
+          "+"
+        ],
+        [
+          "implementation-intentions-improve-goal-attainment",
+          "+"
+        ],
+        [
+          "process-goals-outperform-outcome-goals-for-novices",
+          "~"
+        ],
+        [
+          "goal-intention-alone-insufficient-for-achievement",
+          "~"
+        ],
+        [
+          "young-children-set-goals-sdlmi-achieve",
+          "+"
+        ],
+        [
+          "proximal-goals-feedback-peer-models-build-learning-efficacy",
+          "~"
+        ],
+        [
+          "learning-plans-effects-limited-goal-setting",
+          "~"
+        ],
+        [
+          "reflective-goal-setting-increases-course-credits",
+          "+"
+        ],
+        [
+          "goal-setting-increases-elementary-math-fact-fluency",
+          "+"
+        ],
+        [
+          "goal-specificity-difficulty-performance-d-0-4441",
+          "+"
+        ],
+        [
+          "goal-setting-moderate-effect-size",
+          "+"
+        ],
+        [
+          "goal-setting-intervention-boosts-ects-credits",
+          "+"
+        ],
+        [
+          "goal-setting-training-improves-english-performance-enugu",
+          "+"
+        ],
+        [
+          "word-targets-increase-treatment-reading-amount",
+          "+"
+        ],
+        [
+          "smart-goal-setting-groups-differ-from-control-retention-soccer-pass-novices",
+          "+"
+        ],
+        [
+          "smart-goal-setting-no-group-by-phase-effect-acquisition-soccer-pass-novices",
+          "-"
+        ],
+        [
+          "goal-condition-null-on-performance-and-other-outcomes",
+          "-"
         ]
       ]
     }

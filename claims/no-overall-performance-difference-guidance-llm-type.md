@@ -40,14 +40,15 @@ Primary outcome analysis of the Prolific randomized controlled trial (N=356): Kr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Across the reviewed corpus, explanation-first and solution-withholding designs, graduated hints, and test- and rubric-grounded assessment are consistently associated with more positive reported outcomes than unconstrained chat interfaces](genai-design-patterns-outcome-valence.md) — the general claim this finding bears on, with the studies behind it
 - [Theory-guided five-step prompting of AI interaction improves open-ended explanation performance in construction education review, while unprompted AI access alone does not](structured-prompting-improves-open-ended-ai-learning.md) — reports the opposite
 - [Prompted, unprompted, and slide-based learning conditions yield statistically comparable multiple-choice performance](no-multiple-choice-difference-prompted-ai-learning.md) — related
 - [Prompting underspecified responses improves children's performance on both local and global coherence inference questions at all ages](prompting-improves-inference-performance.md) — reports the opposite
 - [AI support can improve task performance while weakening users' metacognitive accuracy and leaving their own reasoning unimproved](ai-performance-metacognition-dissociation.md) — related
 - [Metacognitive prompting did not significantly change the overall frequency of metacognitive SRL activities, though prompted learners showed more domain-general metacognitive SRL activities](prompting-no-overall-srl-frequency-difference.md) — related
-- [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — reports the opposite
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](metacognitive-prompts-improve-learning.md) — reports the opposite
 - [Prompted AI-supported learning raises overall post-test scores above both slide-based and unprompted AI conditions](prompted-ai-raises-overall-post-test-score.md) — reports the opposite
 - [All models perform better on structured output tasks than on open-ended competencies, with significant per-model differences across competencies](l2-bench-structured-vs-open-ended-competencies.md) — related
 - [Prompting patterns were unrelated to task performance but understanding-driven prompters with high-quality prompts showed significantly greater learning gains](understanding-driven-prompting-predicts-learning.md) — related

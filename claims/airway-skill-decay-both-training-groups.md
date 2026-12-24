@@ -43,8 +43,11 @@ Skill-retention analysis of three studies evaluating BMV, DL and cricoid pressur
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Procedural skill performance declines significantly from immediately after simulation to 6 months after training](skill-decay-6-months-after-simulation.md) — the general claim this finding bears on, with the studies behind it
+
+- [Trained skills show substantial loss over periods of nonuse, with decay growing from near zero immediately after training to over one standard deviation after more than a year](substantial-skill-loss-with-nonuse.md) — the general claim this finding bears on, with the studies behind it
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — related
 - [Just-in-time e-learning boosters immediately before procedures improved neonatal intubation knowledge and some performance measures](jit-elearning-booster-improves-intubation-knowledge-performance.md) — related
 - [Simulation-based training shows no significant benefit over non-simulation based training for knowledge acquisition in airway management](sbt-no-knowledge-benefit-airway.md) — related

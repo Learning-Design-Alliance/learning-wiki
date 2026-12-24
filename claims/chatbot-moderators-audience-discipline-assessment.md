@@ -45,6 +45,6 @@ Authors' interpretive discussion (not a tested moderator analysis in this paper)
 Problems in the article itself, found on checking this page against it: The pooled g of 2.41 rests on implausibly large study effects (g = 5.94, 4.53 and 3.64; one of 19.283 was excluded), with I² = 97.67% and a significant Egger's test (p = 0.0003).
 
 ## Related Claims
-- [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) — reports the opposite
+- [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](argumentation-improves-reasoning.md) — reports the opposite
 - [Younger children in the BB condition showed larger learning gains, consistent with inquiry-based learning benefiting low-prior-knowledge learners](younger-children-larger-gains-bb.md) — reports the opposite
 - [Within university disciplines, ARS effects on exam scores are larger for Pure Soft and Applied Hard sciences, with no significant effect for Applied Soft sciences](ars-university-discipline-moderator-pure-soft-applied-hard.md) — related

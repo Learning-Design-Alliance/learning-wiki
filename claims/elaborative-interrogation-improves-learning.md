@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Elaborative Interrogation Improves Learning
+title: "Asking learners why a stated fact is true helps memory in some studies but not others, and evidence from classrooms is limited"
 status: review
 generated:
   by: claude/unspecified
@@ -38,11 +38,11 @@ sources:
     rigour: 2
 ---
 
-# Elaborative Interrogation Improves Learning
+# Asking learners why a stated fact is true helps memory in some studies but not others, and evidence from classrooms is limited
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r2`, 1 review `r?` · `q3`
-> **Currency** · newest study 2019 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 Elaborative interrogation — prompting learners to answer "why is this true?" or "why does this make sense?" about factual statements — supports learning by connecting new material to prior knowledge.
 
@@ -83,7 +83,7 @@ Kühl, T., & Bertrams, A. (2019). Is Learning With Elaborative Interrogation Les
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does answering 'why is this true?' about each statement improve memory and understanding of it over reading it, and when does it not?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 review), `q2`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does answering 'why is this true?' about each statement improve memory and understanding of it over reading it, and when does it not?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **6 distinct studies** (5 causal, 1 review), `q2`–`q3`, 2 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -92,6 +92,7 @@ Kühl, T., & Bertrams, A. (2019). Is Learning With Elaborative Interrogation Les
 | [Kühl and Bertrams 2019](https://doi.org/10.3389/fpsyg.2019.00707) | q3 · causal · r2 | i? | this claim |
 | Woloshyn 1992 | q3 · causal · r2 | i? | [Elaborative interrogation instructions produce better recall and recognition of science fa](elaborative-interrogation-improves-science-fact-learning.md) (supports); [Elaborative-interrogation learning gains are durable, with performance maintained up to si](durable-elaborative-interrogation-gains-six-months.md) (supports); [Elaborative-interrogation students are less confident in their incorrect recognition selec](elaborative-interrogation-reduces-confidence-in-errors.md) (supports); [The quality of elaborative-interrogation answers had little effect on retention; even fail](response-quality-little-effect-on-elaborative-interrogation-retention.md) (qualifies); [Elaborative interrogation produced greater pretest-to-posttest gains on items about common](elaborative-interrogation-improves-misbelief-items-pretest-posttest.md) (supports) |
 | [Clinton 2016](https://doi.org/10.1080/00220973.2015.1048847) | q3 · causal · r2 | i?; i2; i3 | [Answers to elaborative interrogation questions were mostly poor in quality, and answer qua](elaborative-interrogation-answer-quality-poor-correlates-with-posttest.md) (qualifies); [Elaborative interrogation increased perceived difficulty and time spent with the lesson](elaborative-interrogation-increases-difficulty-and-time-on-lesson.md) (qualifies); [Elaborative interrogation produced lower posttest accuracy than reading the lesson twice i](elaborative-interrogation-lower-posttest-than-read-twice-posterior-probability.md) (counts against) |
+| Clinton 2013 | q2 / q3 · causal · r2 | i2; i? | [For undergraduates who missed the pretest problem, reading a probability lesson twice led ](read-twice-beats-questioning-pretest-incorrect.md) (counts against); [Undergraduates answered only about half of embedded questions correctly and gave mostly in](poor-question-answer-quality-elaborative-interrogation-correlation.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

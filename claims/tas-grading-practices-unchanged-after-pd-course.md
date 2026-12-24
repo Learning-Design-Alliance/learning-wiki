@@ -43,8 +43,9 @@ End-of-semester homework grading by the 15 TAs without a rubric, compared to Wee
 
 ## Discussion
 
-
 ## Related Claims
+
+- [CPD programs extending beyond short-term interventions, with follow-up sessions and embedded support, are more likely to impact teaching practices](cpd-long-term-engagement-impact.md) — the general claim this finding bears on, with the studies behind it
 - [Rubric-based instructional activities were insufficient to change TAs' grading practices, partly due to past educational experiences and departmental context](rubric-activities-insufficient-to-change-ta-grading.md) — possibly the same claim (merge candidate)
 - [TAs' grading scores on the two solutions did not change significantly after the PD grading activities and one semester of TA experience](tas-grading-unchanged-after-pd-and-semester.md) — possibly the same claim (merge candidate)
 - [Physics TAs more often graded the minimally reasoned solution SSE higher than the elaborated solution SSD, and average grades did not change significantly from semester start to end in one group measured before and after one semester of teaching experience and TA professional development](ta-grading-practices-unchanged-after-pd.md) — related

@@ -82,8 +82,9 @@ Descriptive questionnaire analysis of team participation across the three events
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teams in one two-day hackathon faced cognitive, motivational, emotional, behavioral and external challenges that hampered teamwork](hackathon-teamwork-challenges-sixteen-general-seven-types.md) — the general claim this finding bears on, with the studies behind it
 - [In an online cybersecurity course, students attribute learning benefits, teamwork support, and maintained participation and interest to a series of integrated online hackathon interventions](hackathon-interventions-perceived-learning-teamwork.md) — a broader claim this one bears on
 - [Teams were largely unfamiliar with each other, and high grade teams reported relatively higher team familiarity than teams in other grade groups](team-familiarity-higher-high-grade-teams.md) — related
 - [Nurses' evaluation scores of ED physicians' non-clinical skills rose significantly between the first and second evaluation cycles, then fell significantly by the third, with no significant difference between the first and third cycles](nurse-evaluation-scores-rose-then-fell-three-cycles.md) — related

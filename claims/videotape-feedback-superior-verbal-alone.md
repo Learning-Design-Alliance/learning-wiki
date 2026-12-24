@@ -43,8 +43,9 @@ The review reports on Ozcakar's randomized two-group pre-post comparison (n = 52
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In surgical training, video-based coaching produces significantly larger improvement in technical skill from baseline to final assessment than control conditions](vbc-larger-change-scores-baseline.md) — the general claim this finding bears on, with the studies behind it
 - [No significant between-group differences in assessor-rated scores were found at either interview](no-between-group-assessor-differences.md) — reports the opposite
 - [Verbal feedback alone produced no significant improvement in assessor-rated scores except for the history taking ability score](verbal-feedback-alone-limited-gains.md) — related
 - [Student self-assessment gains showed an almost opposite pattern to assessor ratings, rising significantly in the control group but not the video-feedback group](self-assessment-opposite-pattern.md) — related

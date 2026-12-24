@@ -43,8 +43,9 @@ Authors' interpretation in the discussion comparing their unsupervised practice 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one experiment with 18 class sections (256 undergraduates), computer-based lesson versions that included practice with feedback produced significantly higher posttest scores than versions without practice](practice-presence-raises-cbi-posttest-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [One-day distributed and weekly distributed practice schedules produce no difference in bronchoscopy skills acquisition on a simulator](bjerrum-no-difference-one-day-vs-weekly-spaced-bronoscopy.md) — related
 - [Both AI-trained and expert-tutor-trained physicians improved significantly on most performance metrics from pre- to post-training](both-training-methods-improve-bronchoscopy-performance.md) — related
 - [AI-trained physicians perform the final test bronchoscopy significantly faster (shorter procedure time) than expert-tutor-trained physicians](ai-trained-shorter-procedure-time-bronchoscopy.md) — related

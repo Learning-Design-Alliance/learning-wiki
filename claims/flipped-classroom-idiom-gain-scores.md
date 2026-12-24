@@ -44,6 +44,8 @@ Gain-score analysis in the same quasi-experiment, used to allow for the flipped 
 Problems in the article itself, found on checking this page against it: The engagement effects (d = 5.04 to 10.67 on five Likert subscales, two classes with no overlap) are implausibly large; the authors blame low variance. A pre-intervention engagement survey was given but its results are not reported.
 
 ## Related Claims
+
+- [Flipped language classrooms show a large overall positive effect on language learning outcomes in higher education compared with non-flipped instruction](flipped-language-classrooms-large-overall-effect.md) — the general claim this finding bears on, with the studies behind it
 - [A WeChat-supported flipped class scored higher on a post-test of oral idiom use than a lecture-based class of Chinese undergraduate EFL learners (d = 1.96), but it also started ahead (d = 0.54)](flipped-classroom-higher-idiom-posttest-china.md) — related
 - [Students in a flipped class reported higher academic (d = 5.78) and online engagement (d = 10.47) than students in a lecture-based class](flipped-classroom-academic-engagement-als-oes.md) — related
 - [Both groups improved significantly from pre- to post-test, with a larger within-group gain in the flipped classroom group (d = 1.87 vs. d = 0.86)](within-group-gains-larger-flipped-group.md) — related

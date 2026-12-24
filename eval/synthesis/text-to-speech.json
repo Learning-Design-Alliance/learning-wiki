@@ -57,6 +57,14 @@
         [
           "bimodal-captioned-input-improves-segmentation",
           "+"
+        ],
+        [
+          "ai-mode-outperformed-ait-mode-music-theory",
+          "+"
+        ],
+        [
+          "redundant-onscreen-text-spoken-tutoring-dialog-nonsignificant",
+          "~"
         ]
       ]
     },
@@ -75,6 +83,96 @@
         [
           "repeated-listening-improves-oral-reading-fluency",
           "~"
+        ],
+        [
+          "listening-only-harder-than-reading-modes",
+          "-"
+        ],
+        [
+          "reading-while-listening-beats-reading-only-collocations",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "tts-read-aloud-positive-average-effect-reading-disabilities",
+      "question": "Does hearing a text read aloud help learners who struggle to read it?",
+      "members": [
+        [
+          "dyslexia-text-comprehension-read-aloud-equivalent",
+          "+"
+        ],
+        [
+          "weston-oral-naep-differential-gains",
+          "+"
+        ],
+        [
+          "kosciolek-readaloud-swld-larger-gain",
+          "~"
+        ],
+        [
+          "oral-accommodation-mixed-interaction-support",
+          "~"
+        ],
+        [
+          "decoding-negatively-correlates-tts-gain",
+          "+"
+        ],
+        [
+          "tts-gain-varies-reading-profile-subgroups",
+          "+"
+        ],
+        [
+          "tts-larger-gain-asd-dyslexia-than-asd-only",
+          "+"
+        ],
+        [
+          "tts-gain-question-type-pattern",
+          "~"
+        ],
+        [
+          "study-design-moderator-between-within-subject",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "ai-voice-cloning-similar-satisfaction",
+      "question": "Do learners take to a computer-made voice as well as to a human one?",
+      "members": [
+        [
+          "tts-narration-equivalent-instructor-voice-retrospective",
+          "+"
+        ],
+        [
+          "affect-similar-human-and-ai-video",
+          "+"
+        ],
+        [
+          "podcast-design-barriers-pauses-voice-monotony",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "fluency-outcomes-improved-listening-passage-previewing",
+      "question": "Does listening to a recording of the passage make struggling readers read more fluently themselves?",
+      "members": [
+        [
+          "assisted-audiobook-reading-fluency-gains",
+          "+"
+        ],
+        [
+          "listening-while-reading-mixed-orf-effects",
+          "~"
+        ],
+        [
+          "repeated-listening-improves-oral-reading-fluency",
+          "~"
+        ],
+        [
+          "largest-effects-oral-silent-reading-speed-audiotaped-previewing",
+          "+"
         ]
       ]
     }

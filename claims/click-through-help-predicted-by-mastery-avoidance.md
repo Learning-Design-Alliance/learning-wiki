@@ -46,7 +46,7 @@ Backward-entry logistic regression predicting use of the Click Through Help stra
 
 ## Related Claims
 - [The Direct Solution strategy was negatively predicted by mastery avoidance goals and positively predicted by performance avoidance goals.](direct-solution-predicted-by-mastery-and-performance-avoidance.md) — related
-- [Students' tutor actions conformed to the help-seeking model only 27% of the time, with Clicking Through Hints the most frequent bug (33%)](73-percent-help-seeking-errors-log-analysis.md) — related
+- [Students' tutor actions conformed to the help-seeking model only 27% of the time, with Clicking Through Hints the most frequent bug (33%)](help-seeking-error-rate-73-percent.md) — related
 - [Mastery-approach, performance-approach, and performance-avoidance goals positively predict engagement, while mastery-avoidance goals do not, in AI-assisted English learning](goal-orientations-predict-engagement-ai-efl.md) — related
 - [Five help-seeking strategies were identified in an intelligent tutoring system: Little Help, Click Through Help, Direct Solution, Step By Step, and Quick Solution.](five-help-seeking-strategies-functional-programming-tutor.md) — related
 - [Achievement goal scores did not predict use of the Little Help or Step By Step strategies.](achievement-goals-not-predict-little-help-or-step-by-step.md) — related

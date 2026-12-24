@@ -46,7 +46,7 @@ Independent samples t-test comparing post-test achievement of the experimental C
 
 ## Related Claims
 
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [CCCT participation improved prospective teachers' co-regulation situations (g = 0.512)](ccct-improved-co-regulation.md) — related
 - [Prospective teachers' self-reported attitudes towards cooperativeness were more positive after two weeks of CCCT than before (one group, g = 0.751)](ccct-improved-cooperativeness-attitudes.md) — related
 - [Within-group achievement gains were significant for the CCCT group but not for the control group](ccct-within-group-achievement-gain.md) — a narrower finding that bears on this claim

@@ -41,6 +41,7 @@ Evaluation of fifty real student questions with GPT-3.5, GPT-4o, and FT2, descri
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A general-purpose LLM used as a tutor without pedagogical prompting overwhelmingly provides high assistance, with more than 95% of responses classified as Explaining or Solving](default-llm-tutoring-high-assistance-concentration.md) — the general claim this finding bears on, with the studies behind it
 - [In one 8B tutor model, GRPO alignment cut Mathematical-Knowledge-for-Teaching sentences by about two thirds and raised Exploratory questions about fourfold](alignment-shifts-mkt-collapse-exploratory-surge.md) — related

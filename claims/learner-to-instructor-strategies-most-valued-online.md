@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Online students value learner-to-instructor engagement strategies most among the three interaction categories
-description: Online students value learner-to-instructor engagement strategies most among the three interaction categories
+title: "In one survey of 155 online students, learner-to-instructor engagement strategies seemed to be the most valued of the three interaction types"
+description: "In one survey of 155 online students, learner-to-instructor engagement strategies seemed to be the most valued of the three interaction types"
 id: learner-to-instructor-strategies-most-valued-online
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: "?"
 ---
 
-# Online students value learner-to-instructor engagement strategies most among the three interaction categories
+# In one survey of 155 online students, learner-to-instructor engagement strategies seemed to be the most valued of the three interaction types
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q2`
@@ -40,6 +40,19 @@ Martin, F., & Bolliger, D. U. (2018). Engagement Matters: Student Perceptions on
 Survey-based study in which "One hundred and fifty five students completed a 38-item survey" rating engagement strategies in the three Moore interaction categories; learner-to-instructor strategies "seemed to be most valued among the three categories." No effect size is printed in the available text.
 
 > "One hundred and fifty five students completed a 38-item survey on learner-to-learner, learner-to-instructor, and learner-to-content engagement strategies. Learner-to-instructor engagement strategies seemed to be most valued among the three categories."
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Which kind of interaction do online learners value most: with the teacher, with the content or with each other?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (3 associational, 1 causal), `q2`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Martin 2018](https://doi.org/10.24059/olj.v22i1.1092) | q2 · associational · r? | i? | this claim |
+| [Yang Chunye 2023](https://doi.org/10.1371/journal.pone.0284334) | q2 · associational · r1 | i? | [Students and instructors agreed that teacher-student interaction, practicing problem-solvi](three-shared-valuable-online-efl-elements.md) (supports) |
+| Miyazoe 2010 | q2 · associational · r1 | i? | [Students prioritize teacher interaction for face-to-face learning but content interaction ](interaction-priority-f2f-teacher-online-content.md) (counts against) |
+| [Hauert 2026](https://doi.org/10.1007/s11423-025-10563-1) | q3 · causal · r2 | i2 | [Learner–content interaction was perceived as significantly more helpful for learning than ](learner-content-interaction-perceived-more-helpful-for-learning.md) (qualifies) |
+<!-- synthesis:end -->
 
 ## Discussion
 

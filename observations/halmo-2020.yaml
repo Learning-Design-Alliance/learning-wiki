@@ -1,0 +1,797 @@
+# Halmo et al. (2020): four biochemistry lessons differing in the nature and timing of guidance.
+# Unbalanced incomplete block design: worked examples plus practice and unscaffolded guidance ran in Spring 2018
+# only, scaffolded guidance in Spring 2019 only, productive failure in both. Students were randomly assigned among
+# the conditions of their own semester, so contrasts with scaffolded guidance (other than against productive failure
+# in 2019) cross semesters and are not randomised. `family: other` for that reason; the source does not call it a trial.
+# Table 3's orientation is kept for the mean differences. Cohen's d is printed unsigned and is recorded with
+# the better-scoring condition as the index arm. Its standard error belongs to the mean difference, not to d.
+
+schema_version: 2
+study:
+  key: halmo-2020
+  citation: 'Halmo, S. M., Sensibaugh, C. A., Reinhart, P., Stogniy, O., Fiorella, L., & Lemons, P. P.
+    (2020). Advancing the Guidance Debate: Lessons from Educational Psychology and Implications for Biochemistry
+    Learning. CBE—Life Sciences Education, 19(3), ar41.'
+  doi: 10.1187/cbe.19-11-0260
+  design:
+    family: other
+    design_detail: Four-condition experiment in an unbalanced incomplete block design with semester as
+      the block. Students who completed the pretest were randomly assigned to one of the conditions tested
+      in their semester (three in Spring 2018, two in Spring 2019). Only productive failure ran in both.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext (PubMed Central text)
+  verification: unverified
+appears_in:
+- claim: guidance-improves-inquiry-learning-outcomes
+  bearing: qualifies
+  anchor: halmo-et-al-2020
+evidence_base:
+  unit: participants
+  size:
+    value: 189
+    unit: participants
+  additional_sizes:
+  - value: 123
+    unit: participants
+    note: 'Spring 2018: completed the whole study (41 worked examples, 40 productive failure, 42 unscaffolded
+      guidance)'
+  - value: 66
+    unit: participants
+    note: 'Spring 2019: completed the whole study (38 productive failure, 28 scaffolded guidance)'
+  population:
+    description: Undergraduates at a research-intensive university in the southeastern United States,
+      recruited at the end of Introductory Biology (2018 and 2019) or Modern Organic Chemistry I (2019),
+      the prerequisites for introductory biochemistry. Volunteers, disproportionately female; below the
+      mean of the 913 students used to calibrate the knowledge test.
+    age: unreported
+  context:
+    setting: One 35- to 45-minute lesson on the physical basis of noncovalent interactions in a SCALE-UP
+      classroom, outside the regular course; extra credit (2018) or $25 (2019). One author taught all
+      2018 lessons and a different, trained instructor taught both 2019 lessons.
+  arms:
+  - id: worked-examples-plus-practice
+    description: Instructor presented a worked example solution, then students practised a similar problem
+      alone and compared solutions with two neighbours; two rounds. No help during practice.
+    size:
+      value: 41
+      unit: participants
+    elements:
+    - term: worked examples plus practice
+      anchors:
+      - elements/worked-examples
+    dose:
+      amount: 35-45
+      unit: minutes
+      detail: one lesson
+  - id: productive-failure
+    description: Students explored the four problems at their table and generated as many solutions as
+      they could while staff prompted without correcting; the instructor then built on their ideas and
+      presented two worked examples.
+    size:
+      value: 78
+      unit: participants
+    elements:
+    - term: productive failure
+      anchors:
+      - strategies/productive-failure
+    dose:
+      amount: 35-45
+      unit: minutes
+      detail: one lesson
+    implementation_notes:
+    - 40 students in Spring 2018 and 38 in Spring 2019; two learning assistants in 2018, one in 2019
+  - id: unscaffolded-guidance
+    description: 'Guided inquiry without scaffolded materials: students worked on the same four problems
+      at their tables for the whole lesson while the instructor and two learning assistants answered questions,
+      prompted, or explained where prior knowledge was missing.'
+    size:
+      value: 42
+      unit: participants
+    elements:
+    - term: guided inquiry, unscaffolded guidance
+      anchors:
+      - elements/guided-inquiry
+    dose:
+      amount: 35-45
+      unit: minutes
+      detail: one lesson
+    implementation_notes:
+    - Spring 2018 only
+    - The source notes that only some students requested help
+  - id: scaffolded-guidance
+    description: 'Guided inquiry with scaffolded materials: 24 problems that broke the same four problems
+      into parts running from simple to complex, with support that faded, plus the instructor and four
+      learning assistants interacting as in the unscaffolded condition.'
+    size:
+      value: 28
+      unit: participants
+    elements:
+    - term: guided inquiry, scaffolded guidance
+      anchors:
+      - elements/guided-inquiry
+      - elements/fading-scaffolding
+    dose:
+      amount: 35-45
+      unit: minutes
+      detail: one lesson
+    implementation_notes:
+    - Spring 2019 only
+comparisons:
+- id: omnibus-four-conditions
+  kind: other
+  index_arm:
+  - worked-examples-plus-practice
+  - productive-failure
+  - scaffolded-guidance
+  reference_arm: unscaffolded-guidance
+  description: Omnibus test of all four conditions, semester as block. Not a pairwise contrast.
+- id: sg-vs-ug
+  kind: between-groups
+  index_arm: scaffolded-guidance
+  reference_arm: unscaffolded-guidance
+  description: Scaffolded against unscaffolded guided inquiry; across semesters, not randomised.
+- id: we-vs-ug
+  kind: between-groups
+  index_arm: worked-examples-plus-practice
+  reference_arm: unscaffolded-guidance
+  description: Worked examples plus practice against unscaffolded guidance; both Spring 2018.
+- id: pf-vs-ug
+  kind: between-groups
+  index_arm: productive-failure
+  reference_arm: unscaffolded-guidance
+  description: Productive failure (both semesters) against unscaffolded guidance (Spring 2018).
+- id: pf-vs-sg
+  kind: between-groups
+  index_arm: productive-failure
+  reference_arm: scaffolded-guidance
+  description: Productive failure (both semesters) against scaffolded guidance (Spring 2019).
+- id: pf-vs-we
+  kind: between-groups
+  index_arm: productive-failure
+  reference_arm: worked-examples-plus-practice
+  description: Productive failure (both semesters) against worked examples plus practice (Spring 2018).
+- id: sg-vs-we
+  kind: between-groups
+  index_arm: scaffolded-guidance
+  reference_arm: worked-examples-plus-practice
+  description: Scaffolded guidance against worked examples plus practice; across semesters, not randomised.
+- id: sg-vs-pf-spring-2019
+  kind: between-groups
+  index_arm: scaffolded-guidance
+  reference_arm: productive-failure
+  description: Scaffolded guidance against productive failure among Spring 2019 students only, randomised.
+observations:
+- id: basic-knowledge-omnibus
+  sample:
+    value: 189
+    unit: participants
+  comparison_ref: omnibus-four-conditions
+  outcome:
+    construct: Basic knowledge of noncovalent interactions
+    source_language: basic knowledge performance
+    measure: 19 multiple-choice and multiple true-false items on terminology, use of terms in context
+      and visual representations; same test before and after
+    scale: ability estimate from a two-parameter IRT model, read as a z-score against 913 earlier students
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the lesson
+  result:
+    measure_type: other
+    statistic: F(3, 183) = 0.48
+    p_value: '0.69'
+    model: 'Type II ANCOVA: condition, semester as block, basic knowledge pretest as covariate'
+    interpretation: No significant effect of instruction type.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: we found no significant effect of instruction type on basic knowledge posttest performance,
+    F(3, 183) = 0.48, p = 0.69
+  source_location: Results, basic knowledge test
+- id: near-transfer-omnibus
+  sample:
+    value: 189
+    unit: participants
+  comparison_ref: omnibus-four-conditions
+  outcome:
+    construct: Near-transfer problem solving
+    source_language: near-transfer problem solving
+    measure: Three written predict-and-explain problems like those in the lesson, scored by rubric blind
+      to condition
+    scale: sum over three problems (0 to 7 each) divided by the highest possible score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the lesson
+  result:
+    measure_type: other
+    statistic: F(3, 183) = 5.36
+    p_value: '0.001'
+    model: 'Type II ANCOVA: condition, semester as block, basic knowledge pretest as covariate'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: No effect size is printed for the omnibus test. Condition did not interact with
+    the pretest (F(3, 180) = 1.62, p = 0.19).
+  source_quote: we found a significant effect of instruction type on near-transfer problem-solving performance,
+    F(3, 183) = 5.36, p = 0.001
+  source_location: Results, near-transfer problem solving
+- id: near-transfer-sg-vs-ug-d
+  comparison_ref: sg-vs-ug
+  outcome:
+    construct: Near-transfer problem solving
+    source_language: near-transfer problem solving
+    measure: Three written predict-and-explain problems like those in the lesson, scored by rubric blind
+      to condition
+    scale: sum over three problems (0 to 7 each) divided by the highest possible score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the lesson
+  result:
+    measure_type: cohens_d
+    estimate: 1.08
+    p_value: '0.008'
+    descriptives: adjusted mean difference 0.28, SE 0.09
+    model: 'Type II ANCOVA: condition, semester as block, basic knowledge pretest as covariate; Tukey
+      least-squares means post hoc test'
+    note: The source divides the adjusted group mean difference by the square root of the ANCOVA mean
+      square error.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Scaffolded and unscaffolded guidance ran in different semesters, with different
+    instructors and four against two learning assistants; students were not randomised between them.
+  source_quote: Scaffolded guidance–unscaffolded guidance 0.28 0.09 0.008* 1.08
+  source_location: Table 3
+- id: near-transfer-we-vs-ug-d
+  comparison_ref: we-vs-ug
+  outcome:
+    construct: Near-transfer problem solving
+    source_language: near-transfer problem solving
+    measure: Three written predict-and-explain problems like those in the lesson, scored by rubric blind
+      to condition
+    scale: sum over three problems (0 to 7 each) divided by the highest possible score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the lesson
+  result:
+    measure_type: cohens_d
+    estimate: 0.72
+    p_value: '0.007'
+    descriptives: 'the table prints unscaffolded minus worked examples: adjusted mean difference −0.18,
+      SE 0.06'
+    model: 'Type II ANCOVA: condition, semester as block, basic knowledge pretest as covariate; Tukey
+      least-squares means post hoc test'
+    note: The source divides the adjusted group mean difference by the square root of the ANCOVA mean
+      square error.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Unscaffolded guidance–worked examples plus practice −0.18 0.06 0.007* 0.72
+  source_location: Table 3
+- id: near-transfer-pf-vs-ug-d
+  comparison_ref: pf-vs-ug
+  outcome:
+    construct: Near-transfer problem solving
+    source_language: near-transfer problem solving
+    measure: Three written predict-and-explain problems like those in the lesson, scored by rubric blind
+      to condition
+    scale: sum over three problems (0 to 7 each) divided by the highest possible score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the lesson
+  result:
+    measure_type: cohens_d
+    estimate: 0.65
+    p_value: '0.02'
+    descriptives: adjusted mean difference 0.17, SE 0.06
+    model: 'Type II ANCOVA: condition, semester as block, basic knowledge pretest as covariate; Tukey
+      least-squares means post hoc test'
+    note: The source divides the adjusted group mean difference by the square root of the ANCOVA mean
+      square error.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Productive failure–unscaffolded guidance 0.17 0.06 0.02* 0.65
+  source_location: Table 3
+- id: near-transfer-pf-vs-sg-difference
+  comparison_ref: pf-vs-sg
+  outcome:
+    construct: Near-transfer problem solving
+    source_language: near-transfer problem solving
+    measure: Three written predict-and-explain problems like those in the lesson, scored by rubric blind
+      to condition
+    scale: sum over three problems (0 to 7 each) divided by the highest possible score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the lesson
+  result:
+    measure_type: mean_difference
+    estimate: -0.11
+    unit: proportion of the highest possible score
+    standard_error: 0.06
+    p_value: '0.32'
+    model: 'Type II ANCOVA: condition, semester as block, basic knowledge pretest as covariate; Tukey
+      least-squares means post hoc test'
+    interpretation: Not significant; the source prints no d for it.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: partial
+  source_quote: Productive failure–scaffolded guidance −0.11 0.06 0.32
+  source_location: Table 3
+- id: near-transfer-pf-vs-we-difference
+  comparison_ref: pf-vs-we
+  outcome:
+    construct: Near-transfer problem solving
+    source_language: near-transfer problem solving
+    measure: Three written predict-and-explain problems like those in the lesson, scored by rubric blind
+      to condition
+    scale: sum over three problems (0 to 7 each) divided by the highest possible score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the lesson
+  result:
+    measure_type: mean_difference
+    estimate: -0.02
+    unit: proportion of the highest possible score
+    standard_error: 0.06
+    p_value: '0.99'
+    model: 'Type II ANCOVA: condition, semester as block, basic knowledge pretest as covariate; Tukey
+      least-squares means post hoc test'
+    interpretation: Not significant; the source prints no d for it.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: partial
+  source_quote: Productive failure–worked examples plus practice −0.02 0.06 0.99
+  source_location: Table 3
+- id: near-transfer-sg-vs-we-difference
+  comparison_ref: sg-vs-we
+  outcome:
+    construct: Near-transfer problem solving
+    source_language: near-transfer problem solving
+    measure: Three written predict-and-explain problems like those in the lesson, scored by rubric blind
+      to condition
+    scale: sum over three problems (0 to 7 each) divided by the highest possible score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the lesson
+  result:
+    measure_type: mean_difference
+    estimate: 0.1
+    unit: proportion of the highest possible score
+    standard_error: 0.09
+    p_value: '0.71'
+    model: 'Type II ANCOVA: condition, semester as block, basic knowledge pretest as covariate; Tukey
+      least-squares means post hoc test'
+    interpretation: Not significant; the source prints no d for it.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: partial
+  source_quote: Scaffolded guidance–worked examples plus practice 0.10 0.09 0.71
+  source_location: Table 3
+- id: far-transfer-pf-vs-sg
+  sample:
+    value: 66
+    unit: participants
+  comparison_ref: sg-vs-pf-spring-2019
+  outcome:
+    construct: Far-transfer problem solving
+    source_language: far-transfer problem solving
+    measure: Three written predict-and-explain problems set in contexts not met in the lesson, scored
+      by rubric blind to condition
+    scale: sum over three problems (0 to 7 each) divided by the highest possible score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the lesson
+  result:
+    measure_type: other
+    statistic: F(1, 63) = 0.96
+    p_value: '0.33'
+    model: Type II ANCOVA with basic knowledge pretest as covariate
+    interpretation: No significant effect of instruction type; the source puts the smallest detectable
+      effect of this analysis at 0.37.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: Tested in Spring 2019 only, where students were randomised between these two conditions.
+  source_quote: we found no significant effect of instruction type, F(1, 63) = 0.96, p = 0.33
+  source_location: Results, far-transfer problem solving
+- id: mean-basic-knowledge-we
+  sample:
+    value: 41
+    unit: participants
+  arm_ref: worked-examples-plus-practice
+  outcome:
+    construct: Basic knowledge of noncovalent interactions
+    source_language: basic knowledge performance
+    measure: 19 multiple-choice and multiple true-false items on terminology, use of terms in context
+      and visual representations; same test before and after
+    scale: ability estimate from a two-parameter IRT model, read as a z-score against 913 earlier students
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the lesson
+  result:
+    measure_type: mean
+    estimate: -0.48
+    sd: 0.74
+    unit: IRT ability estimate (z-score), adjusted for pretest
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Worked examples plus practice (n = 41) -0.48 0.74
+  source_location: Table 1
+- id: mean-basic-knowledge-pf
+  sample:
+    value: 78
+    unit: participants
+  arm_ref: productive-failure
+  outcome:
+    construct: Basic knowledge of noncovalent interactions
+    source_language: basic knowledge performance
+    measure: 19 multiple-choice and multiple true-false items on terminology, use of terms in context
+      and visual representations; same test before and after
+    scale: ability estimate from a two-parameter IRT model, read as a z-score against 913 earlier students
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the lesson
+  result:
+    measure_type: mean
+    estimate: -0.61
+    sd: 0.6
+    unit: IRT ability estimate (z-score), adjusted for pretest
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Productive failure (n = 78) -0.61 0.60
+  source_location: Table 1
+- id: mean-basic-knowledge-ug
+  sample:
+    value: 42
+    unit: participants
+  arm_ref: unscaffolded-guidance
+  outcome:
+    construct: Basic knowledge of noncovalent interactions
+    source_language: basic knowledge performance
+    measure: 19 multiple-choice and multiple true-false items on terminology, use of terms in context
+      and visual representations; same test before and after
+    scale: ability estimate from a two-parameter IRT model, read as a z-score against 913 earlier students
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the lesson
+  result:
+    measure_type: mean
+    estimate: -0.48
+    sd: 0.74
+    unit: IRT ability estimate (z-score), adjusted for pretest
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Unscaffolded guidance (n = 42) -0.48 0.74
+  source_location: Table 1
+- id: mean-basic-knowledge-sg
+  sample:
+    value: 28
+    unit: participants
+  arm_ref: scaffolded-guidance
+  outcome:
+    construct: Basic knowledge of noncovalent interactions
+    source_language: basic knowledge performance
+    measure: 19 multiple-choice and multiple true-false items on terminology, use of terms in context
+      and visual representations; same test before and after
+    scale: ability estimate from a two-parameter IRT model, read as a z-score against 913 earlier students
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the lesson
+  result:
+    measure_type: mean
+    estimate: -0.68
+    sd: 0.7
+    unit: IRT ability estimate (z-score), adjusted for pretest
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Scaffolded guidance (n = 28) -0.68 0.70
+  source_location: Table 1
+- id: mean-near-transfer-we
+  sample:
+    value: 41
+    unit: participants
+  arm_ref: worked-examples-plus-practice
+  outcome:
+    construct: Near-transfer problem solving
+    source_language: near-transfer problem solving
+    measure: Three written predict-and-explain problems like those in the lesson, scored by rubric blind
+      to condition
+    scale: sum over three problems (0 to 7 each) divided by the highest possible score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the lesson
+  result:
+    measure_type: mean
+    estimate: 0.63
+    sd: 0.28
+    unit: proportion of the highest possible score, unadjusted
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Worked examples plus practice (n = 41) 0.63 0.28
+  source_location: Table 2
+- id: mean-near-transfer-pf
+  sample:
+    value: 78
+    unit: participants
+  arm_ref: productive-failure
+  outcome:
+    construct: Near-transfer problem solving
+    source_language: near-transfer problem solving
+    measure: Three written predict-and-explain problems like those in the lesson, scored by rubric blind
+      to condition
+    scale: sum over three problems (0 to 7 each) divided by the highest possible score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the lesson
+  result:
+    measure_type: mean
+    estimate: 0.58
+    sd: 0.28
+    unit: proportion of the highest possible score, unadjusted
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Productive failure (n = 78) 0.58 0.28
+  source_location: Table 2
+- id: mean-near-transfer-ug
+  sample:
+    value: 42
+    unit: participants
+  arm_ref: unscaffolded-guidance
+  outcome:
+    construct: Near-transfer problem solving
+    source_language: near-transfer problem solving
+    measure: Three written predict-and-explain problems like those in the lesson, scored by rubric blind
+      to condition
+    scale: sum over three problems (0 to 7 each) divided by the highest possible score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the lesson
+  result:
+    measure_type: mean
+    estimate: 0.44
+    sd: 0.24
+    unit: proportion of the highest possible score, unadjusted
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Unscaffolded guidance (n = 42) 0.44 0.24
+  source_location: Table 2
+- id: mean-near-transfer-sg
+  sample:
+    value: 28
+    unit: participants
+  arm_ref: scaffolded-guidance
+  outcome:
+    construct: Near-transfer problem solving
+    source_language: near-transfer problem solving
+    measure: Three written predict-and-explain problems like those in the lesson, scored by rubric blind
+      to condition
+    scale: sum over three problems (0 to 7 each) divided by the highest possible score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the lesson
+  result:
+    measure_type: mean
+    estimate: 0.66
+    sd: 0.2
+    unit: proportion of the highest possible score, unadjusted
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Scaffolded guidance (n = 28) 0.66 0.20
+  source_location: Table 2
+- id: mean-far-transfer-pf
+  sample:
+    value: 38
+    unit: participants
+  arm_ref: productive-failure
+  outcome:
+    construct: Far-transfer problem solving
+    source_language: far-transfer problem solving
+    measure: Three written predict-and-explain problems set in contexts not met in the lesson, scored
+      by rubric blind to condition
+    scale: sum over three problems (0 to 7 each) divided by the highest possible score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the lesson
+  result:
+    measure_type: mean
+    estimate: 0.51
+    sd: 0.25
+    unit: proportion of the highest possible score, unadjusted
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Productive failure (n = 38) 0.51 0.25
+  source_location: Table 4
+- id: mean-far-transfer-sg
+  sample:
+    value: 28
+    unit: participants
+  arm_ref: scaffolded-guidance
+  outcome:
+    construct: Far-transfer problem solving
+    source_language: far-transfer problem solving
+    measure: Three written predict-and-explain problems set in contexts not met in the lesson, scored
+      by rubric blind to condition
+    scale: sum over three problems (0 to 7 each) divided by the highest possible score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the lesson
+  result:
+    measure_type: mean
+    estimate: 0.58
+    sd: 0.24
+    unit: proportion of the highest possible score, unadjusted
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Scaffolded guidance (n = 28) 0.58 0.24
+  source_location: Table 4
+not_yet_extracted:
+- 'Reliability: Cronbach''s alpha 0.75 (near transfer) and 0.78 (far transfer); average Cohen''s kappa
+  0.74 and 0.76; empirical reliability 0.67 for the basic knowledge test.'
+- 'Pretest differences among conditions: F(3, 184) = 0.19, p = 0.90. Semester block effects, none significant.'

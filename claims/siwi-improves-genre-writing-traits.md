@@ -43,11 +43,12 @@ Second nationwide RCT of SIWI: 50 teachers and 294 deaf students in grades 3–6
 
 ## Discussion
 
-
 ## Learner Variables
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Genre-based instruction produces significantly better post-test writing performance than traditional instruction for Iranian EFL learners](genre-based-instruction-improves-efl-writing-posttest.md) — the general claim this finding bears on, with the studies behind it
 - [SIWI improves grammatical clarity of deaf students' recount writing (WER, d = 0.64), but the effect was not observed for information reports](siwi-improves-recount-grammatical-clarity.md) — related
 - [SIWI improved discourse-level writing traits in both personal narrative and persuasive genres among grade 3-5 d/hh students](siwi-writing-trait-gains-elementary-dhh.md) — related
 - [No statistically significant SIWI effect on the Woodcock–Johnson IV broad written language composite (d = 0.27), unlike the first RCT](siwi-no-effect-broad-written-language.md) — related

@@ -46,7 +46,7 @@ Small-scale first trial of the revised instruction sheet with 18 students (6 gro
 
 ## Related Claims
 - [The majority of students perceived vodcasts as improving understanding of lecture material both as preview and revision tools.](positive-student-perceptions-of-vodcasts-preview-and-revision.md) — related
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — related
 - [More than 80% of non-physics-major students fail to calculate the statistical uncertainty correctly in the gamma-attenuation experiment because they underestimate or ignore background radiation](students-ignore-background-in-uncertainty-calculation.md) — related
 - [Most students misattribute the source of statistical uncertainty in radiation counting to the measuring device rather than to the random nature of the emitted radiation](students-attribute-counting-uncertainty-to-device.md) — related
 - [Students' views about measurement uncertainty, distinct from conceptual understanding, shifted favorably after the transformed course](measurement-uncertainty-views-shift-item-5.md) — related

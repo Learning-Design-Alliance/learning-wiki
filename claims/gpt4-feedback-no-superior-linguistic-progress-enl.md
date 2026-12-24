@@ -45,8 +45,9 @@ Six-week repeated-measures quasi-experiment: experimental group (n = 23) receive
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one small programming course, instructor feedback improved lab scores more than AI feedback; trials in other subjects find a teacher advantage on some outcomes and equivalence on others](instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) — the general claim this finding bears on, with the studies behind it
 - [ENL students were near-evenly split in preference between AI-generated and human tutor feedback](enl-near-even-split-ai-human-feedback-preference.md) — related
 - [Feedback source (human tutor vs GPT-4) had no significant effect on ENL students' posttest writing scores](feedback-source-no-posttest-effect-enl.md) — possibly the same claim (merge candidate)
 - [Students who preferred human tutor feedback cited face-to-face interaction, engagement, follow-up questions, and speaking practice](human-feedback-preference-face-to-face-reasons.md) — related

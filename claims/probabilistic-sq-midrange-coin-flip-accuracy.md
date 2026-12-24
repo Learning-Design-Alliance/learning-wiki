@@ -48,5 +48,5 @@ Analysis of 800 probabilistic surprise question answers collected in phase 3 of 
 ## Related Claims
 - [Collective probabilistic estimates calibrated with real group survival: higher predicted survival likelihoods correlated with higher actual survival (p<0.0001)](collective-prognostic-estimates-track-group-survival.md) — related
 - [Fine-tuned PLMs exhibit label compression toward mid-scale QoF scores, never predicting extreme labels 1 and 7](plm-label-compression-qof-extremes.md) — related
-- [AI scoring shows a quality-conditioned pattern: strong agreement on fully correct and fully incorrect responses but substantial degradation on mid-range responses](ai-mid-range-scoring-degradation-u-shape.md) — a broader claim this one bears on
+- [On two test items, AI graders agree well with the gold label on most of the best and worst answers and are usually more than two categories off on mid-range answers](ai-mid-range-scoring-degradation-u-shape.md) — a broader claim this one bears on
 - [Mid-range degradation is conditioned on task-specific adaptation: it is most severe for few-shot LLMs with few examples, decreases with more task-specific data, and is mildest for the fine-tuned encoder](task-specific-adaptation-conditions-mid-range-degradation.md) — a broader claim this one bears on

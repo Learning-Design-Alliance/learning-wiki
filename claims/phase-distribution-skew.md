@@ -43,6 +43,7 @@ Manual coding of 1,521 units from the forum posts of 15 students in one German-l
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Online students taught discussion strategies and post labels wrote more Phase I and II posts than a non-randomised comparison section, with no significant difference in Phases III to V](intervention-raises-phases-i-ii-not-iii-v.md) — the general claim this finding bears on, with the studies behind it
 - [Cognitive presence comprises four phases of critical thinking — triggering event, exploration, integration, and resolution — which are not always sequential](coi-cognitive-presence-four-phases.md) — a broader claim this one bears on

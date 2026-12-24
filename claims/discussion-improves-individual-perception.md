@@ -47,7 +47,7 @@ A review article, not the primary report: it summarizes an experiment by others 
 
 ## Related Claims
 - [Two people discussing perceptual decisions can outperform the better individual, via weighted confidence sharing](group-advantage-joint-perceptual-decision-discussion.md) — related
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — related
 - [Pairs rapidly develop shared verbal confidence scales, and faster development predicts greater group advantage](linguistic-coordination-confidence-vocabularies.md) — related
 - [People automatically represent the goals of a co-actor, impairing individual task performance](automatic-representation-of-coactor-goals-simon-effect.md) — related
 - [The group advantage reverses when partners' abilities differ greatly, and depends on the mode of communication](group-advantage-depends-on-ability-similarity-and-communication.md) — related

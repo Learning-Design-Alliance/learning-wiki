@@ -60,6 +60,27 @@ The review's summary of its 31 reliability/validity studies: a majority support 
 
 > "The majority of studies (18) suggest that peer assessment is of adequate reliability and validity in a wide variety of applications. However, a substantial minority (7) found the reliability and validity of peer assessment unacceptably low in particular projects."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do grades given by other learners agree with the teacher's, so that peers can grade where staff cannot?* This table gathers the studies behind this claim and the 16 narrower claims that bear on it: **12 distinct studies** (4 causal, 3 design, 2 review, 2 associational, 1 quant-synthesis), `q1`–`q3`, 0 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Keith Topping 1998](https://doi.org/10.3102/00346543068003249) | q2 · review · r3 | i? | this claim |
+| [Kulkarni 2015](https://doi.org/10.1007/978-3-319-06823-7_9) | q2 · causal · r1 | i? | [In a large online class, peer grades correlated highly with staff-assigned grades; in the ](peer-grades-correlate-highly-with-staff-grades-mooc.md) (supports); [Students rated peers' work from their own country 3.6% higher than work from elsewhere](in-group-favoritism-peer-grading-country.md) (qualifies); [Aggregating peer grades with the median improves agreement with staff grades compared with](median-aggregation-improves-peer-grade-agreement.md) (qualifies) |
+| [Yu Ji Hye 2021](https://doi.org/10.1186/s12909-021-02952-w) | q2 · associational · r1 | i? | [Bland–Altman analysis shows peer and instructor scores agree closely, with limits of agree](bland-altman-agreement-peer-instructor.md) (supports); [Peer and instructor assessment of high-fidelity-simulation-based clinical performance show](peer-instructor-icc-0685-simulation-assessment.md) (supports) |
+| [Chris Impey 2024](https://doi.org/10.21203/rs.3.rs-3962175/v1) | q2 · causal · r1 | i? | [Peer graders in these MOOCs score more leniently and with greater dispersion than the inst](peer-grading-lenient-high-dispersion-moocs.md) (counts against) |
+| [Paul 2025](https://doi.org/10.1109/fie63693.2025.11328205) | q2 · review · r2 | i? | [Calibration-based weighting improves peer–instructor grade agreement and mitigates collusi](calibration-weighting-improves-peer-grade-agreement.md) (qualifies); [Ranking-based evaluation is more reliable and less manipulable than numeric rating, whose ](ranking-more-reliable-than-rating-peer-grading.md) (counts against) |
+| Chris Piech 2013 | q2 · design · r2 | i? | [Adjusting MOOC peer grades for each grader's bias and reliability cut grading error by 33%](probabilistic-peer-grading-reduces-rmse-over-30-percent.md) (qualifies); [Higher-scoring students tend to be more reliable graders (except the very best), and stude](grader-grade-relates-to-grading-reliability.md) (qualifies) |
+| Chun-Yi Lee 2015 | q2 · causal · r2 | i? | [Peer review scores correlated increasingly with instructor scores across the three review ](peer-teacher-score-correlation-increases.md) (supports) |
+| Bouzidi 2009 | q2 · design · r2 | i? | [Peers slightly under-mark their comrades' papers while self-assessors over-mark their own](peers-undermark-self-assessors-overmark.md) (supports) |
+| [Luxton-Reilly 2009](https://doi.org/10.1080/08993400903384844) | q2 · causal · r1 | i? | [Web-SPA peer review activities showed considerable consistency between instructor and peer](web-spa-peer-review-consistency-and-improvement.md) (supports) |
+| Li 2014 | q3 · quant-synthesis · r2 | i? | [Peer-teacher agreement is significantly lower in medical/clinical subject areas than in so](medical-clinical-peer-assessment-lower-agreement.md) (qualifies) |
+| [Ting-Chia Hsu; Shao-Chen Chang; Nan-Cen Liu 2018](<https://doi.org/10.30191/ets.201804_21(2).0024>) | q2 · associational · r1 | i? | [Peer assessment agrees with expert evaluation for concise web page designs, but consistenc](peer-expert-consistency-concise-vs-diverse-designs.md) (qualifies) |
+| [Graul 2020](https://doi.org/10.48550/arxiv.2010.14632) | q1 · design · r2 | i? | [Peer reviewers gave inflated grades when they recognized the grade as final, which the aut](peer-grade-inflation-final-assessment-video-project.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

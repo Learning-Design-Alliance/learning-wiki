@@ -17,7 +17,7 @@ sources:
 # Schedule no-cost green breaks after mentally demanding activities to sustain students' cognition
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 review), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (2 review), `q2`–`q3` · 1 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 The review's practical recommendation is that schools exploit short-term passive exposure to nature as a restorative break. Because breaks in a school or study day are necessary anyway, holding them in green areas restores directed attention depleted by demanding cognitive work at no cost. The review states that "a no-cost opportunity to sustain students' cognition is a break in a green environment after mentally demanding activities," grounded in attention restoration theory and supported across educational levels in 12 of 14 studies.

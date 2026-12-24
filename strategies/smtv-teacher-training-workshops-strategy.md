@@ -45,7 +45,7 @@ The article recommends that teacher training institutions run workshops whose fo
 
 - [Average achievers taught with the structural method significantly outscored average achievers taught with the definitional method on the posttest](../claims/smtv-average-achievers-posttest.md) [+W]
 - [Ninth-grade students taught vocabulary with the structural method significantly outscored students taught with the definitional method on the posttest](../claims/smtv-beats-dmtv-posttest-secondary.md) [+W]
-- [Students taught with the structural method retained vocabulary significantly better than students taught with the definitional method on the retention test](../claims/smtv-better-retention-test.md) [+W]
+- [Students taught with the structural method retained vocabulary significantly better than students taught with the definitional method on the retention test](../claims/smtv-outperforms-dmtv-retention.md) [+W]
 - [High achievers taught with the structural method significantly outscored high achievers taught with the definitional method on the posttest](../claims/smtv-high-achievers-posttest.md) [+W]
 - [Low achievers taught with the structural method significantly outscored low achievers taught with the definitional method on the posttest](../claims/smtv-low-achievers-posttest.md) [+W]
 

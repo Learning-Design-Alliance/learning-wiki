@@ -43,8 +43,9 @@ Same RCT; clinical thinking exam worth 100 points using a novel case not previou
 
 ## Discussion
 
-
 ## Related Claims
+
+- [CBL improves medical students' case analysis ability more than LBL (pooled SMD 1.29, 3 RCTs)](cbl-improves-case-analysis-smd-1-29.md) — the general claim this finding bears on, with the studies behind it
 - [BOPPPS/FC-CBL group achieves significantly higher theory test scores than LBL group in general practice residency training](boppps-fc-cbl-higher-theory-test-scores-than-lbl.md) — related
 - [BOPPPS/FC-CBL group achieves significantly higher practical skills scores than LBL group](boppps-fc-cbl-higher-practical-skills-than-lbl.md) — related
 - [BOPPPS/FC-CBL residents self-rated their teamwork and clinical thinking higher than LBL residents on a five-point questionnaire](boppps-fc-cbl-higher-teamwork-clinical-thinking.md) — related

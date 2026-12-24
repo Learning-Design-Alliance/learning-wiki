@@ -43,8 +43,9 @@ Correlation analysis (Table 5) in a survey of 383 university students in the Phi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reviews of teachers' technology acceptance name attitude towards technology most often, and perceived usefulness and ease of use less often](tam-predicts-teacher-technology-integration.md) — the general claim this finding bears on, with the studies behind it
 - [Personalized Learning, Academic Integrity, Trust in Evaluation, Collaborative Learning, and Learning Analytics do not significantly predict Behavioral Intention toward ABCD assessments](clt-factors-not-predictors-of-behavioral-intention.md) — related
 - [Students disagree that ABCD-based assessment tools are easy to use, with overall Perceived Ease of Use below the agreement threshold](peou-overall-disagreement-abcd-tools.md) — related
 - [Attitude, facilitating conditions, and social influence correlate most strongly with behavioral intention, while perceived ease of use correlates weakest](at-fc-si-strongest-bi-correlates-peou-weakest.md) — reports the opposite

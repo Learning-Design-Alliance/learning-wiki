@@ -43,8 +43,9 @@ Multiple-choice question in which respondents chose 6 of 15 items as the most va
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one survey of 155 online students, learner-to-instructor engagement strategies seemed to be the most valued of the three interaction types](learner-to-instructor-strategies-most-valued-online.md) — the general claim this finding bears on, with the studies behind it
 - [In a Web-based teacher education course, screen-capture videos and Flash animations modeling the instructor's internal problem-solving processes were the elements students most strongly associated with cognitive apprenticeship modeling](oms-videos-animations-most-impactful-modeling.md) — related
 - [Staying motivated was the most pervasive challenge of learning remotely, and students missed instructor feedback, peer collaboration, and hands-on experiences](motivation-and-lost-interaction-challenges-remote.md) — related
 - [Easy access to AI-generated answers may reduce learners' motivation to engage deeply with material](ai-over-reliance-reduces-deep-engagement.md) — related

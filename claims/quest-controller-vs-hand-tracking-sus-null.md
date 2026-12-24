@@ -64,6 +64,8 @@ Descriptive Stage 2 SUS distributions from the same 13-participant online study:
 Problems in the article itself, found on checking this page against it: The earlier 10-participant pilot is reported two ways: section 2 gives Valve Index 92.5 and HTC Vive 88.5, section 5.1 gives HTC Vive 92.50 and Valve Index 84.50; section 2 also gives higher TLX workload scores to the controllers (92.5, 89.16) than to the HoloLens (60.83) while calling them lower load.
 
 ## Related Claims
+
+- [Technology acceptance was high for both VR variants, with the simpler controller-based VRlow rated significantly easier and more enjoyable than the hand-tracking VRhigh](vrlow-higher-technology-acceptance-than-vrhigh.md) — the general claim this finding bears on, with the studies behind it
 - [SUS usability scores do not differ significantly between VR controller and hand-tracking input in VR intubation training](sus-no-difference-controllers-hand-tracking-vr-intubation.md) — related
 - [Physical VR controllers (HTC Vive, Valve Index) received higher usability scores than Microsoft HoloLens 1 hand gesticulation in a virtual direct ophthalmoscopy examination (Stage 1, n=5)](vr-controllers-higher-sus-than-hololens-gesticulation-do.md) — related
 - [The game condition received a descriptively higher System Usability Scale score than the video condition, with no statistically significant difference](gbl-sus-higher-not-significant.md) — related

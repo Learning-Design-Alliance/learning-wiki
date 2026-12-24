@@ -43,8 +43,9 @@ Quasi-experimental comparison of 22 control and 19 experimental SFL students tak
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Questions interpolated between video lecture segments improve subsequent test performance and reduce mind wandering](interpolated-questions-improve-video-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Experimental-group test-takers agree that embedded questions helped them complete the tasks](embedded-questions-perceived-helpfulness.md) — related
 - [Test-takers rated an embedded question about feelings, shown at the end of the video, less helpful than two questions synchronized with the relevant scene](non-focalised-feelings-questions-ranked-lower.md) — related
 - [Most of 36 surveyed learners of Spanish had no preference between audio and video for classroom listening practice; those who did chose video more often (31%) than audio (11%)](learners-prefer-video-over-audio-materials.md) — related

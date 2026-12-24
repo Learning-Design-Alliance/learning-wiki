@@ -44,8 +44,9 @@ Pilot study in which 24 undergraduates were randomly assigned, eight per group, 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [Instructional modality significantly affects baseline-adjusted post-test performance in undergraduate solid mechanics, F(2, 20) = 3.60, p = .048, partial η² = .263](modality-ancova-effect-post-test-solid-mechanics.md) — a broader claim this one bears on
 - [ET and MR conditions produced the highest quiz scores, though no statistical test is reported](et-mr-highest-quiz-scores.md) — related
 - [Mixed Reality showed the largest normalized learning gain (g = .57), and only the MR group improved reliably from baseline to post-test](mr-largest-normalized-gain-within-group.md) — related

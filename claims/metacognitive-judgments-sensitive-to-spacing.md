@@ -62,8 +62,9 @@ Experiment 1 category-learning judgments made after study by 48 undergraduates; 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learners Misjudge Spacing Benefits](learners-misjudge-spacing-benefits.md) — the general claim this finding bears on, with the studies behind it
 - [Category-learning judgments track differences in classification difficulty across families, and self-paced study eliminates age differences in classification](clj-difficulty-sensitivity-and-no-age-differences.md) — related
 - [Learners' predictions of recall miss the benefit of spacing: they rated massed items no lower than distributed items, although they recalled massed items worse](judgments-overconfidence-massed-items.md) — reports the opposite
 - [Learners accurately judge that twice-presented items are more likely to be recalled than once-presented items](accurate-jol-repetition-benefit.md) — related

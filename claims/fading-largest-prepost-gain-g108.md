@@ -43,7 +43,8 @@ Within-condition pre-post change analysis of the randomized ASSISTments homework
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Fading out worked solution steps is reported to ease the move from worked examples to problem solving better than example-problem pairs, but a later experiment detected no advantage on transfer](fading-worked-steps-facilitates-example-to-problem-transition.md) — the general claim this finding bears on, with the studies behind it
 - [Worked examples with self-explanation prompts did not significantly outperform business-as-usual problem solving on posttest scores](we-self-explanation-no-advantage-over-bau.md) — related
 - [Fading produced significantly higher posttest math scores than business-as-usual problem solving after controlling for pretest](fading-beats-bau-posttest-geometry.md) — related

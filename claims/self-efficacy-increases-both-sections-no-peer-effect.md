@@ -46,4 +46,4 @@ Self-efficacy instrument (Baldwin et al., 1999) administered pre and post; compo
 
 ## Related Claims
 - [Both cooperative and individual sections improved significantly on a key concepts test, with no significant difference between treatments at pretest or posttest.](key-concepts-test-no-treatment-difference.md) — related
-- [Content knowledge increased significantly across the semester in both classroom types, with the Traditional section showing greater gains](content-knowledge-gains-both-sections.md) — related
+- [Content knowledge rose significantly across the semester in both a traditional and a SCALE-UP active-learning classroom, with no significant difference in gains between them](content-knowledge-gains-both-sections.md) — related

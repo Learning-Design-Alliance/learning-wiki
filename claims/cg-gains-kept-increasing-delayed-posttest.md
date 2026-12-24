@@ -43,9 +43,10 @@ Delayed-posttest comparison in the quasi-experiment. The article reports COG gai
 
 ## Discussion
 
-
 ## Related Claims
-- [CG-based form-focused instruction is at least moderately effective in fostering mostly explicit grammatical knowledge of the English present tense/progressive](cg-instruction-effective-explicit-grammar-knowledge.md) — related
+
+- [CL-based instruction with image schemas improves Vietnamese EFL learners' knowledge of ten English prepositions more than traditional instruction](cl-image-schemas-outperform-traditional-preposition-instruction.md) — the general claim this finding bears on, with the studies behind it
+- [Cognitive-grammar-based instruction raised Polish senior high school students' mostly explicit knowledge of the English present simple and progressive, but the traditionally taught group gained more by the first posttest](cg-instruction-effective-explicit-grammar-knowledge.md) — related
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) — related
 - [Cognitive training gains are maintained or further enhanced at two-month follow-up](act-cognitive-gains-sustained-follow-up.md) — related
 - [Students taught the English active and passive voice with cognitive grammar explanations scored higher after the lessons and a week later, as did students taught standard rules](cg-based-voice-instruction-significant-gains.md) — related

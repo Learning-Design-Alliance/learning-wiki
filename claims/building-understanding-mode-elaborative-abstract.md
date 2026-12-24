@@ -47,6 +47,6 @@ Qualitative characterization from Episode D, in which Leslie, Ben, and Ron discu
 ## Related Claims
 - [Four distinct Modes of student interaction (Debate, Informing, Co-construction of an Answer, Building Understanding towards an Answer) emerge from video of introductory physics group work](four-modes-of-collaboration-identified.md) — possibly the same claim (merge candidate)
 - [Co-construction of an Answer Mode: multiple students build an answer through consonant, elaborative interaction over specific physics content](co-construction-answer-mode-elaborative-specific.md) — related
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
-- [Elaborative Interrogation Improves Learning](elaborative-interrogation-improves-learning.md) — related
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — related
+- [Asking learners why a stated fact is true helps memory in some studies but not others, and evidence from classrooms is limited](elaborative-interrogation-improves-learning.md) — related
 - [Informing Mode: one student explains while others listen or ask clarifying questions, with consonant and consensual character](informing-mode-consensual-consensual.md) — related

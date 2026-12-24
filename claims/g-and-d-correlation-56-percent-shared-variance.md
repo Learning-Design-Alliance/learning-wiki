@@ -65,4 +65,3 @@ Correlational analysis of course-level effect sizes in the LASSO dataset (4,551 
 - [Normalized gain g is positively biased in favor of populations with higher pretest scores](normalized-gain-biased-favoring-high-pretest-populations.md) — related
 - [The three common methods for calculating normalized gain (g, gI, and c) are highly correlated at r of at least 0.93, so choice of method made little difference in this dataset](nissen-lasso-three-g-methods-correlated-r93.md) — related
 - [The three methods for calculating normalized gain are highly correlated (r ≥ 0.93)](three-normalized-gain-methods-highly-correlated.md) — related
-- [Normalized gain is correlated with pretest mean and pretest standard deviation while Cohen's d is not, indicating bias in favor of high pretest populations](g-correlated-with-pretest-statistics.md) — related

@@ -43,7 +43,8 @@ Regressions on the combined Studies 2 and 3 sample (n = 176) with post-test minu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Positive LLM tutor perceptions do not necessarily translate to learning gains, creating an over-reliance risk](llm-scaffolding-over-reliance-paradox.md) — the general claim this finding bears on, with the studies behind it
 - [In math problem solving, unassisted post-task test accuracy was highest after a tutor-plus-peers LLM arrangement, significantly above no agents and peers alone but not significantly above a tutor alone](tutor-plus-peers-strongest-unassisted-math-accuracy.md) — related
 - [Fluent Illusions Mislead Self Assessment](fluent-illusions-mislead-self-assessment.md) — related

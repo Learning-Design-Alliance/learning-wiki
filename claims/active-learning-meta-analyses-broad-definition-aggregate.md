@@ -84,7 +84,7 @@ Dosage varied widely across included studies: class time spent on the activities
 
 ## Related Claims
 - [Meta-analyses of several active-learning methods (flipped classroom, team-based learning, simulation-based medical education with deliberate practice, problem-based learning) suggest improvement over traditional teaching](active-learning-meta-analyses-improvement.md) — reports the opposite
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — possibly the same claim (merge candidate)
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — possibly the same claim (merge candidate)
 - [Active student engagement during class significantly improves conceptual understanding and problem solving over traditional passive lectures](active-engagement-beats-passive-lecture-hake.md) — related
 - [Introductory physics students taught with Just-in-Time Teaching showed larger overall Force Concept Inventory gains (37.6%±2.0%) than students in traditional lecture courses (17.9%±2.5%)](jitt-larger-fci-gains-than-lecture.md) — related
 - [In Harvard's introductory physics course, average FCI posttest scores and normalized gain rose sharply in the year it switched from traditional lectures to Peer Instruction](fci-gain-increased-peer-instruction-harvard.md) — related

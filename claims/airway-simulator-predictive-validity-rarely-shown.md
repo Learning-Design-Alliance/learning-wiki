@@ -45,8 +45,9 @@ Narrative synthesis of the 17 included studies in the systematic review. Both pr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — the general claim this finding bears on, with the studies behind it
 
 - [AccuTouch VR simulator training improved live fibreoptic intubation performance in inexperienced paediatric residents, reducing time to intubation from 5.15 to 0.88 minutes](accutouch-training-improves-live-intubation-time.md) — related
 - [Of 939 screened studies, only 17 articles validating 29 airway simulators met inclusion criteria, and most studies assessed only one or two validity domains](airway-simulator-validation-sparse-17-studies-29-simulators.md) — a broader claim this one bears on

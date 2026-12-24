@@ -62,8 +62,9 @@ Post hoc independent-samples t-tests following the interaction: "the provision o
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback Enhances Retrieval Practice](feedback-enhances-retrieval-practice.md) — the general claim this finding bears on, with the studies behind it
 - [Effectiveness-score analyses indicated successful retrieval on MC and SA tests was equally effective without feedback, while SA retrieval yielded higher a scores with feedback (tentative)](effectiveness-score-mc-sa-retrieval-equivalence.md) — related
 - [Without feedback (Experiment 1), an intervening multiple-choice test boosted final retention more than an intervening short-answer test, regardless of final test format](exp1-mc-test-beats-sa-test-without-feedback.md) — related
 - [With corrective feedback (Experiment 2), an intervening short-answer test produced the best final retention on both final test formats, exceeding re-exposure to the answers](exp2-feedback-sa-test-best-final-retention.md) — a narrower finding that bears on this claim

@@ -15,7 +15,7 @@ grain_size: lesson
 # Think-Pair-Share
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 25 claims (11 for, 14 mixed) · 43 studies (17 causal, 11 review, 6 quant-synthesis, 3 qualitative, 2 associational, 2 design, 2 theoretical), `q1`–`q4` · 8 of 43 report an effect size · 14 claims rest on one study
+> **Evidence** · 29 claims (12 for, 17 mixed) · 49 studies (20 causal, 12 review, 7 quant-synthesis, 3 qualitative, 3 theoretical, 2 associational, 2 design), `q1`–`q4` · 8 of 49 report an effect size · 17 claims rest on one study
 
 ## Description and scope
 
@@ -81,9 +81,14 @@ Ask for three facts when the brief omits them: **what kind of prompt it is** (on
 
 ## The evidence by question
 
-- *Does discussing a committed answer with peers improve a later individual answer on a new question?* [Peer Discussion Improves Conceptual Understanding](../claims/peer-discussion-improves-conceptual-understanding.md) [+M]
+- *Does discussing a committed answer with peers improve a later individual answer on a new question?* [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](../claims/peer-discussion-improves-conceptual-understanding.md) [+M]
 - *Does a longer pause after a question, before anyone answers, improve the responses that follow?* [Reviews of classroom studies, read from their abstracts, associate longer teacher wait time with longer, higher-cognitive-level student responses, with no effect size recorded](../claims/increasing-wait-time-improves-response-quality.md) [+W]
 - *What does discussion do that explanation does not, and does more talk by itself improve understanding?* [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](../claims/discussion-promotes-more-active-thought-than-lecture.md) [~W]
+- *Do Think-Pair-Share and similar cooperative routines raise critical thinking more than traditional teaching?* [Cooperative learning with Think-Pair-Share and RoundTable was followed by larger critical thinking gains than traditional teaching in 4th graders, in a two-class quasi-experiment](../claims/tps-roundtable-cooperative-learning-critical-thinking-gains.md) [+W]
+- *Does talking in pairs or small groups raise second-language speaking scores more than conventional teaching?* [Think-Pair-Share instruction produces significantly higher eleventh-grade EFL speaking performance than conventional teacher-centered instruction in this study context](../claims/tps-improves-efl-speaking-performance-sman5-palu.md) [+W]
+- *Do students learn more in groups of three to five than in pairs?* [In engineering and technology courses, small-group learning showed larger average gains over lecture in studies with self-selected or random groups than in those with ability groups, and with groups of three to five than with pairs](../claims/group-formation-and-size-moderate-small-group-effects.md) [~M]
+- *Should partners be matched or mixed in ability?* [A review reports more benefits for heterogeneously than for homogeneously formed teams, but two controlled studies in college biology detected no overall difference in learning](../claims/heterogeneous-teams-more-benefits-than-homogeneous.md) [~W]
+- *What makes joint work fail: the task, group size and composition, or how members take part?* [One presentation asserts, without data, that collaborative situations often fail to be productive](../claims/collaborative-situations-often-fail-productive.md) [~W]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -100,7 +105,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [~S] — not settled: the text available could not confirm the entries (abstract)
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [~M] — not settled: the text available could not confirm the entries (abstract)
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M] — not settled: the text available could not confirm the entries (abstract)
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M] — not settled: the text available could not confirm the entries (abstract)
 - [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](../claims/chunking-reduces-working-memory-load.md) [~S] — not settled: the text available could not confirm the entries (abstract)
 - [Nursing students taught with Think-Pair-Share gained significantly more on a critical thinking test over a 17-week course than students taught without it](../claims/tps-greater-ct-gain-nursing-students.md) [+W] — attached 2026-11-01 from Mahmoud Kaddoura (2013), which proposed "Educators should incorporate active cooperative strategies such as TPS to foster learners' critical thinking"; tests this page's relationship.
 - [Nursing students in a class section taught with think-pair-share scored higher at posttest than a comparison section on four of five critical thinking subscales](../claims/tps-posttest-subscale-significant.md) [+W] — attached 2026-11-01 from Mahmoud Kaddoura (2013), which proposed "Educators should incorporate active cooperative strategies such as TPS to foster learners' critical thinking"; tests this page's relationship.
@@ -197,7 +202,7 @@ The pattern is widely useful because it is lightweight and adaptable. It works e
 #### Supporting
 - [Self-explanation improves conceptual understanding and problem-solving performance.](../claims/self-explanation-improves-conceptual-understanding.md) [~S]
 - [Self-monitoring improves self-regulation and supports better learning decisions.](../claims/self-monitoring-improves-self-regulation.md) [~M]
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M]
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M]
 #### Contradicting
 - [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](../claims/chunking-reduces-working-memory-load.md) [~S]
 

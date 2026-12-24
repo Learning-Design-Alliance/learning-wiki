@@ -46,6 +46,6 @@ Self-report by one district math administrator in Long Beach, quoted in the repo
 
 
 ## Related Claims
-- [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — related
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](collaborative-learning-improves-outcomes.md) — related
 - [Deeper co-leadership emerges when staff support lets partners progressively take on responsibility, but recedes when staff carry the process](calibrated-support-co-leadership.md) — related
 - [High-dosage tutoring, frequent teacher feedback and coaching, and data-driven instructional practices show moderately strong evidence of association with charter-school achievement impacts](tutoring-coaching-data-use-charter-impacts.md) — related

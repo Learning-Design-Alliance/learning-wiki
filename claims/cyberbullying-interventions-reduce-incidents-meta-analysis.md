@@ -62,9 +62,10 @@ The review reports that interventions "involving digital literacy and behavior a
 
 ## Discussion
 
-
 ## Learner Variables
 - [Safety](../learner-variables/safety.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [School-based anti-bullying programs reduce bullying perpetration and victimization globally](anti-bullying-programs-reduce-perpetration-and-victimization-globally.md) — the general claim this finding bears on, with the studies behind it
 - [In a forest plot of intervention effectiveness, all listed interventions show negative effect sizes, with Real-Time Monitoring in High Schools and Digital Literacy in Colleges showing larger and more consistent negative effects](forest-plot-all-interventions-negative-effect-sizes.md) — related

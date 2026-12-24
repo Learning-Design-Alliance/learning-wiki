@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Physical Experience Enhances Science Learning
+title: "Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another"
 status: review
 generated:
   by: claude/unspecified
@@ -29,7 +29,7 @@ sources:
     rigour: "?"
 ---
 
-# Physical Experience Enhances Science Learning
+# Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r?` · `q2`–`q3`
@@ -64,19 +64,41 @@ Undergraduates studying heat and temperature were assigned to physical manipulat
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Can a virtual simulation stand in for physical materials or authentic situations, and what does each format do better?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **9 distinct studies** (5 review, 3 causal, 1 design), `q2`–`q3`, 1 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Can a virtual simulation stand in for physical materials or authentic situations, and what does each format do better?* This table gathers the studies behind this claim and the 31 narrower claims that bear on it: **31 distinct studies** (16 causal, 8 review, 4 quant-synthesis, 2 design, 1 theoretical), `q1`–`q3`, 7 of 31 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Kontra et al. 2015](https://doi.org/10.1177/0956797615569355) | q3 · causal · r? | i? | this claim |
 | [Zacharia & Olympiou 2011](https://doi.org/10.1016/j.learninstruc.2010.03.001) | q2 · causal · r? | i? | this claim |
 | [Malikova Z 2026](https://doi.org/10.3389/feduc.2026.1964629) | q2 · review · r3 | i? | [Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptua](simulation-advantage-immediate-not-sustained.md) (qualifies) |
-| [Yossi Ben-Zion 2026](https://doi.org/10.1103/s8dy-kqy5) | q2 · causal · r1 | i? | [Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptua](simulation-advantage-immediate-not-sustained.md) (qualifies) |
+| [Yossi Ben-Zion 2026](https://doi.org/10.1103/s8dy-kqy5) | q2 · causal · r1 | i?; i3 | [Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptua](simulation-advantage-immediate-not-sustained.md) (qualifies); [In an electric-potentials laboratory, students who used either a prebuilt simulation or an](ai-and-prebuilt-sims-outperform-physical-lab-on-conceptual-questions.md) (counts against) |
 | [Jiang Hongzhan 2026](https://doi.org/10.2196/95167) | q3 · review · r3 | i? | [One RCT found AI-assisted simulation inferior to standardized patient simulation for breas](ai-simulation-inferior-bse-skills.md) (supports) |
 | [Kelly McNeil 2026](https://doi.org/10.51388/20.500.12265/284) | q2 · review · r2 | i? | [The review reports that real-world experiential simulations offer affordances beyond virtu](real-world-simulations-embodiment-affordances.md) (supports) |
 | Vargas 2024 | q2 · review · r2 | i? | [Immersive technologies such as virtual reality should reinforce, not substitute, the origi](vr-reinforcement-not-substitute.md) (supports) |
 | [Zhang Beibei et al 2026](https://doi.org/10.1371/journal.pone.0358951) | q2 · design · r2 | i2 · medium effect, Cohen's d = 0.507; i3 | [Students rated their own purposefulness (active reflection) higher after a virtual-simulat](vs-higher-purposefulness-reflection.md) (counts against); [The same student groups scored higher on the analysis and support dimensions after an auth](av-advantage-analysis-support-dimensions.md) (supports) |
 | [Long DY 2026](https://doi.org/10.3389/feduc.2025.1648661) | q2 · review · r2 | i? | [In one reviewed study, Anatomage virtual dissection increased medical student engagement b](anatomage-vr-engagement-34-percent.md) (qualifies) |
+| [Yahya Fahmi 2026](https://doi.org/10.12688/f1000research.191181.1) | q3 · review · r2 | i? | [Virtual laboratories match physical laboratories on conceptual mastery, with domain-specif](virtual-matches-physical-conceptual-mastery.md) (qualifies); [Physical and virtual laboratory modalities produce different learning processes and transf](modality-differences-in-process-and-transfer.md) (qualifies); [A narrative review reports that combining real and virtual experiments beats real experime](combined-real-virtual-labs-outperform-single-modes.md) (qualifies) |
+| [Triona 2003](https://doi.org/10.1207/s1532690xci2102_02) | q3 · causal · r2 | i? | [Fourth- and fifth-graders taught to design unconfounded experiments with physical or virtu](physical-virtual-materials-equal-cvs-learning.md) (counts against) |
+| [Wu & Zhang 2026](https://doi.org/10.1186/s40359-026-05568-1) | q3 · quant-synthesis · r2 | i0 · negligible and very imprecise for designing controlled experiments, g = 0.052 | [Fourth- and fifth-graders taught to design unconfounded experiments with physical or virtu](physical-virtual-materials-equal-cvs-learning.md) (counts against) |
+| [Marta R. Stoeckel 2020](https://doi.org/10.48550/arxiv.2007.07745) | q2 · review · r2 | i? | [Empirical studies show online labs produce equal or greater content-knowledge gains than h](online-labs-equal-or-greater-gains-brinson.md) (counts against) |
+| [Espinoza 2020](https://doi.org/10.19044/esj.2020.v16n33p1) | q2 · causal · r1 | i? | [Undergraduates using an exploratory wave simulation outperformed a traditional-laboratory ](exploratory-simulation-retention-outperforms-traditional-lab.md) (counts against) |
+| [Paddock Michael T. DO 2015](https://doi.org/10.5811/westjem.2015.1.23720) | q3 · causal · r2 | i? | [Portable US simulator training produced no statistically significant difference in FAST im](us-simulator-fast-skills-equivalent-traditional-pilot.md) (counts against) |
+| [Jiang N 2024](https://doi.org/10.2196/56195) | q3 · quant-synthesis · r3 | i2 | [Virtual simulations are less effective than mannequins or real persons for procedural skil](vs-less-effective-procedural-skills-nursing.md) (qualifies) |
+| [Daniel Howard and Mariel Meier 2021](https://doi.org/10.1119/5.0021600) | q1 · design · r2 | i? | [Students in a remote introductory physics lab reported learning from home experiment kits ](home-experiment-kits-met-critical-learning-goals.md) (qualifies) |
+| [Krüger 2022](https://doi.org/10.1007/s11251-021-09566-1) | q3 · causal · r2 | i0; i3 | [Secondary students scored higher on marine ecology knowledge after computer simulations th](simulations-beat-experiments-complex-content-knowledge.md) (counts against) |
+| Zeynep Koyunlu Ünlü & İbilge Dökme 2011 | q2 · causal · r2 | i? | [Seventh graders who used a water-analogy simulation and then real circuit kits scored high](combined-simulation-laboratory-beats-either-alone-electricity.md) (qualifies) |
+| [Enǎchescu 2026](https://doi.org/10.65222/viral.2026.2.15.35) | q2 · causal · r1 | i? | [Secondary physics students in a class using VR simulations scored higher on a conceptual p](vr-sims-higher-conceptual-comprehension-secondary-physics.md) (counts against) |
+| [Gerald Tembrevilla 2019](https://doi.org/10.48550/arxiv.1910.02762) | q2 · theoretical · r2 | i? | [In a large-scale college introductory physics course, simulated equipment (PhET) improved ](phet-simulation-better-than-real-circuits.md) (counts against) |
+| [Benjamin K Wood and Benjamin K Blevins 2019](https://doi.org/10.1088/1361-6552/ab0192) | q2 · causal · r1 | i? | [Simulation-based instruction produced no statistically significant difference from hands-o](simulations-no-difference-practical-skills-light.md) (counts against) |
+| [Whitworth Karen 2018](https://doi.org/10.1187/cbe.17-09-0208) | q3 · causal · r2 | i3 | [Replacing one week of a physical biology lab with an accurate computer simulation raises p](simulation-week-raises-biology-lab-posttest-1-59-sd.md) (counts against) |
+| [Ali Darejeh 2025](https://doi.org/10.3390/educsci15111519) | q3 · causal · r1 | i? | [Procedural accuracy was comparable between VR and physical lab conditions](vr-comparable-procedural-accuracy-composite-lab.md) (counts against) |
+| [Kryklywy James H. 2021](https://doi.org/10.1371/journal.pone.0245330) | q3 · causal · r2 | i? | [Real-world practice yields higher instrument-identification accuracy than tablet-based sim](real-world-practice-beats-tablet-text-accuracy.md) (supports) |
+| [Castillo-Flores Samy 2026](https://doi.org/10.1007/s00464-026-13459-0) | q3 · quant-synthesis · r3 | i? | [Dry lab training is associated with higher post-test technical performance than virtual re](dl-higher-posttest-technical-performance-pooled.md) (supports) |
+| [Prothero 2026](https://doi.org/10.1002/nop2.70689) | q3 · quant-synthesis · r3 | i? | [Increasing the proportion of simulation within a nursing course shows mixed effects on com](more-vs-less-simulation-mixed.md) (qualifies) |
+| [Silva Jack Philip 2016](https://doi.org/10.3352/jeehp.2016.13.16) | q3 · causal · r2 | i? | [Substituting eight hours of ultrasound simulation for live-model scanning in a 24-hour int](hour-for-hour-simulation-substitution-no-benefit.md) (counts against) |
+| [Zou Xinyang 2026](https://doi.org/10.1186/s12909-026-08762-2) | q3 · causal · r2 | i? | [Replacing 10 of 30 minutes of conventional lumbar puncture training with VR made no signif](vr-supplemented-lp-training-comparable-overall-proficiency.md) (counts against) |
+| [Olaussen C 2022](https://doi.org/10.1186/s12912-022-00824-2) | q3 · causal · r2 | i2; i3 | [Partial replacement of nursing-home clinical hours with simulation training yields larger ](simulation-partial-replacement-knowledge-gains-nursing-homes.md) (counts against) |
+| [Bartoletti-Stella Anna 2021](https://doi.org/10.3390/ijerph182413247) | q2 · review · r2 | i? | [Anatomage-based gross anatomy study of the pelvis and musculoskeletal system appears equiv](anatomage-pelvis-musculoskeletal-equivalent-cadaveric.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -93,6 +115,10 @@ Undergraduates studying heat and temperature were assigned to physical manipulat
 - [Physical Well-Being](../learner-variables/physical-wellbeing.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Embodied learning has a moderately positive effect on students’ learning performance (g = 0.406)](embodied-learning-moderate-positive-effect.md) — the general claim this finding bears on, with the studies behind it
+
+- [Fourth- and fifth-graders taught to design unconfounded experiments with physical or virtual materials did not differ reliably when the instruction was the same](physical-virtual-materials-equal-cvs-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — the general claim this finding bears on, with the studies behind it
 
@@ -120,7 +146,7 @@ Undergraduates studying heat and temperature were assigned to physical manipulat
 - [A situated embodiment-based flag semaphore strategy improved procedural knowledge and attention with lower extrinsic cognitive load](situated-embodiment-semaphore-procedural-knowledge.md) — related
 - [Physical and virtual laboratory modalities produce different learning processes and transfer despite equivalent test scores](modality-differences-in-process-and-transfer.md) — related
 - [Virtual laboratories match physical laboratories on conceptual mastery, with domain-specific advantages and disadvantages](virtual-matches-physical-conceptual-mastery.md) — related
-- [Combining real and virtual laboratories outperforms either single modality in physics learning outcomes](combined-real-virtual-labs-outperform-single-modes.md) — related
+- [A narrative review reports that combining real and virtual experiments beats real experiments alone, with one study of 202 secondary students as its quoted example](combined-real-virtual-labs-outperform-single-modes.md) — related
 - [Medical students reported familiarity and confidence after virtual labs, but the labs did not fully replace hands-on experimental learning](virtual-labs-cannot-replace-hands-on-learning.md) — related
 - [Table-top VSRT interferometer labs give undergraduates hands-on, intuitive understanding of aperture synthesis without Fourier-transform mathematics](vsrt-labs-intuitive-aperture-synthesis-undergraduates.md) — a narrower finding that bears on this claim
 - [Class-set experiment kits enable small-group hands-on experimentation in ordinary science classes](class-set-kits-enable-small-group-hands-on-experiments.md) — a narrower finding that bears on this claim

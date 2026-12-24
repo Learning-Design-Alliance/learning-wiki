@@ -62,5 +62,5 @@ The article cites a handbook-based dose recommendation: "Regular but adjustable 
 ## Related Claims
 - [The authors interpret the results as showing a notable association between imagery, physical self-efficacy, and athletic performance](imagery-self-efficacy-performance-association-interpretation.md) — related
 - [SEM sessions of at least 60 minutes are most effective; shorter sessions show smaller effects](sem-session-duration-moderator.md) — reports the opposite
-- [Self-talk training improves sport performance, most effectively for fine and novel tasks](self-talk-training-improves-sport-performance.md) — related
+- [Self-talk training improves sport performance, most effectively for fine and novel tasks](self-talk-improves-learning-and-performance.md) — related
 - [A 10-week imagery and breathing intervention improved self-reported mental toughness in adolescent swimmers compared with standard training alone](imagery-breathing-improved-mental-toughness-swimmers.md) — related

@@ -47,7 +47,7 @@ Descriptive analysis of the 123 between-group studies' effect sizes, presented i
 ## Related Claims
 - [Psychosocial interventions for ADHD show a small positive overall weighted average effect (SMD = 0.26) in between-group studies, with substantial heterogeneity](adhd-interventions-overall-smd-026.md) — related
 - [Exercise effect sizes on ADHD functional outcomes are not related to exercise intensity, mean age of participants, or gender distribution](exercise-adhd-effects-unrelated-to-intensity-age-gender.md) — related
-- [Behavioral parent training yields its strongest proximal effect on parenting behaviors (SMD = 0.70, parent rater) among ADHD psychosocial treatments](behavioral-parent-training-parenting-behaviors-smd-070.md) — related
+- [Behavioral parent training improves parenting behaviors, by more in parents' own ratings (SMD 0.70) than in observations (0.41)](behavioral-parent-training-parenting-behaviors-smd-070.md) — related
 - [Mean effect sizes across the 13 reviewed meta-analyses ranged from -.11 to .57](mean-effect-sizes-range-negative-11-to-57.md) — related
 - [Average effect sizes for the most relevant teaching strategies range from 0.01 to 1.68, with a median of 0.42.](average-effect-sizes-teaching-strategies-range-0-01-to-1-68-median-0-42.md) — related
 - [Aggregated across designs, the evidence supports the efficacy of psychosocial treatments for ADHD, with 82% of between-group effect sizes from k of five or greater positive and significant](adhd-psychosocial-treatments-efficacious-aggregate.md) — related

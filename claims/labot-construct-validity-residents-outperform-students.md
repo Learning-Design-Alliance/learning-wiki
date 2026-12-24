@@ -84,5 +84,5 @@ For the most complex task T3, the study reports that for execution time "the int
 
 
 ## Related Claims
-- [All participants improve on a second attempt, with students showing greater improvement on the simplest task](labot-second-attempt-improvement-learning-curve.md) — related
+- [Repeating laparoscopic simulator tasks half an hour later cut time more for students than for residents, and cut errors reliably only for students](labot-second-attempt-improvement-learning-curve.md) — related
 - [The VR laparoscopic camera navigation test discriminates between novice medical students and experienced surgical residents](vr-camera-navigation-test-discriminates-novices-experienced.md) — related

@@ -62,11 +62,12 @@ The review reports that teacher training "has a marked impact on teachers' defin
 
 ## Discussion
 
-
 ## Learner Variables
 - [Creativity](../learner-variables/creativity.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [A 50-minute metacognitive strategy lesson raised secondary students' fluency, flexibility and originality of ideas more than a regular brainstorm lesson in both cohorts](strategy-instruction-improves-divergent-thinking.md) — the general claim this finding bears on, with the studies behind it
 - [Ideation-based interventions are a robustly implemented explicit approach that improves creative performance](ideation-interventions-improve-creative-performance.md) — a broader claim this one bears on
 - [In single studies cited by a review, divergent thinking improved with peer collaboration but not without it, and children taught with mind mapping or perspective-taking activities outperformed comparison children](classroom-activities-interventions-improve-divergent-thinking.md) — a narrower finding that bears on this claim
 - [Children exhibited creative and communicative ways of thinking and working in collaborative tasks](preschoolers-creative-communicative-collaborative-tasks.md) — related

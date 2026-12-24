@@ -46,6 +46,8 @@ A secondary log analysis of student requests in the responsive condition of the 
 Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
+
+- [Preliminary evidence suggests effective AI help-seeking is itself a skill whose benefits may be unevenly distributed among students, so access to an assistant is not equivalent to effective help-seeking](ai-help-seeking-is-a-skill.md) — the general claim this finding bears on, with the studies behind it
 - [A responsive PAL does not improve learner attitudes toward the agent, and competency and interaction type show no significant interaction](responsive-pal-no-attitude-benefit-no-interaction.md) — related
 - [A proactive PAL improves learners' recall of the agent's ideas more than a responsive PAL (d = 0.78)](proactive-pal-improves-recall.md) — related
 - [Proactive PALs yielded higher recall than responsive PALs, with the advantage differing by learner academic strength](proactive-pal-higher-recall-than-responsive.md) — related

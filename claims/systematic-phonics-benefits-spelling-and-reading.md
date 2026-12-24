@@ -43,8 +43,9 @@ The review attributes this finding to the National Reading Panel meta-analysis b
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Phonics instruction shows a small but statistically significant effect on spelling performance in children and adolescents with reading disabilities](phonics-instruction-significant-spelling-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Systematic phonics outperforms unsystematic or no-phonics instruction on children's reading overall, but its advantage over whole-word teaching on novel words is untested in children and contested](phonics-instruction-outperforms-whole-word-for-generalization.md) — possibly the same claim (merge candidate)
 - [The group taught by synthetic phonics showed better word reading, spelling, and reading comprehension overall than the analytic phonics group](synthetic-phonics-group-better-overall-outcomes.md) — related
 - [Under analytic phonics teaching, boys matched girls in word reading but had inferior spelling and reading comprehension](analytic-phonics-boys-inferior-spelling-comprehension.md) — related

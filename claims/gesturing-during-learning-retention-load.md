@@ -63,11 +63,12 @@ The review reports Goldin-Meadow et al.'s study in which children and adults exp
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Gestures accompanying speech have a moderate, beneficial effect on comprehension of verbal information, whether produced or observed by a learner.](gesture-accompanying-speech-moderately-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Pointing and tracing gestures improved retention and comprehension over no gesturing (review attributes this to Macken & Ginns, 2014)](pointing-tracing-gestures-improve-retention-comprehension.md) — related
 - [Tracing and pointing during a paper-based multimedia lesson improves comprehension test performance in Chinese-speaking adults](tracing-pointing-improve-comprehension-chinese-sample.md) — related
-- [The reviewed tracing studies consistently confirm learning benefits of tracing across retention, comprehension, and transfer measures, though cognitive-load hypotheses were not confirmed in all studies](tracing-review-consistent-benefits-mixed-load.md) — a broader claim this one bears on
+- [The authors of a narrative review conclude that tracing while studying benefits retention, comprehension and transfer, though cognitive-load hypotheses were not confirmed in all studies](tracing-review-consistent-benefits-mixed-load.md) — a broader claim this one bears on
 - [Gestures and bodily actions lighten cognitive load and extend mathematical ideas across group members during collaboration](gestures-material-scaffolding-collaboration.md) — related
 - [Suppressing or restricting hand movements disrupts children's arithmetic performance, suggesting gestures play a functional role in calculation](hand-movement-interference-disrupts-calculation.md) — related
 - [Mimicking tracing and pointing gestures on a touchscreen during timed multimedia worked examples hindered adolescent learners' geometry learning](touchscreen-tracing-hinders-timed-worked-examples.md) — reports the opposite
@@ -77,4 +78,3 @@ The review reports Goldin-Meadow et al.'s study in which children and adults exp
 - [AR technologies may facilitate physics learning by providing complementary visualizations, optimizing cognitive load, allowing haptic learning, reducing task completion time and promoting collaborative inquiry](ar-facilitates-physics-learning-five-mechanisms.md) — related
 - [In one case study, an upper-division physics student used gestures and words to build new meaning onto his diagram while solving a problem](students-build-meaning-on-durable-representations-with-evanescent.md) — related
 - [Cognitive offloading via gesture can exceed manipulatives but carries long-term skill costs](cognitive-offloading-gesture-vs-manipulatives.md) — related
-- [Gesturing during explanation reduces cognitive load, freeing resources for a concurrent memory task](gesturing-reduces-cognitive-load-dual-task.md) — related

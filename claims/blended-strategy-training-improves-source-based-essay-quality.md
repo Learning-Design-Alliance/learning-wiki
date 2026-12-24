@@ -43,9 +43,10 @@ Randomized experiment with 175 undergraduates assigned to control, iSTART only, 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Combining teaching methods (PBL + WeChat, CBL + WeChat, PBL + CBL) achieves better academic performance than single methods in Chinese resident training](combined-methods-better-academic-performance-residents.md) — the general claim this finding bears on, with the studies behind it
 - [Benefits of blended strategy instruction on source-based essay quality remain significant regardless of prior reading and writing skills or time on task](blended-strategy-benefits-independent-of-prior-skill-and-time.md) — related

@@ -62,8 +62,9 @@ Course-grade comparison in the same experiment: FG-URM students trailed CG-Major
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Utility-value interventions improve grades, with the largest gains for first-generation and underrepresented minority students, and can improve STEM persistence years later](utility-value-interventions-improve-grades-and-persistence.md) — the general claim this finding bears on, with the studies behind it
 - [FG-URM students became particularly engaged with utility-value writing, and essay length partially mediated the intervention's effect on their course grades](uv-essay-engagement-mediates-fg-urm-grade-benefit.md) — related
 - [The utility-value intervention reduced the racial achievement gap in biology course grades by 40% for URM students (treatment effect d = 0.23)](uv-intervention-reduces-urm-racial-gap-40-percent.md) — related
 - [The UVI was indirectly associated with persistence via engagement and course grade for all students and for FG-URM students, robust to unmeasured confounding](uvi-indirect-persistence-via-grades-fg-urm.md) — related

@@ -1,0 +1,911 @@
+# Clin Deffarges, Kosmyna & Maes (2026): an unrestricted chatbot, a Socratic
+# chatbot and an EEG-adaptive exercise system compared in one study session on
+# nuclear safety, with an immediate post-test. arXiv version of a HAI '26 paper.
+#
+# `family: other`. The article calls it a controlled experiment and says
+# participants were "randomly assigned ... via sequential random allocation", but
+# describes strict rotation (participant 1 to mode 1, 2 to mode 2, and so on),
+# which is not random. The record keeps what it describes.
+#
+# Signs are the article's: its d and t values are unrestricted minus the other
+# mode, its mixed-model estimates are the other mode minus unrestricted. The two
+# directions are therefore separate comparisons.
+
+schema_version: 2
+
+study:
+  key: clin-deffarges-2026
+  citation: 'Clin Deffarges, A., Kosmyna, N., & Maes, P. (2026). Socrates went nuclear: Comparing interaction
+    strategies for AI systems in a learning context using brain sensing. arXiv preprint arXiv:2609.00584
+    (HAI ''26).'
+  doi: 10.48550/arxiv.2609.00584
+  design:
+    family: other
+    design_detail: 'Controlled experiment with three between-participant modes, allocated in strict rotation
+      by order of arrival. One session: ten-minute video, pre-test, assisted training on ten questions,
+      immediate post-test, questionnaire. The authors call the study exploratory in nature.'
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-preprint-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: adaptive-mode-higher-eeg-engagement
+    bearing: supports
+    anchor: alexandre-clin-deffarges-2026
+  - claim: adaptive-mode-per-question-delta-increase-warm-up
+    bearing: supports
+    anchor: alexandre-clin-deffarges-2026
+  - claim: socratic-more-attempts-many-never-reach-mastery
+    bearing: supports
+    anchor: alexandre-clin-deffarges-2026
+  - claim: unrestricted-chatbot-higher-learning-delta-than-socratic-and-adaptive
+    bearing: supports
+    anchor: alexandre-clin-deffarges-2026
+  - claim: unrestricted-mode-answer-retrieval-copy-paste
+    bearing: supports
+    anchor: alexandre-clin-deffarges-2026
+
+evidence_base:
+  unit: participants
+  size:
+    value: 50
+    unit: participants
+  population:
+    description: Adults recruited from the MIT campus, 31 female and 19 male; 26 of 50 were native English
+      speakers. Heavy users of AI (30 used chatbots daily). Prior familiarity with nuclear safety was
+      very low (mean 1.5 of 10).
+    age_or_stage: Adults aged 18 to 40
+    age:
+      unit: years
+      min: 18
+      max: 40
+      mean: 27.82
+      sd: 5.34
+  context:
+    setting: One session in a study room at a research lab, on a purpose-built web platform using GPT-5.2;
+      all participants wore a Muse 2 EEG headband. No strict time limits, with 30 minutes recommended
+      for training.
+  arms:
+    - id: unrestricted
+      description: 'Mode 1 (Full): a ChatGPT-like chatbot beside the exercise, with no pedagogical limits;
+        it gives the answer when asked.'
+      size:
+        value: 17
+        unit: participants
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+    - id: socratic
+      description: 'Mode 2 (Socratic): the same interface, with a system prompt that never gives the final
+        answer and asks one guiding question with one hint at a time.'
+      size:
+        value: 17
+        unit: participants
+      elements:
+        - term: Socratic, restricted chatbot
+          anchors:
+            - elements/socratic-questioning
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+    - id: adaptive
+      description: 'Mode 3 (Adaptive): no chatbot. A score below 80% leads to simpler sub-questions with
+        optional hints; low EEG engagement triggers visual stimuli and rewording of the question.'
+      size:
+        value: 16
+        unit: participants
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+      implementation_notes:
+        - Participants had only a verbal explanation of the EEG feedback, no hands-on practice
+
+comparisons:
+  - id: unrestricted-vs-socratic
+    kind: between-groups
+    index_arm: unrestricted
+    reference_arm: socratic
+    description: Unrestricted minus Socratic, the direction of the printed d and t values.
+  - id: unrestricted-vs-adaptive
+    kind: between-groups
+    index_arm: unrestricted
+    reference_arm: adaptive
+    description: Unrestricted minus adaptive, the direction of the printed d and t values.
+  - id: socratic-vs-adaptive
+    kind: between-groups
+    index_arm: socratic
+    reference_arm: adaptive
+    description: Socratic minus adaptive.
+  - id: socratic-vs-unrestricted
+    kind: between-groups
+    index_arm: socratic
+    reference_arm: unrestricted
+    description: Socratic minus unrestricted, the direction of the mixed-model estimates.
+  - id: adaptive-vs-unrestricted
+    kind: between-groups
+    index_arm: adaptive
+    reference_arm: unrestricted
+    description: Adaptive minus unrestricted, the direction of the mixed-model estimates.
+  - id: all-modes
+    kind: between-groups
+    index_arm:
+      - socratic
+      - adaptive
+    reference_arm: unrestricted
+    description: Omnibus comparison of the three modes.
+
+observations:
+  - id: delta-mean-unrestricted
+    sample:
+      value: 17
+      unit: participants
+    arm_ref: unrestricted
+    outcome:
+      construct: Gain in knowledge of nuclear safety protocols from pre-test to post-test
+      source_language: learning delta
+      measure: Ten open-ended short-answer questions before and after training, same topics in different
+        words, graded 0 to 100 by GPT-5.2; post-test minus pre-test
+      scale: points on a 0 to 100 score, mean over ten questions
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the training phase, same session
+    result:
+      measure_type: mean
+      estimate: 20.12
+      sd: 11.85
+      unit: points gained, 0 to 100 score
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: Answers were graded by the same model that ran the chatbots; no human inter-rater
+      reliability could be reported, and the authors say GPT may grade GPT-phrased answers more favourably.
+    source_quote: The Full (unrestricted) mode produced the highest overall learn- ing delta (¯Δ = 20.12,
+      𝑆𝐷 = 11.85)
+    source_location: Section 5.2.1; Table 1
+  - id: delta-mean-socratic
+    sample:
+      value: 17
+      unit: participants
+    arm_ref: socratic
+    outcome:
+      construct: Gain in knowledge of nuclear safety protocols from pre-test to post-test
+      source_language: learning delta
+      measure: Ten open-ended short-answer questions before and after training, same topics in different
+        words, graded 0 to 100 by GPT-5.2; post-test minus pre-test
+      scale: points on a 0 to 100 score, mean over ten questions
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the training phase, same session
+    result:
+      measure_type: mean
+      estimate: 10.52
+      sd: 12.02
+      unit: points gained, 0 to 100 score
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: the Socratic mode (¯Δ = 10.52, 𝑆𝐷 = 12.02)
+    source_location: Section 5.2.1; Table 1
+  - id: delta-mean-adaptive
+    sample:
+      value: 16
+      unit: participants
+    arm_ref: adaptive
+    outcome:
+      construct: Gain in knowledge of nuclear safety protocols from pre-test to post-test
+      source_language: learning delta
+      measure: Ten open-ended short-answer questions before and after training, same topics in different
+        words, graded 0 to 100 by GPT-5.2; post-test minus pre-test
+      scale: points on a 0 to 100 score, mean over ten questions
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the training phase, same session
+    result:
+      measure_type: mean
+      estimate: 11.2
+      sd: 8.95
+      unit: points gained, 0 to 100 score
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: the Adaptive mode (¯Δ = 11.20, 𝑆𝐷 = 8.95) conditions
+    source_location: Section 5.2.1; Table 1
+  - id: delta-unrestricted-vs-socratic
+    sample:
+      value: 34
+      unit: participants
+    comparison_ref: unrestricted-vs-socratic
+    outcome:
+      construct: Gain in knowledge of nuclear safety protocols from pre-test to post-test
+      source_language: learning delta
+      measure: Ten open-ended short-answer questions before and after training, same topics in different
+        words, graded 0 to 100 by GPT-5.2; post-test minus pre-test
+      scale: points on a 0 to 100 score, mean over ten questions
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the training phase, same session
+    result:
+      measure_type: cohens_d
+      estimate: 0.8
+      p_value: '.025'
+      statistic: t = 2.345
+      model: 'One-way ANOVA on participant means: F(2, 47) = 3.948, p = .026; then Welch t-tests'
+      descriptives: 20.12 (SD 11.85) against 10.52 (SD 12.02)
+      interpretation: Against the authors' hypothesis H1. They read it as short-term retention of retrieved
+        answers favoured by an immediate post-test, not as deeper learning.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: Answers were graded by the same model that ran the chatbots; no human inter-rater
+      reliability could be reported, and the authors say GPT may grade GPT-phrased answers more favourably.
+      Time on task was not equal across modes.
+    source_quote: 'Full vs. Socratic: 𝑡 = 2.345, 𝑝 =.025, 𝑑 = 0.80 (large effect).'
+    source_location: Section 5.2.1
+  - id: delta-unrestricted-vs-adaptive
+    sample:
+      value: 33
+      unit: participants
+    comparison_ref: unrestricted-vs-adaptive
+    outcome:
+      construct: Gain in knowledge of nuclear safety protocols from pre-test to post-test
+      source_language: learning delta
+      measure: Ten open-ended short-answer questions before and after training, same topics in different
+        words, graded 0 to 100 by GPT-5.2; post-test minus pre-test
+      scale: points on a 0 to 100 score, mean over ten questions
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the training phase, same session
+    result:
+      measure_type: cohens_d
+      estimate: 0.85
+      p_value: '.021'
+      statistic: t = 2.448
+      model: 'One-way ANOVA on participant means: F(2, 47) = 3.948, p = .026; then Welch t-tests'
+      descriptives: 20.12 (SD 11.85) against 11.20 (SD 8.95)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: 'Full vs. Adaptive: 𝑡 = 2.448, 𝑝 =.021, 𝑑 = 0.85 (large effect).'
+    source_location: Section 5.2.1
+  - id: delta-socratic-vs-adaptive-null
+    sample:
+      value: 33
+      unit: participants
+    comparison_ref: socratic-vs-adaptive
+    outcome:
+      construct: Gain in knowledge of nuclear safety protocols from pre-test to post-test
+      source_language: learning delta
+      measure: Ten open-ended short-answer questions before and after training, same topics in different
+        words, graded 0 to 100 by GPT-5.2; post-test minus pre-test
+      scale: points on a 0 to 100 score, mean over ten questions
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the training phase, same session
+    result:
+      measure_type: cohens_d
+      estimate: -0.06
+      p_value: '.854'
+      statistic: t = -0.186
+      model: 'One-way ANOVA on participant means: F(2, 47) = 3.948, p = .026; then Welch t-tests'
+      interpretation: Not statistically significant
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: 'Socratic vs. Adaptive: 𝑡 =−0.186, 𝑝 =.854, 𝑑 =−0.06 (neg- ligible effect).'
+    source_location: Section 5.2.1
+  - id: delta-lmm-socratic-vs-unrestricted
+    sample:
+      value: 34
+      unit: participants
+    comparison_ref: socratic-vs-unrestricted
+    outcome:
+      construct: Gain in knowledge of nuclear safety protocols from pre-test to post-test
+      source_language: learning delta
+      measure: Ten open-ended short-answer questions before and after training, same topics in different
+        words, graded 0 to 100 by GPT-5.2; post-test minus pre-test
+      scale: points on a 0 to 100 score, mean over ten questions
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the training phase, same session
+    result:
+      measure_type: mean_difference
+      estimate: -9.6
+      unit: points gained, 0 to 100 score
+      standard_error: 3.68
+      ci_lower: -16.82
+      ci_upper: -2.38
+      interval_type: confidence
+      p_value: '.009'
+      statistic: z = -2.61
+      model: Linear mixed model on 500 change scores, participant as random intercept
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: 'Socratic / Full: estimate =−9.60, 𝑆𝐸 = 3.68, 𝑧 =−2.61, 𝑝 =.009, 95% CI[−16.82,−2.38].'
+    source_location: Section 5.2.1
+  - id: delta-lmm-adaptive-vs-unrestricted
+    sample:
+      value: 33
+      unit: participants
+    comparison_ref: adaptive-vs-unrestricted
+    outcome:
+      construct: Gain in knowledge of nuclear safety protocols from pre-test to post-test
+      source_language: learning delta
+      measure: Ten open-ended short-answer questions before and after training, same topics in different
+        words, graded 0 to 100 by GPT-5.2; post-test minus pre-test
+      scale: points on a 0 to 100 score, mean over ten questions
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the training phase, same session
+    result:
+      measure_type: mean_difference
+      estimate: -8.92
+      unit: points gained, 0 to 100 score
+      standard_error: 3.74
+      ci_lower: -16.25
+      ci_upper: -1.59
+      interval_type: confidence
+      p_value: '.017'
+      statistic: z = -2.39
+      model: Linear mixed model on 500 change scores, participant as random intercept
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: 'Adaptive / Full: estimate =−8.92, 𝑆𝐸 = 3.74, 𝑧 =−2.39, 𝑝 =.017, 95% CI[−16.25,−1.59].'
+    source_location: Section 5.2.1
+  - id: delta-adaptive-q1
+    sample:
+      value: 16
+      unit: participants
+    arm_ref: adaptive
+    outcome:
+      construct: Gain in knowledge of nuclear safety protocols from pre-test to post-test
+      source_language: learning delta
+      measure: Ten open-ended short-answer questions before and after training, same topics in different
+        words, graded 0 to 100 by GPT-5.2; post-test minus pre-test
+      scale: points on a 0 to 100 score, question 1 only
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the training phase, same session
+    result:
+      measure_type: mean
+      estimate: 3.16
+      unit: points gained on question 1
+      interpretation: The authors read the rise from question 1 to question 9 as a warm-up effect of an
+        unfamiliar system; it was not tested statistically.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: No SD is printed per question. Topic and position in the session change together,
+      so the rise cannot be separated from question difficulty.
+    source_quote: The Adaptive mode showed a progressive increase in delta across the session (from Δ
+      = 3.16 on Q1 to Δ = 19.97 on Q9)
+    source_location: Section 5.2.2
+  - id: delta-adaptive-q9
+    sample:
+      value: 16
+      unit: participants
+    arm_ref: adaptive
+    outcome:
+      construct: Gain in knowledge of nuclear safety protocols from pre-test to post-test
+      source_language: learning delta
+      measure: Ten open-ended short-answer questions before and after training, same topics in different
+        words, graded 0 to 100 by GPT-5.2; post-test minus pre-test
+      scale: points on a 0 to 100 score, question 9 only
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the training phase, same session
+    result:
+      measure_type: mean
+      estimate: 19.97
+      unit: points gained on question 9
+      interpretation: The authors read the rise from question 1 to question 9 as a warm-up effect of an
+        unfamiliar system; it was not tested statistically.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: No SD is printed per question. Topic and position in the session change together,
+      so the rise cannot be separated from question difficulty.
+    source_quote: The Adaptive mode showed a progressive increase in delta across the session (from Δ
+      = 3.16 on Q1 to Δ = 19.97 on Q9)
+    source_location: Section 5.2.2
+  - id: engagement-mean-unrestricted
+    sample:
+      value: 17
+      unit: participants
+    arm_ref: unrestricted
+    outcome:
+      construct: EEG engagement during training
+      source_language: cognitive engagement
+      measure: Muse 2 headband; Beta / (Alpha + Theta), normalised to each person's calibration minimum
+        and maximum
+      scale: normalised engagement index, 0 to 1
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the training phase
+    result:
+      measure_type: mean
+      estimate: 0.389
+      sd: 0.129
+      unit: normalised engagement index
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Full (unrestricted) 17 0.389 0.129 0.395
+    source_location: Table 2
+  - id: engagement-mean-socratic
+    sample:
+      value: 17
+      unit: participants
+    arm_ref: socratic
+    outcome:
+      construct: EEG engagement during training
+      source_language: cognitive engagement
+      measure: Muse 2 headband; Beta / (Alpha + Theta), normalised to each person's calibration minimum
+        and maximum
+      scale: normalised engagement index, 0 to 1
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the training phase
+    result:
+      measure_type: mean
+      estimate: 0.46
+      sd: 0.211
+      unit: normalised engagement index
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Socratic 17 0.460 0.211 0.422
+    source_location: Table 2
+  - id: engagement-mean-adaptive
+    sample:
+      value: 16
+      unit: participants
+    arm_ref: adaptive
+    outcome:
+      construct: EEG engagement during training
+      source_language: cognitive engagement
+      measure: Muse 2 headband; Beta / (Alpha + Theta), normalised to each person's calibration minimum
+        and maximum
+      scale: normalised engagement index, 0 to 1
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the training phase
+    result:
+      measure_type: mean
+      estimate: 0.547
+      sd: 0.215
+      unit: normalised engagement index
+      interpretation: The only mode whose mean is above the 0.5 baseline threshold
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Adaptive 16 0.547 0.215 0.519
+    source_location: Table 2
+  - id: engagement-unrestricted-vs-adaptive
+    sample:
+      value: 33
+      unit: participants
+    comparison_ref: unrestricted-vs-adaptive
+    outcome:
+      construct: EEG engagement during training
+      source_language: cognitive engagement
+      measure: Muse 2 headband; Beta / (Alpha + Theta), normalised to each person's calibration minimum
+        and maximum
+      scale: normalised engagement index, 0 to 1
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the training phase
+    result:
+      measure_type: other
+      statistic: Welch t = -2.545
+      p_value: '.018'
+      model: 'One-way ANOVA on participant means: F(2, 47) = 2.908, p = .064; then Welch t-tests'
+      descriptives: 0.389 (SD 0.129) against 0.547 (SD 0.215)
+      interpretation: Higher in the adaptive mode. The plan ran pairwise tests when the omnibus test is
+        significant; here it was only marginal. Socratic did not differ from adaptive (p = .251) or from
+        unrestricted (p = .244).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: 'Full vs. Adaptive: 𝑡 =−2.545, 𝑝 = .018. The Adaptive condition produced significantly
+      higher engagement than the unrestricted chatbot.'
+    source_location: Section 5.3.1
+  - id: engagement-lmm-adaptive-vs-unrestricted
+    sample:
+      value: 33
+      unit: participants
+    comparison_ref: adaptive-vs-unrestricted
+    outcome:
+      construct: EEG engagement during training
+      source_language: cognitive engagement
+      measure: Muse 2 headband; Beta / (Alpha + Theta), normalised to each person's calibration minimum
+        and maximum
+      scale: normalised engagement index, 0 to 1
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the training phase
+    result:
+      measure_type: mean_difference
+      estimate: 0.1588
+      unit: normalised engagement index
+      standard_error: 0.0637
+      ci_lower: 0.034
+      ci_upper: 0.284
+      interval_type: confidence
+      p_value: '.013'
+      statistic: z = 2.49
+      model: Linear mixed model on 22,775 EEG epochs, participant as random intercept
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: 'Adaptive - Full: estimate = 0.1588, 𝑆𝐸 = 0.0637, 𝑧 = 2.49, 𝑝 =.013, 95% CI[0.034, 0.284].'
+    source_location: Section 5.3.1
+  - id: attempts-unrestricted-vs-socratic
+    sample:
+      value: 34
+      unit: participants
+    comparison_ref: unrestricted-vs-socratic
+    outcome:
+      construct: Attempts needed to pass a training exercise
+      source_language: Number of attempts to reach mastery
+      measure: Submissions per exercise until a score of at least 80%, graded in real time by GPT-5.2
+      scale: attempts
+      direction: lower-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the training phase
+    result:
+      measure_type: cohens_d
+      estimate: -2.01
+      p_value: < .0001
+      statistic: Welch t = -5.865
+      descriptives: unrestricted 1.46 (SD 0.59) against Socratic 2.80 (SD 0.73)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The adaptive mode is left out because it sends learners to sub-questions after
+      a wrong answer.
+    source_quote: Socratic participants required nearly twice as many attempts (𝑀 = 2.80, 𝑆𝐷 = 0.73) as
+      Full participants (𝑀 = 1.46, 𝑆𝐷 = 0.59); Welch’s 𝑡 =−5.865, 𝑝 < .0001, 𝑑 =−2.01 (very large effect).
+    source_location: Section 5.5
+  - id: socratic-exercises-never-passed
+    sample:
+      value: 17
+      unit: participants
+    arm_ref: socratic
+    outcome:
+      construct: Exercises that never reached the pass mark
+      source_language: never reached the 80% threshold
+      measure: Exercises of Socratic participants who abandoned the dialogue mid-way
+      scale: percent of exercises
+      direction: lower-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the training phase
+    result:
+      measure_type: probability
+      estimate: 58
+      unit: percent of the exercises of participants who abandoned the dialogue mid-way
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The article does not print how many participants abandoned the dialogue or how
+      many exercises that covers; 17 is the size of the Socratic group.
+    source_quote: 58% of the exercises of participants in Socratic Mode, who abandoned the dialogue mid-way,
+      never reached the 80% threshold
+    source_location: Section 5.5
+  - id: copy-paste-unrestricted
+    sample:
+      value: 170
+      unit: items
+    arm_ref: unrestricted
+    outcome:
+      construct: Pasting the exercise question into the chatbot
+      source_language: copy-paste question
+      measure: Rule-based classification of each exercise discussion into one of eight clusters
+      scale: percent of 170 exercise discussions
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the training phase
+    result:
+      measure_type: probability
+      estimate: 52.9
+      unit: percent of exercise discussions
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: 170 discussions, ten from each of 17 participants; no test of the difference
+      between modes is printed.
+    source_quote: 52.9% of all exercise interactions in Mode 1 were classified as copy-paste question
+    source_location: Section 5.4.3; Table 3
+  - id: copy-paste-socratic
+    sample:
+      value: 170
+      unit: items
+    arm_ref: socratic
+    outcome:
+      construct: Pasting the exercise question into the chatbot
+      source_language: copy-paste question
+      measure: Rule-based classification of each exercise discussion into one of eight clusters
+      scale: percent of 170 exercise discussions
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the training phase
+    result:
+      measure_type: probability
+      estimate: 21.8
+      unit: percent of exercise discussions
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Copy-paste question 90 52.9 37 21.8
+    source_location: Table 3
+  - id: answers-near-identical-to-chatbot
+    sample:
+      value: 170
+      unit: items
+    arm_ref: unrestricted
+    outcome:
+      construct: Submitted answers nearly identical to the chatbot's text
+      source_language: linguistic similarity between participant answers and chatbot text
+      measure: Similarity of each final training answer to the chatbot messages for that exercise
+      scale: percent of final training answers
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the training phase
+    result:
+      measure_type: probability
+      estimate: 25.3
+      unit: percent of final training answers
+      descriptives: 0% in the Socratic mode; mean similarity 0.374 against 0.044
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The similarity measure and the cut-off for nearly identical are not named.
+    source_quote: 25.3% of Mode-1 final training answers were nearly identical to the chatbot text, against
+      0% in Mode 2
+    source_location: Section 5.4.5
+  - id: perceived-learning-null
+    sample:
+      value: 50
+      unit: participants
+    comparison_ref: all-modes
+    outcome:
+      construct: Perceived learning
+      source_language: how much they thought they had learned
+      measure: Post-experiment questionnaire, one rating
+      scale: 0 to 10
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the training phase, same session
+    result:
+      measure_type: other
+      statistic: F(2, 47) = 0.169
+      p_value: '.845'
+      model: One-way ANOVA
+      descriptives: unrestricted 6.06 (SD 1.81), Socratic 6.11 (SD 2.03), adaptive 5.75 (SD 1.95)
+      interpretation: No significant difference, although measured gains differed
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: A one-way ANOVA revealed no significant difference between groups (𝐹(2, 47) = 0.169,
+      𝑝 =.845).
+    source_location: Section 5.6.1
+  - id: perceived-difficulty-unrestricted-vs-socratic
+    sample:
+      value: 34
+      unit: participants
+    comparison_ref: unrestricted-vs-socratic
+    outcome:
+      construct: Perceived difficulty of the exercises
+      source_language: rated the difficulty of the questions
+      measure: Post-experiment questionnaire, one rating
+      scale: 1 to 10
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the training phase, same session
+    result:
+      measure_type: cohens_d
+      estimate: -0.74
+      p_value: '.041'
+      statistic: t = -2.143
+      model: 'One-way ANOVA: F(2, 47) = 2.734, p = .075; then pairwise tests'
+      descriptives: unrestricted 6.75 (SD 1.95) against Socratic 8.06 (SD 1.55)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The article correlates this rating with engagement on n = 49, so one rating may
+      be missing; it does not say from which mode. 34 is the size of the two groups.
+    source_quote: Socratic participants perceived the exercises as significantly more difficult than Full
+      participants (𝑡 =−2.143, 𝑝 =.041, 𝑑 =−0.74)
+    source_location: Section 5.6.2
+
+not_yet_extracted:
+  - Pre-test scores and baseline engagement by mode (no significant differences)
+  - Mixed-model contrasts with the Socratic mode that were not significant
+  - Chatbot helpfulness ratings and messages per session
+  - Engagement by question, and its lack of correlation with perceived difficulty

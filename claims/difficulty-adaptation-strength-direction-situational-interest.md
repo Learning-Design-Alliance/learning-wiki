@@ -62,11 +62,12 @@ Paired-samples t-tests across the six adaptation levels found "significant diffe
 
 ## Discussion
 
-
 ## Learner Variables
 - [Interest](../learner-variables/interest.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Difficult math exercises impair elementary children's motivational, cognitive and affective task experiences relative to easier exercises](difficult-math-tasks-impair-motivation-engagement.md) — the general claim this finding bears on, with the studies behind it
 - [Only learners given the largest difficulty adaptations reported significant changes in perceived difficulty, and the changes were small](difficulty-adaptation-perceived-difficulty-changes.md) — related
 - [Difficulty adaptation significantly changed task correctness according to the strength and direction of adaptation (manipulation check)](difficulty-adaptation-manipulation-check-task-correctness.md) — related
 - [There is a boundary condition for adaptive difficulty effects: adaptation strength must surpass a threshold to influence motivational outcomes](difficulty-adaptation-strength-threshold-boundary-condition.md) — related

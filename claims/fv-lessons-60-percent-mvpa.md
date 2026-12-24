@@ -44,8 +44,9 @@ Heart rate monitors worn during observed F&V lessons showed children exercised a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Physically active lessons produce large, significant increases in lesson-time physical activity compared to control lessons](active-lessons-large-increase-lesson-time-pa.md) — the general claim this finding bears on, with the studies behind it
 - [Children accumulated an average of 19.4 minutes (44.81%) of moderate-to-vigorous heart rate intensity per physical education lesson](mvpa-time-pe-lessons-19-4-min.md) — related
 - [Fitness infusion is the most effective strategy for increasing MVPA during physical education lessons, and prior PE interventions raised MVPA by 24% on average](fitness-infusion-most-effective-mvpa-strategy.md) — related
 - [Enriched and traditional PE lessons did not differ in exercise intensity, supporting that effects reflect PE quality rather than quantity](pe-intensity-did-not-differ-between-conditions.md) — related

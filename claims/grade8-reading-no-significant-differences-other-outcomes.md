@@ -44,11 +44,12 @@ ANCOVA results in Year 3 (Grade 8) of a multigated longitudinal randomized trial
 
 ## Discussion
 
-
 ## Learner Variables
 - [Decoding](../learner-variables/decoding.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Tier 3 interventions produce significant positive effects for K–3 inadequate responders when compared with control groups of also-inadequate responders, in three of four studies with comparable controls](tier3-significant-growth-inadequate-responders.md) — the general claim this finding bears on, with the studies behind it
 - [Treated inadequate responders also outperform comparison students on standardized word identification (Hedge's g = 0.49)](grade8-intensive-reading-word-identification-gain.md) — related
 - [No statistically significant group differences on untimed word reading, word attack, or passage comprehension measures, though a small effect favored treatment on passage comprehension](no-significant-untimed-reading-measure-differences.md) — related
 - [For fifth-grade struggling readers, the four interventions combined improved phonemic decoding on one measure but produced a small reduction in oral reading fluency one year after the interventions](fifth-grade-cohort-small-fluency-reduction.md) — related

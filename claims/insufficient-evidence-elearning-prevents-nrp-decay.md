@@ -43,8 +43,9 @@ Scoping review following PRISMA guidelines searched five databases until June 20
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Task exposure during the retention interval mitigates procedural skill loss](intervening-performance-opportunities-mitigate-decay.md) — the general claim this finding bears on, with the studies behind it
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — related
 - [Growth mindset moderates the relationship between time since last NRP course and performance in an e-learning simulation game](growth-mindset-moderates-nrp-simulation-performance.md) — related
 - [Self-reported confidence increased after e-learning boosters but did not relate to knowledge or performance](confidence-increases-unrelated-to-nrp-performance.md) — related

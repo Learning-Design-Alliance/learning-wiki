@@ -43,8 +43,9 @@ Pretest-treatment-posttest-delayed posttest study with 92 low-intermediate Chine
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Written feedback focused on two uses of English articles has a large positive effect on second-language writers' article accuracy about a month later](focused-feedback-large-beneficial-long-term-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Direct correction with grammar explanation improved article accuracy in timed writing more than direct correction alone right after treatment, but the advantage was gone four weeks later](dmc-superior-doc-short-term-implicit-knowledge.md) — related
 - [DOC and DMC have the same effects on the development of explicit knowledge of English articles.](doc-and-dmc-same-effects-explicit-knowledge.md) — a narrower finding that bears on this claim
 - [Language analytic ability mediated the effectiveness of DOC rather than that of DMC.](language-analytic-ability-mediated-doc-not-dmc.md) — related

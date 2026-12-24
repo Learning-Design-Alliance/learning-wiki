@@ -43,8 +43,11 @@ A between-groups experiment with 49 9th- and 10th-grade students randomly assign
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a meta-analysis of scaffolding, motivation scaffolds were the only type whose effect on learning was not significantly greater than zero](scaffolding-design-features-no-moderation.md) — the general claim this finding bears on, with the studies behind it
+
+- [Learning with multimedia pedagogical agents is more effective than learning without these agents, with a small overall effect (g+ = 0.20)](pedagogical-agents-small-overall-learning-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [Pedagogical agents do not significantly affect learners' engagement (g = -0.02, non-significant)](pa-no-effect-engagement.md) — related
 - [Pedagogical agents significantly improve learners' self-efficacy expectations (g = 0.29), with effects moderated by grade level, facial expressions, and reliability reporting](pa-improve-self-efficacy-expectations.md) — related
 - [Prior knowledge significantly predicted algebra posttest scores and learning gains, with high-prior-knowledge students scoring higher and low-prior-knowledge students gaining more](prior-knowledge-moderates-algebra-outcomes.md) — related

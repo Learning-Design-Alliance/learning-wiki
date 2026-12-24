@@ -43,8 +43,11 @@ Multisite cluster randomized trial of 186 early childhood teachers (92 BEST in C
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher praise increased in every reviewed study that coached teachers to increase praise](coaching-increases-teacher-praise.md) — the general claim this finding bears on, with the studies behind it
+
+- [Teacher coaching programs improve teachers' instructional practice by a pooled 0.49 SD across 43 causal studies](coaching-pooled-instruction-effect-0-49-sd.md) — the general claim this finding bears on, with the studies behind it
 - [BEST in CLASS reduced the percentage of children in the clinical or borderline range on all three C-TRF problem-behavior subscales](best-in-class-reduced-clinical-range-c-trf.md) — related
 - [Treatment reduced the percentage of children in the clinical or borderline range on the SSIS-RS Problem Behavior subscale (SRD = −.186)](best-in-class-reduced-ssis-problem-behavior.md) — related
 - [BEST in CLASS improved observed classroom quality on all three CLASS domains, with effect sizes .50 or larger](best-in-class-improved-classroom-quality.md) — related

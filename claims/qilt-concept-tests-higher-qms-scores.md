@@ -43,8 +43,9 @@ Same survey administration, classes without the research-based learning tools. T
 
 ## Discussion
 
-
 ## Related Claims
+
+- [All semesters using research-based Tutorials in recitation produced higher learning gains than any semester with traditional recitations](tutorials-beat-traditional-recitations.md) — the general claim this finding bears on, with the studies behind it
 - [Advanced students' QMS scores are far higher in a class that used concept tests and QuILTs than in classes that did not use these research-based learning tools](qilt-concept-tests-associated-higher-qms-scores.md) — possibly the same claim (merge candidate)
 - [Students using research-based learning tools (QuILT and concept tests) performed significantly better on quantum measurement assessments than students in traditionally taught comparison classes](quilt-concept-tests-improve-quantum-measurement-performance.md) — related
 - [Students who used concept tests and QuILTs did not deteriorate on the QMS after a full second QM semester that did not cover the surveyed content](qms-performance-retained-after-semester.md) — related

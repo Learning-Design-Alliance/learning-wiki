@@ -43,8 +43,9 @@ Repeated-measures one-way ANOVA across three time points in a pilot study of 39 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Some courses in evidence-based practice show large effects on total test scores that combine knowledge and skills](ebp-teaching-large-effects-total-test-scores-some-studies.md) — the general claim this finding bears on, with the studies behind it
 - [Average AFT scores decreased to pre-module levels after the in-person interprofessional EBP learning experience, in one single-group pre-post study](ebp-gains-not-retained-after-in-person-activity.md) — related
 - [Medical students scored higher on question development, sources of evidence, and search strategies after an online EBM course run alongside clinical clerkships than before it](online-ebm-course-domain-gains.md) — related
 - [Family medicine residents' EBP knowledge and skills measured by the Fresno test rose from 63.9 to 111.6 after a four half-day EBP short course, in one uncontrolled pre-post study](ebp-short-course-improves-resident-knowledge-fresno.md) — related

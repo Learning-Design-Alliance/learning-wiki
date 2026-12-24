@@ -41,6 +41,19 @@ The review reports, citing previous research, that TBL students required increas
 
 > "Previous research determined that the most common defect of TBL method wasthe increased preparation time required by students (134 vs. 19 mins) compared to those in the LBL group"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does team-based learning ask more preparation of students, and do they do it?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (1 quant-synthesis, 1 causal, 1 qualitative, 1 review), `q2`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Xie Zhi-Bo 2025](https://doi.org/10.1186/s12909-025-07175-x) | q2 · quant-synthesis · r2 | i? | this claim |
+| [Zeng Rui 2017](https://doi.org/10.2147/amep.s127626) | q2 / q3 · causal · r2 | i? | [TBL students spent significantly more time learning and used more diverse learning methods](tbl-increases-learning-time-and-method-diversity.md) (supports) |
+| [Jabeen Kauser 2026](https://doi.org/10.1186/s12909-026-09185-9) | q2 · qualitative · r3 | i? | [Focus groups identified lengthy pre-reading material as the predominant driver of learner ](tbl-pre-reading-burden-dissatisfaction.md) (supports) |
+| [Alizadeh Maryam 2025](https://doi.org/10.1186/s12910-025-01329-8) | q3 · review · r2 | i? | [Low pre-reading compliance and resource demands hinder TBL implementation](tbl-implementation-barriers.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

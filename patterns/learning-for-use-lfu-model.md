@@ -15,7 +15,7 @@ grain_size: unit
 # Learning-for-Use (LfU) Model
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 17 claims (7 for, 10 mixed) · 41 studies (18 causal, 10 quant-synthesis, 6 review, 3 theoretical, 2 associational, 1 qualitative, 1 design), `q1`–`q4` · 16 of 41 report an effect size · 6 claims rest on one study
+> **Evidence** · 18 claims (8 for, 10 mixed) · 42 studies (18 causal, 10 quant-synthesis, 7 review, 3 theoretical, 2 associational, 1 qualitative, 1 design), `q1`–`q4` · 16 of 42 report an effect size · 7 claims rest on one study
 
 ## Description and scope
 
@@ -110,6 +110,7 @@ Do not rank LfU against direct instruction or other inquiry designs from these c
 
 - *Should learners meet the task that needs the idea before the idea is taught, and what must the teaching afterwards do?* [Productive Failure Improves Conceptual Learning](../claims/productive-failure-improves-conceptual-learning.md) [~S]
 - *Does guided inquiry raise science learning over the usual instruction, and is it the guidance that carries it?* [Inquiry Based Teaching Improves Science Achievement](../claims/inquiry-based-teaching-improves-science-achievement.md) [+S]
+- *Does building a long unit around a real problem or investigation keep learners interested?* [Complex problems promote learning more than well-structured ones, and in one 15-lesson climate unit rising complexity repeatedly triggered situational interest](../claims/complex-problems-repeatedly-trigger-situational-interest.md) [+W]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -208,10 +209,10 @@ LfU is especially useful when designers want inquiry to remain conceptually grou
 ### Claims
 #### Supporting
 - [Courses built around whole tasks with the 4C/ID model went with higher performance on average in one meta-analysis of mostly quasi-experiments, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+M]
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M]
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M]
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [~S]
 #### Contradicting
-- [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](../claims/part-task-practice-reduces-load-for-novices.md) [~M]
+- [Learners new to a complex task tend to rate its load or complexity lower when they study its parts before the whole, with mixed results on tests](../claims/part-task-practice-reduces-load-for-novices.md) [~M]
 
 ## Design
 

@@ -44,8 +44,9 @@ Results of a cluster randomized-controlled trial with 32 intervention and 32 con
 
 ## Discussion
 
-
 ## Related Claims
+
+- [SEL programs reduce conduct problems and emotional distress by small amounts](sel-programs-reduce-behavior-problems-distress.md) — the general claim this finding bears on, with the studies behind it
 - [Mindfulness-based SEL effects on preschool mental health are larger for boys, older children, and children with low baseline mental health](mindfulness-sel-heterogeneous-mental-health-effects.md) — related
 - [The mindfulness-based SEL program had no detectable effect on teachers' mindfulness, mental well-being, or professional life satisfaction, with low statistical power](mindfulness-sel-no-teacher-wellbeing-effect.md) — related
 - [The mindfulness-based SEL program showed no significant effect on preschoolers' positive self-management, positive relationships with teachers and peers, emotional processing, or executive functioning in the whole sample](mindfulness-sel-null-self-management-relationships-tasks.md) — related

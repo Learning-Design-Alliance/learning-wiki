@@ -43,8 +43,9 @@ The same two-way ANOVA tested the main effect of cognitive style (more adaptive 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Correlational meta-analyses of learning styles and achievement average r = 0.24 but do not test or support the matching hypothesis](learning-style-achievement-correlations-r24.md) — the general claim this finding bears on, with the studies behind it
 - [No pre-treatment differences in biofuels content knowledge existed between adaptive and innovative students before the treatment](pretest-equivalence-adaptive-innovative-groups.md) — related
 - [Type of reflection-in-action (verbal vs. written) did not significantly affect preservice teachers' content knowledge scores](reflection-type-no-effect-content-knowledge.md) — related
 - [The interaction between reflection type and cognitive style did not significantly affect content knowledge scores](reflection-cognitive-style-interaction-null.md) — related

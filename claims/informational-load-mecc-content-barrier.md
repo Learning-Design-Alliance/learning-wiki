@@ -47,5 +47,5 @@ In the qualitative analysis of the NENC TtT programme, "The high informational l
 ## Related Claims
 - [A didactic pedagogical approach to MECC TtT and MECC training limits accessibility, particularly for participants outside health care settings](didactic-pedagogy-limits-ttt-accessibility.md) — related
 - [IPE produces negative impacts including logistical challenges, power dynamics, communication barriers, and feeling overwhelmed by extra workload](ipe-negative-impacts-power-dynamics-workload.md) — related
-- [Trainees feel more ready to cascade MECC training when delivery fulfils their role and goals they helped set, and many attendees are not prepared to become trainers](preparedness-role-goals-mecc-cascade.md) — related
+- [People trained to pass on MECC training feel readier to deliver it when it fits their role and strategic goals, and are less motivated by goals imposed on them](preparedness-role-goals-mecc-cascade.md) — related
 - [Quantity-based monitoring of TtT success (numbers trained and sessions delivered) can encourage undue focus on numbers rather than quality of cascaded MECC training](quantity-monitoring-overlooks-cascade-quality.md) — related

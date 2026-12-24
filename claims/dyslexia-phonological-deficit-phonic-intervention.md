@@ -44,11 +44,12 @@ The review's synthesis of the phonological deficit literature, citing behavioura
 
 ## Discussion
 
-
 ## Learner Variables
 - [Phonological Awareness](../learner-variables/phonological-awareness.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Phonics instruction has a small but statistically confirmed effect for children with reading disabilities, while Orton-Gillingham structured-literacy programs show positive but non-significant effects](structured-literacy-interventions-help-struggling-readers.md) — the general claim this finding bears on, with the studies behind it
 - [An 11-week teacher-delivered phonological awareness intervention significantly improves kindergarten children's phoneme segmentation, letter knowledge, reading, and invented spelling](teacher-delivered-phoneme-awareness-kindergarten-improves-early-literacy.md) — related
 - [Speechreading training shows no consistent benefit for phonological awareness, letter-sound knowledge, or word reading](speechreading-training-no-reading-phonological-benefit.md) — related
 - [Tier 2 small-group teaching after 10 weeks of Tier 1 produced additional gains in phonological awareness, non-word reading and spelling](bsla-tier2-additional-benefit.md) — related

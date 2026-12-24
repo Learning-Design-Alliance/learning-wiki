@@ -45,6 +45,26 @@
         [
           "disciplinary-perspective-critical-thinking",
           "~"
+        ],
+        [
+          "ct-instruction-practice-improves-unbiased-reasoning",
+          "+"
+        ],
+        [
+          "ardesos-diaprove-improves-pencrisal-scores",
+          "+"
+        ],
+        [
+          "reformed-pedagogy-content-gains-but-no-reasoning-gains",
+          "+"
+        ],
+        [
+          "traditional-content-training-no-reasoning-transfer",
+          "+"
+        ],
+        [
+          "no-crt-effect-of-training",
+          "-"
         ]
       ]
     },

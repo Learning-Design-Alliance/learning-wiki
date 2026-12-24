@@ -43,8 +43,11 @@ Session-wise between-group comparisons of academic performance (same theoretical
 
 ## Discussion
 
-
 ## Related Claims
+
+- [BOPPPS teaching significantly improves skill scores compared with lecture-based learning in Chinese medical education (SMD 1.15)](boppps-improves-skill-scores-vs-lbl.md) — the general claim this finding bears on, with the studies behind it
+
+- [BOPPPS teaching significantly improves final knowledge examination scores compared with LBL with a large effect (SMD 1.56)](boppps-improves-knowledge-examination-scores-vs-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [BOPPPS teaching was associated with lower self-reported learning burnout, significant at T2 and P2, with the between-group gap widest at those middle sessions](boppps-lowers-learning-burnout-mid-course.md) — related
 - [The randomized trial assigned 70 residents equally to BOPPPS-plus-flipped-classroom or traditional teaching with no significant baseline differences](boppps-flipped-og-trial-baseline-comparable.md) — related
 - [BOPPPS teaching was associated with higher self-reported academic self-efficacy at the second practical session, and with higher scores on its learning-behaviour dimension only at the first theoretical session](boppps-raises-academic-self-efficacy-session-specific.md) — related

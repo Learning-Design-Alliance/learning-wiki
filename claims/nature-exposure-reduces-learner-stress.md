@@ -65,12 +65,11 @@ The review reports a study comparing outdoor forest schooling one day a week wit
 
 ## Related Claims
 - [Research reviewed in a WestEd brief links natural light to better mood, concentration and sleep, and window views of green space to better test performance and faster recovery from stress](daylight-green-views-benefit-students.md) — related
-- [Classroom views of greenery improve children's concentration compared with built views or windowless classrooms](green-classroom-views-boost-concentration.md) — related
+- [Classroom views of greenery improve children's concentration compared with built views or windowless classrooms](green-exposure-secondary-school-attention.md) — related
 - [Physical environment elements — sunlight, nature views, temperature, and lighting — affect learning](physical-environment-affects-learning.md) — a broader claim this one bears on
 - [Student motivation, enjoyment, and engagement are higher in natural learning settings, including spillover to subsequent indoor lessons](nature-settings-boost-motivation-engagement.md) — related
 - [Forest preschool attendance is associated with higher nature connectedness on some measures, with no significant changes in environmentally responsible behaviors](forest-school-nature-connectedness-mixed.md) — related
 - [Outdoor learning in nature significantly increases students' physical activity in most studies, with some null results](outdoor-learning-increases-student-physical-activity.md) — related
 - [Outdoor learning in nature reduces student stress (cortisol decline), but stress-restoration findings are mixed by measure and age](outdoor-learning-reduces-student-stress-cortisol.md) — related
 - [Effects of nature exposure on divergent thinking are mixed: five of eight reviewed studies showed significant effects while others found null or partial effects](divergent-thinking-nature-effects-mixed.md) — related
-- [In secondary school students, breaks with green views or walks in larger green spaces improve attention performance](green-exposure-secondary-school-attention.md) — related
 - [Outdoor learning furthers deeper learning and demonstrates the practicality of taught skills, per the Rickinson et al. review](outdoor-classroom-deeper-learning.md) — related

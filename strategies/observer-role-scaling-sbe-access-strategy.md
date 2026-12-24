@@ -42,7 +42,7 @@ The review recommends that, "integrated alongside active participation, the obse
 - [Attitudinal outcomes did not differ significantly between roles across most studies, with isolated exceptions in self-efficacy and 3-month perceived learning transfer](../claims/attitudinal-outcomes-mostly-null-exceptions.md) [+W]
 - [Knowledge acquisition and retention generally did not differ significantly between observer and active participant roles, though decay patterns differed across studies](../claims/knowledge-outcomes-no-role-difference-uneven-decay.md) [+W]
 - [At Kirkpatrick Level 1, satisfaction, perceptions, anxiety, and learning flow did not differ significantly between roles, but emotional arousal favored active participants](../claims/level-1-reactions-emotional-arousal-advantage.md) [+W]
-- [Across Kirkpatrick Levels 1 and 2, most studies found no statistically significant differences between observer and active participant roles in simulation-based education](../claims/observer-vs-active-role-mostly-no-difference-kirkpatrick-1-2.md) [+W]
+- [A systematic review of 15 healthcare simulation studies compares what active participants and observers learn](../claims/observer-vs-active-role-mostly-no-difference-kirkpatrick-1-2.md) [+W]
 - [Skills outcomes mostly showed no between-role differences, with active participant advantages limited to delayed technical skills, non-technical affective outcomes, and role-continuity effects](../claims/skills-outcomes-delayed-technical-advantage.md) [+W]
 
 ## Related Patterns

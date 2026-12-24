@@ -50,6 +50,6 @@ Experimental study by Woloshyn, Pressley, and Schneider (1992) reported in the m
 ## Related Claims
 
 - [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](expertise-reversal-effect.md) — the general claim this finding bears on, with the studies behind it
-- [Elaborative Interrogation Improves Learning](elaborative-interrogation-improves-learning.md) — a broader claim this one bears on
+- [Asking learners why a stated fact is true helps memory in some studies but not others, and evidence from classrooms is limited](elaborative-interrogation-improves-learning.md) — a broader claim this one bears on
 - [Elaborative interrogation improved true/false test performance in an introductory biology course context](elaborative-interrogation-biology-course-context.md) — related
 - [Answers to elaborative interrogation questions were mostly poor in quality, and answer quality correlated positively with posttest scores](elaborative-interrogation-answer-quality-poor-correlates-with-posttest.md) — related

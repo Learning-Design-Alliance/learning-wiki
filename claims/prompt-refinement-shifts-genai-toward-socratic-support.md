@@ -42,8 +42,11 @@ Participatory design study in which two K-12 interns gave daily and weekly feedb
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Higher-quality prompt engineering skills predict the quality of LLM output in goal-directed use of generative AI tools](prompt-engineering-skill-predicts-llm-output-quality.md) — the general claim this finding bears on, with the studies behind it
+
+- [A general-purpose LLM used as a tutor without pedagogical prompting overwhelmingly provides high assistance, with more than 95% of responses classified as Explaining or Solving](default-llm-tutoring-high-assistance-concentration.md) — the general claim this finding bears on, with the studies behind it
 - [Human oversight remained necessary alongside AI-based tutoring, especially for misconceptions and advanced topics](human-oversight-necessary-alongside-ai-tutoring.md) — related
 - [Dialogic competence is a prerequisite for meaningful engagement with LLM-based chatbots](dialogic-competence-prerequisite-meaningful-ai-engagement.md) — related
 - [Two K-12 beginners said an AI programming tutor kept them engaged because it adapted to their pace and prior knowledge](ai-tutor-pace-adaptation-strengthened-engagement.md) — related

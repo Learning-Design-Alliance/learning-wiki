@@ -48,11 +48,15 @@ This is the authors' experiential observation from teaching the inquiry twice (U
 
 ## Related Claims
 
-- [Collaborative situations often fail to be productive in practice, so orchestrating collaboration is not simple](collaborative-situations-often-fail-productive.md) — the general claim this finding bears on, with the studies behind it
+- [In engineering and technology courses, small-group learning showed larger average gains over lecture in studies with self-selected or random groups than in those with ability groups, and with groups of three to five than with pairs](group-formation-and-size-moderate-small-group-effects.md) — the general claim this finding bears on, with the studies behind it
 
-- [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
+- [Mixed courses show the largest effect among teaching types (ES = 1.34), and effects decline as group size increases beyond 2–3 members](mixed-courses-and-small-groups-strongest-cps-effects.md) — the general claim this finding bears on, with the studies behind it
+
+- [One presentation asserts, without data, that collaborative situations often fail to be productive](collaborative-situations-often-fail-productive.md) — the general claim this finding bears on, with the studies behind it
+
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](collaborative-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](cooperative-learning-group-rewards-and-individual-accountability.md) — a broader claim this one bears on
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — related
 - [Team teaching offers planning advantages but carries risks of interpersonal friction and domination by a dogmatic team member](team-teaching-pros-and-cons.md) — related
 - [Whether individual or peer practice works better with ASR-based pronunciation training is unsettled: one study found individual work best, a meta-analysis found peer practice gave larger effects](individual-work-best-asr-pronunciation-training.md) — related
 - [Off-task activity appeared more common in the larger six-to-seven-member teams than in the compact teams, though not in every larger team](off-task-more-common-in-larger-making-teams.md) — a narrower finding that bears on this claim

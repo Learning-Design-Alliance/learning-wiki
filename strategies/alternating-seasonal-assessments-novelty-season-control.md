@@ -38,7 +38,7 @@ To go beyond short-term studies that "may suffer from effects of novelty and sea
 
 ## Claims
 
-- [Short-term studies report sit-to-stand desks reduce sitting time without harming academic performance, with mixed evidence on engagement and attention](../claims/short-term-standing-desk-benefits-mixed-engagement-evidence.md) [+W]
+- [Short-term studies of standing desks report mixed effects on pupils' engagement and attention](../claims/short-term-standing-desk-benefits-mixed-engagement-evidence.md) [+W]
 - [Seasonality affects estimates of school effectiveness](../claims/seasonality-affects-school-effectiveness-estimates.md) [~W]
 
 ## Related Strategies

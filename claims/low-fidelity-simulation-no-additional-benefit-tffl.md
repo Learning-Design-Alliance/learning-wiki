@@ -64,6 +64,8 @@ Group-level comparison across all 65 analyzed learners; Table 4 prints p values 
 Problems in the article itself, found on checking this page against it: Table 4 (control vs simulation) prints the same means and SDs as Table 3 (first vs second endoscopy), an apparent printing error; its p values differ and agree with the text, and Table 2 supports the null result.
 
 ## Related Claims
+
+- [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Time to adequate glottic visualization and the number of mucosal contacts fell from the first to the second clinical endoscopy, irrespective of simulator use](repeat-endoscopy-improves-tffl-speed-and-collisions.md) — related
 - [The authors attribute the simulator's null effect partly to its failure to reflect nasal cavity anatomy and the challenges of performing endoscopy on a live patient](simulator-anatomy-fidelity-limitation-tffl.md) — related
 - [Learner comfort and investigator-rated endoscope manipulation ratings were higher during the second endoscopy than the first, while patient-rated comfort and willingness to repeat did not change](learner-comfort-improves-patient-comfort-does-not.md) — related

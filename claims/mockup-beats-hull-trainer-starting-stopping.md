@@ -43,6 +43,7 @@ Experimental groups at a military setting received instruction on the hull train
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In neonatal resuscitation training, high-fidelity simulation gives moderately better skill and slightly better knowledge than low-fidelity simulation, with three trials behind each result](hf-vs-lf-small-moderate-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [The mockup, hull trainer, and tank were equally effective for teaching instruments-and-controls nomenclature, while the hull trainer beat the tank itself for track and suspension content](trainer-effectiveness-varies-by-content.md) — related

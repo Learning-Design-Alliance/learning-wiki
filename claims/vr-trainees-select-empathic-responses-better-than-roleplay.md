@@ -44,8 +44,9 @@ Intergroup comparison of mean communication scenario scores in a split-cohort tr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Virtual simulations and real persons show no significant difference in enhancing communication skills](vs-rp-no-difference-communication-skills.md) — the general claim this finding bears on, with the studies behind it
 - [The clinician VR-versus-role-play difference in empathic response selection was not statistically significant and the clinician cohort was underpowered (post-hoc requirement of 68 practitioners)](clinician-vr-roleplay-scenario-underpowered.md) — related
 - [Communication self-efficacy scores rose significantly from pre-test to post-test in the TVR, CVR and TRP groups but not the CRP group in within-group pre-post analyses, with larger gains in VR groups (11% TVR, 7.2% CVR, 4.3% TRP)](se12-self-efficacy-gains-vr-versus-roleplay.md) — related
 - [Post-training self-efficacy differed significantly between delivery modes within both cohorts: CVR exceeded CRP by 12% and TVR exceeded TRP by 7% (both P < 0.05)](post-training-se12-intergroup-differences.md) — related

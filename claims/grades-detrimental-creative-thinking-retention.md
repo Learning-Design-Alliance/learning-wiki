@@ -44,8 +44,11 @@ The digest reports, citing Butler & Nisan (1986) and Grolnick & Ryan (1987), tha
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review reports one experiment with 161 girls in grades 7 to 9 in which intrinsic motivation rose with comments only, and grades alone gave less favourable motivational outcomes than comments](grades-versus-comments-motivation.md) — the general claim this finding bears on, with the studies behind it
+
+- [A review reports that people who expect a reward for completing a task perform it less well than people who expect nothing](rewards-reduce-task-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Digital game-based learning supports long-term retention of second-language vocabulary](dgbl-long-term-vocabulary-retention.md) — related
 - [Writing original sentences with new L2 words made no reliable difference to recall at three or 15 weeks compared with ordinary exercises](generation-no-detriment-l2-recall.md) — related
 - [Deeper processing of target language improves lexical retention and long-term learning](depth-of-processing-improves-l2-retention.md) — related

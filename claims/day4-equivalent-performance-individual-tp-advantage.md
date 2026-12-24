@@ -43,8 +43,11 @@ Day 4 post-intervention assessment performed as individuals for all 41 trainees;
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Group size (one to four trainees) did not significantly affect transfer test performance on OSAUS or GRS scores after simulation-based ultrasound training](group-size-no-effect-skills-transfer.md) — the general claim this finding bears on, with the studies behind it
+
+- [Dyad practice is non-inferior to individual practice in transferring simulation-based ultrasound skills to clinical performance with patients](dyad-practice-non-inferior-skills-transfer-ultrasound.md) — the general claim this finding bears on, with the studies behind it
 - [Dyads are faster than individuals at diagnosing bradycardia and recognizing pacing indication on initial training](dyads-faster-day1-time-metrics.md) — related
 - [Individuals improve more from day 1 to day 4 than dyads, with the learning effect dominating group effects](individuals-greater-improvement-learning-effect.md) — related
 - [Cognitive load is similar for dyad and individual trainees in a complex non-procedural simulation scenario](dyad-cognitive-load-similar-complex-task.md) — related

@@ -43,8 +43,9 @@ Descriptive analysis of productive test means across immediate and delayed tests
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Earlier meta-analyses, as reported second-hand, find that glosses improve L2 vocabulary learning and that text-and-picture glosses outperform single-mode glosses](glossing-medium-large-effects-l2-vocabulary.md) — the general claim this finding bears on, with the studies behind it
 - [Vocabulary retention declines between immediate and first delayed recall, then rises slightly between the first and second delayed tests](vocabulary-forgetting-pattern-decline-then-rise.md) — related
 - [Vocabulary knowledge gained from eight encounters persisted over two weeks, with no significant immediate-to-delayed test differences](vocabulary-gains-persist-two-weeks.md) — reports the opposite
 - [In one study, the vocabulary benefits of glosses appeared at proficiency Levels 2 and 3 but not Levels 1 and 4](proficiency-moderates-gloss-vocabulary-effects.md) — related

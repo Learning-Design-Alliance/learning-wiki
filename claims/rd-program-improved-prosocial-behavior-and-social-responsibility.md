@@ -64,3 +64,5 @@ Teacher-report Child Behavior Scale data analyzed via repeated measures MANCOVA 
 Problems in the article itself, found on checking this page against it: The teacher-rating effect sizes cannot be right: partial eta = .97 is printed for F(1, 209) = 3.9 (about .02), and .15, .10 and .11 for F = 5.15, 3.72 and 4.07.
 
 ## Related Claims
+
+- [SEL programs improve social emotional skills](sel-programs-improve-social-emotional-skills.md) — the general claim this finding bears on, with the studies behind it

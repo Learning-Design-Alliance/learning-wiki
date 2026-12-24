@@ -52,9 +52,9 @@ A between-subjects 2 (learning style preference) × 2 (mode of instruction) ANOV
 - [Learning style preference does not show the crossover interaction with listening versus reading aptitude predicted by the meshing hypothesis](no-crossover-style-aptitude-interaction.md) — related
 - [Visual word learning style preference does not positively predict reading comprehension aptitude](visual-word-style-not-predict-reading-aptitude.md) — related
 - [Participants with a visual word learning style preference scored higher on both listening and reading aptitude than auditory-preference participants](visual-word-group-higher-both-aptitudes.md) — related
-- [Learners perform best when supplementary material format matches their stated text or image preference](preference-congruent-supplements-raise-scores.md) — reports the opposite
-- [Learning Styles Matching Does Not Improve Learning](learning-styles-matching-does-not-improve-learning.md) — a broader claim this one bears on
-- [Aligning instructional modality with learner-stated VARK preference does not significantly improve short-term learning gains](preference-alignment-no-significant-learning-gains.md) — related
+- [In one small set of comparisons without statistical tests, readers who preferred text averaged highest with text summaries and readers who preferred images averaged highest with image summaries](preference-congruent-supplements-raise-scores.md) — reports the opposite
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](learning-styles-matching-does-not-improve-learning.md) — a broader claim this one bears on
+- [In 37 graduate students taught in several modalities, knowledge did not change reliably from pre-test to post-test, and alignment with stated VARK preference did not reliably predict gains](preference-alignment-no-significant-learning-gains.md) — related
 - [Preferred VARK learning style did not affect shoulder examination scores](vark-learning-style-no-effect-shoulder-examination.md) — a narrower finding that bears on this claim
 - [Individual differences in acoustic preference did not moderate the effect of auditory adjuncts in Experiment 1](acoustic-preference-no-moderation.md) — related
 - [Medium preference does not significantly moderate the medium effect, but equivalence to zero is unconfirmed](medium-preference-no-moderation-equivalence-unconfirmed.md) — related

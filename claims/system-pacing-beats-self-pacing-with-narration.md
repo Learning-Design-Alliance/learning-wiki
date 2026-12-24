@@ -43,8 +43,13 @@ Randomized 2×2 experiment with 235 biology students learning about photosynthes
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Several meta-analyses broadly agree that whether learner control helps depends on what learners control and under which conditions](learner-control-pace-versus-pedagogical.md) — the general claim this finding bears on, with the studies behind it
+
+- [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](learner-paced-beats-system-paced-complex-material.md) — the general claim this finding bears on, with the studies behind it
+
+- [Segmenting Improves Multimedia Learning](segmenting-improves-multimedia-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Cognitive load shows a triple interaction with visual cognitive style, pacing, and visualization, driven by the static pictures condition](cognitive-load-triple-interaction-visual-style.md) — related
 - [In one meta-analysis, the spoken–written advantage over spoken-only presentation was reliable for system-paced but not learner-paced materials, while single studies are mixed](system-paced-moderates-verbal-redundancy.md) — related
 - [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](modality-effect-narration-over-text.md) — related

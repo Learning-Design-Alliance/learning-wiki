@@ -64,6 +64,24 @@ Table 5 reports intervention 1 students' average scores on the solved snowboard 
 
 > "Although students performed well on the snowboard problem when they were asked to reproduce it, this score turned out to be somewhat superficial when it comes to transfer. An average drop of 3.2 and 3.8 out of 10 on the putty problem were found in the calculus and algebra-based courses, respectively."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners carry what they learned in one context over to a similar problem in a different context on their own?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **9 distinct studies** (5 causal, 1 design, 1 theoretical, 1 associational, 1 review), `q1`–`q3`, 1 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Shih-Yin Lin and Chandralekha Singh 2012](https://doi.org/10.1103/physrevstper.9.020114) | q3 · causal · r2 | i? | this claim |
+| [Shih-Yin Lin and Chandralekha Singh 2010](https://doi.org/10.1063/1.3515228) | q2 · causal · r2 | i? | this claim |
+| [Anne van der Linden 2022](https://doi.org/10.48550/arxiv.2206.11627) | q1 · design · r2 | i2 | [After playing Newton's Race, players scored lower on questions about different situations ](newtons-race-transfer-limited-to-game-like-situations.md) (supports) |
+| [Singh 2013](https://doi.org/10.1119/perc.2013.inv.010) | q3 · theoretical · r3 | i? | [Introductory students overlooked the similarity between isomorphic friction and tension pr](isomorphic-friction-tension-overlooked-similarity.md) (supports) |
+| Kaiser 1986 | q3 · causal · r2 | i? | [Correctly solving the familiar water problem immediately before the abstract ball problem ](no-transfer-water-to-ball-experiment-1.md) (supports) |
+| [Banerjee 2025](https://doi.org/10.1038/s41586-024-08502-w) | q3 · associational · r2 | i? | [Market-working children fail abstract school-format arithmetic of equal or lesser complexi](working-children-fail-abstract-school-maths.md) (supports) |
+| [Chen 2025](https://doi.org/10.3390/higheredu4010006) | q2 · review · r2 | i? | [After a tutorial most students solve the identical problem but few solve a similar one; fi](on-ramp-modules-improve-transfer-tutorial-sequence.md) (qualifies) |
+| [Chandralekha Singh 2016](https://doi.org/10.48550/arxiv.1602.07678) | q2 · causal · r1 | i? | [Answering a paired quantitative question first went with better performance on the concept](transfer-depends-on-context-closeness.md) (qualifies) |
+| [Kuhn 2023](https://doi.org/10.48550/arxiv.2304.11149) | q2 · causal · r2 | i? | [Newspaper story problems foster transfer of learning, a core CBSE objective of overcoming ](nsp-foster-transfer.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

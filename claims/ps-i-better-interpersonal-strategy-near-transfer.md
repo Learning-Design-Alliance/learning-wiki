@@ -50,4 +50,4 @@ Post-hoc pairwise comparisons from the between-groups PharmaSim experiment found
 - [For introductory biology students with low topic-specific prior knowledge, problem-solving-first (PS-I) outperformed instruction-first (I-PS) on a near-transfer test](ps-i-beats-i-ps-near-transfer-low-prior-knowledge.md) — related
 - [The relationship between learners' prior knowledge and the optimal instructional sequence may not be straightforward](prior-knowledge-sequence-relationship-not-straightforward.md) — a broader claim this one bears on
 - [Neither instructional sequence produced significant far-transfer effects in either experiment](no-significant-far-transfer-effect-either-sequence.md) — related
-- [Neither learning activity sequence was superior for post-intervention isomorphic, near transfer, or far transfer CK and CRS outcomes](no-sequence-superior-post-intervention.md) — reports the opposite
+- [In one randomised study, doing the simulation before or after instruction made no detectable difference to knowledge or near-transfer clinical reasoning scores](no-sequence-superior-post-intervention.md) — reports the opposite

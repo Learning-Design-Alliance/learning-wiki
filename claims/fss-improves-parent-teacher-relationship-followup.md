@@ -62,8 +62,9 @@ At post intervention the PTIQ contrast did not reach the adjusted p value of .02
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a rural randomized trial, TAPP strengthens both teacher-reported and parent-reported family-school relationships](tapp-strengthens-parent-teacher-relationships.md) — the general claim this finding bears on, with the studies behind it
 - [FSS improved parental self-efficacy in education relative to CARE at post intervention (ES = 0.37), with attenuation at follow-up](fss-improves-parent-self-efficacy-post.md) — related
 - [FSS reduced parent-rated negative/ineffective discipline relative to CARE at post intervention (ES = 0.59), maintained at follow-up (ES = 0.33)](fss-reduces-negative-discipline.md) — related
 - [FSS reduced parent-rated homework inattention/avoidance relative to CARE at post intervention (ES = 0.52), with attenuation at follow-up and no significant teacher-rated effect](fss-reduces-homework-inattention-avoidance.md) — related

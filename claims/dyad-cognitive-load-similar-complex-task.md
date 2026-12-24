@@ -43,8 +43,9 @@ Day 1 Paas scale ratings in the randomized trial were equal (6.8 for both groups
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The collective working memory effect: group learning is more efficient than individual learning for high-complexity tasks, but individual learning is more efficient for low-complexity tasks](collective-working-memory-effect-complexity-dependent.md) — the general claim this finding bears on, with the studies behind it
 - [Dyad training yields similar later individual performance and lower day-1 stress, supporting it as an efficient simulation format](dyad-training-effective-efficient-sbme.md) — related
 - [On day 4 individual reassessment, dyad-trained students perform similarly to individual-trained students, except faster pacing-indication recognition for individual training](day4-equivalent-performance-individual-tp-advantage.md) — related
 - [Individuals improve more from day 1 to day 4 than dyads, with the learning effect dominating group effects](individuals-greater-improvement-learning-effect.md) — related

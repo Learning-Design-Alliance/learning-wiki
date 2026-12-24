@@ -45,7 +45,8 @@ Pre/post algebra scores in the 42-student classroom experiment: Cognitive rose f
 
 ## Discussion
 
-
 ## Related Claims
+
+- [School mindfulness programmes share common practices but vary a lot in how they are carried out, for example in length](mbi-evidence-base-variability-limitation.md) — the general claim this finding bears on, with the studies behind it
 - [The mindfulness interventions did not significantly change anticipatory or executive state-MA relative to cognitive support alone](no-condition-difference-state-ma.md) — related
 - [Executive state-math anxiety fell and algebra scores rose from before to after using an algebra tutoring system, in both versions and with no untreated comparison group](its-reduces-executive-state-ma-improves-algebra.md) — related

@@ -43,8 +43,9 @@ Synthesis of the eight laparoscopic surgery studies among the 17 reviewed, with 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In neonatal resuscitation training, high-fidelity simulation gives moderately better skill and slightly better knowledge than low-fidelity simulation, with three trials behind each result](hf-vs-lf-small-moderate-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [In seven of nine non-laparoscopic procedure training studies, high-fidelity simulator training was not better than low-fidelity, with two exceptions favoring HF](non-laparoscopic-fidelity-seven-of-nine-no-benefit.md) — related
 - [Across 17 randomized studies, training with a low-fidelity simulator was not inferior to training with a high-fidelity simulator in 15 of 17 studies of procedural skills](lf-simulators-not-inferior-hf-procedure-training.md) — a broader claim this one bears on
 - [HF simulation improves ALS knowledge at course conclusion more than LF simulation or traditional training (pooled SMD = 0.38)](hf-simulation-improves-als-knowledge-course-conclusion.md) — reports the opposite

@@ -46,6 +46,8 @@ Classroom quasi-experiment in which whole recitation sections, with no random as
 Problems in the article itself, found on checking this page against it: The article says group B did 'significantly better' than the control group, but its own Table 4 prints p = 0.112.
 
 ## Related Claims
+
+- [The review reports that incentivizing students to self-diagnose and correct their mistakes before receiving solutions best helped them learn from mistakes](incentivized-self-diagnosis-mistakes-review.md) — the general claim this finding bears on, with the studies behind it
 - [Students given a complete worked-out solution during self-diagnosis fared worse on a subsequent isomorphic midterm problem than students with only notes and textbooks, plausibly because the elaborated solution permitted superficial diagnosis](minimal-support-group-outperformed-worked-example-on-transfer.md) — related
 - [Rubric-supported presentation self-diagnosis improved presentation self-diagnosis but did not improve midterm solution presentation](presentation-rubric-aids-self-diagnosis-not-midterm-presentation.md) — related
 - [Level of scaffolding significantly affects introductory physics students' physics self-diagnosis performance, with outline-plus-rubric support yielding the highest diagnosis grades](scaffolding-level-affects-physics-self-diagnosis.md) — related

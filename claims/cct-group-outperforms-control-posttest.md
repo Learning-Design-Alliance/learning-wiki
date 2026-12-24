@@ -44,6 +44,7 @@ Independent t-test comparison of post-test scores between the experimental group
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The 5E and related instructional models significantly improve pre-K–12 science achievement (g = 0.82)](5e-model-improves-science-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [After four weeks of traditional concept teaching, teacher candidates scored higher on a concept test but showed no significant change in attitude toward conceptual change texts or self-rated science teaching self-efficacy](traditional-instruction-achievement-only.md) — related

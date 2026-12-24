@@ -43,8 +43,9 @@ Structural equation model of the cross-sectional SMS survey data (n = 618) with 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reciprocal motivation–achievement effects are confined to self-belief constructs; non-self-belief motivation shows no motivation-to-achievement effect](self-belief-constructs-stronger-reciprocity.md) — the general claim this finding bears on, with the studies behind it
 - [The motivation–strategy–performance model differs by ethnic group, with achieving strategy mediating autonomous motivation and GPA only for Dutch students](achieving-strategy-mediation-dutch-only.md) — related
 - [Motivational regulation strategies negatively predict academic performance directly but positively via cognitive learning, which mediates the relationship](mrs-negative-direct-mediated-cls-gpa.md) — related
 - [Autonomous motivation, controlled motivation, and study strategy are not associated with clerkship performance](motivation-strategy-not-associated-clerkship-performance.md) — related

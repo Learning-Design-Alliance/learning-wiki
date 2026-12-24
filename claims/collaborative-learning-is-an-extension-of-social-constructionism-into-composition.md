@@ -47,7 +47,7 @@ Theoretical argument in a conference paper, reporting no data. It reasons from t
 
 
 ## Related Claims
-- [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md)
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](collaborative-learning-improves-outcomes.md)
 - [Collaborative writing methods such as peer criticism and group revision were in use before the collaborative learning movement](collaborative-writing-methods-predate-the-collaborative-learning-movement.md) — related
 - [Acting on the collaborative writing recommendations is argued to produce active student writers who attend to what their peers say](collaborative-writing-recommendations-argued-to-produce-active-student-writers.md) — a narrower finding that bears on this claim
 - [Language and dialogue operationalize the networking capacities that connectivism values](language-operationalizes-network-learning.md) — related

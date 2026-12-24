@@ -43,6 +43,7 @@ Meta-regression moderator analysis across 74 effect sizes comparing studies wher
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a meta-analysis of 14 studies, medical students taught with self-directed learning had slightly higher mean exam scores than those taught didactically, with results varying widely between studies](sdl-outperforms-tdl-exam-scores-medical-education.md) — the general claim this finding bears on, with the studies behind it
 - [SDL modality and teacher role do not significantly moderate SDL effectiveness](sdl-modality-teacher-role-no-significant-moderation.md) — related

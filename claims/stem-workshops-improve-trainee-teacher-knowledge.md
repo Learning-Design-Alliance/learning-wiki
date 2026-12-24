@@ -62,8 +62,11 @@ ANOVA on post-test scores found statistically significant differences (Sig. < 0.
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching with STEM practices raised academic achievement compared with traditional teaching in a meta-analysis (mean effect 0.44), with results varying widely between studies](stem-practices-moderate-academic-achievement-effect.md) — the general claim this finding bears on, with the studies behind it
+
+- [Integrated instruction significantly improves content knowledge of taught science and social studies material (g = 0.89), but not on standardized knowledge measures](integrated-instruction-content-knowledge-g-089.md) — the general claim this finding bears on, with the studies behind it
 - [Trainee teachers taught with hyper-realistic simulations and STEM experiences achieve significantly higher long-term optics knowledge than the academic-expository group months after instruction](stem-simulations-long-term-optics-knowledge-advantage.md) — related
 - [Trainee teachers using hyper-realistic simulations and STEM experiences show no statistically significant short-term knowledge advantage over an academic-expository group immediately after instruction on light and color](stem-simulations-no-short-term-knowledge-difference-optics.md) — related
 - [Practical STEM workshops significantly increase positive emotions and decrease negative emotions towards STEM in trainee primary teachers](stem-workshops-improve-trainee-teacher-emotions.md) — related

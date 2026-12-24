@@ -43,8 +43,9 @@ One-stage individual participant data meta-analysis synthesizing three analogous
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning By Teaching Improves Tutor Learning](learning-by-teaching-improves-tutor-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [Language proficiency moderates the effect of non-interactive teaching on immediate monitoring accuracy](language-proficiency-moderates-monitoring-accuracy.md) — related
 - [Non-interactive teaching does not enhance long-term retention relative to restudy at eight weeks](non-interactive-teaching-no-long-term-retention.md) — related

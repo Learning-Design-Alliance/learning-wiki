@@ -41,6 +41,21 @@ Random-effects meta-analysis of 63 experimental studies comparing creative drama
 
 > "Due to this heterogeneity, the effect size was calculated by means of the random effects model and a significant effect size was found (ES=1.177). This effect size is in favor of the experimental groups and according to Cohen’s (1998) classification, it is large."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does drama build speaking, writing and social skills better than other teaching?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (4 causal, 2 quant-synthesis), `q2`–`q4`, 2 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Özgür Ulubey 2018](https://doi.org/10.11114/jets.v6i4.2968) | q4 · quant-synthesis · r3 | i3 | this claim |
+| [Batdi 2020](https://doi.org/10.46328/ijres.v6i3.962) | q3 · quant-synthesis · r2 | i? | [Drama method has a large, positive effect on social communication skills according to a ra](drama-large-positive-effect-social-communication-skills.md) (supports) |
+| Mehmet Nuri Kardaş & Raşit Koç 2017 | q3 · causal · r2 | i? | [Seventh graders learning Turkish as a second language who were randomly assigned to eight ](drama-instruction-beats-conventional-turkish-verbal-skills.md) (supports) |
+| [Pishkar et al. 2017](https://doi.org/10.5539/elt.v10n8p69) | q3 · causal · r1 | i? | [Drama-based instruction with modern English drama texts increased EFL students' speaking f](drama-texts-increase-speaking-fluency.md) (supports); [Drama-based instruction did not significantly change students' speaking accuracy](drama-texts-no-accuracy-gain.md) (counts against) |
+| [DeMichele 2015](https://doi.org/10.59236/ijea16n10) | q2 · causal · r1 | i? | [High school students' journal entries grew more in words and sentences during a sequence o](improv-games-increase-writing-fluency.md) (supports) |
+| [Çoban Sural Ü and Yaşar Sağlık Z 2026](https://doi.org/10.3389/fpsyg.2026.1836003) | q2 · causal · r1 | i3 | [Fourth-graders in a class given an eight-week inclusive children's literature and creative](drama-inclusive-literature-raises-overall-empathic-tendency.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

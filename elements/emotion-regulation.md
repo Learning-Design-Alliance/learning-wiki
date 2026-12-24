@@ -93,7 +93,7 @@ Emotions are not noise around learning — they shape attention, working memory 
 
 ## The evidence by question
 - *Does a brief regulation exercise before an evaluation (writing about worries, relabelling the feeling) protect anxious learners' performance?* [Brief expressive writing before an exam can raise test-anxious students' scores, but across the wider literature its effect on test performance is negligible](../claims/expressive-writing-improves-exam-performance.md) [~S]
-- *Do school and youth mindfulness programmes improve students' regulation, wellbeing and academic outcomes?* [The evidence base for school mindfulness interventions is promising but too variable for definitive practice recommendations](../claims/mbi-evidence-base-variability-limitation.md) [~M]
+- *Do school and youth mindfulness programmes improve students' regulation, wellbeing and academic outcomes?* [School mindfulness programmes share common practices but vary a lot in how they are carried out, for example in length](../claims/mbi-evidence-base-variability-limitation.md) [~M]
 - *Do sustained, structured programmes produce social-emotional gains, and do they last?* [SEL programs improve social emotional skills](../claims/sel-programs-improve-social-emotional-skills.md) [+S]
 
 ## Related Elements

@@ -43,8 +43,9 @@ A between-subjects experiment, participants randomly assigned: correctness at th
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Review scheduled by a model of each student's memory improved end-of-semester retention in a middle-school language course more than massed or uniformly spaced review of the same duration](personalized-spaced-review-improves-course-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Model Optimized Practice Schedule Faster One Week Recall](model-optimized-practice-schedule-faster-one-week-recall.md)
 - [Model Optimized Practice Schedule More Trials Same Time](model-optimized-practice-schedule-more-trials-same-time.md)
 - [Vocabulary pairs on a fixed practice schedule are recalled better when the surrounding practice produces fewer errors than flashcard practice does](easier-practice-context-better-recall-of-fixed-schedule-items.md) — related

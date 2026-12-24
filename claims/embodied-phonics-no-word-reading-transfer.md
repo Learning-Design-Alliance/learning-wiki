@@ -43,11 +43,12 @@ Null result from the RCT's word reading measures (standardized test, reading wit
 
 ## Discussion
 
-
 ## Learner Variables
 - [Decoding](../learner-variables/decoding.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Embodied learning has a moderately positive effect on students’ learning performance (g = 0.406)](embodied-learning-moderate-positive-effect.md) — the general claim this finding bears on, with the studies behind it
 - [High baseline word-reading performers also benefit from the embodied learning intervention in letter-sound knowledge and spelling](high-performers-benefit-embodied-letter-sound-spelling.md) — related
 - [Whole-body movement teaching improves 5–6-year-olds' letter-sound naming more than non-motor teaching, immediately and at 17–22-week retention](whole-body-movement-improves-letter-sound-naming.md) — related
 - [Low baseline word-reading performers in the embodied learning group improve letter-sound knowledge and spelling more than low performers in regular teaching](low-performers-benefit-embodied-letter-sound-spelling.md) — related

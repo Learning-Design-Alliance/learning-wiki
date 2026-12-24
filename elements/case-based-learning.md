@@ -85,7 +85,7 @@ Case-based learning improves exam performance and supports transfer by forcing l
 - [Interactive case-based internet CME activities showed a significantly higher effect size than text-based clinical update activities](../claims/interactive-case-based-internet-cme-higher-effect-size.md) [+W] — attached 2026-12-13 from Casebeer L et al. (2008), which proposed "Two internet CME activity formats: text-based clinical updates and interactive case-based activities"; tests this page's relationship.
 
 ## The evidence by question
-- *Does teaching through realistic cases, by itself, raise learning?* [Case-based learning improves exam performance](../claims/case-based-learning-improves-exam-performance.md) [+M]
+- *Does teaching through realistic cases, by itself, raise learning?* [In one college biology class, students scored higher on exam questions about topics taught with case studies than about topics taught with lectures and reading](../claims/case-based-learning-improves-exam-performance.md) [+M]
 - *Does comparing analogous cases improve transfer more than studying cases one at a time?* [Comparing cases side by side improves learning and transfer by a moderate average amount, though in one algebra study it raised procedural knowledge and flexibility but not conceptual knowledge](../claims/comparing-contrasting-cases-improves-learning.md) [+S]
 
 ## Related Elements

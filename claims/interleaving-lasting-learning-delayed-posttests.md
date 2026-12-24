@@ -60,6 +60,19 @@ The commentary summarizes four experiments on second-language grammar acquisitio
 
 > "Pan et al. (2025), using a 1-week delayed posttest, found corroborating evidence for the interleaving effect in a second-language grammar acquisition task (Spanish verb conjugation, tense recognition) across four experiments."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*In language, spelling and reading practice, does mixing rules beat practising one rule at a time?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (2 review, 1 theoretical, 1 causal), `q2`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Katharina Scheiter 2026](https://doi.org/10.1016/j.learninstruc.2026.102417) | q2 · theoretical · r3 | i? | this claim |
+| Dunlosky 2013 | q2 · review · r2 | i? | [Interleaved practice produces much greater retention than massed practice in problem-solvi](interleaved-practice-improves-retention-mixed-domains.md) (qualifies) |
+| [Carpenter and & Mueller 2013](https://doi.org/10.3758/s13421-012-0291-4) | q3 · causal · r2 | i? | [The blocking advantage for pronunciation learning holds on a spoken recall test](blocking-advantage-recall-test-pronunciation.md) (counts against) |
+| [Ungerer 2026](https://doi.org/10.1177/17456916261438004) | q2 · review · r3 | i? | [Blocked versus interleaved GPC practice showed no clear difference in first-grade test per](blocked-interleaved-gpc-null.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

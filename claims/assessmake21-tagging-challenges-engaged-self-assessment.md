@@ -47,5 +47,5 @@ Theme 2 finding from teacher and student interviews in the case study. Students 
 ## Related Claims
 - [Teachers and students reported that the digital self-assessment tool raised students' awareness of 21st-century skills and helped them identify the skills during making](assessmake21-raised-skill-awareness.md) — related
 - [Students' baseline SRL profiles show help-seeking as the highest and reflection FOR action as the lowest skill in both cohorts](baseline-srl-help-seeking-highest-reflection-for-action-lowest.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — related
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — related

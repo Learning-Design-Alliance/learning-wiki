@@ -43,6 +43,7 @@ Concluding finding of the film repetition experiments on camera angle; the abstr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one experiment, undergraduates recreated circuits slightly better after first-person than third-person demonstration videos](first-person-recording-angle-performance-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Evidence that domain-general perceptual-cognitive skills distinguish athletes is mixed; expertise appears domain-specific](expertise-domain-specific-not-general.md) — related

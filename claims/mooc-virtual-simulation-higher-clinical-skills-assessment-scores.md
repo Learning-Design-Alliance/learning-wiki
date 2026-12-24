@@ -46,6 +46,8 @@ Quasi-experimental comparison of blended (n = 60) vs. traditional (n = 79) group
 Problems in the article itself, found on checking this page against it: Statistics do not agree with each other: the mediation analysis gives a total effect of 8.40 points where Table 2 gives a difference of 4.50; a matched difference of 7.3 points is said to be 83% of the original; t = 0.531 is printed with p = 0.287.
 
 ## Related Claims
+
+- [Across trials of community nurse training, hybrid programmes show a larger effect on nurses' skills than onsite programmes, each compared with its own control group](hybrid-training-larger-skill-effects-than-onsite.md) — the general claim this finding bears on, with the studies behind it
 - [Blended MOOC-virtual simulation teaching produces higher post-course theoretical test scores than traditional face-to-face teaching in a general surgery experiment course](mooc-virtual-simulation-higher-post-theoretical-test-scores.md) — related
 - [In the same RCT, PBL combined with virtual simulation produced significantly higher practical operation scores than lecture-based teaching (86.28 ± 3.18 vs. 76.52 ± 3.39, p < 0.01)](pbl-virtual-simulation-higher-practical-operation-trauma-orthopedics.md) — related
 - [BOPPPS with virtual simulation yields significantly higher total internship performance scores than traditional teaching (d = 3.12)](boppps-virtual-simulation-higher-internship-performance.md) — related

@@ -1,0 +1,146 @@
+{
+  "principle": "patterns/dual-perspective-modeling",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "astronomy-misconceptions-persistent-yet-productive",
+      "question": "Do pupils, trainee teachers and adults still hold wrong ideas about the seasons, day and night and the Moon's phases?",
+      "members": [
+        [
+          "prior-ideas-persist-secondary-teachers",
+          "+"
+        ],
+        [
+          "astronomy-misconceptions-seasons-moon-phases",
+          "+"
+        ],
+        [
+          "preservice-teachers-astronomy-misconceptions",
+          "+"
+        ],
+        [
+          "preservice-teachers-alternative-conceptions-astronomy-reported",
+          "+"
+        ],
+        [
+          "eclipse-theory-alternative-conception",
+          "+"
+        ],
+        [
+          "estaciones-causalidad-inversa-teoria-alejamiento",
+          "+"
+        ],
+        [
+          "general-public-astronomy-misconceptions-kahoot-2020",
+          "+"
+        ],
+        [
+          "school-students-astronomy-misconceptions-online-sessions",
+          "+"
+        ],
+        [
+          "sun-arc-trajectory-low-proportion-students",
+          "+"
+        ],
+        [
+          "students-difficulties-solar-movement-observable-changes",
+          "+"
+        ],
+        [
+          "india-grade9-lunar-phase-recognition-low",
+          "+"
+        ],
+        [
+          "boyaca-students-seasons-solstices-26-percent-correct",
+          "+"
+        ],
+        [
+          "niaq-middle-school-no-improvement",
+          "+"
+        ],
+        [
+          "ciclo-dia-noche-modelo-cientifico-frecuente",
+          "~"
+        ],
+        [
+          "boyaca-students-lunar-phases-67-percent-correct",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "referential-change-difficulty-astronomy-students",
+      "question": "Do students struggle to switch viewpoint, or to build a three-dimensional picture from a flat one?",
+      "members": [
+        [
+          "difficulty-extrapolating-3d-from-2d-astronomy-representations",
+          "+"
+        ],
+        [
+          "lunar-phases-most-difficult-topic-spatial-vision",
+          "+"
+        ],
+        [
+          "two-body-3d-projection-center-of-mass-confusion",
+          "+"
+        ],
+        [
+          "astronomy-student-difficulty-areas-documented",
+          "+"
+        ],
+        [
+          "no-gain-observer-position-questions",
+          "+"
+        ],
+        [
+          "demonstration-observation-no-score-effect-rotating-frames",
+          "+"
+        ],
+        [
+          "distractor-analysis-hidden-conceptual-learning",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "planetarium-seasons-larger-gains",
+      "question": "Do students learn more astronomy in a planetarium dome than in the classroom?",
+      "members": [
+        [
+          "fulldome-immersion-greater-retention-moons",
+          "~"
+        ],
+        [
+          "per-question-gain-differences-daily-vs-annual-star-motion",
+          "~"
+        ],
+        [
+          "taste-similar-limited-learning-gains-both-treatments",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "first-person-recording-angle-performance-advantage",
+      "question": "Do learners do better after a demonstration filmed through the performer's eyes than one filmed from outside?",
+      "members": [
+        [
+          "fpv-video-greater-hots-gains-than-fixed-camera",
+          "+"
+        ],
+        [
+          "expectation-alignment-improves-task-performance",
+          "~"
+        ],
+        [
+          "same-viewpoint-performance-film-motor-skill",
+          "~"
+        ],
+        [
+          "objective-reportorial-beat-subjective-observation-scores",
+          "-"
+        ]
+      ]
+    }
+  ]
+}

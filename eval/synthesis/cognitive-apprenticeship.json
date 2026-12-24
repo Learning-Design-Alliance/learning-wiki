@@ -21,6 +21,18 @@
         [
           "scaffolded-task-progression-diagnostic-shift",
           "~"
+        ],
+        [
+          "cognitive-apprenticeship-transfer-evidence",
+          "+"
+        ],
+        [
+          "sctm-post-test-overall-performance",
+          "+"
+        ],
+        [
+          "teacher-method-interaction-significant-mpe-posttest",
+          "~"
         ]
       ]
     },
@@ -137,6 +149,184 @@
         [
           "split-attention-effect-in-worked-examples",
           "~"
+        ],
+        [
+          "worked-examples-classroom-exp1-main-effect",
+          "+"
+        ],
+        [
+          "worked-examples-improve-near-transfer-research-methods",
+          "+"
+        ],
+        [
+          "worked-example-textbook-improves-probability-learning",
+          "~"
+        ],
+        [
+          "worked-examples-no-improvement-knowledge-application",
+          "-"
+        ],
+        [
+          "practice-format-no-difference-near-transfer-probability",
+          "-"
+        ],
+        [
+          "we-self-explanation-no-advantage-over-bau",
+          "-"
+        ],
+        [
+          "example-based-assignments-high-minority-classrooms-procedural-gains",
+          "-"
+        ],
+        [
+          "low-prior-knowledge-worked-examples-best-conceptual-understanding",
+          "+"
+        ],
+        [
+          "no-condition-differences-ct-practice-formats",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "fading-support-promotes-transfer-of-responsibility",
+      "question": "Should support be withdrawn, and in what order?",
+      "members": [
+        [
+          "fading-worked-steps-facilitates-example-to-problem-transition",
+          "+"
+        ],
+        [
+          "fading-and-principle-prompts-improve-probability-transfer",
+          "+"
+        ],
+        [
+          "learners-learn-most-about-faded-principles",
+          "+"
+        ],
+        [
+          "fading-fewer-unproductive-learning-events",
+          "+"
+        ],
+        [
+          "faded-step-position-no-learning-outcome-effect",
+          "~"
+        ],
+        [
+          "ai-scaffold-fading-independent-justification",
+          "+"
+        ],
+        [
+          "fading-no-effect-productive-learning-events",
+          "~"
+        ],
+        [
+          "early-fading-steps-poor-cup-probes",
+          "~"
+        ],
+        [
+          "scaffolding-design-features-no-moderation",
+          "-"
+        ],
+        [
+          "worked-examples-less-effective-with-expertise",
+          "+"
+        ],
+        [
+          "lower-prior-knowledge-learners-score-higher-with-full-than-completion-worked-examples",
+          "~"
+        ],
+        [
+          "adaptive-fading-beats-fixed-and-linear-scaffolding",
+          "~"
+        ],
+        [
+          "worked-example-problem-sequences",
+          "+"
+        ],
+        [
+          "expertise-reversal-writing-journal-prompts-fading",
+          "+"
+        ],
+        [
+          "scaffolding-customization-fading-adding-highest",
+          "+"
+        ],
+        [
+          "adaptive-fading-lab-delayed-transfer-advantage",
+          "+"
+        ],
+        [
+          "fading-out-prompts-beat-permanent-prompts",
+          "+"
+        ],
+        [
+          "within-teacher-performance-trajectories-as-scaffolds-faded",
+          "~"
+        ],
+        [
+          "fading-pace-effect-depends-on-prior-knowledge",
+          "~"
+        ],
+        [
+          "fading-collaborative-argumentation-mixed-results",
+          "~"
+        ],
+        [
+          "fading-external-scripts-mixed-effects",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "scaffolding-strategy-moderator-question-prompts-null",
+      "question": "Does showing learners how an expert or a peer does the task improve what they can do?",
+      "members": [
+        [
+          "peer-expert-modeling-improves-ips-performance",
+          "+"
+        ],
+        [
+          "modeling-outlasts-scripting-after-withdrawal",
+          "+"
+        ],
+        [
+          "modeling-video-no-effects-strategy-use-performance",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "vbc-higher-final-performance-scores",
+      "question": "Does coaching on their own performance improve trainees' practical and clinical skills?",
+      "members": [
+        [
+          "coached-interns-more-checklist-behaviors",
+          "+"
+        ],
+        [
+          "validated-coaching-model-change-scores-only",
+          "~"
+        ],
+        [
+          "just-in-time-coaching-improves-first-attempt-infant-intubation",
+          "+"
+        ],
+        [
+          "video-assisted-coaching-improves-bleeding-exercise-performance",
+          "+"
+        ],
+        [
+          "coached-surgeons-decreased-operative-time-14-minutes",
+          "+"
+        ],
+        [
+          "manual-group-catches-up-with-hands-on-supervision",
+          "+"
+        ],
+        [
+          "smartcoach-no-efficiency-or-iae-difference",
+          "-"
         ]
       ]
     }

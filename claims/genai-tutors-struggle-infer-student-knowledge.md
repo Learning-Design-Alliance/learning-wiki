@@ -43,6 +43,21 @@ The review's own synthesis of emerging evidence, citing two studies, that genera
 
 > "emerging evidence indicates that generative AI tu- tors currently struggle to infer student knowledge accurately, either at the outset of an interaction or as the activity progresses [64, 71]."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Can a generative AI tell what a learner does and does not know?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **6 distinct studies** (3 design, 2 review, 1 qualitative), `q2`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Kirk Vanacore 2026](https://doi.org/10.48550/arxiv.2602.19303) | q2 · review · r2 | i? | this claim |
+| [Sayantan Adak 2026](https://doi.org/10.48550/arxiv.2610.15692) | q2 · review · r3 | i? | [Learner-state conditioning is often weak: inferred states can show limited sensitivity to ](learner-state-conditioning-weak-sensitivity-drift.md) (supports) |
+| [Eamon Worden 2026](https://doi.org/10.48550/arxiv.2602.00070) | q2 · design · r2 | i? | [LLMs show a systematic optimism bias in knowledge tracing, predicting far more accurately ](llm-optimism-bias-knowledge-tracing.md) (supports) |
+| [Yoonsu Kim 2025](https://doi.org/10.48550/arxiv.2504.00843) | q2 · qualitative · r3 | i? | [Qualitative error analysis yields five recurring error types, with over-inference most pre](five-error-types-llm-diagnosis-vague-evidence.md) (supports) |
+| Yoonsu Kim 2026 (2) | q2 · design · r2 | i? | [Qualitative error analysis yields five recurring error types, with over-inference most pre](five-error-types-llm-diagnosis-vague-evidence.md) (supports) |
+| [Reddig 2025](https://doi.org/10.1007/s40593-025-00505-6) | q2 · design · r3 | i? | [GPT-4's error-diagnosis accuracy varies by error type: near-perfect on correct answers, we](gpt4-diagnosis-accuracy-varies-by-error-type.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 ## Related Claims

@@ -43,8 +43,9 @@ Chi-square analysis in the RCT compared responder status across treatment groups
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Tier 3 interventions produce significant positive effects for K–3 inadequate responders when compared with control groups of also-inadequate responders, in three of four studies with comparable controls](tier3-significant-growth-inadequate-responders.md) — the general claim this finding bears on, with the studies behind it
 - [Rates of adequate intervention response did not differ significantly among the three intervention schedules](tier2-response-rates-no-schedule-differences.md) — related
 - [Only one of 38 severely struggling middle school readers met a standard-score benchmark of 93 for adequate response to intervention after the study](benchmark-93-adequate-response-met-by-one-student.md) — related
 - [A 13-week multicomponent small-group reading intervention did not produce significantly better word reading, comprehension, or fluency outcomes than typical remedial instruction for middle school students with severe reading difficulties](multicomponent-reading-intervention-null-effect-middle-school-severe-readers.md) — related

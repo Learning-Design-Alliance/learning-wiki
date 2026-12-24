@@ -43,7 +43,8 @@ Separate random-effects meta-analysis of 7 studies (7 effect sizes, 393 students
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Fourth- and fifth-graders taught to design unconfounded experiments with physical or virtual materials did not differ reliably when the instruction was the same](physical-virtual-materials-equal-cvs-learning.md) — the general claim this finding bears on, with the studies behind it
 - [School students taught mathematics with physical or virtual manipulatives scored slightly higher in mathematics than students taught without them, by 0.22 standard deviations across 14 studies](manipulatives-use-small-significant-advantage-over-nonuse.md) — related
 - [Consistent and knowledgeable use of manipulatives improves students' mathematical achievement and attitudes toward mathematics](manipulatives-improve-math-achievement-and-attitudes.md) — related

@@ -64,15 +64,16 @@ In the full model with end-of-year test performance and teacher-rated grade as o
 
 ## Discussion
 
-
 ## Learner Variables
 - [Academic Self-Concept](../learner-variables/academic-self-concept.md) — predictor: learners who differ on it differ in outcomes
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Reciprocal motivation–achievement effects are confined to self-belief constructs; non-self-belief motivation shows no motivation-to-achievement effect](self-belief-constructs-stronger-reciprocity.md) — the general claim this finding bears on, with the studies behind it
 - [Co-teaching does not differ from solo teaching in the development of students' mathematics self-concept and interest](co-teaching-no-motivation-development-benefit.md) — related
 - [Co-teaching predicts better teacher-rated mathematics grades at year end, but not test performance](co-teaching-predicts-teacher-rated-grades-not-test.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — reports the opposite
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — reports the opposite
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — reports the opposite
 - [Mathematics achievement correlates more strongly with learners' knowledge, skills and cognitive abilities than with their personality traits, goals or emotions](math-achievement-relates-more-to-knowledge-and-abilities-than-personality.md) — a broader claim this one bears on
 - [Sixth-graders' mathematics self-concept and individual interest both decline over one school year](math-self-concept-interest-decline-one-school-year.md) — related

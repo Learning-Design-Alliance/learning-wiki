@@ -43,9 +43,8 @@ Moderator analysis of the role of formative assessment in the 173-study meta-ana
 
 
 ## Related Claims
-- [The presence of active learning in the in-class sessions of flipped classrooms did not add to the effect on learning outcomes](active-learning-in-class-no-added-benefit.md) — related
+- [The presence of active learning in the in-class sessions of flipped classrooms did not add to the effect on learning outcomes](active-learning-in-class-no-added-flipped-effect.md) — related
 - [Extra instructional time raised flipped learning effects, while formative assessment and feedback and instructor consistency showed no effects](flipped-confounds-time-feedback-instructor.md) — related
-- [In a meta-analysis, flipped classes with active learning in class had an average effect only slightly larger than those without it (g = 0.42 versus g = 0.33)](active-learning-in-class-no-added-flipped-effect.md) — related
 - [Absence of pedagogical encounters with teachers and patients prevented students from placing presentation content in a larger context and hindered deeper learning](absence-of-pedagogical-encounters-hindered-deep-learning.md) — reports the opposite
 - [The authors conclude that implementing feedback-based formative assessments, while ensuring constructive alignment, may reduce stress and improve learning experiences for graduate anatomy students](feedback-based-assessment-reduces-graduate-stress.md) — reports the opposite
 - [ASSESSMENT conditions how feedback is experienced and acted upon, and can both enhance and hinder feedback](assessment-conditions-how-feedback-is-experienced.md) — related

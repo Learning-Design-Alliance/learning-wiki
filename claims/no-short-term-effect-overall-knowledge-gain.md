@@ -43,6 +43,7 @@ Null result on overall test performance in the randomised controlled study: the 
 
 ## Discussion
 
-
 ## Related Claims
-- [Aligning instructional modality with learner-stated VARK preference does not significantly improve short-term learning gains](preference-alignment-no-significant-learning-gains.md) — related
+
+- [Weekly spaced recall quizzes on fundamental concepts significantly improve 6-month retention of those concepts in a precalculus course](spaced-recall-quizzes-improve-long-term-retention-fundamental-math-concepts.md) — the general claim this finding bears on, with the studies behind it
+- [In 37 graduate students taught in several modalities, knowledge did not change reliably from pre-test to post-test, and alignment with stated VARK preference did not reliably predict gains](preference-alignment-no-significant-learning-gains.md) — related

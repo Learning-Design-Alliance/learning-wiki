@@ -98,6 +98,20 @@ The chapter's own conclusion: "there is a wealth of evidence that retrieval prac
 
 > "At the moment, there is a wealth of evidence that retrieval practice enhances the learning of complex educational texts"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does the benefit of retrieval shrink when the material is a connected text or its parts are closely related?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (3 review, 2 causal), `q1`–`q3`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q1 / q2 · review · r2 | i? | this claim |
+| [de Jonge 2015](https://doi.org/10.1007/s10648-015-9300-z) | q3 · causal · r2 | i? | [For a highly coherent text, taking a fill-in-the-blank practice test yields no retention b](coherent-text-no-testing-benefit-fill-in-blank.md) (qualifies) |
+| [van Gog 2015](https://doi.org/10.1007/s10648-015-9310-x) | q2 · review · r2 | i? | [The advantage of recitation over rereading is greater the less connected the learning mate](recitation-advantage-decreases-material-connectedness-gates-kuehn.md) (qualifies) |
+| [Julian Roelle 2023](https://doi.org/10.1007/s10648-023-09810-9) | q2 · review · r3 | i? | [Text quality after initial study moderates whether free recall beats generative tasks](text-quality-moderates-recall-vs-generative-sequence.md) (supports) |
+| [Gupta 2026](https://doi.org/10.1038/s41539-026-00416-8) | q3 · causal · r2 | i? | [Within a set of highly related word pairs, the benefit of testing over restudy did not shr](item-level-glimmix-no-relatedness-compression.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: src_001.txt is cut off at about 120,000 characters, partway through section 2.27.6.2, so the sections behind classroom-quizzing-improves-exam-performance-across-grades-and-content, students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness, whether-element-interactivity-limits-retrieval-practice-effects-is-contested and two entries of retrieval-practice-benefits-extend-to-nonverbal-spatial-and-differently-structured-text-materials could not be read; those were checked only against the sentences the pages quote.
 

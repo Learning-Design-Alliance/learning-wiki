@@ -41,6 +41,21 @@ Qualitative meta-synthesis of 10 studies from seven countries, each drawing on 3
 
 > "Most of the studies emphasized that there was a misalignment between the curricular change and the high-stakes testing policy, which was a great obstacle to the adoption of the change (Dincer & Koç, 2020; Glasgow, 2015; Nguyen & Bui, 2016; Rahman et al., 2018; Underwood, 2012; Yan, 2015; Yeni-Palabıyık, & Daloğlu, 2016)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*When exams and stated aims differ, do teachers and students follow the exams?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (2 qualitative, 2 associational, 1 review, 1 theoretical), `q1`–`q2`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Yedigöz-Kara 2022 | q2 · qualitative · r2 | i? | this claim |
+| [Ghimire 2025](https://doi.org/10.3390/educsci15121602) | q2 · associational · r2 | i? | [Physics students reported improving more in quantitative than conceptual skills when homew](intent-versus-implementation-assessment-skew.md) (supports) |
+| Jacob 2004 | q2 · associational · r2 | i? | [Approximately 40 percent of educators reported spending less time on social studies and sc](policy-reduced-time-social-studies-science.md) (supports) |
+| [Wenya Zhang 2024](https://doi.org/10.2139/ssrn.4969409) | q2 · review · r1 | i? | [NAPLAN narrowed the curriculum, reducing time and emphasis on subjects beyond literacy and](naplan-curriculum-narrowing.md) (supports) |
+| [Chandralekha Singh 2017](https://doi.org/10.48550/arxiv.1701.02356) | q1 · theoretical · r2 | i? | [Assessment drives learning, and assessment tools that probe only algorithmic plug-and-chug](assessment-drives-learning-algorithmic-tests-undermine-deep-understanding.md) (supports) |
+| [Janneke M. Frambach 2014](https://doi.org/10.1080/03075079.2012.754865) | q2 · qualitative · r3 | i? | [The assessment system determined whether an exam-directed focus inhibited or enhanced disc](assessment-system-determines-discussion-focus.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

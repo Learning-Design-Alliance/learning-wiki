@@ -47,7 +47,7 @@ Interview findings on student resistance in the computation context: instructors
 ## Related Claims
 - [Biology students' resistance to using mathematics in biology is context-dependent, improving when they perceive the activity as doing work for them](biology-students-math-attitudes-context-dependent.md) — related
 - [Some students in a flipped computer course said they would rather learn topics from the instructor in class than on their own outside it](fc-student-resistance-self-learning.md) — related
-- [Life science students accept and engage enthusiastically with physics and mathematical modeling when applications are perceived as biologically authentic, and resist when they perceive them as irrelevant to biology.](authentic-relevance-drives-life-science-student-engagement.md) — related
+- [Interviewed biology students at one university welcomed physics and mathematics applications when they saw them as relevant to biology, and some resisted when they did not](authentic-relevance-drives-life-science-student-engagement.md) — related
 - [Some students hold robust expectations about learning biology that impede the implementation of even well-orchestrated reforms](sticky-expectations-impede-reform.md) — related
 - [Students often resist using equations to think with, yet delight when math explains something they already knew](student-resistance-and-delight-with-math-in-science.md) — related
 - [In one high school physics class, students described computational activities as uncalled-for stress, and one coped by copying others' solutions](computation-uncalled-stress-disengagement.md) — related

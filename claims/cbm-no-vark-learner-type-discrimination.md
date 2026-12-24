@@ -43,11 +43,12 @@ Mean-comparison tests (one-way ANOVA and t-tests) within a quasi-experimental CB
 
 ## Discussion
 
-
 ## Learner Variables
 - [Learning-Style Preferences](../learner-variables/learning-style-preferences.md) — predictor: learners reporting different styles differed here; not a test of matching instruction to style
 
 ## Related Claims
+
+- [Correlational meta-analyses of learning styles and achievement average r = 0.24 but do not test or support the matching hypothesis](learning-style-achievement-correlations-r24.md) — the general claim this finding bears on, with the studies behind it
 - [Preferred VARK learning style did not affect shoulder examination scores](vark-learning-style-no-effect-shoulder-examination.md) — related
-- [Aligning instructional modality with learner-stated VARK preference does not significantly improve short-term learning gains](preference-alignment-no-significant-learning-gains.md) — related
+- [In 37 graduate students taught in several modalities, knowledge did not change reliably from pre-test to post-test, and alignment with stated VARK preference did not reliably predict gains](preference-alignment-no-significant-learning-gains.md) — related
 - [CBM achievement did not differ significantly by self-reported rehearsal times or learning start](cbm-no-study-effort-differences.md) — related

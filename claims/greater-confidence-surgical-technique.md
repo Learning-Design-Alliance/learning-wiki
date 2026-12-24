@@ -48,7 +48,7 @@ Problems in the article itself, found on checking this page against it: Table 3 
 - [Residents retained surgical cricothyroidotomy procedural steps better than percutaneous steps at six months, with significant decline in both techniques](surgical-step-retention-superior-at-session-2.md) — related
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — related
 - [BLS/AED skills decay markedly over the first three months after training regardless of teaching technique](bls-aed-skill-decay-three-months.md) — related
-- [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — a broader claim this one bears on
+- [A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed](cpr-skills-decay-3-6-months.md) — a broader claim this one bears on
 - [Complex spinal manipulation skills decline significantly within at least 6 months regardless of instructional method](spinal-manipulation-skills-decline-six-months.md) — related
 - [Performance declined and confidence decreased over the six-month follow-up period](performance-decline-confidence-decrease-six-months.md) — related
 - [Knowledge and skills decline significantly at 3 months after both training modalities](knowledge-and-skills-decline-significantly-at-3-months.md) — related

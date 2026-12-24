@@ -43,11 +43,12 @@ Correlational study at the University of Colorado in a reformed calculus-based c
 
 ## Discussion
 
-
 ## Learner Variables
 - [Epistemic Beliefs](../learner-variables/epistemic-beliefs.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Students who see scientific knowledge as evolving score higher on science knowledge tests in grades 5, 8 and 11](development-epistemic-beliefs-predict-science-knowledge.md) — the general claim this finding bears on, with the studies behind it
 - [Knowledge gains correlate positively with belief change, more strongly for higher relational-understanding levels](knowledge-gains-correlate-belief-change.md) — related
 - [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md) — related
 - [A physics course focused on epistemological learning can attain strong conceptual gains comparable to active-engagement reforms](epistemological-focus-preserves-conceptual-gains.md) — related

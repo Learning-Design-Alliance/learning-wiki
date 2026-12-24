@@ -43,8 +43,9 @@ Quasi-experiment with pre-post two-treatment design: 19 ELLs taught pronunciatio
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Think-Pair-Share instruction produces significantly higher eleventh-grade EFL speaking performance than conventional teacher-centered instruction in this study context](tps-improves-efl-speaking-performance-sman5-palu.md) — the general claim this finding bears on, with the studies behind it
 - [Phonetic and phonological instruction delivered in a cooperative learning setting significantly improved ELLs' pronunciation of target English sounds over six weeks](cl-setting-significant-pronunciation-pre-post-gain.md) — related
 - [Phonetic and phonological instruction delivered in a conventional setting also significantly improved ELLs' pronunciation of target English sounds](conventional-setting-significant-pronunciation-pre-post-gain.md) — related
 - [AI-GFCA students show better pronunciation, fluency and IELTS speaking predictor scores than AI-C students, but no significant difference in intonation was detected](ai-gfca-english-speaking-skills.md) — related

@@ -66,6 +66,8 @@ Same Experiment 1 sample (47 nursing students), 14-item knowledge test analyzed 
 These are non-significant differences, not a demonstrated absence of effect: the authors powered the study to detect only a large effect (ηp2 = 0.140, about a 10% difference in skills performance), so a smaller benefit would not have been detected.
 
 ## Related Claims
+
+- [Maternity staff whose hands-on vacuum-delivery practice was instructed one-to-one kept their skills 4-8 weeks later, while those who practised on their own after the same presentation deteriorated significantly](practice-based-vad-training-superior-retention.md) — the general claim this finding bears on, with the studies behind it
 - [A structured procedure alternating short e-Learning units with separate hands-on exercises improves syringe pump skills test performance compared with e-Learning only, but the benefit is significant only immediately after learning](structured-alternating-hands-on-improves-skills.md) — related
 - [Confidence in operating a syringe pump declines substantially in the two weeks after e-Learning-based device training, regardless of learning method](confidence-declines-after-device-training.md) — related
 - [The structured alternating hands-on procedure does not improve knowledge or confidence in operating the pump compared with e-Learning only](structured-hands-on-no-knowledge-confidence-benefit.md) — related

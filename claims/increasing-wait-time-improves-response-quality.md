@@ -65,7 +65,7 @@ Rowe's review distinguishes wait time 1 (the pause after asking a question) and 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does a longer pause after a question, before anyone answers, improve the responses that follow?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **5 distinct studies** (2 review, 2 quant-synthesis, 1 theoretical), `q2`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does a longer pause after a question, before anyone answers, improve the responses that follow?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **6 distinct studies** (2 review, 2 quant-synthesis, 1 theoretical, 1 qualitative), `q1`–`q3`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -74,6 +74,7 @@ Rowe's review distinguishes wait time 1 (the pause after asking a question) and 
 | Knight 1985 | q2 · theoretical · r2 | i? | [Teachers give disinvited students less wait time than invited students when they cannot an](wait-time-invited-disinvited-students.md) (qualifies) |
 | [Redfield & Rousseau 1981](https://doi.org/10.3102/00346543051002237) | q3 · quant-synthesis · r? | i? | [Questioning Strategies Improve Learning](questioning-strategies-improve-learning.md) (supports) |
 | [Rosenshine et al 1996](https://doi.org/10.3102/00346543066002181) | q3 · quant-synthesis · r? | i1 · small–medium effect, median d=0.36 (standardized tests) | [Questioning Strategies Improve Learning](questioning-strategies-improve-learning.md) (supports) |
+| [Koomen 2016](https://doi.org/10.11114/jets.v4i11.1915) | q1 · qualitative · r2 | i? | [In one 4th-grade class, more students raised their hands when teacher candidates allowed w](wait-time-increases-participation.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -88,7 +89,7 @@ Rowe's review distinguishes wait time 1 (the pause after asking a question) and 
 
 - [Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them](structured-discussion-methods-improve-comprehension.md) — the general claim this finding bears on, with the studies behind it
 
-- [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](collaborative-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 
 - [Active learning improves exam performance.](active-learning-improves-exam-performance.md) — wait time is a low-cost lever for making questioning genuinely active rather than performative.
 - [Assessment for learning improves achievement.](assessment-for-learning-improves-achievement.md) — quality responses during questioning are formative-assessment data; wait time improves that data.

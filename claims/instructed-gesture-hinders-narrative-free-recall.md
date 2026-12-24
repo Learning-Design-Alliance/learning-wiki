@@ -43,8 +43,9 @@ Online experiment with 100 undergraduates reading three emotive narratives aloud
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Gestures accompanying speech have a moderate, beneficial effect on comprehension of verbal information, whether produced or observed by a learner.](gesture-accompanying-speech-moderately-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Emotional valence benefited narrative recall: negative narratives were recalled best and neutral narratives worst (Study 1)](emotional-valence-benefits-narrative-recall-study1.md) — related
 - [Gesture instructions impaired narrative recall only for participants with average or above-average verbal memory, not those below average (Study 1)](gesture-instruction-harms-recall-high-verbal-memory.md) — related
 - [Gesture manipulation checks confirmed instructed participants gestured far more than spontaneous participants in both studies](gesture-instruction-manipulation-checks-effective.md) — related

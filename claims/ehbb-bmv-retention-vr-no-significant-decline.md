@@ -43,8 +43,9 @@ Within-group sign-test comparisons of BMV pass rates against the immediate postc
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Trained skills show substantial loss over periods of nonuse, with decay growing from near zero immediately after training to over one standard deviation after more than a year](substantial-skill-loss-with-nonuse.md) — the general claim this finding bears on, with the studies behind it
 - [Six-month neonatal resuscitation pass rates did not differ significantly between VR, video and control refresher-training groups](ehbb-no-between-group-difference-6-month-pass-rates.md) — related
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — a broader claim this one bears on
 - [Bag-and-mask, pre-birth preparation, and OSCE skill scores rose from baseline to immediately after HBB training and were retained at 6 months in one single-group pre-post study with no comparison group](hbb-qic-skill-scores-retained-6-months.md) — reports the opposite

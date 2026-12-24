@@ -63,8 +63,9 @@ Meta-regression pooling all 75 effect sizes (best model F = 8.62, p = 0.000, 95%
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [Knowledge gains in RCR training were larger in courses with individual learning and applied ethical guidelines, and smaller in mandatory and purely theoretical courses](rcr-knowledge-moderators-individual-guidelines.md) — related
 - [High-school students and researchers tended to learn more from RCR training than higher-education students and non-research professionals](rcr-learner-group-differences-judgment.md) — related
 - [Not teaching ethical guidelines predicted better combined learning outcomes, while guideline coverage supported only knowledge](rcr-guideline-coverage-paradox.md) — related

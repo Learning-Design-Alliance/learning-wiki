@@ -44,11 +44,12 @@ Random effects meta-analysis of 43 empirical studies of flipped classrooms in hi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped learning shows a small overall advantage over traditional instruction (g = 0.37) with very large heterogeneity across studies](flipped-learning-overall-effect-heterogeneity.md) — the general claim this finding bears on, with the studies behind it
 - [Flipped classroom effects are larger on affective and interpersonal outcomes than on cognitive outcomes](flipped-classroom-affective-interpersonal-exceed-cognitive.md) — related
 - [In a low-certainty meta-analysis of 44 studies with very high heterogeneity (I² = 98%), undergraduate health professional students in flipped classes score higher than those in traditional classes (SMD = 0.57)](flipped-classroom-improves-academic-performance-hpe.md) — possibly the same claim (merge candidate)
-- [Context-based learning has a statistically significant positive overall effect on academic achievement (g=0.970) compared to traditional lecture-based instruction](cbl-positive-overall-effect-academic-achievement.md) — related
+- [In controlled studies from Turkish theses, students taught through context-based learning achieve more than control groups (g = 0.97)](cbl-positive-overall-effect-academic-achievement.md) — related
 - [Context-based learning has a statistically significant positive overall effect on learning retention (g=0.791) compared to traditional lecture-based instruction](cbl-positive-overall-effect-learning-retention.md) — related
 - [Students taught with a constructivist approach report more positive attitudes towards lessons than traditionally taught students, with an overall effect size of 0.728 across 43 Turkish studies](constructivist-approach-positive-attitudes-meta-analysis.md) — related
 - [Cooperative learning produces a medium, positive, significant effect on mathematics achievement compared with traditional methods (d++ = 0.59)](cooperative-learning-medium-positive-effect-math-achievement.md) — related

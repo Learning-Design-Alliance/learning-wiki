@@ -43,8 +43,9 @@ The most recent Andes version (Ranganathan et al., unpublished) alleviated hint 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learners in all three assistance conditions improved significantly from pre-test to post-test, with no detectable difference in adjusted post-test scores between conditions](equal-learning-gains-across-visual-proactive-tutoring-conditions.md) — the general claim this finding bears on, with the studies behind it
 - [Error rates per completed problem-solving step did not significantly differ between conditions](no-difference-error-rate-log.md) — related
 - [Mindful-condition students completed fewer problem-solving steps and requested fewer hints per step than Cognitive-condition students](mindful-condition-fewer-steps-hints.md) — related
 - [K-12 learners preferred incremental hints and multiple attempts over immediately revealed solutions](learners-prefer-incremental-hints-over-solutions.md) — related

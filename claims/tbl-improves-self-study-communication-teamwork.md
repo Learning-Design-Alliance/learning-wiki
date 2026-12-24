@@ -84,8 +84,8 @@ Meta-analysis of 16 RCTs (1,267 students, interns and residents) in neurology ed
 - [FC-TBL students reported greater perceived gains in independent learning, teamwork, thinking, communication and problem-solving than LBL students](fc-tbl-perceived-competency-gains.md) — related
 - [Students perceived PBL as more effective than TBL for knowledge acquisition, teamwork support, and higher marks](pbl-perceived-more-effective-learning-tbl-nu-survey.md) — related
 - [Students mostly preferred TBL over IL, particularly valuing team application, and perceived TBL as better for clinical reasoning skills](students-prefer-tbl-team-application-clinical-reasoning.md) — related
-- [PBL shows significant pooled advantages over LBL on learning attitude, problem-solving skill, self-directed learning skill and collaborative skill](pbl-attitude-skills-outcomes-china.md) — related
-- [TBL improves some nursing core competencies (clinical competence, self-leadership, communication, self-directed learning) but effects on problem-solving and critical thinking are mixed across trials](tbl-competency-effects-mixed.md) — related
+- [In a few questionnaire studies, students in problem-based learning rate their attitude, problem solving and self-directed learning higher than lecture students; the difference in collaborative skill is uncertain](pbl-attitude-skills-outcomes-china.md) — related
+- [In a review of six studies, TBL was favoured over lectures on some competencies in one trial, while results for problem-solving were mixed](tbl-competency-effects-mixed.md) — related
 - [TBL produces significantly higher academic knowledge or clinical performance scores than LBL in nursing students across all seven trials reporting these outcomes](tbl-higher-academic-knowledge-clinical-performance-nursing.md) — related
 - [TBL promoted classroom engagement but did not seem associated with better learning outcomes](tbl-engagement-not-better-outcomes.md) — reports the opposite
 - [Evidence is not sufficiently strong to warrant that TBL is more effective than other teaching methods in undergraduate nursing education](tbl-not-proven-superior-other-methods-nursing.md) — related

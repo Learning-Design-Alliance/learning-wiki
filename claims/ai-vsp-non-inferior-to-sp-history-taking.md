@@ -43,8 +43,9 @@ Randomized controlled trial of 67 third-year medical students in Vietnam, random
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Virtual simulations and real persons show no significant difference in enhancing communication skills](vs-rp-no-difference-communication-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Mixed-effects models adjusting for age and class-level clustering found no significant differences in any primary learning outcome between AI-VSP and SP](ai-vsp-adjusted-analysis-no-outcome-difference.md) — a narrower finding that bears on this claim
 - [Post hoc analysis suggests OSCE equivalence and non-inferiority of AI-VSP for other learning outcomes and satisfaction](ai-vsp-equivalence-non-inferiority-post-hoc.md) — a broader claim this one bears on
 - [Both AI-VSP and SP groups improved significantly from pre-test to post-test, with no significant difference in score improvement between groups](ai-vsp-sp-post-test-improvement-similar.md) — a narrower finding that bears on this claim

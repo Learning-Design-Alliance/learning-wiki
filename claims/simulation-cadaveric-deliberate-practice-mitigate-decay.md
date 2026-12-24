@@ -52,4 +52,4 @@ The review's synthesis of existing studies on retraining modalities, stating the
 - [Simulation has been shown to prevent skills decay and teach new technical skills to novice learners who delayed training initiation](simulation-prevents-skills-decay-novices.md) — related
 - [Task exposure during the retention interval mitigates procedural skill loss](intervening-performance-opportunities-mitigate-decay.md) — related
 - [Acquired ultrasound skills decay without repeated practice, supporting longitudinal curricula and periodic re-assessment](ultrasound-skill-decay-longitudinal-curriculum.md) — related
-- [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — related
+- [A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed](cpr-skills-decay-3-6-months.md) — related

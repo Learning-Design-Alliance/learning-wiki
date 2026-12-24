@@ -49,6 +49,14 @@
         [
           "reward-effects-hold-across-individual-tasks",
           "~"
+        ],
+        [
+          "superfluous-extrinsic-incentives-undermine-later-interest",
+          "+"
+        ],
+        [
+          "post-training-near-transfer-effort-vs-performance-only",
+          "~"
         ]
       ]
     },
@@ -71,6 +79,88 @@
         [
           "indiscriminate-affirmation-reflection-agent",
           "~"
+        ]
+      ]
+    },
+    {
+      "hub": "feedback-valence-affects-self-efficacy-challenge-threat",
+      "question": "Does mostly negative feedback lower learners' confidence, mood and motivation?",
+      "members": [
+        [
+          "negative-feedback-indirect-lowered-performance-hope",
+          "+"
+        ],
+        [
+          "negative-feedback-emotional-responses-detrimental-consequences",
+          "+"
+        ],
+        [
+          "emotional-responses-critical-feedback-phd-candidates",
+          "+"
+        ],
+        [
+          "challenge-effect-absent-revised-measures",
+          "~"
+        ],
+        [
+          "positive-feedback-higher-self-efficacy",
+          "+"
+        ],
+        [
+          "negative-feedback-harms-performance-wellbeing",
+          "+"
+        ],
+        [
+          "feedback-willingness-indirect-challenge-threat",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "content-specific-feedback-strongest-effect-type",
+      "question": "Does a comment teach more when it says something specific about the work than when it only praises?",
+      "members": [
+        [
+          "feedback-most-effective-at-task-and-process-levels",
+          "+"
+        ],
+        [
+          "feedback-levels-task-process-self-regulation-effective",
+          "+"
+        ],
+        [
+          "cgf-outperformed-esf-during-treatment",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "feedback-praise-reduces-learning",
+      "question": "Does crediting a learner's success to the person, rather than to what they did, change how they respond to later difficulty?",
+      "members": [
+        [
+          "proximal-goals-feedback-peer-models-build-learning-efficacy",
+          "~"
+        ],
+        [
+          "reading-failure-fixed-ability-attribution",
+          "+"
+        ],
+        [
+          "person-praise-indirect-performance-via-motivation",
+          "~"
+        ],
+        [
+          "feedback-manner-main-effect-motivation-gap-closes-with-praise",
+          "~"
+        ],
+        [
+          "process-praise-toddlers-predicts-achievement-via-incremental-frameworks",
+          "+"
+        ],
+        [
+          "person-praise-induces-fixed-mindset",
+          "+"
         ]
       ]
     }

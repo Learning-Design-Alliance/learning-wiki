@@ -43,5 +43,6 @@ Retest stage of the psychopedagogical experiment, applying the same evaluation t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Meta-analysis attributes a medium effect of ICT use on learning that dissipates and vanishes in studies assessing intervals longer than a year](ict-learning-medium-effect-vanishes-beyond-one-year.md) — the general claim this finding bears on, with the studies behind it

@@ -43,7 +43,8 @@ Comparison of clinical competency assessment (CCA) outcomes between the TBL coho
 
 ## Discussion
 
-
 ## Related Claims
+
+- [TBL produces significantly higher theoretical test scores than PBL in medical education (SMD = 0.37)](tbl-higher-theoretical-test-scores-than-pbl.md) — the general claim this finding bears on, with the studies behind it
 - [The TBL cohort scored significantly lower than both previous PBL cohorts on the Semester 2 test, while on the Semester 1 test it scored higher than one PBL cohort and lower than the other](tbl-cohort-worse-semester-tests-than-pbl.md) — related
 - [The TBL cohort performed significantly better than both previous PBL cohorts on both progress tests.](tbl-cohort-better-progress-tests-than-pbl.md) — related

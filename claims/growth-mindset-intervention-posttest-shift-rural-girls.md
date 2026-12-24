@@ -52,7 +52,7 @@ Randomized controlled trial with 222 10th-grade girls from four rural low-income
 ## Related Claims
 - [The growth mindset intervention successfully fostered mindset beliefs but this did not transfer to learning outcomes](mindset-belief-fostered-without-outcome-change.md) — possibly the same claim (merge candidate)
 - [The mindset shift from the online intervention persisted at four-month follow-up](growth-mindset-shift-persisted-four-months.md) — related
-- [The growth mindset intervention reduced fixed-mindset beliefs among lower-achieving adolescents, with no significant variation in this effect detected across schools](growth-mindset-reduces-fixed-mindset-beliefs.md) — related
+- [A two-session growth mindset intervention reduced students' self-reported fixed-mindset beliefs in a national randomized experiment (0.33 SD)](growth-mindset-reduces-fixed-mindset-beliefs.md) — related
 - [Growth mindset shifts indirectly increased learning motivation and learning efficacy at posttest and follow-up](mindset-indirect-effects-motivation-efficacy.md) — related
 - [The intervention had no significant total effect on learning motivation, learning efficacy, or school belonging at posttest or follow-up](no-total-effect-academic-attitudes.md) — related
 - [Growth mindsets were not associated with school belonging, contrary to predictions](growth-mindsets-no-belonging-effect.md) — related

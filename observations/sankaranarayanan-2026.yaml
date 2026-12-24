@@ -1,0 +1,712 @@
+# Sankaranarayanan (2026), arXiv preprint v2: 78 novice programmers randomised to
+# build an app by hand, with unrestricted AI, or with AI behind an "Explanation
+# Gate"; then all tried to repair a fault planted in their own code without AI.
+#
+# The repair test followed at once, in the same session: there is no delayed test.
+# Only an omnibus test is printed for the repair rates (chi-square over three
+# groups, V = 0.42). The 38.4-point gap between the two AI groups is the article's
+# raw figure, with no test of its own, and is recorded as that.
+#
+# The printed chi-square (13.8) does not follow exactly from the printed counts
+# (18, 6 and 16 of 26), which give a somewhat smaller value. The printed figures
+# are recorded; nothing here is recalculated.
+#
+# Bearing on the claim is `qualifies`: the unrestricted group's product score was
+# highest but not reliably above the scaffolded group's, and in the unaided task
+# the scaffolded group beat the unrestricted group while the group with no AI
+# repaired most of all.
+#
+# The article prints math in Unicode italic letters; quotes use plain letters.
+
+schema_version: 2
+study:
+  key: sankaranarayanan-2026
+  citation: Sankaranarayanan, S. (2026). Mitigating "Epistemic Debt" in Generative AI-Scaffolded
+    Novice Programming using Metacognitive Scripts. arXiv:2602.20206v2.
+  doi: 10.48550/arxiv.2602.20206
+  design:
+    family: randomized-controlled-trial
+    design_detail: 'Between-subjects experiment with three conditions. Participants were assigned
+      by stratified randomisation within recruitment channel, 26 per condition. One 2-hour remote
+      session: a 90-minute build with or without AI, then a 30-minute repair task without AI for
+      everyone. Preprint; the article describes itself as a between-subjects experiment, not a trial.'
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-arxiv-preprint-fulltext
+  verification: unverified
+appears_in:
+  - claim: genai-supported-performance-independent-divergence
+    bearing: qualifies
+    anchor: sankaranarayanan-2026
+evidence_base:
+  unit: participants
+  size:
+    value: 78
+    unit: participants
+  additional_sizes:
+    - value: 53
+      unit: participants
+      note: undergraduates in computer science or related STEM majors, recruited through Prolific
+    - value: 25
+      unit: participants
+      note: graduates of intensive coding bootcamps within the last 12 months, recruited through
+        UserInterviews.com
+  population:
+    description: Novice programmers in the United States, able to write a loop and define a function
+      in JavaScript, with no professional React.js experience; 34% female, 64% male, 2% non-binary.
+    age_or_stage: Undergraduates and recent bootcamp graduates
+    age:
+      unit: years
+      mean: 22.1
+      sd: 1.8
+      min: 19
+      max: 29
+  context:
+    setting: 'Synchronous remote 2-hour session, screen shared, paid 15 USD an hour, Fall 2025. Task:
+      build a ''Student Course Scheduler'' application in React.js.'
+  arms:
+    - id: manual
+      description: 'Control: built by hand with official React documentation; generative AI forbidden,
+        paste events monitored.'
+      size:
+        value: 26
+        unit: participants
+      dose:
+        amount: 90
+        unit: minutes
+        detail: build phase
+      delivery:
+        grouping: individual
+        basis: inferred
+    - id: unrestricted-ai
+      description: Cursor IDE with free access to Claude 3.5 Sonnet in the sidebar; generated code
+        could be applied at once.
+      size:
+        value: 26
+        unit: participants
+      elements:
+        - term: unrestricted AI (cognitive outsourcing)
+      dose:
+        amount: 90
+        unit: minutes
+        detail: build phase
+      delivery:
+        grouping: individual
+        basis: inferred
+    - id: scaffolded-ai
+      description: The same IDE and model, but generated code could be merged only after the learner
+        explained its causal logic in their own words and a GPT-4o judge scored the explanation 3
+        or above on a SOLO rubric; below that the judge returned guiding questions and the learner
+        tried again.
+      size:
+        value: 26
+        unit: participants
+      elements:
+        - term: Explanation Gate (teach-back before code is merged)
+          anchors:
+            - principles/prompted-self-explanation
+      dose:
+        amount: 90
+        unit: minutes
+        detail: build phase; median 14.2 minutes of gate friction
+      delivery:
+        grouping: individual
+        basis: inferred
+    - id: unrestricted-repairers
+      description: The six members of the unrestricted AI group who repaired the fault in Phase 2
+        (a post-hoc subgroup).
+      size:
+        value: 6
+        unit: participants
+    - id: unrestricted-failers
+      description: The members of the unrestricted AI group who did not repair the fault in Phase
+        2 (a post-hoc subgroup).
+comparisons:
+  - id: three-way
+    kind: between-groups
+    index_arm:
+      - unrestricted-ai
+      - scaffolded-ai
+    reference_arm: manual
+    description: Omnibus test across all three randomised conditions; not a contrast of the two AI
+      arms pooled against manual.
+  - id: unrestricted-vs-scaffolded
+    kind: between-groups
+    index_arm: unrestricted-ai
+    reference_arm: scaffolded-ai
+    description: Unrestricted AI against AI behind the explanation gate, during the build.
+  - id: scaffolded-vs-unrestricted
+    kind: between-groups
+    index_arm: scaffolded-ai
+    reference_arm: unrestricted-ai
+    description: AI behind the explanation gate against unrestricted AI.
+  - id: repairers-vs-failers
+    kind: other
+    index_arm: unrestricted-repairers
+    reference_arm: unrestricted-failers
+    description: Post-hoc split of the unrestricted AI group by Phase 2 result; not randomised.
+observations:
+  - id: utility-mean-manual
+    sample:
+      value: 26
+      unit: participants
+    arm_ref: manual
+    outcome:
+      construct: Quality of the software product built under each condition (supported performance)
+      source_language: Functional Utility Score
+      measure: 'Functional Utility Score: headless Puppeteer/Jest harness running 12 equally weighted
+        end-to-end assertions on the app the participant built'
+      scale: 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Phase 1, the 90-minute build
+    result:
+      measure_type: mean
+      estimate: 65.2
+      sd: 14.3
+      unit: percent of the 12 weighted assertions passed
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Manual (Group A) 65.2% 14.3
+    source_location: Section 4.1.1, Table 4
+  - id: utility-mean-unrestricted-ai
+    sample:
+      value: 26
+      unit: participants
+    arm_ref: unrestricted-ai
+    outcome:
+      construct: Quality of the software product built under each condition (supported performance)
+      source_language: Functional Utility Score
+      measure: 'Functional Utility Score: headless Puppeteer/Jest harness running 12 equally weighted
+        end-to-end assertions on the app the participant built'
+      scale: 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Phase 1, the 90-minute build
+    result:
+      measure_type: mean
+      estimate: 92.4
+      sd: 8.1
+      unit: percent of the 12 weighted assertions passed
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Unrestricted AI (Group B) 92.4% 8.1
+    source_location: Section 4.1.1, Table 4
+  - id: utility-mean-scaffolded-ai
+    sample:
+      value: 26
+      unit: participants
+    arm_ref: scaffolded-ai
+    outcome:
+      construct: Quality of the software product built under each condition (supported performance)
+      source_language: Functional Utility Score
+      measure: 'Functional Utility Score: headless Puppeteer/Jest harness running 12 equally weighted
+        end-to-end assertions on the app the participant built'
+      scale: 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Phase 1, the 90-minute build
+    result:
+      measure_type: mean
+      estimate: 89.1
+      sd: 9.5
+      unit: percent of the 12 weighted assertions passed
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Scaffolded AI (Group C) 89.1% 9.5
+    source_location: Section 4.1.1, Table 4
+  - id: utility-omnibus
+    sample:
+      value: 78
+      unit: participants
+    comparison_ref: three-way
+    outcome:
+      construct: Quality of the software product built under each condition (supported performance)
+      source_language: functional utility
+      measure: 'Functional Utility Score: headless Puppeteer/Jest harness running 12 equally weighted
+        end-to-end assertions on the app the participant built'
+      scale: 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Phase 1, the 90-minute build
+    result:
+      measure_type: eta_squared
+      estimate: 0.56
+      p_value: <.001
+      statistic: F(2, 75) = 48.2
+      model: One-way ANOVA
+      interpretation: Both AI groups scored higher than the manual group in the post-hoc tests; no
+        effect sizes are printed for those two contrasts.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: A one-way ANOVA revealed a highly significant effect of condition on utility (F(2,
+      75) = 48.2, p < .001, η2 = 0.56).
+    source_location: Section 4.1.1
+  - id: utility-unrestricted-vs-scaffolded
+    sample:
+      value: 52
+      unit: participants
+    comparison_ref: unrestricted-vs-scaffolded
+    outcome:
+      construct: Quality of the software product built under each condition (supported performance)
+      source_language: functional utility
+      measure: 'Functional Utility Score: headless Puppeteer/Jest harness running 12 equally weighted
+        end-to-end assertions on the app the participant built'
+      scale: 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Phase 1, the 90-minute build
+    result:
+      measure_type: cohens_d
+      estimate: 0.37
+      p_value: '.64'
+      model: Post-hoc Tukey HSD
+      descriptives: unrestricted 92.4% (SD 8.1) vs scaffolded 89.1% (SD 9.5)
+      interpretation: Not statistically significant. The article calls it a small effect.
+      note: Printed as 'd' without a sign; the unrestricted group has the higher mean.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Post-hoc Tukey HSD tests revealed no significant difference in functional utility
+      between the Unrestricted and Scaffolded groups (p = .64, d = 0.37, small effect).
+    source_location: Section 4.1.1
+  - id: repair-omnibus
+    sample:
+      value: 78
+      unit: participants
+    comparison_ref: three-way
+    outcome:
+      construct: Repairing one's own code without AI (unaided performance)
+      source_language: Repair Success rates
+      measure: 'Repair Success (resolved or unresolved): finding and fixing by hand, without AI,
+        an injected race condition that regressed the participant''s own working code'
+      scale: binary
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Phase 2, 30 minutes, immediately after Phase 1, AI access revoked
+      offset:
+        value: 0
+        unit: days
+        from: end of Phase 1 (same session)
+    result:
+      measure_type: other
+      estimate: 0.42
+      unit: Cramér's V (printed as V)
+      p_value: '.001'
+      statistic: χ²(2) = 13.8
+      model: Chi-square test of independence
+      note: Omnibus over three groups; no pairwise test is printed.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: yielding significant results (χ2 (2) = 13.8, p =.001, V = 0.42).
+    source_location: Section 4.2
+  - id: repair-rate-manual
+    sample:
+      value: 26
+      unit: participants
+    arm_ref: manual
+    outcome:
+      construct: Repairing one's own code without AI (unaided performance)
+      source_language: Repair Success
+      measure: 'Repair Success (resolved or unresolved): finding and fixing by hand, without AI,
+        an injected race condition that regressed the participant''s own working code'
+      scale: binary
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Phase 2, 30 minutes, immediately after Phase 1, AI access revoked
+      offset:
+        value: 0
+        unit: days
+        from: end of Phase 1 (same session)
+    result:
+      measure_type: probability
+      estimate: 69.2
+      unit: percent of participants who repaired the fault
+      descriptives: 18/26 succeeded
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: 'Manual (Group A): 18/26 succeeded (69.2%).'
+    source_location: Section 4.2
+  - id: repair-rate-unrestricted-ai
+    sample:
+      value: 26
+      unit: participants
+    arm_ref: unrestricted-ai
+    outcome:
+      construct: Repairing one's own code without AI (unaided performance)
+      source_language: Repair Success
+      measure: 'Repair Success (resolved or unresolved): finding and fixing by hand, without AI,
+        an injected race condition that regressed the participant''s own working code'
+      scale: binary
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Phase 2, 30 minutes, immediately after Phase 1, AI access revoked
+      offset:
+        value: 0
+        unit: days
+        from: end of Phase 1 (same session)
+    result:
+      measure_type: probability
+      estimate: 23.1
+      unit: percent of participants who repaired the fault
+      descriptives: 6/26 succeeded
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: 'Unrestricted AI (Group B): 6/26 succeeded (23.1%).'
+    source_location: Section 4.2
+  - id: repair-rate-scaffolded-ai
+    sample:
+      value: 26
+      unit: participants
+    arm_ref: scaffolded-ai
+    outcome:
+      construct: Repairing one's own code without AI (unaided performance)
+      source_language: Repair Success
+      measure: 'Repair Success (resolved or unresolved): finding and fixing by hand, without AI,
+        an injected race condition that regressed the participant''s own working code'
+      scale: binary
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Phase 2, 30 minutes, immediately after Phase 1, AI access revoked
+      offset:
+        value: 0
+        unit: days
+        from: end of Phase 1 (same session)
+    result:
+      measure_type: probability
+      estimate: 61.5
+      unit: percent of participants who repaired the fault
+      descriptives: 16/26 succeeded
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: 'Scaffolded AI (Group C): 16/26 succeeded (61.5%).'
+    source_location: Section 4.2
+  - id: repair-gap-scaffolded-vs-unrestricted
+    sample:
+      value: 52
+      unit: participants
+    comparison_ref: scaffolded-vs-unrestricted
+    outcome:
+      construct: Repairing one's own code without AI (unaided performance)
+      source_language: success rate gap
+      measure: 'Repair Success (resolved or unresolved): finding and fixing by hand, without AI,
+        an injected race condition that regressed the participant''s own working code'
+      scale: binary
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Phase 2, 30 minutes, immediately after Phase 1, AI access revoked
+      offset:
+        value: 0
+        unit: days
+        from: end of Phase 1 (same session)
+    result:
+      measure_type: other
+      estimate: 38.4
+      unit: percentage points
+      descriptives: scaffolded 16/26 (61.5%) vs unrestricted 6/26 (23.1%)
+      note: Printed in the Discussion as a raw gap, with no test, interval or standardised effect
+        for this pair.
+    moderators:
+      reported: []
+      candidate:
+        - The authors say they cannot fully rule out that the friction itself, rather than the explanation
+          requirement, contributed
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: partial
+    source_quote: We posit that the 38.4% success rate gap between Groups B and C is primarily attributable
+      to the Explanation Gate
+    source_location: Section 5.1
+  - id: time-mean-manual
+    sample:
+      value: 26
+      unit: participants
+    arm_ref: manual
+    outcome:
+      construct: Time to build the application
+      source_language: Total Time
+      measure: Total time spent on the construction task (limit 90 minutes)
+      scale: minutes
+      direction: lower-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Phase 1, the 90-minute build
+    result:
+      measure_type: mean
+      estimate: 88.4
+      sd: 2.1
+      unit: minutes
+      descriptives: 42% of the requirements met at the time limit
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Manual (A) 88.4 (2.1)
+    source_location: Section 4.1.2, Table 5
+  - id: time-mean-unrestricted-ai
+    sample:
+      value: 26
+      unit: participants
+    arm_ref: unrestricted-ai
+    outcome:
+      construct: Time to build the application
+      source_language: Total Time
+      measure: Total time spent on the construction task (limit 90 minutes)
+      scale: minutes
+      direction: lower-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Phase 1, the 90-minute build
+    result:
+      measure_type: mean
+      estimate: 48.2
+      sd: 10.4
+      unit: minutes
+      descriptives: 100% of the requirements met
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Unrestricted (B) 48.2 (10.4)
+    source_location: Section 4.1.2, Table 5
+  - id: time-mean-scaffolded-ai
+    sample:
+      value: 26
+      unit: participants
+    arm_ref: scaffolded-ai
+    outcome:
+      construct: Time to build the application
+      source_language: Total Time
+      measure: Total time spent on the construction task (limit 90 minutes)
+      scale: minutes
+      direction: lower-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Phase 1, the 90-minute build
+    result:
+      measure_type: mean
+      estimate: 64.6
+      sd: 11.2
+      unit: minutes
+      descriptives: 100% of the requirements met
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Scaffolded (C) 64.6 (11.2)
+    source_location: Section 4.1.2, Table 5
+  - id: time-scaffolded-vs-unrestricted
+    sample:
+      value: 52
+      unit: participants
+    comparison_ref: scaffolded-vs-unrestricted
+    outcome:
+      construct: Time to build the application
+      source_language: velocity penalty
+      measure: Total time spent on the construction task (limit 90 minutes)
+      scale: minutes
+      direction: lower-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Phase 1, the 90-minute build
+    result:
+      measure_type: cohens_d
+      estimate: 1.52
+      p_value: <.001
+      descriptives: scaffolded 64.6 (SD 11.2) vs unrestricted 48.2 (SD 10.4) minutes
+      interpretation: The scaffolded group took longer. The article calls it a large effect.
+      note: Printed without a sign; positive here means more time for the scaffolded group.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: While the Scaffolded group encountered a significant velocity penalty compared
+      to the Unrestricted group (p < .001, d = 1.52, large effect)
+    source_location: Section 4.1.2
+  - id: explanatory-prompts-repairers-vs-failers
+    sample:
+      value: 26
+      unit: participants
+    comparison_ref: repairers-vs-failers
+    outcome:
+      construct: Use of explanatory prompts while building with unrestricted AI
+      source_language: explanatory prompts per session
+      measure: Prompts asking for explanation, from interaction logs
+      scale: count per session
+      direction: contextual
+      role: learner-characteristic
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Phase 1, the 90-minute build, split by the later Phase 2 result
+    result:
+      measure_type: cohens_d
+      estimate: 2.37
+      p_value: <.001
+      statistic: t(24) = 5.1
+      descriptives: 4.2 explanatory prompts per session among those who repaired the fault vs 0.4
+        among those who failed
+      interpretation: A post-hoc association within one arm (6 against 20 people), not an effect
+        of prompting style.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: These successful participants utilized a mean of 4.2 explanatory prompts per session,
+      compared to 0.4 for those who failed (t(24) = 5.1, p < .001, d = 2.37, very large effect).
+    source_location: Section 4.3
+  - id: gate-attempts
+    sample:
+      value: 26
+      unit: participants
+    arm_ref: scaffolded-ai
+    outcome:
+      construct: Attempts needed to pass the explanation gate
+      source_language: attempts to satisfy the Judge API's requirement
+      measure: GPT-4o judge scoring each explanation 1 to 5 on a SOLO rubric; pass at 3 or above
+      direction: lower-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Phase 1, the 90-minute build
+    result:
+      measure_type: mean
+      estimate: 2.4
+      sd: 1.1
+      unit: explanation attempts to reach a passing explanation
+      descriptives: 412 attempts over 172 gate encounters in 26 participants
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: On average, participants required 2.4 attempts (SD = 1.1) to satisfy the Judge
+      API’s requirement for a SOLO Level 3 (Relational) explanation.
+    source_location: Section 4.6
+not_yet_extracted:
+  - 'Active Thinking time per group (Table 5): 88.4 (2.1), 18.5 (4.2) and 36.3 (5.8) minutes'
+  - 'Survey: 72% of the scaffolded group first described the gate as annoying or an obstacle; 64%
+    of its successful repairers credited the gate'
+  - Epistemic debt scores (69.3, 27.6 and -4.0 points), which are the article's own subtraction of
+    the repair rate from the utility score

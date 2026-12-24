@@ -63,7 +63,7 @@ Randomized crossover experiment with 149 students in two semesters of calculus-b
 
 ## Related Claims
 
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Active Learning Lower Feeling Of Learning](active-learning-lower-feeling-of-learning.md)
 - [Perceived instructor fluency, not instruction type, predicted students' feeling of learning (0.51 SD, P < 0.001)](perceived-instructor-fluency-predicts-feeling-of-learning.md) — related
 - [Practice with feedback—either correct-answer or explanatory—produces better memory than lecture, in both multiple-choice and open-ended formats](practice-feedback-memory-beats-lecture.md) — related

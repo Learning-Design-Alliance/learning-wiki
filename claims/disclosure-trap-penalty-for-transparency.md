@@ -43,8 +43,9 @@ The article reports, citing Gonsalves, research into student attitudes showing "
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Survey figures cited in one review say 70% of students use AI for brainstorming but only 12% of them tell their teachers](covert-ai-use-disclosure-gap-undergraduates.md) — the general claim this finding bears on, with the studies behind it
 - [Fear that AI will replace jobs creates significant barriers to workforce engagement in AI literacy training](job-replacement-fear-barriers-ai-training.md) — related
 - [AI use threatens students' computing identities as competent, hardworking, and ethical, with students identifying as cheaters, lazy, or incompetent even where AI is permitted](ai-use-threatens-computing-identity.md) — related
 - [Universities converge on disclosure and attribution expectations as the condition distinguishing legitimate AI assistance from misrepresentation](genai-disclosure-attribution-convergence.md) — related

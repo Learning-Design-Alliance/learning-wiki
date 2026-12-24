@@ -43,8 +43,9 @@ Independent t-test on the researcher-designed 28-item achievement test (adopted 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [An article on STEAM teaching cites, through another paper, a meta-analysis of 30 studies (Hartzler, 2000) as evidence that integrated instruction raises student achievement, and gives no effect size](hartzler-2000-meta-analysis-integrated-instruction-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Children practicing music achieve significantly better overall average school marks than controls](music-practice-higher-overall-school-marks.md) — related
 - [The music and non-music groups did not differ significantly on the mathematics achievement pretest](music-math-pretest-equivalence-achievement.md) — related
 - [Musical training remains a significant predictor of overall marks in multiple regression with income and grade, which have higher partial correlations](music-predictor-multiple-regression-school-marks.md) — related

@@ -65,6 +65,8 @@ Phase-I Global Assessment scores (Table 3) from the same trial: "Aggregate Score
 Problems in the article itself, found on checking this page against it: Table 4 prints the mean checklist steps as VR 1.5 (63%) and SG 3.8 (25%); the two counts look swapped. The abstract calls the knowledge-of-instruments improvement significant (p,0.01) while Table 6 gives p = 0.03 and says it failed to reach significance.
 
 ## Related Claims
+
+- [VR-based training significantly improves procedural/technical performance compared with traditional teaching methods in health professions education (SMD = 0.90), with considerable heterogeneity](vr-procedural-outcomes-meta-analysis-smd-090.md) — the general claim this finding bears on, with the studies behind it
 - [VR trainees' larger knowledge-of-instruments improvement between phases did not reach significance after Bonferroni correction](knowledge-instruments-improvement-mixed-reporting.md) — related
 - [VR-trained novices again scored significantly higher than standard-guide trainees in the phase-II evaluation two weeks later, after both groups repeated their training](vr-advantage-persists-phase2.md) — related
 - [VR-trained novices completed the simulated tibial IMN procedure faster than standard-guide trainees in phase I](vr-faster-procedure-completion-phase1.md) — related

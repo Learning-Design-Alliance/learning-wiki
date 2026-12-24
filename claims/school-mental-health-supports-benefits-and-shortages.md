@@ -70,5 +70,5 @@ The review reports national staffing data: the counselor ratio of 451:1 versus t
 - [Secondary students in PUSD increasingly reported open mental health conversations at school and knowing where to go for help from 2020/21 to 2022/23](pusd-chks-open-talk-help-seeking-increase.md) — related
 - [Secondary students in PUSD reported declining rates of chronic sadness/hopelessness and suicidal ideation from 2020/21 to 2022/23](pusd-chks-declining-sadness-suicidal-ideation.md) — related
 - [Through Project Cal-Well, SCOE established or renewed 70 community partnerships to improve school-based mental health services](scoe-70-community-partnerships.md) — related
-- [Behavior praise showed the largest individual strategy-count improvement (d = .83), reversing a low baseline praise-to-corrective-feedback ratio](behavior-praise-largest-count-improvement.md) — related
+- [Before coaching, teachers gave one behavior praise statement for every four behavior corrective statements, against a recommended ratio of three to one in general education and five to one in special education](behavior-praise-largest-count-improvement.md) — related
 - [Instructors of the COSMOS astronomy cluster judged small-group research projects, with one advisor to two or three students, among its most successful aspects](small-group-research-projects-successful-cosmos-cluster.md) — related

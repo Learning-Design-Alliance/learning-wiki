@@ -62,8 +62,11 @@ Single-item future-outcome measure in the same 460-student survey: PBL 3.77 [1.2
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students in the SCL group report greater satisfaction than those in the LBL group](scl-greater-student-satisfaction.md) — the general claim this finding bears on, with the studies behind it
+
+- [PBL is superior to conventional instruction for skill development and for satisfaction of students and teachers](pbl-superior-skill-development-satisfaction.md) — the general claim this finding bears on, with the studies behind it
 - [Students rate skills gained from PBL much higher than from lectures (total skill score 47.2 vs 33.0, t = 20.9, P<.001)](pbl-higher-rated-skills-total-score.md) — related
 - [In the same RCT, PBL combined with virtual simulation received significantly higher student evaluations of teaching effectiveness (17.72 ± 1.24 vs. 12.72 ± 1.02, p < 0.01) and teaching satisfaction (86.96 ± 6.46 vs. 70.24 ± 8.71, p < 0.05)](pbl-virtual-simulation-higher-satisfaction-trauma-orthopedics.md) — related
 - [Students report more positive attitudes to learning with PBL than lectures, including stronger motivation (P<.001 on attitude items)](pbl-more-positive-learning-attitudes.md) — related

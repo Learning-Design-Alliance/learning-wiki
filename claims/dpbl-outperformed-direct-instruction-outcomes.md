@@ -49,6 +49,8 @@ Problems in the article itself, found on checking this page against it: Table 1'
 - [Creativity](../learner-variables/creativity.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](pbl-overall-effect-modest-large-heterogeneity.md) — the general claim this finding bears on, with the studies behind it
 - [Students reported lower difficulty in the DPBL approach than in the direct instruction approach](dpbl-lower-student-difficulty-than-direct-instruction.md) — related
 - [Third-year Computer Networks students at an Indonesian university responded more positively to the DPBL teaching approach than to direct instruction](dpbl-more-positive-student-response-than-direct-instruction.md) — related
 - [In an RCT, pharmacy students taught with PBL rated their own problem-solving and self-directed learning significantly higher on a questionnaire than LBL students did](pbl-rct-higher-problem-solving-self-directed-learning.md) — related

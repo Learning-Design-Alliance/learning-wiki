@@ -43,10 +43,11 @@ Quasi-experimental matching-only pretest-posttest control group study with 39 ex
 
 ## Discussion
 
-
 ## Learner Variables
 - [Reading and Language](../learner-variables/reading-and-language.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](learning-styles-matching-does-not-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [EFL preparatory students explicitly taught four reading comprehension strategies with short stories scored higher on a reading comprehension post-test than a non-randomised group following the regular syllabus, in a study with no pre-test](explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) — related
 - [Learning-style based reading activities produce higher English self-efficacy than traditional reading activities in EFL freshmen classes](learning-style-activities-improve-english-self-efficacy.md) — related

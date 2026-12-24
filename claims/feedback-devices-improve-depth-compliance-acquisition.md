@@ -43,8 +43,9 @@ Random-effects meta-analysis of 16 RCTs (4304 participants) measuring depth comp
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback-based CPR training is associated with more accurate chest compression performance than standard instruction](feedback-based-cpr-training-improves-compression-performance.md) — the general claim this finding bears on, with the studies behind it
 - [CPR feedback devices during training improve compression rate compliance immediately after training (SMD 0.45)](feedback-devices-improve-rate-compliance-acquisition.md) — related
 - [CPR feedback devices during training improve mean compression depth immediately after training (SMD 0.76)](feedback-devices-improve-mean-compression-depth-acquisition.md) — related
 - [CPR feedback devices during training improve chest recoil compliance, with a larger effect in healthcare professionals (SMD 0.53)](feedback-devices-improve-recoil-compliance-acquisition.md) — related

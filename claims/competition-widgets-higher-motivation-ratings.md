@@ -42,8 +42,9 @@ Follow-up questionnaire of 96 students (Table 3, 0-10 ratings): motivation 8.6 v
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one study, students who played an instructional game with competition reported somewhat higher motivation than students who played it without](competition-increases-motivation-imms.md) — the general claim this finding bears on, with the studies behind it
 - [Students using competition widgets predict their own post-test scores significantly more accurately, indicating better self-awareness](competition-widgets-better-self-prediction.md) — related
 - [Medical students rated friendly peer competition and focus on the activity highest among the engagement features of gamified TurningPoint games, and focus on the prize lowest](peer-competition-focus-top-engagement-aspects.md) — related
 - [Gender differences in response to improvement-based relative performance feedback: girls show stronger motivation and math gains, boys report higher self-efficacy and liking of competition](rpf-gender-differences-low-achievers.md) — related

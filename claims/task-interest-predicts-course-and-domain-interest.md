@@ -53,4 +53,4 @@ Longitudinal-SEM fully-forward model. The discussion reports Task interest (Task
 - [Prior Domain interest predicted interest in the most practical task (Task6, β=.25) and post Domain interest (β=.24), but not Course interest.](prior-domain-interest-practical-task-and-post-domain.md) — related
 - [Task interest remains stable across consecutive creativity tasks: interest in one task is strongly and directly associated with interest in the next, with little mediation by task experience](task-interest-stable-across-creativity-tasks.md) — related
 - [Task interest was strongly interconnected across the course, with each task's interest predicting interest in the next tasks.](task-interest-strong-proximal-interconnections.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on

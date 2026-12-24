@@ -62,8 +62,9 @@ Comparative intervention study of eight Brazilian trainees using twenty hours of
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Skills lab training shows transfer of procedural skills to clinical practice, though transfer evidence is limited](skills-lab-transfer-to-clinical-practice.md) — the general claim this finding bears on, with the studies behind it
 - [No included neurosurgical study directly tested whether individual simulator scores predict subsequent independently assessed operative performance](no-direct-simulator-score-predictive-evidence.md) — related
 - [Evidence for transfer of simulation training to operating-room outcomes was sparse in neuro-oncological simulation research](sparse-transfer-evidence-simulation-to-or.md) — related
 - [No longitudinal studies or RCTs demonstrate that AI-acquired skills transfer to the operating room](no-longitudinal-evidence-ai-skill-transfer-or.md) — related

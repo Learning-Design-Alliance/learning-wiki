@@ -43,8 +43,9 @@ Funnel-plot and bias-test analysis of the 30-study outcomes meta-analysis. The a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](blended-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Individual study effect sizes for blended versus traditional outcomes range widely, from d = 0.00 to d = 7.33, including negative effects](heterogeneous-study-level-effect-sizes-blended.md) — related
 - [Publication bias is present in the blended-learning effect-size literature this meta-analysis pools](publication-bias-present-blended-learning-meta-analysis.md) — possibly the same claim (merge candidate)
 - [Funnel-plot asymmetry suggests small studies with negative or null results may be missing from the simulation-versus-clinical meta-analysis](funnel-plot-missing-negative-studies.md) — related

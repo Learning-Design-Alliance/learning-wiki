@@ -55,4 +55,4 @@ This is the authors' interpretation (type e) in the general discussion, linking 
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — related
 - [Ninth grade algebra students solve verbally presented problems better than symbolically presented problems](students-verbal-problems-easier-than-symbolic.md) — related
 - [Metacognitive reflection training improves young children's DCCS performance, with behavioral and neural changes](reflection-training-improves-dccs.md) — related
-- [Elaborative Interrogation Improves Learning](elaborative-interrogation-improves-learning.md) — related
+- [Asking learners why a stated fact is true helps memory in some studies but not others, and evidence from classrooms is limited](elaborative-interrogation-improves-learning.md) — related

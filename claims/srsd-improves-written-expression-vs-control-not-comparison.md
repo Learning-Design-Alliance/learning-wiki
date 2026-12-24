@@ -44,11 +44,14 @@ Written-expression contrasts in the multilevel analysis of 118 students with SLD
 
 ## Discussion
 
-
 ## Learner Variables
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [SRSD intervention effects on elements and words decrease from posttest to maintenance but remain statistically significant](srsd-effects-decay-but-maintain.md) — the general claim this finding bears on, with the studies behind it
+
+- [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
 - [Within the integrated group, midpoint reading-strategy knowledge and reading comprehension were moderately correlated with written-expression scores](reading-strategy-knowledge-predicts-written-expression.md) — related
 - [The integrated program produced superior story organization relative to both comparison and control groups at every tested time point](srsd-integrated-improves-story-organization.md) — related
 - [Integrated-program gains in story structure and writing-strategy knowledge held over the control group throughout but were matched or surpassed by the writing-only comparison group at posttest and maintenance](structure-writing-strategy-knowledge-crossover.md) — related

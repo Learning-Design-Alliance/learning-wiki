@@ -40,7 +40,7 @@ A forward-looking implementation strategy the authors derive from their mixed su
 
 ## Claims
 
-- [Blended Learning Improves Outcomes](../claims/blended-learning-improves-outcomes.md) [+M]
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](../claims/blended-learning-improves-outcomes.md) [+M]
 
 ## Related Patterns
 - [Mentor Support in Self-Paced Online Learning](../patterns/mentor-support-in-self-paced-online-learning.md): carries out Triggered outreach

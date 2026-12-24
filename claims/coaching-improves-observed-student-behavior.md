@@ -45,14 +45,17 @@ Experimental contrast on ASSIST student outcomes from the RCT (N = 158 teachers)
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The IY TCM program increased teacher-reported prosocial behavior and overall social competence (d = 0.13 each)](iy-tcm-increased-prosocial-and-social-competence.md) — the general claim this finding bears on, with the studies behind it
+
+- [Classroom management programmes reduce disruptive behaviour on average, but the size ranges from large in one review to small in randomised trials, and one large trial finds no reliable effect](universal-classroom-management-reduces-problem-behavior.md) — the general claim this finding bears on, with the studies behind it
 - [Coached teachers were observed to use significantly more proactive behavior management and greater anticipation of and responsiveness to student problems than comparison teachers](coaching-improves-observed-proactive-management.md) — related
 - [TAPP improves school-related behavioral problems per teacher ratings in the rural trial (effect size = +0.45)](tapp-rural-trial-behavior-problems-improvement.md) — related
 - [CBC significantly improves directly observed classroom behaviors, including on-task, off-task, appropriate social behaviors, and motor movements, in rural classrooms](cbc-improves-observed-classroom-behaviors-rural.md) — related
 - [Disruptive student behavior is associated with less academic engaged time and lower achievement](disruptive-behavior-lowers-engagement-and-achievement.md) — a broader claim this one bears on
 - [More teacher time using A2i software is associated with less classroom time in disruption and discipline events](a2i-use-fewer-disruptions.md) — related
-- [Coaching produced no significant additional gains on teacher self-reported efficacy or stress beyond the school-wide professional development](coaching-no-additional-selfreport-gains.md) — related
+- [Coaching produced no significant additional gains on teacher self-reported efficacy or stress beyond the school-wide professional development](no-coaching-effect-on-teacher-self-reports.md) — related
 - [Field observations showed high time on task, no disruptive behavior, and a teacher role shift from instructor to coach during the simulation](lego-simulation-field-observations.md) — related
 - [Teachers' ratings of student disruptions change more when they teach a different student group, whereas no such effect was detected on ratings of their own instructional behaviors](student-group-effects-disruption-versus-self-ratings.md) — related
 - [Rural teachers' self-rated digital and instructional competence rose more in a course with coaching and between-session tasks than in conventional training with the same content](coached-cpd-self-rated-teacher-competence-gain-vs-conventional-training.md) — related

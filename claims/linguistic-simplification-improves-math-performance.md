@@ -42,7 +42,7 @@ This is a conceptual paper that proposes hypothetical studies on three digital l
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does simplifying or adjusting the wording help, and does it last?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (1 theoretical, 1 design, 1 review, 1 causal), `q1`–`q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does simplifying or adjusting the wording help, and does it last?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **7 distinct studies** (2 causal, 1 theoretical, 1 design, 1 review, 1 associational, 1 quant-synthesis), `q1`–`q3`, 2 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -50,6 +50,9 @@ This is a conceptual paper that proposes hypothetical studies on three digital l
 | [Arifani 2016](https://doi.org/10.5539/ies.v9n2p111) | q1 · design · r3 | i? | [Second-cycle gains in proposal writing followed several changes, including simplified jour](simplification-and-glossary-supported-second-cycle-gains.md) (supports) |
 | Ellis 1991 | q2 · review · r3 | i? | [Interactionally modified input aids comprehension but shows no advantage for retention amo](interactionally-modified-input-aids-comprehension-not-retention.md) (qualifies); [Interactionally adjusted and premodified input yield statistically comparable comprehensio](negotiation-benefit-limited-lower-ability-learners.md) (qualifies) |
 | Gagne 1981 | q2 · causal · r? | i? | [Passage cohesion showed no effect on delayed recall; means showed greater recall from less](cohesion-no-effect-delayed-recall.md) (counts against) |
+| [Timo Ehmke 2025](https://doi.org/10.3389/feduc.2025.1528806) | q3 · causal · r2 | i1; i?; i0 | [Complex wording of real-life mathematics tasks costs students with low language proficienc](complex-task-wording-costs-low-language-proficiency-students-more-in-real-life-mathematics.md) (supports); [Linguistically complex wording lowers students' success on real-life linear-function tasks](complex-wording-slightly-lowers-success-on-real-life-linear-function-tasks.md) (qualifies) |
+| [Maria Martiniello 2008](https://doi.org/10.17763/haer.78.2.70783570r1111t32) | q2 · associational · r? | i? | [Greater linguistic complexity increases the difficulty of English-language math items for ](linguistic-complexity-increases-ell-math-item-difficulty.md) (supports) |
+| [Kieffer 2009](https://doi.org/10.3102/0034654309332490) | q3 · quant-synthesis · r2 | i0 | [Simplified English accommodation shows no statistically significant effect on ELLs' test p](simplified-english-accommodation-null-effect.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

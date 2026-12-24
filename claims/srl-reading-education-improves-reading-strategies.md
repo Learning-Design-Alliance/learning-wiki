@@ -44,8 +44,9 @@ Independent samples t-test on Reading Strategies Cognitive Awareness Scale post-
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-regulated learning (SRL) interventions have medium-sized positive effects on both SRL activity and achievement in higher education](srl-interventions-improve-activity-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Self-regulation based strategic reading education produces significantly higher reading comprehension post-test scores than the current program in 5th grade students](srl-reading-education-improves-comprehension.md) — related
 - [Self-regulation based reading education significantly raises 5th graders' reading motivation relative to the current program](srl-reading-education-improves-reading-motivation.md) — related
 - [Self-regulation based reading education significantly improves 5th graders' motivation and learning strategies (self-regulation skills) relative to the current program](srl-reading-education-improves-self-regulation-skills.md) — related

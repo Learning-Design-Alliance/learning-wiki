@@ -43,8 +43,9 @@ Adverse-outcome check in Study 2b, a two-cell randomized design for FG- and CG-U
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Utility-value interventions improve grades, with the largest gains for first-generation and underrepresented minority students, and can improve STEM persistence years later](utility-value-interventions-improve-grades-and-persistence.md) — the general claim this finding bears on, with the studies behind it
 - [A prosocial-combined utility-value prompt elicits student writing that is both personal and prosocial in gateway biology and chemistry courses](prosocial-combined-uvi-elicits-personal-and-prosocial-connections.md) — related
 - [Prosocial utility-value prompts increase prosocial and communion word use relative to the standard personal-relevance prompt](prosocial-uvi-prompts-increase-prosocial-and-communion-words.md) — related
 - [A utility-value writing intervention reduced the FG-URM achievement gap in biology course grades by 61% via a significant three-way UV × URM × FG interaction](uv-intervention-cuts-fg-urm-grade-gap-61-percent.md) — related

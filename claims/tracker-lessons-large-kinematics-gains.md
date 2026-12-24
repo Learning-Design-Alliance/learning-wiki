@@ -44,8 +44,9 @@ Case study of N=123 express-pure physics students in three classes, each co-taug
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Embodied learning environments using students' own motion immediately linked to its graphical representation are most effective in terms of learning outcomes for graphing motion](immediate-own-motion-most-effective-graphing-motion.md) — the general claim this finding bears on, with the studies behind it
 - [Graph-recall and gradient-interpretation items (Q1-6) improved substantially after Tracker lessons, with gains of 16 to 33 percentage points](tracker-q1-6-positive-gains.md) — a narrower finding that bears on this claim
 - [The misconception that acceleration is zero at the top of toss-up motion persisted despite gains on the highest-point velocity item](zero-acceleration-apex-misconception-persists.md) — a narrower finding that bears on this claim
 - [Application items on higher initial velocity and lower gravitational acceleration showed near-zero and negative gains (Q7 +4%, Q8 -10%)](tracker-q7-q8-application-items-not-improved.md) — a narrower finding that bears on this claim

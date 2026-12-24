@@ -46,4 +46,4 @@ Study 2 observational interviews: the pattern held both for students who solved 
 
 ## Related Claims
 - [In observational interviews, students spent on average 71% more time conceptually planning the problem without a provided diagram than the problems with diagrams](provided-diagram-less-conceptual-planning-time.md) — related
-- [Across ten quiz problems in a semester, providing a diagram never improved performance and was detrimental on three](providing-diagrams-never-beneficial.md) — related
+- [In one physics course, giving students a diagram makes no reliable difference on a late quiz problem or on midterm and final exam scores](providing-diagrams-never-beneficial.md) — related

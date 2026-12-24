@@ -44,7 +44,8 @@ ANCOVA on post-test scores of the quasi-experimental study, with pre-test as cov
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Concept mapping has a moderate overall positive effect on science achievement for elementary and secondary students (g = 0.776)](concept-maps-moderate-overall-science-achievement-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Both concept mapping and cooperative mastery learning enhanced students' achievement and knowledge retention in photosynthesis](cm-and-cml-both-enhance-outcomes.md) — related
 - [Concept mapping produced significantly higher delayed-test knowledge retention of photosynthesis than cooperative mastery learning](cm-beats-cml-photosynthesis-retention.md) — related

@@ -44,16 +44,17 @@ Shahrokni's (2009) empirical study assigned 90 Iranian EFL learners to three gro
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Multiple (text+visual) hypertext glosses have a large, positive effect on L2 vocabulary acquisition compared with single (text-only) glosses](multiple-glosses-large-positive-effect-l2-vocabulary.md) — the general claim this finding bears on, with the studies behind it
 - [Earlier meta-analyses, as reported second-hand, find that glosses improve L2 vocabulary learning and that text-and-picture glosses outperform single-mode glosses](glossing-medium-large-effects-l2-vocabulary.md) — a broader claim this one bears on
-- [Reading with marginal glosses is the most beneficial task condition for incidental vocabulary acquisition gains](marginal-glosses-most-beneficial-task.md) — related
+- [In one study of 125 ESL freshmen, as reported in a review, reading with marginal glosses gave the largest incidental vocabulary gains of four reading tasks](marginal-glosses-most-beneficial-task.md) — related
 - [Multimedia glosses improve EFL students' immediate vocabulary acquisition relative to reading the same texts without glosses](multimedia-glosses-improve-efl-vocabulary-acquisition.md) — related
 - [Adding relevant pictures or graphics to text improves learning from it, with a small pooled effect on reading comprehension, though whether dual coding explains the benefit is disputed](dual-coding-improves-learning.md) — a broader claim this one bears on
-- [Multimedia Principle Improves Learning](multimedia-principle-improves-learning.md) — a broader claim this one bears on
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](multimedia-principle-improves-learning.md) — a broader claim this one bears on
 - [Tasks with higher involvement load, involving search and evaluation, are conducive to better word retention, with marginal glosses efficient for incidental learning](involvement-load-tasks-improve-word-retention.md) — related
 - [Textual prompts yield significantly stronger continuing motivation than pictorial prompts](textual-prompts-stronger-continuing-motivation.md) — related
-- [Captioning second-language videos produces large benefits for comprehension and vocabulary acquisition](captioning-second-language-videos-large-benefits.md) — related
+- [Captions improve second-language learners' comprehension and vocabulary from video, by a large amount on average but with wide variation between studies](captioning-second-language-videos-large-benefits.md) — related
 - [In Chun and Plass's CyberBuch studies, the text + picture annotation group significantly outperformed text-definition and text + video groups on a vocabulary test](chun-plass-text-picture-outperformed-text-video.md) — related
 - [Pictorial narratives are comprehended better than textual narratives across all education and age groups](pictorial-narratives-better-comprehended-than-textual.md) — related
 - [Digital storytelling projects can promote incidental vocabulary acquisition when learners create multimedia resources illustrating vocabulary use](dst-incidental-vocabulary-acquisition.md) — related

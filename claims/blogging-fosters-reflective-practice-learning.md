@@ -62,8 +62,9 @@ Review synthesis of the five controlled studies in the reflective-practice categ
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reflection interventions in higher education have a medium positive average effect on learning that varies with duration, peer interaction and the reflective activity used](reflective-practice-evidence-mixed-in-professional-education.md) — the general claim this finding bears on, with the studies behind it
 - [Blogging fostered positive student engagement and interest in learning activities across most studies, though experimental evidence was mixed](blogging-positive-engagement-mixed-experimental.md) — related
 - [Public versus private reflection shows mixed results: private journal paragraphs were more often analytic or integrative overall, but a larger share of public blog paragraphs were integrative big-picture writing](public-vs-private-reflection-mixed.md) — related
 - [In one uncontrolled pre-post study, tertiary students' argumentative essay writing scores in EFL writing classes rose significantly from pre-test to post-test after reflective blogfolios](reflective-blogfolios-improved-argumentative-writing.md) — related

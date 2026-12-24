@@ -44,8 +44,9 @@ The review attributes this to Goldstone and Son (2005): college students learned
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Undergraduates who learned via concreteness fading exhibited the best transfer performance across immediate, one-week, and three-week tests](concreteness-fading-best-transfer-undergraduates.md) — the general claim this finding bears on, with the studies behind it
 - [A concreteness fading progression that becomes more idealized produced more correct transfer problems than the reverse order in Fyfe et al. (2015), per the review](fading-order-more-idealized-better-transfer.md) — related
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — a broader claim this one bears on
 - [Concreteness fading studies in mathematics show mixed transfer results, with some studies favoring fading and others favoring generic symbols or reversed sequences](math-concreteness-fading-mixed-transfer-results.md) — related

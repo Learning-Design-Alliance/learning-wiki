@@ -63,8 +63,9 @@ Survey results table 2B row for perceived retention of previous block material: 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [First-year spiral-curriculum students, who had more hours of concussion teaching, identified long-term consequences of repetitive concussive injury (dementia, second impact syndrome, Parkinsonism, CTE) more often than block-curriculum students in years 2–4](spiral-curriculum-better-long-term-sequelae-knowledge.md) — the general claim this finding bears on, with the studies behind it
 - [Flipped-group students perceived the approach positively for class preparation and confidence, though some remained unsure about preferring pre-recorded over live lectures](flipped-learning-positive-perceptions-haematology.md) — related
 - [Students perceived flipped learning as aiding exam preparation and knowledge retention through in-class discussions](fl-inclass-discussions-exam-retention-nursing.md) — related
 - [USMLE Step 1 class-average scores did not differ significantly between the spiral-curriculum class and the control classes](step1-scores-no-significant-class-difference.md) — related

@@ -48,6 +48,6 @@ In his editorial summary, Stahl reports Bennerstedt, Ivarsson and Linderoth's et
 - [The authors hypothesize that violent role-playing games appear to engage individuals in ethical reasoning that may foster empathy, tolerance, and understanding rather than inuring them to violence](rpgs-may-foster-empathy-not-inure.md) — related
 - [Argumentation quality in multiplayer game chat is an attribute of group interaction, not of individual utterances](group-argumentation-attribute-of-group-interaction.md) — related
 - [Playing games in a variety of modes (local and online multiplayer; cooperative and team-based) is associated with higher adaptability and communication scores](variety-of-play-modes-higher-adaptability.md) — related
-- [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) — related
+- [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](argumentation-improves-reasoning.md) — related
 - [Cooperative learning, computer-supported collaborative learning, and digital games probably improve learning.](cooperative-learning-cscl-and-digital-games-probably-improve-learning.md) — related
 - [Digital game mechanics in a blended Edmodo setting enhanced on-topic contributions but may not improve argumentative writing skill](gamification-boosts-engagement-not-writing-skills-lam.md) — related

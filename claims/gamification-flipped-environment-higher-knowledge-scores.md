@@ -62,8 +62,9 @@ Post-hoc pairwise comparisons of knowledge scores between the four intervention 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Combining teaching methods (PBL + WeChat, CBL + WeChat, PBL + CBL) achieves better academic performance than single methods in Chinese resident training](combined-methods-better-academic-performance-residents.md) — the general claim this finding bears on, with the studies behind it
 - [Students taught with gamification (in a flipped learning environment or alone) were more satisfied than students taught by flipped class or lecture](gamification-methods-higher-satisfaction.md) — related
 - [All four teaching methods were followed by significant pre-to-post gains in learning, satisfaction and self-efficacy](all-methods-pre-post-gains.md) — related
 - [Flipped classroom produced significantly higher adjusted post-test knowledge scores than lecture-based learning in a fluids and electrolytes course (partial η² = 0.65)](flipped-classroom-higher-posttest-knowledge-nursing-rct.md) — related

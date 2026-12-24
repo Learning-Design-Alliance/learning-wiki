@@ -45,6 +45,42 @@
         [
           "external-mandate-no-direct-effect-deep-revision",
           "~"
+        ],
+        [
+          "autonomy-support-fosters-need-satisfaction-emotions-behaviors",
+          "+"
+        ],
+        [
+          "amotivation-increase-lower-need-support",
+          "~"
+        ],
+        [
+          "asip-improved-engagement-disengagement",
+          "+"
+        ],
+        [
+          "autonomy-support-raises-motivation-and-positive-emotions",
+          "+"
+        ],
+        [
+          "instructional-style-main-effect-limited-autonomy-satisfaction",
+          "~"
+        ],
+        [
+          "autonomy-support-predicts-intrinsic-motivation-effort-persistence",
+          "+"
+        ],
+        [
+          "autonomy-support-predicts-agentic-engagement-map-mediated",
+          "+"
+        ],
+        [
+          "student-perceived-strategies-predict-sdi",
+          "+"
+        ],
+        [
+          "individualism-moderates-autonomy-relatedness-support",
+          "~"
         ]
       ]
     },
@@ -94,6 +130,14 @@
         ],
         [
           "reward-effects-hold-across-individual-tasks",
+          "~"
+        ],
+        [
+          "superfluous-extrinsic-incentives-undermine-later-interest",
+          "+"
+        ],
+        [
+          "post-training-near-transfer-effort-vs-performance-only",
           "~"
         ]
       ]
@@ -185,6 +229,46 @@
         [
           "pacing-calendars-standardized-assessments-impediments",
           "+"
+        ],
+        [
+          "learner-controlled-homework-comparable-exam-performance",
+          "~"
+        ],
+        [
+          "learner-control-improves-transfer-animated-instruction",
+          "+"
+        ],
+        [
+          "pacing-control-video-model-understanding",
+          "+"
+        ],
+        [
+          "learner-control-no-retention-benefit",
+          "~"
+        ],
+        [
+          "learner-control-pace-versus-pedagogical",
+          "~"
+        ],
+        [
+          "participant-computer-controller-no-recall-difference",
+          "~"
+        ],
+        [
+          "design-moderators-unadjusted-only-hypothesis-generating",
+          "~"
+        ],
+        [
+          "guiding-questions-and-video-control-improve-learning",
+          "+"
+        ],
+        [
+          "system-pacing-beats-self-pacing-with-narration",
+          "-"
+        ],
+        [
+          "navigation-features-no-learning-benefit-controlled-time",
+          "~"
         ]
       ]
     },
@@ -226,6 +310,160 @@
         ],
         [
           "autonomy-at-one-level-may-inhibit-another",
+          "~"
+        ],
+        [
+          "self-regulatory-burden-harms-low-performers",
+          "+"
+        ],
+        [
+          "choice-benefits-motivation-but-learners-manage-poorly",
+          "~"
+        ],
+        [
+          "teacher-control-versus-student-autonomy-online",
+          "+"
+        ],
+        [
+          "flex-negative-perceptions-self-regulation-interaction",
+          "+"
+        ],
+        [
+          "student-engagement-needs-incentives-support",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "choice-increases-autonomy-triggered-situational-interest",
+      "question": "Does giving learners a choice of activities raise their interest and motivation?",
+      "members": [
+        [
+          "layered-curriculum-student-activity-choice-motivation",
+          "+"
+        ],
+        [
+          "majority-vote-choice-raises-intrinsic-motivation-biology",
+          "+"
+        ],
+        [
+          "choice-raises-emotional-valence-learning-experience",
+          "+"
+        ],
+        [
+          "autonomy-support-choice-engagement-motivation",
+          "+"
+        ],
+        [
+          "montessori-free-choice-benefits-learning",
+          "+"
+        ],
+        [
+          "meaningful-choice-increases-interest-limited",
+          "~"
+        ],
+        [
+          "student-chosen-scenario-increases-motivation-responsibility",
+          "+"
+        ],
+        [
+          "cordova-lepper-1996-choice-liking",
+          "+"
+        ],
+        [
+          "cordova-lepper-1996-choice-willingness-free-time",
+          "+"
+        ],
+        [
+          "robot-adaptiveness-mixed-autonomy-effects",
+          "~"
+        ],
+        [
+          "rsa-free-book-choice-motivates",
+          "+"
+        ],
+        [
+          "storybook-enjoyment-interest-and-choice",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "choice-benefits-motivation-but-learners-manage-poorly",
+      "question": "Does letting learners choose their tasks improve what they learn, and do they choose well?",
+      "members": [
+        [
+          "choice-opportunity-enhances-declarative-memory",
+          "+"
+        ],
+        [
+          "uv-choice-structure-higher-grades",
+          "+"
+        ],
+        [
+          "students-choose-enjoyable-feasible-activities",
+          "~"
+        ],
+        [
+          "lowest-level-first-then-increasing-complexity",
+          "~"
+        ],
+        [
+          "strategy-freedom-skips-unit-substance-steps",
+          "+"
+        ],
+        [
+          "task-selections-match-instructional-design-principles",
+          "-"
+        ],
+        [
+          "choice-personalization-no-final-exam-effect",
+          "~"
+        ],
+        [
+          "no-performance-effects-no-uv-choice-interaction",
+          "~"
+        ],
+        [
+          "cordova-lepper-1996-motivational-context-learning",
+          "+"
+        ],
+        [
+          "student-choice-stories-25-percent-more-learning",
+          "+"
+        ],
+        [
+          "autonomy-support-choice-engagement-motivation",
+          "+"
+        ],
+        [
+          "active-control-enhances-memory-development",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "need-supports-wellbeing-and-performance",
+      "question": "Do learners whose teachers support their autonomy perform better, as well as feel better?",
+      "members": [
+        [
+          "autonomy-support-boosts-conceptual-knowledge-biology",
+          "+"
+        ],
+        [
+          "teacher-style-no-effect-rote-learning",
+          "-"
+        ],
+        [
+          "autonomy-support-no-posttest-score-effect",
+          "-"
+        ],
+        [
+          "autonomy-support-no-direct-prediction-pe-score",
+          "~"
+        ],
+        [
+          "perseverance-mediation-autonomy-support-grades",
           "~"
         ]
       ]

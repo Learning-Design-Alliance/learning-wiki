@@ -62,6 +62,28 @@ The review reports, citing Kirollos and Merchant (2023), evidence that cybersick
 
 > "In fact, when the amount of virtually rendered content is high enough, cybersickness symptoms in AR can even exceed those experienced in VR (Kirollos & Merchant, 2023)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*How often does headset virtual reality make learners feel sick, and is it bad enough to plan around?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **13 distinct studies** (8 causal, 2 review, 1 qualitative, 1 quant-synthesis, 1 design), `q1`–`q3`, 1 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Ross 2025](https://doi.org/10.31234/osf.io/e6smh_v1) | q2 · review · r? | i? | this claim |
+| [Sohlin Amalie Middelboe 2026](https://doi.org/10.1007/s00431-026-06898-3) | q3 · causal · r2 | i? | [Immersive VR training was acceptable and usable, but cybersickness affected nearly half of](vr-training-acceptable-usable-cybersickness.md) (supports) |
+| [David Kablitz 2023](https://doi.org/10.1186/s40461-023-00148-8) | q2 · causal · r2 | i? | [Retail trainees reported moderate motion sickness symptoms after IVR lessons, with means b](moderate-motion-sickness-ivr-lessons.md) (supports) |
+| [Malone 2021](https://doi.org/10.3389/fpsyg.2021.647723) | q3 · causal · r2 | i3 | [HMD use produced higher simulation sickness than a triple-monitor set-up in simulated driv](hmd-higher-simulation-sickness.md) (supports) |
+| [Khuansiri Narajeenron et al 2025](https://doi.org/10.2196/67001) | q3 · causal · r1 | i? | [VR-based simulation significantly increases simulator sickness whereas computer-based simu](vr-simbie-increases-simulator-sickness.md) (supports) |
+| [Mosling Marte 2026](https://doi.org/10.1186/s12909-026-08729-3) | q1 · qualitative · r3 | i? | [External and internal barriers, including cybersickness, logistics, workload and lack of t](barriers-limit-residents-vr-use.md) (supports) |
+| [Li Xia 2026](https://doi.org/10.1155/jonm/4686851) | q2 · quant-synthesis · r3 | i? | [Adverse effects of IVR simulation in nursing education are generally mild visual and vesti](ivr-adverse-effects-mild-visual-vestibular.md) (qualifies) |
+| [Muñoz JE 2020](https://doi.org/10.3389/fpsyg.2020.00683) | q2 · causal · r1 | i? | [VR firearms training was generally well tolerated, though several officers exceeded simula](simulator-sickness-ssq-thresholds-exceeded.md) (qualifies) |
+| [Trinidad-Fernández 2026](https://doi.org/10.1007/s11423-026-10620-3) | q3 · causal · r2 | i? | [Motion sickness after the iVR experience was negligible for most participants, but a minor](ivr-motion-sickness-negligible-minority-discomfort.md) (qualifies) |
+| [Angélique Remacle 2023](https://doi.org/10.1016/j.compedu.2023.104808) | q1 · causal · r2 | i? | [Trainee teachers' simulator sickness scores did not change significantly after a first ses](vr-immersion-no-cybersickness.md) (counts against) |
+| [Lerner D 2020](https://doi.org/10.2196/18822) | q2 · design · r2 | i? | [VR sickness was minimal and unchanged by training (pretest and posttest means both 0.44)](vr-sickness-minimal-unchanged.md) (counts against) |
+| [Huang Y 2026](https://doi.org/10.1186/s12912-026-05187-6) | q2 · review · r2 | i? | [VR interventions showed a favourable safety profile with only three mild motion sickness c](vr-safety-favorable-crc-review.md) (counts against) |
+| [Sharmin Akter 2026](https://doi.org/10.48550/arxiv.2607.03896) | q2 · causal · r1 | i? | [Virtual reality sickness remained low and unchanged across the MR session, indicating the ](mr-vrsq-low-well-tolerated.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

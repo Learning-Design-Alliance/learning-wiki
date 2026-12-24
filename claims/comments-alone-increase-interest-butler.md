@@ -46,4 +46,4 @@ The article reports this secondhand from Butler (1988), a controlled study in sc
 
 ## Related Claims
 - [The grade effect on performance-avoidance goals persists when grading is accompanied by a formative comment, and comment-only feedback yields lower performance-avoidance than graded conditions](grade-with-comment-still-raises-performance-avoidance.md) — related
-- [Comments-only feedback raises intrinsic motivation, while grades alone yield less favorable motivational outcomes than comments](grades-versus-comments-motivation.md) — related
+- [A review reports one experiment with 161 girls in grades 7 to 9 in which intrinsic motivation rose with comments only, and grades alone gave less favourable motivational outcomes than comments](grades-versus-comments-motivation.md) — related

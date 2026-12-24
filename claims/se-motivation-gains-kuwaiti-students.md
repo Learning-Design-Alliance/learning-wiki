@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Sport Education produced significant pre-to-post motivation gains for Kuwaiti secondary students in interest-enjoyment, perceived competence and effort/importance, and a significant pressure/tension change that the authors read as decreased tension although the reported scores rose, while the traditional class did not improve and declined significantly in effort/importance and pressure/tension
-description: Sport Education produced significant pre-to-post motivation gains for Kuwaiti secondary students in interest-enjoyment, perceived competence and effort/importance, and a significant pressure/tension change that the authors read as decreased tension although the reported scores rose, while the traditional class did not improve and declined significantly in effort/importance and pressure/tension
+title: "Kuwaiti sixth graders in a Sport Education class gained in interest-enjoyment, perceived competence and effort from before to after, while the traditional class did not improve; their pressure/tension scores rose, which the authors read as decreased tension"
+description: "Kuwaiti sixth graders in a Sport Education class gained in interest-enjoyment, perceived competence and effort from before to after, while the traditional class did not improve; their pressure/tension scores rose, which the authors read as decreased tension"
 id: se-motivation-gains-kuwaiti-students
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-22
 sources:
   - id: albaloul-o-2024
     title: Albaloul O 2024
@@ -37,11 +36,11 @@ sources:
     rigour: 2
 ---
 
-# Sport Education produced significant pre-to-post motivation gains for Kuwaiti secondary students in interest-enjoyment, perceived competence and effort/importance, and a significant pressure/tension change that the authors read as decreased tension although the reported scores rose, while the traditional class did not improve and declined significantly in effort/importance and pressure/tension
+# Kuwaiti sixth graders in a Sport Education class gained in interest-enjoyment, perceived competence and effort from before to after, while the traditional class did not improve; their pressure/tension scores rose, which the authors read as decreased tension
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 4 causal `r1`–`r2` · `q2` · `i0`–`i3`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 4 of 4 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Albaloul O 2024: groups were assigned but students were analysed as independent · Albaloul O 2024 (2): groups were assigned but students were analysed as independent · Albaloul O 2024 (3): groups were assigned but students were analysed as independent · Albaloul O 2024 (4): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
@@ -106,7 +105,7 @@ Follow-up paired t-tests showed a significant change in pressure/tension for Kuw
 - [The direct teaching group shows higher (more negative) work perception scores than the sports education group](sem-lower-work-perception-scores-than-direct-teaching.md) — related
 - [Kuwaiti and American students perceived SE positively, preferring it to traditional PE across five themes including social aspects and peer tutoring](se-student-perceptions-five-themes.md) — related
 - [The Sport Education Model group scored significantly higher than the control group on all three intrinsic motivation dimensions after the intervention](sem-intrinsic-motivation-posttest-advantage.md) — related
-- [Motivation and autonomy were consistently higher in Sport Education seasons, while discipline-related variables showed no differences between models](se-higher-motivation-autonomy-no-discipline-differences.md) — related
+- [A review finds motivation and autonomy higher in Sport Education seasons than in traditional teaching, while discipline variables show no difference or fall after the season](se-higher-motivation-autonomy-no-discipline-differences.md) — related
 - [Perceived motivation did not show direct effects on learning outcomes, contrary to the expectations of the CAMIL model](vr-motivation-no-direct-learning-effect.md) — related
 - [Autonomous motivation increased in the DYKV group but decreased in the traditional approach group during the gymnastics unit](dykv-autonomous-motivation-increased-ta-decreased.md) — related
 - [Within-group change: expressive suppression rose in the control group while interest/enjoyment declined in the intervention group over the 4-month trial](football-fff-within-group-time-changes.md) — related

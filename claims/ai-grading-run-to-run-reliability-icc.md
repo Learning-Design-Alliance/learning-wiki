@@ -64,8 +64,9 @@ Same five-run reliability analysis computed at the rubric-cell (item×student) l
 
 ## Discussion
 
-
 ## Related Claims
+
+- [LLM-based essay grading is not fully reproducible: repeated ChatGPT sessions on the same submissions show only moderate consistency (Krippendorff's alpha 0.625)](llm-grading-session-variability-limited-reproducibility.md) — the general claim this finding bears on, with the studies behind it
 - [The benchmark procedure is stable under stochastic decoding, with a maximum accuracy standard deviation of 0.43% over 20 repeated runs](cdpk-benchmark-stability-0-43-percent-sd.md) — related
 - [AI-assigned total scores on a handwritten chemistry exam align strongly with TA-assigned totals (R2 = 0.91), while per-problem agreement is lower (R2 = 0.61–0.85)](ai-total-scores-align-with-ta-grades-chemistry-exam.md) — related
 - [Three instructors grading 1200 short bash exam responses independently with a shared question-specific rubric agreed almost perfectly (ICC = 0.949)](expert-triad-high-inter-rater-reliability-bash-grading.md) — related

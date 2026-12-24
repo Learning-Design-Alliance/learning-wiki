@@ -44,10 +44,11 @@ The article reports its second headline result: "social presence mediated the in
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Social presence correlates with satisfaction and perceived learning in online environments, but its relationship with learning performance is weaker and causally untested](social-presence-learning-correlates.md) — the general claim this finding bears on, with the studies behind it
 - [With a social communication style, a humanoid virtual teacher was rated higher for learning satisfaction than a cartoon one; with a task-oriented style the two did not differ significantly](humanoid-social-communication-satisfaction-advantage.md) — related
 - [The effect of a virtual teacher's realism on college students' rated learning satisfaction depended on whether it spoke in a social or a task-oriented style](virtual-teacher-fidelity-communication-style-interaction-satisfaction.md) — a narrower finding that bears on this claim
-- [Human embodiment in video: perceived social presence benefits learning ratings, but instructor-face inclusion shows no significant learning-performance difference, and learners prefer human over robot presenters with mixed recall](human-embodiment-video-presence-effects.md) — a broader claim this one bears on
+- [Showing the instructor in a video made no reliable difference to learning in most studies, though one small study with very short lectures found higher scores, and learners preferred human to robot presenters](human-embodiment-video-presence-effects.md) — a broader claim this one bears on
 - [People preferred interacting with a humanoid robot over a comparable on-screen agent and showed less socially undesirable behaviour](robot-preferred-over-screen-agent-less-undesirable-behavior.md) — related
 - [A 2024 vendor white paper cites research that avatars provide social presence and that realistic avatars in intelligent tutoring systems can increase student-tutor engagement](avatar-social-presence-increases-tutor-engagement.md) — related

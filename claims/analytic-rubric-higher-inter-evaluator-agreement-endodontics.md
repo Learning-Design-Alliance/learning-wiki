@@ -44,7 +44,8 @@ Blinded assessment study in which four evaluators rated 42 randomly selected por
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Rubrics with parallel sentence structure, unambiguous wording and well-specified dimensions have lower grading variance, and revising rubrics decreased median grading error from 12.4% to 9.9%](rubric-wording-lower-grading-variance.md) — the general claim this finding bears on, with the studies behind it
 - [Portfolio presentation and content categories show the lowest inter-evaluator agreement regardless of assessment method](portfolio-content-presentation-lowest-agreement.md) — related
 - [Using an analytic rubric lowers students' overall portfolio scores compared with a numeric rating scale](analytic-rubric-lowers-overall-scores.md) — related

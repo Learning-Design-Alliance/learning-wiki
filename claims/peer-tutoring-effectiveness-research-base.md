@@ -45,5 +45,5 @@ This is the review's own synthesis statement: it reviews "the substantial existi
 
 
 ## Related Claims
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — related
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — related
 - [Within sociocultural theory, teacher feedback and AI-assisted peer feedback function as heterogeneous scaffolds with distinct natures and complementary advantages](heterogeneous-scaffolds-sct-framework.md) — related

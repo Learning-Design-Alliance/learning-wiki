@@ -66,4 +66,4 @@ Bivariate correlations in the same sample: school interest "was signiﬁcantly n
 ## Related Claims
 - [Interest predicts lower mental fatigue after exerting cognitive effort](interest-predicts-lower-fatigue.md) — related
 - [Interest predicts choosing more cognitively effortful task options across lab and field studies](interest-predicts-effortful-task-choice.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on

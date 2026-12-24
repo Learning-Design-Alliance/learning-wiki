@@ -48,4 +48,4 @@ Qualitative interview study of nine physics majors using SCCT coding in Lucidcha
 - [Physics majors who rate theory and computation lowest show more negative perceptions of theory than computation](low-interest-theory-more-negative-than-computation.md) — related
 - [Students' low interest is shaped by negative learning experiences with theory courses and coding during research](negative-learning-experiences-shape-low-interest.md) — related
 - [Outcome expectations have a stronger direct influence on technology integration intentions than self-efficacy, and interests contribute directly](outcome-expectations-stronger-than-self-efficacy-on-intentions.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — related

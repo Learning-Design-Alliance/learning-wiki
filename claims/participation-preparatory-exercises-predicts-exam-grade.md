@@ -44,8 +44,9 @@ Linear regressions on the volunteered subsample (e.g. Year 1 n = 269 to Year 4 n
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Overall student engagement is positively correlated with academic achievement (r = .269)](overall-engagement-achievement-r269.md) — the general claim this finding bears on, with the studies behind it
 - [Participation in preparatory exercises predicted conceptual-understanding test performance in the first two iterations only, with no evidence in Years 3 and 4](participation-predicts-conceptual-understanding-first-two-years-only.md) — related
 - [PS-I over a year in a university linear algebra course was followed by significantly higher final exam performance versus baseline cohorts](ps-i-linear-algebra-higher-exam-performance.md) — possibly the same claim (merge candidate)
 - [Students who sent more and longer in-class chat messages scored higher on module tests in a MAIC course](chat-engagement-predicts-test-scores.md) — related

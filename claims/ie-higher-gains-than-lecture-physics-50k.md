@@ -43,8 +43,9 @@ Secondary analysis of published FCI and FMCE gains from about 45,000 students in
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interactive Engagement introductory mechanics courses achieve average normalized gains about twice those of Traditional courses](ie-courses-double-normalized-gain-of-traditional.md) — the general claim this finding bears on, with the studies behind it
 - [The FMCE discriminates more sharply than the FCI between interactive engagement and traditional instruction in this dataset](fmce-more-discriminating-ie-vs-trad.md) — related
 - [The normalized gain gender gap on concept inventories averages 0.06, much smaller than the 0.25 gain difference between traditional and interactive engagement teaching](normalized-gain-gap-smaller-than-teaching-method-effect.md) — related
 - [Interactive-engagement sections showed significantly higher FCI posttest averages than the standard lecture section](interactive-engagement-fci-gains-exceed-lecture.md) — a narrower finding that bears on this claim

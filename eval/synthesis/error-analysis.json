@@ -25,6 +25,130 @@
         [
           "student-reflections-buggy-genai-learning-benefits",
           "~"
+        ],
+        [
+          "correct-exemplars-improve-pst-fraction-explanations",
+          "-"
+        ],
+        [
+          "errexs-vs-correx-mixed-benefit",
+          "~"
+        ],
+        [
+          "incorrect-solutions-no-near-transfer-effect",
+          "-"
+        ],
+        [
+          "con-errex-more-often-effective",
+          "+"
+        ],
+        [
+          "errex-negative-knowledge-advantage",
+          "+"
+        ],
+        [
+          "errex-beneficial-only-with-elaborated-feedback",
+          "~"
+        ],
+        [
+          "prior-knowledge-moderates-errex-effectiveness",
+          "~"
+        ],
+        [
+          "erroneous-examples-prior-knowledge-interaction",
+          "~"
+        ],
+        [
+          "error-highlighting-helps-low-prior-knowledge-near-transfer",
+          "~"
+        ],
+        [
+          "incorrect-examples-no-overall-learning-effect",
+          "-"
+        ],
+        [
+          "error-analysis-proportional-reasoning-gain",
+          "+"
+        ],
+        [
+          "derring-far-transfer-facorial-design-advantage",
+          "~"
+        ],
+        [
+          "no-condition-differences-ct-practice-formats",
+          "-"
+        ],
+        [
+          "erroneous-examples-delayed-learning-gain-decimals",
+          "+"
+        ],
+        [
+          "erroneous-examples-no-immediate-difference",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "erroneous-examples-delayed-learning-gain-decimals",
+      "question": "Do learners who study and correct erroneous examples learn more than learners who solve problems?",
+      "members": [
+        [
+          "erroneous-examples-no-immediate-difference",
+          "~"
+        ],
+        [
+          "errex-game-no-posttest-advantage",
+          "-"
+        ],
+        [
+          "incorrect-examples-no-overall-learning-effect",
+          "-"
+        ],
+        [
+          "no-condition-differences-ct-practice-formats",
+          "-"
+        ],
+        [
+          "delayed-advantage-mixed-across-schools",
+          "~"
+        ],
+        [
+          "erroneous-examples-benefit-both-prior-knowledge-levels",
+          "+"
+        ],
+        [
+          "con-errex-more-often-effective",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "incentivized-self-diagnosis-mistakes-review",
+      "question": "Does having learners find and correct their own mistakes improve later performance?",
+      "members": [
+        [
+          "grade-incentives-to-correct-mistakes-improve-final-exam-performance",
+          "+"
+        ],
+        [
+          "no-transfer-to-undiagnosed-final-problems",
+          "~"
+        ],
+        [
+          "mistake-correction-incentives-benefit-low-performers-most",
+          "~"
+        ],
+        [
+          "ilm-correctors-outperform-non-correctors-final-exam",
+          "+"
+        ],
+        [
+          "self-diagnosis-books-notes-46-percent-better",
+          "+"
+        ],
+        [
+          "rubric-outline-self-diagnosis-better-midterm-physics",
+          "~"
         ]
       ]
     }

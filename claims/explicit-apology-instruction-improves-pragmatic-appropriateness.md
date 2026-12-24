@@ -62,8 +62,11 @@ Independent-samples t-tests comparing post-test DCT scores between experimental 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Iranian EFL learners taught refusals explicitly had higher ratings after instruction than those taught implicitly, though the two groups were not tested against each other](explicit-outperforms-implicit-refusal-instruction.md) — the general claim this finding bears on, with the studies behind it
+
+- [English learners taught pragmatic routines explicitly scored higher at post-test than learners taught them implicitly, though they had also started ahead](explicit-teaching-beats-implicit-for-pragmatic-routines.md) — the general claim this finding bears on, with the studies behind it
 - [L2 proficiency level significantly influences Iranian EFL learners' overall appropriateness of apology speech act production](l2-proficiency-influences-apology-appropriateness.md) — related
 - [Before instruction, control and experimental groups showed no significant difference in apology speech act performance at either proficiency level](pretest-equivalence-apology-groups.md) — related
 - [Explicit metapragmatic instruction on requests raises request speech act awareness of intermediate EFL learners relative to regular institute instruction](explicit-metapragmatic-instruction-improves-request-awareness.md) — related

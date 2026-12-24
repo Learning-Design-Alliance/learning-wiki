@@ -44,8 +44,9 @@ Rater-clustering analysis in the 92-student VSP study fit a linear mixed-effects
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Raters differed significantly in severity/leniency in the MFRM analysis](raters-differed-severity-mfrm.md) — the general claim this finding bears on, with the studies behind it
 - [AI-faculty agreement was stronger for information gathering than for communication skills](llm-agreement-stronger-information-gathering-than-communication.md) — related
 - [Grading variability: 40.7% of grade variance lies between teachers and essay quality is the largest random effect](variance-decomposition-teacher-grading.md) — related
 - [Inter-assessor agreement on OSCE scores is substantial, with a pooled intraclass correlation coefficient of 0.77](pt-osce-icc-assessors-substantial.md) — related

@@ -52,7 +52,7 @@ Finding from the PAs' activities theme in the interview study: teachers describe
 - [Active verbal cues provide concrete, partial information that reduces novices' uncertainty during visual problem-solving](verbal-cues-reduce-uncertainty.md) — related
 - [In dialogue, two programming educators came to see AI as a learning partner and tutor rather than an answer provider](ai-learning-partner-tutor-redefinition.md) — related
 - [Adult learners designing AI for productive failure saw conversational AI as a possible thinking partner for exploring problems before formal instruction](ai-thinking-partners-support-problem-exploration.md) — related
-- [Scaffolding improves learning](scaffolding-improves-learning.md) — a broader claim this one bears on
+- [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](scaffolding-improves-learning.md) — a broader claim this one bears on
 - [Classroom deployments report faster help and higher perceived understanding when assistance emphasizes explanation, pseudocode, and staged hints while withholding final solutions by default](tutoring-deployment-outcome-signals.md) — related
 - [Students perceived group scaffolding as helpful for initiating solution pathways on non-routine problems](students-perceive-group-scaffolding-initiation-help.md) — related
 - [Peer tutors reported that tutoring developed their problem-solving, critical thinking, communication and patience skills, and some expressed interest in education roles](tutor-skill-development-peer-tutoring-nursing.md) — related

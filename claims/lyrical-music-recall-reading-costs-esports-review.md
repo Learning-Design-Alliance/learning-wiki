@@ -41,6 +41,20 @@ The mini-review reports, citing Souza and Leal Barbosa, a within-subject compari
 
 > "lyrical music produced reliable performance costs relative to silence (e.g., verbal recall d = −0.32; visual recall d = −0.33; reading comprehension accuracy d = −0.19), whereas instrumental music showed smaller and less consistent decrements"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does background music hurt learning and reading, and does it matter whether it has words?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (3 causal, 2 review), `q2`–`q3`, 3 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Xinxin Wang and Yuyi Sun 2026](https://doi.org/10.3389/fpsyg.2026.1759884) | q2 · review · r2 | i1 | this claim |
+| [Moreno 2000](https://doi.org/10.1037/0022-0663.92.1.117) | q3 · causal · r2 | i? | [Adding background music to a narrated animation reduced the verbal material students remem](music-impairs-retention-narrated-animation.md) (supports) |
+| [Nguyen Phuong Bao Tran 2025](https://doi.org/10.12688/f1000research.170296.1) | q2 · review · r2 | i? | [Background music with lyrics impaired reading comprehension and listening performance, esp](lyrical-bgm-interference.md) (supports) |
+| [Sun Y 2024](https://doi.org/10.3389/fpsyg.2024.1363562) | q3 · causal · r2 | i3; i? | [Music type by text language interaction: same-language lyrics reduce reading comprehension](same-language-lyrics-greater-reading-distraction.md) (supports) |
+| [Jäncke L 2010](https://doi.org/10.1186/1744-9081-6-3) | q3 · causal · r2 | i0 | [Background music varying in tempo and consonance has no influence on verbal learning perfo](no-background-music-effect-verbal-learning.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

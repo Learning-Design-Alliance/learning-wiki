@@ -57,9 +57,9 @@ Experiment 3 with 63 new participants; 32 easy items (retrieved with a one-lette
 
 ## Discussion
 
-
-
 ## Related Claims
+
+- [Retrieval Failure Reduces Benefit](retrieval-failure-reduces-benefit.md) — the general claim this finding bears on, with the studies behind it
 
 - [Initial retrieval conditions that provide less cue support, such as free recall rather than recognition or fewer letter cues, tend to produce better retention despite lower initial success](less-initial-retrieval-support-produces-better-retention.md) — a broader claim this one bears on
 - [Spaced retrieval practice produced better final retention than massed retrieval in laboratory experiments and one calculus course, despite lower success during practice, but not reliably across eight other STEM courses](spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall.md) — a broader claim this one bears on

@@ -81,8 +81,9 @@ Feature-outcome analysis of 27 list-learning studies: a one-way analysis of vari
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review reports that in three cued-recall studies pretesting helps paired-associate learning only when correct-answer feedback is immediate, but helps trivia-fact learning even when feedback is delayed up to 24 hours](feedback-timing-moderates-pretesting.md) — the general claim this finding bears on, with the studies behind it
 - [List Learning Immediate Feedback Es 034 High Variability](list-learning-immediate-feedback-es-034-high-variability.md)
 - [List Learning Stimulus Reexposure Moderator](list-learning-stimulus-reexposure-moderator.md)
 - [Feedback-timing effect sizes differ across the three study types: applied studies, test-content experiments, and list-learning experiments](feedback-timing-effects-differ-across-study-types.md) — related

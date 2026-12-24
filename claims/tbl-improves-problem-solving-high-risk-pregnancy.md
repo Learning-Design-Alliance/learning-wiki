@@ -49,5 +49,5 @@ Quasi-experimental nonequivalent control group pretest-posttest study of 91 juni
 - [Nursing students in TBL classes scored higher on a high-risk pregnancy knowledge posttest than students in lecture classes, on analysis-focused and problem-solving items but not short-answer items](tbl-improves-nursing-knowledge-analysis-items.md) — related
 - [Nursing students' self-reported self-directed learning ability rose more with TBL than with instructor-centered lectures](tbl-improves-self-directed-learning-nursing.md) — related
 - [The FC with TBL blended learning group showed a much larger improvement in problem-solving ability than the traditional lecture group](fc-tbl-improved-problem-solving.md) — related
-- [TBL improves some nursing core competencies (clinical competence, self-leadership, communication, self-directed learning) but effects on problem-solving and critical thinking are mixed across trials](tbl-competency-effects-mixed.md) — related
+- [In a review of six studies, TBL was favoured over lectures on some competencies in one trial, while results for problem-solving were mixed](tbl-competency-effects-mixed.md) — related
 - [Nursing students' self-reported communication ability did not rise significantly more after three TBL sessions than after lectures](tbl-no-communication-effect-three-sessions.md) — related

@@ -62,8 +62,9 @@ ANOVA reported in the study found "an F-value of 99.613 (p < 0.001) for between-
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students learning chemistry with project-based e-learning show higher critical thinking skills than students learning with direct e-learning](pjbel-higher-critical-thinking-than-del.md) — the general claim this finding bears on, with the studies behind it
 - [Hybrid-PjBL produces significantly higher learning outcomes than lecture-based instruction in an environmental knowledge course for preservice teachers](hybrid-pjbl-higher-learning-outcomes.md) — related
 - [In an online Geography Education Research Methods course, a class taught with PjBFC scored higher on a critical thinking post-test than a class taught with PjBL](cl-pjbfc-higher-posttest-ct-than-pjbl.md) — related
 - [Hybrid-PjBL produces significantly higher creative thinking skills than conventional instruction in preservice teacher education](hybrid-pjbl-higher-creative-thinking.md) — related

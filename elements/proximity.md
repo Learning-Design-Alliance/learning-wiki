@@ -64,7 +64,7 @@ Integrating text with corresponding graphics reduces extraneous cognitive load i
 ## The evidence by question
 
 - *Does placing words with the pictures they describe, in space and in time, improve learning, and by how much?* [Presenting related material contiguously in space and time yields large learning benefits](../claims/contiguity-spatial-temporal-large-learning-benefits.md) [+M]
-- *For which material, media and testing conditions is integration worth most?* [The learning benefit of increasing integration is substantially larger for high element interactivity (complex) materials than for low element interactivity materials](../claims/element-interactivity-moderates-contiguity-effect.md) [~M]
+- *For which material, media and testing conditions is integration worth most?* [A meta-analysis finds integration helps more with high than low element interactivity materials, but one classroom experiment found a benefit only for low interactivity tasks](../claims/element-interactivity-moderates-contiguity-effect.md) [~M]
 
 ## Related Elements
 - [Modality](../strategies/modality.md) — the temporal companion: narrating graphics rather than separating text from them

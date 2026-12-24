@@ -45,6 +45,8 @@ Scheffe's post-hoc comparisons in the same four-condition experiment. "a signifi
 Problems in the article itself, found on checking this page against it: The printed omega squared of .061 cannot be right: Table 1's sums of squares give about .70.
 
 ## Related Claims
+
+- [In a meta-analysis (descriptively) and two small randomised studies of journals, feedback on learners' self-monitoring entries went with higher outcomes than monitoring without feedback](teacher-feedback-and-revision-descriptive-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Non-collaborative reflective journaling without feedback still improves self-efficacy relative to no journaling](no-feedback-journaling-still-improves-self-efficacy.md) — related
 - [Teacher-feedback collaborative journaling produced the highest posttest self-efficacy, significantly outperforming no-feedback and no-journal conditions](teacher-feedback-journaling-highest-self-efficacy.md) — related
 - [Reflective journaling raises EFL learners' general self-efficacy: one-way ANOVA on posttest SGSES scores was significant across the four journaling conditions](reflective-journaling-raises-efl-self-efficacy-anova.md) — a broader claim this one bears on

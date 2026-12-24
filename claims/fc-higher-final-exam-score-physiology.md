@@ -83,6 +83,8 @@ Subjective-question sub-score from the same randomized comparison: "the stu- den
 Problems in the article itself, found on checking this page against it: Table 1 significance marks do not fit its means and SEMs: subjective score 42.67 (0.75) vs 40.74 (0.78) gives t = 1.78, p of about 0.08 (printed P < 0.05); objective score gives p of about 0.014 (printed P < 0.01).
 
 ## Related Claims
+
+- [In a low-certainty meta-analysis of 44 studies with very high heterogeneity (I² = 98%), undergraduate health professional students in flipped classes score higher than those in traditional classes (SMD = 0.57)](flipped-classroom-improves-academic-performance-hpe.md) — the general claim this finding bears on, with the studies behind it
 - [Medical students taught histology with a flipped-classroom blended model scored significantly higher on the end-of-course exam than students taught conventionally in a randomized trial](flipped-classroom-higher-histology-exam-scores.md) — possibly the same claim (merge candidate)
 - [Second-year nursing students taught with blended learning combined with a flipped classroom design achieved significantly higher course grades than students taught by traditional teacher-centred learning](blended-flipped-learning-higher-nursing-course-grades.md) — related
 - [Nursing undergraduates in the smart-classroom blended class scored significantly higher than the lecture-taught class on the theory exam, through its subjective rather than its objective questions](smart-classroom-blended-higher-theory-and-practical-scores.md) — related

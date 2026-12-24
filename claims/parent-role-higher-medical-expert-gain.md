@@ -43,8 +43,9 @@ Kruskal-Wallis H test with Mann-Whitney U post hoc comparisons of Medical Expert
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A systematic review of 15 healthcare simulation studies compares what active participants and observers learn](observer-vs-active-role-mostly-no-difference-kirkpatrick-1-2.md) — the general claim this finding bears on, with the studies behind it
 - [Students who played the tutor role in fixed-role peer tutoring show statistically significant Reading Self-Concept gains, whereas tutees in fixed tutoring and students in reciprocal tutoring show no significant gains](tutor-role-fixed-tutoring-rsc-significant-gains.md) — related
 - [Fourth-year medical students' OSCE tobacco-cessation counseling scores rose significantly from baseline to post-intervention within both the SP and peer role-play groups](sp-and-role-play-modules-increase-osce-counseling-scores.md) — related
 - [Medical students' self-rated competency in all seven CanMEDS roles rose significantly from pre-test to post-test after role plays in a preclinical biochemistry seminar, in a within-group analysis](role-play-biochemistry-canmeds-self-appraisal-gain.md) — related

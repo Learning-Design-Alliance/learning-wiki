@@ -62,7 +62,8 @@ Qualitative analysis of documented comparisons in the photometer activity, where
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students in an upper-division physics lab engage in meaningful modeling of measurement tools, not just knob-turning](students-meaningfully-model-measurement-tools.md) — the general claim this finding bears on, with the studies behind it
 - [In the least scaffolded electromagnet activity, no student iterated on their model despite the opportunity, and most students judged their comparison to show sufficient agreement](electromagnet-no-iteration-most-agreement.md) — related
 - [Documented completion of a modeling cycle varied across three lab activities with differing scaffolding (74%, 53% and 68%), and in the least scaffolded one no student iterated on their model](scaffolding-levels-affect-documented-modeling-completeness.md) — a broader claim this one bears on

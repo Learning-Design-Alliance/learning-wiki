@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Skill retention 4–8 weeks after VAD training is superior after practice-based training: theory-trained participants deteriorated significantly while practice-trained participants remained stable"
-description: "Skill retention 4–8 weeks after VAD training is superior after practice-based training: theory-trained participants deteriorated significantly while practice-trained participants remained stable"
+title: "Maternity staff whose hands-on vacuum-delivery practice was instructed one-to-one kept their skills 4-8 weeks later, while those who practised on their own after the same presentation deteriorated significantly"
+description: "Maternity staff whose hands-on vacuum-delivery practice was instructed one-to-one kept their skills 4-8 weeks later, while those who practised on their own after the same presentation deteriorated significantly"
 id: practice-based-vad-training-superior-retention
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-12-24
 sources:
   - id: marschalek-julian-2021
     resource: "https://doi.org/10.1007/s00404-021-06159-8"
@@ -29,11 +28,11 @@ sources:
     rigour: 2
 ---
 
-# Skill retention 4–8 weeks after VAD training is superior after practice-based training: theory-trained participants deteriorated significantly while practice-trained participants remained stable
+# Maternity staff whose hands-on vacuum-delivery practice was instructed one-to-one kept their skills 4-8 weeks later, while those who practised on their own after the same presentation deteriorated significantly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In the practice-based group, OSATS scores and cup-application accuracy remained comparable from first to second post-training test, whereas in the theory-based group they deteriorated significantly over time. [→ Marschalek Julian 2021](#marschalek-julian-2021)
@@ -61,10 +60,25 @@ Delta analysis between first and second post-training tests in the same RCT: dis
 
 > "Additionally, we compared the relative difference (delta) of OSATS scores and distance of cup application to the flexion point, revealing a significantly greater deterioration over time in the theory-based group compared to the practice-based group (Table 3)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does supervised hands-on practice, added to a presentation, e-learning or video, leave better skill, and does the gain last?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **5 distinct studies** (5 causal), `q2`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Marschalek Julian 2021](https://doi.org/10.1007/s00404-021-06159-8) | q3 · causal · r2 | i? | this claim |
+| [Gao Wei 2019](https://doi.org/10.6061/clinics/2019/e435) | q3 · causal · r2 | i? | [Fourth-year medical students who received hands-on practice with the suprapubic cystostomy](model-practice-higher-cystostomy-performance-scores.md) (supports) |
+| [Farah T 2026](https://doi.org/10.1136/bmjpo-2025-003986) | q3 · causal · r2 | i? | [Nurses trained with simulation showed higher skill retention at 3 months than nurses train](simulation-higher-skill-retention-nurses-exploratory.md) (supports) |
+| [MK Goutham 2023](https://doi.org/10.1016/j.bjorl.2022.01.001) | q2 · causal · r1 | i? | [Interns trained hands-on in nasal packing outscored both other groups on that skill, but t](simulation-trained-outperform-on-scenario-assessment.md) (qualifies) |
+| [Grundgeiger 2023](https://doi.org/10.1007/s10459-022-10148-0) | q3 · causal · r2 | i2; i3; i? | [A structured procedure alternating short e-Learning units with separate hands-on exercises](structured-alternating-hands-on-improves-skills.md) (qualifies); [Providing a syringe pump during e-Learning and instructing trainees to repeat the presente](concurrent-hands-on-repeat-no-benefit.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [In one experiment with 18 class sections (256 undergraduates), computer-based lesson versions that included practice with feedback produced significantly higher posttest scores than versions without practice](practice-presence-raises-cbi-posttest-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Cup application accuracy relative to the flexion point at 4–8 weeks remained significantly improved over baseline only in the practice-based group](cup-placement-retained-practice-based-only.md) — possibly the same claim (merge candidate)
 - [Procedure-specific skill decay after 4–8 weeks differs by training type: theory-based training lost cup placement, traction direction, examination and oxytocin-assessment skills, while practice-based training lost only perineum protection](procedure-specific-skill-decay-pattern.md) — possibly the same claim (merge candidate)
 - [Total BLS skill retention scores remain stable across two weeks, two months and one year after training](total-bls-scores-stable-across-retention-intervals.md) — related

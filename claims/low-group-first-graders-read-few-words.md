@@ -50,7 +50,7 @@ A conceptual conference paper presenting an interactive model of reading and rea
 - [Decoding](../learner-variables/decoding.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Elaborative Interrogation Improves Learning](elaborative-interrogation-improves-learning.md) — related
+- [Asking learners why a stated fact is true helps memory in some studies but not others, and evidence from classrooms is limited](elaborative-interrogation-improves-learning.md) — related
 - [Training seventh graders to elaborate produced better long-term recall than questions stimulating elaboration, and the training transferred to new passages](trained-elaboration-beats-question-stimulated-elaboration.md) — related
 - [Incidental vocabulary exposure produces reliable learning, but learners pick up only a small share of the unknown words they meet](incidental-vocabulary-exposure-limited.md) — related
 - [Elaborated coding was associated with higher reading scores among the observed children](elaborated-coding-higher-reading-scores.md) — related

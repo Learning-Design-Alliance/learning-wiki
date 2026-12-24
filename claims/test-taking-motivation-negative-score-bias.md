@@ -47,7 +47,7 @@ The article's abstract frames test-taking motivation as a construct-irrelevant f
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does disengaged test taking (rapid guessing, low effort) distort scores, and when does it matter for the decision?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **4 distinct studies** (3 theoretical, 1 causal), `q2`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does disengaged test taking (rapid guessing, low effort) distort scores, and when does it matter for the decision?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **9 distinct studies** (3 theoretical, 3 causal, 3 associational), `q2`–`q3`, 1 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -55,6 +55,11 @@ The article's abstract frames test-taking motivation as a construct-irrelevant f
 | Steven Wise 2020 | q2 / q3 · theoretical · r? | i? | [Rapid-guessing behavior can distort test scores and adversely affect measurement](rapid-guessing-distorts-test-scores-and-measurement.md) (supports); [Rapid guesses on computer-based tests reflect a construct-irrelevant response process rath](rapid-guessing-construct-irrelevant-response-process.md) (supports); [Differential rapid guessing often resulted in test events with meaningfully distorted item](differential-rapid-guessing-distorts-content-representation.md) (supports) |
 | [Steven Wise 2017](https://doi.org/10.1111/emip.12165) | q2 · theoretical · r? | i? | [Rapid-guessing behavior can distort test scores and adversely affect measurement](rapid-guessing-distorts-test-scores-and-measurement.md) (supports) |
 | [Steven Wise 2019](https://doi.org/10.1080/08957347.2019.1577248) | q2 · causal · r? | i? | [Proctor notification after rapid-guessing detection improved test performance and yielded ](proctor-notification-improves-performance-and-validity.md) (supports); [School-level aggregated scores on the computer-based PISA-Based Test for Schools were high](school-means-stable-despite-differential-engagement.md) (qualifies); [Disengagement produced both positive and negative distortion of individual student scores,](positive-negative-distortion-cancellation.md) (qualifies) |
+| [Steven Wise 2021](https://doi.org/10.1080/10627197.2021.1956897) | q2 · associational · r2 | i? | [Disengaged test taking materially impacts individual state summative test scores but may h](disengagement-material-individual-summative-scores-minor-aggregations.md) (supports); [Disengagement had only minimal impact on school mean performance, proficiency rates, and r](disengagement-minimal-impact-school-aggregations.md) (qualifies) |
+| Steven Wise 2013 | q3 · associational · r? | i? | [Even a small amount of rapid-guessing behavior can impact institutional rankings](small-rapid-guessing-impacts-institutional-rankings.md) (supports) |
+| [Debeer 2014](https://doi.org/10.3102/1076998614558485) | q2 · causal · r2 | i? | [Examinee effort decreases consistently across all 65 countries during the PISA 2009 readin](effort-decreases-across-pisa-countries.md) (supports) |
+| [Soland 2018](https://doi.org/10.1080/08957347.2019.1577244) | q2 · associational · r? | i? | [Disengaged responding biases observed scores from achievement tests and surveys in practic](disengaged-responding-biases-observed-scores.md) (supports) |
+| [Kruse 2013](https://doi.org/10.20429/ijsotl.2013.070219) | q2 · causal · r1 | i3 | [Time spent on the pre/post assessment correlated positively with most QR rubric scores, su](time-on-task-correlates-qr-scores.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

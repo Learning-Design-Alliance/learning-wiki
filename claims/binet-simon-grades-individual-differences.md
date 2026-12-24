@@ -64,8 +64,9 @@ Check on judgment reliability: 215 cases under twelve were judged by both teache
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review reports that teachers' grades correlate moderately with test scores, at about r = .30 to .60](grades-correlate-external-measures-review.md) — the general claim this finding bears on, with the studies behind it
 - [The Binet-Simon scale measured intelligence development from ages seven to eleven with at least 96 per cent efficiency under the study's conditions](binet-simon-accurate-ages-7-11.md) — related
 - [Exceptional Binet-Simon test outcomes were rare (4 per cent) and mostly attributable to error in adult judgments rather than the scale](binet-simon-exceptional-cases-4-percent.md) — related
 - [The twelve-year tests of the Binet-Simon scale were unsatisfactory, with several individual tests too difficult for the children tested](binet-simon-twelve-year-tests-unsatisfactory.md) — related

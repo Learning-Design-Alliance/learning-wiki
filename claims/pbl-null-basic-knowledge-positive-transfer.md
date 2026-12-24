@@ -104,7 +104,7 @@ A meta-analysis of Iranian studies compared problem-based learning, alone or mix
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*For which outcomes: basic knowledge, application and transfer, or professional skills?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **17 distinct studies** (8 causal, 5 quant-synthesis, 2 qualitative, 1 theoretical, 1 review), `q1`–`q3`, 7 of 17 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*For which outcomes: basic knowledge, application and transfer, or professional skills?* This table gathers the studies behind this claim and the 16 narrower claims that bear on it: **22 distinct studies** (12 causal, 6 quant-synthesis, 2 qualitative, 1 theoretical, 1 review), `q1`–`q3`, 9 of 22 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -112,8 +112,8 @@ A meta-analysis of Iranian studies compared problem-based learning, alone or mix
 | [Smits et al. 2003](https://doi.org/10.5271/sjweh.732) | q3 · causal · r2 | i? | this claim |
 | [Zahid et al. 2016](https://doi.org/10.5116/ijme.5749.80f5) | q2 · causal · r1 | i? | this claim |
 | [Sayyah et al. 2017](https://doi.org/10.2147/amep.s143694) | q3 · quant-synthesis · r3 | i3 · large effect, SMD=0.80 | this claim |
-| Newell 2008 | q3 · causal · r2 | i? | [In one study of seventh and eighth graders, a problem-based group gained significantly mor](problem-based-larger-knowledge-gains.md) (qualifies); [Learners taught by simulation outscored problem-based or case-discussion groups on applica](simulation-larger-application-gains.md) (qualifies); [The participatory simulation group showed significantly larger overall (combined knowledge](simulation-larger-overall-il-gains.md) (qualifies) |
-| [Coolen et al. 2012](https://doi.org/10.1155/2012/709569) | q3 · causal · r2 | i? | [In one study of seventh and eighth graders, a problem-based group gained significantly mor](problem-based-larger-knowledge-gains.md) (qualifies) |
+| Newell 2008 | q3 · causal · r2 | i? | [Seventh and eighth graders taught by problem-based learning gained more content knowledge ](problem-based-larger-knowledge-gains.md) (qualifies); [Learners taught by simulation outscored problem-based or case-discussion groups on applica](simulation-larger-application-gains.md) (qualifies); [The participatory simulation group showed significantly larger overall (combined knowledge](simulation-larger-overall-il-gains.md) (qualifies) |
+| [Coolen et al. 2012](https://doi.org/10.1155/2012/709569) | q3 · causal · r2 | i? | [Seventh and eighth graders taught by problem-based learning gained more content knowledge ](problem-based-larger-knowledge-gains.md) (qualifies) |
 | [Ma et al. 2024](https://doi.org/10.2147/jmdh.s440333) | q3 · causal · r2 | i3 · large effect on specific clinical performance, d = 0.84767 | [Learners taught by simulation outscored problem-based or case-discussion groups on applica](simulation-larger-application-gains.md) (qualifies) |
 | [Moliterno et al. 2024](https://doi.org/10.1016/j.jped.2024.03.007) | q2 · causal · r1 | i3 · large effects on the performance checklist, Hedges g 1.15 to 2.20 | [Learners taught by simulation outscored problem-based or case-discussion groups on applica](simulation-larger-application-gains.md) (qualifies) |
 | [Larsen et al. 2020](https://doi.org/10.15694/mep.2020.000172.1) | q3 · causal · r2 | i2 · medium effect, odds ratios 3.1 and 2.6 (about d = 0.62 and 0.53, calculated from the odds ratios; the article prints no d) | [Learners taught by simulation outscored problem-based or case-discussion groups on applica](simulation-larger-application-gains.md) (qualifies) |
@@ -125,6 +125,11 @@ A meta-analysis of Iranian studies compared problem-based learning, alone or mix
 | [Liang 2026](https://doi.org/10.3389/fneur.2026.1915268) | q2 · qualitative · r3 | i? | [Specialty nurses and their trainers reported that the closer training content is to authen](contextualized-teaching-facilitates-transfer.md) (supports) |
 | [Thomas 2026](https://doi.org/10.48550/arxiv.2606.18617) | q1 · causal · r1 | i? | [In one single-group pretest-posttest study with no comparison group, tutors' pooled scores](scenario-lessons-pooled-74-percent-gain.md) (qualifies) |
 | Sutcher 2017 | q2 · review · r2 | i? | [A review of principal training describes problem-based learning that links coursework and ](problem-based-principal-preparation-self-efficacy.md) (supports) |
+| [Fang Fang 2026](https://doi.org/10.2196/65279) | q3 · causal · r2 | i? | [WeChat-based PBL students scored lower on memorization but higher on understanding and kno](wechat-pbl-exam-cognitive-levels-ophthalmology.md) (supports) |
+| [Bambang Sugeng and Ani Wilujeng Suryani 2020](https://doi.org/10.53761/1.17.1.5) | q2 · causal · r? | i? | [Problem-based learning outperforms lecture-based learning in enhancing higher-order thinki](pbl-outperforms-lecture-higher-order-thinking.md) (supports) |
+| [Salari Mohsen 2018](https://doi.org/10.1186/s12909-018-1305-0) | q3 · causal · r2 | i3 | [Pure PBL and Hybrid PBL groups outperformed the lecturing group on overall and higher-orde](pbl-higher-overall-higher-order-performance-posttest.md) (supports) |
+| Fatade et al. 2013 | q2 · causal · r2 | i? | [Senior secondary students taught Further Mathematics with problem-based learning scored si](pbl-beats-traditional-method-rdt-further-mathematics.md) (supports) |
+| [Xu Wei 2021](https://doi.org/10.1097/md.0000000000027402) | q3 · quant-synthesis · r2 | i2 | [Medical cell biology students taught with PBL scored higher on comprehensive questions tha](pbl-comprehensive-question-scores-smd-053.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -132,11 +137,13 @@ A meta-analysis of Iranian studies compared problem-based learning, alone or mix
 A randomised trial with Dutch physicians and a cohort comparison in Kuwait both found no reliable difference on knowledge or recall and an advantage for problem-based learning on applying or explaining it, though in the Dutch trial the application measure was self-reported. A meta-analysis of Iranian courses disagrees on knowledge: it found higher examination scores with problem-based learning, but it did not separate recall from understanding. None of these is a direct test of transfer to new problems. A Chinese trial of diagnostics teaching (Zeng et al., 2015) that favoured problem-based learning on case analysis is not counted, because its printed t values cannot be reconciled with its printed means and standard deviations.
 
 ## Related Claims
+
+- [Eight new teaching methods (PBL + CBL, PBL + CP, CBL + WeChat, PBL + WeChat, TBL, PBL, PBL + EBM, CBL) each significantly outperform LBL on residents' theoretical scores](new-methods-outperform-lbl-theoretical-scores.md) — the general claim this finding bears on, with the studies behind it
 - [PBL is superior to conventional instruction for long-term retention, according to a meta-synthesis of meta-analyses](pbl-superior-long-term-retention.md) — related
 - [PBL's empirical evidence base is equivocal, attributed by the essay to implementation failures rather than design flaws](pbl-evidence-base-equivocal.md) — related
 - [Learners taught by simulation outscored problem-based or case-discussion groups on application or simulated-performance tests in three studies, and on a knowledge test in a fourth](simulation-larger-application-gains.md) — a narrower finding that bears on this claim
 - [In a re-analysis of PBL tutor-background data, neither a meta-regression nor subgroup comparisons found that tutor expertise predicts student learning](tutor-background-meta-regression-not-predictive.md) — related
-- [In one study of seventh and eighth graders, a problem-based group gained significantly more content knowledge than a simulation group, which made no knowledge gains](problem-based-larger-knowledge-gains.md) — a narrower finding that bears on this claim
+- [Seventh and eighth graders taught by problem-based learning gained more content knowledge than a simulation group in one study, while a trial with medical students found no significant difference](problem-based-larger-knowledge-gains.md) — a narrower finding that bears on this claim
 - [PBL is superior to conventional instruction for skill development and for satisfaction of students and teachers](pbl-superior-skill-development-satisfaction.md) — related
 - [A review of principal training describes problem-based learning that links coursework and practice as building candidates' skills and sense of self-efficacy](problem-based-principal-preparation-self-efficacy.md) — related
 - [Individual PBL outcome effect sizes in the tutor-background meta-analysis span a massive range, from g = -1.26 to g = 1.91](massive-range-pbl-outcome-effect-sizes.md) — related

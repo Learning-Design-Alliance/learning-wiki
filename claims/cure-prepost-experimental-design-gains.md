@@ -80,7 +80,8 @@ The sixth measure, BIOCHEM question 2, "showed no significant increase between t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students and teachers report that PRiSE research projects developed student skills, most often teamwork, research, data analysis, programming and presentation](prise-student-skills-development.md) — the general claim this finding bears on, with the studies behind it
 - [The SUR CURE produced significantly larger gains in targeted knowledge than traditional labs at both a 4-year and a 2-year institution](sur-cure-targeted-knowledge-gains.md) — related
 - [Participation in the SUR CURE did not compromise understanding of fundamental biological concepts covered in lecture](cure-does-not-compromise-fundamental-content.md) — related

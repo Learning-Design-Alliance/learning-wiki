@@ -119,6 +119,22 @@
         [
           "bcirc-potentially-positive-reading-achievement",
           "+"
+        ],
+        [
+          "double-burden-language-of-ai-instruction",
+          "+"
+        ],
+        [
+          "haitian-creole-instruction-french-gains",
+          "~"
+        ],
+        [
+          "mother-tongue-better-start-better-performance",
+          "+"
+        ],
+        [
+          "dual-language-programs-uncertain-math-effects",
+          "~"
         ]
       ]
     },

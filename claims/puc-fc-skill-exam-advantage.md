@@ -45,8 +45,9 @@ Skill examinations scored by three blinded, calibrated evaluators per National M
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80 across four studies), with very wide variation between studies](flipped-classroom-procedural-skills-medical-education.md) — the general claim this finding bears on, with the studies behind it
 - [PUC-FC students outperformed FC and LBL students on case analysis questions and total theoretical scores, with no difference on basic knowledge questions](puc-fc-case-analysis-advantage.md) — related
 - [No disqualifying errors occurred among PUC-FC students during practical assessments](puc-fc-no-disqualifying-errors.md) — related
 - [PUC-FC students rated the course more highly than FC and LBL students on all satisfaction dimensions except rationality of class hour arrangement](puc-fc-satisfaction-advantage.md) — related

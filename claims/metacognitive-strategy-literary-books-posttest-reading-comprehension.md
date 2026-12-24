@@ -43,8 +43,9 @@ Independent-sample t-tests on pre- and post-test reading comprehension scores in
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reading Strategy Instruction Improves Comprehension](reading-strategy-instruction-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [ANCOVA controlling for pre-test scores confirmed that metacognitive strategy with books of literary quality improved reading comprehension relative to the control group](ancova-metacognitive-strategy-reading-comprehension-effect.md) — possibly the same claim (merge candidate)
 - [The authors argue that conventional reading classes with no strategies cannot improve reading performance](conventional-strategy-free-reading-classes-ineffective.md) — related
 - [Strategic instruction in four learning strategies produced no significantly different reading comprehension gains than typical adult education instruction](learning-strategies-instruction-no-comprehension-gains-ae.md) — reports the opposite

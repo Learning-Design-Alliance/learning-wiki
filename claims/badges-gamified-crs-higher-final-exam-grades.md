@@ -43,8 +43,9 @@ Post-hoc Mann–Whitney U comparisons of final exam grades across three academic
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [MCQ test scores were higher with both gamified systems than with the non-gamified SIDRA, but ranking plus teams plus points without badges did not differ from badges.](gamified-crs-higher-mcq-scores.md) — related
 - [In SIDRA and R-G-SIDRA cohorts, higher in-system MCQ scores (by tertile) predicted higher final exam grades, but in the RB-G-SIDRA cohort the tertile groups did not differ significantly.](mcq-tertiles-predict-final-exam-by-cohort.md) — related
 - [Gamified group achieved significantly better final-exam performance than the control group](gamification-better-final-exam-performance-university-pe.md) — related

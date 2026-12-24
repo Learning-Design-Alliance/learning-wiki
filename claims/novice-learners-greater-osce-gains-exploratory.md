@@ -43,8 +43,9 @@ Exploratory post hoc comparison (Table 6) among the 102 OSCE completers: partici
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Four longitudinal studies give no clear answer on whether less experienced users gain more from XR training](novices-benefit-more-from-xr-training.md) — the general claim this finding bears on, with the studies behind it
 - [Prior neurology rotation experience did not significantly moderate the effect of teaching modality on OSCE scores (interaction P=.97) or on knowledge](no-rotation-experience-moderation.md) — related
 - [Participants without prior ultrasound course experience showed greater knowledge gains (26.7 vs 20 points, p = 0.003) despite lower pre- and post-course scores](rush-mooc-novice-greater-gains.md) — a broader claim this one bears on
 - [Prior UBE experience moderates e-learning knowledge gains but not simulator skill gains](prior-experience-moderates-elearning-not-simulator-gains.md) — related

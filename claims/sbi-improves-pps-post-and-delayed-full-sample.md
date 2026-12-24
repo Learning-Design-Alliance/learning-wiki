@@ -68,7 +68,7 @@ Multilevel analysis of the PPS delayed posttest administered 11 weeks after trea
 - [Proportional Reasoning](../learner-variables/proportional-reasoning.md) — outcome: instruction changes it
 
 ## Related Claims
-- [SBI significantly improves seventh-grade students' general mathematical problem solving (GMADE) relative to business-as-usual instruction, contrary to prior SBI studies](sbi-improves-gmade-general-problem-solving.md) — related
+- [Seventh graders taught with SBI scored higher than business-as-usual peers on a general problem-solving test (GMADE) after adjustment for pretest and other covariates (g = 0.32), though unadjusted posttest means were nearly equal](sbi-improves-gmade-general-problem-solving.md) — related
 - [Schema-based instruction significantly improves seventh-grade students' proportional problem solving at posttest compared with business-as-usual instruction](sbi-improves-proportional-problem-solving-posttest.md) — related
 - [SBI gains in proportional problem-solving are maintained 9 weeks after the intervention for students with MD-PS](sbi-pps-gains-maintained-9-weeks.md) — related
 - [Schema-based instruction improves immediate proportional problem-solving performance of seventh graders with mathematics problem-solving difficulties](sbi-improves-pps-posttest-mdps.md) — a narrower finding that bears on this claim

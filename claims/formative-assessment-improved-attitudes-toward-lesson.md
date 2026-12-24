@@ -44,8 +44,9 @@ MANCOVA on Social Studies Attitude Scale (self-report Likert) post-test scores o
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review chapter reports, citing a few studies, that formative assessment can raise students' self-efficacy and motivation](formative-assessment-self-efficacy-low-achievers.md) — the general claim this finding bears on, with the studies behind it
 - [Fourth graders taught with creative drama reported more positive attitudes towards social studies than traditionally taught classes, after adjusting for pre-test attitudes](creative-drama-improves-attitude-towards-social-studies.md) — related
 - [A fifth-grade class taught social studies with formative assessment for 28 weeks scored higher on the achievement post-test than a comparison class](formative-assessment-increased-achievement-fifth-grade-social-studies.md) — related
 - [Formative assessment practices did not significantly affect fifth-graders' self-regulation skills relative to the control group](formative-assessment-no-significant-self-regulation-effect.md) — related

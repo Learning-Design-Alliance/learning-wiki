@@ -44,8 +44,9 @@ Network meta-analysis of 58 RCTs with 5,427 students reporting theoretical test 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one college biology class, students scored higher on exam questions about topics taught with case studies than about topics taught with lectures and reading](case-based-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [CBL significantly enhances communication and collaboration skills compared with LBL (RR = 2.49)](cbl-enhances-communication-collaboration-skills.md) — related
 - [CBL produces significantly higher exam scores than LBL in pharmacy education (SMD = 0.58)](cbl-higher-exam-scores-than-lbl-pharmacy.md) — a narrower finding that bears on this claim
 - [CBL shows the largest effect on theoretical exam scores versus LBL (MD = 13.12) and ranks first among the seven methods](cbl-largest-theoretical-exam-effect-neurology-nma.md) — possibly the same claim (merge candidate)

@@ -43,11 +43,12 @@ Scheffe pairwise comparison in the quasi-experiment (n = 40 comparative vs n = 4
 
 ## Discussion
 
-
 ## Learner Variables
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Problem posing interventions show a large positive effect on problem-solving skill outcomes (mean Hedges' g = 0.83)](problem-posing-positive-effect-skill-based.md) — the general claim this finding bears on, with the studies behind it
 - [Problem-solving ability differs among students taught with online problem posing, problem posing, and conventional learning](anova-difference-three-problem-posing-conditions.md) — a broader claim this one bears on
 - [Students taught with online problem posing achieved better mathematics problem-solving ability than students taught conventionally](online-problem-posing-better-than-conventional.md) — a narrower finding that bears on this claim
 - [Students taught with online problem posing achieved better problem-solving ability than students taught with problem posing alone](online-problem-posing-better-than-problem-posing.md) — related

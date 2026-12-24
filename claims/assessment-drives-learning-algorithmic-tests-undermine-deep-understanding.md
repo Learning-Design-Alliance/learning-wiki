@@ -43,8 +43,9 @@ Theoretical argument in this essay, citing Black and Wiliam and related DBER lit
 
 ## Discussion
 
-
 ## Related Claims
+
+- [When high-stakes exams did not change along with a communicative English curriculum, teachers reported teaching towards the exams instead](macro-testing-policy-misalignment-hinders-adoption.md) — the general claim this finding bears on, with the studies behind it
 - [Very few advanced students reason conceptually about expectation values, and many prefer plug-and-chug methods over conceptual approaches](few-students-reason-conceptually-expectation-value.md) — related
 - [Performance-oriented lab groups heavily use the Recursive Plug and Chug and Mapping Math to Meaning epistemic games, typifying a novice-like problem-solving approach](performance-groups-recursive-plug-and-chug-games.md) — related
 - [Many introductory students find symbolic problems more difficult than numerical ones and prefer plugging in numbers early rather than solving symbolically first](intro-students-symbolic-difficulty-early-numbers.md) — related

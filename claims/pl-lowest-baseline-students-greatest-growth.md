@@ -44,7 +44,8 @@ Quintile analysis (Chart 5) of the fraction of personalized learning students wh
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Personalized sequencing gains are larger for beginners and for students in lower-tier schools](sequencing-gains-larger-for-beginners-and-lower-tier-schools.md) — the general claim this finding bears on, with the studies behind it
 - [Students in personalized learning schools made significantly greater mathematics and reading gains over two years than matched comparison students (effect sizes 0.27 mathematics, 0.19 reading)](pl-two-year-gains-math-reading-effect-sizes.md) — a broader claim this one bears on
 - [The review reports that students in personalized learning environments had higher engagement and academic growth than those in traditional settings](personalized-learning-engagement-growth-review.md) — a broader claim this one bears on

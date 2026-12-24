@@ -43,8 +43,9 @@ Chi-square test of homogeneity on 435 qualified applicants in the 2020–2021 cy
 
 ## Discussion
 
-
 ## Related Claims
+
+- [GRE score gaps by race, gender, and citizenship, combined with cutoff use, select against underrepresented groups in physics admissions](gre-cutoffs-select-against-underrepresented-groups.md) — the general claim this finding bears on, with the studies behind it
 - [Holistic rubric ranking was associated with slightly higher mean GPAs in the interview-invited pool than vGRE ranking, an untested descriptive difference](hr-ranking-iti-mean-gpas-slightly-higher.md) — related
 - [Ranking qualified applicants by a race-neutral holistic review rubric showed no significant racial/ethnic difference between the interview-invited and waitlisted pools](hr-rubric-ranking-no-racial-ethnic-difference-iti-wli.md) — reports the opposite
 - [Racial/ethnic distributions of matriculating cohorts did not differ significantly between the vGRE-ranked and holistic-rubric-ranked cycles](matriculated-cohorts-no-significant-difference.md) — related

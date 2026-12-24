@@ -42,6 +42,18 @@ The article reports, citing Sana and Yan (2022), a within-participants ManyClass
 
 > "the findings revealed that students performed better on interleaved practice than blocked practice across classes, attesting the robustness of the findings in STEM domains"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does mixing topics in homework or practice raise scores in real science and health courses?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 theoretical), `q2`, 2 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Lachner 2024](https://doi.org/10.1007/s10648-024-09876-z) | q2 · theoretical · r3 | i? | this claim |
+| [Joshua Samani and Steven C. Pan 2021](https://doi.org/10.1038/s41539-021-00110-x) | q2 · causal · r2 | i2; i0 | [Undergraduate physics students given interleaved homework scored higher on surprise criter](interleaving-criterial-test-benefit-physics.md) (supports); [Interleaving benefits were not detected on high-stakes midterm exams taken after cramming](interleaving-no-midterm-benefit-cramming.md) (counts against) |
+| [Onan E. 2025](https://doi.org/10.1002/acp.70063) | q2 · causal · r? | i2 · partial η2 = 0.054, about d = 0.48 | [Nursing students taught with interleaved lung sounds identified new sounds more accurately](interleaved-practice-better-auscultation-than-blocked.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

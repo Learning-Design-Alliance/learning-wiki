@@ -69,6 +69,8 @@ Same Jablonski (2019) experiment, EasyCBM comprehension posttest. The review rep
 
 ## Related Claims
 
+- [Interventions that include listening passage previewing are followed by improved fluency in secondary struggling readers (grades 6-12)](fluency-outcomes-improved-listening-passage-previewing.md) — the general claim this finding bears on, with the studies behind it
+
 - [Fluency-building activities for struggling readers in grades 4–9 have strong evidence, based on 33 studies](strong-evidence-fluency-building-activities-grades-4-9.md) — the general claim this finding bears on, with the studies behind it
 
 - [Reading and listening yield similar proportions of incidental vocabulary learning, with reading ahead only on some immediate posttests](reading-versus-listening-incidental-vocabulary-gains.md) — the general claim this finding bears on, with the studies behind it

@@ -43,12 +43,13 @@ Paired t-test on the 20-learner Input Enhancement group's 50-item vocabulary pre
 
 ## Discussion
 
-
 ## Learner Variables
 - [Reading and Language](../learner-variables/reading-and-language.md) — outcome: instruction changes it
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Reading with textual input enhancement yields significantly higher incidental collocation learning gains than reading-only and reading-while-listening](textual-input-enhancement-highest-collocation-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Both strategies produced gains in vocabulary knowledge over the course of the treatment](both-strategies-improved-vocabulary-knowledge.md) — a broader claim this one bears on
 - [The Vocabulary Self-Selection group outperformed the Input Enhancement group on the seen achievement posttest](vss-outperforms-input-enhancement-seen-posttest.md) — related
 - [The Vocabulary Self-Selection group also outperformed the Input Enhancement group on the unseen posttest](vss-outperforms-input-enhancement-unseen-posttest.md) — related

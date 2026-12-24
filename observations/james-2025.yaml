@@ -1,0 +1,1152 @@
+# James & Storm (2025): true/false tests taken before or after reading a passage,
+# and how often the false statements come back on a later cued-recall test. Three
+# laboratory or online experiments with undergraduates.
+#
+# Every contrast is WITHIN student. Test position (before or after reading) and
+# item type (shown as true, shown as false, not tested) were crossed and
+# counterbalanced; students were randomly assigned to counterbalancing orders and
+# lists, not to conditions, and the source calls the design "within-subjects", so
+# family is `other`. The arms are the six cells of each experiment.
+#
+# Feedback (none, right/wrong, right/wrong plus the correct fact) differs BETWEEN
+# experiments run on different students at different times. The article prints no
+# test of it, so it is in the arm descriptions and not recorded as a contrast.
+#
+# The sample of 408 is the three printed samples together (128, 140, 140); the
+# article prints t(407) for the combined analysis but not the total itself.
+
+schema_version: 2
+
+study:
+  key: james-2025
+  citation: James, K. K., & Storm, B. C. (2025). Sorry, am I intruding? Comparing performance and
+    intrusion rates for pretested and posttested information. Behavioral Sciences, 15(8), 1060.
+  doi: 10.3390/bs15081060
+  design:
+    family: other
+    design_detail: Three experiments, each a 2 (true/false test before or after reading) by 3 (item
+      shown as true, shown as false, untested) within-subjects design with counterbalanced passages
+      and items. Experiment 1 gave no feedback, Experiment 2 true/false feedback, Experiment 3 feedback
+      with the correct fact. Repeated-measures ANOVAs with follow-up t tests and Bayes factors.
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: feedback-after-multiple-choice-tests-halves-lure-intrusions
+    bearing: qualifies
+    anchor: james-storm-2025
+  - claim: multiple-choice-lures-can-be-learned-as-false-knowledge
+    bearing: supports
+    anchor: james-storm-2025
+
+evidence_base:
+  unit: participants
+  size:
+    value: 408
+    unit: participants
+  additional_sizes:
+    - value: 128
+      unit: participants
+      note: Experiment 1, in person
+    - value: 140
+      unit: participants
+      note: Experiment 2, 29 in person and 111 online
+    - value: 140
+      unit: participants
+      note: Experiment 3, online
+  population:
+    description: Undergraduates at the University of California, Santa Cruz, taking part for credit
+      in a psychology course.
+    age_or_stage: Undergraduates; mean age 20.2 (Experiment 1), 19.86 (Experiment 2) and 20.57 (Experiment
+      3).
+    age:
+      unit: years
+      min: 18
+      max: 50
+      note: 'Ranges printed per experiment: 18–28, 18–34 and 18–50. Means are per experiment and
+        are in the prose; no overall mean is printed.'
+  context:
+    setting: 'One session, in the laboratory (Experiment 1 and part of 2) or online (the rest). Two
+      passages, Joan of Arc (910 words) and Machu Picchu (824 words), 16 critical facts each: 4 shown
+      as true, 4 as false, 8 untested.'
+  arms:
+    - id: e1-pre-true
+      description: 'Experiment 1: facts shown as a true statement for the passage whose true/false
+        test came before reading; no feedback.'
+      size:
+        value: 128
+        unit: participants
+      elements:
+        - term: pretesting
+          anchors:
+            - principles/pretesting
+    - id: e1-pre-false
+      description: 'Experiment 1: facts shown as a false statement for the passage whose true/false
+        test came before reading; no feedback.'
+      size:
+        value: 128
+        unit: participants
+    - id: e1-pre-untested
+      description: 'Experiment 1: facts not on the true/false test for the passage whose true/false
+        test came before reading; no feedback.'
+      size:
+        value: 128
+        unit: participants
+    - id: e1-post-true
+      description: 'Experiment 1: facts shown as a true statement for the passage whose true/false
+        test came after reading; no feedback.'
+      size:
+        value: 128
+        unit: participants
+      elements:
+        - term: posttesting
+          anchors:
+            - principles/retrieval-practice
+    - id: e1-post-false
+      description: 'Experiment 1: facts shown as a false statement for the passage whose true/false
+        test came after reading; no feedback.'
+      size:
+        value: 128
+        unit: participants
+    - id: e1-post-untested
+      description: 'Experiment 1: facts not on the true/false test for the passage whose true/false
+        test came after reading; no feedback.'
+      size:
+        value: 128
+        unit: participants
+    - id: e2-pre-true
+      description: 'Experiment 2: facts shown as a true statement for the passage whose true/false
+        test came before reading; told only whether the statement was true or false after each answer.'
+      size:
+        value: 140
+        unit: participants
+      elements:
+        - term: pretesting
+          anchors:
+            - principles/pretesting
+    - id: e2-pre-false
+      description: 'Experiment 2: facts shown as a false statement for the passage whose true/false
+        test came before reading; told only whether the statement was true or false after each answer.'
+      size:
+        value: 140
+        unit: participants
+    - id: e2-pre-untested
+      description: 'Experiment 2: facts not on the true/false test for the passage whose true/false
+        test came before reading; told only whether the statement was true or false after each answer.'
+      size:
+        value: 140
+        unit: participants
+    - id: e2-post-true
+      description: 'Experiment 2: facts shown as a true statement for the passage whose true/false
+        test came after reading; told only whether the statement was true or false after each answer.'
+      size:
+        value: 140
+        unit: participants
+      elements:
+        - term: posttesting
+          anchors:
+            - principles/retrieval-practice
+    - id: e2-post-false
+      description: 'Experiment 2: facts shown as a false statement for the passage whose true/false
+        test came after reading; told only whether the statement was true or false after each answer.'
+      size:
+        value: 140
+        unit: participants
+    - id: e2-post-untested
+      description: 'Experiment 2: facts not on the true/false test for the passage whose true/false
+        test came after reading; told only whether the statement was true or false after each answer.'
+      size:
+        value: 140
+        unit: participants
+    - id: e3-pre-true
+      description: 'Experiment 3: facts shown as a true statement for the passage whose true/false
+        test came before reading; told true or false and given the correct fact after each answer.'
+      size:
+        value: 140
+        unit: participants
+      elements:
+        - term: pretesting
+          anchors:
+            - principles/pretesting
+    - id: e3-pre-false
+      description: 'Experiment 3: facts shown as a false statement for the passage whose true/false
+        test came before reading; told true or false and given the correct fact after each answer.'
+      size:
+        value: 140
+        unit: participants
+    - id: e3-pre-untested
+      description: 'Experiment 3: facts not on the true/false test for the passage whose true/false
+        test came before reading; told true or false and given the correct fact after each answer.'
+      size:
+        value: 140
+        unit: participants
+    - id: e3-post-true
+      description: 'Experiment 3: facts shown as a true statement for the passage whose true/false
+        test came after reading; told true or false and given the correct fact after each answer.'
+      size:
+        value: 140
+        unit: participants
+      elements:
+        - term: posttesting
+          anchors:
+            - principles/retrieval-practice
+    - id: e3-post-false
+      description: 'Experiment 3: facts shown as a false statement for the passage whose true/false
+        test came after reading; told true or false and given the correct fact after each answer.'
+      size:
+        value: 140
+        unit: participants
+    - id: e3-post-untested
+      description: 'Experiment 3: facts not on the true/false test for the passage whose true/false
+        test came after reading; told true or false and given the correct fact after each answer.'
+      size:
+        value: 140
+        unit: participants
+
+comparisons:
+  - id: e1-post-vs-pre
+    kind: other
+    index_arm:
+      - e1-post-true
+      - e1-post-false
+      - e1-post-untested
+    reference_arm:
+      - e1-pre-true
+      - e1-pre-false
+      - e1-pre-untested
+    description: 'Experiment 1, within student: the passage tested after reading against the passage
+      tested before it, all items.'
+  - id: e1-true-vs-untested
+    kind: other
+    index_arm:
+      - e1-pre-true
+      - e1-post-true
+    reference_arm:
+      - e1-pre-untested
+      - e1-post-untested
+    description: 'Experiment 1, within student: facts tested as true statements against untested
+      facts, over both test positions.'
+  - id: e1-false-vs-untested
+    kind: other
+    index_arm:
+      - e1-pre-false
+      - e1-post-false
+    reference_arm:
+      - e1-pre-untested
+      - e1-post-untested
+    description: 'Experiment 1, within student: facts tested as false statements against untested
+      facts, over both test positions.'
+  - id: e1-false-post-vs-pre
+    kind: other
+    index_arm: e1-post-false
+    reference_arm: e1-pre-false
+    description: 'Experiment 1, within student: false statements seen after reading against false
+      statements seen before reading.'
+  - id: e1-post-false-vs-untested
+    kind: other
+    index_arm: e1-post-false
+    reference_arm: e1-post-untested
+    description: 'Experiment 1, within student: false statements against untested facts, test after
+      reading.'
+  - id: e1-pre-false-vs-untested
+    kind: other
+    index_arm: e1-pre-false
+    reference_arm: e1-pre-untested
+    description: 'Experiment 1, within student: false statements against untested facts, test before
+      reading.'
+  - id: e2-post-vs-pre
+    kind: other
+    index_arm:
+      - e2-post-true
+      - e2-post-false
+      - e2-post-untested
+    reference_arm:
+      - e2-pre-true
+      - e2-pre-false
+      - e2-pre-untested
+    description: 'Experiment 2, within student: the passage tested after reading against the passage
+      tested before it, all items.'
+  - id: e2-true-vs-untested
+    kind: other
+    index_arm:
+      - e2-pre-true
+      - e2-post-true
+    reference_arm:
+      - e2-pre-untested
+      - e2-post-untested
+    description: 'Experiment 2, within student: facts tested as true statements against untested
+      facts, over both test positions.'
+  - id: e2-false-vs-untested
+    kind: other
+    index_arm:
+      - e2-pre-false
+      - e2-post-false
+    reference_arm:
+      - e2-pre-untested
+      - e2-post-untested
+    description: 'Experiment 2, within student: facts tested as false statements against untested
+      facts, over both test positions.'
+  - id: e2-false-post-vs-pre
+    kind: other
+    index_arm: e2-post-false
+    reference_arm: e2-pre-false
+    description: 'Experiment 2, within student: false statements seen after reading against false
+      statements seen before reading.'
+  - id: e2-post-false-vs-untested
+    kind: other
+    index_arm: e2-post-false
+    reference_arm: e2-post-untested
+    description: 'Experiment 2, within student: false statements against untested facts, test after
+      reading.'
+  - id: e2-pre-false-vs-untested
+    kind: other
+    index_arm: e2-pre-false
+    reference_arm: e2-pre-untested
+    description: 'Experiment 2, within student: false statements against untested facts, test before
+      reading.'
+  - id: e3-post-vs-pre
+    kind: other
+    index_arm:
+      - e3-post-true
+      - e3-post-false
+      - e3-post-untested
+    reference_arm:
+      - e3-pre-true
+      - e3-pre-false
+      - e3-pre-untested
+    description: 'Experiment 3, within student: the passage tested after reading against the passage
+      tested before it, all items.'
+  - id: e3-true-vs-untested
+    kind: other
+    index_arm:
+      - e3-pre-true
+      - e3-post-true
+    reference_arm:
+      - e3-pre-untested
+      - e3-post-untested
+    description: 'Experiment 3, within student: facts tested as true statements against untested
+      facts, over both test positions.'
+  - id: e3-false-vs-untested
+    kind: other
+    index_arm:
+      - e3-pre-false
+      - e3-post-false
+    reference_arm:
+      - e3-pre-untested
+      - e3-post-untested
+    description: 'Experiment 3, within student: facts tested as false statements against untested
+      facts, over both test positions.'
+  - id: e3-false-post-vs-pre
+    kind: other
+    index_arm: e3-post-false
+    reference_arm: e3-pre-false
+    description: 'Experiment 3, within student: false statements seen after reading against false
+      statements seen before reading.'
+  - id: e3-post-false-vs-untested
+    kind: other
+    index_arm: e3-post-false
+    reference_arm: e3-post-untested
+    description: 'Experiment 3, within student: false statements against untested facts, test after
+      reading.'
+  - id: e3-pre-false-vs-untested
+    kind: other
+    index_arm: e3-pre-false
+    reference_arm:
+      - e3-pre-true
+      - e3-pre-untested
+    description: 'Experiment 3, within student: false statements against the other two item types,
+      test before reading.'
+  - id: all-false-post-vs-pre
+    kind: other
+    index_arm:
+      - e1-post-false
+      - e2-post-false
+      - e3-post-false
+    reference_arm:
+      - e1-pre-false
+      - e2-pre-false
+      - e3-pre-false
+    description: 'All three experiments combined, within student: false statements seen after reading
+      against false statements seen before reading.'
+
+observations:
+
+  - id: e1-recall-posttest-vs-pretest
+    sample:
+      value: 128
+      unit: participants
+    comparison_ref: e1-post-vs-pre
+    outcome:
+      construct: Recall of passage facts
+      source_language: final test performance
+      measure: Cued-recall test of all 32 critical facts, 16 per passage; answers coded by the first
+        author, blind to condition
+      scale: proportion correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: same session, after both passages and a 5-minute filler task
+      offset:
+        value: 5
+        unit: minutes
+        from: the end of the second passage and its test
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.0
+      p_value: '0.47'
+      statistic: F(1, 127) = 0.49
+      descriptives: posttest M = 0.55 (SD 0.23), pretest M = 0.53 (SD 0.22)
+      interpretation: No difference between testing before and after reading
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: a main effect of Test Type was not observed, F(1, 127) = 0.49, p = 0.47, η2p =
+      0.00.
+    source_location: Section 2.2.2
+
+  - id: e1-recall-true-tested
+    sample:
+      value: 128
+      unit: participants
+    comparison_ref: e1-true-vs-untested
+    outcome:
+      construct: Recall of passage facts
+      source_language: final test performance
+      measure: Cued-recall test of all 32 critical facts, 16 per passage; answers coded by the first
+        author, blind to condition
+      scale: proportion correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: same session, after both passages and a 5-minute filler task
+      offset:
+        value: 5
+        unit: minutes
+        from: the end of the second passage and its test
+    result:
+      measure_type: cohens_d
+      estimate: 0.88
+      ci_lower: 0.68
+      ci_upper: 1.09
+      interval_type: confidence
+      p_value: < 0.001
+      statistic: t(127) = 10.01; BF01 < 0.001
+      descriptives: true-tested M = 0.65 (SD 0.24), untested M = 0.46 (SD 0.20)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Untested items (M = 0.46, SD = 0.20), t(127) = 10.01, p < 0.001, d = 0.88, 95%
+      CI [0.68, 1.09]
+    source_location: Section 2.2.2
+
+  - id: e1-recall-false-tested
+    sample:
+      value: 128
+      unit: participants
+    comparison_ref: e1-false-vs-untested
+    outcome:
+      construct: Recall of passage facts
+      source_language: final test performance
+      measure: Cued-recall test of all 32 critical facts, 16 per passage; answers coded by the first
+        author, blind to condition
+      scale: proportion correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: same session, after both passages and a 5-minute filler task
+      offset:
+        value: 5
+        unit: minutes
+        from: the end of the second passage and its test
+    result:
+      measure_type: cohens_d
+      estimate: 0.24
+      ci_lower: 0.06
+      ci_upper: 0.42
+      interval_type: confidence
+      p_value: '0.007'
+      statistic: t(127) = 2.72; BF01 = 0.405
+      descriptives: false-tested M = 0.50 (SD 0.23), untested M = 0.46 (SD 0.20)
+      note: False-tested items were recalled worse than true-tested items.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: False-Tested items were also recalled better than Untested items, t(127) = 2.72,
+      p = 0.007, d = 0.24, 95% CI [0.06, 0.42]
+    source_location: Section 2.2.2
+
+  - id: e1-intrusions-posttest-vs-pretest
+    sample:
+      value: 128
+      unit: participants
+    comparison_ref: e1-false-post-vs-pre
+    outcome:
+      construct: Intrusion of false information
+      source_language: false intrusions
+      measure: Share of cued-recall answers giving the specific false detail from the false version
+        of the statement
+      scale: proportion of items
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: same session, after both passages and a 5-minute filler task
+      offset:
+        value: 5
+        unit: minutes
+        from: the end of the second passage and its test
+    result:
+      measure_type: cohens_d
+      estimate: 0.23
+      ci_lower: 0.05
+      ci_upper: 0.4
+      interval_type: confidence
+      p_value: '0.011'
+      statistic: t(127) = 2.60; BF01 = 0.389
+      descriptives: after reading M = 0.19 (SD 0.21), before reading M = 0.13 (SD 0.17)
+      interpretation: More intrusions when the false statement was seen after reading
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: items that were false on the Pretest (M = 0.13, SD = 0.17), t(127) = 2.60, p =
+      0.011, d = 0.23, 95% CI [0.05, 0.40]
+    source_location: Section 2.2.3
+
+  - id: e1-intrusions-posttest-false
+    sample:
+      value: 128
+      unit: participants
+    comparison_ref: e1-post-false-vs-untested
+    outcome:
+      construct: Intrusion of false information
+      source_language: false intrusions
+      measure: Share of cued-recall answers giving the specific false detail from the false version
+        of the statement
+      scale: proportion of items
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: same session, after both passages and a 5-minute filler task
+      offset:
+        value: 5
+        unit: minutes
+        from: the end of the second passage and its test
+    result:
+      measure_type: cohens_d
+      estimate: 0.75
+      ci_lower: 0.55
+      ci_upper: 0.94
+      interval_type: confidence
+      p_value: < 0.001
+      statistic: t(127) = 8.45; BF01 < 0.001
+      descriptives: false-tested M = 0.19 (SD 0.21), untested M = 0.03 (SD 0.06)
+      interpretation: More intrusions than the untested baseline
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: False-Tested items (M = 0.19, SD = 0.21) than both Untested items (M = 0.03, SD
+      = 0.06), t(127) = 8.45, p < 0.001, d = 0.75, 95% CI [0.55, 0.94]
+    source_location: Section 2.2.3
+
+  - id: e1-intrusions-pretest-false
+    sample:
+      value: 128
+      unit: participants
+    comparison_ref: e1-pre-false-vs-untested
+    outcome:
+      construct: Intrusion of false information
+      source_language: false intrusions
+      measure: Share of cued-recall answers giving the specific false detail from the false version
+        of the statement
+      scale: proportion of items
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: same session, after both passages and a 5-minute filler task
+      offset:
+        value: 5
+        unit: minutes
+        from: the end of the second passage and its test
+    result:
+      measure_type: cohens_d
+      estimate: 0.57
+      ci_lower: 0.38
+      ci_upper: 0.75
+      interval_type: confidence
+      p_value: < 0.001
+      statistic: t(127) = 6.40; BF01 < 0.001
+      descriptives: false-tested M = 0.13 (SD 0.17), untested M = 0.03 (SD 0.06)
+      interpretation: More intrusions than the untested baseline
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: False-Tested items (M = 0.13, SD = 0.17) than both Untested items (M = 0.03, SD
+      = 0.06), t(127) = 6.40, p < 0.001, d = 0.57, 95% CI [0.38, 0.75]
+    source_location: Section 2.2.3
+
+  - id: e2-recall-posttest-vs-pretest
+    sample:
+      value: 140
+      unit: participants
+    comparison_ref: e2-post-vs-pre
+    outcome:
+      construct: Recall of passage facts
+      source_language: final test performance
+      measure: Cued-recall test of all 32 critical facts, 16 per passage; answers coded by the first
+        author, blind to condition
+      scale: proportion correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: same session, after both passages and a filler task (word search); procedure otherwise
+        as in Experiment 1
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.0
+      p_value: '0.99'
+      statistic: F(1, 139) = 0.00
+      descriptives: posttest M = 0.61 (SD 0.23), pretest M = 0.61 (SD 0.24)
+      interpretation: No difference between testing before and after reading
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: a main effect of Test Type was not observed, F(1, 139) = 0.00, p = 0.99, η2p =
+      0.00.
+    source_location: Section 3.2.2
+
+  - id: e2-recall-true-tested
+    sample:
+      value: 140
+      unit: participants
+    comparison_ref: e2-true-vs-untested
+    outcome:
+      construct: Recall of passage facts
+      source_language: final test performance
+      measure: Cued-recall test of all 32 critical facts, 16 per passage; answers coded by the first
+        author, blind to condition
+      scale: proportion correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: same session, after both passages and a filler task (word search); procedure otherwise
+        as in Experiment 1
+    result:
+      measure_type: cohens_d
+      estimate: 0.89
+      ci_lower: 0.69
+      ci_upper: 1.09
+      interval_type: confidence
+      p_value: < 0.001
+      statistic: t(139) = 10.55; BF01 < 0.001
+      descriptives: true-tested M = 0.72 (SD 0.24), untested M = 0.54 (SD 0.22)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Untested items (M = 0.54, SD = 0.22), t(139) = 10.55, p < 0.001, d = 0.89, 95%
+      CI [0.69, 1.09]
+    source_location: Section 3.2.2
+
+  - id: e2-recall-false-tested
+    sample:
+      value: 140
+      unit: participants
+    comparison_ref: e2-false-vs-untested
+    outcome:
+      construct: Recall of passage facts
+      source_language: final test performance
+      measure: Cued-recall test of all 32 critical facts, 16 per passage; answers coded by the first
+        author, blind to condition
+      scale: proportion correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: same session, after both passages and a filler task (word search); procedure otherwise
+        as in Experiment 1
+    result:
+      measure_type: cohens_d
+      estimate: 0.21
+      ci_lower: 0.04
+      ci_upper: 0.38
+      interval_type: confidence
+      p_value: '0.013'
+      statistic: t(139) = 2.51; BF01 = 0.880
+      descriptives: false-tested M = 0.58 (SD 0.26), untested M = 0.54 (SD 0.22)
+      note: False-tested items were recalled worse than true-tested items.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: False-Tested items were also recalled better than Untested items, t(139) = 2.51,
+      p = 0.013, d = 0.21, 95% CI [0.04, 0.38]
+    source_location: Section 3.2.2
+
+  - id: e2-intrusions-posttest-vs-pretest
+    sample:
+      value: 140
+      unit: participants
+    comparison_ref: e2-false-post-vs-pre
+    outcome:
+      construct: Intrusion of false information
+      source_language: false intrusions
+      measure: Share of cued-recall answers giving the specific false detail from the false version
+        of the statement
+      scale: proportion of items
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: same session, after both passages and a filler task (word search); procedure otherwise
+        as in Experiment 1
+    result:
+      measure_type: cohens_d
+      estimate: 0.34
+      ci_lower: 0.17
+      ci_upper: 0.51
+      interval_type: confidence
+      p_value: < 0.001
+      statistic: t(139) = 4.04; BF01 = 0.007
+      descriptives: after reading M = 0.15 (SD 0.19), before reading M = 0.08 (SD 0.06)
+      interpretation: More intrusions when the false statement was seen after reading
+      note: The general discussion prints 13% for the posttest rate; the results section prints 0.15.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: items that were false on the pretest (M = 0.08, SD = 0.06), t(139) = 4.04, p <
+      0.001, d = 0.34, 95% CI [0.17, 0.51]
+    source_location: Section 3.2.3
+
+  - id: e2-intrusions-posttest-false
+    sample:
+      value: 140
+      unit: participants
+    comparison_ref: e2-post-false-vs-untested
+    outcome:
+      construct: Intrusion of false information
+      source_language: false intrusions
+      measure: Share of cued-recall answers giving the specific false detail from the false version
+        of the statement
+      scale: proportion of items
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: same session, after both passages and a filler task (word search); procedure otherwise
+        as in Experiment 1
+    result:
+      measure_type: cohens_d
+      estimate: 0.66
+      ci_lower: 0.48
+      ci_upper: 0.84
+      interval_type: confidence
+      p_value: < 0.001
+      statistic: t(139) = 7.82; BF01 < 0.001
+      descriptives: false-tested M = 0.15 (SD 0.19), untested M = 0.02 (SD 0.05)
+      interpretation: More intrusions than the untested baseline
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: False-Tested items (M = 0.15, SD = 0.19) than both Untested items (M = 0.02, SD
+      = 0.05), t(139) = 7.82, p < 0.001, d = 0.66, 95% CI [0.48, 0.84]
+    source_location: Section 3.2.3
+
+  - id: e2-intrusions-pretest-false
+    sample:
+      value: 140
+      unit: participants
+    comparison_ref: e2-pre-false-vs-untested
+    outcome:
+      construct: Intrusion of false information
+      source_language: false intrusions
+      measure: Share of cued-recall answers giving the specific false detail from the false version
+        of the statement
+      scale: proportion of items
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: same session, after both passages and a filler task (word search); procedure otherwise
+        as in Experiment 1
+    result:
+      measure_type: cohens_d
+      estimate: 0.31
+      ci_lower: 0.14
+      ci_upper: 0.48
+      interval_type: confidence
+      p_value: < 0.001
+      statistic: t(139) = 3.70; BF01 = 0.023
+      descriptives: false-tested M = 0.08 (SD 0.06), untested M = 0.03 (SD 0.06)
+      interpretation: More intrusions than the untested baseline
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: False-Tested items (M = 0.08, SD = 0.06) than both Untested items (M = 0.03, SD
+      = 0.06), t(139) = 3.70, p < 0.001, d = 0.31, 95% CI [0.14, 0.48]
+    source_location: Section 3.2.3
+
+  - id: e3-recall-posttest-vs-pretest
+    sample:
+      value: 140
+      unit: participants
+    comparison_ref: e3-post-vs-pre
+    outcome:
+      construct: Recall of passage facts
+      source_language: final test performance
+      measure: Cued-recall test of all 32 critical facts, 16 per passage; answers coded by the first
+        author, blind to condition
+      scale: proportion correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: same session, after both passages and a filler task (word search); procedure otherwise
+        as in Experiment 1
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.0
+      p_value: '0.55'
+      statistic: F(1, 139) = 0.35
+      descriptives: posttest M = 0.66 (SD 0.23), pretest M = 0.67 (SD 0.21)
+      interpretation: No difference between testing before and after reading
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: a main effect of Test Type was not observed, F(1, 139) = 0.35, p = 0.55, η2p =
+      0.00
+    source_location: Section 4.2.2
+
+  - id: e3-recall-true-tested
+    sample:
+      value: 140
+      unit: participants
+    comparison_ref: e3-true-vs-untested
+    outcome:
+      construct: Recall of passage facts
+      source_language: final test performance
+      measure: Cued-recall test of all 32 critical facts, 16 per passage; answers coded by the first
+        author, blind to condition
+      scale: proportion correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: same session, after both passages and a filler task (word search); procedure otherwise
+        as in Experiment 1
+    result:
+      measure_type: cohens_d
+      estimate: 0.88
+      ci_lower: 0.69
+      ci_upper: 1.08
+      interval_type: confidence
+      p_value: < 0.001
+      statistic: t(139) = 10.43; BF01 < 0.001
+      descriptives: true-tested M = 0.72 (SD 0.25), untested M = 0.52 (SD 0.21)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: True-Tested items (M = 0.72, SD = 0.25) were recalled better than Untested items
+      (M = 0.52, SD = 0.21), t(139) = 10.43, p < 0.001, d = 0.88, 95% CI [0.69, 1.08]
+    source_location: Section 4.2.2
+
+  - id: e3-recall-false-tested
+    sample:
+      value: 140
+      unit: participants
+    comparison_ref: e3-false-vs-untested
+    outcome:
+      construct: Recall of passage facts
+      source_language: final test performance
+      measure: Cued-recall test of all 32 critical facts, 16 per passage; answers coded by the first
+        author, blind to condition
+      scale: proportion correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: same session, after both passages and a filler task (word search); procedure otherwise
+        as in Experiment 1
+    result:
+      measure_type: cohens_d
+      estimate: 1.0
+      ci_lower: 0.79
+      ci_upper: 1.2
+      interval_type: confidence
+      p_value: < 0.001
+      statistic: t(139) = 11.82; BF01 < 0.001
+      descriptives: false-tested M = 0.74 (SD 0.23), untested M = 0.52 (SD 0.21)
+      note: In this experiment false-tested and true-tested items did not differ, t(139) = 0.64,
+        p = 0.520, d = 0.05.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: False-Tested items were recalled better than Untested items, t(139) = 11.82, p
+      < 0.001, d = 1.00, 95% CI [0.79, 1.20]
+    source_location: Section 4.2.2
+
+  - id: e3-intrusions-posttest-vs-pretest
+    sample:
+      value: 140
+      unit: participants
+    comparison_ref: e3-false-post-vs-pre
+    outcome:
+      construct: Intrusion of false information
+      source_language: false intrusions
+      measure: Share of cued-recall answers giving the specific false detail from the false version
+        of the statement
+      scale: proportion of items
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: same session, after both passages and a filler task (word search); procedure otherwise
+        as in Experiment 1
+    result:
+      measure_type: cohens_d
+      estimate: 0.19
+      ci_lower: 0.02
+      ci_upper: 0.36
+      interval_type: confidence
+      p_value: '0.027'
+      statistic: t(139) = 2.23; BF01 = 1.324
+      descriptives: after reading M = 0.04 (SD 0.10), before reading M = 0.02 (SD 0.07)
+      interpretation: More intrusions when the false statement was seen after reading
+      note: The authors note that the Bayes factor nominally favours the null.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: items that were false on the Pretest (M = 0.02, SD = 0.07), t(139) = 2.23, p =
+      0.027, d = 0.19, 95% CI [0.02, 0.36]
+    source_location: Section 4.2.3
+
+  - id: e3-intrusions-posttest-false
+    sample:
+      value: 140
+      unit: participants
+    comparison_ref: e3-post-false-vs-untested
+    outcome:
+      construct: Intrusion of false information
+      source_language: false intrusions
+      measure: Share of cued-recall answers giving the specific false detail from the false version
+        of the statement
+      scale: proportion of items
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: same session, after both passages and a filler task (word search); procedure otherwise
+        as in Experiment 1
+    result:
+      measure_type: cohens_d
+      estimate: 0.19
+      ci_lower: 0.02
+      ci_upper: 0.36
+      interval_type: confidence
+      p_value: '0.027'
+      statistic: t(139) = 2.23; BF01 = 1.307
+      descriptives: false-tested M = 0.04 (SD 0.10), untested M = 0.02 (SD 0.05)
+      interpretation: More intrusions than the untested baseline
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Untested items (M = 0.02, SD = 0.05), t(139) = 2.23, p = 0.027, d = 0.19, 95% CI
+      [0.02, 0.36], BF01 = 1.307
+    source_location: Section 4.2.3
+
+  - id: e3-intrusions-pretest-false
+    sample:
+      value: 140
+      unit: participants
+    comparison_ref: e3-pre-false-vs-untested
+    outcome:
+      construct: Intrusion of false information
+      source_language: false intrusions
+      measure: Share of cued-recall answers giving the specific false detail from the false version
+        of the statement
+      scale: proportion of items
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: same session, after both passages and a filler task (word search); procedure otherwise
+        as in Experiment 1
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.01
+      p_value: '0.378'
+      statistic: F(2, 278) = 0.98
+      descriptives: false-tested M = 0.02 (SD 0.07), true-tested M = 0.01 (SD 0.05), untested M =
+        0.02 (SD 0.04)
+      interpretation: 'No difference among item types: no sign of false statements returning when
+        tested before reading with the correct fact given'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: but not in the pretest condition, F(2, 278) = 0.98, p = 0.378, η2p = 0.01.
+    source_location: Section 4.2.3
+
+  - id: all-intrusions-posttest-vs-pretest
+    sample:
+      value: 408
+      unit: participants
+    comparison_ref: all-false-post-vs-pre
+    outcome:
+      construct: Intrusion of false information
+      source_language: false intrusions
+      measure: Share of cued-recall answers giving the specific false detail from the false version
+        of the statement
+      scale: proportion of items
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: same session, after both passages and a filler task
+    result:
+      measure_type: cohens_d
+      estimate: 0.26
+      ci_lower: 0.16
+      ci_upper: 0.36
+      interval_type: confidence
+      p_value: < 0.001
+      statistic: t(407) = 5.19; BF01 < 0.001
+      descriptives: after reading M = 0.13 (SD 0.18), before reading M = 0.07 (SD 0.07)
+      note: Follow-up analysis combining the three experiments.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: items that were false on the Pretest (M = 0.07, SD = 0.07), t(407) = 5.19, p <
+      0.001, d = 0.26, 95% CI [0.16, 0.36]
+    source_location: Section 4.2.3
+
+not_yet_extracted:
+  - Performance on the true/false tests themselves (better after reading than before; true statements
+    judged better than false)
+  - 'Interactions of test position and item type on intrusions: partial eta squared 0.05, 0.10 and
+    0.03'
+  - Contrasts of true-tested with untested and false-tested items on intrusions

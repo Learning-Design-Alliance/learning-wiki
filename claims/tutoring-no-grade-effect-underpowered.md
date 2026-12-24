@@ -62,8 +62,9 @@ Power analysis of the same experiment: only about 90 of 1,259 students were indu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Drop-in one-to-one tutorial attendees improved P1X-to-P1Y marks while the class average declined](drop-in-tutorials-improve-p1y-marks.md) — the general claim this finding bears on, with the studies behind it
 - [One hour of PASS attendance raises standardized grades by an imprecise instrumental-variable estimate of 0.065 standard deviations, which is not statistically significant](iv-pass-hour-grade-effect-not-significant.md) — related
 - [Instrumental variables estimates indicate an additional work hour lowers first-semester grade point average by .162](iv-negative-hour-gpa-berea.md) — related
 - [OLS estimates show that Berea College students who work more hours receive higher grade point averages](ols-positive-hours-grades-berea.md) — related

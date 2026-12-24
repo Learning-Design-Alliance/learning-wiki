@@ -52,7 +52,7 @@ Two design consequences follow. The eliciting move has to be diagnostic rather t
 #### Constraints
 - Cycles that elicit but do not adjust produce no learning gain while consuming instructional time — the most common failure mode by a wide margin [-S]
 - Whole-class summary displays (traffic lights, thumbs) reflect confidence, and confidence is a poor proxy for understanding [Fluent Illusions Mislead Self Assessment](../claims/fluent-illusions-mislead-self-assessment.md) [-M]
-- Self-reported understanding is unreliable without training in the criteria [Self Assessment Accuracy Is Low Without Training](../claims/self-assessment-accuracy-is-low-without-training.md) [-M]
+- Self-reported understanding is unreliable without training in the criteria [Students' self-assessments vary widely in accuracy, and studying modeled examples of self-assessment makes them more accurate](../claims/self-assessment-accuracy-is-low-without-training.md) [-M]
 - Frequent low-stakes checks become high-stakes if results are recorded and graded, at which point students optimize for the display rather than reveal what they do not know [-M]
 - Overhead is real: cycles cost instructional minutes, and short cycles run constantly can crowd out the sustained work they were meant to protect [~M]
 - Interpreting evidence in real time is a genuine expertise; novice teachers reliably see that students are struggling but not what they are struggling with [~M]
@@ -66,7 +66,7 @@ Two design consequences follow. The eliciting move has to be diagnostic rather t
 - **Lesson-boundary cycle** — an exit ticket read between lessons, with the next lesson's opening adjusted accordingly ([Exit Ticket](exit-ticket.md))
 - **Draft cycle** — the loop runs over a piece of work rather than a concept, with feedback between drafts ([Drafting and Feedback Cycles](drafting-and-feedback-cycles.md))
 - **Unit pre-assessment** — a diagnostic before teaching, used to skip what is already secure and pre-empt known misconceptions
-- **Student-run cycle** — learners self-assess against criteria and choose their own next task [Self Assessment Improves Self Regulated Learning](../claims/self-assessment-improves-self-regulated-learning.md) [+M]
+- **Student-run cycle** — learners self-assess against criteria and choose their own next task [Self-assessment has a small and inconsistent effect on self-regulated learning, and a larger one on self-efficacy](../claims/self-assessment-improves-self-regulated-learning.md) [+M]
 - **Elicitation format:** exit tickets, hinge-point multiple-choice questions, whiteboards, clickers, think-pair-share
 - **Response locus:** teacher-adjusted (reteaching), learner-adjusted (revision, self-regulation), or peer-adjusted (structured peer feedback)
 - **Technology-mediated:** adaptive platforms that adjust item difficulty from response data ([Adaptive Learning](../principles/adaptive-learning.md))

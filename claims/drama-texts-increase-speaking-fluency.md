@@ -43,8 +43,9 @@ True-experimental pretest–posttest study with 18 students per group at Hormozg
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Across 63 experimental studies, students taught with creative drama scored much higher on skill measures than students taught by other methods, with very uneven results between studies](creative-drama-large-effect-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Drama-based instruction did not significantly change students' speaking accuracy](drama-texts-no-accuracy-gain.md) — related
 - [Fluency and accuracy moved in opposite directions under drama-based instruction](fluency-accuracy-tradeoff-drama.md) — related
 - [The control group showed no significant change in speaking fluency from pre-test to post-test](control-group-no-fluency-change.md) — related

@@ -62,4 +62,3 @@ Multiple linear regression analysis (Table IV) with g as dependent variable and 
 ## Related Claims
 
 - [Normalized gain g is positively biased in favor of populations with higher pretest scores](normalized-gain-biased-favoring-high-pretest-populations.md) — related
-- [Normalized gain is correlated with pretest mean and pretest standard deviation while Cohen's d is not, indicating bias in favor of high pretest populations](g-correlated-with-pretest-statistics.md) — related

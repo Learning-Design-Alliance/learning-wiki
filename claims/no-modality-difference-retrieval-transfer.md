@@ -62,8 +62,9 @@ Open-ended transfer questions in the post-test, answered with materials availabl
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Video replacing static media (e.g., text) benefits learning more than video replacing a teacher](video-vs-static-media-stronger-than-vs-teacher.md) — the general claim this finding bears on, with the studies behind it
 - [Fifth and sixth graders showed higher delayed retention and lower cognitive load when learning science from videos than from illustrated texts](video-better-retention-lower-load-classroom.md) — related
 - [Decoding ability predicted retrieval, transfer, and retention, and interacted with modality so that video retention benefits were largest for children with weaker decoding](decoding-interaction-modality-retention.md) — related
 - [Reading comprehension predicted retrieval, transfer, and retention more strongly than decoding, with a weaker modality interaction favoring lower-comprehension children in retention](reading-comprehension-predicts-multimedia-learning.md) — related

@@ -43,8 +43,9 @@ Quasi-experiment with 85 low-intermediate Saudi EFL students (42 experimental, 4
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reading Strategy Instruction Improves Comprehension](reading-strategy-instruction-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [EFL preparatory students explicitly taught four reading comprehension strategies with short stories scored higher on a reading comprehension post-test than a non-randomised group following the regular syllabus, in a study with no pre-test](explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) — related
 - [Ethiopian EFL university students taught reading strategies gained significantly from pre-test to post-test but did not significantly outscore a class taught conventionally](strategy-instruction-significant-prepost-gain-efl.md) — related
 - [Vocabulary pre-teaching and pre-questioning produce no statistically significant difference in Saudi EFL college students' reading comprehension scores](no-difference-vocabulary-preteaching-prequestioning-saudi-efl.md) — related

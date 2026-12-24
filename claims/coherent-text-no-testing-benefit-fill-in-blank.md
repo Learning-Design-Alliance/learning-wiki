@@ -43,8 +43,11 @@ Experiment 1, a 2×2 between-subjects design (restudy vs. testing; 5-min vs. 1-w
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The argument that retrieval practice effects do not occur with materials high in element interactivity is contested, and the chapter judges its research base not convincing](whether-element-interactivity-limits-retrieval-practice-effects-is-contested.md) — the general claim this finding bears on, with the studies behind it
+
+- [Retention interval moderates the testing effect: effects are larger after a day or more than at shorter intervals, where individual studies vary from reliable to null or reversed](retention-interval-moderates-testing-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Practice-test and retention-test scores were lower in the experiment using scrambled facts than in the one using the coherent text (untested comparison across experiments)](coherence-disruption-lowered-recall-performance.md) — related
 - [For incoherent text presented as a list of facts, testing slows the rate of forgetting compared to restudy](incoherent-material-testing-slows-forgetting.md) — related
 - [Testing effect disappears for a coherent complex text but reappears, as reduced forgetting, when the same sentences are scrambled](testing-effect-disappears-coherent-text-reappears-scrambled.md) — a broader claim this one bears on

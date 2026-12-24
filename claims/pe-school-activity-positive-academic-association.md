@@ -43,11 +43,12 @@ Systematic review following PRISMA guidelines of studies from PubMed, Sportdiscu
 
 ## Discussion
 
-
 ## Learner Variables
 - [Physical Well-Being](../learner-variables/physical-wellbeing.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [A significant overall improvement in academic achievement was detected after physical activity programs compared with controls](pa-interventions-improve-overall-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Intervention studies show mixed effects: two of four found significant beneficial effects of physical education or school-based physical activity on academic performance](intervention-studies-mixed-effects.md) — related
 - [Classroom-based physical activity breaks show favorable associations with cognitive functioning, academic behaviors, and/or academic achievement in eight of nine studies, with 40% of associations positive and none negative](classroom-activity-breaks-favorable-associations.md) — related
 - [Meta-analyses of physical activity effects on youth cognition and academic performance show small effect sizes (0.1–0.3) with substantial heterogeneity](pa-metaanalyses-small-effects-high-heterogeneity.md) — a broader claim this one bears on

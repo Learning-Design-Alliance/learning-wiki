@@ -43,8 +43,9 @@ Randomised controlled study with 66 medical students (33 per group) comparing a 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Immersive virtual reality environments had a positive, medium effect (d = 0.526) on students' academic achievement](immersive-vr-medium-positive-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — a broader claim this one bears on
 - [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [Learner motivation and engagement (Kirkpatrick Level 1) were consistently high across technology-enhanced neuroanatomy interventions](tl-neuroanatomy-high-motivation-l1.md) — a broader claim this one bears on

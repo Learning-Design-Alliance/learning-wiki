@@ -58,8 +58,9 @@ Second-hand finding from the same section, attributed to Çelik et al. (2025): "
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Open access does not equalize benefit: MOOCs are disproportionately used by high-SES students, but social-belonging and value-affirmation interventions increased persistence and completion for students from less developed countries](mooc-ses-gap-belonging-intervention.md) — the general claim this finding bears on, with the studies behind it
 - [The UDMOOC reaches a learner demographic unlike typical MOOC cohorts, with a 42% completion rate](udmooc-reaches-underserved-demographics-42-percent-completion.md) — related
 - [Regional provider Edraak attracts younger learners, more females, and learners with lower education levels than global MOOC providers](edraak-attracts-younger-more-female-lower-education-learners.md) — related
 - [A discussion article on music education asserts that MOOC completion is typically under 10% and that embodied musical learning resists short video lectures and self-graded quizzes](moocs-low-completion-embodied-music-learning.md) — possibly the same claim (merge candidate)

@@ -45,6 +45,8 @@ Quasi-experiment without randomisation, 20 students in each of two schools, taug
 Problems in the article itself, found on checking this page against it: Table 4 prints t = 2.350 and 2.360 against a critical value of 1.960 yet calls them not significant, and those t values do not follow from the printed means and SDs (about 1.4 for 38 df).
 
 ## Related Claims
+
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](collaborative-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Six weeks of Joint Productive Activity instruction significantly improved Nigerian Junior Secondary II students' reading comprehension performance from pre-test to post-test](jpa-improves-reading-comprehension-pre-post.md) — related
 - [Traditional reading comprehension instruction produced no statistically significant pre-test to post-test improvement in the control group](traditional-method-no-significant-reading-gains.md) — related
 - [JPA lessons showed increased learner involvement and participation compared with passive traditional lessons](jpa-increases-learner-involvement-participation.md) — related

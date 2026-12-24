@@ -43,8 +43,9 @@ Randomized controlled trial: 36 video-group and 36 control-group students were e
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Video-based teaching interventions significantly improved surgical knowledge or skills in 14 of 22 included studies](video-based-surgical-education-improves-skills-14-of-22.md) — the general claim this finding bears on, with the studies behind it
 - [State anxiety scores show no significant relationship with ROM practice skill scores in either video or control group](no-correlation-state-anxiety-rom-skill.md) — related
 - [Video-assisted teaching does not significantly reduce nursing students' state anxiety before ROM practice compared with traditional teaching alone](video-assisted-teaching-no-anxiety-difference-rom.md) — related
 - [Video-assisted instruction improved CVC psychomotor skill performance one week after training, with large effect sizes](video-assisted-instruction-cvc-psychomotor-skills.md) — related

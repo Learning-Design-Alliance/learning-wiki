@@ -38,7 +38,7 @@ The systematic-phonics core is strongly supported: explicit, sequenced instructi
 
 What has not been isolated is the contribution of the multisensory element itself. Reviews of Orton-Gillingham-based programmes find that the studies almost never separate the multisensory component from the explicit, systematic, cumulative structure it travels with, so the effects attributed to "multisensory" are as consistent with the structure doing the work [~W]. This matters practically: a school choosing between a multisensory programme and a systematic non-multisensory one is choosing between a strongly supported thing and the same strongly supported thing with an unevaluated addition — not between an enhanced and a basic version.
 
-The addition is also frequently justified by an appeal to visual, auditory, and kinaesthetic learner types, which is not a defensible rationale — matching instruction to a diagnosed learner style yields no benefit [Learning Styles Matching Does Not Improve Learning](../claims/learning-styles-matching-does-not-improve-learning.md) [-S]. The defensible rationale is different and narrower: tracing and building slow the learner down at the point of grapheme–phoneme mapping and give an additional motor trace of a form that is easily confused visually.
+The addition is also frequently justified by an appeal to visual, auditory, and kinaesthetic learner types, which is not a defensible rationale — matching instruction to a diagnosed learner style yields no benefit [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](../claims/learning-styles-matching-does-not-improve-learning.md) [-S]. The defensible rationale is different and narrower: tracing and building slow the learner down at the point of grapheme–phoneme mapping and give an additional motor trace of a form that is easily confused visually.
 
 ### Context
 #### Requirements
@@ -56,7 +56,7 @@ The addition is also frequently justified by an appeal to visual, auditory, and 
 
 #### Constraints
 - The multisensory component is not separately evidenced; the systematic, explicit, cumulative structure it accompanies is where the demonstrated effect lies [~W]
-- Justifying the approach by learner "styles" is unsupported and can lead to withholding print-based instruction from learners labelled kinaesthetic [Learning Styles Matching Does Not Improve Learning](../claims/learning-styles-matching-does-not-improve-learning.md) [-S]
+- Justifying the approach by learner "styles" is unsupported and can lead to withholding print-based instruction from learners labelled kinaesthetic [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](../claims/learning-styles-matching-does-not-improve-learning.md) [-S]
 - Tactile materials can capture attention in their own right; sand, tiles, and manipulatives add extraneous processing when the activity becomes about the material [Cognitive Overload Degrades Learning](../claims/cognitive-overload-degrades-learning.md) [-M]
 - Slower per-correspondence than a purely visual-auditory routine, which matters when instructional time is the binding constraint [-M]
 - Phonics gains are strongest in the early years and for struggling readers; extending intensive decoding instruction to fluent readers displaces work on comprehension and vocabulary [~M]

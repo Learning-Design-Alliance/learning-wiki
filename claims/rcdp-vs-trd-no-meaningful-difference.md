@@ -42,10 +42,27 @@ Quasi-randomized comparative study of 164 interprofessional learners in 28 in-si
 
 > "While pre-post improvements in TEAM scores were generally higher in the RCDP group based on effect sizes, analysis did not indicate either debriefing approach as meaningfully improved over the other."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does rapid-cycle deliberate practice (stop, correct, repeat) beat traditional training or debriefing after the scenario?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **7 distinct studies** (6 causal, 1 design), `q2`–`q3`, 0 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Colman Nora 2024](https://doi.org/10.1186/s12909-024-05101-1) | q3 · causal · r2 | i? | this claim |
+| [Coelho Laila Pinto et al 2024](https://doi.org/10.31744/einstein_journal/2024ao0825) | q3 · causal · r2 | i? | [No significant differences between RCDP and PSD on time to chest compressions: no interact](no-rcdp-psd-difference-primary-outcome.md) (supports) |
+| [da Silva Gisele Cabral 2025](https://doi.org/10.1590/0034-7167-2024-0632) | q3 · causal · r2 | i? | [Both SWSP and RCDP significantly improve nursing students' knowledge of initial stroke car](swsp-rcdp-equal-knowledge-gains-stroke.md) (supports) |
+| Raper Jaron D. MD 2024 | q3 · causal · r2 | i? | [Teams of residents trained by rapid cycle deliberate practice paused compressions for less](rcdp-other-timed-acls-metrics-null.md) (qualifies) |
+| [Wang Xiaoxue 2024](https://doi.org/10.1080/07853890.2023.2301596) | q3 · causal · r2 | i? | [RCDP training yields significantly higher immediate post-training forceps operation scores](rcdp-higher-immediate-forceps-scores.md) (counts against); [RCDP and traditional teaching show no significant difference in forceps skill scores one y](rcdp-no-one-year-retention-advantage.md) (supports) |
+| [Xie Lichun 2025](https://doi.org/10.1186/s12909-025-08339-5) | q3 · causal · r2 | i? | [RCDP-trained residents perform air enema reduction with shorter procedural time and lower ](rcdp-shorter-time-lower-pressure.md) (counts against) |
+| [Agrawal 2026](https://doi.org/10.1038/s41390-025-04217-4) | q2 / q3 · design · r1 | i? | [In studies cited by a review of neonatal intubation training, residents taught with rapid ](rcdp-improves-neonatal-resuscitation-performance.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [Stop-and-go debriefing shows no significant difference from post-scenario debriefing in skill acquisition at four weeks in medical simulation training](stop-and-go-debriefing-no-skill-acquisition-difference.md) — the general claim this finding bears on, with the studies behind it
 - [RCDP trainees report higher satisfaction with debriefing and reflection, driving a higher overall SSE score, while confidence in independent operation does not differ](rcdp-higher-debriefing-reflection-satisfaction.md) — related
 - [RCDP pre-post TEAM score gains were generally higher than TRD gains, except on timely completion of tasks and positive morale](rcdp-larger-gains-except-two-items.md) — related
 - [Teamwork knowledge improved only minimally after either debriefing method, with a significant but small pre-post gain in the TRD group and a non-significant gain in the RCDP group](teamwork-knowledge-small-pre-post-gains.md) — related

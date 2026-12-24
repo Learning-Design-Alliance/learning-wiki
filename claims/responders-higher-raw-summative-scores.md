@@ -42,8 +42,9 @@ Observational quasi-experimental analysis of raw summative scores (prior to ince
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom testing (quizzing) significantly boosts student academic achievement to a medium extent (g = 0.499).](classroom-quizzing-medium-effect-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Adding corrective feedback to weekend quizzes improved student performance on identical summative examination items between the first and second course iterations](quiz-feedback-improved-exam-item-performance.md) — related
 - [Student agreement that weekly quizzes helped prepare for summative examinations rose from 35.8% to almost 80% after corrective feedback was added](quiz-helpfulness-ratings-rose-with-feedback.md) — related
 - [Dental students taught with software-facilitated teaching achieved good final-examination grades more often than students who did not receive it](software-facilitated-teaching-better-final-grades-dental-morphology.md) — related

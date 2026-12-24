@@ -43,5 +43,6 @@ The review reports, citing Nepi, Facondini, Nucci and Peru (2013), that students
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Inclusion in general is very unlikely to increase or decrease learning and psychosocial adjustment of children with special needs](inclusion-general-no-increase-or-decrease-learning-psychosocial.md) — the general claim this finding bears on, with the studies behind it

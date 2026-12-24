@@ -48,6 +48,8 @@ Correlation analysis between logged use of navigation elements (stop, start, spo
 
 ## Related Claims
 
+- [Several meta-analyses broadly agree that whether learner control helps depends on what learners control and under which conditions](learner-control-pace-versus-pedagogical.md) — the general claim this finding bears on, with the studies behind it
+
 - [Segmenting multimedia instruction into learner-paced segments improves retention and transfer performance with small-to-medium effects](segmenting-improves-multimedia-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Learners given static pictures made about four times as many navigation actions as learners given an animation, which the authors read as animations pacifying learners although the counts are not directly comparable](animations-pacify-learners-navigation-imbalance.md) — related
 - [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](learner-paced-beats-system-paced-complex-material.md) — reports the opposite

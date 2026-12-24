@@ -67,7 +67,7 @@ On the perception questionnaire, "28 (62.2%) participants disagreed" that readin
 ## Related Claims
 - [Viewing captioned instructional videos significantly improves EFL learners' overall language proficiency compared to viewing without captions.](captions-improve-language-proficiency-efl.md) — related
 - [EFL undergraduates in a class that watched captioned instructional videos scored higher on vocabulary tests than a class that watched the same videos without captions](captions-improve-vocabulary-acquisition-efl.md) — related
-- [Captioning second-language videos produces large benefits for comprehension and vocabulary acquisition](captioning-second-language-videos-large-benefits.md) — related
+- [Captions improve second-language learners' comprehension and vocabulary from video, by a large amount on average but with wide variation between studies](captioning-second-language-videos-large-benefits.md) — related
 - [Viewing captioned instructional videos does not significantly improve EFL learners' content comprehension compared to viewing without captions.](captions-no-effect-content-comprehension-efl.md) — related
 - [Most caption users activate captions for comprehension, and only a few intentionally use them for language learning](captions-used-for-comprehension-not-learning-survey.md) — related
 - [Most surveyed K-12 educators had never turned on captions despite frequently showing videos](educators-rarely-turn-on-captions.md) — related

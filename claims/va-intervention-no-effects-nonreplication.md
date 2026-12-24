@@ -43,7 +43,8 @@ Course-grade model testing the full UV × VA crossing in the four-semester exper
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there](self-affirmation-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Values affirmation reduced first-generation students' concern about their background for the course, closing the FG-CG gap by end of semester](va-reduces-fg-concern-about-background.md) — related
 - [Values affirmation shifted first-generation students' grade distribution from C's to B's, while continuing-generation students' distribution was unchanged](va-shifts-fg-grades-from-cs-to-bs.md) — reports the opposite

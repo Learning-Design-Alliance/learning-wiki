@@ -44,6 +44,7 @@ Forty-eight teachers were randomly assigned, 16 per group, to a ten-session blen
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Combining teaching methods (PBL + WeChat, CBL + WeChat, PBL + CBL) achieves better academic performance than single methods in Chinese resident training](combined-methods-better-academic-performance-residents.md) — the general claim this finding bears on, with the studies behind it
 - [Teachers given a ten-session course on teaching students with autism gained more in knowledge, self-efficacy and self-reported use of methods than untrained teachers, whether the course was purely behavioral or also covered socio-emotional approaches](blended-and-behavioral-pd-increase-teacher-knowledge-efficacy-use.md) — related

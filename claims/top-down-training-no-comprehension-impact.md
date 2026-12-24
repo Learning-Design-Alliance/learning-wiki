@@ -48,5 +48,5 @@ Experiment 2 posttest comprehension (scored out of 4) for 20 participants from t
 - [Isolated (bottom-up) vocabulary training was associated with lower comprehension on the transfer text than on the control text](bottom-up-training-lower-comprehension.md) — related
 - [In-context (top-down) vocabulary training improved adult ESL learners' reading fluency on a transfer text containing the trained words](top-down-training-improved-reading-fluency.md) — related
 - [Isolated (bottom-up) vocabulary training slowed adult ESL learners' oral reading of a transfer text containing the trained words relative to a control text](bottom-up-training-slower-transfer-text-reading.md) — related
-- [Vocabulary Instruction Improves Comprehension](vocabulary-instruction-improves-comprehension.md) — related
+- [Teaching word meanings improves comprehension of texts that contain those words, with little effect on standardised comprehension tests](vocabulary-instruction-improves-comprehension.md) — related
 - [The intervention produced no statistically significant effects on standardized measures of reading comprehension](no-transfer-to-standardized-reading-comprehension.md) — related

@@ -83,7 +83,7 @@ Peer interaction supports learning when it requires learners to actively constru
 
 ## The evidence by question
 - *Does class time spent with learners talking, explaining and discussing, rather than listening, change what they think about and understand, and does more talk alone do it?* [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](../claims/discussion-promotes-more-active-thought-than-lecture.md) [+S]
-- *What makes joint work fail: the task, group size and composition, or how members take part?* [Collaborative situations often fail to be productive in practice, so orchestrating collaboration is not simple](../claims/collaborative-situations-often-fail-productive.md) [~W]
+- *What makes joint work fail: the task, group size and composition, or how members take part?* [One presentation asserts, without data, that collaborative situations often fail to be productive](../claims/collaborative-situations-often-fail-productive.md) [~W]
 
 ## Related Elements
 - [Peer Teaching](peer-teaching.md) — the strongest form of peer interaction; explaining to a peer forces the elaboration that produces learning

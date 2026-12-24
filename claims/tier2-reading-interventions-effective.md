@@ -62,8 +62,9 @@ Tier 2 study by Chambers et al. (Table 7): certified teachers delivered 45-min s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Tier 2 type reading interventions in grades K-3 show a moderate positive effect on standardized measures of foundational reading skills (mean ES = 0.49)](tier2-standardized-foundational-skills-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Tier 3 intensive RtI reading interventions show significant effects in some studies, including an advantage for upside-down RTI over regular RTI](tier3-intensive-reading-intervention-effects.md) — related
 - [First graders assigned to Dynamic RTI scored significantly higher on spring reading outcomes than students assigned to Typical RTI, with a moderate effect size of .36](dynamic-rti-beats-typical-rti-spring-reading.md) — related
 - [Two years of multicomponent fluency intervention produced greater word-reading and fluency growth than one year or control, with no comprehension differences](two-year-fluency-intervention-greater-word-reading-growth.md) — related

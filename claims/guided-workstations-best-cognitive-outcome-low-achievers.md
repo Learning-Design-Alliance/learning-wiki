@@ -62,8 +62,9 @@ Wilcoxon within-group comparisons across all three instruction groups (e.g., G2 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The learning stations technique has a large positive effect on academic achievement compared to traditional teaching](learning-stations-large-effect-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Regular-level (R) low achievers achieved significantly higher actual and persistent learning success in guided workstations than in both conventional workstations and teacher-centered lessons](r-students-guided-beats-both-alternatives.md) — a narrower finding that bears on this claim
 - [For higher-level (H) low achievers, guided workstations beat conventional workstations but matched teacher-centered instruction in short- and long-term learning](h-students-guided-versus-teacher-centered-equal.md) — reports the opposite
 - [Within guided learning at workstations, regular-level (R) and higher-level (H) low achievers achieved similar actual and persistent learning success despite lower R pre-knowledge](guided-workstations-equal-r-h-learning-success.md) — related

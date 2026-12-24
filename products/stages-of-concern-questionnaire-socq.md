@@ -39,7 +39,7 @@ A 35-item Likert self-report instrument developed by Loucks and colleagues withi
 - [Individual teachers' concern profiles vary widely and can diverge from group trends during implementation](../claims/individual-concern-profiles-vary-widely.md) [+W]
 - [Anticipating a workshop versus having prior workshop experience differentiates teachers' concern profiles](../claims/prior-workshop-experience-differentiates-concerns.md) [+W]
 - [After a two-week SCIS workshop, participants' concerns were lower at the early stages and higher at the later stages than before it, with no comparison group](../claims/workshop-shifts-concerns-toward-user-profile.md) [+W]
-- [Teachers' concerns follow a developmental trend from lower to higher stages during curriculum implementation](../claims/stages-of-concern-developmental-trend.md) [+W]
+- [In one year-long study of thirty elementary teachers using a new science curriculum, concerns showed a general developmental trend](../claims/stages-of-concern-developmental-trend.md) [+W]
 
 ## Related Products and Programmes
 -
@@ -85,7 +85,7 @@ The SoCQ is a Likert-type instrument developed to measure the seven hypothesized
 - [Individual teachers' concern profiles vary widely and can diverge from group trends during implementation](../claims/individual-concern-profiles-vary-widely.md) [+W]
 - [Anticipating a workshop versus having prior workshop experience differentiates teachers' concern profiles](../claims/prior-workshop-experience-differentiates-concerns.md) [+W]
 - [After a two-week SCIS workshop, participants' concerns were lower at the early stages and higher at the later stages than before it, with no comparison group](../claims/workshop-shifts-concerns-toward-user-profile.md) [+W]
-- [Teachers' concerns follow a developmental trend from lower to higher stages during curriculum implementation](../claims/stages-of-concern-developmental-trend.md) [+W]
+- [In one year-long study of thirty elementary teachers using a new science curriculum, concerns showed a general developmental trend](../claims/stages-of-concern-developmental-trend.md) [+W]
 
 ## Related Elements
 

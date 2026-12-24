@@ -63,8 +63,9 @@ Experiment 1 Batman/boat versus rain/cart momentum pair: Table 1 shows significa
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Introductory students can reproduce a just-studied solved isomorphic problem yet still fail to transfer that learning to a three-step isomorphic quiz problem](reproduction-does-not-imply-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Physics learning is context-dependent: beginning students may not map a principle learned in one context (spinning ballerina) onto an isomorphic problem in another context (collapsing neutron star)](context-dependence-physics-transfer.md) — related
 - [When both questions of an all-conceptual IPP are given, performance often improves compared with giving only one question (H4 supported)](all-conceptual-pairs-improve-performance.md) — a broader claim this one bears on
 - [Robust misconceptions about friction prevent transfer from isomorphic problems not involving friction to those involving friction (H5 supported)](friction-misconceptions-block-transfer.md) — related

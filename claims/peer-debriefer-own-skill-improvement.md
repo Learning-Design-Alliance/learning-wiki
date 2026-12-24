@@ -46,5 +46,5 @@ Primary outcome analysis of the randomized trial: the 20 peer debriefers average
 
 ## Related Claims
 - [Non-technical skill gains from simulated crisis scenarios with debriefing are retained for at least two months](debriefing-skill-gains-retained-two-months.md) — related
-- [Medical students' non-technical skills in simulated crises rose after both peer-led and instructor-led debriefing, with no significant difference between them](peer-led-debriefing-as-effective-as-instructor-led.md) — related
+- [Medical students' performance in simulated crises does not differ significantly between peer-led and instructor-led debriefing](peer-led-debriefing-as-effective-as-instructor-led.md) — related
 - [Debriefing is a critical component of learning in simulation-based education, consistent with prior randomized trials of observer versus active roles](debriefing-critical-component-simulation-learning.md) — a broader claim this one bears on

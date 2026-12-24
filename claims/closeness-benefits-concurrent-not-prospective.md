@@ -43,8 +43,9 @@ Within-time covariation results (Table 4) showed closeness related to engagement
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Positive teacher–student relationships are associated with greater student engagement and, more weakly, with achievement](teacher-student-relationships-improve-engagement.md) — the general claim this finding bears on, with the studies behind it
 - [Low self-regulation (inattention and impulsivity) at kindergarten entry predicts greater teacher-child conflict by kindergarten spring, and this effect persists into first grade](low-self-regulation-predicts-teacher-conflict-persisting.md) — related
 - [Kindergarten teacher-child conflict and low self-regulation jointly predict decreases in school engagement, which in turn predicts first-grade academic competence](conflict-and-self-regulation-reduce-engagement-then-competence.md) — related
 - [Teacher-child conflict does not predict subsequent increases in children's inattention and impulsivity, contradicting a bidirectional transaction](no-bidirectional-conflict-to-self-regulation-effect.md) — related
@@ -53,5 +54,5 @@ Within-time covariation results (Table 4) showed closeness related to engagement
 - [Cross-lagged panel models revealed robust support for four transactional models of teacher- and student-reported closeness and teacher-reported conflict and dependency](four-transactional-models-closeness-conflict-dependency.md) — related
 - [Student-teacher closeness, conflict and dependency, students' motivation, and academic achievement inform each other across the elementary grades](transactional-relations-motivation-relationships-achievement-k6.md) — related
 - [All three student–teacher relationship dimensions at age 5 are positively associated with educational performance at ages 6–8](strs-dimensions-predict-educational-performance.md) — related
-- [Conflict with teachers after the transition directly undermines subsequent academic achievement, and low achievement predicts increased later conflict with teachers](teacher-conflict-undermines-achievement.md) — related
+- [Conflict with teachers after a school transition predicts lower later achievement, and low achievement predicts more later conflict, while closeness to teachers has no unique effect on later achievement or well-being](teacher-conflict-undermines-achievement.md) — related
 - [Teachers delivering Papilio-6to9 report closer relationships with pupils than waiting-control teachers, but no less conflict](papilio-6to9-teachers-report-closer-relationships-with-pupils.md) — related

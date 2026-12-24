@@ -43,7 +43,8 @@ The commentary reports a study comparing problem solving with example study afte
 
 ## Discussion
 
-
 ## Related Claims
+
+- [No testing effect was found for acquiring problem-solving skills through worked example study across eight experiments](testing-effect-absent-worked-example-study.md) — the general claim this finding bears on, with the studies behind it
 - [Retrieval practice improves delayed but not immediate performance, consistent with a desirable-difficulties explanation](retrieval-practice-delayed-not-immediate-benefit.md) — related
 - [Micro productive failure (problem solving before instruction) improved sixth-graders' isomorphic algebraic procedural problem solving, with the advantage stable across one-day and one-week delays](micro-productive-failure-improves-isomorphic-procedural-problems.md) — related

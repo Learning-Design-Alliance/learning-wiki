@@ -44,8 +44,9 @@ Bias analysis across the 300 responses (Results section 4.4, Table 5): Fs+CoT to
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Eighteen LLMs differed in how strictly they graded programming submissions, and all gave lower average grades than the teachers](llms-differ-liberal-restrictive-balanced-grading-styles.md) — the general claim this finding bears on, with the studies behind it
 - [Under single-pass deployment, Fs+CoT prompting yields the strongest agreement with teacher mean scores for music-analysis essay scoring (r = 0.795, ICC (2,1) = 0.657)](fscot-strongest-teacher-agreement-run1.md) — related
 - [RAG prompting shows systematic leniency, over-scoring relative to teacher mean scores in all four rubric dimensions (total bias = 1.787)](rag-systematic-leniency-overscoring.md) — a narrower finding that bears on this claim
 - [Self-Consistency is the most reproducible strategy across repeated runs yet agrees less with teacher mean scores than Fs+CoT does (ICC (2,1) = 0.537 against 0.657)](sc-repeatable-but-weaker-agreement.md) — related

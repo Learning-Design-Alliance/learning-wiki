@@ -49,6 +49,8 @@ Problems in the article itself, found on checking this page against it: Two prin
 - [Morphological Awareness](../learner-variables/morphological-awareness.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](morphological-instruction-improves-literacy.md) — the general claim this finding bears on, with the studies behind it
 - [Pre-to-post improvement in Basque reading comprehension and morphological awareness did not differ between high- and low-exposure students when intervention and control classes were pooled](equal-intervention-gains-regardless-of-exposure.md) — related
 - [Morphological awareness and reading comprehension are strongly correlated in Basque](ma-reading-comprehension-correlation-basque.md) — related
 - [A class given six weeks of explicit morphological instruction did not gain significantly more in reading comprehension than comparison classes](no-significant-reading-comprehension-gains.md) — related

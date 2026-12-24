@@ -23,7 +23,7 @@ sources:
 # Least Restrictive Environment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 28 claims (13 for, 13 mixed, 2 against) · 18 studies (7 associational, 4 causal, 3 quant-synthesis, 3 qualitative, 1 theoretical), `q1`–`q4` · 3 of 18 report an effect size · 26 claims rest on one study
+> **Evidence** · 30 claims (14 for, 14 mixed, 2 against) · 19 studies (7 associational, 5 causal, 3 quant-synthesis, 2 qualitative, 1 review, 1 theoretical), `q1`–`q4` · 3 of 19 report an effect size · 28 claims rest on one study
 
 ## Conditional relationship
 
@@ -129,6 +129,8 @@ Populations, outcomes and designs differ across these claims (children with spec
 ## The evidence by question
 
 - *Does placing children with special educational needs in inclusive rather than segregated settings change their learning and psychosocial adjustment?* [Inclusion in general is very unlikely to increase or decrease learning and psychosocial adjustment of children with special needs](../claims/inclusion-general-no-increase-or-decrease-learning-psychosocial.md) [~M]
+- *Does including students with disabilities hold back their classmates?* [Reviews of inclusion disagree about its outcomes compared with segregated settings: some find no significant difference and one reports a large positive effect](../claims/inclusion-peers-not-harmed-sen-outcomes-inconsistent.md) [+M]
+- *Does where a student with disabilities is placed depend on district and state policy rather than on the student?* [Initial kindergarten placement was driven by district-level policy rather than children's developmental level, with no correspondence between preschool outcome quartile and placement](../claims/placement-stability-district-policy-driven.md) [~W]
 
 ## Further evidence, not yet read against this model
 

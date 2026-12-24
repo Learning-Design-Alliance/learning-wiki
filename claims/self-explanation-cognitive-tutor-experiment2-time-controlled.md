@@ -63,8 +63,9 @@ Orthogonal planned comparison on learning gains in Experiment 2 found the condit
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-explanation prompts beat unguided studying for equal time, but show no overall advantage over instructional explanations and can be weaker than repeated testing](instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) — the general claim this finding bears on, with the studies behind it
 - [Explanation-condition students solved half as many tutor problems as Problem-Solving students while spending equal time, yet did no worse on post-test Answer items](answer-items-no-difference-self-explanation-tutor.md) — related
 - [In Experiment 1, geometry students required to explain their steps with a Cognitive Tutor improved significantly more from pretest to post-test than students in a Problem-Solving condition](self-explanation-cognitive-tutor-experiment1-gains.md) — related
 - [Static self-explanation prompts in the Geometry Cognitive Tutor produced greater gains on Reason and Not Enough Info test items than problem-solving practice alone](self-explanation-prompts-geometry-tutor-robust-learning.md) — possibly the same claim (merge candidate)

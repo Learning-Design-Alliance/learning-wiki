@@ -43,8 +43,9 @@ An experimental study with 57 preservice teachers found that the model-based sup
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports, citing Chernikova and colleagues, that simulations of professional situations such as classroom interactions are beneficial in teacher training](simulations-of-professional-situations-beneficial-teacher-training.md) — the general claim this finding bears on, with the studies behind it
 - [Model-based support provided numerical advantages over using the AI-powered virtual student agent alone for teaching knowledge and skills](model-based-support-numerical-advantage-over-agent-only.md) — related
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — a broader claim this one bears on
 - [All participants reported higher teaching self-efficacy after the teaching-simulation training](teaching-simulation-training-raises-self-efficacy.md) — related

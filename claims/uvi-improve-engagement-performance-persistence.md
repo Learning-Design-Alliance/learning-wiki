@@ -51,7 +51,7 @@ Narrative review attributing this finding to Harackiewicz et al. (2016) and subs
 ## Related Claims
 - [Interest-enhancing strategies predict persistence for students lower in conscientiousness but not those higher in conscientiousness](conscientiousness-moderates-interest-regulation-persistence.md) — related
 - [UVIs are more effective when students generate their own examples of utility, invest more engagement, and are given choices](uvi-generated-examples-choice-moderators.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [Performance benefits of UVIs may be limited to the perceived-useful content unless usefulness generalizes or interest develops](uvi-performance-benefits-context-limited.md) — related
 - [College students who put a motivation problem down to lack of value and interest report lower intention to take more classes in the field](value-interest-attributions-predict-attrition-intention.md) — related
 - [Attribution reframing interventions improved outcomes for struggling students (review-reported)](attribution-reframing-improves-struggling-student-outcomes.md) — related

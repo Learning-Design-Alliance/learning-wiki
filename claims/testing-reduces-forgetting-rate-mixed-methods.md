@@ -100,8 +100,9 @@ Binomial sign test on Experiment 3 individual power-function fits (44 subjects):
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Retention interval moderates the testing effect: effects are larger after a day or more than at shorter intervals, where individual studies vary from reliable to null or reversed](retention-interval-moderates-testing-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Repeated retrieval practice alters the rate at which learned items are forgotten, according to learn-to-criterion studies and forgetting-curve analyses the chapter reviews](repeated-retrieval-alters-the-rate-of-forgetting.md) — a broader claim this one bears on
 - [For incoherent text presented as a list of facts, testing slows the rate of forgetting compared to restudy](incoherent-material-testing-slows-forgetting.md) — possibly the same claim (merge candidate)
 - [For a highly coherent text, taking a fill-in-the-blank practice test yields no retention benefit and does not slow forgetting compared to restudy](coherent-text-no-testing-benefit-fill-in-blank.md) — related

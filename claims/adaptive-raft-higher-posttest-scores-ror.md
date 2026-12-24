@@ -44,8 +44,9 @@ Controlled experiment with 30 university students randomly assigned 15 per condi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Increasing-difficulty training benefited transfer when difficulty increased adaptively but cost transfer when increased in fixed steps](id-adaptive-benefit-fixed-cost.md) — the general claim this finding bears on, with the studies behind it
 - [Within-condition learning gains appeared only in the adaptive condition: RAFT scores rose significantly pre- to post-test while RoR showed no significant improvement](within-condition-gains-only-raft.md) — related
 - [After experiencing both trainers, most students judged RAFT more effective and rated it higher on engagement and feedback](student-preferences-favor-raft.md) — related
 - [Difficulty values for all 15 students in the RAFT condition rose from the novice range to the intermediate range during training, measured within that group from start to end](raft-difficulty-trajectories-novice-to-intermediate.md) — related

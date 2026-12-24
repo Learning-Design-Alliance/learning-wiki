@@ -65,7 +65,7 @@ Authors' interpretation (type e) offered in the results and discussion, contrast
 
 
 ## Related Claims
-- [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — a broader claim this one bears on
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](collaborative-learning-improves-outcomes.md) — a broader claim this one bears on
 - [Students across competitive-preference levels reported enjoying the Kahoot activities consistently throughout the semester, with no detectable wear-out effect](kahoot-enjoyment-stable-across-groups-and-time.md) — reports the opposite
 - [Students strongly oppose preassigned teams and value autonomy in review game participation](review-game-team-autonomy.md) — reports the opposite
 - [About two-thirds of surveyed students disagreed that they had prepared less for the collaborative exam than for individual examinations](whisper-exam-preparation-effort-comparable.md) — related

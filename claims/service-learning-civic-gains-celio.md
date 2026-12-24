@@ -41,11 +41,12 @@ The review's ethical-category synthesis attributes this meta-analytic evidence t
 
 ## Discussion
 
-
 ## Learner Variables
 - [Civic Mindedness](../learner-variables/civic-mindedness.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Undergraduates in service-learning courses had better learning outcomes than comparison students across 11 quasi-experimental studies (d = .332)](service-learning-positive-effect-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Service-learning is reported to improve students' self-efficacy, self-esteem and social responsibility, but controlled school studies give mixed and often unreliable results](service-learning-improves-civic-and-personal-outcomes.md) — related
 - [Service-Learning in higher education is reported to foster pro-social attitudes, civic engagement, well-being, and competences beyond mastery of a body of knowledge](sl-pathways-attitudes-competences-wellbeing.md) — related
 - [Service-Learning significantly increases student teachers' socioeducational commitment, including awareness of social justice and socioeducational action](service-learning-increases-socioeducational-commitment.md) — related

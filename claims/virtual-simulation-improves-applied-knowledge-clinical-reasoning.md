@@ -43,10 +43,11 @@ Random-effects meta-analysis of ten RCTs measuring applied knowledge outcomes (e
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Virtual patients and traditional education show no significant difference in knowledge outcomes (pooled SMD=0.11, 95% CI −0.17 to 0.39)](vp-traditional-knowledge-no-difference.md) — the general claim this finding bears on, with the studies behind it
 - [VSP training produced significantly greater improvement in total virtual clinical reasoning training system test scores than traditional teaching](cl-vsp-greater-vsp-system-total-score-gains.md) — related
 - [Meta-analysis of RCTs finds no significant effect of simulation training on factual knowledge about suicide](simulation-no-knowledge-effect-rct-meta.md) — reports the opposite
-- [Virtual patients more effectively improve skills than traditional education (pooled SMD=0.90)](vp-traditional-skills-advantage.md) — related
+- [Virtual patients improve clinical skills more than traditional education on average (pooled SMD 0.90), but results vary widely and some trials find no difference](vp-traditional-skills-advantage.md) — related
 - [Virtual simulation improves skills demonstration (clinical performance show-how) compared with control groups](virtual-simulation-improves-skills-demonstration.md) — related
 - [Virtual patient simulations show mixed effects: improved diagnostic accuracy in one trial, no advantage over video teaching in another, and short-lived knowledge gains](virtual-patients-mixed-psychiatry.md) — related

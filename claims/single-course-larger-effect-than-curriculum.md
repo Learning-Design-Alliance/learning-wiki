@@ -43,8 +43,9 @@ CHE-model moderator analysis of implementation level. The authors report "a mode
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student-centered, problem-driven learning has a small, positive, heterogeneous effect on students' motivation compared to teacher-centered instruction (d = 0.498)](problem-driven-learning-small-positive-effect-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Problem-driven learning shows larger motivation effects in healthcare and STEM domains than in other academic domains](domain-moderator-healthcare-stem-larger.md) — related
 - [Creating products as part of problem-driven learning does not change its effect on motivation](product-creation-no-motivation-difference.md) — related
 - [Problem-driven learning shows significantly smaller effects on students' reasons for studying than on other motivation constructs](reasons-for-studying-smaller-effect.md) — related

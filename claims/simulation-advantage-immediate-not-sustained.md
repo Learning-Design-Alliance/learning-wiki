@@ -86,11 +86,13 @@ The authors contrast this non-persistence with earlier simulation studies where 
 
 ## Discussion
 
-
-
 ## Related Claims
 
-- [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Meta-analysis attributes a medium effect of ICT use on learning that dissipates and vanishes in studies assessing intervals longer than a year](ict-learning-medium-effect-vanishes-beyond-one-year.md) — the general claim this finding bears on, with the studies behind it
+
+- [Fourth- and fifth-graders taught to design unconfounded experiments with physical or virtual materials did not differ reliably when the instruction was the same](physical-virtual-materials-equal-cvs-learning.md) — the general claim this finding bears on, with the studies behind it
+
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](physical-experience-enhances-science-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [Manipulatives Improve Math Learning](manipulatives-improve-math-learning.md) — the general claim this finding bears on, with the studies behind it
 

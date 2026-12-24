@@ -13,7 +13,7 @@ generated:
 # Metacognition
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 552 claims (270 for, 252 mixed, 30 against) · 303 studies (154 causal, 64 associational, 34 review, 15 theoretical, 14 quant-synthesis, 14 qualitative, 8 design), `q1`–`q4` · 102 of 303 report an effect size · 542 claims rest on one study
+> **Evidence** · 551 claims (269 for, 252 mixed, 30 against) · 303 studies (154 causal, 64 associational, 34 review, 15 theoretical, 14 quant-synthesis, 14 qualitative, 8 design), `q1`–`q4` · 102 of 303 report an effect size · 540 claims rest on one study
 
 ## Description
 Metacognition is knowledge about, and the ability to regulate, one's own cognitive processes — realistically judging how difficult a task will be, monitoring whether a strategy is working, and adjusting accordingly. It is closely related to, but distinct from, [Executive Function Development](executive-function-development.md): executive function is the underlying capacity to control and coordinate cognition, while metacognition is specifically the learner's own knowledge *about* that cognition and the strategies available to direct it.
@@ -446,7 +446,6 @@ A rough age-8 inflection point has been observed in some longitudinal work: stra
 - [Providing a standard answer to compare against improves the accuracy of students' retrospective monitoring judgments](../claims/answer-standard-improves-retrospective-monitoring.md) [+W]
 - [In Experiment 1, the extent of informative interleaving did not correlate with category assignment performance, which the authors interpret as a utilization deficiency](../claims/spontaneous-interleaving-no-performance-correlation-exp1.md) [~W]
 - [Learners associate higher effort with less effective study strategies, indicating negative connotations of effort](../claims/learners-associate-effort-with-ineffective-strategies.md) [+W] — attached 2026-10-21 from Scheiter et al. (2020), which proposed "Effort appraisals are a type of metacognitive judgment that may be prone to biases through heuristic cue utilization".
-- [Training a cognitive learning strategy together with metacognitive regulation gives preliminary evidence of far transfer to effort regulation (Wirth et al., 2025)](../claims/far-metacognitive-transfer-effort-regulation.md) [+W]
 - [Heuristic cues — response time, familiarity, problem complexity, and context reinstating — guide opting-out decisions](../claims/heuristic-cues-guide-opting-out.md) [~W]
 - [Self-regulated dropping of already-known items during restudy conferred no significant learning advantage and was sometimes mildly detrimental](../claims/dropping-known-items-no-learning-advantage.md) [~W]
 - [Certainty predicts diagnostic performance; mental effort adds no predictive value beyond certainty](../claims/certainty-predicts-performance-effort-adds-nothing.md) [~W]
@@ -598,7 +597,7 @@ A rough age-8 inflection point has been observed in some longitudinal work: stra
 
 ## The evidence by question
 
-- *Can learners' own monitoring be trusted, and can it be trained?* [Self Assessment Accuracy Is Low Without Training](../claims/self-assessment-accuracy-is-low-without-training.md) [+S]
+- *Can learners' own monitoring be trusted, and can it be trained?* [Students' self-assessments vary widely in accuracy, and studying modeled examples of self-assessment makes them more accurate](../claims/self-assessment-accuracy-is-low-without-training.md) [+S]
 - *Does working with AI make learners' judgments of their own knowledge, effort and performance less accurate, and what restores them?* [Access to AI advice roughly doubled reported confidence in answers in one experiment](../claims/ai-access-inflates-confidence.md) [+M]
 
 ## Related Theories

@@ -48,7 +48,7 @@ Experiment 1: 63 undergraduates randomly assigned to a test-and-study condition 
 - [Attempting to answer pretest questions produces better retention than memorizing the same questions without attempting answers](attempting-answers-beats-memorizing-questions.md) — related
 - [The pretesting effect persists when attention is directed via bolded keywords in both conditions](pretesting-effect-persists-with-bolded-keywords.md) — a narrower finding that bears on this claim
 - [The pretesting effect persists when attention to key content is equated by italicizing tested sentences in both conditions](pretesting-effect-persists-with-italicized-attention-control.md) — a narrower finding that bears on this claim
-- [Pretesting enhances learning](pretesting-enhances-learning.md) — possibly the same claim (merge candidate)
+- [Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong](pretesting-enhances-learning.md) — possibly the same claim (merge candidate)
 - [Pretesting before instruction enhances learning of subsequently presented material even when pretest answers are wrong, with multiple-choice pretesting more effective than cued-recall pretesting](pretesting-enhances-learning-mc-beats-cued-recall.md) — possibly the same claim (merge candidate)
 - [Generating answers before searching online improves recall of searched information compared with immediate searching](thinking-before-googling-improves-recall.md) — related
 - [Retrieval Failure Reduces Benefit](retrieval-failure-reduces-benefit.md) — related

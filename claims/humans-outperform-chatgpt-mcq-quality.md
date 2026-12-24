@@ -63,8 +63,9 @@ Same Cheung et al. comparison reported in the review: AI generation of 50 MCQs t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [AI-generated assessment items frequently need faculty correction, supporting AI as a draft generator within quality assurance](genai-assessment-items-draft-generator-quality-assurance.md) — the general claim this finding bears on, with the studies behind it
 - [All reviewed studies presented faulty LLM-generated questions deemed inappropriate for medical exams](all-studies-faulty-llm-mcqs.md) — related
 - [Chat-GPT generated more valid physiology MCQs than Bard and Bing, but at a lower difficulty level](chatgpt-more-valid-lower-difficulty-than-bard-bing.md) — related
 - [Faculty-generated SBMCQs met all three ideal item-analysis criteria more often than ChatGPT-generated SBMCQs (19 vs. 9 of 40)](faculty-sbmcqs-outperform-chatgpt-ideal-criteria.md) — possibly the same claim (merge candidate)

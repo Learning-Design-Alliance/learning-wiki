@@ -45,8 +45,9 @@ Anonymous, voluntary Likert survey (1–10 scale) of three UACOM-T classes prior
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Residents taught with integrated clinical pathways and cases rated the teaching higher for learning interest, disease comprehension and clinical reasoning, but not for research awareness or communication](integrated-teaching-approach-survey-mixed.md) — the general claim this finding bears on, with the studies behind it
 - [Intervention Class Preferred Self Directed Format](intervention-class-preferred-self-directed-format.md)
 - [Students in accelerated 18-month pre-clerkship curricula reported significantly lower perceived time for wellness than the 24-month class](accelerated-preclerkship-lower-perceived-wellness.md) — related
 - [USMLE Step 1 class-average scores did not differ significantly between the spiral-curriculum class and the control classes](step1-scores-no-significant-class-difference.md) — related

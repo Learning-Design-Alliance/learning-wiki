@@ -43,8 +43,11 @@ Overall conclusion of the randomized trial in which the experimental group recei
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review of 42 nursing studies judged simulation as good as or better than its comparison in every study, although some individual measures favoured less simulation](no-study-worse-for-simulation.md) — the general claim this finding bears on, with the studies behind it
+
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](physical-experience-enhances-science-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Replacing one hour of live-model scanning with SonoSim simulator training per session produced no significant difference on a 30-item written ultrasound exam](simulator-substitution-no-written-exam-difference.md) — related
 - [Simulator substitution produced no significant difference on a 16-point practical image-acquisition exam](simulator-substitution-no-practical-exam-difference.md) — related
 - [Ultrasound novices reach physician-level accuracy (RAI) in second-trimester standard plane acquisition after 8 hours of simulator-based training](sim-ut-novices-reach-physician-accuracy-8-hours.md) — related

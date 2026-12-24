@@ -43,8 +43,9 @@ In two senior secondary schools in Borno State, Nigeria, 104 first-year students
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [Students taught agricultural science with the demonstration method achieved significantly higher post-test scores than students taught with the conventional lecture method](demonstration-method-higher-achievement-than-lecture.md) — related
 - [Junior secondary students taught Basic Science with a self-regulated learning approach scored higher than conventionally taught students in another school, with no reliable difference in the advantage between boys and girls](no-method-gender-interaction-basic-science.md) — related
 - [Concept mapping teaching produced significantly higher biology achievement than lecture method among Nigerian Senior Secondary II students](concept-mapping-beats-lecture-biology-achievement.md) — related

@@ -48,4 +48,4 @@ Observational coding of 210 teacher intervals in one undergraduate mathematics d
 ## Related Claims
 - [Active listening was the most common individual student communicative activity in the analysed lesson, with marked individual differences between the three students](active-listening-most-common-student-activity.md) — related
 - [Distinct situational stress changes co-occurred with conflict situations while presenting and communicating mathematical problems](stress-peaks-cooccur-conflict-presenting.md) — related
-- [Positioning students as sources increases productive participation in science discourse](positioning-students-as-sources-increases-productive-participation-in-science-discourse.md) — related
+- [In one lower-secondary genetics class, most of the everyday resources that students brought into talk came up in exchanges among several participants](positioning-students-as-sources-increases-productive-participation-in-science-discourse.md) — related

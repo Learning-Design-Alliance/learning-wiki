@@ -43,11 +43,12 @@ The review reports, citing cognitive research summaries, the two quantified limi
 
 ## Discussion
 
-
 ## Learner Variables
 - [Working Memory](../learner-variables/working-memory.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Normal adults typically can keep in mind only about 3 or 4 items, a limit replicated across many methods](adult-working-memory-limit-3-4-chunks.md) — the general claim this finding bears on, with the studies behind it
 - [Working memory slots are unlimited for relationships quickly recallable from long-term memory but very limited for other data](wm-unlimited-for-recallable-relationships.md) — related
 - [Cognitive Load Theory has traditionally used slot-based working memory capacity models](clt-traditionally-used-slot-models.md) — a broader claim this one bears on
 - [Two subsets of rational-number CCS items demand working memory capacities of 4 or 5 units respectively](rational-number-item-subsets-capacity-demands.md) — related

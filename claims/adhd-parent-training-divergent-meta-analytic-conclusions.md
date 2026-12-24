@@ -65,7 +65,7 @@ The review's interpretation of why Zwi et al. (2011) concluded parent training e
 
 ## Related Claims
 - [Mean effect sizes across the 13 reviewed meta-analyses ranged from -.11 to .57](mean-effect-sizes-range-negative-11-to-57.md) — related
-- [Behavioral parent training yields its strongest proximal effect on parenting behaviors (SMD = 0.70, parent rater) among ADHD psychosocial treatments](behavioral-parent-training-parenting-behaviors-smd-070.md) — related
+- [Behavioral parent training improves parenting behaviors, by more in parents' own ratings (SMD 0.70) than in observations (0.41)](behavioral-parent-training-parenting-behaviors-smd-070.md) — related
 - [Behavioral interventions decrease negative parenting in ADHD, with a probably blinded effect (SMD 0.43) that became nonsignificant in no-/low-medication trials](behavioral-interventions-decrease-negative-parenting-adhd.md) — related
 - [Psychosocial interventions for ADHD show a small positive overall weighted average effect (SMD = 0.26) in between-group studies, with substantial heterogeneity](adhd-interventions-overall-smd-026.md) — related
 - [Behavioral interventions improve social skills (SMD 0.47) and academic achievement (SMD 0.28) by most proximal measures, often via specialized packages, pending blinded confirmation](behavioral-interventions-social-skills-academic-proximal.md) — related

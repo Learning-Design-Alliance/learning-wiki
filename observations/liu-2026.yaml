@@ -1,0 +1,902 @@
+# Liu (2026): a semester of property law taught with a generative AI platform (iFlytek Spark)
+# against conventional teaching, 180 third-year law students at one Chinese university.
+#
+# A mixed-methods study whose quantitative part the article calls quasi-experimental with
+# non-equivalent control groups; that is the family recorded. Intact class sections, not students,
+# formed the groups, and different instructors taught them. The number of sections is not printed.
+#
+# The claims on the wiki rest mainly on the qualitative and usage-log findings, so those are
+# recorded beside the outcome tests. Usage percentages overlap and their base is not stated.
+# The article prints two values for variance explained in legal reasoning (68% in the results,
+# R2 = .72 in the integrated analysis), so neither is recorded. Mean ages are printed per group only
+# and stay in the population prose. No delayed post-test was given.
+
+schema_version: 2
+
+study:
+  key: liu-2026
+  citation: 'Liu, H. (2026). AI-enhanced legal pedagogy: a case study of generative AI integration in
+    property law courses. Educational Technology Research and Development.'
+  doi: 10.1007/s11423-026-10698-9
+  design:
+    family: quasi-experimental
+    design_detail: 'Sequential explanatory mixed-methods case study. Quantitative part: quasi-experimental
+      design with non-equivalent control groups formed from natural class sections (random assignment
+      not feasible), pre-test and post-test, t tests, ANCOVA and PLS-SEM. Qualitative part: interviews,
+      reflection journals, classroom observations and usage logs in the experimental group.'
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: genai-usage-patterns-dialogue-effective
+    bearing: supports
+    anchor: haifang-liu-2026
+  - claim: genai-usage-patterns-dialogue-effective
+    bearing: supports
+    anchor: haifang-liu-2026-2
+  - claim: instructor-adaptation-themes-genai
+    bearing: supports
+    anchor: haifang-liu-2026
+  - claim: instructor-adaptation-themes-genai
+    bearing: supports
+    anchor: haifang-liu-2026-2
+  - claim: iterative-feedback-low-stakes-practice-themes
+    bearing: supports
+    anchor: haifang-liu-2026
+  - claim: iterative-feedback-low-stakes-practice-themes
+    bearing: supports
+    anchor: haifang-liu-2026-2
+  - claim: over-reliance-algorithmic-conformity-risk
+    bearing: supports
+    anchor: haifang-liu-2026
+  - claim: over-reliance-algorithmic-conformity-risk
+    bearing: supports
+    anchor: haifang-liu-2026-2
+
+evidence_base:
+  unit: participants
+  size:
+    value: 180
+    unit: participants
+  additional_sizes:
+    - value: 30
+      unit: participants
+      note: experimental-group students purposively sampled for interviews
+    - value: 3
+      unit: participants
+      note: law lecturers who taught the experimental group, interviewed
+    - value: 8
+      unit: sessions
+      note: classroom sessions observed
+  population:
+    description: Third-year law students in property law courses at a Chinese research university, fall
+      semester 2023. Experimental group 57.8% female, mean age 21.2 years (SD 0.8); control group 54.4%
+      female, mean age 21.4 years (SD 0.9).
+    age_or_stage: Third-year undergraduate law students
+  context:
+    setting: One university property law course over a 16-week semester, 48 contact hours; civil law system,
+      teaching and tool in Chinese.
+  arms:
+    - id: genai
+      description: 'Property law teaching with iFlytek Spark built in, its role moving from information
+        provider to Socratic dialogue partner, writing assistant and opposing-counsel simulator. Each
+        session: students attempt the case alone, then consult the AI and revise, then whole-class discussion
+        and a reflection journal entry.'
+      size:
+        value: 90
+        unit: participants
+      elements:
+        - term: generative AI as Socratic dialogue partner
+          anchors:
+            - elements/socratic-questioning
+        - term: progressively withdrawn scaffolding
+          anchors:
+            - principles/scaffolding-and-fading
+      dose:
+        amount: 48
+        unit: contact hours
+        detail: 16 weeks
+      delivery:
+        grouping: mixed
+        role: core-curriculum
+        basis: inferred
+    - id: conventional
+      description: The same learning materials through lectures, faculty-led case discussions and collaborative
+        tasks without GenAI, taught by three other instructors; students were asked not to use GenAI for
+        assignments.
+      size:
+        value: 90
+        unit: participants
+      implementation_notes:
+        - 89% of control students reported no or minimal GenAI use during the semester (self-report).
+
+comparisons:
+  - id: genai-vs-conventional
+    kind: between-groups
+    index_arm: genai
+    reference_arm: conventional
+    description: GenAI-integrated sections against conventionally taught sections.
+  - id: student-model
+    kind: none
+    description: Structural model of technology acceptance and learning fitted to all 180 students; no
+      contrast of arms.
+  - id: scoring
+    kind: none
+    description: Agreement in scoring and coding; no contrast.
+
+observations:
+  - id: reasoning-post-d
+    sample:
+      value: 180
+      unit: participants
+    comparison_ref: genai-vs-conventional
+    outcome:
+      construct: Legal reasoning ability in property law
+      source_language: legal reasoning ability
+      measure: Legal Reasoning Ability Test (LRAT), 30 scenario items answered in writing, scored by two
+        researchers blind to group
+      scale: 0 to 100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-test at the end of the 16-week semester, with access to the tool retained
+    result:
+      measure_type: cohens_d
+      estimate: 1.17
+      statistic: t(178) = 7.82
+      p_value: <.001
+      descriptives: post-test 78.6 (SD 7.5) vs 69.2 (SD 8.1); pre-test 65.4 (SD 8.2) vs 64.8 (SD 8.5)
+      note: The Discussion calls it an upper-bound estimate pending replication with random assignment.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: Intact class sections, not randomized, different instructors per group, students
+      analysed as independent. The authors name instructor enthusiasm, novelty and unobserved class differences
+      as possible inflation.
+    source_quote: t(178) = 7.82, p < .001, and the ... observed effect size (Cohen’s d = 1.17) is notably
+      large by conventional criteria
+    source_location: Results, Legal reasoning ability development
+  - id: reasoning-ancova
+    sample:
+      value: 180
+      unit: participants
+    comparison_ref: genai-vs-conventional
+    outcome:
+      construct: Legal reasoning ability in property law
+      source_language: legal reasoning ability
+      measure: Legal Reasoning Ability Test (LRAT), 30 scenario items answered in writing, scored by two
+        researchers blind to group
+      scale: 0 to 100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-test at the end of the 16-week semester, with access to the tool retained
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.26
+      statistic: F(1,177) = 61.24
+      p_value: <.001
+      model: ANCOVA controlling for pre-test scores
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: Intact class sections, not randomized, different instructors per group, students
+      analysed as independent. The authors name instructor enthusiasm, novelty and unobserved class differences
+      as possible inflation.
+    source_quote: F(1,177) = 61.24, p < .001, partial η2 = .26
+    source_location: Results, Legal reasoning ability development
+  - id: reasoning-pre-mean-genai
+    sample:
+      value: 90
+      unit: participants
+    arm_ref: genai
+    outcome:
+      construct: Legal reasoning ability in property law
+      source_language: legal reasoning ability
+      measure: Legal Reasoning Ability Test (LRAT), 30 scenario items answered in writing, scored by two
+        researchers blind to group
+      scale: 0 to 100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: pre-test, before the semester intervention
+    result:
+      measure_type: mean
+      estimate: 65.4
+      sd: 8.2
+      unit: 0 to 100 test score
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Experimental (n = 90) 65.4(8.2) 78.6(7.5) 13.2 11.34* < .001 1.68
+    source_location: Table 3
+  - id: reasoning-pre-mean-conventional
+    sample:
+      value: 90
+      unit: participants
+    arm_ref: conventional
+    outcome:
+      construct: Legal reasoning ability in property law
+      source_language: legal reasoning ability
+      measure: Legal Reasoning Ability Test (LRAT), 30 scenario items answered in writing, scored by two
+        researchers blind to group
+      scale: 0 to 100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: pre-test, before the semester intervention
+    result:
+      measure_type: mean
+      estimate: 64.8
+      sd: 8.5
+      unit: 0 to 100 test score
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Control (n = 90) 64.8(8.5) 69.2(8.1) 4.4 3.87* < .001 0.52
+    source_location: Table 3
+  - id: reasoning-post-mean-genai
+    sample:
+      value: 90
+      unit: participants
+    arm_ref: genai
+    outcome:
+      construct: Legal reasoning ability in property law
+      source_language: legal reasoning ability
+      measure: Legal Reasoning Ability Test (LRAT), 30 scenario items answered in writing, scored by two
+        researchers blind to group
+      scale: 0 to 100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-test at the end of the 16-week semester, with access to the tool retained
+    result:
+      measure_type: mean
+      estimate: 78.6
+      sd: 7.5
+      unit: 0 to 100 test score
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Experimental (n = 90) 65.4(8.2) 78.6(7.5) 13.2 11.34* < .001 1.68
+    source_location: Table 3
+  - id: reasoning-post-mean-conventional
+    sample:
+      value: 90
+      unit: participants
+    arm_ref: conventional
+    outcome:
+      construct: Legal reasoning ability in property law
+      source_language: legal reasoning ability
+      measure: Legal Reasoning Ability Test (LRAT), 30 scenario items answered in writing, scored by two
+        researchers blind to group
+      scale: 0 to 100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-test at the end of the 16-week semester, with access to the tool retained
+    result:
+      measure_type: mean
+      estimate: 69.2
+      sd: 8.1
+      unit: 0 to 100 test score
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Control (n = 90) 64.8(8.5) 69.2(8.1) 4.4 3.87* < .001 0.52
+    source_location: Table 3
+  - id: case-analysis-d
+    sample:
+      value: 180
+      unit: participants
+    comparison_ref: genai-vs-conventional
+    outcome:
+      construct: Case analysis assignment grades
+      source_language: course assignments with a focus on case analysis
+      measure: Course grade component
+      scale: points; scale not stated
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: end of the semester course
+    result:
+      measure_type: cohens_d
+      estimate: 0.88
+      statistic: t(178) = 5.93
+      p_value: <.001
+      descriptives: 82.4 (SD 6.8) vs 76.1 (SD 7.4)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Case analysis assignments 82.4(6.8) 76.1(7.4) 5.93 < .001 0.88
+    source_location: Table 6
+  - id: legal-writing-d
+    sample:
+      value: 180
+      unit: participants
+    comparison_ref: genai-vs-conventional
+    outcome:
+      construct: Legal writing assignment grades
+      source_language: legal writing assignments
+      measure: Course grade component
+      scale: points; scale not stated
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: end of the semester course
+    result:
+      measure_type: cohens_d
+      estimate: 0.76
+      statistic: t(178) = 5.14
+      p_value: <.001
+      descriptives: 79.6 (SD 7.2) vs 73.8 (SD 7.9)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Legal writing assignments 79.6(7.2) 73.8(7.9) 5.14 < .001 0.76
+    source_location: Table 6
+  - id: moot-court-d
+    sample:
+      value: 180
+      unit: participants
+    comparison_ref: genai-vs-conventional
+    outcome:
+      construct: Moot court performance
+      source_language: Moot court performance
+      measure: Course grade component
+      scale: points; scale not stated
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: end of the semester course
+    result:
+      measure_type: cohens_d
+      estimate: 0.65
+      statistic: t = 4.37
+      p_value: <.001
+      descriptives: 80.8 (SD 8.1) vs 75.3 (SD 8.6)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Moot court performance 80.8(8.1) 75.3(8.6) 4.37 < .001 0.65
+    source_location: Table 6
+  - id: final-exam-d
+    sample:
+      value: 180
+      unit: participants
+    comparison_ref: genai-vs-conventional
+    outcome:
+      construct: Final examination performance
+      source_language: final examination, composed of traditional doctrinal as well as practical reasoning
+        questions
+      measure: Course grade component
+      scale: points; scale not stated
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: end of the semester course
+    result:
+      measure_type: cohens_d
+      estimate: 0.77
+      statistic: t(178) = 5.19
+      p_value: <.001
+      descriptives: 81.2 (SD 8.4) vs 74.5 (SD 8.9)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Final examination 81.2(8.4) 74.5(8.9) 5.19 < .001 0.77
+    source_location: Table 6
+  - id: path-usefulness-attitude
+    sample:
+      value: 180
+      unit: participants
+    comparison_ref: student-model
+    outcome:
+      construct: Attitude toward using GenAI
+      source_language: Attitude Toward Use
+      measure: Technology Acceptance Questionnaire, 35 self-report items
+      scale: seven-point Likert
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: end of the semester course
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.52
+      unit: standardized path coefficient (beta)
+      ci_lower: 0.39
+      ci_upper: 0.64
+      interval_type: confidence
+      statistic: t = 7.84
+      p_value: <.001
+      model: PLS-SEM (SmartPLS 4.0), bootstrapping with 5000 resamples, all 180 participants
+      note: 'Hypothesis H2: predictor is perceived usefulness.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: H2 PU → ATU .52 7.84 < .001 [.39, .64] Supported
+    source_location: Table 5
+  - id: path-attitude-intention
+    sample:
+      value: 180
+      unit: participants
+    comparison_ref: student-model
+    outcome:
+      construct: Intention to use GenAI
+      source_language: Behavioral Intention
+      measure: Technology Acceptance Questionnaire, 35 self-report items
+      scale: seven-point Likert
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: end of the semester course
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.61
+      unit: standardized path coefficient (beta)
+      ci_lower: 0.48
+      ci_upper: 0.73
+      interval_type: confidence
+      statistic: t = 9.15
+      p_value: <.001
+      model: PLS-SEM (SmartPLS 4.0), bootstrapping with 5000 resamples, all 180 participants
+      note: 'Hypothesis H4: predictor is attitude toward use. The model explains 59% of variance in behavioral
+        intention.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: H4 ATU → BI .61 9.15 < .001 [.48, .73] Supported
+    source_location: Table 5
+  - id: path-guidance-by-genai
+    sample:
+      value: 180
+      unit: participants
+    comparison_ref: student-model
+    outcome:
+      construct: Legal reasoning ability in property law
+      source_language: legal reasoning ability
+      measure: Legal Reasoning Ability Test (LRAT), 30 scenario items answered in writing, scored by two
+        researchers blind to group
+      scale: 0 to 100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-test at the end of the 16-week semester, with access to the tool retained
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.23
+      unit: standardized path coefficient (beta)
+      ci_lower: 0.04
+      ci_upper: 0.42
+      interval_type: confidence
+      statistic: t = 2.38
+      p_value: '.018'
+      model: PLS-SEM (SmartPLS 4.0), bootstrapping with 5000 resamples, all 180 participants
+      note: 'Hypothesis H5: interaction of instructor guidance and GenAI use on learning. The article
+        says the weaker paths (H5, H6, H7) should be read with caution.'
+    moderators:
+      reported:
+        - variable: Instructor guidance
+          relationship: Higher guidance went with a stronger association between GenAI use and learning
+          source_quote: 'instructor guidance moderated learning outcomes (H5: β = .23, t = 2.38, p = .018)'
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The model includes the control group, who were asked not to use GenAI; how GenAI
+      use was scored for them is not stated.
+    source_quote: H5 IG × GenAI → learning .23 2.38 .018 [.04, .42] Supported
+    source_location: Table 5
+  - id: usage-case-analysis
+    sample:
+      value: 90
+      unit: participants
+    arm_ref: genai
+    outcome:
+      construct: Use of GenAI for case analysis help
+      source_language: case analysis help usage
+      measure: iFlytek Spark analytics dashboard logs, coded by usage type
+      scale: percent of usage
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the 16-week semester
+    result:
+      measure_type: other
+      estimate: 42
+      unit: percent of usage (base not stated; types overlap)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The base of the percentages is not stated; the types sum to more than 100 and
+      several may occur together.
+    source_quote: case analysis help usage dominates with a usage rate of 42%
+    source_location: Results, GenAI interaction patterns, Table 8
+  - id: usage-socratic-dialogue
+    sample:
+      value: 90
+      unit: participants
+    arm_ref: genai
+    outcome:
+      construct: Use of GenAI for simulated Socratic dialogue
+      source_language: Socratic dialogue simulation usage
+      measure: iFlytek Spark analytics dashboard logs, coded by usage type
+      scale: percent of usage
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the 16-week semester
+    result:
+      measure_type: other
+      estimate: 38
+      unit: percent of usage (base not stated; types overlap)
+      note: 'Table 8 also rates each type for effectiveness, "based on correlation with learning outcome
+        gains and student-reported perceived utility": Socratic dialogue 9.1/10, legal writing feedback
+        8.6, case analysis 8.2, concept clarification 7.8, research assistance 7.4. No correlation or
+        test is printed.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Socratic dialogue simulation usage follows with ... 38%
+    source_location: Results, GenAI interaction patterns, Table 8
+  - id: theme-iterative-feedback
+    sample:
+      value: 30
+      unit: participants
+    arm_ref: genai
+    outcome:
+      construct: Iterative learning from immediate AI feedback
+      source_language: enhanced legal understanding through AI-driven education
+      measure: NVivo thematic analysis of interviews with 30 purposively sampled students and bi-weekly
+        reflection journals
+      scale: coded themes
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the 16-week semester
+    result:
+      measure_type: qualitative
+      finding: 'Dominant theme, 42% of coded citations: immediate feedback let students test hypotheses,
+        receive instant responses and refine analyses over several rounds. The most active in this process
+        tended to perform better on the post-test (no statistic printed).'
+      perspective: participant
+      collection_method: interviews and reflection journals
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: The dominant theme, enhanced legal understanding ... comprised 42% of all coded citations.
+      Students empha- sized how iFlytek Spark’s immediate feedback enabled iterative learning.
+    source_location: Results, Student perspectives
+  - id: theme-low-stakes-practice
+    sample:
+      value: 30
+      unit: participants
+    arm_ref: genai
+    outcome:
+      construct: Confidence and self-regulation through low-stakes practice
+      source_language: confidence building and self-regulated learning
+      measure: NVivo thematic analysis of interviews with 30 purposively sampled students and bi-weekly
+        reflection journals
+      scale: coded themes
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the 16-week semester
+    result:
+      measure_type: qualitative
+      finding: 'Second theme, 31% of coded citations: students described the tool as a low-stakes place
+        to practise without fear of judgment and reported evaluating their own arguments.'
+      perspective: participant
+      collection_method: interviews and reflection journals
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: confidence building and self-regulated learning, emerged from 31% of coded citations.
+      Students described GenAI as a low-stakes practice environment
+    source_location: Results, Student perspectives
+  - id: theme-over-reliance
+    sample:
+      value: 30
+      unit: participants
+    arm_ref: genai
+    outcome:
+      construct: Over-reliance on GenAI
+      source_language: over-reliance pattern
+      measure: NVivo thematic analysis of interviews with 30 purposively sampled students and bi-weekly
+        reflection journals
+      scale: coded themes
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the 16-week semester
+    result:
+      measure_type: qualitative
+      finding: Some students consulted the platform before attempting their own analysis; others used
+        it only to confirm answers. The theme of critical evaluation and over-reliance concerns took 27%
+        of coded citations, and roughly 23% of students cautioned against excessive dependence.
+      perspective: researcher
+      collection_method: interviews, reflection journals and usage logs
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: a distinct over-reliance pat- tern was observed among students who consulted the platform
+      before attempting independ- ent analysis rather than after
+    source_location: Results, Student perspectives
+  - id: conformity-revision-journals
+    sample:
+      value: 90
+      unit: participants
+    arm_ref: genai
+    outcome:
+      construct: Revising answers to match the AI
+      source_language: conformity-oriented revision behavior
+      measure: Bi-weekly reflection journals
+      scale: percent of journal entries
+      direction: lower-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the 16-week semester
+    result:
+      measure_type: other
+      estimate: 18
+      unit: percent of reflection journal entries (approximate)
+      note: The number of journal entries is not printed.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: Whether all 90 students or only the 30 interviewed kept the analysed journals
+      is not clear.
+    source_quote: Approximately 18% of reflection journal entries contained statements sugges- tive of
+      conformity-oriented revision behavior
+    source_location: Results, Student perspectives
+  - id: instructor-themes
+    sample:
+      value: 3
+      unit: participants
+    arm_ref: genai
+    outcome:
+      construct: Instructor adaptation to GenAI-supported teaching
+      source_language: four interrelated themes that capture the collective experience of the teachers
+      measure: Interviews with the three lecturers who taught the experimental group
+      scale: coded themes
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the 16-week semester
+    result:
+      measure_type: qualitative
+      finding: 'Four themes: a shift from information provider to facilitator, assessment moved toward
+        performance tasks such as oral case defense and timed in-class problems, a need for professional
+        development, and academic integrity concerns. Presented by the author as illustrative, not representative.'
+      perspective: participant
+      collection_method: in-depth interviews and classroom observation
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: All the teachers state that they have moved from the role of mere information providers
+      to facilitators of the teaching process
+    source_location: Results, Instructor experiences
+  - id: lrat-scoring-icc
+    sample:
+      value: 180
+      unit: participants
+    comparison_ref: scoring
+    outcome:
+      construct: Agreement in scoring the legal reasoning test
+      source_language: Inter-rater reliability
+      measure: Two trained researchers scoring 30% of randomly selected LRAT responses
+      scale: intraclass correlation
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: pre-test and post-test scoring
+    result:
+      measure_type: reliability
+      estimate: 0.87
+      reliability:
+        statistic: icc
+        over: raters
+        form: not stated
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Inter-rater reliability on 30% of randomly selected responses yielded an intraclass
+      correlation of .87.
+    source_location: Methodology, Data collection instruments
+  - id: qualitative-coding-kappa
+    sample:
+      value: 33
+      unit: participants
+    comparison_ref: scoring
+    outcome:
+      construct: Agreement in coding the qualitative data
+      source_language: Cohen's kappa
+      measure: Two trained coders independently coding 30% of the data
+      scale: Cohen's kappa
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: analysis after the intervention
+    result:
+      measure_type: reliability
+      estimate: 0.83
+      reliability:
+        statistic: cohens_kappa
+        over: raters
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The sample is the 30 students and three instructors interviewed; the number of
+      coded segments is not printed.
+    source_quote: Two trained coders independently coded 30% of data, achieving Cohen’s kappa of .83.
+    source_location: Methodology, Data analysis procedures
+
+not_yet_extracted:
+  - 'Within-group pre-post d: 1.68 experimental, 0.52 control (Table 3).'
+  - Group by time interaction F(1,178) = 52.73, p < .001, no effect size.
+  - Overall course grade 81.0 (SD 7.6) vs 74.9 (SD 8.2), d = 0.78; 67% vs 42% earned B+ or higher.
+  - 'Other structural paths: H1 GenAI use to legal reasoning .43 [.29, .56]; H3 .32; H6 .19; H7 .21; H8
+    .58 [.44, .71] (Table 5).'
+  - Subskill growth percentages (applying principles to facts 18.5% vs 6.8%, persuasive argument 16.2%
+    vs 5.4%), without variances.
+  - Usage shares for legal writing feedback 28%, research assistance 19%, concept clarification 15%.
+  - Questionnaire scale alphas, .82 to .91 (Table 4).
+

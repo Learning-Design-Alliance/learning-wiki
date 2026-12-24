@@ -45,6 +45,8 @@ Quasi-experimental non-equivalent control group study with 33 experimental and 3
 Problems in the article itself, found on checking this page against it: Table 3 has misprints: df of 2 and 9 where 32 and 29 are expected, and the control row repeats the post-test mean difference and confidence interval from Table 2; the text also swaps the two groups' post-test means.
 
 ## Related Claims
+
+- [Sixth-graders taught three science lessons in English scored higher on the lessons' English vocabulary than classes taught in their first language, though the difference was reliable in only one of two small experiments](clil-better-than-l1-for-l2-vocabulary.md) — the general claim this finding bears on, with the studies behind it
 - [Item-level gains differed by group: the experimental group improved significantly on items E and F while the control group did not, and vice versa for items A and C](clil-item-level-gain-differences-by-group.md) — related
 - [CLIL and non-CLIL groups were homogeneous in language and content knowledge at pretest](clil-and-non-clil-groups-homogeneous-at-pretest.md) — reports the opposite
 - [CLIL groups started with higher marks before CLIL introduction, making the later convergence likely coincidental](clil-group-higher-baseline-marks.md) — related

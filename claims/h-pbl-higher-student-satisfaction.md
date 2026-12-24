@@ -47,5 +47,5 @@ Systematic review of perception questionnaires (study-specific, covering learnin
 ## Related Claims
 - [In the one three-group comparison, h-PBL students scored significantly higher than both pure-PBL and TT students on theoretical and total scores, while pure PBL won the practical test](h-pbl-vs-pbl-yang-neurology.md) — related
 - [Students in hybrid-PBL obtain better theoretical knowledge results than students in traditional teaching in higher biomedical education, though not in all studies](h-pbl-beats-tt-theoretical-knowledge.md) — related
-- [Student satisfaction favours traditional teaching over PBL methods (pooled MD -0.14), conflicting with the skills and knowledge findings](satisfaction-favours-traditional-teaching.md) — reports the opposite
+- [A meta-analysis of two studies with dental students found no reliable difference in satisfaction between problem-based and traditional teaching (pooled difference -0.14, range -0.36 to 0.08)](satisfaction-favours-traditional-teaching.md) — reports the opposite
 - [Hybrid PBL+LBL pedagogy yields significantly higher comprehensive ability scores than LBL alone](pbl-lbl-hybrid-better-comprehensive-ability.md) — related

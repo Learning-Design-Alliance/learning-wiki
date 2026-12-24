@@ -67,7 +67,7 @@ The review reports, citing Gerlich (2025a), a mixed-methods study of 666 partici
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*When learners lean heavily on AI tools, do their own critical thinking and learning suffer?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **10 distinct studies** (5 associational, 2 theoretical, 2 qualitative, 1 design), `q2`–`q3`, 1 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*When learners lean heavily on AI tools, do their own critical thinking and learning suffer?* This table gathers the studies behind this claim and the 14 narrower claims that bear on it: **15 distinct studies** (7 associational, 3 review, 2 theoretical, 2 qualitative, 1 design), `q2`–`q3`, 3 of 15 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -81,6 +81,11 @@ The review reports, citing Gerlich (2025a), a mixed-methods study of 666 partici
 | [Kaşarcı İsmail 2026](https://doi.org/10.3390/bs16071050) | q2 · associational · r1 | i? | [Positive LLM tutor perceptions do not necessarily translate to learning gains, creating an](llm-scaffolding-over-reliance-paradox.md) (qualifies) |
 | [Dabkowski 2026](https://doi.org/10.1007/s40979-026-00220-2) | q2 · qualitative · r3 | i? | [Nursing academics fear GenAI overreliance undermines critical thinking, knowledge translat](genai-overreliance-threatens-clinical-readiness.md) (qualifies) |
 | [Arshad A 2026](https://doi.org/10.3389/fpsyg.2026.1883053) | q2 · associational · r2 | i3 | [AI-based educational technology use is positively associated with critical thinking among ](ai-use-positively-associated-critical-thinking-medical-students.md) (counts against) |
+| [Yan D 2026](https://doi.org/10.3389/fpsyg.2026.1827795) | q2 · review · r2 | i?; i2 | [Cross-sectional studies associate dependence-oriented conversational-AI scores with fatigu](cross-sectional-dependence-scores-correlate-fatigue-critical-thinking-wellbeing.md) (supports); [GenAI use is positively associated with university students' self-reported critical analyt](genai-use-positive-association-critical-thinking-total-effect.md) (counts against) |
+| [Grume 2026](https://doi.org/10.4018/979-8-3373-6546-6.ch010) | q2 · review · r2 | i? | [Unstructured ChatGPT use in programming education is linked to overreliance, reduced persi](unstructured-chatgpt-use-risks-programming-education.md) (supports) |
+| [Shojaei SA 2026](https://doi.org/10.3389/feduc.2026.1885990) | q2 · associational · r2 | i3 | [GenAI dependence is negatively associated with both self-reported critical-thinking dispos](genai-dependence-negative-both-outcomes.md) (supports) |
+| [Elizalde Ordoñez H 2026](https://doi.org/10.3389/feduc.2026.1955869) | q2 · review · r2 | i? | [AI dependence showed a negative association with critical thinking in first-year Peruvian ](ai-dependence-critical-thinking-negative.md) (supports) |
+| [Yin S 2026](https://doi.org/10.3389/fpsyg.2026.1896963) | q2 · associational · r2 | i? | [In the SEM, GenAI dependence is positively associated with critical thinking (β = 0.492), ](sem-genai-dependence-positive-paths-creativity.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

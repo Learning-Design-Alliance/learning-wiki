@@ -44,11 +44,12 @@ In the integrated doubly latent path model with all covariates, the BFLPE on pos
 
 ## Discussion
 
-
 ## Learner Variables
 - [Academic Self-Concept](../learner-variables/academic-self-concept.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Equally able students have lower academic self-concepts in high-average-ability schools (the BFLPE), with a cross-national effect size of 0.49](bflpe-lower-asc-high-average-ability-schools.md) — the general claim this finding bears on, with the studies behind it
 - [Class-average achievement shows a small negative indirect effect on subsequent mathematics achievement mediated through mathematics self-concept](bflpe-negative-mediation-achievement.md) — related
 - [When compositional effects are constrained equal across countries, the overall peer spillover effect is negative and non-significant while the BFLPE remains negative and significant](restricted-model-null-spillover-significant-bflpe.md) — related
 - [Positive class-level peer spillover effects on mathematics achievement fail to replicate once measurement error is controlled with doubly latent models](peer-spillover-disappears-doubly-latent-models.md) — related

@@ -86,8 +86,8 @@ Open questions include how to measure load reliably in real classrooms (subjecti
 - [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](learner-paced-beats-system-paced-complex-material.md) — related
 - [Segmentation Benefits Shrink With Expertise](segmentation-benefits-shrink-with-expertise.md) — related
 - [The authors report that an earlier study suggests heavier cognitive demands in concept-mapping tasks can be counterproductive](heavy-cognitive-demands-of-mapping-can-be-counterproductive.md) — related
-- [Multimedia Principle Improves Learning](multimedia-principle-improves-learning.md) — related
-- [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](part-task-practice-reduces-load-for-novices.md) — related
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](multimedia-principle-improves-learning.md) — related
+- [Learners new to a complex task tend to rate its load or complexity lower when they study its parts before the whole, with mixed results on tests](part-task-practice-reduces-load-for-novices.md) — related
 - [The prior knowledge of the intended audience determines a text's information density, rate of new information, and accompanying background](audience-prior-knowledge-determines-information-density.md) — related
 - [Learners with high prior knowledge benefit more from segmenting in retention performance than learners with no or low prior knowledge](prior-knowledge-moderates-segmenting-retention.md) — a narrower finding that bears on this claim
 - [The segmenting, cognitive-load, and learning-time effects are confirmed for system-paced segmentation](segmenting-effects-confirmed-system-paced.md) — a narrower finding that bears on this claim
@@ -101,7 +101,7 @@ Open questions include how to measure load reliably in real classrooms (subjecti
 - [Optimal task design determined in laboratory studies may depend on learners' level of effort-by-allocation](task-design-depends-on-effort-allocation.md) — related
 - [Related prior knowledge is the single most powerful influence mediating subsequent learning, so multimedia should layer information by complexity](prior-knowledge-most-powerful-influence-multimedia-layering.md) — related
 - [Current cognitive load measures cannot detect overload because the critical level indicating overload is unknown](load-measures-cannot-detect-overload.md) — related
-- [Learner control over pace improves learning while control over pedagogical aspects undermines it, with prior-knowledge and outcome-type moderators](learner-control-pace-versus-pedagogical.md) — related
+- [Several meta-analyses broadly agree that whether learner control helps depends on what learners control and under which conditions](learner-control-pace-versus-pedagogical.md) — related
 - [Segmenting online multimedia lessons into short user-paced segments improves transfer and reduces cognitive load](segmenting-improves-transfer-and-reduces-load.md) — a narrower finding that bears on this claim
 - [BCP settings may increase cognitive load and psychotherapists report BCP is more tiring and strenuous than face-to-face psychotherapy](bcp-increases-cognitive-load-and-fatigue.md) — related
 - [More benchmark videos at varied performance levels may clarify the expected standard, but increasing video number or explanation complexity risks overload that reduces engagement; examiners judged two to three videos an optimal compromise](more-benchmark-videos-help-but-risk-overload.md) — related

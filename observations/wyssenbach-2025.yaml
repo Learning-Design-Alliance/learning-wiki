@@ -1,0 +1,913 @@
+# Wyssenbach, Kaufmann & Schwaninger (2025): a lesson on 3D CT baggage screening for working
+# airport security screeners, as 2D video or in a VR headset, continuous or in learner-paced
+# segments (2 x 2 between subjects), plus a control group with no lesson.
+#
+# The knowledge result runs AGAINST segmenting: the continuous groups scored higher. Partial eta
+# squared has no sign, so the direction is in each result's descriptives and interpretation.
+#
+# The article's group sizes are 32, 32, 33, 33 and 32 (control). It prints the means pooled over
+# media type without an n, so those two observations carry no sample rather than a sum made here.
+# Table 1 prints the knowledge test's alpha as "0.331", the final 1 being a footnote marker (0.33).
+# The tables print the effect size column as partial eta squared, two decimals, with no intervals.
+
+schema_version: 2
+study:
+  key: wyssenbach-2025
+  citation: "Wyssenbach, T., Kaufmann, K., & Schwaninger, A. (2025). Segmentation influences learning:\
+    \ a study of knowledge acquisition through virtual reality and 2D video with airport security screeners.\
+    \ Virtual Reality, 29(3), 107."
+  doi: "10.1007/s10055-025-01186-1"
+  design:
+    family: randomized-controlled-trial
+    design_detail: "2 x 2 between-subjects experiment (media type by segmentation) with an untrained control\
+      \ group; participants were randomly assigned to one of five groups. The article calls it a between-subjects\
+      \ design, not a trial. The knowledge test was given once, after the lesson, with no pretest of it."
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: "2026-12-24"
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: segmenting-improves-multimedia-learning
+  bearing: contradicts
+  anchor: wyssenbach-et-al-2025
+- claim: segmenting-increases-learning-time
+  bearing: supports
+  anchor: wyssenbach-et-al-2025
+evidence_base:
+  unit: participants
+  size:
+    value: 162
+    unit: participants
+  additional_sizes:
+  - value: 130
+    unit: participants
+    note: participants in the four lesson groups; the sample of every two-way ANOVA
+  - value: 163
+    unit: participants
+    note: screeners selected by the airport; one was excluded after a computer restarted during the lesson
+  population:
+    description: Security screeners working at an international airport, certified for cabin baggage screening,
+      with no prior 3D CT screening experience; 41% female; mean work experience 11.22 years (SD 8.40);
+      30% had used VR before.
+    age_or_stage: Working adults
+    age:
+      unit: years
+      mean: 45.53
+      sd: 10.12
+  context:
+    setting: At the airport's facilities, during regular working hours, in groups of up to six in a room;
+      survey items in German.
+  arms:
+  - id: continuous-2d-video
+    description: The lesson as a video on a 24-inch screen, playing to the end with no pauses between
+      chapters.
+    size:
+      value: 32
+      unit: participants
+    dose:
+      amount: 14
+      unit: segments with learning content
+      detail: "10 min 45 s in total, played without stopping"
+  - id: segmented-2d-video
+    description: The same video lesson in segments, each started by the learner clicking a button with
+      a mouse.
+    size:
+      value: 32
+      unit: participants
+    elements:
+    - term: learner-paced segments
+      anchors:
+      - principles/segmenting
+    dose:
+      amount: 14
+      unit: segments with learning content
+      detail: Learner starts each segment when ready
+  - id: continuous-hmd-vr
+    description: The same lesson in an Oculus Quest headset, seated and free to look around, playing without
+      pauses.
+    size:
+      value: 33
+      unit: participants
+    elements:
+    - term: immersive virtual reality lesson
+    dose:
+      amount: 14
+      unit: segments with learning content
+      detail: "10 min 45 s in total, played without stopping"
+  - id: segmented-hmd-vr
+    description: The headset lesson in segments, each started by the learner touching a virtual button
+      with a controller.
+    size:
+      value: 33
+      unit: participants
+    elements:
+    - term: learner-paced segments
+      anchors:
+      - principles/segmenting
+    dose:
+      amount: 14
+      unit: segments with learning content
+      detail: Learner starts each segment when ready
+  - id: control
+    description: "No lesson: pre-training survey and the knowledge test only."
+    size:
+      value: 32
+      unit: participants
+comparisons:
+- id: segmented-vs-continuous
+  kind: between-groups
+  index_arm:
+  - segmented-2d-video
+  - segmented-hmd-vr
+  reference_arm:
+  - continuous-2d-video
+  - continuous-hmd-vr
+  description: Learner-paced segments against continuous presentation, over both media.
+- id: hmd-vr-vs-2d-video
+  kind: between-groups
+  index_arm:
+  - continuous-hmd-vr
+  - segmented-hmd-vr
+  reference_arm:
+  - continuous-2d-video
+  - segmented-2d-video
+  description: Headset VR against 2D video, over both presentation forms.
+- id: lesson-vs-control
+  kind: between-groups
+  index_arm:
+  - continuous-2d-video
+  - segmented-2d-video
+  - continuous-hmd-vr
+  - segmented-hmd-vr
+  reference_arm: control
+  description: Each lesson group against the untrained control group.
+- id: test-scale
+  kind: none
+  description: A property of the knowledge test over all participants; no contrast.
+observations:
+- id: objective-knowledge-segmentation
+  sample:
+    value: 130
+    unit: participants
+  comparison_ref: segmented-vs-continuous
+  outcome:
+    construct: Declarative knowledge of 3D CT baggage-screening technology
+    source_language: Objective Knowledge
+    measure: Ten self-constructed multiple-choice items, each with one correct and three incorrect options,
+      asking mainly for declarative knowledge
+    scale: number of items correct, 0-10
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the multimedia lesson
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.04
+    statistic: F(1, 126) = 5.21
+    p_value: "<.05"
+    model: Two-way between-subjects ANOVA, media type by segmentation
+    descriptives: continuous M = 6.40 (SD 1.60) vs segmented M = 5.75 (SD 1.61)
+    interpretation: Significant and in favour of CONTINUOUS presentation, the opposite of the authors'
+      hypothesis 2. Partial eta squared carries no direction.
+  moderators:
+    reported:
+    - variable: media type (2D video or head-mounted-display VR)
+      relationship: "No significant interaction: the effect of segmentation on Objective Knowledge did\
+        \ not differ by media type"
+      source_quote: The ANOVA yielded no sig- nificant interaction between media type and segmentation.
+    candidate:
+    - Contextual knowledge of airport security may have been substantial enough to influence the effect
+      of segmentation (authors' discussion)
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The outcome scale has low internal consistency (see objective-knowledge-alpha),
+    which the authors say they expected.
+  source_quote: Participants experiencing a continuous multimedia lesson achieved better Objective Knowledge
+    scores (M = 6.40, SD = 1.60) than the segmented groups (M = 5.75, SD = 1.61). ... Segmentation 5.21*
+    0.04
+  source_location: Section 3.3 and Table 3
+- id: objective-knowledge-mean-continuous
+  arm_ref:
+  - continuous-2d-video
+  - continuous-hmd-vr
+  outcome:
+    construct: Declarative knowledge of 3D CT baggage-screening technology
+    source_language: Objective Knowledge
+    measure: Ten self-constructed multiple-choice items, each with one correct and three incorrect options,
+      asking mainly for declarative knowledge
+    scale: number of items correct, 0-10
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the multimedia lesson
+  result:
+    measure_type: mean
+    estimate: 6.4
+    sd: 1.6
+    unit: items correct out of 10
+    note: Pooled over media type, as printed; the two cells have 32 and 33 participants.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Participants experiencing a continuous multimedia lesson achieved better Objective Knowledge
+    scores (M = 6.40, SD = 1.60) than the segmented groups (M = 5.75, SD = 1.61).
+  source_location: Section 3.3
+- id: objective-knowledge-mean-segmented
+  arm_ref:
+  - segmented-2d-video
+  - segmented-hmd-vr
+  outcome:
+    construct: Declarative knowledge of 3D CT baggage-screening technology
+    source_language: Objective Knowledge
+    measure: Ten self-constructed multiple-choice items, each with one correct and three incorrect options,
+      asking mainly for declarative knowledge
+    scale: number of items correct, 0-10
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the multimedia lesson
+  result:
+    measure_type: mean
+    estimate: 5.75
+    sd: 1.61
+    unit: items correct out of 10
+    note: Pooled over media type, as printed; the two cells have 32 and 33 participants.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Participants experiencing a continuous multimedia lesson achieved better Objective Knowledge
+    scores (M = 6.40, SD = 1.60) than the segmented groups (M = 5.75, SD = 1.61).
+  source_location: Section 3.3
+- id: objective-knowledge-mean-continuous-2d-video
+  sample:
+    value: 32
+    unit: participants
+  arm_ref: continuous-2d-video
+  outcome:
+    construct: Declarative knowledge of 3D CT baggage-screening technology
+    source_language: Objective Knowledge
+    measure: Ten self-constructed multiple-choice items, each with one correct and three incorrect options,
+      asking mainly for declarative knowledge
+    scale: number of items correct, 0-10
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the multimedia lesson
+  result:
+    measure_type: mean
+    estimate: 6.5
+    sd: 1.81
+    unit: items correct out of 10
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "MT: 2D video 6.50 1.81 5.97 1.62"
+  source_location: Table 3
+- id: objective-knowledge-mean-segmented-2d-video
+  sample:
+    value: 32
+    unit: participants
+  arm_ref: segmented-2d-video
+  outcome:
+    construct: Declarative knowledge of 3D CT baggage-screening technology
+    source_language: Objective Knowledge
+    measure: Ten self-constructed multiple-choice items, each with one correct and three incorrect options,
+      asking mainly for declarative knowledge
+    scale: number of items correct, 0-10
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the multimedia lesson
+  result:
+    measure_type: mean
+    estimate: 5.97
+    sd: 1.62
+    unit: items correct out of 10
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "MT: 2D video 6.50 1.81 5.97 1.62"
+  source_location: Table 3
+- id: objective-knowledge-mean-continuous-hmd-vr
+  sample:
+    value: 33
+    unit: participants
+  arm_ref: continuous-hmd-vr
+  outcome:
+    construct: Declarative knowledge of 3D CT baggage-screening technology
+    source_language: Objective Knowledge
+    measure: Ten self-constructed multiple-choice items, each with one correct and three incorrect options,
+      asking mainly for declarative knowledge
+    scale: number of items correct, 0-10
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the multimedia lesson
+  result:
+    measure_type: mean
+    estimate: 6.3
+    sd: 1.38
+    unit: items correct out of 10
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "MT: HMD VR 6.30 1.38 5.55 1.60"
+  source_location: Table 3
+- id: objective-knowledge-mean-segmented-hmd-vr
+  sample:
+    value: 33
+    unit: participants
+  arm_ref: segmented-hmd-vr
+  outcome:
+    construct: Declarative knowledge of 3D CT baggage-screening technology
+    source_language: Objective Knowledge
+    measure: Ten self-constructed multiple-choice items, each with one correct and three incorrect options,
+      asking mainly for declarative knowledge
+    scale: number of items correct, 0-10
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the multimedia lesson
+  result:
+    measure_type: mean
+    estimate: 5.55
+    sd: 1.6
+    unit: items correct out of 10
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "MT: HMD VR 6.30 1.38 5.55 1.60"
+  source_location: Table 3
+- id: objective-knowledge-mean-control
+  sample:
+    value: 32
+    unit: participants
+  arm_ref: control
+  outcome:
+    construct: Declarative knowledge of 3D CT baggage-screening technology
+    source_language: Objective Knowledge
+    measure: Ten self-constructed multiple-choice items, each with one correct and three incorrect options,
+      asking mainly for declarative knowledge
+    scale: number of items correct, 0-10
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the pre-training survey, with no lesson
+  result:
+    measure_type: mean
+    estimate: 4.72
+    sd: 1.73
+    unit: items correct out of 10
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Compared to the control group ... (without training; M = 4.72, SD = 1.73), all experimental
+    groups achieved significantly higher scores
+  source_location: Section 3.3
+- id: objective-knowledge-lesson-vs-control
+  sample:
+    value: 162
+    unit: participants
+  comparison_ref: lesson-vs-control
+  outcome:
+    construct: Declarative knowledge of 3D CT baggage-screening technology
+    source_language: Objective Knowledge
+    measure: Ten self-constructed multiple-choice items, each with one correct and three incorrect options,
+      asking mainly for declarative knowledge
+    scale: number of items correct, 0-10
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the multimedia lesson
+  result:
+    measure_type: other
+    statistic: F(4, 157) = 5.55
+    p_value: "<.001"
+    model: One-way ANOVA over the five groups, then one-tailed t-tests of each lesson group against control
+    interpretation: Every lesson group scored higher than control (all ps < .05, one-tailed).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "A one-way ANOVA revealed a significant difference between the groups: F(4, 157) = 5.55,\
+    \ p < 0.001. ... all experimental groups achieved significantly higher scores (all ps < 0.05; t-tests,\
+    \ one-tailed)"
+  source_location: Section 3.3
+- id: objective-knowledge-media-type
+  sample:
+    value: 130
+    unit: participants
+  comparison_ref: hmd-vr-vs-2d-video
+  outcome:
+    construct: Declarative knowledge of 3D CT baggage-screening technology
+    source_language: Objective Knowledge
+    measure: Ten self-constructed multiple-choice items, each with one correct and three incorrect options,
+      asking mainly for declarative knowledge
+    scale: number of items correct, 0-10
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the multimedia lesson
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.01
+    statistic: F(1, 126) = 1.21
+    model: Two-way between-subjects ANOVA, media type by segmentation
+    interpretation: Not significant.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: "While these ratings did not depend on the media type ... MT: 2D video 6.50 1.81 5.97\
+    \ 1.62 MT 1.21 0.01"
+  source_location: Section 3.3 and Table 3
+- id: objective-knowledge-interaction
+  sample:
+    value: 130
+    unit: participants
+  comparison_ref: segmented-vs-continuous
+  outcome:
+    construct: Change in the segmentation effect with media type
+    source_language: Objective Knowledge
+    measure: Ten self-constructed multiple-choice items, each with one correct and three incorrect options,
+      asking mainly for declarative knowledge
+    scale: number of items correct, 0-10
+    direction: contextual
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the multimedia lesson
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.0
+    statistic: F(1, 126) = 0.16
+    model: Two-way between-subjects ANOVA, media type by segmentation
+    interpretation: Not significant.
+  moderators:
+    reported:
+    - variable: media type (2D video or head-mounted-display VR)
+      relationship: "No significant interaction: the effect of segmentation on Objective Knowledge did\
+        \ not differ by media type"
+      source_quote: The ANOVA yielded no sig- nificant interaction between media type and segmentation.
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The ANOVA yielded no sig- nificant interaction between media type and segmentation. ...
+    MT × segmentation 0.16 0.00
+  source_location: Section 3.3 and Table 3
+- id: subjective-knowledge-gain-segmentation
+  sample:
+    value: 130
+    unit: participants
+  comparison_ref: segmented-vs-continuous
+  outcome:
+    construct: Self-rated knowledge gain
+    source_language: Subjective Knowledge Gain
+    measure: Three-item scale of Ritzmann et al. (2014), self-report
+    scale: seven-point Likert scale
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the multimedia lesson
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.0
+    statistic: F(1, 126) = 0.02
+    model: Two-way between-subjects ANOVA, media type by segmentation
+    interpretation: Not significant.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: "MT: HMD VR 5.13 1.40 5.41 1.09 Segmentation 0.02 0.00 ... No significant main or interaction\
+    \ effects were found for the Subjective Knowledge Gain scale."
+  source_location: Section 3.3 and Table 3
+- id: intrinsic-load-segmentation
+  sample:
+    value: 130
+    unit: participants
+  comparison_ref: segmented-vs-continuous
+  outcome:
+    construct: Intrinsic cognitive load
+    source_language: ICL
+    measure: Leppink et al. (2014) scale, self-report
+    scale: seven-point Likert scale
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the multimedia lesson
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.0
+    statistic: F(1, 126) = 0.14
+    model: Two-way between-subjects ANOVA, media type by segmentation
+    interpretation: Not significant.
+    note: "The second instrument (Klepsch et al., 2017) agrees: segmentation F = 0.77, partial eta squared\
+      \ 0.01, not significant."
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: "no significant main or interaction effects were yielded for ICL and ECL ... MT: HMD VR\
+    \ 3.41 1.33 3.66 1.29 Segmentation 0.14 0.00"
+  source_location: Section 3.4 and Table 4
+- id: extraneous-load-segmentation
+  sample:
+    value: 130
+    unit: participants
+  comparison_ref: segmented-vs-continuous
+  outcome:
+    construct: Extraneous cognitive load
+    source_language: ECL
+    measure: Leppink et al. (2014) scale, self-report
+    scale: seven-point Likert scale
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the multimedia lesson
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.0
+    statistic: F(1, 126) = 0.06
+    model: Two-way between-subjects ANOVA, media type by segmentation
+    interpretation: Not significant.
+    note: "The second instrument (Klepsch et al., 2017) agrees: segmentation F = 0.02, partial eta squared\
+      \ 0.00, not significant."
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: "no significant main or interaction effects were yielded for ICL and ECL ... MT: HMD VR\
+    \ 1.80 1.02 1.76 0.79 Segmentation 0.06 0.00"
+  source_location: Section 3.4 and Table 4
+- id: germane-load-segmentation
+  sample:
+    value: 130
+    unit: participants
+  comparison_ref: segmented-vs-continuous
+  outcome:
+    construct: Germane cognitive load
+    source_language: GCL
+    measure: Leppink et al. (2014) scale, self-report
+    scale: seven-point Likert scale
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the multimedia lesson
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.0
+    statistic: F(1, 126) = 0.02
+    model: Two-way between-subjects ANOVA, media type by segmentation
+    interpretation: Not significant.
+    note: "The second instrument (Klepsch et al., 2017) agrees: segmentation F = 0.33, partial eta squared\
+      \ 0.00, not significant."
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: "MT: HMD VR 4.73 1.08 4.77 1.18 Segmentation 0.02 0.00 ... No significant main effect\
+    \ on segmentation or interactions between media type and segmentation was found for either GCL scale."
+  source_location: Section 3.4 and Table 4
+- id: germane-load-media-type
+  sample:
+    value: 130
+    unit: participants
+  comparison_ref: hmd-vr-vs-2d-video
+  outcome:
+    construct: Germane cognitive load
+    source_language: GCL
+    measure: Leppink et al. (2014) scale, self-report
+    scale: seven-point Likert scale
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the multimedia lesson
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.04
+    statistic: F(1, 126) = 4.85
+    p_value: "<.05"
+    model: Two-way between-subjects ANOVA, media type by segmentation
+    descriptives: "2D video M = 5.15 (SD 0.93) vs HMD VR M = 4.75 (SD 1.12)"
+    interpretation: Rated higher with 2D video.
+    note: "The second instrument (Klepsch et al., 2017) agrees: F = 4.32, partial eta squared 0.03, 2D\
+      \ video M = 4.97 (SD 1.14) vs HMD VR M = 4.53 (SD 1.31)."
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: "M = 5.15, SD = 0.93) reported higher GCL than those in the HMD VR groups ... M = 4.75,\
+    \ SD = 1.12) ... MT: 2D video 5.20 1.02 5.10 0.83 MT 4.85* 0.04"
+  source_location: Section 3.4 and Table 4
+- id: learning-time-segmentation
+  sample:
+    value: 130
+    unit: participants
+  comparison_ref: segmented-vs-continuous
+  outcome:
+    construct: Time spent on the learning content
+    source_language: took more time to complete the learning content
+    measure: Logged duration of the learning content (14 segments, introduction excluded)
+    scale: seconds
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the lesson
+  result:
+    measure_type: other
+    p_value: "<.001 (one-tailed)"
+    model: t-tests, one-tailed, within each medium
+    descriptives: "2D video: segmented 700.42 (SD 7.75) vs continuous 644.53 (SD 0.05) s; HMD VR: segmented\
+      \ 701.25 (SD 24.45) vs continuous 644.70 (SD 0.05) s"
+    interpretation: Segmented groups took longer. Their times include the time taken to start the next
+      segment.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: No t values or effect size printed. Continuous lessons could not vary in length,
+    hence the near-zero SDs.
+  source_quote: participants in the segmented conditions took more time to complete the learn- ing content
+    than in the continuous condition (all ps < 0.001; t-tests, one-tailed)
+  source_location: Section 3.2 and Table 2
+- id: learning-time-mean-continuous-2d-video
+  sample:
+    value: 32
+    unit: participants
+  arm_ref: continuous-2d-video
+  outcome:
+    construct: Time spent on the learning content
+    source_language: took more time to complete the learning content
+    measure: Logged duration of the learning content (14 segments, introduction excluded)
+    scale: seconds
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the lesson
+  result:
+    measure_type: mean
+    estimate: 644.53
+    sd: 0.05
+    unit: seconds
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Learning content 644.53 0.05 644.70 0.05 700.42 7.75 701.25 24.45
+  source_location: Table 2
+- id: learning-time-mean-segmented-2d-video
+  sample:
+    value: 32
+    unit: participants
+  arm_ref: segmented-2d-video
+  outcome:
+    construct: Time spent on the learning content
+    source_language: took more time to complete the learning content
+    measure: Logged duration of the learning content (14 segments, introduction excluded)
+    scale: seconds
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the lesson
+  result:
+    measure_type: mean
+    estimate: 700.42
+    sd: 7.75
+    unit: seconds
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Learning content 644.53 0.05 644.70 0.05 700.42 7.75 701.25 24.45
+  source_location: Table 2
+- id: learning-time-mean-continuous-hmd-vr
+  sample:
+    value: 33
+    unit: participants
+  arm_ref: continuous-hmd-vr
+  outcome:
+    construct: Time spent on the learning content
+    source_language: took more time to complete the learning content
+    measure: Logged duration of the learning content (14 segments, introduction excluded)
+    scale: seconds
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the lesson
+  result:
+    measure_type: mean
+    estimate: 644.7
+    sd: 0.05
+    unit: seconds
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Learning content 644.53 0.05 644.70 0.05 700.42 7.75 701.25 24.45
+  source_location: Table 2
+- id: learning-time-mean-segmented-hmd-vr
+  sample:
+    value: 33
+    unit: participants
+  arm_ref: segmented-hmd-vr
+  outcome:
+    construct: Time spent on the learning content
+    source_language: took more time to complete the learning content
+    measure: Logged duration of the learning content (14 segments, introduction excluded)
+    scale: seconds
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the lesson
+  result:
+    measure_type: mean
+    estimate: 701.25
+    sd: 24.45
+    unit: seconds
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Learning content 644.53 0.05 644.70 0.05 700.42 7.75 701.25 24.45
+  source_location: Table 2
+- id: objective-knowledge-alpha
+  sample:
+    value: 162
+    unit: participants
+  comparison_ref: test-scale
+  outcome:
+    construct: Internal consistency of the knowledge test
+    source_language: low in terms of internal consistency
+    measure: Ten self-constructed multiple-choice items, each with one correct and three incorrect options,
+      asking mainly for declarative knowledge
+    scale: Cronbach's alpha
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the multimedia lesson
+  result:
+    measure_type: reliability
+    estimate: 0.33
+    reliability:
+      statistic: cronbach_alpha
+      over: items
+      form: Cronbach's alpha; for these dichotomous items equivalent to KR20, as the table footnote says
+    interpretation: Low; the authors expected this from diverse knowledge items.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: "Printed as \"0.331\": the last 1 is the marker of the table's footnote 1, so the\
+    \ value is 0.33 like the two-decimal values around it."
+  source_quote: "sum-score: 10) 162 5.81 1.73 0.331 ... The reliability of our Objective Knowledge assessment\
+    \ ... was low in terms of internal consistency."
+  source_location: Table 1 and Section 3.1
+not_yet_extracted:
+- "Interest/Enjoyment and the three technology acceptance scales: no significant effect of media type\
+  \ or segmentation (Tables 5 and 6)"
+- Correlations of Interest/Enjoyment with technology acceptance within each medium (Section 3.6)
+- Full cell means for cognitive load, and media-type effects on intrinsic and extraneous load (Table 4)
+- Correlations between the two cognitive load instruments (Section 3.4)
+- Durations of the 14 separate segments and the introduction (Table 2)
+- Alphas of the self-report scales (Table 1)

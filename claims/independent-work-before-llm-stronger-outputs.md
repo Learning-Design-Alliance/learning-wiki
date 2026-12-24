@@ -41,6 +41,20 @@ The article reports, citing Kosmyna et al. (2025), that independent first engage
 
 > "Critically, Kosmyna et al. (2025) found that when students first engaged with a task independently before consulting an LLM, their outputs were significantly stronger."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Should learners work on the task themselves before they turn to the AI?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 theoretical), `q2`–`q4`, 3 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Mireia Vendrell 2026](https://doi.org/10.1016/j.caeai.2026.100572) | q2 · theoretical · r3 | i? | this claim |
+| [Mahir Akgun 2025](https://doi.org/10.48550/arxiv.2504.10249) | q3 · causal · r2 | i3 | [Pretesting before accessing ChatGPT significantly improves final test performance compared](pretest-before-chatgpt-improves-final-test.md) (supports) |
+| [Wong 2026](https://doi.org/10.1007/s10648-026-10118-7) | q3 · causal · r2 | i2 · medium effect, d = 0.52 and 0.48 | [In one experiment, a regulated 'think first, ChatGPT later' group outperformed both a huma](regulated-ai-outperforms-independent-originality.md) (qualifies) |
+| [Kumar et al. 2025](https://doi.org/10.1145/3706598.3714198) | q4 · causal · r3 | i? | [In one experiment, a regulated 'think first, ChatGPT later' group outperformed both a huma](regulated-ai-outperforms-independent-originality.md) (qualifies) |
+| [Qin et al. 2025](https://doi.org/10.1145/3706598.3713146) | q3 · causal · r2 | i2 · medium effect, d = 0.747, for overlap with AI ideas | [In one experiment, a regulated 'think first, ChatGPT later' group outperformed both a huma](regulated-ai-outperforms-independent-originality.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

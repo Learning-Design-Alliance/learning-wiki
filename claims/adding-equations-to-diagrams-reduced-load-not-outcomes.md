@@ -44,11 +44,12 @@ Summary of ANOVA results from the five-condition experiment; the quote reports "
 
 ## Discussion
 
-
 ## Learner Variables
 - [Working Memory](../learner-variables/working-memory.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Higher extraneous cognitive load predicted lower post-test scores after controlling for prior knowledge](extraneous-load-predicts-lower-post-test.md) — the general claim this finding bears on, with the studies behind it
 - [Learners given tree diagrams rated their intrinsic, extraneous, germane, and overall cognitive load higher than learners given text with equations](tree-diagrams-increase-cognitive-load.md) — related
 - [Germane cognitive load is reformulated as redistributing working memory resources from extraneous to intrinsic processing rather than adding to total load](germane-load-redistributive-function-reformulation.md) — related
 - [Cognitive Load Reduction Improves Learning](cognitive-load-reduction-improves-learning.md) — related

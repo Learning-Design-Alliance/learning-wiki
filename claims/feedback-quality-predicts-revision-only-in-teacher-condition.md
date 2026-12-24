@@ -84,7 +84,9 @@ Multiple regression in the CoT condition (model F(2, 19) = 8.80, p = .002, R2 = 
 
 ## Related Claims
 
-- [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
+- [Coded feedback quality was the only significant predictor of feedback uptake, while perceived source, recognition accuracy and perceptions were unrelated to uptake](feedback-quality-only-predictor-of-uptake.md) — the general claim this finding bears on, with the studies behind it
+
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
 
 - [Feedback improves learning by a medium amount on average, but its effect varies widely with the information it carries, and a substantial share of feedback effects are negative](feedback-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Students' argumentative essay quality improves substantially from initial to revised drafts regardless of feedback source](essay-quality-improves-from-initial-to-revised.md) — related

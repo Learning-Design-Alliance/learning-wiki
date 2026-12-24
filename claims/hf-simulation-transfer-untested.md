@@ -44,8 +44,11 @@ The review's synthesis of transfer evidence: one high-quality pre-post study rep
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — the general claim this finding bears on, with the studies behind it
+
+- [In a review of image-guided procedure training, simulator or phantom practice carried over to procedures on real patients in the studies described, but most transfer studies were not randomised](ir-simulation-clinical-transfer-limited.md) — the general claim this finding bears on, with the studies behind it
 - [Most included trials were conducted in simulated settings at Kirkpatrick evaluation level two, which may limit application to routine clinical practice](feedback-trials-mostly-simulated-kirkpatrick-level-two.md) — possibly the same claim (merge candidate)
 - [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
 - [Gamification carries a risk of negative skill transfer when game scenarios differ from real-life practice](gamification-negative-transfer-risk.md) — related

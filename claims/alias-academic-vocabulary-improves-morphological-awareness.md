@@ -44,11 +44,12 @@ Cluster-randomized field trial; multilevel models. The intervention significantl
 
 ## Discussion
 
-
 ## Learner Variables
 - [Morphological Awareness](../learner-variables/morphological-awareness.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Vocabulary instruction increases knowledge of taught words but shows limited transfer to untaught words or general reading comprehension](vocabulary-instruction-limited-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Morphological Instruction Improves Vocabulary](morphological-instruction-improves-vocabulary.md) — a broader claim this one bears on
 - [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](morphological-instruction-improves-literacy.md) — a broader claim this one bears on
 - [Word study intervention shows a moderate overall effect on word reading and comprehension for older struggling readers](word-study-moderate-effect-older-readers.md) — related

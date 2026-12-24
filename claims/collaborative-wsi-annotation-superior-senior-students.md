@@ -43,8 +43,9 @@ Cross-over trial with senior Year 6 Medicine students (n = 12) in a Pathology se
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Sixth graders using a web annotation tool scored higher than paper-and-pen classes when they could see classmates' annotations, with no reliable difference detected before sharing was added](annotation-tool-effect-only-with-sharing.md) — the general claim this finding bears on, with the studies behind it
 - [Collaborative annotation is equivalent to individual annotation for junior medical science students' quiz performance (no significant difference)](collaborative-wsi-annotation-equivalent-junior-students.md) — related
 - [Students' perceived understanding of microscopic morphology rose from before to after annotation activities in one uncontrolled pre-post study, in both junior and senior cohorts](annotation-activities-improve-perceived-understanding.md) — related
 - [Senior students rated learning effectiveness through collaboration significantly higher than junior students](senior-students-rate-collaboration-effectiveness-higher.md) — related

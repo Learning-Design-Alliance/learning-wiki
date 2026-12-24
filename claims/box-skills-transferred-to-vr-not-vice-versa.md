@@ -43,10 +43,11 @@ Twelve veterinary students were randomised to box or VR training. After training
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Dry lab training is associated with higher post-test technical performance than virtual reality robotic training in the pooled meta-analysis](dl-higher-posttest-technical-performance-pooled.md) — the general claim this finding bears on, with the studies behind it
 - [Post-training scores on all box tasks were higher for the box-trained group than the VR-trained group](box-group-outperformed-vr-group-on-box-tasks.md) — related
-- [Simulation-based training translates laparoscopic surgical skills to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — a broader claim this one bears on
+- [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — a broader claim this one bears on
 - [A moulded rubber TEP box trainer programme produced higher composite operative scores (P = 0.01) and suggested transfer of skills to real operations](box-trainer-tep-transfer-operative-practice.md) — related
 - [Serious game training improved basic laparoscopic skills but showed limited transfer to complex tasks, failing to reach significance on Clip Applying overall performance](serious-game-limited-transfer-complex-tasks.md) — related
 - [VR simulator training produced the largest gains on the VR-simulator post-test, outperforming box trainer, serious game, and control groups on the complex Clip Applying task](vr-training-largest-gains-complex-laparoscopic-tasks.md) — related

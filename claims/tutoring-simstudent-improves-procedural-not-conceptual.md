@@ -44,11 +44,12 @@ Mixed-design analysis of test scores (N=69) in a randomized classroom study of A
 
 ## Discussion
 
-
 ## Learner Variables
 - [Algebraic Thinking](../learner-variables/algebraic-thinking.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Learning By Teaching Improves Tutor Learning](learning-by-teaching-improves-tutor-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Game Show availability did not affect tutor learning on either test](game-show-no-effect-tutor-learning.md) — related
 - [Tutoring after competition was rare and not predictive of procedural learning gains](low-tutoring-after-competition-not-predictive.md) — related
 - [Tutors' proportion of knowledge-building responses to an agent's adaptive follow-up questions predicts conceptual and procedural post-test scores](kbr-predicts-tutor-posttest-conceptual-procedural.md) — related

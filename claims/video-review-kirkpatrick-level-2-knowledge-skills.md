@@ -47,4 +47,4 @@ The review reports on Goldberg et al.'s RCT of GPs in training using a psychiatr
 ## Related Claims
 - [Improvements in objective knowledge outcomes (Kirkpatrick Level 2) from technology-enhanced learning were inconsistent across neuroanatomy interventions](tl-neuroanatomy-l2-knowledge-inconsistent.md) — related
 - [In anaesthesia education, e-learning shows no consistent benefit over traditional learning across trials](e-learning-no-consistent-benefit-anaesthesia.md) — a broader claim this one bears on
-- [Across Kirkpatrick Levels 1 and 2, most studies found no statistically significant differences between observer and active participant roles in simulation-based education](observer-vs-active-role-mostly-no-difference-kirkpatrick-1-2.md) — related
+- [A systematic review of 15 healthcare simulation studies compares what active participants and observers learn](observer-vs-active-role-mostly-no-difference-kirkpatrick-1-2.md) — related

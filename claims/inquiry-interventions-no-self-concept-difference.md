@@ -45,5 +45,7 @@ T-test on self-concept gains (six items, Cronbach's α = 0.82) for experimental 
 Problems in the article itself, found on checking this page against it: The authors write of 'increases' and 'gains', but Tables 2 and 3 and the discussion show decreases in both groups; three-decimal means used.
 
 ## Related Claims
+
+- [IBSE has a demonstrably positive impact on the affective dimensions of learning (systematic review of studies published 2015–2025)](review-ibse-positive-impact-affective-dimensions.md) — the general claim this finding bears on, with the studies behind it
 - [Secondary students' self-reported interest in school science held steady in classes with inquiry-based units while it fell in their teachers' other classes, a medium-sized difference](inquiry-interventions-increase-school-science-interest.md) — related
 - [The 5E intervention produced no significant differences on any of the three attitude-scale subfactors](5e-attitude-scale-no-significant-differences.md) — related

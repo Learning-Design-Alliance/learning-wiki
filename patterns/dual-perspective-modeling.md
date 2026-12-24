@@ -14,7 +14,7 @@ grain_size: unit
 # Dual-Perspective Modeling (cycling between embedded and external viewpoints)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 26 claims (15 for, 9 mixed, 2 against) · 19 studies (5 causal, 4 qualitative, 4 design, 3 theoretical, 2 review, 1 associational), `q1`–`q3` · 3 of 19 report an effect size · 25 claims rest on one study
+> **Evidence** · 30 claims (18 for, 10 mixed, 2 against) · 23 studies (7 causal, 5 design, 4 qualitative, 3 review, 3 theoretical, 1 associational), `q1`–`q3` · 4 of 23 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 
@@ -79,6 +79,15 @@ Ask for three facts when the brief omits them: **which frames the learners alrea
 | `classroom`, a larger group, and room to move | Enact the frames with learners as bodies (Sun, planets, observers) before or alongside the model | [Pupils stated the alignment in an enacted overtaking activity, mostly after a teacher's prompt](../claims/alignment-concept-emerged-from-learners-overtaking.md) [+W] |
 | The aim is a `procedure` or `skill` demonstrated on equipment, not a spatial system | Show more than a first-person view of the procedure, and do not treat this pattern as the main design | [Students shown the subjective point of view were rated lower on the hands-on task](../claims/objective-reportorial-beat-subjective-observation-scores.md) [~W] |
 | Graded or high-stakes product (e.g. a sundial) | Grade a separate individual prediction in addition to the artifact, so a copied build cannot stand for understanding | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do pupils, trainee teachers and adults still hold wrong ideas about the seasons, day and night and the Moon's phases?* [Astronomy misconceptions are numerous and persistent, yet student preconceptions can serve as resources for cognitive growth](../claims/astronomy-misconceptions-persistent-yet-productive.md) [+M]
+- *Do students struggle to switch viewpoint, or to build a three-dimensional picture from a flat one?* [One article, citing earlier literature, names frames of reference as a main cause of students' difficulty interpreting motions in astronomy](../claims/referential-change-difficulty-astronomy-students.md) [+W]
+- *Do students learn more astronomy in a planetarium dome than in the classroom?* [Undergraduates taught the seasons with visualizations in a digital planetarium gained more on quizzes than those shown the same visualizations on a classroom screen, though they started from lower scores](../claims/planetarium-seasons-larger-gains.md) [+W]
+- *Do learners do better after a demonstration filmed through the performer's eyes than one filmed from outside?* [In one experiment, undergraduates recreated circuits slightly better after first-person than third-person demonstration videos](../claims/first-person-recording-angle-performance-advantage.md) [~W]
 
 ## Elements and limits
 

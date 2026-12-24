@@ -45,6 +45,6 @@ Illustrative classroom task description from the brief's sample lesson You've Cr
 
 
 ## Related Claims
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — a broader claim this one bears on
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — a broader claim this one bears on
 - [Personal connection to data supports critical data-literacy stance-taking](personal-connection-to-data-supports-critical-data-literacy-stance-taking.md) — related
 - [Students reported that modelling with Modellus helped them distinguish and interpret multiple representations such as trajectories and coordinate graphs](modellus-multiple-representations-interpretation.md) — related

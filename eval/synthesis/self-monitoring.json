@@ -25,6 +25,46 @@
         [
           "no-learning-effect-for-metacognitive-monitoring-prompts",
           "~"
+        ],
+        [
+          "monitoring-tools-achievement-d042",
+          "+"
+        ],
+        [
+          "sa-intervention-improves-academic-performance",
+          "+"
+        ],
+        [
+          "self-monitoring-strategies-improve-achievement",
+          "+"
+        ],
+        [
+          "video-modeling-srl-training-improves-posttest-performance",
+          "+"
+        ],
+        [
+          "self-assessment-checklist-improves-efl-writing-posttest",
+          "~"
+        ],
+        [
+          "web-based-srl-training-with-diary-raises-srl-knowledge-and-self-efficacy-not-math",
+          "-"
+        ],
+        [
+          "monitoring-exercise-reduced-overconfidence-only",
+          "-"
+        ],
+        [
+          "metacognitive-supports-no-effect-istart",
+          "-"
+        ],
+        [
+          "prompts-no-effect-strategy-use-outcomes-hypermedia",
+          "-"
+        ],
+        [
+          "prompting-no-recall-performance-effect",
+          "-"
         ]
       ]
     },
@@ -131,6 +171,128 @@
         [
           "exp2-signed-metacognitive-bias-not-replicated",
           "~"
+        ],
+        [
+          "overconfidence-evaluating-self-generated-examples",
+          "+"
+        ],
+        [
+          "poor-correlation-self-perceived-objective-ebm-searching",
+          "+"
+        ],
+        [
+          "students-rate-empathy-higher-than-sps",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "monitoring-accuracy-interventions-small-positive-effect-problem-solving",
+      "question": "Can teaching or support make learners judge their own work and understanding more accurately?",
+      "members": [
+        [
+          "laboratory-larger-effects-than-classroom-monitoring-accuracy-interventions",
+          "~"
+        ],
+        [
+          "individual-interventions-effective-except-self-explaining",
+          "~"
+        ],
+        [
+          "mapping-drawing-boundary-conditions-instructions-and-retrieval",
+          "~"
+        ],
+        [
+          "self-scoring-improves-monitoring-accuracy-math",
+          "+"
+        ],
+        [
+          "grade-estimates-improve-calibration-secondary",
+          "+"
+        ],
+        [
+          "inform-learners-before-problem-solving-improves-accuracy",
+          "+"
+        ],
+        [
+          "answer-standard-improves-retrospective-monitoring",
+          "+"
+        ],
+        [
+          "practice-tests-improve-absolute-judgment-accuracy",
+          "+"
+        ],
+        [
+          "practice-feedback-improves-metacognitive-calibration",
+          "+"
+        ],
+        [
+          "rubrics-improve-absolute-self-assessment-accuracy",
+          "+"
+        ],
+        [
+          "expert-example-standards-enhance-absolute-accuracy",
+          "+"
+        ],
+        [
+          "self-explanation-improves-metacomprehension-accuracy",
+          "+"
+        ],
+        [
+          "diagramming-improves-relative-metacomprehension-accuracy",
+          "+"
+        ],
+        [
+          "keyword-effect-delayed-generation-relative-accuracy-replication",
+          "+"
+        ],
+        [
+          "drawing-after-learning-improves-absolute-monitoring-accuracy",
+          "+"
+        ],
+        [
+          "self-explanation-null-complexity-hurts-monitoring",
+          "-"
+        ],
+        [
+          "model-answers-no-monitoring-accuracy-effect",
+          "-"
+        ],
+        [
+          "monitoring-exercise-reduced-overconfidence-only",
+          "-"
+        ],
+        [
+          "self-assessment-feedback-no-benefit-absence-of-feedback",
+          "-"
+        ],
+        [
+          "feedback-training-no-improvement-kindergarten-monitoring-accuracy",
+          "-"
+        ],
+        [
+          "student-monitoring-accuracy-low-no-cue-prompt-effect-exp1",
+          "-"
+        ],
+        [
+          "performance-effort-task-selection-training-improves-srl",
+          "+"
+        ],
+        [
+          "practice-problem-after-example-improves-monitoring",
+          "+"
+        ],
+        [
+          "srsd-improves-monitoring-accuracy-overestimation-persists",
+          "+"
+        ],
+        [
+          "metacognitive-instruction-monitoring-discrimination",
+          "~"
+        ],
+        [
+          "pre-monitoring-no-discrimination-improvement",
+          "-"
         ]
       ]
     }

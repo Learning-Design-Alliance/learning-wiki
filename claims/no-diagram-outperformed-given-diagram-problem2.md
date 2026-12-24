@@ -48,7 +48,7 @@ Secondary t-test on problem 2 comparing comparison-group students who skipped dr
 ## Related Claims
 - [Among comparison-group students on problem 2, those who drew diagrams scored better but not significantly so](drawing-diagrams-null-difference-comparison-group.md) — related
 - [All seven surveyed physics faculty incorrectly predicted that students given diagrams would perform best](faculty-mispredict-diagram-benefit.md) — related
-- [Students given an instructor-drawn diagram scored significantly worse on two physics problems involving initial and final conditions, with averages lower by roughly 20% than other groups](given-diagram-worse-initial-final-conditions-problems.md) — a broader claim this one bears on
+- [Students given an instructor-drawn diagram scored significantly worse on two physics problems involving initial and final conditions, with averages lower by roughly 20% than other groups](provided-diagrams-worse-electrostatics-quizzes.md) — a broader claim this one bears on
 - [A significantly larger percentage of diagram-given students scored below 5 out of 10 on the two problems than in the other groups](diagram-group-more-very-poor-performers.md) — related
 - [Students given a partial diagram (empty tube) scored significantly worse on the standing-wave quiz than students prompted to draw a diagram or given no support](partial-diagram-intervention-worse-quiz-performance.md) — related
 - [Instructing students to make a drawing significantly lowers performance on non-linear geometry problems](drawing-hinders-nonlinear-geometry-performance.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "SBI significantly improves seventh-grade students' general mathematical problem solving (GMADE) relative to business-as-usual instruction, contrary to prior SBI studies"
-description: "SBI significantly improves seventh-grade students' general mathematical problem solving (GMADE) relative to business-as-usual instruction, contrary to prior SBI studies"
+title: "Seventh graders taught with SBI scored higher than business-as-usual peers on a general problem-solving test (GMADE) after adjustment for pretest and other covariates (g = 0.32), though unadjusted posttest means were nearly equal"
+description: "Seventh graders taught with SBI scored higher than business-as-usual peers on a general problem-solving test (GMADE) after adjustment for pretest and other covariates (g = 0.32), though unadjusted posttest means were nearly equal"
 id: sbi-improves-gmade-general-problem-solving
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# SBI significantly improves seventh-grade students' general mathematical problem solving (GMADE) relative to business-as-usual instruction, contrary to prior SBI studies
+# Seventh graders taught with SBI scored higher than business-as-usual peers on a general problem-solving test (GMADE) after adjustment for pretest and other covariates (g = 0.32), though unadjusted posttest means were nearly equal
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
@@ -53,4 +53,4 @@ Multilevel analysis of the GMADE Process and Applications posttest in the random
 - [SBI produces significantly more growth in proportional problem solving over time than business-as-usual instruction](sbi-greater-growth-proportional-problem-solving.md) — related
 - [SBI does not significantly improve general mathematical problem solving (GMADE) for students with mathematics difficulties, despite a non-negligible effect size](sbi-md-no-gmade-effect.md) — reports the opposite
 - [Schema-broadening instruction with algebraic equations improved second graders' word-problem skill relative to business-as-usual instruction](sbi-second-grade-word-problem-superior-vsp.md) — related
-- [Schema-based instruction outperformed general-strategy instruction on word-problem measures](schema-based-instruction-outperforms-general-strategy.md) — related
+- [Schema-based instruction beats general-strategy instruction on third graders' word problems in one randomised trial and does not differ from it in another](schema-based-instruction-outperforms-general-strategy.md) — related

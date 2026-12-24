@@ -45,5 +45,7 @@ Descriptive synthesis of 26 randomized clinical trials on simulation in medical 
 Problems in the article itself, found on checking this page against it: The review's counts do not agree: 21 trials with significant gains and six with no benefit out of 26. It sets p <= .05 as a cutoff "to eliminate statistical heterogeneity", and two trials it includes are of patients (one of childbirth education), not trainees.
 
 ## Related Claims
+
+- [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Digital teaching of clinical skills improves medical trainees' assessment outcomes compared with other formats, with a pooled mean difference of 1.93](digital-clinical-skills-teaching-assessment-outcome-md-1-93.md) — related
 - [Faculty report using active methodologies, case studies, clinical simulation, and portfolios to develop soft skills, but teaching occurs predominantly implicitly and without systematization](implicit-unsystematized-soft-skills-teaching.md) — related

@@ -45,7 +45,7 @@ The abstract asserts, without reported data, that "The immediate, informative te
 
 ## Related Claims
 
-- [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](contingent-scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Immediate knowledge of results during computerized achievement testing produces essentially no systematic differences in achievement estimates or response dimensionality](knowledge-of-results-no-effect-achievement-test-dimensionality.md) — related
 - [Whether teachers knew their students before Summer Bridge predicted test-score increases and teacher practice, most strongly for older students](teacher-familiarity-predicts-summer-bridge-gains.md) — related
 - [One pilot instructor reported the adaptive proctor differentiated students at multiple proficiency boundaries and decoupled conceptual mastery from computational speed](socratic-test-faculty-differentiation.md) — related

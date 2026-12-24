@@ -48,7 +48,7 @@ Prospective intervention study of 56 nursing professionals at a single Brazilian
 - [Nursing professionals showed insufficient baseline CPR knowledge and skills before training despite frequent exposure to resuscitation situations](cpr-baseline-deficits-nursing-professionals.md) — related
 - [Nine months after retraining, CPR knowledge and skills were statistically higher than nine months after the first training](cpr-nine-month-scores-higher-after-retraining.md) — related
 - [No statistically significant reduction in CPR knowledge or skills was detected between six and nine months after the first training](cpr-no-significant-decline-six-to-nine-months.md) — related
-- [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — a broader claim this one bears on
+- [A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed](cpr-skills-decay-3-6-months.md) — a broader claim this one bears on
 - [Short theoretical-practical CPR training significantly increased nursing professionals' knowledge and skills immediately after both trainings](cpr-training-immediate-knowledge-skill-gains.md) — related
 - [No statistically significant difference between post-test and 2 months post-training scores for theoretical knowledge or practical skills](no-difference-post-test-2-month-pocus-scores.md) — related
 - [Videoconference-delivered psychomotor skills retraining showed no significant differences among delivery methods, with both groups showing the same decline in knowledge and skill at 1 year](videoconference-psychomotor-skills-equivalent-decline.md) — related

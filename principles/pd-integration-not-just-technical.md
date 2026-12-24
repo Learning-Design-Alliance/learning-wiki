@@ -106,6 +106,7 @@ Learners, tools, dates and outcomes differ (a 1999–2000 national survey, a 200
 ## The evidence by question
 
 - *Does professional development that shows teachers how to use digital tools in their own teaching go with more classroom use of those tools?* [Teachers receiving 11 or more hours of training on integrating digital content report almost double the reliance on software and the Internet compared with untrained teachers](../claims/pd-integration-training-doubles-reliance.md) [+M]
+- *Do teachers get enough training, and training close enough to their own subject, to teach with technology?* [Only 18 percent of U.S. schools strongly agree that their teachers are sufficiently trained to use technology, and half of teachers name lack of training as one of their greatest obstacles](../claims/teacher-technology-training-gap.md) [+W]
 
 ## Further evidence, not yet read against this model
 

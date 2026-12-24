@@ -56,13 +56,13 @@ Open questions include how much structure (sentence starters, rubrics) is optima
 
 ## Related Claims
 
-- [Writing To Learn Improves Understanding](writing-to-learn-improves-understanding.md) — the general claim this finding bears on, with the studies behind it
+- [Writing about content during instruction gives a small gain in achievement over conventional teaching](writing-to-learn-improves-understanding.md) — the general claim this finding bears on, with the studies behind it
 
 - [Chunking reduces working memory load](chunking-reduces-working-memory-load.md) — writing tasks must manage load to avoid crowding out reasoning
 - [Learner highlighting of text gives a small memory benefit but no reliable comprehension benefit, and evidence on other forms of annotation is not yet recorded here](annotating-improves-learning.md) — a lighter-weight form of generative written processing
 - [Argumentation improves reasoning](argumentation-improves-reasoning.md) — mathematical justification writing is a form of argumentation
 - [Assessment for learning improves achievement](assessment-for-learning-improves-achievement.md) — written explanations are most valuable when they feed feedback loops
-- [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — related
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — related
 - [Guided play outperforms direct instruction or free play on a few early-childhood outcomes, with no reliable difference on most others, in one meta-analysis](play-based-learning-improves-outcomes.md) — related
 - [Providing worked examples of journal entries early (rather than delayed) yields better early journal quality and more conceptual knowledge](early-worked-examples-better-journal-quality.md) — related
 - [Self-explaining a worked example of a learning journal entry enhances strategy use and transfer of journal-writing benefits to a new topic](worked-example-self-explanation-journal-transfer.md) — related

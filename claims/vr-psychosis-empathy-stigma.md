@@ -43,10 +43,11 @@ Randomized study of 144 second- and third-year medical students (72 VR, 72 contr
 
 ## Discussion
 
-
 ## Learner Variables
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Simulation and immersive technology interventions show a moderate, statistically significant positive effect on self-reported empathy in healthcare learners (pooled SMD = 0.43)](simulation-immersive-tech-moderate-empathy-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Virtual-reality delirium training increased nurses' empathy and knowledge, with larger empathy gains when VR preceded didactic instruction](vr-delirium-empathy-order-effect.md) — related
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related

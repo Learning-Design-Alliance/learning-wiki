@@ -62,8 +62,9 @@ Moderator analysis within the same time-on-task meta-analysis found intervention
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — the general claim this finding bears on, with the studies behind it
 - [The academic benefit of active classrooms is larger in preschool children than in primary or middle school children](active-classrooms-preschool-larger-effect.md) — related
 - [Interventions lasting ≥24 weeks show larger effects on mathematics and overall academic achievement than shorter interventions](longer-interventions-improve-mathematics-and-overall-achievement.md) — related
 - [Physically active lessons produce a small, significant improvement in overall educational outcomes (academic achievement)](active-lessons-small-effect-academic-achievement.md) — related

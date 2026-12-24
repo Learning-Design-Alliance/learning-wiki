@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A year 8 class taught by inducing cognitive dissonance scored higher on the whole post-test than a class taught with the p-prim approach (effect size 0.92)"
-description: "A year 8 class taught by inducing cognitive dissonance scored higher on the whole post-test than a class taught with the p-prim approach (effect size 0.92)"
+title: "A year 8 class taught by inducing cognitive dissonance scored higher on the whole post-test than a class taught with the p-prim approach (effect size 0.92), but it was the higher ability set and there was no pre-test"
+description: "A year 8 class taught by inducing cognitive dissonance scored higher on the whole post-test than a class taught with the p-prim approach (effect size 0.92), but it was the higher ability set and there was no pre-test"
 id: year8-cognitive-dissonance-outperforms-pprim-whole-test
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# A year 8 class taught by inducing cognitive dissonance scored higher on the whole post-test than a class taught with the p-prim approach (effect size 0.92)
+# A year 8 class taught by inducing cognitive dissonance scored higher on the whole post-test than a class taught with the p-prim approach (effect size 0.92), but it was the higher ability set and there was no pre-test
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
@@ -44,7 +44,8 @@ Quasi-experimental classroom comparison of two intact top-set year 8 classes (8p
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Conflict-based instruction improves science conceptual learning, though staged contradictions helped only learners who reported being confused, and no study isolates disequilibrium as the mechanism](cognitive-disequilibrium-motivates-conceptual-change.md) — the general claim this finding bears on, with the studies behind it
 - [In year 9, classes taught by cognitive dissonance and by the p-prim approach gained about the same on the whole test (15 vs 14 percentage points), and only the cognitive dissonance class gained on deep-understanding questions, not significantly](year9-cognitive-dissonance-outperforms-pprim-and-deep-learning.md) — related
 - [In year 8, neither instruction method produced progress on deep-understanding (high-discriminator) questions](year8-high-discriminators-negligible-both-methods.md) — related

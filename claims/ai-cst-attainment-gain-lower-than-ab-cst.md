@@ -43,8 +43,9 @@ Primary between-intervention comparison in the randomized crossover study, analy
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Virtual simulations and real persons show no significant difference in enhancing communication skills](vs-rp-no-difference-communication-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Adherence to the AI-driven virtual patient simulator intervention was lower than to actor-based simulation, with mean AI-CST completion time under the nominal 3 hours](ai-cst-adherence-and-time-on-task.md) — related
 - [Both AI-driven virtual patient simulator training and actor-based simulation significantly increase self-reported communication skills attainment in undergraduate medical students](ai-cst-and-ab-cst-both-improve-self-reported-communication-skills.md) — related
 - [Student satisfaction was significantly lower for AI-driven virtual patient simulator training than for actor-based simulation, though satisfaction was high for both](satisfaction-lower-for-ai-cst-than-ab-cst.md) — related

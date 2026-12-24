@@ -1,0 +1,481 @@
+# Al-Salti et al. (2025): a one-time survey of 948 undergraduates in blended
+# courses at one Jordanian university, correlating shared metacognition with
+# cognitive and teaching presence.
+#
+# Social presence was not measured, so the record bears only on the part of its
+# claim that says other surveys found teaching presence related to regulation.
+# The figures the abstract calls r (0.692, 0.593) are multiple correlation
+# coefficients R from regressions on two predictors; they are recorded as such,
+# and the pairwise Pearson r values come from Table 4. The sentence reporting
+# Table 7 (R = 0.593) says "cognitive presence" where the table and the summary
+# say teaching presence.
+
+schema_version: 2
+study:
+  key: al-salti-2025
+  citation: Al-Salti, A. S., Abu Awwad, F. M., Ayyoub, H. Y., & Al-Serhan, A. (2025). Shared metacognition
+    and its relationship to cognitive and teaching presence in the blended learning environment among
+    bachelor’s students at the University of Jordan. International Journal of Information and Education
+    Technology, 15(10).
+  doi: 10.18178/ijiet.2025.15.10.2413
+  design:
+    family: observational
+    design_detail: 'Quantitative descriptive and correlational study: one online questionnaire, Pearson
+      correlations and multiple regression. Course sections were selected by cluster random sampling within
+      three faculty groups; the analysis does not model the clustering.'
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: social-presence-strongest-metacognition-association-cbi
+  bearing: supports
+  anchor: al-salti-et-al-2025
+evidence_base:
+  unit: participants
+  size:
+    value: 948
+    unit: participants
+  population:
+    description: Undergraduates at the University of Jordan enrolled in blended courses, from a population
+      of 49,000; 654 female (69.0%), 294 male; humanities 430, scientific 153, health 365 in Table 1 (the
+      variables section prints 345 for health).
+    age_or_stage: Undergraduate
+    age: unreported
+  context:
+    setting: Blended courses across faculties at one public university in Amman, first semester 2023/2024;
+      questionnaire link posted on the e-learning platform
+  arms: []
+comparisons:
+- id: whole-sample
+  kind: none
+  description: Associations and scale reliabilities in the whole sample; no contrast between groups.
+observations:
+- id: r-teaching-presence-self-regulation
+  sample:
+    value: 948
+    unit: participants
+  comparison_ref: whole-sample
+  outcome:
+    construct: Self-regulation in relation to perceived teaching presence
+    source_language: self-regulation
+    measure: Shared Metacognition Scale, 13 self-regulation items, five-point self-report; correlated
+      with the teaching presence section (13 items)
+    scale: Pearson correlation
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, first semester 2023/2024
+  result:
+    measure_type: correlation
+    estimate: 0.561
+    p_value: 0.000 as printed
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: unreported
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: Self-Regulation 1 0.475** 0.616** 0.561**
+  source_location: Table 4
+- id: r-teaching-presence-shared-regulation
+  sample:
+    value: 948
+    unit: participants
+  comparison_ref: whole-sample
+  outcome:
+    construct: Shared regulation in relation to perceived teaching presence
+    source_language: co-regulation
+    measure: Shared Metacognition Scale, 13 co-regulation (shared regulation) items, five-point self-report;
+      correlated with the teaching presence section (13 items)
+    scale: Pearson correlation
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, first semester 2023/2024
+  result:
+    measure_type: correlation
+    estimate: 0.434
+    p_value: 0.000 as printed
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: unreported
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: Shared Regulation 0.475** 1 0.569** 0.434**
+  source_location: Table 4
+- id: r-cognitive-presence-self-regulation
+  sample:
+    value: 948
+    unit: participants
+  comparison_ref: whole-sample
+  outcome:
+    construct: Self-regulation in relation to cognitive presence
+    source_language: self-regulation
+    measure: Shared Metacognition Scale, 13 self-regulation items, five-point self-report; correlated
+      with the cognitive presence section (12 items)
+    scale: Pearson correlation
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, first semester 2023/2024
+  result:
+    measure_type: correlation
+    estimate: 0.616
+    p_value: 0.000 as printed
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: unreported
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: a correlation of 0.616 between self-regulation and cognitive presence, and 0.569 between
+    co-regulation and cognitive presence
+  source_location: Findings, third question; Table 4
+- id: r-cognitive-presence-shared-regulation
+  sample:
+    value: 948
+    unit: participants
+  comparison_ref: whole-sample
+  outcome:
+    construct: Shared regulation in relation to cognitive presence
+    source_language: co-regulation
+    measure: Shared Metacognition Scale, 13 co-regulation (shared regulation) items, five-point self-report;
+      correlated with the cognitive presence section (12 items)
+    scale: Pearson correlation
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, first semester 2023/2024
+  result:
+    measure_type: correlation
+    estimate: 0.569
+    p_value: 0.000 as printed
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: unreported
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: a correlation of 0.616 between self-regulation and cognitive presence, and 0.569 between
+    co-regulation and cognitive presence
+  source_location: Findings, third question; Table 4
+- id: r-self-shared-regulation
+  sample:
+    value: 948
+    unit: participants
+  comparison_ref: whole-sample
+  outcome:
+    construct: Self-regulation in relation to shared regulation
+    source_language: dimensions of shared metacognition
+    measure: Shared Metacognition Scale, 13 self-regulation items, five-point self-report; correlated
+      with the 13 co-regulation items
+    scale: Pearson correlation
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, first semester 2023/2024
+  result:
+    measure_type: correlation
+    estimate: 0.475
+    p_value: 0.000 as printed
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: unreported
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: was 0.475 between self-regulation and co-regulation
+  source_location: Findings, third question; Table 4
+- id: r-cognitive-teaching-presence
+  sample:
+    value: 948
+    unit: participants
+  comparison_ref: whole-sample
+  outcome:
+    construct: Cognitive presence in relation to teaching presence
+    source_language: cognitive presence; teaching presence
+    measure: cognitive presence section (12 items) correlated with the teaching presence section (13 items),
+      five-point self-report
+    scale: Pearson correlation
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, first semester 2023/2024
+  result:
+    measure_type: correlation
+    estimate: 0.742
+    p_value: 0.000 as printed
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: unreported
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: Cognitive Presence 0.616** 0.569** 1 0.742**
+  source_location: Table 4
+- id: multiple-r-teaching-presence
+  sample:
+    value: 948
+    unit: participants
+  comparison_ref: whole-sample
+  outcome:
+    construct: Teaching presence predicted by the two shared-metacognition dimensions
+    source_language: teaching presence
+    measure: teaching presence section (13 items), five-point self-report
+    scale: multiple R
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, first semester 2023/2024
+  result:
+    measure_type: other
+    estimate: 0.593
+    unit: multiple correlation coefficient R
+    descriptives: R2 = 0.351
+    model: Multiple regression with self-regulation and shared regulation as predictors
+    note: The abstract prints this multiple R as r.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: unreported
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: the multiple correlation coefficient between the domains of shared metacognition and cognitive
+    presence was 0.593, and the explained variance was 0.351.
+  source_location: Findings; Table 7. The sentence says "cognitive presence", but it reports Table 7,
+    which is teaching presence, as the summary paragraph confirms
+- id: multiple-r-cognitive-presence
+  sample:
+    value: 948
+    unit: participants
+  comparison_ref: whole-sample
+  outcome:
+    construct: Cognitive presence predicted by the two shared-metacognition dimensions
+    source_language: cognitive presence
+    measure: cognitive presence section (12 items), five-point self-report
+    scale: multiple R
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, first semester 2023/2024
+  result:
+    measure_type: other
+    estimate: 0.692
+    unit: multiple correlation coefficient R
+    descriptives: R2 = 0.478
+    model: Multiple regression with self-regulation and shared regulation as predictors
+    note: The abstract prints this multiple R as r.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: unreported
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: the multiple correlation coefficient between the domains of shared metacognition and cognitive
+    presence was 0.692, and the explained variance was 0.478.
+  source_location: Findings; Table 5
+- id: beta-self-regulation-teaching-presence
+  sample:
+    value: 948
+    unit: participants
+  comparison_ref: whole-sample
+  outcome:
+    construct: Teaching presence predicted by self-regulation
+    source_language: teaching presence
+    measure: teaching presence section (13 items), five-point self-report
+    scale: standardized regression coefficient
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, first semester 2023/2024
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.458
+    unit: standardized beta
+    descriptives: B = 0.578, SE = 0.038, t = 15.386
+    model: Multiple regression with self-regulation and shared regulation entered together
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: unreported
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: Self-Regulation 0.578 0.038 0.458 15.386
+  source_location: Table 8
+- id: beta-shared-regulation-teaching-presence
+  sample:
+    value: 948
+    unit: participants
+  comparison_ref: whole-sample
+  outcome:
+    construct: Teaching presence predicted by shared regulation
+    source_language: teaching presence
+    measure: teaching presence section (13 items), five-point self-report
+    scale: standardized regression coefficient
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, first semester 2023/2024
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.217
+    unit: standardized beta
+    descriptives: B = 0.216, SE = 0.030, t = 7.270
+    model: Multiple regression with self-regulation and shared regulation entered together
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: unreported
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: Shared Regulation 0.216 0.030 0.217 7.270
+  source_location: Table 8
+- id: alpha-teaching-presence
+  sample:
+    value: 948
+    unit: participants
+  comparison_ref: whole-sample
+  outcome:
+    construct: Internal consistency of the teaching presence section
+    source_language: internal consistency
+    measure: teaching presence section (13 items)
+    scale: Cronbach's alpha
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, first semester 2023/2024
+  result:
+    measure_type: reliability
+    estimate: 0.955
+    reliability:
+      statistic: cronbach_alpha
+      over: items
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: unreported
+    outcome_timing: partial
+    effect_size: unreported
+  source_quote: The Cronbach’s alpha coefficient for internal consistency was 0.894 for cognitive presence
+    and 0.955 for teaching presence.
+  source_location: Research Instruments
+- id: alpha-self-regulation
+  sample:
+    value: 948
+    unit: participants
+  comparison_ref: whole-sample
+  outcome:
+    construct: Internal consistency of the self-regulation dimension
+    source_language: internal consistency
+    measure: Shared Metacognition Scale, 13 self-regulation items, five-point self-report
+    scale: Cronbach's alpha
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, first semester 2023/2024
+  result:
+    measure_type: reliability
+    estimate: 0.915
+    reliability:
+      statistic: cronbach_alpha
+      over: items
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: unreported
+    outcome_timing: partial
+    effect_size: unreported
+  source_quote: yielding a value of 0.915 for the self-regulation dimension and 0.905 for the co-regulation
+    dimension
+  source_location: Research Instruments
+- id: alpha-shared-regulation
+  sample:
+    value: 948
+    unit: participants
+  comparison_ref: whole-sample
+  outcome:
+    construct: Internal consistency of the co-regulation dimension
+    source_language: internal consistency
+    measure: Shared Metacognition Scale, 13 co-regulation (shared regulation) items, five-point self-report
+    scale: Cronbach's alpha
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, first semester 2023/2024
+  result:
+    measure_type: reliability
+    estimate: 0.905
+    reliability:
+      statistic: cronbach_alpha
+      over: items
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: unreported
+    outcome_timing: partial
+    effect_size: unreported
+  source_quote: yielding a value of 0.915 for the self-regulation dimension and 0.905 for the co-regulation
+    dimension
+  source_location: Research Instruments
+not_yet_extracted:
+- 'Item and scale means (Tables 2 and 3): self-regulation 4.3105, shared regulation 3.9361, cognitive
+  presence 4.1632, teaching presence 4.2150.'
+- 'Standardized coefficients for cognitive presence (Table 6): self-regulation 0.446, shared regulation
+  0.357.'
+- Spearman-Brown split-half coefficients.

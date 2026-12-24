@@ -44,7 +44,7 @@ The article recommends scalable, self-directed VR practice to support skill main
 - [NCPR-VR showed moderate usability (median SUS 65.0) with midwives scoring lower than physicians and nurses](../claims/ncpr-vr-sus-moderate-usability.md) [~W]
 - [User experience favored attractiveness, stimulation, and novelty, but IPQ involvement was unsatisfactory and realism only satisfactory](../claims/ncpr-vr-ueq-ipq-profile.md) [~W]
 - [Participants rated NCPR-VR highly useful and were willing to recommend it (median 5 of 5 on both)](../claims/ncpr-vr-usefulness-recommend-medians.md) [+W]
-- [CPR skills deteriorate within three to six months without frequent practice or retraining](../claims/cpr-skills-decay-3-6-months.md) [+W]
+- [A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed](../claims/cpr-skills-decay-3-6-months.md) [+W]
 
 ## Related Patterns
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain

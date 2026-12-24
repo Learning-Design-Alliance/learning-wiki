@@ -43,9 +43,10 @@ Meta-analysis of 32 pre-post control-group intervention studies of monitoring to
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Metacognitive strategy instruction, which includes comprehension monitoring, improves academic performance by a medium amount, and in one non-randomised study comprehension-monitoring training raised low achievers' reading scores](self-monitoring-comprehension-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Monitoring tools show low effects on self-regulated learning (d = 0.19)](monitoring-tools-srl-d019.md) — related
-- [Self Monitoring Improves On Task Behavior](self-monitoring-improves-on-task-behavior.md) — related
+- [In small single-case studies, self-monitoring prompted by an app or vibrating device improves the on-task behaviour of school students, many of them with or at risk for disabilities](self-monitoring-improves-on-task-behavior.md) — related
 - [Self-management interventions significantly and positively impact academic outcomes (achievement and work completion) in single-case design studies](sm-interventions-improve-academic-outcomes-scd.md) — related
 - [Monitoring tools show low effects on learning motivation (d = 0.17)](monitoring-tools-motivation-d017.md) — related

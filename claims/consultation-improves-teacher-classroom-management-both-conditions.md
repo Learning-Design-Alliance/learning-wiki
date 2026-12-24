@@ -43,8 +43,9 @@ Hierarchical linear modeling of observational data from 58 elementary teachers r
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher praise increased in every reviewed study that coached teachers to increase praise](coaching-increases-teacher-praise.md) — the general claim this finding bears on, with the studies behind it
 - [In the whole sample, teachers in the multi-component condition did not improve significantly more than teachers in the comparison consultation condition](no-whole-sample-advantage-multicomponent-consultation.md) — related
 - [BEST in CLASS significantly increased teachers' observed use of rules, precorrection, opportunities to respond, behavior-specific praise, corrective feedback, and instructive feedback with focal children](best-in-class-increased-teacher-instructional-practices.md) — related
 - [Teacher satisfaction with consultation was high in both conditions, with multi-component ratings generally higher but not significantly so](high-teacher-satisfaction-both-consultation-conditions.md) — related

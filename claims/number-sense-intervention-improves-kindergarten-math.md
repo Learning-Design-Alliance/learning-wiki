@@ -62,11 +62,12 @@ Delayed post test eight weeks after the intervention ended showed sustained effe
 
 ## Discussion
 
-
 ## Learner Variables
 - [Number Sense](../learner-variables/number-sense.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Targeted school-based interventions have positive short-term effects on standardised reading and mathematics tests for K-6 students with or at risk of academic difficulties](targeted-k6-interventions-positive-short-term-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Achievement effects on the general WJ math test showed skill carryover, with the number sense group outperforming controls on total achievement at both post tests](wj-math-achievement-carryover.md) — a narrower finding that bears on this claim
 - [The number sense intervention produced particularly large and sustained gains on story problems](number-sense-intervention-story-problem-gains.md) — a narrower finding that bears on this claim
 - [Among kindergartners with low number sense, attention problems and executive functioning each uniquely predict first-grade mathematics outcomes](ef-attention-unique-predictors-first-grade-math-low-number-sense.md) — related

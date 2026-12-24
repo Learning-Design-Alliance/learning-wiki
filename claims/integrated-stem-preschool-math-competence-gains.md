@@ -63,8 +63,13 @@ Mann–Whitney U comparison of TEMA-3 posttest scores between the two groups; th
 
 ## Discussion
 
-
 ## Related Claims
+
+- [An article on STEAM teaching cites, through another paper, a meta-analysis of 30 studies (Hartzler, 2000) as evidence that integrated instruction raises student achievement, and gives no effect size](hartzler-2000-meta-analysis-integrated-instruction-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [Teaching with STEM practices raised academic achievement compared with traditional teaching in a meta-analysis (mean effect 0.44), with results varying widely between studies](stem-practices-moderate-academic-achievement-effect.md) — the general claim this finding bears on, with the studies behind it
+
+- [Integrated instruction significantly improves content knowledge of taught science and social studies material (g = 0.89), but not on standardized knowledge measures](integrated-instruction-content-knowledge-g-089.md) — the general claim this finding bears on, with the studies behind it
 - [Children in the integrated STEM programme showed significantly greater posttest attention scores than the comparison group after adjusting for pretest scores.](integrated-stem-preschool-attention-gains.md) — related
 - [The integrated STEM group scored higher than the comparison group at posttest on four of five Frostig visual perception subtests and the total raw score; the fifth, Position in Space, differed only after adjustment for pretest scores](integrated-stem-visual-perception-subtests.md) — related
 - [A six-week structured board-game intervention raises preschool children's overall early mathematical reasoning posttest scores after controlling for pretest](board-game-intervention-improves-preschool-mathematical-reasoning.md) — related

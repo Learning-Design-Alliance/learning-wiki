@@ -43,7 +43,8 @@ Summary of the combined distribution tables for 1,405 pupils in system A and 487
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Intelligence-test scores overlap substantially across non-consecutive grades, with some fourth graders scoring above the fifth-grade norm](grade-overlapping-of-point-scale-scores.md) — the general claim this finding bears on, with the studies behind it
 - [Content Proximity pilot tests contained significantly more on-grade items and made better use of adjacent-grade items than traditional MAP Growth tests](content-proximity-more-on-grade-items.md) — related
 - [The supervised school system showed a larger range of grade-to-grade drawing progress (5.53 units from grade 1A to 8A) than the unsupervised system (2.44 units)](supervision-linked-to-larger-drawing-progress-range.md) — related

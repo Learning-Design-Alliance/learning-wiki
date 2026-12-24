@@ -43,8 +43,13 @@ Repeated-measures ANOVA across baseline, post-intervention, and one-month retent
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Procedural skill performance declines in nearly all students within 3 to 6 months regardless of teaching method](skill-decline-nearly-all-students.md) — the general claim this finding bears on, with the studies behind it
+
+- [Procedural skill performance declines significantly from immediately after simulation to 6 months after training](skill-decay-6-months-after-simulation.md) — the general claim this finding bears on, with the studies behind it
+
+- [Trained skills show substantial loss over periods of nonuse, with decay growing from near zero immediately after training to over one standard deviation after more than a year](substantial-skill-loss-with-nonuse.md) — the general claim this finding bears on, with the studies behind it
 - [At one-month retention, the allied health group scores slightly higher than experts on OSATS, the only significant group difference at that time point](allied-health-osats-retention-exceeds-experts.md) — related
 - [Untrained controls' Pavlik harness application scores did not change from baseline to retest without instruction](pavlik-harness-control-no-improvement.md) — related
 - [A video and model-based simulation learning module raises novice residents' and allied health professionals' Pavlik harness application skill to the level of expert clinicians](simulation-module-pavlik-harness-expert-level-skill.md) — related

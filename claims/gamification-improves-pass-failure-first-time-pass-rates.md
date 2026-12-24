@@ -62,8 +62,9 @@ Z-test comparison of official indicators between the two cohorts in Marketing Ma
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Medical students taught embryology with a gamification platform added to routine instruction scored significantly higher on the final exam than students taught by routine instruction alone](gamification-final-exam-scores-higher-embryology.md) — related
 - [Introducing gamification in a biomedical engineering nanotechnology course is associated with a higher pass rate than the non-gamified control year (100% vs 70.6%)](gamification-nanotechnology-course-higher-pass-rate.md) — related
 - [MCQ test scores were higher with both gamified systems than with the non-gamified SIDRA, but ranking plus teams plus points without badges did not differ from badges.](gamified-crs-higher-mcq-scores.md) — related

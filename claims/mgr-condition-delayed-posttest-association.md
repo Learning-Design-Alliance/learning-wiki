@@ -50,5 +50,5 @@ Chi-squared test of independence on terciles of adjusted delayed post-test score
 - [Interleaving multiple graphical representations of fractions gave a qualified advantage over blocked practice, mainly on delayed conceptual transfer and for low-prior-knowledge students](interleaved-representations-better-learning.md) — related
 - [Increased condition (gradually shrinking blocks) yields best learning results for low prior knowledge students](increased-condition-best-low-prior-knowledge.md) — related
 - [Blocked and increased sequencing of representations outperform interleaved sequencing for representational knowledge in a fractions ITS](blocked-interleaved-representations-fractions-its.md) — related
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — a broader claim this one bears on
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — a broader claim this one bears on
 - [Learning strategy (cluster membership) is independent of experimental representation condition, suggesting pre-existing learner profiles.](strategy-independent-of-condition.md) — related

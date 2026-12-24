@@ -44,8 +44,9 @@ Mann–Whitney U comparison of final exam scores (Rating = Hits × 0.25, identic
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Across three academic-year cohorts, students using the gamified response system with badges (RB-G-SIDRA) obtained higher final exam grades than those using non-gamified SIDRA or the gamified R-G-SIDRA without badges](badges-gamified-crs-higher-final-exam-grades.md) — related
 - [In authentic undergraduate courses, taking more voluntary practice tests predicts higher final-exam performance, with and without corrective feedback](practice-test-frequency-predicts-exam-performance.md) — related
 - [Access to voluntary multiple-choice questions accompanying lectures improves medical students' final examination grades and points](voluntary-mcq-access-improves-final-exam-performance.md) — related

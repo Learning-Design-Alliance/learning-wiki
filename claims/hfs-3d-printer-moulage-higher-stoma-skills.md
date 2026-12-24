@@ -43,8 +43,9 @@ Between-group comparison using Mann–Whitney U test on the 23-item Stoma Care S
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In neonatal resuscitation training, high-fidelity simulation gives moderately better skill and slightly better knowledge than low-fidelity simulation, with three trials behind each result](hf-vs-lf-small-moderate-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [High-fidelity simulation combining 3D printing, moulage, and role-play yields higher stoma care knowledge scores than low-fidelity static models in nursing students](hfs-3d-printer-moulage-higher-stoma-knowledge.md) — related
 - [High-fidelity simulation yields higher student satisfaction and self-confidence in learning than low-fidelity models](hfs-3d-printer-moulage-higher-satisfaction-selfconfidence.md) — related
 - [Both groups improved stoma care knowledge after training, with larger gains in the experimental group](within-group-knowledge-gains-both-groups.md) — related

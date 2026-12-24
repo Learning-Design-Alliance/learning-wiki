@@ -62,8 +62,9 @@ Post-hoc t-tests on answering frequency categories found only the prolific group
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Answering PeerWise questions significantly predicts Stage 4 exam performance in fourth-year medical students after controlling for Stage 3 performance](peerwise-answering-predicts-stage4-exam.md) — the general claim this finding bears on, with the studies behind it
 - [PeerWise activity spikes before examinations and students report using it to reinforce knowledge close to exams](peerwise-activity-spikes-before-exams.md) — related
 - [Question writing frequency correlates most strongly with summative examination performance among PeerWise activities](question-writing-frequency-correlates-summative-performance.md) — related
 - [Students engaged most highly with answering PeerWise questions and perceived answering as the most beneficial element for learning](peerwise-answering-most-engaged-and-perceived-benefit.md) — related

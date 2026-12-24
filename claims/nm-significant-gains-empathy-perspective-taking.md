@@ -50,6 +50,8 @@ Problems in the article itself, found on checking this page against it: Table 2 
 
 ## Related Claims
 
+- [Narrative medicine education improves residents' empathy ability compared with lecture-based learning, though with publication bias detected](narrative-medicine-improves-empathy.md) — the general claim this finding bears on, with the studies behind it
+
 - [A systematic review through 2019 identified 55 unique narrative medicine programmes in academic health sciences, of which 75% reported some form of evaluation with inconsistent methods](55-nm-programmes-75-percent-evaluated-inconsistent-methods.md)
 - [A quarter of NM programmes (n=14, 25.5%) provided no evaluation details, and no programme used a well-described evaluation to assess gains in writing competence or confidence](nm-programmes-missing-evaluation-writing-competence.md) — related
 - [Well-described qualitative evaluations of NM programmes reported positive impacts most frequently on relationship-building (15 programmes), empathy (10) and perspective-taking/reflection (10)](nm-qualitative-evaluations-competency-impacts.md) — related

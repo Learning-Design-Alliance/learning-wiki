@@ -43,11 +43,14 @@ Pre- and post-instruction FCI tests (not counting for the final grade) taken by 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Modeling Instruction is demonstrably effective at teaching physics concepts, developing self-efficacy, enriching notions of the nature of science, and improving traditional problem-solving competence](modeling-instruction-demonstrably-effective-multiple-outcomes.md) — the general claim this finding bears on, with the studies behind it
+
+- [Interactive Engagement introductory mechanics courses achieve average normalized gains about twice those of Traditional courses](ie-courses-double-normalized-gain-of-traditional.md) — the general claim this finding bears on, with the studies behind it
 - [CLASP students achieved an average normalized FCI gain of 0.39, above the traditional-course range and in the middle of the interactive-engagement range, despite only about a third of one quarter on mechanics](clasp-fci-normalized-gain.md) — related
 - [Introductory physics students taught with Just-in-Time Teaching showed larger overall Force Concept Inventory gains (37.6%±2.0%) than students in traditional lecture courses (17.9%±2.5%)](jitt-larger-fci-gains-than-lecture.md) — related
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — a broader claim this one bears on
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — a broader claim this one bears on
 - [In Harvard's introductory physics course, average FCI posttest scores and normalized gain rose sharply in the year it switched from traditional lectures to Peer Instruction](fci-gain-increased-peer-instruction-harvard.md) — related
 - [Traditionally taught physics groups had normalized gains of 7–14% each year, against 45% for the 2012 group taught with the interactive P&E method and new study materials](traditional-low-gain-versus-pe-45-percent.md) — related
 - [Traditional curriculum students significantly outperform Matter & Interactions students on the FCI post-test in introductory mechanics.](traditional-curriculum-higher-fci-posttest-than-mi.md) — related

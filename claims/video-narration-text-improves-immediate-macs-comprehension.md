@@ -45,7 +45,7 @@ One-way ANOVA on the immediate MACS test in a five-week treatment, with three in
 
 ## Related Claims
 
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Presentation condition does not differentially affect microstructure comprehension over five weeks, though VNT and NT groups improved while the text-only group did not](mics-pre-post-no-group-differential-effect.md) — related
 - [Video with concurrent narration and on-screen text yields higher immediate microstructure comprehension than text alone or narration with text](video-narration-text-improves-immediate-mics-comprehension.md) — related
 - [A class that read with video, narration and on-screen text gained in macrostructure comprehension after five weeks, while text-only and narrated-text classes did not gain significantly](video-treatment-significant-macs-pre-post-gain.md) — related

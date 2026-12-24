@@ -47,6 +47,6 @@ Subgroup analysis of the pretest-posttest control group experiment: six high ach
 ## Related Claims
 - [Average achievers taught with the structural method significantly outscored average achievers taught with the definitional method on the posttest](smtv-average-achievers-posttest.md) — related
 - [Ninth-grade students taught vocabulary with the structural method significantly outscored students taught with the definitional method on the posttest](smtv-beats-dmtv-posttest-secondary.md) — a broader claim this one bears on
-- [Students taught with the structural method retained vocabulary significantly better than students taught with the definitional method on the retention test](smtv-better-retention-test.md) — related
+- [Students taught with the structural method retained vocabulary significantly better than students taught with the definitional method on the retention test](smtv-outperforms-dmtv-retention.md) — related
 - [Low achievers taught with the structural method significantly outscored low achievers taught with the definitional method on the posttest](smtv-low-achievers-posttest.md) — related
 - [High, average and low achievers taught English vocabulary through word parts each scored higher on the post-test than matched classmates taught definitions](smtv-achiever-levels-posttest.md) — possibly the same claim (merge candidate)

@@ -43,8 +43,9 @@ Narrative review of Long and Aleven's classroom experiment comparing the equatio
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The advantage of simulation games shrinks or reverses when the comparison group learns via active instructional methods](active-comparison-instruction-reverses-simulation-game-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [The survey reports, citing Desmarais and Baker, that students using the BKT-sequence recommendation algorithm solved more difficult exercises, obtained higher performance and spent more time in the system than students using the traditional approach.](bkt-sequence-recommendation-students-solved-harder-exercises.md) — related
 - [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — related
 - [The review reports that students learning with serious games often perform better on content knowledge assessments than those in traditional settings](serious-games-better-content-knowledge-than-traditional.md) — related

@@ -43,8 +43,9 @@ Item-level descriptive analysis of Dimension 3 (comparison with traditional meth
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Undergraduate health professional students report more positive satisfaction with flipped class learning than with traditional class learning (SMD = 0.48), at low certainty](flipped-classroom-student-satisfaction-positive.md) — the general claim this finding bears on, with the studies behind it
 - [Nursing students evaluated the flipped classroom positively, with the highest scores for lecturer performance and materials/organisation and the lowest for comparison with traditional methodology](flas-dimension-means-positive-evaluation.md) — related
 - [Students in flipped college algebra rated 'Overall, the instructor effectively facilitated my learning' significantly lower despite higher exam achievement (p = .04)](flipped-lower-facilitation-rating-despite-higher-achievement.md) — related
 - [Students in both the flipped classroom and jigsaw groups reported high satisfaction and preferred these active methods over lecture-based teaching](high-satisfaction-fc-and-jigsaw.md) — reports the opposite

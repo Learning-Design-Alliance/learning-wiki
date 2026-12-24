@@ -46,5 +46,5 @@ Repeated measures ANOVA on intermediate conceptual CK quiz scores in the randomi
 
 ## Related Claims
 - [Declarative clinical knowledge scores rose after either a virtual-patient problem-solving activity or a video lecture, with no significant difference between the two groups](both-activities-improve-declarative-ck.md) — related
-- [Neither learning activity sequence was superior for post-intervention isomorphic, near transfer, or far transfer CK and CRS outcomes](no-sequence-superior-post-intervention.md) — related
+- [In one randomised study, doing the simulation before or after instruction made no detectable difference to knowledge or near-transfer clinical reasoning scores](no-sequence-superior-post-intervention.md) — related
 - [In the intermediate testing scenario, the CVE-I group significantly outperformed the I-CVE group on averaged clinical reasoning skills scores](cvei-outperforms-icve-intermediate-crs.md) — related

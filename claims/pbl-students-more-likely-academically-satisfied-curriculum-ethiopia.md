@@ -45,6 +45,8 @@ Result of a multiple binary logistic regression in an institution-based comparat
 Problems in the article itself, found on checking this page against it: The crude odds ratio for curriculum type (1.31, 95% CI 1.05-2.15) does not match its own counts (216/209 vs 212/213 gives about 1.04), so the adjusted 1.50 is doubtful; LBL satisfaction is given as 49.9% and as 48.9%.
 
 ## Related Claims
+
+- [Students report higher teaching interest and satisfaction in PBL than in traditional teaching in orthopaedics education](pbl-higher-interest-satisfaction-orthopaedics.md) — the general claim this finding bears on, with the studies behind it
 - [Quality of teaching and course content acceptance are the factors associated with academic satisfaction common to both PBL and LBL students](shared-satisfaction-factors-quality-teaching-course-content.md) — related
 - [Year of study, energy and effort, quality of teaching and course content acceptance are independently associated with LBL students' academic satisfaction](lbl-satisfaction-associated-factors.md) — related
 - [Absence of classroom distress, quality of teaching, classmate relationships, course content acceptance and technology accessibility are independently associated with PBL students' academic satisfaction](pbl-satisfaction-associated-factors.md) — related

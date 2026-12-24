@@ -62,7 +62,7 @@ Authors' interpretation of the Experiment B follow-up data: even high-quality de
 
 ## Related Claims
 
-- [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — the general claim this finding bears on, with the studies behind it
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](metacognitive-prompts-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [Immediate task success does not establish learning that persists without AI support](immediate-performance-not-evidence-of-independent-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Cognitive prompts activating deep learning strategies produce a marginally significant immediate exam advantage over prompts activating shallow strategies in a real psychology course](deep-prompts-marginal-immediate-exam-advantage.md) — related

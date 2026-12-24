@@ -62,8 +62,9 @@ Table 6 reports the paired t-test change from t0 to t2 for the IG All items doma
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adding practice-based coaching to SEED-EI workshops yields significantly higher rates of correct embedded instruction trials and child response rates than workshops alone](coaching-outperforms-workshops-only-ei.md) — the general claim this finding bears on, with the studies behind it
 - [Coaching produced significant within-group gains in specific domains under both the one-session and four-session conditions](coaching-significant-gains-within-groups-t1-t2.md) — related
 - [Four coaching sessions gave oncologists a significantly greater improvement than one session in overall rated communication performance in real consultations](four-coaching-sessions-beat-one-all-items-oncology.md) — related
 - [The workshop alone produced no significant changes in oncologists' rated communication in real consultations](workshop-alone-no-significant-change-real-consultations.md) — related

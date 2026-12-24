@@ -49,6 +49,18 @@
         [
           "reading-strategy-instruction-improves-comprehension",
           "+"
+        ],
+        [
+          "explicit-strategy-instruction-associated-with-performance-gain",
+          "~"
+        ],
+        [
+          "srl-reading-education-improves-comprehension",
+          "+"
+        ],
+        [
+          "learning-strategies-instruction-no-comprehension-gains-ae",
+          "-"
         ]
       ]
     },
@@ -102,6 +114,18 @@
         ],
         [
           "instructions-increase-learning-time-allocation",
+          "~"
+        ],
+        [
+          "undergraduate-study-habits-survey",
+          "+"
+        ],
+        [
+          "individual-feedback-superior-to-general-instruction-long-term",
+          "~"
+        ],
+        [
+          "intervention-increases-intent-not-reported-use",
           "~"
         ]
       ]

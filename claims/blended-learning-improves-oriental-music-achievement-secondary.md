@@ -43,8 +43,9 @@ Pretest-posttest comparison in 9 Colombo-district schools, with 120 students tau
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Online or blended learning beat face-to-face instruction on average for undergraduates and for graduate and professional learners, but no reliable difference was detected for K–12 students](learner-type-moderator-nonsignificant-k12-null.md) — the general claim this finding bears on, with the studies behind it
 - [Vocational high school classes taught about Chinese musical instruments with multimedia software scored slightly higher on the post-test than classes taught by traditional narrative teaching](cami-superior-traditional-narrative-chinese-instruments.md) — related
 - [Saudi EFL preparatory students taught through a blended e-learning approach for 8 weeks outperformed a traditionally taught control group on an achievement test](blended-elearning-outperforms-traditional-efl-preparatory.md) — related
 - [Students in a blended university elective music course scored higher on the course achievement test than students taught face to face](blended-music-course-higher-achievement-than-ftf.md) — related

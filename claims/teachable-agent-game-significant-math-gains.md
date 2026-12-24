@@ -43,8 +43,9 @@ Quasi-experimental classroom study with 314 game-playing students and 129 contro
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mathematics video games yield a small, marginally significant achievement advantage over traditional classroom instruction in PreK-12](gbl-math-small-positive-overall-effect.md) — the general claim this finding bears on, with the studies behind it
 - [The board-game group showed greater pre-post improvement than controls in reading fluency, maths fluency and calculus in grades two to six](board-games-improve-reading-maths.md) — related
 - [Number Board Games Improve Numerical Knowledge](number-board-games-improve-numerical-knowledge.md) — related
 - [Third graders who played mathematical board games at school for two months did better on additive-change (transformation) problems than a comparison group](board-games-improve-additive-change-problem-solving.md) — related

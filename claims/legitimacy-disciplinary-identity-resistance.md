@@ -40,8 +40,9 @@ Qualitative theme from interview accounts: multiple participants named ego and c
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In interviews with ten computing students, some say a personalised analogy that fits makes a concept more memorable or intuitive](personalized-analogies-more-engaging-memorable.md) — the general claim this finding bears on, with the studies behind it
 - [Identical representational designs produced wide individual variation in what felt helpful versus overwhelming (representational fit)](representational-fit-individual-variation.md) — a broader claim this one bears on
 - [Perceived ease-of-use based on simplicity and familiarity with common chart types heavily influenced teachers' visualization preferences](simplicity-familiarity-drive-dashboard-preference.md) — related
 - [Students perceived a jump in accountable disciplinary knowledge in the advanced laboratory, describing more authentic, less prescribed work than in previous labs](adlab-students-perceived-adk-jump-and-authentic-practice.md) — related

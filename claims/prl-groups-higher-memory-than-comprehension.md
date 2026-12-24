@@ -45,5 +45,5 @@ Within-group comparison of question-type performance among students who used PRL
 
 
 ## Related Claims
-- [Students performed significantly better on comprehension questions after live lecture than after pre-recorded lecture](live-lecture-better-comprehension-questions.md) — related
+- [Students performed significantly better on comprehension questions after live lecture than after pre-recorded lecture](classroom-learning-more-comprehensive-than-recorded-video.md) — related
 - [Students performed comparably on exam questions from live lectures and pre-recorded lectures overall, including on memory questions](prl-vs-live-lecture-no-overall-difference.md) — related

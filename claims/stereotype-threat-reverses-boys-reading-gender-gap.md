@@ -44,12 +44,13 @@ Controlled experiment in which eighty third-grade students took a reading test a
 
 ## Discussion
 
-
 ## Learner Variables
 - [Gender](../learner-variables/gender.md) — moderator: an instructional effect differs by group
 - [Stereotype Threat](../learner-variables/stereotype-threat.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Stereotype threat does little to explain subgroup differences in selection contexts](stereotype-threat-not-supported-in-selection.md) — the general claim this finding bears on, with the studies behind it
 
 - [The threat-by-gender pattern in reading occurred only among highly-identified students](stereotype-threat-reading-only-highly-identified.md) — a narrower finding that bears on this claim
 - [White men performed measurably worse on tests of innate athletic ability when under stereotype threat](stereotype-threat-athletic-task-white-men.md)

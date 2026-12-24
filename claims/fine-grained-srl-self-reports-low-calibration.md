@@ -43,6 +43,20 @@ Narrative review synthesis of ten included higher-education studies comparing se
 
 > "Overall, studies that focus on the use of specific strategies when comparing self-report questionnaires with behavioral measures indicate low calibration between the two forms of measurement"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Can a questionnaire stand in for observing the learning strategies learners actually use?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **5 distinct studies** (2 associational, 1 review, 1 qualitative, 1 theoretical), `q1`–`q2`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Rovers 2019](https://doi.org/10.1007/s11409-019-09188-6) | q2 · review · r3 | i?; i2 | this claim; [When SRL is measured at a coarse grain size (global self-regulation), students are relativ](coarse-grained-srl-self-reports-relatively-calibrated.md) (qualifies) |
+| [Michael C. Wittmann 2002](https://doi.org/10.48550/arxiv.physics/0209006) | q1 · qualitative · r2 | i? | [Students can give favorable Likert-scale responses for unfavorable reasons, which written ](favorable-likert-responses-unfavorable-reasons.md) (supports) |
+| [Gonny Schellings 2011](https://doi.org/10.1007/s11409-011-9069-5) | q1 / q2 · associational · r1 | i? | [Low questionnaire–think-aloud correlations may have two alternative explanations besides p](alternative-explanations-low-correlations-strategies-tasks.md) (qualifies); [Questionnaire data may capture learners' perceptions rather than the strategies they actua](questionnaires-measure-perception-not-performed-strategies.md) (supports); [A task-specific questionnaire built item-by-item from a think-aloud coding taxonomy correl](task-specific-questionnaire-think-aloud-correlation-51.md) (qualifies) |
+| [Jacobse 2012](https://doi.org/10.1007/s11409-012-9088-x) | q2 · associational · r1 | i? | [A general self-report metacognition questionnaire shows no relationship with word problem ](self-report-questionnaire-no-convergence-online-metacognition.md) (supports) |
+| [Marcel V. J. Veenman 2011](https://doi.org/10.1007/s11409-011-9080-x) | q1 · theoretical · r3 | i? | [Off-line self-reports of strategy use may not correspond to actual learner behavior due to](off-line-self-reports-memory-reconstruction-problem.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

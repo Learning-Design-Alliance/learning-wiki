@@ -70,7 +70,7 @@ In a four-question fixed-format questionnaire, which the authors also call inter
 ## Related Claims
 - [Regulating GA proceeds via metacognitive monitoring of adequacy and accuracy plus control through outward- and inward-oriented strategies](ga-regulation-monitoring-control-strategies.md) — related
 - [Metacognitive strategy instruction, which includes comprehension monitoring, improves academic performance by a medium amount, and in one non-randomised study comprehension-monitoring training raised low achievers' reading scores](self-monitoring-comprehension-improves-learning.md) — reports the opposite
-- [Self Monitoring Improves On Task Behavior](self-monitoring-improves-on-task-behavior.md) — reports the opposite
+- [In small single-case studies, self-monitoring prompted by an app or vibrating device improves the on-task behaviour of school students, many of them with or at risk for disabilities](self-monitoring-improves-on-task-behavior.md) — reports the opposite
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — reports the opposite
 - [Strategy Instruction Improves Learning](strategy-instruction-improves-learning.md) — reports the opposite
-- [Metacognitive Strategies Improve Learning](metacognitive-strategies-improve-learning.md) — reports the opposite
+- [Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement](metacognitive-strategies-improve-learning.md) — reports the opposite

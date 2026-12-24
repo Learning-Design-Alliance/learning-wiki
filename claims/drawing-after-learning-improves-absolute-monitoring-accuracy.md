@@ -44,11 +44,14 @@ Randomized experiment with 88 university students (29 control, 29 drawing-from-s
 
 ## Discussion
 
-
 ## Learner Variables
 - [Metacognition](../learner-variables/metacognition.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Interventions to improve monitoring accuracy in problem-solving tasks have a small positive overall effect (g = 0.25)](monitoring-accuracy-interventions-small-positive-effect-problem-solving.md) — the general claim this finding bears on, with the studies behind it
+
+- [Diagramming scaffold improves relative metacomprehension accuracy for causal relations in expository texts](diagramming-improves-relative-metacomprehension-accuracy.md) — the general claim this finding bears on, with the studies behind it
 - [Scaffolded drawing showed no significant advantage over drawing from scratch for absolute monitoring accuracy](scaffolded-drawing-no-better-than-scratch-absolute-monitoring.md) — related
 - [Spatial-thinking and generative-activity conditions predicted less monitoring error, while higher interest ratings predicted more](spatial-generative-reduce-error-interest-increases.md) — related
 - [Sketching during reading yielded the most accurate comprehension monitoring, with significantly less absolute error than photograph, no-image, and animation conditions](sketching-most-accurate-monitoring-absolute-error.md) — related

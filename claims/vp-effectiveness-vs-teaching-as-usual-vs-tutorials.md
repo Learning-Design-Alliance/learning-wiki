@@ -43,8 +43,9 @@ Comparator-stratified synthesis of the 19 included articles. Against teaching as
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Virtual patients improve clinical skills more than traditional education on average (pooled SMD 0.90), but results vary widely and some trials find no difference](vp-traditional-skills-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Student satisfaction with virtual patients is generally positive, with item-level comparisons dominating and some confidence exceptions](vp-satisfaction-generally-positive.md) — related
 - [eCREST improved final-year medical students' ability to gather essential information from patients compared with teaching as usual](ecrest-improved-essential-information-gathering.md) — a narrower finding that bears on this claim
 - [Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal](genai-virtual-patient-short-term-gains-mixed.md) — related

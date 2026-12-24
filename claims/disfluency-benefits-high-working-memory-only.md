@@ -44,8 +44,9 @@ Lehmann, Goussious, and Seufert had participants read a passage in fluent or dis
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The learning benefits of perceptual disfluency reported by Diemand-Yauman et al. (2011) do not replicate in any general way](disfluency-benefits-do-not-replicate.md) — the general claim this finding bears on, with the studies behind it
 - [All 13 special-issue studies failed to show overall better performance due to disfluency](thirteen-studies-null-disfluency-performance.md) — related
 - [Working memory capacity predicts comprehension performance only in the disfluency condition, with higher WMC yielding better comprehension](wmc-predicts-comprehension-only-disfluency-condition.md) — a narrower finding that bears on this claim
 - [Working memory capacity predicts retention performance only in the disfluency condition, with higher WMC yielding better retention](wmc-predicts-retention-only-disfluency-condition.md) — a narrower finding that bears on this claim

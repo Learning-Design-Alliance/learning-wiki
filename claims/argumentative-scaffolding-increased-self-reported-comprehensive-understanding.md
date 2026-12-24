@@ -45,6 +45,6 @@ Post-test questionnaire self-assessments were compared with independent-samples 
 
 
 ## Related Claims
-- [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) — a broader claim this one bears on
+- [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](argumentation-improves-reasoning.md) — a broader claim this one bears on
 - [Argument structure training increased students' self-reported confidence with the Toulmin model](training-increased-toulmin-confidence.md) — related
 - [Prompts and scaffolds for paraphrasing, criticizing, questioning, and synthesizing arguments produce significantly more domain-specific and domain-general knowledge](argumentation-prompts-scaffolds-knowledge-gains.md) — related

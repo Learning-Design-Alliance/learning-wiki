@@ -46,4 +46,4 @@ The article's historical narrative of self-assessment research reports that the 
 
 ## Related Claims
 - [Peer marks and grades show acceptably high reliability with teachers' marks in most comparison studies, but a substantial minority report low reliability](peer-assessment-adequate-reliability-most-studies.md) — related
-- [Effective implementation of formative assessment is hindered by its complexity, summative-assessment pressure, and teachers' negative early experiences](formative-assessment-implementation-barriers.md) — related
+- [Formative assessment is demanding to carry out, and adjusting later teaching from its information is very difficult, one article on secondary mathematics reports](formative-assessment-implementation-barriers.md) — related

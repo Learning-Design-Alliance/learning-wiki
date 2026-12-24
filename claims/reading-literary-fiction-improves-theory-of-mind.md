@@ -94,6 +94,22 @@ Kidd, D. C., & Castano, E. (2013). Reading literary fiction improves theory of m
 
 In five experiments, adults read a short passage and then took tests of affective theory of mind (all five experiments) and cognitive theory of mind (experiments 4 and 5). Each passage was literary fiction, nonfiction, popular fiction, or nothing at all, depending on the experiment. Reading literary fiction led to better theory-of-mind performance than the comparison conditions, and the authors interpret the effect as temporary. This is the canonical study behind the claim. The replication by Panero et al. (2016) above did not reproduce its central eyes-test result. (Read from the abstract only.)
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does reading fiction make readers better at understanding or sharing other people's feelings?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (5 causal, 1 quant-synthesis, 1 review), `q2`–`q3`, 2 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Dodell-Feder & Tamir 2018](https://doi.org/10.1037/xge0000395) | q3 · quant-synthesis · r? | i0 · negligible effect, g=.15–.16 | this claim |
+| [Panero et al. 2016](https://doi.org/10.1037/pspa0000064) | q3 · causal · r? | i? | this claim |
+| [Kidd & Castano 2013](https://doi.org/10.1126/science.1239918) | q3 · causal · r? | i? | this claim |
+| [Bal PM 2013](https://doi.org/10.1371/journal.pone.0055341) | q3 · causal · r2 | i? | [Fiction reading with transportation showed no immediate effect on empathy; change emerged ](no-immediate-fiction-transportation-empathy-effect.md) (qualifies); [Emotionally transported fiction readers became more empathic over one week while control r](transported-fiction-readers-empathy-increase-one-week.md) (qualifies) |
+| [Luciano Gasser · Yvonne Dammert · P. Karen Murphy 2022](https://doi.org/10.1007/s10648-022-09667-4) | q2 · review · r3 | i? | [Lifetime exposure to narrative fiction correlates with ToM and empathy, but correlational ](fiction-exposure-correlates-tom-empathy.md) (qualifies); [Expressively oriented literary programs improved ToM, emotion understanding, and self-repo](expressive-literary-programs-improve-tom-empathy.md) (qualifies) |
+| [Çoban Sural Ü and Yaşar Sağlık Z 2026](https://doi.org/10.3389/fpsyg.2026.1836003) | q2 · causal · r1 | i2 | [Fourth-graders in a class given an inclusive-literature and drama program rated themselves](drama-literature-empathy-subdimension-effects.md) (qualifies) |
+| [Abueva 2025](https://doi.org/10.3389/fpsyg.2025.1617127) | q3 · causal · r2 | i? | [High school students who read and reflect on emotionally intense fiction report higher emo](quignard-fiction-with-reflection-self-reported-emotional-intelligence.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 **Replication controversy.** The claim originates from a widely cited set of five experiments (Kidd & Castano, 2013) reporting that brief assignments of literary fiction improved theory-of-mind performance relative to popular fiction, non-fiction, or nothing. The multi-site replication recorded here (Panero et al. 2016, 792 participants) found no advantage for literary fiction on the eyes test, and found that lifetime exposure to fiction predicted scores in every condition, suggesting self-selection or gradual exposure rather than a single-passage effect. The meta-analytic average across 14 experiments is very small (g = .15–.16). The single-passage effect should therefore be treated as unreplicated,

@@ -47,7 +47,7 @@ The review's own synthesis of recent CLT developments states that for real-life 
 
 ## Related Claims
 - [Adapting instruction to individual learners requires more advanced measurement of expertise and cognitive load](advanced-measurement-expertise-load-adaptive-instruction.md) — related
-- [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](part-task-practice-reduces-load-for-novices.md) — related
+- [Learners new to a complex task tend to rate its load or complexity lower when they study its parts before the whole, with mixed results on tests](part-task-practice-reduces-load-for-novices.md) — related
 - [Cognitive Load Management](cognitive-load-management.md) — related
 - [Cognitive Overload Degrades Learning](cognitive-overload-degrades-learning.md) — related
 - [Courses built around whole tasks with the 4C/ID model went with higher performance on average in one meta-analysis of mostly quasi-experiments, but no study recorded here isolates whole-task practice as the cause of better transfer](whole-task-performance-improves-transfer.md) — related

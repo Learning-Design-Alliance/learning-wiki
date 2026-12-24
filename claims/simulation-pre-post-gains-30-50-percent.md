@@ -47,4 +47,4 @@ Assessment analyses of pre- and post-exams for the Rutherford, Compton, Frank-He
 ## Related Claims
 - [Davisson-Germer simulation study with over 50 UTEP students showed improved post-exam performance on basic knowledge of the experiment](davisson-germer-simulation-pre-post-improvement.md) — a narrower finding that bears on this claim
 - [Students in the IBIS curriculum showed significant pre-to-post concept gains each year, with normalized learning gains of 19–75% for concepts and 30–50% for skills](ibis-normalized-learning-gains-19-75-concepts.md) — related
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — a broader claim this one bears on
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — a broader claim this one bears on

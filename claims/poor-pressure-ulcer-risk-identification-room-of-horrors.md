@@ -45,8 +45,9 @@ The review reports, from Farnan et al.'s 30-minute mandatory 'room of horrors' s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Prior physical Room of Error evaluations found participants detected fewer than half of embedded hazards, with interprofessional group interaction enhancing error detection](physical-roe-hazard-detection-under-half.md) — the general claim this finding bears on, with the studies behind it
 - [A competency-based pressure ulcer curriculum improved competency scores across curriculum phases](competency-based-pressure-ulcer-curriculum-score-gains.md) — related
 - [Interprofessional teams identified pressure ulcer risks better than individuals in a simulation study](interprofessional-teams-better-pressure-ulcer-hazard-identification.md) — related
 - [Only nine studies of educational interventions for chronic wound care targeting medical students were identified in a scoping review of six databases](nine-studies-medical-student-wound-care-education.md) — related

@@ -44,8 +44,9 @@ The sample was 699 students in three cohorts from the Midwestern United States, 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Intrinsic motivation shows a significant linear decrease from third through eighth grade when measured independently of extrinsic motivation](intrinsic-motivation-linear-decline-grades-3-8.md) — the general claim this finding bears on, with the studies behind it
 - [Students in steadily or sharply declining motivation trajectories showed lower STEM career aspirations and lower science grades than stable-trajectory peers](declining-motivation-lower-science-outcomes.md) — related
 - [Adolescents' physics and chemistry ability self-concept and task values from seventh to twelfth grade fall into seven distinct motivational trajectories rather than a single declining pattern](seven-physics-chemistry-motivation-trajectories.md) — a broader claim this one bears on
 - [Adolescents in the Stable High motivation trajectory earned higher science grades, took more AP science courses, and reported higher STEM career aspirations than the other trajectory groups](stable-high-motivation-best-science-outcomes.md) — related

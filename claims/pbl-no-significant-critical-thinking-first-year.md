@@ -44,8 +44,9 @@ Meta-analysis of six articles evaluating critical thinking/knowledge in PBL vers
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL intervention has a moderate overall positive effect on critical thinking in higher education (SMD = 0.640, p < 0.001)](pbl-overall-positive-effect-critical-thinking.md) — the general claim this finding bears on, with the studies behind it
 - [PBL shows no statistically significant advantage for self-directed learning in first-year students (p = 0.34), with the pooled fixed-effect estimate inclined toward the conventional method](pbl-no-advantage-self-directed-learning.md) — related
 - [In first-year medical students, PBL showed no significant difference from non-PBL teaching in critical thinking, problem-solving, or self-directed learning](pbl-null-first-year-medical-students.md) — possibly the same claim (merge candidate)
 - [PBL is not statistically superior to conventional teaching for problem-solving in first-year students (p = 0.47), with the pooled effect tending toward conventional teaching](pbl-not-superior-problem-solving.md) — related

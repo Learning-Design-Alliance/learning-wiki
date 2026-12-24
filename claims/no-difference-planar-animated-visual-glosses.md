@@ -43,8 +43,9 @@ ANOVA on the 52-participant pre/post experiment found the image factor non-signi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Animation produces a small overall learning advantage over static graphics in multimedia instruction](animation-small-overall-advantage-over-static-graphics.md) — the general claim this finding bears on, with the studies behind it
 - [Pre-test to post-test gains in learning preposition senses did not differ significantly between planar still-image and animated stereo-image glosses](no-interaction-image-type-test-occasion.md) — related
 - [Combining textual and pictorial glosses improves incidental vocabulary learning more than single-mode glosses](multimodal-glosses-improve-incidental-vocabulary-learning.md) — related
 - [Agent appearance (iconic vs realistic) shows no significant difference in retention, transfer, or interest](apa-appearance-null-effect.md) — related

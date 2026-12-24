@@ -63,12 +63,13 @@ Same RCT, norm-referenced TNL-2 outcomes at posttest. Both subtests favored SKIL
 
 ## Discussion
 
-
 ## Learner Variables
 - [Communication Skills](../learner-variables/communication-skills.md) — outcome: instruction changes it
 - [Oral Language](../learner-variables/oral-language.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [In two small studies, third- and fourth-graders answered comprehension questions or identified story elements more accurately after story-map instruction](story-mapping-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Grade level moderates the SKILL effect on reading comprehension, benefiting Grades 3–4 but not Grades 1–2, while oral and written language effects do not vary by grade](skill-grade-moderation-reading.md) — related
 - [Oral narrative advantage is maintained five months after intervention on the researcher-designed rubric but not on the norm-referenced TNL-2](skill-oral-narration-followup-maintenance.md) — related
 - [Oral narration gains generalize to written narration at posttest and are maintained at follow-up](skill-written-narration-gains.md) — related

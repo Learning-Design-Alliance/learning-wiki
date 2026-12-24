@@ -45,7 +45,7 @@ Reflexive thematic analysis of think-aloud and interview data from ten CS2-compl
 
 ## Related Claims
 - [Students evaluate GenAI explanations for assumed background and audience, reading unfamiliar cultural references and excessive scaffolding as signals about who the explanation was written for](assumed-background-audience-signals.md) — related
-- [Most participants described interest-personalized GenAI analogies as more engaging or memorable than generic technical explanations](personalized-analogies-more-engaging-memorable.md) — related
+- [In interviews with ten computing students, some say a personalised analogy that fits makes a concept more memorable or intuitive](personalized-analogies-more-engaging-memorable.md) — related
 - [Students apply precision-of-language as a distinct evaluation criterion, flagging hedging phrases as open to interpretation and proposing concrete substitutions](precision-of-language-evaluation-criterion.md) — related
 - [CS/SE educators rate ANVIL analogies highly and animations as generally faithful, with disagreement concentrated in borderline and visual-clarity judgments](anvil-educator-ratings-analogy-animation-quality.md) — related
 - [Trust in personalized analogies moved in no single direction, while critical scrutiny tracked domain expertise more consistently than personal interest](trust-mixed-scrutiny-tracks-expertise.md) — related

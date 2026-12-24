@@ -41,6 +41,21 @@ Synthesis finding across studies including Sali (2014), Al Masaeed (2016), Bilgi
 
 > "Besides helping the students comprehend the intended meaning, L1 use may also serve as scaffolding for language learners especially when their language proficiency is not advanced"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does using learners' first language in second-language lessons help them follow and learn?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (5 review, 1 qualitative), `q1`–`q2`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Yıldız 2021](https://doi.org/10.17263/jlls.903481) | q2 · review · r2 | i? | this claim |
+| Toronyi 2020 | q2 · review · r2 | i? | [Half the studies in a synthesis of service-learning with ELLs argue that teachers should u](linguistically-relevant-teaching-l1-springboard.md) (supports) |
+| Philominraj 2023 | q2 · review · r2 | i? | [Review-reported study: translanguaging and effective integration of L1 suggested as effect](review-reported-translanguaging-l1-core-practice.md) (supports) |
+| Dean 2014 | q1 · review · r2 | i? | [One researcher observed that teachers' unplanned use of repetition and translation as scaf](repetition-translation-scaffolding-hinders-learning.md) (counts against) |
+| [Gobodwana 2024](https://doi.org/10.4102/rw.v15i1.493) | q2 · review · r2 | i? | [Teachers in South African multilingual classrooms use code-switching, offering English con](teachers-code-switch-english-to-mother-tongue.md) (qualifies) |
+| Amrein 2000 | q1 · qualitative · r3 | i? | [In one school's two-way immersion program, where Spanish teachers were bilingual and Engli](code-switching-asymmetry-bilingual-teacher-imbalance.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

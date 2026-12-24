@@ -83,4 +83,4 @@ Review-reported 1992 NAEP questionnaire result: eleventh graders who reported re
 
 
 ## Related Claims
-- [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — related
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — related

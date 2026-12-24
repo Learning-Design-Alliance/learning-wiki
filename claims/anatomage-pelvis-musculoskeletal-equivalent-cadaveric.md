@@ -43,8 +43,9 @@ The review reports, citing Baratz et al., a study comparing Anatomage-based stud
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](physical-experience-enhances-science-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Greatest VDT performance gains were observed in musculoskeletal and neuroanatomy modules](vdt-greatest-gains-msk-neuroanatomy.md) — related
 - [81.9% of students endorsed the Anatomage as realistic compared to cadaveric dissection, with 'somewhat realistic' (67.0%) exceeding 'very realistic' (14.9%)](anatomage-realism-compared-to-cadaveric-dissection.md) — related
 - [Students overwhelmingly favored a hybrid approach combining VDTs with cadaveric dissection over full replacement](students-favor-hybrid-vdt-cadaver-approach.md) — related

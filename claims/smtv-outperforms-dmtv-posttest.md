@@ -41,10 +41,23 @@ Forty-eight ninth-grade boys in one Islamabad school were put into two groups of
 
 > "The mean of the experimental group was found 66.83 and that of control group was 55.33. The standard deviations were 11.09 and 9.86 respectively."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners taught words through their parts learn the taught words better than learners given definitions or another kind of word study?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (3 causal), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Malik Behlol & Hukam Dad 2010 | q2 · causal · r1 | i? | this claim; [Average and low achievers taught English vocabulary through word parts scored higher on a ](smtv-achiever-levels-retention.md) (qualifies) |
+| [Susan H. Gray 2018](https://doi.org/10.1007/s11145-017-9774-9) | q3 · causal · r2 | i? | [Both instruction groups made comparable large gains on target word reading, spelling, voca](mpa-extract-base-words-advantage.md) (qualifies) |
+| [Craigo L. 2017](https://doi.org/10.18870/hlrc.v7i1.350) | q3 · causal · r2 | i3 | [Explicit definitions gave the highest definition recall: definition-trained groups recalle](explicit-definitions-largest-definition-recall-gains.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [Morphological Instruction Improves Vocabulary](morphological-instruction-improves-vocabulary.md) — the general claim this finding bears on, with the studies behind it
 - [High, average and low achievers taught English vocabulary through word parts each scored higher on the post-test than matched classmates taught definitions](smtv-achiever-levels-posttest.md) — a narrower finding that bears on this claim
 - [Average and low achievers taught English vocabulary through word parts scored higher on a delayed test than classmates taught definitions, with no reliable difference for high achievers](smtv-achiever-levels-retention.md) — related
 - [Ninth graders taught English vocabulary through prefixes, roots and suffixes still scored higher on a delayed test than matched classmates taught definitions](smtv-outperforms-dmtv-retention.md) — related

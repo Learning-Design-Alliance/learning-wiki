@@ -61,7 +61,8 @@ Null finding on intraoperative adverse events (classified by ClassIntra criteria
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Video-based coaching produces significantly higher final surgical technical performance scores than control feedback methods](vbc-higher-final-performance-scores.md) — the general claim this finding bears on, with the studies behind it
 - [AI-assisted coaching improves novice surgeons' overall operative performance in laparoscopic cholecystectomy, outperforming self-learning by study end](smartcoach-improves-lcrf-performance.md) — related
 - [Trainees and trainers hold mixed views on AI-generated heat maps for postoperative coaching](mixed-trainee-trainer-views-ai-heat-maps.md) — related

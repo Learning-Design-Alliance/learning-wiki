@@ -43,8 +43,9 @@ End-of-course attitudinal survey self-reports analyzed with Mann-Whitney U tests
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cumulative assessment leads students to spend significantly more self-study time than end-of-course assessment in all course weeks except weeks 5, 9 and 10](cumulative-assessment-more-self-study-time.md) — the general claim this finding bears on, with the studies behind it
 - [In a course with frequent assessment, cumulative versus non-cumulative midterm format has no effect on final exam performance in introductory biology](cumulative-midterms-no-final-exam-effect-frequent-testing.md) — related
 - [Midterm format has no overall effect on retention exam scores five months after the course](midterm-format-no-overall-retention-effect.md) — related
 - [Students perceive cumulative midterms as more beneficial for retention regardless of the format they experienced](students-prefer-cumulative-midterms.md) — related

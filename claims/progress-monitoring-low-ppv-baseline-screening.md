@@ -44,8 +44,9 @@ Density-function simulation of screening accuracy (Results, Research question 2;
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Literacy screener benchmarks predict which grade 3 students will not meet MCAS ELA expectations, but not necessarily who will meet them](screeners-predict-mcas-failure-not-success.md) — the general claim this finding bears on, with the studies behind it
 - [In a simulation, adding a polygenic score as an either-cutoff screener alongside progress monitoring raised negative predictive value (fewer missed students) by 0.3 to 3.4 percentage points, while generally lowering positive predictive value](either-cutoff-pgs-reduces-false-negatives.md) — related
 - [Simulation evidence cited in the article indicates PSW methods have consistently low positive predictive values despite high negative predictive values](psw-methods-low-ppv-simulation-evidence.md) — possibly the same claim (merge candidate)
 - [Teachers struggle to use learning progressions with assessment data, judging students as having attained or not attained a level](teachers-struggle-learning-progressions-assessment-data.md) — related

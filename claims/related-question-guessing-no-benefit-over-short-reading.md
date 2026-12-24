@@ -66,4 +66,4 @@ Experiment 5 (89 participants) separated the guessing phase from learning by an 
 ## Related Claims
 - [Guessing about the target question itself yields better learning than guessing about a related question](errorful-learning-beats-related-question-guessing.md) — related
 - [Errorful learning outperforms short reading of trivia answers when guessing adds time to process the target question](errorful-learning-beats-short-reading-trivia.md) — related
-- [Pretesting enhances learning](pretesting-enhances-learning.md) — related
+- [Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong](pretesting-enhances-learning.md) — related

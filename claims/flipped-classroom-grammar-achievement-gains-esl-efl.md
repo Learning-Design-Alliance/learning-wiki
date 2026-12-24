@@ -62,11 +62,12 @@ Post hoc comparison across the four pretest/posttest by group conditions in the 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Syntax](../learner-variables/syntax.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Flipped language classrooms show a large overall positive effect on language learning outcomes in higher education compared with non-flipped instruction](flipped-language-classrooms-large-overall-effect.md) — the general claim this finding bears on, with the studies behind it
 - [A significant group-by-time interaction shows grammar gains over the semester occurred only for the flipped groups](flipped-by-time-interaction-grammar-gains.md) — related
 - [Both flipped and nonflipped ESL/EFL students showed statistically significant increases in self-reported grammar confidence over the semester](grammar-confidence-increased-both-groups.md) — related
 - [Perceived grammar-skill improvement did not differ between flipped and nonflipped students, and the confidence change was larger in the control group](perceived-grammar-skills-no-group-difference.md) — related
@@ -79,7 +80,7 @@ Post hoc comparison across the four pretest/posttest by group conditions in the 
 - [Within the experimental group all pairwise score gains across assessments were significant, whereas the control group showed no significant admission-to-mid-term gain](within-group-score-trajectories-experimental-versus-control.md) — related
 - [The flipped classroom group showed a significant pre-to-post improvement in practical performance scores while the lecture group's improvement was not significant](flipped-classroom-practical-performance-gain.md) — related
 - [Flipped classroom teaching produces significantly higher immediate post-course EBN knowledge scores than traditional lecture-based instruction](flipped-classroom-immediate-ebn-knowledge-gains.md) — related
-- [Content knowledge increased significantly across the semester in both classroom types, with the Traditional section showing greater gains](content-knowledge-gains-both-sections.md) — related
+- [Content knowledge rose significantly across the semester in both a traditional and a SCALE-UP active-learning classroom, with no significant difference in gains between them](content-knowledge-gains-both-sections.md) — related
 - [Classroom-only instruction showed no significant learning gains from pre-test to post-test or delayed test](classroom-condition-no-significant-gains.md) — related
 - [Flipped classroom grammar students scored higher on the post-test than traditional-class students, but the difference was not statistically significant](flipped-classroom-grammar-posttest-not-significant-saudi-secondary.md) — reports the opposite
 - [Flipped classroom instruction had a medium effect on higher-education students' academic achievement in English grammar compared with traditional instruction](flipped-classroom-medium-effect-english-grammar-achievement.md) — related

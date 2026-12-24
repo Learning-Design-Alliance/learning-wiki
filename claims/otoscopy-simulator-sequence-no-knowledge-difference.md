@@ -43,8 +43,9 @@ A two-group randomized controlled trial of 34 pre-clerkship medical students usi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one randomised study, doing the simulation before or after instruction made no detectable difference to knowledge or near-transfer clinical reasoning scores](no-sequence-superior-post-intervention.md) — the general claim this finding bears on, with the studies behind it
 - [Discovery-first group's simulator time correlated moderately with post-test score but not retention score](discovery-time-correlates-post-test.md) — related
 - [Only the discovery-then-instruction group showed significant improvement in self-reported comfort with otoscopy](discovery-first-improves-comfort.md) — related
 - [Most participants in both groups preferred the instruction-then-discovery sequence](students-prefer-instruction-first.md) — related

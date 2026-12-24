@@ -62,7 +62,8 @@ The baseline was an earlier questionnaire that presented "the comparison of A, B
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Prior meta-analytic and experimental evidence reports positive effects of linguistic simplification on learning outcomes, attributed by the review literature cited in this article](linguistic-simplification-positive-learning-outcomes-prior-evidence.md) — the general claim this finding bears on, with the studies behind it
 - [The first part of the outreach talk was too long for the youngest students, and a shortened version worked better](shortened-lecture-worked-better-youngest.md) — related
 - [Students modestly preferred Proposal C over Proposal B, and both substantially over Proposal A, for wording clarity and motivation](students-prefer-proposal-c-over-constants-list.md) — related

@@ -43,12 +43,15 @@ Intent-to-treat analysis of the same RCT (45 intervention, 43 control retained).
 
 ## Discussion
 
-
 ## Learner Variables
 - [Communication Skills](../learner-variables/communication-skills.md) — outcome: measured as an outcome of the instruction studied
 - [Oral Language](../learner-variables/oral-language.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Caregiver-directed shared book-reading interventions have a small positive effect on child receptive language (d=0.26)](book-sharing-receptive-language-small-effect.md) — the general claim this finding bears on, with the studies behind it
+
+- [Parent-delivered interventions improve outcomes for children with autism spectrum disorder, by small amounts in the early years and more in group studies at school age](parent-implemented-intervention-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [A 3-month caregiver-implemented intervention improved receptive language in toddlers with language delays (adjusted mean difference 5.3 on PLS-4, effect size 0.27)](caregiver-emt-improves-receptive-language-toddlers.md) — related
 - [The intervention does not produce significant immediate or follow-up gains on generalized social communication or standardized language measures](no-significant-gains-nls-pls.md) — related
 - [The intervention improved observational expressive vocabulary (number of different word roots, adjusted mean difference 11.4, effect size 0.38) but not parent-report or norm-referenced expressive vocabulary](caregiver-emt-observational-expressive-vocabulary-gain.md) — related

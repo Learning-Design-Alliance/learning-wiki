@@ -44,8 +44,11 @@ Random effects meta-analysis of Pearson correlations between OSCE station scores
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Performance assessments need a relatively large number of tasks to meet traditional generalizability standards](many-tasks-needed-performance-assessment-generalizability.md) — the general claim this finding bears on, with the studies behind it
+
+- [In direct writing assessments, score reliability tends to be lower, often markedly lower, than rater reliability](claim-score-reliability-lower-than-rater-reliability.md) — the general claim this finding bears on, with the studies behind it
 - [OSCEs used with physical therapy students show moderate internal consistency, with a pooled Cronbach's alpha of 0.55, slightly below the acceptable range](pt-osce-pooled-cronbach-alpha-weak.md) — related
 - [Each OSCE station score correlates strongly with the total OSCE score, with a pooled Pearson correlation of 0.71](pt-osce-station-total-correlation-strong.md) — related
 - [Pooled Cronbach's alpha was higher for OSCEs with 5-10 stations (0.83) than for those with fewer than 5 (0.75) or more than 10 (0.77), with very high variation between studies](osce-5-10-stations-optimal-reliability.md) — related

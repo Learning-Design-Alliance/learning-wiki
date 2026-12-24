@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Peer Discussion Improves Conceptual Understanding
+title: "After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own"
 status: review
 generated:
   by: claude/unspecified
@@ -29,11 +29,11 @@ sources:
     rigour: "?"
 ---
 
-# Peer Discussion Improves Conceptual Understanding
+# After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r?` · `q2`
-> **Currency** · newest study 2011 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 Structured discussion with peers — articulating reasoning, confronting alternative ideas, and negotiating shared understanding — deepens conceptual learning beyond what passive reception achieves. The claim is scoped to *conceptual* outcomes (explanations, transfer, misconception resolution), not procedural fluency or recall.
 
@@ -64,7 +64,7 @@ Using the same isomorphic-question-pair clicker technique, this study compared t
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does discussing a committed answer with peers improve a later individual answer on a new question?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (3 causal, 2 associational, 1 design), `q2`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does discussing a committed answer with peers improve a later individual answer on a new question?* This table gathers the studies behind this claim and the 13 narrower claims that bear on it: **12 distinct studies** (8 causal, 2 associational, 1 design, 1 review), `q2`–`q3`, 1 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -74,6 +74,12 @@ Using the same isomorphic-question-pair clicker technique, this study compared t
 | Miller 2013 | q2 · design · r2 | i? | [Students attributed improved understanding to the discussion process of the implementation](learning-attributed-to-process-not-technology.md) (supports) |
 | [Dana L. Kirkwood-Watts 2022](https://doi.org/10.1128/jmbe.00038-22) | q3 · associational · r2 | i? | [Students answering both clicker votes correctly score significantly higher on isomorphic e](correct-correct-clicker-pattern-higher-exam-performance.md) (qualifies); [Overall, students with any clicker vote pattern scored higher on related exam questions th](any-clicker-pattern-beats-absence-except-lowest-quartile.md) (qualifies); [Clicker vote patterns show no significant effect on homework explanation quality, though c](clicker-vote-patterns-null-on-homework-explanations.md) (qualifies); [Clicker participation and homework completion each significantly predict performance on is](clicker-participation-and-homework-completion-predict-exam-performance.md) (qualifies) |
 | [Rosa Tavares Rodrigues 2024](https://doi.org/10.17918/00010620) | q2 · associational · r2 | i? | [Overall, students with any clicker vote pattern scored higher on related exam questions th](any-clicker-pattern-beats-absence-except-lowest-quartile.md) (qualifies) |
+| [Vickrey T. 2015](https://doi.org/10.1187/cbe.14-11-0198) | q2 / q3 · review · r3 | i? | [Learning gains after peer discussion reflect more than copying, but revote improvements ma](pi-peer-discussion-more-than-copying.md) (supports) |
+| [François Molin 2021](https://doi.org/10.1016/j.compedu.2021.104339) | q2 · causal · r2 | i? | [Students who switch from an incorrect to a correct vote after peer discussion transfer the](potential-learner-group-transfers-peer-learning.md) (supports) |
+| [Crouch 2001](https://doi.org/10.1119/1.1374249) | q2 · causal · r1 | i? | [At semester's end, the number of students successfully answering free-response conceptual ](pi-conceptest-ideas-retained-semester-end.md) (supports) |
+| [Marjolein Versteeg 2019](https://doi.org/10.1007/s10459-018-9858-6) | q3 · causal · r2 | i1 | [Peer instruction outperforms self-explanation in improving comprehension of physiological ](pi-outperforms-se-physiology-comprehension.md) (supports) |
+| [Boon Leong Lan 2022](https://doi.org/10.48550/arxiv.2201.10804) | q2 · causal · r1 | i? | [In the authors' protocol, teacher's instruction produced a statistically significant Q1-to](wilcoxon-significant-for-ti-not-pi.md) (counts against); [Teacher's instruction yields about twice the normalized gain of peer instruction for a hig](ti-higher-normalized-gain-than-pi-similar-lenz-questions.md) (qualifies) |
+| [Ames 1982](https://doi.org/10.1037/0012-1649.18.6.894) | q3 · causal · r2 | i? | [First- and second-grade nonconservers who discussed and agreed on conflicting conservation](peer-social-conflict-promotes-conservation.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -100,7 +106,7 @@ An open question is how much of the benefit comes from the discussion itself ver
 - [In this inquiry, student pairs work better than groups of three because larger groups risk disengaging members](pairs-better-than-triads-in-stellar-inquiry.md) — related
 - [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](discussion-promotes-more-active-thought-than-lecture.md) — related
 - [Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them](structured-discussion-methods-improve-comprehension.md) — related
-- [Positioning students as sources increases productive participation in science discourse](positioning-students-as-sources-increases-productive-participation-in-science-discourse.md) — related
+- [In one lower-secondary genetics class, most of the everyday resources that students brought into talk came up in exchanges among several participants](positioning-students-as-sources-increases-productive-participation-in-science-discourse.md) — related
 - [Students attributed improved understanding to the discussion process of the implementation model rather than the clicker technology itself](learning-attributed-to-process-not-technology.md) — a narrower finding that bears on this claim
 - [Peer conflicts did not always produce conceptual change; they appeared to work only for students prepared to reflect on and reconstruct their conceptions](peer-conflicts-conditional-on-reflection.md) — related
 - [Productive discourse practices correlate with improved performance on standardized tests of reasoning](discourse-practices-correlate-reasoning-tests.md) — related
@@ -137,7 +143,7 @@ An open question is how much of the benefit comes from the discussion itself ver
 - [First results of the revised instruction sheet suggest at least half of students showed better understanding of the experimental procedure and of their measurements](revised-sheet-first-findings-half-better-understanding.md) — related
 - [Introductory students answered a conceptual momentum question at roughly half the correct rate of an isomorphic quantitative problem, but performed equally on both when the quantitative question came first](conceptual-quantitative-momentum-gap-introductory.md) — related
 - [Peer feedback prompts students to elaborate unclear reasoning and revise inconsistent graphs in open-ended physics homework](peer-feedback-prompts-revision-open-ended-homework.md) — related
-- [Peer collaboration can produce co-construction of knowledge: pairs answered correctly questions neither member could answer individually, with 29% of responses moving from both-incorrect individually to correct as a pair](peer-interaction-co-construction-of-knowledge.md) — a narrower finding that bears on this claim
+- [Peer collaboration can produce co-construction of knowledge: pairs answered correctly questions neither member could answer individually, with 29% of responses moving from both-incorrect individually to correct as a pair](peer-co-construction-correct-group-response.md) — a narrower finding that bears on this claim
 - [Building Understanding towards an Answer Mode: consonant, elaborative discussion of abstract physics concepts prior to answering](building-understanding-mode-elaborative-abstract.md) — related
 - [Students who scored below average on the ICT showed greater increases in performance from ICT to GCT after peer interaction, though some students' performance did not increase, in one uncontrolled pre-post study](qm-clicker-low-ict-students-benefited-most.md) — a narrower finding that bears on this claim
 - [Pairs of students produced higher-quality videos than students working alone, with a few exceptions](pairs-produce-higher-quality-videos.md) — a narrower finding that bears on this claim

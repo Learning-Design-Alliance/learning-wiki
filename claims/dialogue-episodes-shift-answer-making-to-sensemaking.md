@@ -46,8 +46,9 @@ Relating, comparing, differentiating  7% 15%"
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Preliminary evidence suggests effective AI help-seeking is itself a skill whose benefits may be unevenly distributed among students, so access to an assistant is not equivalent to effective help-seeking](ai-help-seeking-is-a-skill.md) — the general claim this finding bears on, with the studies behind it
 - [Think-aloud statements or requests for explanations of physical meaning, absent in earlier discussion sessions, appeared in 25% of end-of-term assignment dialogue episodes](think-aloud-explanation-requests-emerged-end-of-term.md) — a narrower finding that bears on this claim
 - [IRF-like dialogue patterns with GPT-5 emerged only when students initiated episodes with their own ideas or assumptions rather than closed-ended answer requests.](irf-dialogue-emerges-when-students-initiate-ideas.md) — related
 - [Students' help requests to the AI tutor were predominantly instrumental rather than executive, with procedural content and low verification](instrumental-help-seeking-procedural-low-verification.md) — related

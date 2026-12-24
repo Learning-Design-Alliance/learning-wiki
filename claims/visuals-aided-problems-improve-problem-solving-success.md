@@ -43,8 +43,9 @@ True experimental post-test control group study with fourth graders in Bartın, 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](multimedia-principle-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Visuals improved fourth graders' scores on the understanding-the-problem step](visuals-improve-understanding-the-problem-step.md) — a narrower finding that bears on this claim
 - [Visuals improved fourth graders' scores on the suggesting-a-problem step](visuals-improve-suggesting-a-problem-step.md) — a narrower finding that bears on this claim
 - [Visuals improved fourth graders' scores on the looking-back step](visuals-improve-looking-back-step.md) — a narrower finding that bears on this claim

@@ -50,6 +50,8 @@ Problems in the article itself, found on checking this page against it: abstract
 - [Self-Regulation](../learner-variables/self-regulation.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Parent-delivered interventions improve outcomes for children with autism spectrum disorder, by small amounts in the early years and more in group studies at school age](parent-implemented-intervention-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Both parental metacognitive talk gains and child metacognition gains are maintained at six-month follow-up](metacognitive-talk-effects-maintained-six-months.md) — related
 - [Increases in parental metacognitive talk during play transfer to parent–child reminiscence conversations](metacognitive-talk-transfer-to-reminiscence.md) — related
 - [A seven-week parent training program durably increases parental metacognitive talk during dyadic play with toddlers](rct-parent-training-increases-metacognitive-talk.md) — related

@@ -45,8 +45,9 @@ Pilot cluster-randomized controlled study (3 clusters; 32 experimental, 52 contr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one college biology class, students scored higher on exam questions about topics taught with case studies than about topics taught with lectures and reading](case-based-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Interns' teaching-model preference shifted significantly toward MDT-CBL from pre-test to post-test within the experimental group, with 65.6% preferring it post-test](mdt-cbl-preference-shift-significant.md) — related
 - [The authors propose that MDT-CBL's primary pilot-phase value lies in process benefits — engagement and exposure to interdisciplinary dialogue — rather than measured knowledge gains](mdt-cbl-process-benefits-interpretation.md) — related
 - [MDT-CDIO integrated teaching yields higher theoretical assessment scores than traditional teaching in orthopedic clinical education](mdt-cdio-higher-theoretical-assessment-scores.md) — related

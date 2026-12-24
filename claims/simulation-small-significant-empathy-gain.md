@@ -43,10 +43,11 @@ Meta-analysis (Cho et al., cited by this review) of "28 studies" found "a small 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Simulation and immersive technology interventions show a moderate, statistically significant positive effect on self-reported empathy in healthcare learners (pooled SMD = 0.43)](simulation-immersive-tech-moderate-empathy-effect.md) — the general claim this finding bears on, with the studies behind it
 - [A docudrama helped graduate nurses gain empathy and understanding of families experiencing dementia](docudrama-built-graduate-nurse-empathy-dementia.md) — a narrower finding that bears on this claim
 - [Virtual-reality delirium training increased nurses' empathy and knowledge, with larger empathy gains when VR preceded didactic instruction](vr-delirium-empathy-order-effect.md) — related

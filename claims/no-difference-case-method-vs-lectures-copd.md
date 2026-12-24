@@ -43,8 +43,9 @@ Between-arm comparison in the cluster randomised trial, adjusted for clusters an
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one college biology class, students scored higher on exam questions about topics taught with case studies than about topics taught with lectures and reading](case-based-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [GPs' COPD management knowledge scores were significantly higher at 12 months than at baseline in the case method and traditional lecture CME arms, in within-arm pre-test–post-test comparisons](copd-cme-small-gains-both-methods.md) — related
 - [Traditional lectures outperformed the reference group on follow-up of stable patients and multimorbidity with airway symptoms, and outperformed case method on smoking cessation support for motivated patients](tl-outperforms-reference-and-cm-on-items.md) — related
 - [Within-arm item changes were rare: spirometry interpretation improved in the CM arm, follow-up of stable patients improved in the TL arm, and one reference-group item dropped](within-arm-item-level-changes.md) — related

@@ -1,0 +1,690 @@
+# Athavale, Lim & Bannert (2026): a brief digital self-regulated learning training
+# before an online essay task, grades seven and eight, two private schools in Germany.
+#
+# Classes, not students, were assigned to the two trainings. The article calls the
+# study quasi-experimental and does not say how many classes there were, and its
+# tests treat students as independent, so `allocation` is left out and the family is
+# `quasi-experimental`.
+#
+# Table 2 prints the planning-awareness effect as -0.31 although the trained group
+# scored higher; the sign is kept as printed and explained on the observation. Most
+# p-values are given only as stars or as "non-significant". Group tests were one-tailed.
+#
+# The bearing on the web-based-training claim is on its pattern only (more
+# self-reported regulation, no gain in the subject): this training had no diary and
+# self-efficacy was not measured.
+
+schema_version: 2
+
+study:
+  key: athavale-2026
+  citation: 'Athavale, S., Lim, L., & Bannert, M. (2026). Effects of a self-regulated learning training
+    on adolescents’ metacognitive awareness, learning processes and outcomes: a multi-method perspective.
+    Metacognition and Learning, 21(1), 51.'
+  doi: 10.1007/s11409-026-09500-1
+  design:
+    family: quasi-experimental
+    design_detail: '"Quasi-experimental field study" with a pre-posttest between-subject design; "randomized
+      group assignment occurred at the class level". The number of classes is not reported and the analysis
+      does not model them. Data from 39 of 108 students were excluded (pretest outliers, missing data,
+      disruptive behaviour, trace data lost in two classes).'
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-repository-copy
+  verification: unverified
+
+appears_in:
+  - claim: srl-interventions-moderate-effect-online-blended
+    bearing: qualifies
+    anchor: athavale-et-al-2026
+  - claim: web-based-srl-training-with-diary-raises-srl-knowledge-and-self-efficacy-not-math
+    bearing: supports
+    anchor: athavale-et-al-2026
+
+evidence_base:
+  unit: participants
+  size:
+    value: 69
+    unit: participants
+  additional_sizes:
+    - value: 108
+      unit: participants
+      note: students who took part; 39 were excluded
+    - value: 2
+      unit: schools
+      note: private schools in Germany
+  population:
+    description: Students in grades seven and eight at two private schools in Germany, 55% female, from
+      diverse bilingual backgrounds with mostly German as the main language, used to typing tasks.
+    age_or_stage: Secondary school, grades seven and eight
+    age:
+      unit: years
+      mean: 12.66
+      sd: 0.63
+  context:
+    setting: Regular school hours in classrooms, teacher and experimenter present, over two consecutive
+      school days; essay task in a Moodle-based online learning environment with timer, planner, annotation,
+      highlighter, search and writing tools
+  arms:
+    - id: srl-training
+      description: 'Digital self-regulated learning training: an 8-minute video on planning, monitoring
+        and reflection with examples and task-related prompts, then a paper-and-pencil activity of reflective
+        questions for each phase.'
+      size:
+        value: 37
+        unit: participants
+      elements:
+        - term: SRL training
+          anchors:
+            - principles/self-regulated-learning
+      dose:
+        amount: 8
+        unit: minutes of video
+        detail: one session, followed by a paper-and-pencil activity whose length is not printed
+    - id: ergonomics-training
+      description: 'Matched training on the ergonomics of study environments: an 8-minute video and a
+        similar reflective follow-up activity.'
+      size:
+        value: 32
+        unit: participants
+      dose:
+        amount: 8
+        unit: minutes of video
+        detail: one session, followed by a similar paper-and-pencil activity
+
+comparisons:
+  - id: srl-vs-ergonomics
+    kind: between-groups
+    index_arm: srl-training
+    reference_arm: ergonomics-training
+    description: Self-regulated learning training against a structurally matched ergonomics training;
+      classes assigned.
+  - id: pre-post-both-groups
+    kind: within-subject-baseline
+    index_arm:
+      - srl-training
+      - ergonomics-training
+    description: All students, posttest against pretest on the same domain-knowledge items.
+
+observations:
+  - id: awareness-d
+    sample:
+      value: 69
+      unit: participants
+    comparison_ref: srl-vs-ergonomics
+    outcome:
+      construct: Self-reported metacognitive awareness
+      source_language: metacognitive awareness
+      measure: Seven items each from the planning and monitoring scales, plus two items the authors wrote,
+        adapted from the Metacognitive Awareness Inventory, reworded for the essay task, German; alpha
+        .81
+      scale: 10-point ratings summed, maximum 160
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest on the same day, after the 45-minute essay task
+    result:
+      measure_type: cohens_d
+      estimate: 0.5
+      statistic: t = 2.08
+      p_value: < .05
+      descriptives: trained 104.46 (SD 23.37) vs control 93.69 (SD 18.96)
+      note: One-tailed test; the article says significant results held under two-tailed testing. Significant
+        after Holm-Bonferroni correction.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Metacognitive Awareness (total) 160 104.46 (23.37) 93.69 (18.96) 2.08* 0.50
+    source_location: Table 2; Results, RQ1
+  - id: awareness-mean-srl
+    sample:
+      value: 37
+      unit: participants
+    arm_ref: srl-training
+    outcome:
+      construct: Self-reported metacognitive awareness
+      source_language: metacognitive awareness
+      measure: Seven items each from the planning and monitoring scales, plus two items the authors wrote,
+        adapted from the Metacognitive Awareness Inventory, reworded for the essay task, German; alpha
+        .81
+      scale: 10-point ratings summed, maximum 160
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest on the same day, after the 45-minute essay task
+    result:
+      measure_type: mean
+      estimate: 104.46
+      sd: 23.37
+      unit: points of 160
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Metacognitive Awareness (total) 160 104.46 (23.37) 93.69 (18.96) 2.08* 0.50
+    source_location: Table 2
+  - id: awareness-mean-control
+    sample:
+      value: 32
+      unit: participants
+    arm_ref: ergonomics-training
+    outcome:
+      construct: Self-reported metacognitive awareness
+      source_language: metacognitive awareness
+      measure: Seven items each from the planning and monitoring scales, plus two items the authors wrote,
+        adapted from the Metacognitive Awareness Inventory, reworded for the essay task, German; alpha
+        .81
+      scale: 10-point ratings summed, maximum 160
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest on the same day, after the 45-minute essay task
+    result:
+      measure_type: mean
+      estimate: 93.69
+      sd: 18.96
+      unit: points of 160
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Metacognitive Awareness (total) 160 104.46 (23.37) 93.69 (18.96) 2.08* 0.50
+    source_location: Table 2
+  - id: planning-awareness-rrb
+    sample:
+      value: 69
+      unit: participants
+    comparison_ref: srl-vs-ergonomics
+    outcome:
+      construct: Self-reported awareness of planning
+      source_language: planning awareness
+      measure: Planning scale of the adapted Metacognitive Awareness Inventory, including two items the
+        authors added on the training content
+      scale: maximum 90
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest on the same day, after the 45-minute essay task
+    result:
+      measure_type: other
+      estimate: -0.31
+      unit: rank-biserial correlation
+      statistic: Mann-Whitney U = 774.5
+      p_value: < .05
+      descriptives: trained 53.76 (SD 12.46) vs control 48.16 (SD 11.94)
+      interpretation: The trained group reported HIGHER planning awareness; the article says so and the
+        means agree.
+      note: The minus sign is as printed in Table 2 and does not match the direction of the means. One-tailed
+        test; the article says significant results held under two-tailed testing.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Planning Awarenessa 90 53.76 (12.46) 48.16 (11.94) 774.5* −0.31
+    source_location: Table 2; Results, RQ1
+  - id: monitoring-awareness-d
+    sample:
+      value: 69
+      unit: participants
+    comparison_ref: srl-vs-ergonomics
+    outcome:
+      construct: Self-reported awareness of monitoring
+      source_language: monitoring awareness
+      measure: Monitoring scale of the adapted Metacognitive Awareness Inventory
+      scale: maximum 70
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest on the same day, after the 45-minute essay task
+    result:
+      measure_type: cohens_d
+      estimate: 0.45
+      statistic: t = 1.85
+      p_value: < .05
+      descriptives: trained 50.70 (SD 13.20) vs control 45.53 (SD 9.40)
+      note: One-tailed test; the article says significant results held under two-tailed testing.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Monitoring Awareness 70 50.70 (13.20) 45.53 (9.40) 1.85* 0.45
+    source_location: Table 2; Results, RQ1
+  - id: essay-d
+    sample:
+      value: 69
+      unit: participants
+    comparison_ref: srl-vs-ergonomics
+    outcome:
+      construct: Essay writing from multiple online sources
+      source_language: essay performance
+      measure: 300-400-word essay on artificial intelligence and the school of the future, scored with
+        a weighted rubric by two raters (weighted kappa .50 for the total)
+      scale: 0 to 21
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: the 45-minute essay task, right after the training
+    result:
+      measure_type: cohens_d
+      estimate: 0.08
+      statistic: t = 0.31
+      p_value: not significant
+      descriptives: trained 12.99 (SD 3.49) vs control 12.72 (SD 3.65)
+      interpretation: No detectable effect on the essay.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Essay Score 21 12.99 (3.49) 12.72 (3.65) 0.31 0.08
+    source_location: Table 2; Results, RQ2
+  - id: essay-mean-srl
+    sample:
+      value: 37
+      unit: participants
+    arm_ref: srl-training
+    outcome:
+      construct: Essay writing from multiple online sources
+      source_language: essay performance
+      measure: 300-400-word essay on artificial intelligence and the school of the future, scored with
+        a weighted rubric by two raters (weighted kappa .50 for the total)
+      scale: 0 to 21
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: the 45-minute essay task, right after the training
+    result:
+      measure_type: mean
+      estimate: 12.99
+      sd: 3.49
+      unit: points of 21
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Essay Score 21 12.99 (3.49) 12.72 (3.65) 0.31 0.08
+    source_location: Table 2
+  - id: essay-mean-control
+    sample:
+      value: 32
+      unit: participants
+    arm_ref: ergonomics-training
+    outcome:
+      construct: Essay writing from multiple online sources
+      source_language: essay performance
+      measure: 300-400-word essay on artificial intelligence and the school of the future, scored with
+        a weighted rubric by two raters (weighted kappa .50 for the total)
+      scale: 0 to 21
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: the 45-minute essay task, right after the training
+    result:
+      measure_type: mean
+      estimate: 12.72
+      sd: 3.65
+      unit: points of 21
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Essay Score 21 12.99 (3.49) 12.72 (3.65) 0.31 0.08
+    source_location: Table 2
+  - id: knowledge-gain-d
+    sample:
+      value: 69
+      unit: participants
+    comparison_ref: srl-vs-ergonomics
+    outcome:
+      construct: Gain in domain knowledge
+      source_language: domain knowledge gains
+      measure: Researcher-made 17-item multiple-choice test, same items before and after; alpha .68
+      scale: posttest minus pretest, maximum 17
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest on the same day, after the 45-minute essay task
+    result:
+      measure_type: cohens_d
+      estimate: 0.37
+      statistic: t = 1.51
+      p_value: not significant
+      descriptives: 'gain: trained 1.41 (SD 2.75) vs control 0.44 (SD 2.53); posttest: 9.22 (SD 2.83)
+        vs 8.69 (SD 3.20)'
+      interpretation: The difference in gain was not significant.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Learning Gain 17 1.41 (2.75) 0.44 (2.53) 1.51 0.37
+    source_location: Table 2; Results, RQ2
+  - id: knowledge-time-by-group
+    sample:
+      value: 69
+      unit: participants
+    comparison_ref: srl-vs-ergonomics
+    outcome:
+      construct: Gain in domain knowledge
+      source_language: domain knowledge gains
+      measure: Researcher-made 17-item multiple-choice test, same items before and after; alpha .68
+      scale: posttest minus pretest, maximum 17
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest on the same day, after the 45-minute essay task
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.03
+      statistic: F(1, 67) = 2.29
+      p_value: '.135'
+      model: 2 x 2 mixed ANOVA, time by group
+      interpretation: 'No interaction: the two groups gained alike.'
+      note: Printed as approximately .03.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: no Time × Group interaction, F(1, 67) = 2.29, p = .135, ηp2 ≈ .03
+    source_location: Results, RQ2
+  - id: knowledge-time-main-effect
+    sample:
+      value: 69
+      unit: participants
+    comparison_ref: pre-post-both-groups
+    outcome:
+      construct: Gain in domain knowledge
+      source_language: domain knowledge gains
+      measure: Researcher-made 17-item multiple-choice test, same items before and after; alpha .68
+      scale: posttest minus pretest, maximum 17
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest on the same day, after the 45-minute essay task
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.11
+      statistic: F(1, 67) = 8.29
+      p_value: '.005'
+      model: 2 x 2 mixed ANOVA, main effect of time
+      interpretation: Both groups together gained knowledge over the essay task.
+      note: Printed as approximately .11.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: main effect of Time, F(1, 67) = 8.29, p = .005, ηp2 ≈ .11
+    source_location: Results, RQ2
+  - id: transfer-rrb
+    sample:
+      value: 69
+      unit: participants
+    comparison_ref: srl-vs-ergonomics
+    outcome:
+      construct: Transfer of domain knowledge
+      source_language: learning transfer
+      measure: Researcher-made 12-item multiple-choice test; alpha .42
+      scale: maximum 12
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest on the same day, after the 45-minute essay task
+    result:
+      measure_type: other
+      estimate: -0.03
+      unit: rank-biserial correlation
+      statistic: Mann-Whitney U = 573.0
+      p_value: not significant
+      descriptives: trained 5.70 (SD 1.90) vs control 5.78 (SD 2.61)
+      interpretation: No detectable effect on transfer; the test was unreliable (alpha .42).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Transfer Testa 12 5.70 (1.90) 5.78 (2.61) 573.0 −0.03
+    source_location: Table 2; Results, RQ2
+  - id: orientation-duration-rrb
+    sample:
+      value: 69
+      unit: participants
+    comparison_ref: srl-vs-ergonomics
+    outcome:
+      construct: Time spent on orientation
+      source_language: orientation
+      measure: Trace data from the online learning environment, parsed into learning processes
+      scale: minutes in the essay task
+      direction: contextual
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the essay task, right after the training
+    result:
+      measure_type: other
+      estimate: 0.38
+      unit: rank-biserial correlation
+      statistic: Mann-Whitney U = 817
+      p_value: < .001
+      descriptives: trained 3.12 (SD 1.60) vs control 2.32 (SD 1.74) minutes
+      interpretation: The one metacognitive process that differed; planning, monitoring and evaluation
+        did not differ in frequency or duration.
+      note: One-tailed test; the article says significant results held under two-tailed testing.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Orientation 3.12 (1.60) 2.32 (1.74) 817*** 0.38
+    source_location: Table 4; Results, RQ3
+  - id: prior-knowledge-by-group-rereading-duration
+    sample:
+      value: 69
+      unit: participants
+    comparison_ref: srl-vs-ergonomics
+    outcome:
+      construct: Time spent rereading
+      source_language: rereading duration
+      measure: Trace data from the online learning environment, parsed into learning processes
+      scale: minutes in the essay task
+      direction: contextual
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the essay task, right after the training
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.089
+      statistic: F(1, 65) = 6.38
+      p_value: '.014'
+      model: ANCOVA with group, prior domain knowledge and their interaction
+      note: The estimate is for the group by prior-knowledge interaction. No correction for multiple testing
+        on this question (Table 1).
+    moderators:
+      reported:
+        - variable: Prior domain knowledge
+          relationship: The process decreased with increasing prior knowledge in the trained group and
+            increased slightly in the control group
+          source_quote: rereading and high-cognition writing processes decreased with increasing PK in
+            the EG, whereas only slight increases were observed in the CG
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: significant Group × PK interactions were observed for rereading duration, F(1, 65) =
+      6.38, p = .014, ηp2 = .089, and frequency, F(1, 65) = 4.40, p = .040, ηp2 = .063, along with high-cognition
+      writing frequency, F(1, 65) = 4.76, p = .033, ηp2 = .068
+    source_location: Results, RQ4
+  - id: prior-knowledge-by-group-rereading-frequency
+    sample:
+      value: 69
+      unit: participants
+    comparison_ref: srl-vs-ergonomics
+    outcome:
+      construct: Frequency of rereading
+      source_language: rereading frequency
+      measure: Trace data from the online learning environment, parsed into learning processes
+      scale: count in the essay task
+      direction: contextual
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the essay task, right after the training
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.063
+      statistic: F(1, 65) = 4.40
+      p_value: '.040'
+      model: ANCOVA with group, prior domain knowledge and their interaction
+      note: The estimate is for the group by prior-knowledge interaction. No correction for multiple testing
+        on this question (Table 1).
+    moderators:
+      reported:
+        - variable: Prior domain knowledge
+          relationship: The process decreased with increasing prior knowledge in the trained group and
+            increased slightly in the control group
+          source_quote: rereading and high-cognition writing processes decreased with increasing PK in
+            the EG, whereas only slight increases were observed in the CG
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: significant Group × PK interactions were observed for rereading duration, F(1, 65) =
+      6.38, p = .014, ηp2 = .089, and frequency, F(1, 65) = 4.40, p = .040, ηp2 = .063, along with high-cognition
+      writing frequency, F(1, 65) = 4.76, p = .033, ηp2 = .068
+    source_location: Results, RQ4
+  - id: prior-knowledge-by-group-writing-frequency
+    sample:
+      value: 69
+      unit: participants
+    comparison_ref: srl-vs-ergonomics
+    outcome:
+      construct: Frequency of elaborating and organising while writing
+      source_language: high-cognition writing frequency
+      measure: Trace data from the online learning environment, parsed into learning processes
+      scale: count in the essay task
+      direction: contextual
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the essay task, right after the training
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.068
+      statistic: F(1, 65) = 4.76
+      p_value: '.033'
+      model: ANCOVA with group, prior domain knowledge and their interaction
+      note: The estimate is for the group by prior-knowledge interaction. No correction for multiple testing
+        on this question (Table 1).
+    moderators:
+      reported:
+        - variable: Prior domain knowledge
+          relationship: The process decreased with increasing prior knowledge in the trained group and
+            increased slightly in the control group
+          source_quote: rereading and high-cognition writing processes decreased with increasing PK in
+            the EG, whereas only slight increases were observed in the CG
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: significant Group × PK interactions were observed for rereading duration, F(1, 65) =
+      6.38, p = .014, ηp2 = .089, and frequency, F(1, 65) = 4.40, p = .040, ηp2 = .063, along with high-cognition
+      writing frequency, F(1, 65) = 4.76, p = .033, ηp2 = .068
+    source_location: Results, RQ4
+
+not_yet_extracted:
+  - 'Posttest domain knowledge, trained vs control: d = 0.18, not significant.'
+  - 'Frequencies of all four metacognitive processes (Table 3): no significant differences (rank-biserial
+    -0.05, -0.20, -0.04 and -0.11).'
+  - 'Spearman correlations of prior knowledge with outcomes: trained group, posttest .36, essay .38, transfer
+    .43; control group, transfer .43 only.'
+  - Sequential pattern mining among high performers in the trained group (Tables 5 and 6).
+  - 'Exploratory: higher cognitive load after the training, and higher interest and confidence after the
+    task, in the trained group (figures in Appendix A, not in the text read).'

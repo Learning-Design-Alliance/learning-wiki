@@ -56,13 +56,27 @@ Review reports the reverse cohesion effect for high-knowledge readers, who proce
 
 > "In contrast, high knowledge children developed a more complete situation model, and hence a greater understanding of the text, when the text had lower cohesion. For these readers, the additional processing required for low cohesion text forces them to produce a more complete situation model (McNamara et al., 1996)."
 
-## Discussion
+## Studies bearing on this claim
 
+<!-- synthesis:start -->
+*Does making the links in a text explicit help every reader, or mainly those who know little about the topic?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 review), `q2`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Reid Smith 2021](https://doi.org/10.1080/02702711.2021.1888348) | q2 · review · r2 | i? | this claim |
+| [McNamara and Kintsch 1996](https://doi.org/10.1080/01638539609544975) | q3 · causal · r2 | i? | [Prior knowledge and text coherence interacted on the keyword sorting task: only high-knowl](prior-knowledge-coherence-interaction-keyword-sorting.md) (supports); [Adult readers who read a high-coherence text answered multiple-choice questions more accur](high-coherence-text-greater-multiple-choice-accuracy.md) (qualifies) |
+| [Vidal-Abarca 1998](<https://doi.org/10.1016/s0959-4752(97)00020-0>) | q2 · causal · r2 | i? | [Coherence textual changes improve tenth graders' main-idea performance on a scientific tex](coherence-changes-improve-main-ideas.md) (qualifies) |
+| Gagne 1981 | q2 · causal · r? | i? | [Passage cohesion showed no effect on delayed recall; means showed greater recall from less](cohesion-no-effect-delayed-recall.md) (counts against) |
+<!-- synthesis:end -->
+
+## Discussion
 
 ## Learner Variables
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Organized texts are better remembered when readers are aware of their structure, and high-level information is more likely to be recalled than details](organized-text-high-structure-recall-advantage.md) — the general claim this finding bears on, with the studies behind it
 
 - [Higher background knowledge enables better reading comprehension for both skilled and low-skilled primary readers](background-knowledge-improves-comprehension-primary.md) — related
 - [Background knowledge has a greater impact on comprehension of expository texts than narrative texts for primary children](knowledge-impact-greater-expository-narrative.md) — related

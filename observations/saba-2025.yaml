@@ -1,0 +1,776 @@
+# Saba, Kapur & Roll (2025): exploring a simulation before or after instruction on
+# multivariable causality. One laboratory experiment, 71 Israeli undergraduates.
+#
+# Effects are recorded as the partial eta squared the article prints. The index arm
+# is Exploration-first throughout, so read the descriptives for direction: partial
+# eta squared has no sign.
+#
+# Oddities in the printed tables, kept as they are:
+#   * Table 4 prints p = "0.0045" for time and Table 6 "0.0475" for efficiency; the
+#     last digit is the marker of footnote 5 (the text gives p = 0.047).
+#   * Table 4 prints p = 0.098 for quality beside F = 0.10, which do not fit.
+#   * Table 6 rows run over several lines in the text layer, so the quotes for
+#     Task 3 quality, quantity and time are the row's test figures only.
+# The Task 3 reasoning result is a main effect of condition over pretest and
+# transfer together; no interaction and no Task 3 means are printed.
+
+schema_version: 2
+
+study:
+  key: saba-2025
+  citation: 'Saba, J., Kapur, M., & Roll, I. (2025). Learning about multivariable causality with interactive
+    simulations: exploration before instruction may hurt immediate gains but benefits transfer. Instructional
+    Science, 53, 1603–1632.'
+  doi: 10.1007/s11251-025-09726-7
+  design:
+    family: randomized-controlled-trial
+    design_detail: Laboratory experiment the article calls a controlled-experimental pretest-intervention-posttest
+      design. Students were randomly assigned to explore a simulation before instruction or after it;
+      everything else was the same. Sessions were run in groups of 5 to 10 students of one condition (six
+      Exploration-first groups, seven Instruction-first); the analysis treats students as independent.
+      Students who ran only one or two experiments in Task 3 were excluded after assignment (87 to 71).
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: instruction-first-immediate-mvc-strategy-task1
+    bearing: supports
+    anchor: saba-2025
+  - claim: invention-tasks-prepare-future-learning
+    bearing: qualifies
+    anchor: saba-et-al-2025
+  - claim: no-posttest-differences-mvc-convergence
+    bearing: supports
+    anchor: saba-2025
+  - claim: no-posttest-differences-mvc-convergence
+    bearing: supports
+    anchor: saba-2025-2
+
+evidence_base:
+  unit: participants
+  size:
+    value: 71
+    unit: participants
+  additional_sizes:
+    - value: 87
+      unit: participants
+      note: students who took part and were randomly assigned, before the exclusion of those with one
+        or two experiments in Task 3
+  population:
+    description: Undergraduates from different departments (mathematics, physics, computer science, engineering
+      and others) of a large scientific-technological university in Israel; 33 female, 35 male, 3 not
+      identified. None had prior knowledge of multivariable causality.
+    age_or_stage: Undergraduates; the article says age and academic year were not measured
+    age: unreported
+  context:
+    setting: University laboratory over two weeks; individual work on computers, instruction taught in
+      plenary by the first author; 110 minutes in all including a 15-minute break
+  arms:
+    - id: exploration-first
+      description: Explored the Virus Spread simulation (Task 1, 20 min), then received the instruction
+        on multivariable causality (15 min).
+      size:
+        value: 35
+        unit: participants
+      elements:
+        - term: exploration with an interactive simulation before instruction (PS-I)
+          anchors:
+            - elements/simulation
+      dose:
+        amount: 20
+        unit: minutes of exploration (Task 1)
+        detail: plus 15 minutes of instruction; both conditions then did Task 2 (20 min) and Task 3 (20
+          min)
+      delivery:
+        grouping: mixed
+        role: other
+        basis: inferred
+    - id: instruction-first
+      description: Received the same 15-minute instruction, then explored the Virus Spread simulation
+        (Task 1, 20 min).
+      size:
+        value: 36
+        unit: participants
+      elements:
+        - term: instruction before exploration with an interactive simulation (I-PS)
+          anchors:
+            - elements/simulation
+      dose:
+        amount: 20
+        unit: minutes of exploration (Task 1)
+        detail: plus 15 minutes of instruction; both conditions then did Task 2 (20 min) and Task 3 (20
+          min)
+      delivery:
+        grouping: mixed
+        role: other
+        basis: inferred
+
+comparisons:
+  - id: exploration-first-vs-instruction-first
+    kind: between-groups
+    index_arm: exploration-first
+    reference_arm: instruction-first
+    description: Same exploration task and same instruction in opposite orders.
+  - id: pretest-to-task2
+    kind: within-subject-baseline
+    index_arm:
+      - exploration-first
+      - instruction-first
+    description: Reasoning on Task 2 against the virus-spread pretest, both conditions together.
+  - id: pretest-to-task3
+    kind: within-subject-baseline
+    index_arm:
+      - exploration-first
+      - instruction-first
+    description: Reasoning on Task 3 against the predation pretest, both conditions together.
+
+observations:
+  - id: task1-strategy-overall
+    sample:
+      value: 71
+      unit: participants
+    comparison_ref: exploration-first-vs-instruction-first
+    outcome:
+      construct: Multivariable causality strategy (four components together)
+      source_language: MVC strategy
+      measure: Log files of the student's experiments in the simulation, rated for sets of at least three
+        experiments; time, quantity, quality and efficiency as joint dependent variables
+      scale: multivariate test of four components
+      direction: contextual
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Task 1, during the intervention (after instruction for Instruction-first, before it for Exploration-first)
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.236
+      statistic: F(1,69) = 5.03
+      p_value: '.001'
+      model: MANCOVA with virus-spread pretest as covariate
+      interpretation: Conditions differed on the four components together; only time differed significantly
+        on its own
+      note: The degrees of freedom are printed as (1,69) for this multivariate test.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: 'There was a significant difference between conditions: F(1,69) = 5.03, p = 0.001, ηp
+      2 = 0.236 with a large effect size.'
+    source_location: Results, Task 1, p. 1617
+  - id: task1-time
+    sample:
+      value: 71
+      unit: participants
+    comparison_ref: exploration-first-vs-instruction-first
+    outcome:
+      construct: Time spent exploring the simulation
+      source_language: Time
+      measure: Log files of the student's experiments in the simulation, rated for sets of at least three
+        experiments; total duration invested, pauses included
+      scale: minutes
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Task 1, during the intervention (after instruction for Instruction-first, before it for Exploration-first)
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.115
+      statistic: F(1,69) = 8.86
+      p_value: '.004'
+      model: MANCOVA with virus-spread pretest as covariate
+      descriptives: Exploration-first M = 13.31 (SD 5.50), Instruction-first M = 9.50 (SD 5.00)
+      interpretation: Instruction-first students spent significantly less time exploring
+      note: 'The table prints p as "0.0045": 0.004 followed by the superscript of footnote 5 (bolded items
+        are significant).'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Time (min) 13.31 (5.50) 9.50 (5.00) 8.86 0.0045 0.115
+    source_location: Table 4
+  - id: task1-quantity
+    sample:
+      value: 71
+      unit: participants
+    comparison_ref: exploration-first-vs-instruction-first
+    outcome:
+      construct: Quantity of multivariable causality strategy
+      source_language: Quantity
+      measure: Log files of the student's experiments in the simulation, rated for sets of at least three
+        experiments; number of sets of experiments
+      scale: sets
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Task 1, during the intervention (after instruction for Instruction-first, before it for Exploration-first)
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.005
+      statistic: F(1,69) = 0.36
+      p_value: '.356'
+      model: MANCOVA with virus-spread pretest as covariate
+      descriptives: Exploration-first M = 4.00 (SD 2.65), Instruction-first M = 4.42 (SD 2.51)
+      interpretation: No significant difference
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Quantity 4.00 (2.65) 4.42 (2.51) 0.36 0.356 0.005
+    source_location: Table 4
+  - id: task1-quality
+    sample:
+      value: 71
+      unit: participants
+    comparison_ref: exploration-first-vs-instruction-first
+    outcome:
+      construct: Quality of multivariable causality strategy
+      source_language: Quality
+      measure: Log files of the student's experiments in the simulation, rated for sets of at least three
+        experiments; sum of the 0-3 quality scores of all sets
+      scale: sum of set scores
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Task 1, during the intervention (after instruction for Instruction-first, before it for Exploration-first)
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.001
+      statistic: F(1,69) = 0.10
+      p_value: '.098'
+      model: MANCOVA with virus-spread pretest as covariate
+      descriptives: Exploration-first M = 6.60 (SD 5.20), Instruction-first M = 7.08 (SD 4.88)
+      interpretation: No significant difference
+      note: p as printed; .098 does not fit F = 0.10 and looks like a misprint.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Quality 6.60(5.20) 7.08(4.88) 0.10 0.098 0.001
+    source_location: Table 4
+  - id: task1-efficiency
+    sample:
+      value: 71
+      unit: participants
+    comparison_ref: exploration-first-vs-instruction-first
+    outcome:
+      construct: Efficiency of multivariable causality strategy
+      source_language: Efficiency
+      measure: Log files of the student's experiments in the simulation, rated for sets of at least three
+        experiments; quality divided by number of experiments
+      scale: quality per experiment
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Task 1, during the intervention (after instruction for Instruction-first, before it for Exploration-first)
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.006
+      statistic: F(1,69) = 0.41
+      p_value: '.520'
+      model: MANCOVA with virus-spread pretest as covariate
+      descriptives: Exploration-first M = 0.53 (SD 0.40), Instruction-first M = 0.61 (SD 0.43)
+      interpretation: No significant difference
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Efficiency 0.53 (0.40) 0.61 (0.43) 0.41 0.520 0.006
+    source_location: Table 4
+  - id: task1-reasoning
+    sample:
+      value: 71
+      unit: participants
+    comparison_ref: exploration-first-vs-instruction-first
+    outcome:
+      construct: Multivariable causality reasoning
+      source_language: MVC reasoning
+      measure: Two open-ended items, coded for unpacking and linking of interacting factors
+      scale: coding scheme, 0 to 3 by number of factors unpacked
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Task 1, during the intervention (after instruction for Instruction-first, before it for Exploration-first)
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.042
+      statistic: F(1,69) = 1.47
+      p_value: '.237'
+      model: ANCOVA with virus-spread pretest as covariate
+      descriptives: Exploration-first M = 1.51 (SD 1.29), Instruction-first M = 1.89 (SD 1.45)
+      interpretation: Instruction-first higher, not significant
+      note: The same partial eta squared, 0.042, is printed for the covariate, F(1,69) = 2.947, so one
+        of the two may be a misprint.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: 'Exploration-first: M = 1.51, SD = 1.29, Instruction-first: M = 1.89, SD = 1.45; F(1,69)
+      = 1.47, ... p = 0.237, ηp 2 = 0.042'
+    source_location: Results, MVC reasoning, Task 1, pp. 1618-1619
+  - id: task2-strategy-overall
+    sample:
+      value: 71
+      unit: participants
+    comparison_ref: exploration-first-vs-instruction-first
+    outcome:
+      construct: Multivariable causality strategy (four components together)
+      source_language: MVC strategy
+      measure: Log files of the student's experiments in the simulation, rated for sets of at least three
+        experiments; time, quantity, quality and efficiency as joint dependent variables
+      scale: multivariate test of four components
+      direction: contextual
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Task 2, posttest straight after the intervention, same topic (virus spread)
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.042
+      statistic: F(1,69) = 0.718
+      p_value: '.582'
+      model: MANCOVA with virus-spread pretest as covariate
+      interpretation: 'No significant difference; none of the four components differed (Table 5: time
+        p = .721, quantity p = .209, quality p = .326, efficiency p = .831)'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: 'there were no significant differences between conditions: F(1,69) = 0.718, p = 0.582,
+      ηp 2 = 0.042 for the MVC strategy'
+    source_location: Results, Task 2, p. 1618
+  - id: task2-quantity
+    sample:
+      value: 71
+      unit: participants
+    comparison_ref: exploration-first-vs-instruction-first
+    outcome:
+      construct: Quantity of multivariable causality strategy
+      source_language: Quantity
+      measure: Log files of the student's experiments in the simulation, rated for sets of at least three
+        experiments; number of sets of experiments
+      scale: sets
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Task 2, posttest straight after the intervention, same topic (virus spread)
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.023
+      statistic: F(1,69) = 1.61
+      p_value: '.209'
+      model: MANCOVA with virus-spread pretest as covariate
+      descriptives: Exploration-first M = 3.03 (SD 2.18), Instruction-first M = 2.39 (SD 1.85)
+      interpretation: No significant difference; the largest of the four component effects on Task 2
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Quantity 3.03 (2.18) 2.39 (1.85) 1.61 0.209 0.023
+    source_location: Table 5
+  - id: task2-reasoning-gain
+    sample:
+      value: 71
+      unit: participants
+    comparison_ref: pretest-to-task2
+    outcome:
+      construct: Multivariable causality reasoning
+      source_language: MVC reasoning
+      measure: Two open-ended items, coded for unpacking and linking of interacting factors
+      scale: coding scheme, 0 to 3 by number of factors unpacked
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Task 2, posttest straight after the intervention, same topic (virus spread)
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.268
+      statistic: F(1,69) = 25.316
+      p_value: <.001
+      model: Repeated-measures ANOVA, virus-spread pretest versus Task 2
+      interpretation: Reasoning rose from pretest to posttest across both conditions; there is no untaught
+        group
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: reasoning improved from pretest to posttest, F(1,69)= 25.316, p<0.001, ηp 2 = 0.268
+      with a large effect size.
+    source_location: Results, MVC reasoning, Task 2, p. 1619
+  - id: task2-reasoning-mean-exploration-first
+    sample:
+      value: 35
+      unit: participants
+    arm_ref: exploration-first
+    outcome:
+      construct: Multivariable causality reasoning
+      source_language: MVC reasoning
+      measure: Two open-ended items, coded for unpacking and linking of interacting factors
+      scale: coding scheme, 0 to 3 by number of factors unpacked
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Task 2, posttest straight after the intervention, same topic (virus spread)
+    result:
+      measure_type: mean
+      estimate: 1.2
+      unit: reasoning score
+      sd: 1.44
+      interpretation: The article says the conditions did not differ significantly here; it prints no
+        test for the difference
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: 'There was no significant difference between conditions on the posttest: ... Exploration-first:
+      M=1.2, SD=1.44, Instruction-first: M= 1.56, SD=1.43.'
+    source_location: Results, MVC reasoning, Task 2, p. 1619
+  - id: task2-reasoning-mean-instruction-first
+    sample:
+      value: 36
+      unit: participants
+    arm_ref: instruction-first
+    outcome:
+      construct: Multivariable causality reasoning
+      source_language: MVC reasoning
+      measure: Two open-ended items, coded for unpacking and linking of interacting factors
+      scale: coding scheme, 0 to 3 by number of factors unpacked
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Task 2, posttest straight after the intervention, same topic (virus spread)
+    result:
+      measure_type: mean
+      estimate: 1.56
+      unit: reasoning score
+      sd: 1.43
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: 'Exploration-first: M=1.2, SD=1.44, Instruction-first: M= 1.56, SD=1.43.'
+    source_location: Results, MVC reasoning, Task 2, p. 1619
+  - id: task3-efficiency
+    sample:
+      value: 71
+      unit: participants
+    comparison_ref: exploration-first-vs-instruction-first
+    outcome:
+      construct: Efficiency of multivariable causality strategy
+      source_language: Efficiency
+      measure: Log files of the student's experiments in the simulation, rated for sets of at least three
+        experiments; quality divided by number of experiments
+      scale: quality per experiment
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Task 3, transfer to a new simulation (wolf-sheep predation), after a 15-minute break
+      offset:
+        value: 15
+        unit: minutes
+        from: end of the intervention and posttest
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.057
+      statistic: F(1,69) = 4.096
+      p_value: '.047'
+      model: ANCOVA with the same component on Task 2 as covariate
+      descriptives: Exploration-first M = 0.62 (SD 0.40), Instruction-first M = 0.41 (SD 0.31)
+      interpretation: Exploration-first significantly more efficient on transfer
+      note: The model also has a significant interaction of condition with Task 2 efficiency. No correction
+        for four separate ANCOVAs is mentioned.
+    moderators:
+      reported:
+        - variable: Task 2 efficiency (prior performance)
+          relationship: Significant interaction with condition, F(1,69) = 6.610, p = .002, partial eta
+            squared .165; Task 2 efficiency carried over to Task 3 after Exploration-first and not after
+            Instruction-first
+          source_quote: learning by Instruction-first approach did not facilitate ... transferring and
+            improving the Efficiency of MVC strategy, even for high performing stu
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: There were significant differences between conditions in students’ Efficiency in Task
+      ... 3 with a medium effect size, F(1,69) = 4.096, p = 0.047, ηp 2 = 0.057.
+    source_location: Results, Task 3, p. 1619
+  - id: task3-quality
+    sample:
+      value: 71
+      unit: participants
+    comparison_ref: exploration-first-vs-instruction-first
+    outcome:
+      construct: Quality of multivariable causality strategy
+      source_language: Quality
+      measure: Log files of the student's experiments in the simulation, rated for sets of at least three
+        experiments; sum of the 0-3 quality scores of all sets
+      scale: sum of set scores
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Task 3, transfer to a new simulation (wolf-sheep predation), after a 15-minute break
+      offset:
+        value: 15
+        unit: minutes
+        from: end of the intervention and posttest
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.052
+      statistic: F(1,69) = 3.716
+      p_value: '.058'
+      model: ANCOVA with the same component on Task 2 as covariate
+      descriptives: Exploration-first M = 5.69 (SD 5.37), Instruction-first M = 3.42 (SD 3.40)
+      interpretation: Exploration-first higher, not significant
+    moderators:
+      reported:
+        - variable: Task 2 quality (prior performance)
+          relationship: Significant interaction with condition, F(1,69) = 4.356, p = .017, partial eta
+            squared .114; higher Task 2 quality went with higher Task 3 quality, more strongly after Exploration-first
+          source_quote: the significant interaction shows that this effect was stronger mainly for the
+            ... Exploration-first condition.
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: 3.716 0.058 0.052 4.356 0.017 0.114
+    source_location: Table 6
+  - id: task3-quantity
+    sample:
+      value: 71
+      unit: participants
+    comparison_ref: exploration-first-vs-instruction-first
+    outcome:
+      construct: Quantity of multivariable causality strategy
+      source_language: Quantity
+      measure: Log files of the student's experiments in the simulation, rated for sets of at least three
+        experiments; number of sets of experiments
+      scale: sets
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Task 3, transfer to a new simulation (wolf-sheep predation), after a 15-minute break
+      offset:
+        value: 15
+        unit: minutes
+        from: end of the intervention and posttest
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.017
+      statistic: F(1,69) = 1.208
+      p_value: '.276'
+      model: ANCOVA with the same component on Task 2 as covariate
+      descriptives: Exploration-first M = 3.51 (SD 2.69), Instruction-first M = 2.69 (SD 2.17)
+      interpretation: No significant difference
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: 1.208 0.276 0.017 2.601 0.082 0.071
+    source_location: Table 6
+  - id: task3-time
+    sample:
+      value: 71
+      unit: participants
+    comparison_ref: exploration-first-vs-instruction-first
+    outcome:
+      construct: Time spent exploring the simulation
+      source_language: Time
+      measure: Log files of the student's experiments in the simulation, rated for sets of at least three
+        experiments; total duration invested, pauses included
+      scale: minutes
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Task 3, transfer to a new simulation (wolf-sheep predation), after a 15-minute break
+      offset:
+        value: 15
+        unit: minutes
+        from: end of the intervention and posttest
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.006
+      statistic: F(1,69) = 0.405
+      p_value: '.527'
+      model: ANCOVA with the same component on Task 2 as covariate
+      descriptives: Exploration-first M = 6.74 (SD 3.29), Instruction-first M = 6.06 (SD 4.52)
+      interpretation: No significant difference
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: 0.405 0.527 0.006
+    source_location: Table 6
+  - id: task3-reasoning-condition
+    sample:
+      value: 71
+      unit: participants
+    comparison_ref: exploration-first-vs-instruction-first
+    outcome:
+      construct: Multivariable causality reasoning
+      source_language: MVC reasoning
+      measure: Two open-ended items, coded for unpacking and linking of interacting factors
+      scale: coding scheme, 0 to 3 by number of factors unpacked
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Task 3, transfer to a new simulation (wolf-sheep predation), after a 15-minute break
+      offset:
+        value: 15
+        unit: minutes
+        from: end of the intervention and posttest
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.077
+      statistic: F(1,69) = 5.743
+      p_value: '.019'
+      model: Repeated-measures ANOVA, predation pretest versus Task 3, condition between subjects
+      interpretation: Main effect of condition over the predation pretest and Task 3 together. The article
+        reads it as greater improvement for Exploration-first but prints no condition by task interaction
+        and no Task 3 means
+      note: 'On the predation pretest alone: Exploration-first M = 0.97 (SD 0.92), Instruction-first M
+        = 0.69 (SD 0.62), F(1,69) = 2.205, p = 0.142, partial eta squared 0.031.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: showed a significant main effect for condition, F(1,69) = 5.743, ... p = 0.019, ηp2
+      = 0.077 with a medium effect size
+    source_location: Results, Task 3 reasoning, p. 1621
+  - id: task3-reasoning-gain
+    sample:
+      value: 71
+      unit: participants
+    comparison_ref: pretest-to-task3
+    outcome:
+      construct: Multivariable causality reasoning
+      source_language: MVC reasoning
+      measure: Two open-ended items, coded for unpacking and linking of interacting factors
+      scale: coding scheme, 0 to 3 by number of factors unpacked
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Task 3, transfer to a new simulation (wolf-sheep predation), after a 15-minute break
+      offset:
+        value: 15
+        unit: minutes
+        from: end of the intervention and posttest
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.298
+      statistic: F(1,69) = 29.287
+      p_value: <.001
+      model: Repeated-measures ANOVA, predation pretest versus Task 3
+      interpretation: Reasoning rose from the predation pretest to Task 3 across both conditions
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: task, F(1,69) = 29.287, p < 0.001, ηp 2 = 0.298 with a large effect size.
+    source_location: Results, Task 3 reasoning, p. 1621
+
+not_yet_extracted:
+  - Table 5 time, quality and efficiency rows for Task 2 (all non-significant)
+  - Inter-rater kappas for the five sets of open-ended items (0.802 to 0.886)
+  - Covariate effects in the Task 1, Task 2 and Task 3 models

@@ -14,7 +14,7 @@ grain_size: lesson
 # Embodied Concept Enactment
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 26 claims (22 for, 2 mixed, 2 against) · 19 studies (7 qualitative, 6 causal, 4 design, 1 associational, 1 theoretical), `q1`–`q3` · 2 of 19 report an effect size · 25 claims rest on one study
+> **Evidence** · 30 claims (25 for, 3 mixed, 2 against) · 22 studies (7 qualitative, 6 causal, 4 design, 3 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q4` · 4 of 22 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 
@@ -82,6 +82,16 @@ Ask for three facts when the brief omits them: **what relation in the concept th
 | Learners with dance training, or none | With trained dancers, improvisation and choreography are available; with untrained learners, start with simple instructed movement and add choice later. | [Dance improvisation with high-school girls with prior dance training](../claims/embodied-dance-improvisation-supports-physics-engagement-and-sensemaking.md) [~M] |
 | The facilitator is not a movement specialist | Decide in advance which feature of the concept the movement must vary and show, and prepare the prompts for step 3. | [Teacher awareness of variation and embodiment](../claims/variation-embodiment-awareness-promotes-constructive-teaching-montessori.md) [+W] |
 | The brief needs evidence of mastery for a grade or sign-off | Collect an individual task alone after step 3; do not use participation or self-rating as mastery. | [Self-rated understanding in a pre-post seminar](../claims/embodied-nerf-activities-increase-self-reported-understanding-neural-communication.md) [~M] |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does learning a concept through body movement raise test scores over teaching it without movement?* [Embodied learning has a moderately positive effect on students’ learning performance (g = 0.406)](../claims/embodied-learning-moderate-positive-effect.md) [+M]
+- *Must the movement match the meaning of what is being learned?* [Movements that match the meaning of the words bring larger embodied vocabulary learning effects than movements that do not, in both between- and within-subject studies](../claims/movement-meaning-congruency-moderates-vocabulary-learning.md) [+M]
+- *Does more bodily involvement bring more learning?* [High-level embodied learning has a greater effect than low-level embodied learning](../claims/embodied-learning-level-moderator.md) [~M]
+- *Do gestures made or seen while learning help understanding and memory?* [Gestures accompanying speech have a moderate, beneficial effect on comprehension of verbal information, whether produced or observed by a learner.](../claims/gesture-accompanying-speech-moderately-improves-comprehension.md) [+M]
+- *Do learners and teachers say that acting a concept out helped understanding?* [Science students reported that embodying scientific concepts through choreography deepened their understanding of those concepts](../claims/embodied-choreography-deepened-science-concept-understanding.md) [+M]
 
 ## Elements and limits
 

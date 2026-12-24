@@ -85,7 +85,7 @@ Fixed-effects internal mini meta-analysis of all four studies using partial corr
 ## Related Claims
 - [People Minimize Effort Selecting Easier Options](people-minimize-effort-selecting-easier-options.md)
 - [Interest predicts lower mental fatigue after exerting cognitive effort](interest-predicts-lower-fatigue.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [College students who put a motivation problem down to lack of value and interest report lower intention to take more classes in the field](value-interest-attributions-predict-attrition-intention.md) — related
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — related
 - [School interest predicts lower temptation toward entertaining diversions during tedious academic work](school-interest-predicts-lower-temptation.md) — related

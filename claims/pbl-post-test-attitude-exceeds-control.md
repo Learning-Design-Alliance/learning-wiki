@@ -43,8 +43,9 @@ Between-group comparison in the same quasi-experimental study; the Mann Whitney 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student-centered, problem-driven learning has a small, positive, heterogeneous effect on students' motivation compared to teacher-centered instruction (d = 0.498)](problem-driven-learning-small-positive-effect-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Project-based learning significantly improved grade-10 students’ attitudes towards English classes from pre-test to post-test](pbl-improves-attitude-toward-english-pre-post.md) — related
 - [The experimental group showed significantly more positive attitudes towards learning English than the control group on the post-test attitude scale](e-mind-maps-attitude-posttest-advantage.md) — possibly the same claim (merge candidate)
 - [Post-test blended-learning students scored significantly higher than face-to-face students on intrinsic motivation, attitudes towards English, and satisfaction with the learning climate](blended-learning-higher-motivation-attitudes-satisfaction.md) — related

@@ -43,8 +43,9 @@ Across all three experiments, test/study trials required only covert recall of t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Overt retrieval practice produces higher delayed recall of definitions than covert retrieval practice for learners studying declarative concepts](overt-beats-covert-retrieval-definitions.md) — the general claim this finding bears on, with the studies behind it
 - [Response format (overt vs. covert retrieval) did not affect final cued recall in spaced retrieval practice, and list structure (blocked vs. random; proportion of overt trials) did not moderate the effect.](covert-overt-retrieval-no-effect-spaced-practice.md) — related
 - [Audience participation during a factual film improves learning of the practiced verbal material compared with simple viewing, with gains attributable to practice rather than motivation](audience-participation-practice-gains.md) — related
 - [Retrieval practice transfers weakly across formats: practicing definitions gave no overt-over-covert advantage on a term test, and practicing terms did not raise definition recall above restudy](transfer-across-term-definition-formats-mixed.md) — related

@@ -79,6 +79,20 @@ For relative accuracy (intra-individual gamma correlations; n = 8 participants e
 
 > "In line with Hypothesis 1a, we found that expert example standards enhanced relative accuracy, F(1, 114) = 4.82, p = .030, ηp2 = .04."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does having a model answer or a set of criteria to compare against make learners judge their own work more accurately?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 review), `q2`–`q3`, 3 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Linda Froese 2023](https://doi.org/10.1007/s11409-023-09347-w) | q3 · causal · r2 | i2 | this claim |
+| [Linda Froese 2022](https://doi.org/10.1007/s11409-022-09293-z) | q3 · causal · r2 | i2; i?; i0 | [Providing expert example standards reduces bias in learners' evaluations of self-generated](expert-example-standards-reduce-bias.md) (supports); [Providing expert example standards enhances absolute judgment accuracy in evaluating self-](expert-example-standards-enhance-absolute-accuracy.md) (supports); [Expert example standards did not significantly enhance relative accuracy in evaluating sel](expert-standards-relative-accuracy-null.md) (counts against); [Idea unit standards do not enhance judgment accuracy in evaluating self-generated examples](idea-unit-standards-ineffective-example-generation.md) (counts against); [Benefits of expert example standards depend on example quality: largest for incorrect exam](expert-standards-benefit-scope-by-example-quality.md) (qualifies) |
+| [Rebecca Krebs 2022](https://doi.org/10.1007/s11409-022-09302-1) | q3 · causal · r2 | i1; i? | [Providing a rubric during self-assessment improves the absolute accuracy of high school st](rubrics-improve-absolute-self-assessment-accuracy.md) (supports); [Providing a rubric does not significantly improve relative accuracy of self-assessment acr](rubrics-no-effect-relative-accuracy.md) (counts against) |
+| [Tamara van Gog & Vincent Hoogerheide & Milou van Harsel 2020](https://doi.org/10.1007/s10648-020-09544-y) | q2 · review · r2 | i? | [Providing a standard answer to compare against improves the accuracy of students' retrospe](answer-standard-improves-retrospective-monitoring.md) (supports) |
+| [Hepner 2024](https://doi.org/10.1016/j.learninstruc.2024.101922) | q3 · causal · r2 | i? | [Model answers and self-assessment instructions showed no significant effect on monitoring ](model-answers-no-monitoring-accuracy-effect.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: One printed statistic does not fit: the interaction on bias is given as F(1, 122) = 5.46 with p = .044 and partial eta squared = .03; that F implies p of about .021 and .04. The result is significant either way.
 

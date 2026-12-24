@@ -43,8 +43,9 @@ A 2×2 between-subjects experiment with 262 lower-secondary students compared an
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Immersive virtual reality environments had a positive, medium effect (d = 0.526) on students' academic achievement](immersive-vr-medium-positive-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Immediate factual knowledge gains are media-equivalent across immersive VR, desktop VR, and control conditions](immediate-factual-learning-media-equivalent.md) — a broader claim this one bears on
 - [IVR presentation did not outperform desktop VR on spatial knowledge acquisition despite more accurate spatial representation](ivr-no-advantage-spatial-knowledge.md) — related
 - [Two science studies found I-VR produced significantly poorer test scores than non-immersive alternatives, attributed to increased cognitive load](ivr-detrimental-cognitive-load-studies.md) — reports the opposite

@@ -49,6 +49,14 @@
         [
           "reward-effects-hold-across-individual-tasks",
           "~"
+        ],
+        [
+          "superfluous-extrinsic-incentives-undermine-later-interest",
+          "+"
+        ],
+        [
+          "post-training-near-transfer-effort-vs-performance-only",
+          "~"
         ]
       ]
     }

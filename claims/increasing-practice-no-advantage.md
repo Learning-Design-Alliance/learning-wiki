@@ -43,8 +43,9 @@ Bonferroni pairwise comparisons following the delayed-posttest ANCOVA in the 115
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interleaving category examples improves inductive category learning for visual and mathematical materials, but not for expository texts or word categories](interleaving-improves-inductive-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Interleaving multiple graphical representations of fractions gave a qualified advantage over blocked practice, mainly on delayed conceptual transfer and for low-prior-knowledge students](interleaved-representations-better-learning.md) — related
 - [Interleaved practice produces higher mathematics test scores than blocked practice in a classroom experiment](interleaved-practice-higher-math-test-scores.md) — related
 - [Interleaved fraction addition and multiplication practice produces better learning than conventional blocked addition-to-multiplication practice](interleaving-fraction-operations-beats-blocked-order.md) — related

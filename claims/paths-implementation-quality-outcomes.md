@@ -43,8 +43,9 @@ Four-level hierarchical linear models linked independent structured lesson obser
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a meta-analysis of secondary-school SEL programmes, duration, insight building, practice and whole-staff involvement are associated with larger effects](sel-effects-moderators-implementation-delivery.md) — the general claim this finding bears on, with the studies behind it
 - [Higher levels of reach (proportion of pupils present at PATHS lessons) were associated with better academic outcomes](paths-reach-associated-outcomes.md) — related
 - [PATHS was implemented with high fidelity, quality, responsiveness and reach but roughly half the recommended lesson dosage](paths-implementation-high-fidelity-low-dosage.md) — related
 - [Teachers reported insufficient time to deliver PATHS at the recommended frequency, with on average only half of lessons delivered](paths-dosage-shortfall-time.md) — related

@@ -63,8 +63,11 @@ Paired-samples t-tests within each condition in the RQ1.1 analysis of the random
 
 ## Discussion
 
-
 ## Related Claims
+
+- [ITS substitution: meta-analyses find no significant cognitive learning differences between ITS and human tutoring or small-group instruction](its-substitution-equivalent-to-human-tutoring.md) — the general claim this finding bears on, with the studies behind it
+
+- [AI-generated feedback was statistically equivalent to teacher feedback on revised-essay quality within a prespecified ±0.35 SD margin](ai-feedback-equivalent-to-teacher-on-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Learners given educator feedback submit more attempts on multiple-choice items than learners given AI feedback, with no significant difference on open-ended items or overall](feedback-type-shifts-engagement-by-question-type.md) — related
 - [Learners receiving ChatGPT-generated hints showed statistically significant learning gains compared to a no-hint control in an online mathematics tutoring experiment](chatgpt-hints-significant-gains-versus-control.md) — related
 - [Non-layered AI feedback produced significantly higher post-test performance than layered AI feedback after controlling for pre-test](non-layered-ai-feedback-beats-layered-post-test.md) — related

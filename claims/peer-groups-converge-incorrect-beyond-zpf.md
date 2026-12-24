@@ -62,8 +62,9 @@ On Q30 (Faraday's law, d = 0.10), option E (none of the above) increased from 5%
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Peer pairs co-constructed correct responses in 29% of eligible cases, at a frequency roughly ten times higher than predicted by random guessing.](peer-co-construction-correct-group-response.md) — the general claim this finding bears on, with the studies behind it
 - [The most challenging EM concepts for upper-level students are shielding, electric field-potential connection, magnetic force on a charge, and Faraday's law/Lenz's law](four-most-challenging-em-concepts-upper-level.md) — a broader claim this one bears on
 - [Q14 on forces between charges inside a conducting shell shows virtually indistinguishable performance across introductory, upper-level, and graduate students due to Newton's 3rd law misconception](q14-newton-third-law-shielding-resistant.md) — related
 - [In 88% of eligible cases, groups with one member correct and one incorrect individually gave the correct CSEM answer after working together, in a single-group pre-post study](construction-of-knowledge-88-percent-graduate-csem.md) — reports the opposite

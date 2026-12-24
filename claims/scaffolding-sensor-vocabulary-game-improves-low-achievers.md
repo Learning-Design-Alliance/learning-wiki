@@ -43,6 +43,8 @@ Huang and Huang's study of embedding a scaffolding strategy in a handheld sensor
 
 ## Discussion
 ## Related Claims
+
+- [In a meta-analysis of scaffolding, motivation scaffolds were the only type whose effect on learning was not significantly greater than zero](scaffolding-design-features-no-moderation.md) — the general claim this finding bears on, with the studies behind it
 - [In one mixed-methods study of university students, reported in a review, gamified vocabulary learning gave better test results, motivation and satisfaction than traditional instruction](gamification-raises-motivation-satisfaction.md) — a broader claim this one bears on
 - [Adventure video games with supplementary vocabulary material outperform control conditions on receptive and productive vocabulary tests](adventure-games-supplementary-material-vocabulary.md) — related
 - [Specific game features scaffold scientific thinking in ways the authors claim are non-existent in most inquiry-based learning environments](ar-game-features-scaffold-argumentation.md) — related

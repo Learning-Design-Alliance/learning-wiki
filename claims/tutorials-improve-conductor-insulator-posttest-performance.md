@@ -43,8 +43,9 @@ Controlled pre-/post-test study in equivalent introductory physics courses using
 
 ## Discussion
 
-
 ## Related Claims
+
+- [All semesters using research-based Tutorials in recitation produced higher learning gains than any semester with traditional recitations](tutorials-beat-traditional-recitations.md) — the general claim this finding bears on, with the studies behind it
 - [Neither introductory nor graduate physics students perform well on introductory-level conceptual questions about conductors and insulators, with neither group exceeding 53% correct on any question](grads-and-intro-students-poor-conductor-insulator-concepts.md) — related
 - [Compared to traditionally taught students, 24% more tutorial students correctly depicted the induced charge configuration on a conducting shell with a point charge outside](tutorials-24-percent-more-correct-charge-configuration.md) — a narrower finding that bears on this claim
 - [Both jigsaw and traditionally taught groups showed statistically significant pre-test to post-test gains, with a larger gain in the jigsaw group](jigsaw-and-control-both-gain-significantly-pre-to-post.md) — reports the opposite

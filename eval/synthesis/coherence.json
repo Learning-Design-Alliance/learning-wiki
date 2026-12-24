@@ -17,6 +17,86 @@
         [
           "relevancy-of-emphasis-directs-attention",
           "+"
+        ],
+        [
+          "coherence-principle-extraneous-material-effect",
+          "+"
+        ],
+        [
+          "weeding-extraneous-content-improves-video-learning",
+          "+"
+        ],
+        [
+          "seductive-details-worsen-recall-versus-control",
+          "+"
+        ],
+        [
+          "decorated-classroom-consumes-wm-lowers-scores",
+          "+"
+        ],
+        [
+          "notss-improvement-after-scenario-simplification",
+          "~"
+        ],
+        [
+          "weeding-effective-only-mandatory-learning",
+          "~"
+        ],
+        [
+          "seductive-humour-effect-inconsistent",
+          "~"
+        ],
+        [
+          "emotional-design-redundancy-enhance-learning",
+          "-"
+        ],
+        [
+          "coherence-segmenting-learner-control-robust-video",
+          "+"
+        ],
+        [
+          "streamlined-illustrations-improve-reading-comprehension",
+          "+"
+        ],
+        [
+          "sd-amount-negative-recall-study2",
+          "+"
+        ],
+        [
+          "irrelevant-humour-worse-transfer-adults",
+          "+"
+        ],
+        [
+          "music-impairs-transfer-narrated-animation",
+          "+"
+        ],
+        [
+          "wmc-moderates-seductive-details-effect",
+          "~"
+        ],
+        [
+          "no-transfer-effect-seductive-details",
+          "~"
+        ],
+        [
+          "sd-amount-no-transfer-effect-study1",
+          "-"
+        ],
+        [
+          "related-decorative-pictures-improve-knowledge-exp1",
+          "-"
+        ],
+        [
+          "related-decorative-pictures-no-transfer-effect",
+          "-"
+        ],
+        [
+          "decorative-pictures-no-effect-mmt",
+          "-"
+        ],
+        [
+          "decorative-pictures-null-effects",
+          "-"
         ]
       ]
     },
@@ -171,6 +251,34 @@
         [
           "audience-prior-knowledge-determines-information-density",
           "+"
+        ],
+        [
+          "high-prior-knowledge-learners-benefit-from-low-assistance",
+          "+"
+        ],
+        [
+          "expertise-reversal-redundancy-retention",
+          "+"
+        ],
+        [
+          "year6-auditory-only-transfer-advantage-magnetism",
+          "+"
+        ],
+        [
+          "no-expertise-reversal-context",
+          "-"
+        ],
+        [
+          "ivr-signaling-prior-knowledge-cognitive-load-interaction",
+          "+"
+        ],
+        [
+          "full-width-spaces-stronger-facilitation-low-proficiency-readers",
+          "~"
+        ],
+        [
+          "ivr-signaling-interaction-null-motivation-performance",
+          "-"
         ]
       ]
     },
@@ -201,6 +309,100 @@
         [
           "hypermedia-usability-problems-hinder-effectiveness",
           "~"
+        ],
+        [
+          "load-effects-vanish-low-element-interactivity",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "wmc-moderates-seductive-details-effect",
+      "question": "Are learners with weaker working memory or attention hurt more by irrelevant material?",
+      "members": [
+        [
+          "irrelevant-info-impairs-low-kmax-distal",
+          "~"
+        ],
+        [
+          "greatest-comprehension-gains-for-attentionally-vulnerable-children",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "lyrical-music-recall-reading-costs-esports-review",
+      "question": "Does background music hurt learning and reading, and does it matter whether it has words?",
+      "members": [
+        [
+          "music-impairs-retention-narrated-animation",
+          "+"
+        ],
+        [
+          "lyrical-bgm-interference",
+          "+"
+        ],
+        [
+          "same-language-lyrics-greater-reading-distraction",
+          "+"
+        ],
+        [
+          "no-background-music-effect-verbal-learning",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "instructor-presence-cognitive-outcomes-inconclusive",
+      "question": "Does showing the instructor on screen help learners learn from a video?",
+      "members": [
+        [
+          "presenters-face-no-reliable-pattern",
+          "+"
+        ],
+        [
+          "temporary-instructor-presence-no-learning-benefit",
+          "+"
+        ],
+        [
+          "no-visible-instructor-learning-effects",
+          "+"
+        ],
+        [
+          "instructor-presence-no-retention-transfer-effect",
+          "+"
+        ],
+        [
+          "instructor-presence-no-retention-effect-vocabulary-video",
+          "+"
+        ],
+        [
+          "no-ip-ia-difference-jol-comprehension",
+          "+"
+        ],
+        [
+          "instructor-visuals-impair-lecture-comprehension",
+          "+"
+        ],
+        [
+          "human-embodiment-video-presence-effects",
+          "~"
+        ],
+        [
+          "instructor-presence-effect-liking-learning-dissociation",
+          "+"
+        ],
+        [
+          "instructor-comprehension-cost-replication",
+          "+"
+        ],
+        [
+          "talking-head-mixed-evidence",
+          "+"
+        ],
+        [
+          "video-feedback-outperforms-written-academic-achievement",
+          "+"
         ]
       ]
     }

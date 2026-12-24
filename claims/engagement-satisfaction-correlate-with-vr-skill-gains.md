@@ -43,8 +43,9 @@ Correlational observation across the quasi-experiment relating participants' eng
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The high-fidelity simulation game raised students' engagement more than text-based cases or the e-module alone, but engagement did not translate into more study time or better skills](game-engagement-higher-without-learning-gain.md) — the general claim this finding bears on, with the studies behind it
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — related
 - [Participant reception of VR-modified video was polarized: 2D viewers reported higher average enjoyment, knowledge gained, and engagement, while exactly half of 3D viewers preferred VR to traditional lecture](polarized-reception-vr-vs-2d-video.md) — related
 - [In one mixed-methods study of university students, reported in a review, gamified vocabulary learning gave better test results, motivation and satisfaction than traditional instruction](gamification-raises-motivation-satisfaction.md) — related

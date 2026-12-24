@@ -42,7 +42,7 @@ The article reports that responses to Borup et al. (2015) build "a strong argume
 
 - [Borup et al. (2015) found video feedback more convenient for student support and text-based feedback more convenient for exploratory feedback](../claims/borup-2015-video-affective-text-efficiency.md) [+W]
 - [A large meta-analysis found that feedback channel per se is non-significant](../claims/feedback-channel-non-significant-moderator.md) [-W]
-- [Human embodiment in video: perceived social presence benefits learning ratings, but instructor-face inclusion shows no significant learning-performance difference, and learners prefer human over robot presenters with mixed recall](../claims/human-embodiment-video-presence-effects.md) [+W]
+- [Showing the instructor in a video made no reliable difference to learning in most studies, though one small study with very short lectures found higher scores, and learners preferred human to robot presenters](../claims/human-embodiment-video-presence-effects.md) [+W]
 - [Including videos of the students' own human teacher giving motivational feedback was more effective than an animated pedagogical agent and improved homework completion rates](../claims/teacher-videos-beat-pedagogical-agent-motivation.md) [+W]
 
 ## Related Strategies

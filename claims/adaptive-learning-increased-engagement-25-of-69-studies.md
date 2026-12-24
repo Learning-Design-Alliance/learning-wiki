@@ -43,11 +43,12 @@ Scoping review synthesis of engagement outcomes across the 69 included studies. 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Motivation](../learner-variables/motivation.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Included studies suggest engagement increases when adaptive platform activities are tailored to learners' personal needs and emotional state](adaptivity-emotional-tailoring-increases-engagement.md) — the general claim this finding bears on, with the studies behind it
 - [Personalized adaptive learning improved academic performance in 41 of 69 included studies (59%), while 28 studies (41%) reported no impact on academic performance](adaptive-learning-improved-academic-performance-41-of-69-studies.md) — related
 - [Adaptive learning systems report academic performance gains of 15–25% and engagement increases of up to 40%](adaptive-learning-gains-15-25-percent.md) — related
 - [Personalized feedback is the most frequently reported pedagogical benefit of AI agents, reported in 44.83% of reviewed studies](personalized-feedback-top-benefit.md) — related

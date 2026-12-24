@@ -64,7 +64,7 @@ Meta-analysis of 52 studies (125 effect sizes) testing reading-strategy interven
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does explicitly teaching reading strategies (modelled, practised and named) improve comprehension beyond reading practice alone, and how far does that hold in ordinary classrooms?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (2 quant-synthesis, 1 causal, 1 qualitative), `q1`–`q4`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does explicitly teaching reading strategies (modelled, practised and named) improve comprehension beyond reading practice alone, and how far does that hold in ordinary classrooms?* This table gathers the studies behind this claim and the 21 narrower claims that bear on it: **24 distinct studies** (19 causal, 4 quant-synthesis, 1 qualitative), `q1`–`q4`, 7 of 24 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -72,6 +72,26 @@ Meta-analysis of 52 studies (125 effect sizes) testing reading-strategy interven
 | [Okkinga et al. 2018](https://doi.org/10.1007/s10648-018-9445-7) | q3 · quant-synthesis · r? | i0 · negligible effect on standardized tests, d=.186 | this claim |
 | [Üstündağ-Algın 2025](https://doi.org/10.61871/mj.v49n4-2) | q1 / q2 · causal · r1 | i? | [EFL preparatory students explicitly taught four reading comprehension strategies with shor](explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) (supports); [In questionnaire comments, some EFL students valued the teacher's worked examples of readi](teacher-modeling-internalizes-reading-strategies.md) (supports) |
 | [Yurttaş-Kumlu 2023](https://doi.org/10.33200/ijcer.1082537) | q2 · qualitative · r2 | i? | [Preservice science teachers exposed to explicit reading strategy instruction showed the hi](explicit-instruction-highest-cognitive-strategy-use.md) (supports); [Metacognitive strategies and products of metacognitive processes were more diverse and fre](strategy-instruction-increases-metacognitive-strategy-use.md) (supports) |
+| [Alsamadani 2011](https://doi.org/10.5539/elt.v4n3p184) | q3 · causal · r2 | i3 | [Training Saudi EFL college students in the 3-2-1 reading strategy for six weeks significan](3-2-1-strategy-improves-efl-reading-comprehension.md) (supports) |
+| [Fola-Adebayo 2014](https://doi.org/10.4102/rw.v5i1.51) | q3 · causal · r2 | i? | [Instructional strategy (Pre-question, genre-based, or combined) shows no significant main ](no-strategy-effect-reading-achievement-nigerian-undergraduates.md) (counts against) |
+| [Cekiso 2012](https://doi.org/10.4102/rw.v3i1.23) | q3 · causal · r2 | i? | [Grade 11 ESL learners who received explicit reading strategy instruction achieved statisti](strategy-instruction-improves-grade11-esl-reading-comprehension.md) (supports) |
+| Habibian 2015 | q2 · causal · r2 | i? | [ESL undergraduates taught metacognitive strategies for twelve weeks gained in reading comp](metacognitive-strategy-instruction-improves-esl-reading-comprehension.md) (supports) |
+| [Talebi 2012](https://doi.org/10.5539/elt.v5n3p217) | q2 · causal · r1 | i? | [Reading strategy instruction in L2 (English) produced significantly greater gains in Engli](l2-strategy-instruction-improves-english-reading-comprehension.md) (supports) |
+| Bogale 2018 | q2 · causal · r1 | i? | [Ethiopian EFL university students taught reading strategies gained significantly from pre-](strategy-instruction-significant-prepost-gain-efl.md) (qualifies) |
+| [Yang 2017](https://doi.org/10.5539/elt.v10n10p153) | q2 · causal · r1 | i? | [Students trained in reading strategies scored higher than a comparison group on a summariz](strategy-training-posttest-group-differences.md) (qualifies) |
+| [Elham Dehghanpour & Mahmood Hashemian 2015](https://doi.org/10.5539/elt.v8n10p30) | q2 · causal · r1 | i? | [Web-based reading strategy training improved Iranian EFL learners' hypertext reading compr](web-based-strategy-training-improved-hypertext-comprehension.md) (supports) |
+| Al-Ghazo 2016 | q2 · causal · r1 | i? | [Low-proficiency Jordanian EFL university students in a class taught metacognitive reading ](metacognitive-strategy-instruction-raises-efl-reading-posttest.md) (supports) |
+| [Mistar et al. 2016](https://doi.org/10.5539/elt.v9n2p49) | q2 · causal · r2 | i? | [Reading strategies training improves literal reading comprehension of elementary-proficien](strategies-training-improves-literal-comprehension-efl.md) (supports) |
+| [Rosenshine and Meister 1994](https://doi.org/10.3102/00346543064004479) | q3 · quant-synthesis · r? | i1 · small effect, median d=.32 on standardized tests (d=.88 on experimenter-developed tests) | [Reciprocal Teaching Improves Reading Comprehension](reciprocal-teaching-improves-reading-comprehension.md) (supports) |
+| [Juhkam et al. 2023](https://doi.org/10.3389/fpsyg.2023.1191103) | q2 · causal · r2 | i1 · small effect, partial eta squared = 0.015 | [Reciprocal Teaching Improves Reading Comprehension](reciprocal-teaching-improves-reading-comprehension.md) (supports) |
+| [Decristan et al. 2022](https://doi.org/10.1080/01434632.2022.2141757) | q2 · causal · r2 | i? | [Reciprocal Teaching Improves Reading Comprehension](reciprocal-teaching-improves-reading-comprehension.md) (supports) |
+| [Oo et al. 2021](https://doi.org/10.1007/s12564-021-09707-8) | q3 · causal · r2 | i3 · large effect, d = 0.881, on a test based on the taught textbook | [Reciprocal Teaching Improves Reading Comprehension](reciprocal-teaching-improves-reading-comprehension.md) (supports) |
+| [Peng Peng 2023](https://doi.org/10.3102/00346543231171345) | q4 · quant-synthesis · r2 | i? | [Reading comprehension strategy effects for struggling readers were statistically significa](strategy-effects-require-background-knowledge.md) (qualifies) |
+| [Hock Michael F. 2011](https://doi.org/10.1080/19345747.2011.555291) | q3 · causal · r2 | i? | [Strategic instruction in four learning strategies produced no significantly different read](learning-strategies-instruction-no-comprehension-gains-ae.md) (counts against) |
+| Leidig 2018 | q3 · causal · r2 | i? | [Three weeks of peer-tutored RAP strategy instruction with only a simple token economy brou](rap-alone-no-significant-gain.md) (counts against) |
+| [McCarthy 2017](https://doi.org/10.1007/978-3-319-61425-0_17) | q3 · causal · r2 | i? | [iSTART training showed no effect on posttest comprehension when participants were prompted](istart-no-effect-posttest-comprehension.md) (counts against) |
+| [Erkan Çer 2016](https://doi.org/10.11114/jets.v4i9.1566) | q2 · causal · r1 | i3 | [Fifth-grade students using metacognitive strategy with books of literary quality scored si](metacognitive-strategy-literary-books-posttest-reading-comprehension.md) (supports) |
+| [Yahya Othman 2014](https://doi.org/10.5539/ies.v7n13p102) | q2 · causal · r1 | i? | [Prior quasi-experimental evidence: metacognitive strategy instruction raised Dutch Grade 6](houtveen-grift-metacognitive-instruction-dutch-students.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -90,7 +110,7 @@ Meta-analysis of 52 studies (125 effect sizes) testing reading-strategy interven
 
 ## Related Claims
 
-- [Strategy Instruction Improves Academic Performance](strategy-instruction-improves-academic-performance.md) — the general claim this finding bears on, with the studies behind it
+- [Training school students in self-regulated learning has a medium average effect across performance, strategy use and motivation combined](strategy-instruction-improves-academic-performance.md) — the general claim this finding bears on, with the studies behind it
 
 - [Learner highlighting of text gives a small memory benefit but no reliable comprehension benefit, and evidence on other forms of annotation is not yet recorded here](annotating-improves-learning.md) — annotation is a concrete strategy that operationalizes active text processing.
 - [Automatic word recognition frees resources for comprehension](automatic-word-recognition-frees-resources-for-comprehension.md) — decoding fluency is a precondition for strategy use to pay off.

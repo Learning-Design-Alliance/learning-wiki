@@ -45,9 +45,10 @@ Independent-samples t-test comparing change in TUG-K scores between treatment an
 
 ## Discussion
 
-
 ## Learner Variables
 - [Statistical Reasoning](../learner-variables/statistical-reasoning.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Embodied learning environments using students' own motion immediately linked to its graphical representation are most effective in terms of learning outcomes for graphing motion](immediate-own-motion-most-effective-graphing-motion.md) — the general claim this finding bears on, with the studies behind it
 - [No gender differences were found in students' understanding of kinematics graphs after instruction under either treatment](no-gender-differences-kinematics-graphs-after-instruction.md) — related

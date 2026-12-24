@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Classroom teachers rarely consult research when making decisions about their classroom practices, citing time constraints, the vastness of research, paywalls, and perceived distance from practice
-description: Classroom teachers rarely consult research when making decisions about their classroom practices, citing time constraints, the vastness of research, paywalls, and perceived distance from practice
+title: "Members of one advisory board said that research seldom reaches teachers and can make them nervous"
+description: "Members of one advisory board said that research seldom reaches teachers and can make them nervous"
 id: teachers-rarely-consult-research-decision-making
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Classroom teachers rarely consult research when making decisions about their classroom practices, citing time constraints, the vastness of research, paywalls, and perceived distance from practice
+# Members of one advisory board said that research seldom reaches teachers and can make them nervous
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r1` · `q2`
@@ -40,6 +40,18 @@ Pautz Stephenson, S., & Pakhira, D. (2023). Practitioners at the Center, Part II
 Advisory board discussions, January–May 2023, about how research is accessed and used by practitioners. One member said research "feels like throwing a rock into the ocean," and another said research makes public school teachers nervous because it is framed as a shiny new thing. No effect sizes reported.
 
 > "We learned through our practitioner advisory board that classroom teachers rarely consult research in their decision making. Time constraints, the vastness of available research, journal paywalls, and perceived distance from classroom practice all create barriers to making research accessible to teachers."
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do teachers use research when they decide how to teach, and what gets in the way?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (1 qualitative, 1 theoretical, 1 causal), `q2`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Pautz Stephenson 2023](https://doi.org/10.51388/20.500.12265/196) | q2 · qualitative · r1 | i? | this claim |
+| [Lachner 2024](https://doi.org/10.1007/s10648-024-09876-z) | q2 · theoretical · r3 | i? | [About one-third of surveyed educators report that research is not localized enough to guid](educators-find-research-insufficiently-localized.md) (supports) |
+| Lord et al. 2017 | q2 · causal · r2 | i? | [In the Literacy Octopus trial, 42% of schools did not engage with the research materials, ](literacy-octopus-engagement-low-passive-active-not-key.md) (supports) |
+<!-- synthesis:end -->
 
 ## Discussion
 

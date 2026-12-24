@@ -63,13 +63,14 @@ Same quasi-experiment, non-significant follow-up ANOVAs on gain scores for intri
 
 ## Discussion
 
-
 ## Learner Variables
 - [Academic Anxiety](../learner-variables/academic-anxiety.md) — outcome: instruction changes it
 - [Achievement Goal Orientation](../learner-variables/achievement-goal-orientation.md) — outcome: instruction changes it
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Students report higher class satisfaction with CBL than with LBL (RR = 1.63)](cbl-higher-class-satisfaction-than-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [Experimental and control groups were equivalent at pre-test on all motivation dimensions except test anxiety](grid-model-pretest-equivalence-except-anxiety.md) — related
 - [A 10th-grade class taught with case-based instruction gained more in self-reported motivation toward chemistry than a class taught traditionally](cbl-improves-chemistry-motivation-manova.md) — a broader claim this one bears on
 - [After the Student Success Course, test anxiety significantly decreased while intrinsic goal orientation and self-efficacy significantly increased, but task value and control beliefs did not improve](ssc-motivation-changes-test-anxiety-self-efficacy.md) — related

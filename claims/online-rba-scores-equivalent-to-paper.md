@@ -43,8 +43,9 @@ The randomized experiment comparing online and paper administration found perfor
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students perform equally well on computer-based and paper-based multiple-choice exams in a high-stakes higher-education field experiment](no-performance-difference-cbe-pbe-high-stakes.md) — the general claim this finding bears on, with the studies behind it
 - [Online LASSO-administered assessments produce participation rates and scores equivalent to in-class paper assessments when instructors use four recommended practices](lasso-online-assessments-equivalent-participation-performance.md) — related
 - [Participation rates for assessments administered in class on paper are nearly twice as high as participation rates for online administration, with a pre-to-post drop in both formats.](inclass-participation-nearly-twice-online.md) — related
 - [Completion rates for online out-of-class RBA administration were substantially lower than for in-class paper administration](cbt-completion-rates-lower-than-ppt.md) — related

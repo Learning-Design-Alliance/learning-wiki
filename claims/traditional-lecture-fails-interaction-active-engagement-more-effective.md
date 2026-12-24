@@ -47,7 +47,7 @@ Theoretical argument in the physics module section, citing educational research 
 ## Related Claims
 - [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](discussion-promotes-more-active-thought-than-lecture.md) — related
 - [The authors of one physics-course study attribute its technology-supported gains to the student-centred, active-engagement pedagogy the technology was used within](lab-technology-gains-depend-on-active-engagement-pedagogy.md) — a narrower finding that bears on this claim
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — a narrower finding that bears on this claim
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — a narrower finding that bears on this claim
 - [Students who report more lecture time in a course report less engagement, while those who report more class discussion and group work report more](lecture-decreases-discussion-groupwork-increase-engagement.md) — related
 - [Two physics instructors argue that frequent keypad questions requiring immediate responses turn a passive lecture audience into active learners and give the teacher rapid feedback](wireless-keypads-convert-passive-audience-to-active-learners.md) — related
 - [Screencast activities shifted responsibility for determining solution steps from teacher to student, increasing student agency](screencasts-increase-student-agency-physics.md) — a narrower finding that bears on this claim

@@ -43,8 +43,9 @@ Quasi-experimental posttest comparison of 71 seventh-graders in three intact sch
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The jigsaw classroom overall leads to positive effects, but findings vary depending on the academic subjects and psychosocial variables measured](jigsaw-overall-positive-effects-vary-by-subject-and-variable.md) — the general claim this finding bears on, with the studies behind it
 - [Jigsaw II and animations improved epistemological beliefs more than reading-writing-presentation](jigsaw-ii-animations-improve-epistemological-beliefs.md) — related
 - [Seventh graders taught the Light unit with Jigsaw II scored higher on a knowledge test two months later than those taught with reading-writing-presentation or animations](jigsaw-ii-highest-knowledge-retention.md) — related
 - [Computer animations produced more positive attitude gains toward science than Jigsaw II and reading-writing-presentation](animations-most-positive-attitude-gains.md) — related

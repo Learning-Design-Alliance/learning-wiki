@@ -46,6 +46,8 @@ Two-group quasi-experimental comparison of final theoretical test scores between
 Problems in the article itself, found on checking this page against it: Printed statistics conflict: Cohen's d = 0.28 for entrance scores does not follow from t = 1.32 with df = 1153 (d of about 0.08), and the satisfaction mean of 4.21 is not what Table 5's counts give (about 4.48).
 
 ## Related Claims
+
+- [Sixth-graders taught science in English learned the content, with no reliable difference detected from classes taught in their first language](content-knowledge-gains-both-groups.md) — the general claim this finding bears on, with the studies behind it
 - The bilingual and Chinese-only groups were comparable at baseline on entrance examination scores and English proficiency — related
 - [Students in the bilingual endocrinology course reported previewing before class and reviewing after class more often than Chinese-only students](bilingual-course-higher-preview-review-rates.md) — related
 - Bilingual-course students reported high satisfaction, perceived English-proficiency improvement, and willingness to recommend the course — related

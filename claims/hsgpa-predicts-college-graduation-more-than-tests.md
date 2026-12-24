@@ -60,6 +60,27 @@ In the same Chicago study, the authors report that "an unweighted GPA of 3.0" ma
 
 > "The study identified an unweighted GPA of 3.0 as a key benchmark for college readiness—a cutoff that gave students a 50 percent or greater likelihood of graduating from a four-year college within six years."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do course grades say more than standardized test scores about how a learner will do later?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **12 distinct studies** (10 associational, 2 review), `q2`–`q3`, 0 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Melissa Roderick 2009](https://doi.org/10.1353/foc.0.0024) | q2 · associational · r2 | i? | this claim |
+| Allensworth 2019 | q2 · associational · r3 | i? | [Adding ACT scores to models with HSGPA contributes little to the prediction of college gra](act-adds-little-beyond-hsgpa.md) (supports) |
+| [Stephen D.H. Hsu 2010](https://doi.org/10.2139/ssrn.1589792) | q2 · associational · r1 | i? | [SAT distributions of graduates and non-graduates are identical, while low high school GPA ](hsgpa-not-sat-predicts-graduation.md) (supports) |
+| Allensworth 2018 | q2 · review · r? | i? | [Among students with the same ACT scores (21-23), college graduation rates are 77 percent f](gpa-outpredicts-act-college-graduation.md) (supports) |
+| Jenny Nagaoka 2008 | q2 · associational · r2 | i? | [Students' grades are a more important predictor of college enrollment than ACT scores, whi](grades-predict-enrollment-more-than-act-chicago.md) (supports) |
+| [Jaehn M 2025](https://doi.org/10.1186/s12909-025-07974-2) | q2 · associational · r2 | i? | [Both admission tests show substantial incremental validity over high-school GPA for predic](admission-tests-incremental-validity-over-gpa.md) (counts against) |
+| [Bacon 2006](https://doi.org/10.1177/0273475305284638) | q2 · associational · r1 | i? | [Admissions metrics (SAT, high school GPA, GMAT) correlate poorly with subsequent college g](admissions-metrics-poor-predictors-of-grades.md) (qualifies) |
+| [Allensworth 2025](https://doi.org/10.26300/yf35-e829) | q2 · associational · r2 | i? | [Ninth grade GPA is the best single predictor of high school graduation, college enrollment](gpa-most-predictive-attainment-english-learners.md) (supports) |
+| Key Questions: How important are course grades as predictors of students' future success? 2025 | q2 · review · r? | i? | [Contextualized high school GPA had a stronger relationship with college success than conte](contextualized-gpa-stronger-than-contextualized-test-scores.md) (supports) |
+| Shannon 2026 | q2 · associational · r2 | i? | [The multiple-choice placement test component and high school GPA similarly predicted passi](cmi-gpa-and-multiple-choice-similarly-predict-ela-passing.md) (qualifies) |
+| [Kadmon Guni 2016](https://doi.org/10.3205/zma001006) | q2 · associational · r2 | i? | [In both best and mediocre school leavers, the TMS predicted pre-clinical academic performa](tms-predicts-preclinical-performance-better-than-gpa.md) (counts against) |
+| [Niessen A. Susan M. 2016](https://doi.org/10.1371/journal.pone.0153663) | q3 · associational · r2 | i? | [Predictive validity of the trial-studying test does not differ significantly from that of ](trial-studying-predictive-validity-equals-high-school-grades.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

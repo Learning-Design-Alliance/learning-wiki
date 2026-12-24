@@ -43,8 +43,9 @@ Quasi-experimental post-test-only control group study of 48 prospective science 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The jigsaw classroom overall leads to positive effects, but findings vary depending on the academic subjects and psychosocial variables measured](jigsaw-overall-positive-effects-vary-by-subject-and-variable.md) — the general claim this finding bears on, with the studies behind it
 - [Most student teachers misidentify the poles of a temporary magnet formed by frictional magnetization, with the misconception more frequent in the control group](frictional-magnetization-pole-misconception.md) — related
 - [Prospective science teachers in both groups held conceptual misunderstandings about sound, electricity, magnetism, light and optics](prospective-teachers-physics-misconceptions-five-topics.md) — related
 - [Student teachers' opinions of the Jigsaw and confirmatory laboratory approaches do not differ significantly](no-opinion-difference-between-laboratory-approaches.md) — related

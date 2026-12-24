@@ -49,6 +49,6 @@ The paper's ANOVA table reports a within-groups df of 57 (60 learners in three g
 ## Related Claims
 - [Posttest grammar scores differed significantly among the three feedback groups (omnibus ANOVA)](posttest-anova-significant-group-difference-grammar.md) — related
 - [Intermediate EFL learners who watched BBC World clips with bimodal English subtitles significantly outperformed the no-subtitle and control groups on a vocabulary posttest](bimodal-subtitles-outperform-vocabulary-posttest.md) — related
-- [Undergraduates who complete either an interactive GotS tutorial or a screencast score significantly higher on a database-searching post-test than an uninstructed control group](online-tutorials-outperform-control-database-searching.md) — related
+- [In a randomised experiment with 90 undergraduates, post-test scores on library searching differed among a tutorial, a screencast and a no-instruction control group](online-tutorials-outperform-control-database-searching.md) — related
 - [Both explicit and implicit instruction improved consonant cluster pronunciation relative to a no-instruction control group](both-instruction-types-beat-control-consonant-clusters.md) — related
 - [Explicit instruction of English consonant clusters outperformed implicit instruction for Iranian intermediate EFL learners on a read-aloud post-test](explicit-beats-implicit-consonant-cluster-instruction.md) — related

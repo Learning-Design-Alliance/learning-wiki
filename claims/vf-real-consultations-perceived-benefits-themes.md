@@ -43,8 +43,9 @@ Thematic analysis (Braun and Clarke framework) of authors' qualitative questionn
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Video-based self-reflection helped some medical students identify mistakes in communication and technical skills of which they were previously unaware](video-self-reflection-reveals-unnoticed-mistakes.md) — the general claim this finding bears on, with the studies behind it
 - [Video-based feedback on real consultations is associated with a significant group-by-time increase in residents' self-perceived empathy on the Jefferson Scale](vf-real-consultations-increases-self-perceived-empathy.md) — related
 - [Video-based feedback on real consultations produced no significant group-by-time differences on most quantitative communication-skills measures](vf-real-consultations-no-difference-most-quantitative-outcomes.md) — related
 - [Trainees and educators in sub-Saharan Africa perceive patient safety, a calm environment, repetitive practice and reflective learning as the main benefits of ophthalmic simulation-based surgical education](ssa-ophthalmic-sbse-perceived-benefits.md) — related

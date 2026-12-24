@@ -45,10 +45,11 @@ Case study triangulating observation of collaborative writing, text analysis, an
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students tended to make more edits than substantive revisions when responding to MI Write's automated feedback](more-edits-than-revisions-mi-write.md) — the general claim this finding bears on, with the studies behind it
 - [Struggling adult writers have relatively extensive knowledge about themselves as writers, distinguishing them from younger writers](struggling-adult-writers-extensive-self-knowledge.md) — related
 - [Combining collaborative-writing observation, text analysis, and retrospective-prospective interviews provides productive tools to assess writing processes and knowledge of struggling adult writers](triangulated-assessment-writing-processes-adults.md) — related
 - [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — related
 - [Skilled EFL writers report brainstorming, organizing, and outlining before writing, and pausing, rereading, and revising for logic as well as grammar afterwards](skilled-writers-planning-revising-strategies.md) — related
-- [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — related
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — related

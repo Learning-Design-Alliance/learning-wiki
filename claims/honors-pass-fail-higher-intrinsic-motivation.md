@@ -43,11 +43,12 @@ Cross-sectional cohort comparison using the Academic Motivation Scale's three in
 
 ## Discussion
 
-
 ## Learner Variables
 - [Motivation](../learner-variables/motivation.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [A review reports one experiment with 161 girls in grades 7 to 9 in which intrinsic motivation rose with comments only, and grades alone gave less favourable motivational outcomes than comments](grades-versus-comments-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Medical students graded under criterion-referenced honors/pass/fail grading scored higher on the Basic Medical Science Examination than students graded under norm-referenced A–F grading](honors-pass-fail-higher-basic-medical-science-exam-scores.md) — related
 - [Students under honors/pass/fail grading perceived the learning environment more positively than students under A–F grading](honors-pass-fail-more-positive-learning-environment-perceptions.md) — related
 - [Learning environment perceptions and intrinsic motivation serially mediated the relationship between grading system and academic performance, while neither mediated it alone](serial-mediation-perceptions-then-motivation-grading-performance.md) — related

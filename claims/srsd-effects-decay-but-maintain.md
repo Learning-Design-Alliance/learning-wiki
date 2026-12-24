@@ -41,6 +41,19 @@ The authors' comparison of posttest and maintenance effect sizes in the rural RC
 
 > "the effectiveness of the intervention decreased over time once instruction was completed; however, significant differences maintained (ES = 0.77 for number of elements; ES = 0.38 for number of words)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do the writing gains last for weeks after the lessons stop?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (4 causal), `q3`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Mason et al. 2017](https://doi.org/10.1177/8756870517723617) | q3 · causal · r2 | i2 | this claim |
+| [María Arrimada 2019](https://doi.org/10.1111/bjep.12251) | q3 · causal · r2 | i3 | [Holistic writing gains from first-grade planning-strategy instruction persist at 7-week fo](planning-instruction-gains-sustained-follow-up.md) (supports) |
+| [Bouwer 2018](https://doi.org/10.1037/edu0000206) | q3 · causal · r2 | i? | [Writing quality gains from Tekster are maintained eight weeks after the intervention ends](tekster-writing-gains-maintained-8-weeks.md) (supports) |
+| [Vasiliki Kokkali 2026](https://doi.org/10.1007/s11145-026-10893-3) | q3 · causal · r2 | i? | [Both SRSD conditions improved written expression over the control group, and the integrate](srsd-improves-written-expression-vs-control-not-comparison.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -42,6 +42,22 @@ Meta-analysis of 23 included studies (1,197 BOPPPS vs 1,198 LBL students) using 
 
 > "The meta-analysis in the BOPPPS group found a signiﬁcantly higher odds ratio in TS compared with that of the LBL teaching (OR: 3.64; 95%CI: 2.97–4.46; P < 0.0001)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Are learners more satisfied with BOPPPS teaching than with lectures?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (4 causal, 3 quant-synthesis), `q2`–`q3`, 2 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Ma X 2022](https://doi.org/10.3389/fmed.2022.975229) | q3 · quant-synthesis · r3 | i2 | this claim |
+| [Zhu Jing 2025](https://doi.org/10.1186/s12909-025-07274-9) | q3 · quant-synthesis · r2 | i3; i2 | [Student satisfaction was higher with BOPPPS than with traditional teaching in a review of ](boppps-improves-student-satisfaction.md) (supports) |
+| [Li Shuze 2024](https://doi.org/10.1186/s12909-024-05917-x) | q3 · quant-synthesis · r3 | i? | [Blended BOPPPS teaching is associated with higher classroom satisfaction than LBL](blended-boppps-higher-satisfaction.md) (supports) |
+| [Bingzheng Shen 2024](https://doi.org/10.1186/s12909-024-05282-9) | q2 · causal · r1 | i? | [Community pharmacist trainees reported a better learning experience in the BOPPPS-based wo](boppps-workshop-better-trainee-experience.md) (supports) |
+| [Shen Qi-ling 2026](https://doi.org/10.1186/s12909-026-09648-z) | q3 · causal · r1 | i? | [Teaching satisfaction is significantly higher with BOPPPS plus virtual simulation (98.3% v](boppps-virtual-simulation-teaching-satisfaction.md) (supports) |
+| [Cheng Wei-Qin 2025](https://doi.org/10.1186/s12909-025-07279-4) | q3 · causal · r1 | i? | [BOPPPS group reported significantly higher overall course satisfaction and perceived teach](boppps-higher-satisfaction-effectiveness.md) (supports) |
+| [Yichao He 2026](https://doi.org/10.1186/s12909-026-10994-1) | q3 · causal · r2 | i? | [BOPPPS teaching produced no consistent advantage in teaching satisfaction, with a signific](boppps-no-consistent-satisfaction-advantage.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: The text gives 2,305 BOPPPS students in all 41 studies, yet the knowledge analysis alone pools 2,568; Table 1 sums to 2,823, so the stated totals (2,305 and 5,042) omit the 518 in Liu et al. (34).
 

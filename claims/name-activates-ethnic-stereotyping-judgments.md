@@ -41,6 +41,20 @@ In the Study 1 experiment, the two student vignettes differed only in name (Emre
 
 > "simply inserting a name that indicates an ethnic minority background as compared to a name indicating a German background resulted in these dif ferences"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do teachers judge the same student or the same work differently when the name or background signals an ethnic minority?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **5 distinct studies** (3 causal, 1 review, 1 associational), `q2`–`q3`, 3 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Sabine Schlag 2024](https://doi.org/10.1007/s11251-024-09681-9) | q3 · causal · r2 | i?; i3 | this claim; [Preservice teachers judged the ethnic minority student more negatively than the ethnic maj](ethnic-minority-student-judged-more-negatively-study1.md) (supports); [Student achievement level, not ethnic background, predicted preservice teachers' text-vers](achievement-level-predicts-material-choice-study2.md) (qualifies) |
+| [Nicolas Hübner 2026](https://doi.org/10.1007/s10648-026-10156-1) | q2 · review · r3 | i1; i? | [Teacher-assigned grades are susceptible to systematic biases, including halo effects and e](grading-biases-halo-ethnicity.md) (supports) |
+| [Doyle 2023](https://doi.org/10.1111/bjep.12541) | q3 · causal · r3 | i? | [No evidence of ethnic bias in teachers' judgements of an identical piece of work, and no S](no-ethnicity-bias-or-error-perception-effect.md) (counts against) |
+| [Bischoff Carina Saxlund 2021](https://doi.org/10.1371/journal.pone.0254422) | q3 · causal · r2 | i? | [Blind versus open grading shows no significant ethnic bias in university exam grades](no-ethnic-bias-blind-grading-quasi-experiment.md) (counts against) |
+| [Baker Courtney N. 2015](https://doi.org/10.1037/edu0000008) | q3 · associational · r3 | i0 | [Preschool teachers' perceptions of children's academic abilities were not associated with ](no-gender-race-perception-bias-preschool.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: Study 1 prints χ2(1) = 101.32 for 108 participants, but 82% versus 11% in two groups of about 54 gives roughly 55; 101 is what results from treating the percentages as counts. The difference stays significant.
 

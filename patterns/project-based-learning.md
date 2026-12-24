@@ -14,7 +14,7 @@ grain_size: unit
 # Project-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 31 claims (22 for, 9 mixed) · 30 studies (14 causal, 5 qualitative, 4 quant-synthesis, 4 review, 3 design), `q1`–`q4` · 9 of 30 report an effect size · 28 claims rest on one study
+> **Evidence** · 33 claims (24 for, 9 mixed) · 31 studies (15 causal, 5 qualitative, 4 quant-synthesis, 4 review, 3 design), `q1`–`q4` · 10 of 31 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 
@@ -82,6 +82,15 @@ Ask for three facts when the brief omits them: **what the learners can already d
 | `online-instructor-led` or `online-self-paced` delivery | Use scheduled team check-ins and shared documents for milestones; for self-paced courses, replace live feedback with scheduled peer review and asynchronous rubric feedback; collect the presentation live or recorded | untested proposal |
 | A short unit of a week or less | Compress to a mini-project: one driving question, one feedback checkpoint, and a brief presentation | untested proposal |
 | Large teams of six or more | Define roles and add individual accountability in the assessment | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does teaching a unit through projects raise achievement over the usual teaching?* [Project-based learning raises achievement on average in a meta-analysis and slightly in one large US trial, but a large English trial found no reliable effect](../claims/project-based-learning-improves-achievement.md) [+M]
+- *Does problem-driven learning raise students' motivation over teacher-centred teaching?* [Student-centered, problem-driven learning has a small, positive, heterogeneous effect on students' motivation compared to teacher-centered instruction (d = 0.498)](../claims/problem-driven-learning-small-positive-effect-motivation.md) [+M]
+- *Do students taught through group projects work better in teams than students taught the usual way?* [IT students randomly assigned to project-based learning in role-balanced teams placed themselves at higher teamwork levels on a Q-sort than traditionally taught students (Cramér's V 0.385–0.430)](../claims/pjbl-teamwork-skills-significant-it-students.md) [+M]
+- *Do projects build critical or creative thinking more than the usual teaching?* [Students learning chemistry with project-based e-learning show higher critical thinking skills than students learning with direct e-learning](../claims/pjbel-higher-critical-thinking-than-del.md) [+W]
 
 ## Elements and limits
 

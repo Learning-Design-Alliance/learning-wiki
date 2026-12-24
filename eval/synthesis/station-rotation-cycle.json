@@ -1,0 +1,62 @@
+{
+  "principle": "patterns/station-rotation-cycle",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "learning-stations-large-effect-achievement",
+      "question": "Does moving pupils through learning stations raise achievement over ordinary whole-class teaching?",
+      "members": [
+        [
+          "learning-stations-effect-education-level-moderator",
+          "~"
+        ],
+        [
+          "learning-stations-course-type-moderator",
+          "~"
+        ],
+        [
+          "learning-stations-duration-null-moderator",
+          "~"
+        ],
+        [
+          "guided-workstations-best-cognitive-outcome-low-achievers",
+          "~"
+        ],
+        [
+          "blended-learning-lab-rotation-improves-math-conceptual-understanding",
+          "+"
+        ],
+        [
+          "content-strategy-personalization-rotation-small-effects",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "isi-treatment-effect-reading-comprehension",
+      "question": "Does giving each child the kind and amount of reading instruction their assessment calls for improve their reading?",
+      "members": [
+        [
+          "instruction-precision-predicts-literacy-growth",
+          "+"
+        ],
+        [
+          "dfr-predicts-word-reading",
+          "+"
+        ],
+        [
+          "a2i-teacher-usage-predicts-gains",
+          "+"
+        ],
+        [
+          "individualized-versus-standardized-no-significant-difference",
+          "-"
+        ],
+        [
+          "individualized-versus-standardized-reading-intervention-no-difference",
+          "-"
+        ]
+      ]
+    }
+  ]
+}

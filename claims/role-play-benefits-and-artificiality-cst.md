@@ -44,8 +44,9 @@ The review's narrative synthesis of role play studies with medical and nursing s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Behavioural empathy interventions for physicians and medical students improve empathy skills with a moderate pooled effect (d = 0.50)](empathy-interventions-physicians-moderate-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Communication skills training programs improve clinician patient-centeredness, but training approaches are variable and long-term retention is untested](cst-programs-improve-patient-centeredness-short-term.md) — related
 - [Studies of simulated patient-based CST report positive effects on trainee confidence and communication performance](sp-cst-positive-effects-confidence-performance.md) — related
 - [Two direct comparisons found no significant difference between simulated and real patients in communication skills training outcomes](sp-equivalent-to-real-patients-cst.md) — related

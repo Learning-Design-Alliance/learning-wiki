@@ -62,8 +62,9 @@ The review describes the Reciprocal Teaching intervention (modeling, guiding, gr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching problem-solving strategies shows positive effects, with larger ranges for reflection on problem solving than for multiple-strategy instruction](problem-solving-strategies-positive-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Students taught with a hands-on active method scored higher on problem solving than classes taught with traditional or heuristic methods, which did not differ from each other, in a three-class quasi-experiment](active-training-best-for-problem-solving.md) — reports the opposite
 - [General heuristics act as weak methods that yield weak results in complex domains, with a power-generality tradeoff](weak-methods-power-generality-tradeoff.md) — reports the opposite
 - [Strategy Instruction Improves Learning](strategy-instruction-improves-learning.md) — a broader claim this one bears on

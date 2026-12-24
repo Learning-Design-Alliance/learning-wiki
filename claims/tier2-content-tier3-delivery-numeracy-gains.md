@@ -44,8 +44,9 @@ Overall result of the randomized controlled trial (intervention n = 32, control 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Targeted school-based interventions have positive short-term effects on standardised reading and mathematics tests for K-6 students with or at risk of academic difficulties](targeted-k6-interventions-positive-short-term-effects.md) — the general claim this finding bears on, with the studies behind it
 - [A one-to-one explicit numeracy intervention improves arithmetic calculation skills in at-risk second graders more than teaching as usual (Hedges' g = .64)](numeracy-intervention-improves-arithmetic-calculations-second-grade.md) — a narrower finding that bears on this claim
 - [The numeracy intervention improves conceptual number knowledge in at-risk second graders more than teaching as usual (Hedges' g = .59)](numeracy-intervention-improves-conceptual-knowledge-second-grade.md) — a narrower finding that bears on this claim
 - [The numeracy intervention improves arithmetic word problem-solving in at-risk second graders more than teaching as usual (Hedges' g = .62), despite problem-solving being a less emphasized component](numeracy-intervention-improves-problem-solving-second-grade.md) — a narrower finding that bears on this claim

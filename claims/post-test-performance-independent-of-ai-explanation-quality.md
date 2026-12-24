@@ -47,6 +47,6 @@ Physics graduate students graded all 822 interactions in the treatment group, an
 
 ## Related Claims
 - [Expert annotation found nearly 20% of AI interactions contained a definitively incorrect statement, yet 86% of students accepted the AI explanation](ai-peer-interaction-quality-annotations.md) — related
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — related
 - [Learning By Teaching Improves Tutor Learning](learning-by-teaching-improves-tutor-learning.md) — related
 - [Participants performed equally well regardless of whether demonstrators were described as high or low in ability, failing to replicate a prior performance advantage](no-performance-benefit-described-demonstrator-ability.md) — related

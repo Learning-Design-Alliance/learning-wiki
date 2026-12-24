@@ -46,5 +46,5 @@ The authors' design argument, stated in the scope-and-limitations section: with 
 
 ## Related Claims
 - [Designing a physics course for life-science majors shifted content selection away from mathematically derivable canonical topics and toward phenomenologically introduced topics such as diffusion.](physics-content-selection-for-life-sciences.md) — related
-- [Life science students accept and engage enthusiastically with physics and mathematical modeling when applications are perceived as biologically authentic, and resist when they perceive them as irrelevant to biology.](authentic-relevance-drives-life-science-student-engagement.md) — a broader claim this one bears on
+- [Interviewed biology students at one university welcomed physics and mathematics applications when they saw them as relevant to biology, and some resisted when they did not](authentic-relevance-drives-life-science-student-engagement.md) — a broader claim this one bears on
 - [Physics instructors and biology students have different go-to epistemological resources, creating instructional conflict](instructor-student-epistemological-stance-mismatch.md) — related

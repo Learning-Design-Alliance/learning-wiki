@@ -43,8 +43,9 @@ Second-order meta-analysis of 15 primary meta-analyses covering 156,722 higher e
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped learning shows a small overall advantage over traditional instruction (g = 0.37) with very large heterogeneity across studies](flipped-learning-overall-effect-heterogeneity.md) — the general claim this finding bears on, with the studies behind it
 - [Flipped classroom interventions produce a small positive effect on continuous learning outcomes, around one fifth of a standard deviation after correcting for small-study bias](flipped-classroom-small-positive-learning-effect.md) — related
 - [Publication bias inflates flipped classroom effect estimates for knowledge outcomes but not for baseline knowledge.](flipped-classroom-publication-bias-knowledge-outcomes.md) — related
 - [Flipped classroom interventions show no reliable average gain in student satisfaction after bias correction](flipped-classroom-no-satisfaction-gain.md) — related

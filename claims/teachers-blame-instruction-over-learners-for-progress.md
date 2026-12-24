@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Teachers attribute students' lack of pronunciation progress mainly to instruction and practice factors rather than learner factors"
-description: "Teachers attribute students' lack of pronunciation progress mainly to instruction and practice factors rather than learner factors"
+title: "In a survey of 14 instructors in one intensive English program, 56% of the reasons given for students' lack of pronunciation progress concerned instruction and practice, and 40% concerned the learner"
+description: "In a survey of 14 instructors in one intensive English program, 56% of the reasons given for students' lack of pronunciation progress concerned instruction and practice, and 40% concerned the learner"
 id: teachers-blame-instruction-over-learners-for-progress
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Teachers attribute students' lack of pronunciation progress mainly to instruction and practice factors rather than learner factors
+# In a survey of 14 instructors in one intensive English program, 56% of the reasons given for students' lack of pronunciation progress concerned instruction and practice, and 40% concerned the learner
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
@@ -38,7 +38,7 @@ Darcy, I. (2018). Powerful and effective pronunciation instruction: How can we a
 
 `q2 · i?` · `theoretical · r2`
 
-Categorization of open survey responses summarized in Figure 2, which plots the proportion of responses in each category teachers gave as possible reasons for preventing pronunciation improvements; "More than half of responses (56%)" concerned instruction, practice, and interaction, and another 40% blamed the learner.
+Survey completed by 14 instructors in one intensive English program, with the answers summarized in Figure 2, which plots the proportion of responses in each category teachers gave as possible reasons for preventing pronunciation improvements; "More than half of responses (56%)" concerned instruction, practice, and interaction, and another 40% blamed the learner.
 
 > "More than half of responses (56%) were related to the amount and effectiveness of instruction, practice, and interaction (blue shading)."
 

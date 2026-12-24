@@ -82,8 +82,11 @@ In the same RCT, spelling (encoding) was measured with the Words Their Way prima
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Phonological-based instruction shows moderate median effects on non-word reading in primary-school EFL students, with all six comparisons significant](nonword-reading-moderate-effects-efl.md) — the general claim this finding bears on, with the studies behind it
+
+- [Phonics instruction shows a small but statistically significant effect on spelling performance in children and adolescents with reading disabilities](phonics-instruction-significant-spelling-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Embedded cognitive flexibility practice showed no overall advantage over phonics alone on growth in decoding, encoding, or cognitive flexibility](embedded-cognitive-flexibility-no-overall-advantage-winter-kindergarten.md) — related
 - [Only the discussion of the Flex vs. Plain phonics trial reports that, for students with full week-6 attendance, Flex showed greater gains than Plain on taught-letter alphabetics, decoding, and word reading; its results report no treatment differences or interactions](week6-attendance-interaction-favors-flex.md) — related
 - [Pretest, attendance, and EB status showed distinct covariate effects on specific literacy outcomes](covariate-effects-pretest-attendance-eb-gains.md) — related

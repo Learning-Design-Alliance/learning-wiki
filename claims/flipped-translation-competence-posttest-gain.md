@@ -45,6 +45,8 @@ Quasi-experimental post-test comparing two parallel classes (experimental n=32, 
 Problems in the article itself, found on checking this page against it: Table 2 prints t = -3.456 with p = .011 for 84.4 (SD 8.716, n = 32) against 79.8 (SD 12.364, n = 33); those figures give t of about 1.7 (p about .09), and a t of 3.456 would give p of about .001.
 
 ## Related Claims
+
+- [Flipped language classrooms show a large overall positive effect on language learning outcomes in higher education compared with non-flipped instruction](flipped-language-classrooms-large-overall-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Students in the flipped project-based class rated their translation competence self-evaluation higher than control-class students](flipped-translation-self-evaluation-higher.md) — related
 - [Students in the flipped project-based class rated their classroom participation higher than students in the control class did](flipped-translation-classroom-participation-higher.md) — related
 - [Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class](fci-improves-iraqi-efl-writing-posttest.md) — related

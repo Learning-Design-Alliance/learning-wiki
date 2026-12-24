@@ -44,7 +44,7 @@ Beyond characterizing model-based reasoning, the authors position the EMF as a t
 
 - [In an analysed excerpt, one pair of physics students used model-based reasoning throughout troubleshooting, moving between model construction, prediction, comparison and proposal](../claims/students-model-based-reasoning-throughout-troubleshooting.md) [+W]
 - [The framework reliably captures and differentiates students' model-based reasoning in think-aloud lab interviews](../claims/framework-captures-and-differentiates-student-reasoning.md) [+W]
-- [Troubleshooting in the lab can become rapid model-based reasoning cycles of qualitative prediction and test](../claims/model-based-troubleshooting-episodes.md) [+W]
+- [In think-aloud interviews, some physics students' troubleshooting in the lab took the form of rapid cycles of qualitative prediction and measurement](../claims/model-based-troubleshooting-episodes.md) [+W]
 - [For one pair of physics students, constructing a model of the circuit enabled a prediction, which facilitated the Split-Half troubleshooting strategy](../claims/model-construction-enables-prediction-and-split-half.md) [+W]
 - [Comparison judgments of good-enough agreement support fault localization: students eliminated the functional Stage 1 and concluded the problem was in Stage 2](../claims/comparison-good-enough-agreement-localizes-faults.md) [+W]
 - [Students in an upper-division physics lab engage in meaningful modeling of measurement tools, not just knob-turning](../claims/students-meaningfully-model-measurement-tools.md) [+W]

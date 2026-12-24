@@ -45,6 +45,8 @@ Immediate posttest (Posttest 1) means across all texts for the three input modes
 Problems in the article itself, found on checking this page against it: Tables 5 and 13 print different t values for the same contrasts (listening-only against reading-only, MC 6.93 and 5.70; listening-only against reading-while-listening, translation 7.24 and 5.52). The article says students were randomly assigned, yet its three groups match three class sections.
 
 ## Related Claims
+
+- [Incidental vocabulary exposure produces reliable learning, but learners pick up only a small share of the unknown words they meet](incidental-vocabulary-exposure-limited.md) — the general claim this finding bears on, with the studies behind it
 - [Words met more frequently in the text are more likely to be learned, across both test types and reading modes](recurrence-frequency-aids-vocabulary-learning.md) — related
 - [L2 learners pick up vocabulary incidentally from meaning-focused input, with reading the most-studied mode and listening yielding similar proportions of words learned](incidental-vocabulary-learning-through-reading-for-meaning.md) — a broader claim this one bears on
 - [Reading and listening yield similar proportions of incidental vocabulary learning, with reading ahead only on some immediate posttests](reading-versus-listening-incidental-vocabulary-gains.md) — related

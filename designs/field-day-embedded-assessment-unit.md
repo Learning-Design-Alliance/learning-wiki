@@ -39,7 +39,7 @@ The Type 3 assessment is organized as a project unit (a class Field Day, includi
 ### Claims
 
 - [Embed Assessment In Ongoing Instruction](../principles/assessment-for-learning.md) [+M]
-- [Project-based learning improves achievement](../claims/project-based-learning-improves-achievement.md) [+M]
+- [Project-based learning raises achievement on average in a meta-analysis and slightly in one large US trial, but a large English trial found no reliable effect](../claims/project-based-learning-improves-achievement.md) [+M]
 
 ## Related Patterns
 - 

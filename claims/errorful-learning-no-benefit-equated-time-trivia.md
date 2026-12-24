@@ -67,6 +67,6 @@ Experiment 2 with 71 Prolific participants compared only errorful learning and l
 - [Errorful learning outperforms short reading of trivia answers when guessing adds time to process the target question](errorful-learning-beats-short-reading-trivia.md) — related
 - [Errorful learning benefits neither familiar nor unfamiliar trivia answers when study time is equated with reading](errorful-learning-null-familiar-and-unfamiliar-answers.md) — a narrower finding that bears on this claim
 - [A review reports that in three cued-recall studies pretesting helps paired-associate learning only when correct-answer feedback is immediate, but helps trivia-fact learning even when feedback is delayed up to 24 hours](feedback-timing-moderates-pretesting.md) — related
-- [Pretesting enhances learning](pretesting-enhances-learning.md) — related
+- [Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong](pretesting-enhances-learning.md) — related
 - [Familiar answers are learned far better than unfamiliar answers to trivia questions](target-familiarity-strong-effect-trivia-learning.md) — related
 - [Pretesting before study enhances posttest recall of tested content compared to extended study time, even when pretest answers are unsuccessful](pretesting-enhances-retention-over-extended-study.md) — related

@@ -49,5 +49,7 @@ Problems in the article itself, found on checking this page against it: The abst
 - [Proportional Reasoning](../learner-variables/proportional-reasoning.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Manipulatives Improve Math Learning](manipulatives-improve-math-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Qualitatively, CPA-taught students showed deeper understanding of fractions and gradually increasing mathematical representation across meetings](cpa-qualitative-deeper-understanding-mr-growth.md) — related
 - [Storytelling improved comparing fractions, equivalent fractions, creating and manipulating representations, and problem solving, with no significant difference for part-whole interpretation or number-line use](storytelling-specific-fraction-skills-gains.md) — related

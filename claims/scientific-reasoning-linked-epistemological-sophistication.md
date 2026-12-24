@@ -43,8 +43,9 @@ From the same Malaysian survey, which administered Lawson's Classroom Test of Sc
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students who see scientific knowledge as evolving score higher on science knowledge tests in grades 5, 8 and 11](development-epistemic-beliefs-predict-science-knowledge.md) — the general claim this finding bears on, with the studies behind it
 - [Among Malaysian Muslim science students, intensity of discord over scientific claims shows no direct link to scientific reasoning ability](no-direct-link-discord-scientific-reasoning-malaysian.md) — related
 - [Australian and Malaysian Muslim learners ranked discord items differently, with Australian students most resistant to anti-science statements and most accepting of divine-cause statements](australian-malaysian-discord-item-differences.md) — related
 - [Malaysian Muslim students' discord scores are inversely related to sophistication of epistemological beliefs](discord-inversely-related-epistemological-beliefs.md) — related

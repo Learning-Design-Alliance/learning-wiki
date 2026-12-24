@@ -70,7 +70,7 @@ Theoretical exposition in the module's opening section. The article argues that 
 
 ## Related Claims
 
-- [Cronbach's alpha does not generally indicate the reliability of knowledge tests because knowledge is a heterogeneous construct](alpha-not-reliability-knowledge-tests.md) — related
+- [A commentary argues that a low Cronbach's alpha on a test of heterogeneous knowledge need not mean high measurement error](alpha-not-reliability-knowledge-tests.md) — related
 - [In the generalizability study, students (16.47%) and residual error (55.38%) dominate score variance, with items at 9.98% and occasions at 2.10%](gtheory-variance-components-pio-vsaq.md) — a narrower finding that bears on this claim
 - [In the G-study, the student (person) facet accounts for 20.33% of total score variance in the ACLS rubric](g-study-student-variance-20-percent.md) — a narrower finding that bears on this claim
 - [The high/low-task divide in computational journalism is a relationship shaped by available technologies rather than a fixed property of tasks](high-low-task-divide-technology-dependent.md) — a broader claim this one bears on

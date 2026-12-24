@@ -48,5 +48,5 @@ The article's synthesis of empirical studies of EcoMUVE reports that "the EcoMUV
 
 
 ## Related Claims
-- [Scaffolding improves learning](scaffolding-improves-learning.md) — a broader claim this one bears on
+- [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](scaffolding-improves-learning.md) — a broader claim this one bears on
 - [PAIR-C scaffolding improved near transfer and, by the authors' account, deep understanding and misconception reduction in emergent-phenomena instruction](pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction.md) — related

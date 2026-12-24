@@ -14,7 +14,7 @@ grain_size: lesson
 # Predict–Observe–Explain (POE) Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 21 claims (16 for, 4 mixed, 1 against) · 19 studies (10 causal, 4 design, 3 qualitative, 1 review, 1 theoretical), `q1`–`q4` · 6 of 19 report an effect size · 21 claims rest on one study
+> **Evidence** · 25 claims (19 for, 5 mixed, 1 against) · 28 studies (12 causal, 4 quant-synthesis, 4 design, 3 qualitative, 2 review, 2 associational, 1 theoretical), `q1`–`q4` · 8 of 28 report an effect size · 23 claims rest on one study
 
 ## Description and scope
 
@@ -85,6 +85,16 @@ Ask for three facts when the brief omits them: **what the scenario's outcome is 
 | The aim is attitudes or behaviour over several weeks | Embed the cycle in a project; do not expect a single-lesson cycle to carry this | [POESPBEE students reported more positive environmental attitudes after ten weeks](../claims/poespbee-large-effect-environmental-attitudes.md) [+W] |
 | Only one short lesson is available (`classroom` or `online-instructor-led`) | Run one cycle on the most diagnostic prediction and leave time for the individual follow-up question | untested proposal |
 | The class is large, or predictions will be graded (stakes) | Collect predictions by poll or slip, grade completion and reasoning rather than correctness, and discuss in pairs only after individual commitment | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does having learners predict an answer before they see it improve what they learn?* [Generating predictions is effective from lower elementary grades onward, with children benefiting more from predicting than from generating examples](../claims/predicting-effective-young-children.md) [+W]
+- *Does watching a demonstration teach much unless learners predict, discuss or explain it?* [Students who passively observe a demonstration learn no more than students who have not seen it, so demonstrations need to engage students actively, for instance by having them predict the outcome](../claims/passive-observation-demonstrations-no-learning-gain.md) [+W]
+- *Does conflict-based instruction improve conceptual learning more than standard exposition?* [Conflict-based instruction improves science conceptual learning, though staged contradictions helped only learners who reported being confused, and no study isolates disequilibrium as the mechanism](../claims/cognitive-disequilibrium-motivates-conceptual-change.md) [+M]
+- *Does prompting learners to explain what they study or solve improve their understanding, and on which outcomes?* [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [+M]
+- *Do learners who explain better, or more, learn more?* [Learning gains from worked-out examples are substantially predicted by qualitative differences in self-explanation characteristics even when time-on-task is controlled](../claims/self-explanation-quality-predicts-learning-gains.md) [~M]
 
 ## Elements and limits
 

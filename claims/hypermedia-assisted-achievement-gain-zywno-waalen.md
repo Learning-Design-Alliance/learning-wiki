@@ -43,7 +43,8 @@ A second-hand result the article cites as background for its hypermedia argument
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Seventh graders taught technical education with a hypertext didactic text scored higher on a final didactic test than pupils taught by traditional methods](hypertext-didactic-text-higher-didactic-test-scores-grade-7.md) — the general claim this finding bears on, with the studies behind it
 - [Adaptive educational hypermedia systems are reported effective at tailoring instruction for heterogeneous groups in higher education and K-12](aeh-effective-tailoring-heterogeneous-groups.md) — related
 - [A review of 117 K-12 STEM articles found VR/AR benefits reported most often for academic achievement, then motivation, though AR did not always beat conventional technologies such as digital video](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — related

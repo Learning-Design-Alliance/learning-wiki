@@ -17,6 +17,128 @@
         [
           "retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration",
           "-"
+        ],
+        [
+          "mnemonic-instruction-science-facts-recall-ld",
+          "+"
+        ],
+        [
+          "mnemonic-instruction-social-studies-recall-ld",
+          "+"
+        ],
+        [
+          "mnemonic-instruction-mid-recall",
+          "+"
+        ],
+        [
+          "keyword-strategy-improves-science-concepts-sld",
+          "+"
+        ],
+        [
+          "keyword-strategy-gains-retained-six-weeks",
+          "+"
+        ],
+        [
+          "keyword-mnemonic-imposed-vs-induced",
+          "+"
+        ],
+        [
+          "mnemonic-instruction-science-ebd",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "keyword-instruction-main-effect-final-test",
+      "question": "Does linking a new foreign-language word to a keyword or sound-alike help learners remember it better than ordinary study?",
+      "members": [
+        [
+          "keyword-method-delayed-recall-advantage",
+          "+"
+        ],
+        [
+          "phonetic-association-faster-initial-vocabulary-learning",
+          "+"
+        ],
+        [
+          "phonetic-association-better-retention-week-two",
+          "+"
+        ],
+        [
+          "digital-mnemonic-package-accuracy-retention",
+          "+"
+        ],
+        [
+          "keyword-retrieval-combination-beats-restudy-retrieval-l2",
+          "+"
+        ],
+        [
+          "five-techniques-low-utility",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "mol-large-effect-immediate-serial-recall-adults",
+      "question": "Does training in the method of loci raise recall, does the gain last, and does it reach other memory tasks?",
+      "members": [
+        [
+          "mnemonic-training-improves-24h-recall",
+          "+"
+        ],
+        [
+          "mnemonic-training-gains-persist-4-months",
+          "+"
+        ],
+        [
+          "mol-young-adults-high-risk-of-bias",
+          "~"
+        ],
+        [
+          "mol-older-adults-very-low-certainty",
+          "~"
+        ],
+        [
+          "mnemonic-training-limited-transfer-number-noun-pairs",
+          "~"
+        ],
+        [
+          "method-of-loci-training-no-significant-order-recognition-gain",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "concreteness-imagery-associative-roles-educational-domains",
+      "question": "Does having learners form mental images of the material (imagery for text, the keyword mnemonic) improve learning, for whom, and how does it compare with other study techniques?",
+      "members": [
+        [
+          "mnemonic-instruction-improves-recall-for-students-with-disabilities",
+          "+"
+        ],
+        [
+          "five-techniques-low-utility",
+          "-"
+        ],
+        [
+          "retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration",
+          "-"
+        ],
+        [
+          "expertise-reversal-isolated-elements-and-imagination-review",
+          "~"
+        ],
+        [
+          "spelling-mastery-significant-vs-visual-imagery",
+          "-"
+        ],
+        [
+          "imagery-instructions-improve-paired-associate-recall",
+          "+"
+        ],
+        [
+          "strategy-training-improves-recognition-performance",
+          "+"
         ]
       ]
     }

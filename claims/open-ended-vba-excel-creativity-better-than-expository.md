@@ -43,8 +43,9 @@ Quasi-experiment comparing an experiment class (35 students, open-ended VBA for 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Implicit pedagogical approaches—inquiry, open-ended tasks, cross-disciplinary and student-centered learning—contribute significantly to creativity development](implicit-pedagogies-foster-creativity.md) — the general claim this finding bears on, with the studies behind it
 - [Students' creativity in creating interactive learning media combines mastery of school-level mathematics with the ability to apply Visual Basic Application for Excel](media-creativity-combines-math-mastery-and-vba-skill.md) — related
 - [After open-ended learning with VBA for Excel, 31.43% of prospective teachers created maths media with new ideas of their own; before it, 60.86% had followed the example picture](post-learning-creation-gains-vba-open-ended.md) — related
 - [Post-learning media products spanned multiple mathematics topics: 42.8% geometry-related props, 28.57% arithmetic-related props, 51.43% could explain prop creation, and 60% could use shapes to run their code](post-learning-media-topic-distribution.md) — related

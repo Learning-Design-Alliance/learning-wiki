@@ -59,8 +59,10 @@ Quasi-experimental comparison of three recitation interventions (PO, DO, NS) on 
 ## Discussion
 ## Related Claims
 
+- [Learner-constructed graphic organizers are not shown to outperform provided ones: the one direct test, with college readers, favoured provided organizers on transfer](learner-constructed-graphic-organizers-outperform-provided.md) — the general claim this finding bears on, with the studies behind it
+
 - [Most physics graduate students (76%) chose the diagrammatic approach over the provided equations on the standing-wave problem](experts-prefer-diagrammatic-approach.md) — related
-- [Students given an instructor-drawn diagram scored significantly worse on two physics problems involving initial and final conditions, with averages lower by roughly 20% than other groups](given-diagram-worse-initial-final-conditions-problems.md) — related
+- [Students given an instructor-drawn diagram scored significantly worse on two physics problems involving initial and final conditions, with averages lower by roughly 20% than other groups](provided-diagrams-worse-electrostatics-quizzes.md) — related
 - [Across most problems analyzed over the semester, no significant differences appeared between intervention groups, and diagram interventions never improved performance](no-group-differences-majority-of-problems.md) — related
 - [Students prompted to draw a diagram were more likely to draw productive diagrams than the diagram-only and no-support groups](prompt-increases-productive-diagrams.md) — related
 - [On problem 2, comparison-group students who did not draw a diagram outperformed students given a diagram (p = 0.004)](no-diagram-outperformed-given-diagram-problem2.md) — related
@@ -68,8 +70,7 @@ Quasi-experimental comparison of three recitation interventions (PO, DO, NS) on 
 - [Visualizing support—provided diagrams or learner-generated drawings—facilitates higher-quality explanations and better comprehension than explaining text alone](visualizing-support-facilitates-explaining.md) — reports the opposite
 - [Drawing provided no benefit for lower-order recognition knowledge, and the local support condition scored significantly lower than control](drawing-no-recognition-benefit-local-worse.md) — related
 - [Students prompted to draw a diagram performed comparably to students given no support on both electrostatics problems](prompted-drawing-comparable-to-no-support.md) — possibly the same claim (merge candidate)
-- [Across ten quiz problems in a semester, providing a diagram never improved performance and was detrimental on three](providing-diagrams-never-beneficial.md) — related
-- [Students provided with diagrams performed significantly worse than prompted and no-support students on two electrostatics quiz problems, with large effect sizes](provided-diagrams-worse-electrostatics-quizzes.md) — related
+- [In one physics course, giving students a diagram makes no reliable difference on a late quiz problem or on midterm and final exam scores](providing-diagrams-never-beneficial.md) — related
 - [Most physics graduate students spontaneously chose the diagrammatic approach, and graduate students outperformed introductory students on the quiz problem](grad-students-spontaneously-draw-diagrams.md) — related
 - [Explicitly prompting students to draw a diagram significantly increased the percentage who drew a productive diagram on the one-dimensional electrostatics problem, while providing a diagram did not](prompting-increases-productive-diagram-drawing-1d-problem.md) — related
 - [Neither prompting nor providing a diagram significantly affected performance on the two-dimensional electric force problem](no-intervention-effect-two-dimensional-problem.md) — related

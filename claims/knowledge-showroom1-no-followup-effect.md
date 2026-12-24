@@ -45,6 +45,8 @@ Participants were randomly assigned to see, touch, see and touch, or have no obj
 Problems in the article itself, found on checking this page against it: The follow-up result for the first-showroom knowledge test contradicts itself: the text says "no significant main effect" but prints F(1, 80) = 5.10, p = .008, ηp2 = .11 (three conditions should also give 2 numerator degrees of freedom).
 
 ## Related Claims
+
+- [Immediate task success does not establish learning that persists without AI support](immediate-performance-not-evidence-of-independent-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Haptic exploration of real objects improves long-term recall of those objects three weeks later, with vision-and-haptics outperforming only-vision](haptic-object-recall-advantage-followup.md) — related
 - [Haptic experience in the first showroom does not transfer to increased engagement or knowledge in a second showroom with poster information](haptics-no-transfer-second-showroom.md) — related
 - [Seeing objects (with or without touch) improves immediate knowledge acquisition about the objects compared with touch alone](vision-beats-touch-only-knowledge-showroom1.md) — related

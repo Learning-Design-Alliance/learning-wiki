@@ -45,8 +45,9 @@ HITL audit of 25 AI-generated case drafts, each independently reviewed by 3 occu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Instructor verification of AI-generated content before delivery is feasible and crucial for quality, per prior systems reviewed](instructor-verification-feasible-crucial.md) — the general claim this finding bears on, with the studies behind it
 - [AI-generated assessment items frequently need faculty correction, supporting AI as a draft generator within quality assurance](genai-assessment-items-draft-generator-quality-assurance.md) — a broader claim this one bears on
 - [AI output errors are frequent: 44.5% fabricated references in drafted research proposals and 5–13% unsafe chatbot medical answers](ai-output-error-rates-fabricated-unsafe.md) — a broader claim this one bears on
 - [Expert-in-the-loop revision substantially improves medical accuracy and educational quality of generated storylines](expert-revision-improves-generated-medical-storylines.md) — related

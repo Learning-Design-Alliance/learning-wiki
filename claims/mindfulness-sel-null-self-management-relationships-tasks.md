@@ -62,10 +62,11 @@ Blinded experimental task outcomes from the cluster RCT: the authors state "We f
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Most studies of mindfulness activities with preschool children report some gain in self-regulation or executive function, though about a third of the outcomes tested show none](mindfulness-preschool-sr-ef-efficacy.md) — the general claim this finding bears on, with the studies behind it
 - [Mindfulness-based SEL effects on preschool mental health are larger for boys, older children, and children with low baseline mental health](mindfulness-sel-heterogeneous-mental-health-effects.md) — related
 - [A 24-week teacher-delivered mindfulness-based SEL program reduces preschoolers' mental health difficulties and teacher-child conflict versus wait-list control](mindfulness-sel-reduces-preschool-mental-health-difficulties.md) — related
-- [SEL programs with explicit skill teaching and regular practice can promote preschool EF, possibly including inhibitory control](sel-programs-preschool-ef-efficacy.md) — related
+- [Six of eight studies of teacher-led SEL programmes find at least one gain in executive function, with about half of all effects significant](sel-programs-preschool-ef-efficacy.md) — related
 - [An SEL program with mindfulness training (MindUP) improved diurnal cortisol slopes and social-emotional, self-concept, and math outcomes versus an active control](mindup-cortisol-randomized-trial.md) — related
 - [Effects on preschool executive function were mixed across measures](ymp-executive-function-mixed-results.md) — related

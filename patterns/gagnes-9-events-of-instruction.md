@@ -16,7 +16,7 @@ grain_size: lesson
 # Gagné's 9 Events of Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 14 claims (5 for, 9 mixed) · 39 studies (15 causal, 11 review, 8 quant-synthesis, 3 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 11 of 39 report an effect size · 5 claims rest on one study
+> **Evidence** · 15 claims (5 for, 10 mixed) · 42 studies (17 causal, 11 review, 9 quant-synthesis, 3 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 12 of 42 report an effect size · 5 claims rest on one study
 
 ## Description and scope
 
@@ -84,7 +84,7 @@ Ask for three facts when the brief omits them: **what the learners can do on the
 | The lesson will be judged on learner satisfaction ratings | Also check performance on an unaided task; ratings did not track which events learners received | [The no-objectives group rated goal clarity highest](../claims/no-objectives-group-most-positive-attitudes.md) [~M]; [Students notice missing practice and examples](../claims/students-notice-missing-practice-and-examples.md) [~M] |
 | Learners cannot begin the target task | Run events 4 and 5 (presentation and guidance) in full | [Minimal guidance is less effective for novices](../claims/minimal-guidance-less-effective-for-novices.md) [+S] |
 | Some learners already perform the target unaided | Shorten events 4 and 5 for them and move to performance, feedback and transfer | [Expertise reversal effect](../claims/expertise-reversal-effect.md) [~S] |
-| Learners have little relevant prior knowledge for event 3 | Replace open "what do you know" recall with a few questions on the coming content, or with a small-group discussion of a relevant problem; brief or open activation showed little effect on average | [Pretesting enhances learning](../claims/pretesting-enhances-learning.md) [+M]; [Prior-knowledge activation had little effect on retention](../claims/prior-knowledge-activation-little-effect-on-retention.md) [~M] (discussing a relevant problem before reading did raise recall of a science text for ninth graders new to the topic) |
+| Learners have little relevant prior knowledge for event 3 | Replace open "what do you know" recall with a few questions on the coming content, or with a small-group discussion of a relevant problem; brief or open activation showed little effect on average | [Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong](../claims/pretesting-enhances-learning.md) [+M]; [Prior-knowledge activation had little effect on retention](../claims/prior-knowledge-activation-little-effect-on-retention.md) [~M] (discussing a relevant problem before reading did raise recall of a science text for ninth graders new to the topic) |
 | The target must be recalled weeks later | Make event 9 retrieval practice in later sessions rather than a review at the end of this lesson | [Retrieval practice improves long-term retention](../claims/retrieval-practice-improves-retention.md) [+S] |
 | The target is a complex skill with a transfer goal | Replace a single linear pass through the events with whole tasks of increasing complexity (see 4C/ID) | [Whole-task practice improves transfer (design argument)](../claims/whole-task-performance-improves-transfer.md) [~W] |
 | `online-self-paced`, with learners directing their own work | State the objective briefly in performance terms and let learners check their own attempt against it | untested proposal |
@@ -92,6 +92,8 @@ Ask for three facts when the brief omits them: **what the learners can do on the
 ## The evidence by question
 
 - *How long should full explanation and guidance continue as learners gain expertise?* [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](../claims/expertise-reversal-effect.md) [~S]
+- *Does telling learners the lesson's objectives beforehand raise their achievement?* [SS2 students taught set theory with prior presentation of behavioural objectives scored significantly higher on the Mathematics Academic Performance Test than control students taught without them](../claims/behavioural-objectives-prior-presentation-improve-mathematics-performance.md) [+W]
+- *Does an activity that surfaces prior knowledge before instruction improve learning compared with starting directly?* [Advance organizers aided learning in a 1980 meta-analysis, but activating prior topic knowledge did not improve primary pupils' text comprehension in one experiment](../claims/activation-improves-learning.md) [~M]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -109,7 +111,7 @@ Ask for three facts when the brief omits them: **what the learners can do on the
 Claims this page cited before it was rewritten as a conditional model. They are evidence about the relationship, but none has yet been re-read against the model above; each says how far its own sources have been checked.
 
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [~S] — not settled: the text available could not confirm the entries (abstract)
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M] — not settled: the text available could not confirm the entries (abstract)
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M] — not settled: the text available could not confirm the entries (abstract)
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [~M] — not settled: the text available could not confirm the entries (abstract)
 - [SS2 students taught set theory with prior presentation of behavioural objectives scored significantly higher on the Mathematics Academic Performance Test than control students taught without them](../claims/behavioural-objectives-prior-presentation-improve-mathematics-performance.md) [+W] — attached 2026-11-01 from M. F. Salman et al. (2012), which proposed "Present the set behavioural objectives to students prior to the lesson to enhance participation and performance".
 
@@ -188,7 +190,7 @@ Its strength is coherence: each event sets up the next. Its limitation is rigidi
 ### Claims
 #### Supporting
 - [Self-explanation improves conceptual understanding and problem-solving performance.](../claims/self-explanation-improves-conceptual-understanding.md) [~S]
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M]
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M]
 - [Self-monitoring improves self-regulation and supports better learning decisions.](../claims/self-monitoring-improves-self-regulation.md) [~M]
 #### Contradicting
 - [Whole-task performance improves transfer of complex skills to real-world settings.](../claims/whole-task-performance-improves-transfer.md) [~M]

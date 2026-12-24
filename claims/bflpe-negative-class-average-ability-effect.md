@@ -62,11 +62,12 @@ The same multilevel analysis included class-average ability as a predictor of th
 
 ## Discussion
 
-
 ## Learner Variables
 - [Academic Self-Concept](../learner-variables/academic-self-concept.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Equally able students have lower academic self-concepts in high-average-ability schools (the BFLPE), with a cross-national effect size of 0.49](bflpe-lower-asc-high-average-ability-schools.md) — the general claim this finding bears on, with the studies behind it
 - [Imposed comparative evaluation against a chosen target produces contrast: feeling inferior to the target lowers self-concept, and the BFLPE is reduced but remains significant](relative-comparison-choice-contrast-effect.md) — related
 - [Controlling for perceived relative standing in class eliminates the BFLPE, supporting forced class comparison as its basis](perceived-relative-standing-eliminates-bflpe.md) — related
 - [Higher class-average ability predicts higher absolute comparison-level choice: students in high-ability classes deliberately choose more capable comparison targets](class-ability-raises-comparison-level-choice.md) — related

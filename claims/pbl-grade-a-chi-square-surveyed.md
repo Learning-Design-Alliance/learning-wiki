@@ -43,5 +43,6 @@ Chi-square analysis of the 264 surveyed students (Table 7, Panel A): Grade A 26 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](pbl-overall-effect-modest-large-heterogeneity.md) — the general claim this finding bears on, with the studies behind it

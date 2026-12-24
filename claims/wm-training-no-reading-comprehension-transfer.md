@@ -62,7 +62,8 @@ Mixed models at 3 months confirmed the null reading result for both training gro
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cognitive training produces no far-transfer effect once publication bias and control-group type are corrected for](cognitive-training-far-transfer-null.md) — the general claim this finding bears on, with the studies behind it
 - [Working memory training improves children's mathematical reasoning immediately after training relative to an adaptive control, but the effect is not maintained at 3 months](wm-training-immediate-maths-gains-not-maintained.md) — related
 - [Working memory training improves children's working memory performance relative to an adaptive control group, immediately and at 3 months](wm-training-near-transfer-adaptive-control-children.md) — related

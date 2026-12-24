@@ -45,8 +45,11 @@ Quasi-experimental comparison of two consecutive, nonrandomized cohorts (2024 le
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Health learners respond positively to team-based learning, and in one non-randomised study medical students were more engaged in it than an earlier group was in lectures](tbl-improves-engagement.md) — the general claim this finding bears on, with the studies behind it
+
+- [TBL students show significantly higher classroom engagement than LBL students](tbl-higher-engagement-than-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [RAT was preferred over PowerPoint-based lectures across all nine comparative pedagogical domains, ranging from 55.3% (self-paced learning) to 84.0% (curriculum integration)](rat-preferred-over-powerpoint-all-nine-domains.md) — related
 - [Year 1 medical students positively receive the ease of accessing learning resources, clearly defined ILOs, interactive sessions, team composition, facilitator support and real-world applicability of weekly themes in integrated TBL.](tbl-elements-positively-received-year1-medical.md) — related
 - [Student preference for CBL, PBL or TBL over traditional teaching was reported in 15 of 22 studies (68.1%), but only two studies used a controlled comparison with lecture](preference-over-lecture-15-studies-only-two-controlled.md) — related

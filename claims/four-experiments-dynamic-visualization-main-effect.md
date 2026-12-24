@@ -44,8 +44,9 @@ Summary of the four prior experiments (Kühl, 2021; Kühl & Münzer, 2019; Kühl
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Animation produces a small overall learning advantage over static graphics in multimedia instruction](animation-small-overall-advantage-over-static-graphics.md) — the general claim this finding bears on, with the studies behind it
 - [The mental integration task showed no general advantage of the dynamic over the static visual design in overall accuracy](no-general-dynamic-advantage-mental-integration.md) — reports the opposite
 - [Learner control over pace and order of an animated multimedia instruction improves transfer performance compared with system control](learner-control-improves-transfer-animated-instruction.md) — related
 - [Learner control substantially increases time-on-task in animated multimedia instruction](learner-control-increases-time-on-task.md) — related

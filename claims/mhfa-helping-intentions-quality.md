@@ -62,8 +62,9 @@ Planned contrast between the two MHFA modes from the same mixed-effects analysis
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Blended learning shows an upper-medium positive effect on student performance compared to online learning (SMD = 0.611)](bl-outperforms-ol-meta-analytic-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Participants in the blended MHFA group were significantly more likely to complete the online course than those in the eLearning-only group](mhfa-blended-higher-online-completion.md) — related
 - [Blended MHFA participants rate the course higher on amount learned, usefulness and intention to recommend than eLearning MHFA participants](mhfa-blended-higher-satisfaction.md) — related
 - [Both MHFA delivery modes improve confidence in helping a co-worker with depression or PTSD by medium effect sizes, with no significant difference between modes](mhfa-confidence-improvement.md) — related

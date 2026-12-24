@@ -1,0 +1,341 @@
+# Xie et al. (2017): a meta-analysis of cues in multimedia lessons, limited to the 32
+# articles that also measured self-rated cognitive load, with two meta-regressions.
+#
+# Each article gives one pooled effect, so k counts articles. The review did not compare
+# abstract with concrete visuals, and its cues were of any kind, on pictures as well as
+# words. Its link to `signaling-effect-abstract-only` is therefore `qualifies`: it speaks
+# to the average effect of cues, not to that claim's contrast.
+
+schema_version: 2
+study:
+  key: xie-2017
+  citation: 'Xie, H., Wang, F., Hao, Y., Chen, J., An, J., Wang, Y., & Liu, H. (2017). The more total
+    cognitive load is reduced by cues, the better retention and transfer of multimedia learning:
+    A meta-analysis and two meta-regression analyses. PLOS ONE, 12(8), e0183884.'
+  doi: 10.1371/journal.pone.0183884
+  design:
+    family: meta-analysis
+    design_detail: Meta-analysis of experiments comparing multimedia lessons with and without cues
+      that also measured subjective cognitive load, one pooled effect per article, followed by two
+      meta-regressions of the learning effects on the cognitive load effect.
+    preregistration:
+      status: unreported
+  synthesis:
+    model: Random-effects models (Comprehensive Meta-Analysis 2.0)
+    heterogeneity_statistic: Q
+    reporting_guideline: PRISMA
+    search:
+      databases:
+      - PsycINFO
+      - Education Research Complete
+      - Science Direct
+      - PubMed
+      - ProQuest
+      - China National Knowledge Infrastructure (CNKI)
+      date_range: January 1995 to March 2016
+      records_included: 32
+    inclusion:
+    - Experimental design
+    - Multimedia materials with words and pictures together
+    - A group with cues compared with a group without cues
+    - Enough data to compute an effect size
+    - Effect size within three SD of the mean of all effect sizes
+    exclusion:
+    - Cognitive load measured only in the test phase, or by a scale mixing in other constructs
+    data_handling:
+    - Several experiments or conditions in one article merged into one effect
+    - Mental effort ratings preferred, then perceived difficulty, then a combination of the two
+    - Extracted by two authors and checked by a third; discrepancies discussed
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: signaling-effect-abstract-only
+  bearing: qualifies
+  anchor: xie-et-al-2017
+- claim: signaling-principle-mayer-2008
+  bearing: supports
+  anchor: xie-et-al-2017
+- claim: signalling-integrated-pictures-and-pedagogical-agents-probably-improve-learning
+  bearing: supports
+  anchor: xie-et-al-2017
+evidence_base:
+  unit: reports
+  size:
+    value: 32
+    unit: reports
+  additional_sizes:
+  - value: 3597
+    unit: participants
+    note: participants across the 32 articles, all in the cognitive load analysis
+  - value: 2910
+    unit: participants
+    note: participants in the retention analyses (25 articles)
+  - value: 3204
+    unit: participants
+    note: participants in the transfer analyses (29 articles)
+  population:
+    description: Mostly college students, with some middle and high school students, children, first-year
+      apprentices, pre-service teachers and postgraduates (Table 1).
+    age_or_stage: Table 1 gives each sample by stage of education only
+    age: unreported
+  context:
+    setting: Experiments with multimedia lessons, in domains including biology, physics, math, geography,
+      computer science and educational psychology.
+  variation:
+  - dimension: Source
+    distribution: 27 journal articles, 4 dissertations, 1 conference paper
+  - dimension: Language
+    distribution: 28 in English, 4 in Chinese
+  arms:
+  - id: cueing
+    description: 'Multimedia lesson with cues: non-content information such as arrows, color coding,
+      spotlights, flashing, labels or an animated agent that directs attention.'
+    elements:
+    - term: cueing (signaling)
+      anchors:
+      - principles/signaling
+  - id: no-cueing
+    description: A lesson without the cues.
+comparisons:
+- id: cueing-vs-no-cueing
+  kind: between-groups
+  index_arm: cueing
+  reference_arm: no-cueing
+  description: Lessons with cues against lessons without, within each experiment.
+observations:
+- id: cueing-retention
+  sample:
+    value: 25
+    unit: effect-sizes
+  comparison_ref: cueing-vs-no-cueing
+  outcome:
+    construct: Retention of multimedia lesson content
+    source_language: retention performance
+    measure: Retention test, as each article used
+    scale: Cohen's d, cued minus uncued
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in each article; the delay of the tests is not reported
+  result:
+    measure_type: cohens_d
+    estimate: 0.27
+    ci_lower: 0.08
+    ci_upper: 0.46
+    interval_type: confidence
+    p_value: <.01
+    k:
+      value: 25
+      unit: effect-sizes
+    heterogeneity:
+      statistic: Q
+      value: 147.02
+      interpretation: p < .001; significant heterogeneity
+    publication_bias:
+      method: Egger's linear regression test, two-tailed
+      finding: Intercept 0.83, p > 0.05; not significant
+    model: Random-effects model; one pooled effect per article
+    note: 2910 participants.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Concerning learning outcomes, there were small-to-medium cueing effects for both
+    retention (d = 0.27, 95% CI = [0.08, 0.46], p < 0.01)
+  source_location: Results, Effects of cueing on SCL and learning outcomes; Table 2
+- id: cueing-transfer
+  sample:
+    value: 29
+    unit: effect-sizes
+  comparison_ref: cueing-vs-no-cueing
+  outcome:
+    construct: Transfer from a multimedia lesson
+    source_language: transfer performance
+    measure: Transfer test, as each article used
+    scale: Cohen's d, cued minus uncued
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in each article; the delay of the tests is not reported
+  result:
+    measure_type: cohens_d
+    estimate: 0.34
+    ci_lower: 0.12
+    ci_upper: 0.56
+    interval_type: confidence
+    p_value: <.01
+    k:
+      value: 29
+      unit: effect-sizes
+    heterogeneity:
+      statistic: Q
+      value: 250.1
+      interpretation: p < .001; significant heterogeneity
+    publication_bias:
+      method: Egger's linear regression test, two-tailed
+      finding: Intercept 3.11, p > 0.05; not significant
+    model: Random-effects model; one pooled effect per article
+    note: 3204 participants.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: and transfer (d = 0.34, 95% CI = [0.12, 0.56], p < 0.01). These results are consistent
+    with the previous two meta-analyses
+  source_location: Results, Effects of cueing on SCL and learning outcomes; Table 2
+- id: cueing-cognitive-load
+  sample:
+    value: 32
+    unit: effect-sizes
+  comparison_ref: cueing-vs-no-cueing
+  outcome:
+    construct: Perceived total cognitive load
+    source_language: subjective total cognitive load (SCL)
+    measure: Self-ratings of mental effort, perceived difficulty or both, for the learning phase
+    scale: Cohen's d, cued minus uncued; negative means less load
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: self-rated during or after learning, for the learning phase
+  result:
+    measure_type: cohens_d
+    estimate: -0.11
+    ci_lower: -0.19
+    ci_upper: -0.02
+    interval_type: confidence
+    p_value: <.05
+    k:
+      value: 32
+      unit: effect-sizes
+    heterogeneity:
+      statistic: Q
+      value: 45.2
+      interpretation: p < .05; significant heterogeneity
+    publication_bias:
+      method: Egger's linear regression test, two-tailed
+      finding: Intercept 0.15, p > 0.05; not significant
+    model: Random-effects model; one pooled effect per article
+    note: 3597 participants.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: the overall pooled effect size was small but statistically significant (d = −0.11,
+    95% CI = [−0.19, −0.02], p < 0.05).
+  source_location: Results, Effects of cueing on SCL and learning outcomes; Table 2
+- id: load-predicts-retention
+  sample:
+    value: 25
+    unit: effect-sizes
+  comparison_ref: cueing-vs-no-cueing
+  outcome:
+    construct: Relation between the cueing effect on cognitive load and the cueing effect on retention
+    source_language: d SCL predicting d retention
+    measure: Meta-regression of each article's retention effect on its cognitive load effect
+    scale: Slope between two effect sizes in d
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in each article
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.7
+    standard_error: 0.16
+    ci_lower: -1.02
+    ci_upper: -0.38
+    interval_type: confidence
+    p_value: <.001
+    statistic: Z = −4.30
+    k:
+      value: 25
+      unit: effect-sizes
+    model: Meta-regression with the cognitive load effect as the only predictor
+    interpretation: The more cues lowered rated load, the larger their effect on retention. This
+      is a relation between articles, not an experimental test that lower load causes learning.
+    note: 2910 participants.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: could significantly predict the effect of cueing represented by dretention (β = −0.70,
+    95% CI = [−1.02, −0.38], p < 0.001).
+  source_location: Results, Potential relationships; Table 3
+- id: load-predicts-transfer
+  sample:
+    value: 29
+    unit: effect-sizes
+  comparison_ref: cueing-vs-no-cueing
+  outcome:
+    construct: Relation between the cueing effect on cognitive load and the cueing effect on transfer
+    source_language: d SCL predicting d transfer
+    measure: Meta-regression of each article's transfer effect on its cognitive load effect
+    scale: Slope between two effect sizes in d
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in each article
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.6
+    standard_error: 0.16
+    ci_lower: -0.92
+    ci_upper: -0.28
+    interval_type: confidence
+    p_value: <.001
+    statistic: Z = −3.70
+    k:
+      value: 29
+      unit: effect-sizes
+    model: Meta-regression with the cognitive load effect as the only predictor
+    interpretation: The more cues lowered rated load, the larger their effect on transfer. This is
+      a relation between articles, not an experimental test that lower load causes learning.
+    note: 3204 participants.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: dSCL significantly predicted dtransfer (β = −0.60, 95% CI = [−0.92, −0.28], p < 0.001).
+  source_location: Results, Potential relationships; Table 3
+not_yet_extracted:
+- Effects of the single articles, shown only in the forest plots (Figure 2).
+- No moderator other than cognitive load was tested; the authors name static or dynamic material
+  as one they did not examine.

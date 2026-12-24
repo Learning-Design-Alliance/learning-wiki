@@ -64,6 +64,8 @@ ANOVA on the six conceptual-understanding items of the writing scale showed "sig
 Problems in the article itself, found on checking this page against it: The F value printed for conceptual-understanding writing scores, F(2, 335) = 58.31, does not fit the printed means (8.45, 7.83, 7.07) and SDs (about 2.1), which give an F near 13; probably a misprint. The direction and pairwise d values are consistent.
 
 ## Related Claims
+
+- [Authentic Audiences Improve Student Work](authentic-audiences-improve-student-work.md) — the general claim this finding bears on, with the studies behind it
 - [Non-traditional letter writing improved 9th graders' conceptual understanding of a chemistry mixture unit more than traditional writing, with a small effect](non-traditional-writing-beats-traditional-writing-mixture-understanding.md) — related
 - [Students who wrote to younger students scored higher on a mixture test than students who wrote to the teacher, while younger-student and peer audiences did not differ](younger-audience-beats-teacher-audience-posttest.md) — related
 - [Sentiment differs significantly across target audiences, with faculty-targeted guidelines more positive than student-targeted ones](audience-sentiment-difference-faculty-students.md) — related

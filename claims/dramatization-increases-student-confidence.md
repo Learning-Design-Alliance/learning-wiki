@@ -62,8 +62,9 @@ Cross-group confidence comparison: the article reports that "Group A students we
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Science students reported that embodying scientific concepts through choreography deepened their understanding of those concepts](embodied-choreography-deepened-science-concept-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [First-year medical students taught by dramatization alone did not differ significantly on the immediate posttest from students taught by lecture followed by dramatization (88% vs 89%)](dramatization-alone-equals-lecture-plus-dramatization-posttest.md) — related
 - [Knowledge scores increased significantly from pretest to immediate posttest in both instruction-order groups](dramatization-pretest-posttest-gain-both-groups.md) — related
 - [Anatomy Glove Learning System improved hand-anatomy knowledge in both groups, with 3D-group self-confidence increasing over time while 2D-group confidence declined](agls-knowledge-gains-sustained-confidence-3d-group.md) — related

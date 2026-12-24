@@ -62,8 +62,9 @@ The authors summarise the same experiment as "indicating that inclusion of one b
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Better note quality and quantity relate to better memory, verbatim overlap relates negatively, and noted propositions are far more likely to be recalled](note-quality-quantity-verbatim-overlap-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Copy Paste Notes Longer More Verbatim](copy-paste-notes-longer-more-verbatim.md)
 - [Paper, a typed note tool and a typed tool with copy-paste do not differ significantly on any single multiple-choice or free-response test of an online module](note-taking-medium-no-difference-individual-tests-online-module.md) — related
 - [Novel note-taking tools (Restricted Paste and Selection) produced lower learning outcomes than standard Typing and Paste tools](novel-note-tools-reduced-learning-outcomes.md) — related

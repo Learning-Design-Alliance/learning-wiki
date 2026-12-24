@@ -45,6 +45,8 @@ Quasi-experimental study comparing an IVR-supported experiential learning group 
 Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
+
+- [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [The review finds flipped learning, PBL, gamification, and collaborative learning adapted to digital environments produced positive effects on motivation, participation, and transversal competences](flipped-pbl-gamification-collaborative-digital-effects.md) — a broader claim this one bears on
 - [In an authentic vocational classroom setting, a lesson orchestrated around an iVR serious game produced significantly stronger factual knowledge gains than a student video design control group](ivr-authentic-classroom-factual-knowledge-gains.md) — related
 - [Students who experienced the virtual field trip via a 3D HMD scored higher on a delayed posttest roughly three weeks later than 2D-video students](hmd-virtual-field-trip-better-delayed-retention.md) — related

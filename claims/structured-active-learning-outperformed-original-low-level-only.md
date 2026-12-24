@@ -45,5 +45,5 @@ ANOVA across the three groups on shared low-level items was significant (F(2, 19
 
 
 ## Related Claims
-- [Flipped and nonflipped active classrooms perform equally on a comprehensive final exam, on both low-level and high-level items](flipped-vs-nonflipped-final-exam-equivalent.md) — related
-- [Active flipped and active nonflipped classrooms produce equivalent unit exam scores when the instructor's role is the only varied factor](flipped-vs-nonflipped-unit-exams-equivalent.md) — related
+- [Flipped and nonflipped sections of a biology course that both used active learning did not differ significantly on a comprehensive final exam, on either low-level or high-level items](flipped-vs-nonflipped-final-exam-equivalent.md) — related
+- [Flipped and nonflipped sections of a biology course that both used active learning did not differ significantly on any of three unit exams](flipped-vs-nonflipped-unit-exams-equivalent.md) — related

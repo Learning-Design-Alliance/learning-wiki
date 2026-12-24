@@ -1,0 +1,872 @@
+# Yan, Lao, Panadero, Fernández-Castilla, Yang & Yang (2022): a three-level
+# meta-analysis of self-assessment (SA), peer-assessment (PA) and mixed
+# interventions on academic performance.
+#
+# The headline estimates mix two contrasts: against a group without SA or PA, and
+# against the same students' own pretest. The comparator therefore names both
+# arms, and the experimental and repeated-measures subgroups are recorded apart.
+#
+# The article disagrees with itself in three places. The results section is
+# followed and the other figure noted: PA 0.613 (abstract and discussion 0.606),
+# SA 0.584 (0.585), PA adjusted for publication bias 0.406 (discussion 0.434).
+#
+# No confidence intervals are printed, only standard errors; subgroup estimates
+# have neither. Subgroup counts and moderator tables are in the supplement, not read.
+
+schema_version: 2
+
+study:
+  key: yan-2022
+  citation: 'Yan, Z., Lao, H., Panadero, E., Fernández-Castilla, B., Yang, L., & Yang, M. (2022).
+    Effects of self-assessment and peer-assessment interventions on academic performance: A meta-analysis.
+    Educational Research Review, 37, 100484.'
+  doi: 10.1016/j.edurev.2022.100484
+  design:
+    family: meta-analysis
+    design_detail: 'Three-level meta-analysis of experimental, quasi-experimental and repeated measures
+      (pre-post) studies, with four separate analyses: SA vs control, PA vs control, SA + PA vs control,
+      and SA vs PA. Results are reported without outliers (effect sizes beyond 2 standard deviations
+      from the mean).'
+  synthesis:
+    model: Three-level random-effects model accounting for dependency among effect sizes within studies
+      (metafor in R)
+    heterogeneity_statistic: between- and within-studies variance, likelihood ratio tests
+    quality_tool: Modified Effective Public Health Practice Project (EPHPP) instrument, blinding
+      dimension excluded
+    reporting_guideline: PRISMA
+    search:
+      databases:
+        - ERIC
+        - PsycINFO
+      date_range: Last search August 6, 2020, no restriction on date of dissemination; plus the studies
+        reviewed in eight recent meta-analyses
+      records_screened: 1547
+      records_included: 175
+    inclusion:
+      - Empirical study of the effect of an SA or PA intervention on student learning
+      - Students from kindergarten to higher education (special educational needs and professional
+        development excluded)
+      - Peer-reviewed journal article or dissertation, in English, full text accessible
+      - A comparison group, or a repeated measures design
+      - At least one quantitative measure of academic performance, with an effect size reported or
+        calculable
+    data_handling:
+      - Cohen's d converted to Hedges' g; for repeated measures designs the Morris and DeShon (2002)
+        formula with an imputed correlation of 0.50
+      - A face-to-face PA group used as a control in a primary study was re-coded as a PA experimental
+        group
+      - Effect sizes beyond 2 standard deviations of the mean treated as outliers and removed from
+        the reported results
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: peer-assessment-improves-performance
+    bearing: supports
+    anchor: yan-et-al-2022
+  - claim: peer-assessment-structured-criteria-improve-learning
+    bearing: supports
+    anchor: yan-et-al-2022
+
+evidence_base:
+  unit: studies
+  size:
+    value: 175
+    unit: studies
+  additional_sizes:
+    - value: 626
+      unit: effect-sizes
+      note: all effect sizes, before outliers were removed
+    - value: 19383
+      unit: participants
+      note: total participants across the 175 studies
+    - value: 601
+      unit: effect-sizes
+      note: effect sizes the results rest on, after outliers were removed
+    - value: 169
+      unit: studies
+      note: studies the results rest on, after outliers were removed
+    - value: 19003
+      unit: participants
+      note: participants after outliers were removed
+  population:
+    description: Students from kindergarten to higher education; students with special educational
+      needs and adult learners in professional development excluded.
+    age_or_stage: Primary, secondary and higher education; mean age was coded as a moderator but
+      no distribution is printed.
+    age: unreported
+  context:
+    setting: Educational settings across sectors and subjects; journal articles and dissertations
+      in English
+  variation:
+    - dimension: Comparison made (a study may contribute to more than one)
+      distribution: SA vs control 69 studies, PA vs control 101, SA + PA vs control 11, PA vs SA
+        15
+  arms:
+    - id: peer-assessment
+      description: Students assess the work of peers, or are assessed by peers, giving or receiving
+        scores or comments.
+      elements:
+        - term: peer-assessment
+          anchors:
+            - elements/peer-assessment
+    - id: peer-assessment-online
+      description: Peer-assessment carried out with online technology.
+    - id: peer-assessment-no-technology
+      description: Peer-assessment carried out without online technology.
+    - id: self-assessment
+      description: Students describe or evaluate the quality of their own work or learning.
+      elements:
+        - term: self-assessment
+          anchors:
+            - elements/self-assessment
+    - id: mixed
+      description: Self- and peer-assessment incorporated in the same intervention, e.g. peer feedback
+        and self-editing on a writing task.
+    - id: no-assessment-control
+      description: A group without any SA or PA intervention, otherwise the same as the experimental
+        group.
+    - id: own-pretest
+      description: The same students' performance before the intervention, in repeated measures studies.
+
+comparisons:
+  - id: pa-vs-control-or-pretest
+    kind: other
+    index_arm: peer-assessment
+    reference_arm:
+      - no-assessment-control
+      - own-pretest
+    description: Peer-assessment against a group without it, or against the same students before
+      it, pooled together.
+  - id: pa-tech-vs-control-or-pretest
+    kind: other
+    index_arm: peer-assessment-online
+    reference_arm:
+      - no-assessment-control
+      - own-pretest
+    description: Peer-assessment with online technology, same mixed comparator.
+  - id: pa-notech-vs-control-or-pretest
+    kind: other
+    index_arm: peer-assessment-no-technology
+    reference_arm:
+      - no-assessment-control
+      - own-pretest
+    description: Peer-assessment without online technology, same mixed comparator.
+  - id: pa-vs-control
+    kind: between-groups
+    index_arm: peer-assessment
+    reference_arm: no-assessment-control
+    description: Group-comparison studies only.
+  - id: pa-vs-pretest
+    kind: within-subject-baseline
+    index_arm: peer-assessment
+    reference_arm: own-pretest
+    description: Repeated measures studies only.
+  - id: sa-vs-control-or-pretest
+    kind: other
+    index_arm: self-assessment
+    reference_arm:
+      - no-assessment-control
+      - own-pretest
+    description: Self-assessment against a group without it, or against the same students before
+      it, pooled together.
+  - id: sa-vs-control
+    kind: between-groups
+    index_arm: self-assessment
+    reference_arm: no-assessment-control
+    description: Group-comparison studies only.
+  - id: sa-vs-pretest
+    kind: within-subject-baseline
+    index_arm: self-assessment
+    reference_arm: own-pretest
+    description: Repeated measures studies only.
+  - id: mixed-vs-control-or-pretest
+    kind: other
+    index_arm: mixed
+    reference_arm:
+      - no-assessment-control
+      - own-pretest
+    description: Combined self- and peer-assessment against a group without either, or against the
+      same students before it.
+  - id: pa-vs-sa
+    kind: between-groups
+    index_arm: peer-assessment
+    reference_arm: self-assessment
+    description: Peer- and self-assessment given to different groups in the same study.
+  - id: coding-agreement
+    kind: none
+    description: Agreement between reviewers; no contrast between configurations.
+
+observations:
+
+  - id: pa-overall
+    sample:
+      value: 338
+      unit: effect-sizes
+    comparison_ref: pa-vs-control-or-pretest
+    outcome:
+      construct: Academic performance
+      source_language: academic performance
+      measure: 'Quantitative measure of student academic performance in each primary study: cognitive
+        knowledge (e.g. final test score) or skills (e.g. oral presentation performance)'
+      scale: Hedges' g; positive favours the assessment intervention
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the intervention, as measured in the primary studies
+    result:
+      measure_type: hedges_g
+      estimate: 0.613
+      standard_error: 0.076
+      p_value: < .001
+      statistic: Z = 8.025
+      k:
+        value: 338
+        unit: effect-sizes
+      heterogeneity:
+        statistic: tau2
+        value: 0.498
+        interpretation: between-studies variance, X2 = 198.35, p < .001; within-study variance =
+          0.086, X2 = 127.56, p < .001
+      publication_bias:
+        method: Funnel plot and three-level Egger regression test
+        p_value: < .0001
+        finding: 'Asymmetry: less precise studies show larger effects favouring PA (B = 6.27)'
+      model: Three-level random-effects model, outliers removed; 338 effect sizes in 99 studies
+      note: The abstract and the discussion print g = 0.606 for the same effect; the results section
+        prints 0.613. 11 outliers of 349 effect sizes were removed.
+    moderators:
+      reported:
+        - variable: Use of online technology
+          relationship: Larger effect where online technology was used (0.871 vs 0.444)
+          source_quote: In those studies where technology was used, the overall effect was statistically
+            larger (g = 0.871) than when online technology was not used (g = 0.444, p-value of the
+            difference <0.01).
+        - variable: Study design
+          relationship: Smaller effect in experimental group-comparison studies than in repeated
+            measures studies
+          source_quote: in experimental-group comparison studies, the overall effect was smaller
+            (g = 0.290) than that in repeated measures studies (g = 0.877, p-value of the difference
+            <0.05).
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: The overall effect of PA (compared to control) was 0.613, that was statistically
+      different from zero (SE = 0.076, Z = 8.025, p-value < .001, k = 338 in 99 studies).
+    source_location: Section 3.2
+
+  - id: pa-technology-used
+    comparison_ref: pa-tech-vs-control-or-pretest
+    outcome:
+      construct: Academic performance
+      source_language: academic performance
+      measure: 'Quantitative measure of student academic performance in each primary study: cognitive
+        knowledge (e.g. final test score) or skills (e.g. oral presentation performance)'
+      scale: Hedges' g; positive favours the assessment intervention
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the intervention, as measured in the primary studies
+    result:
+      measure_type: hedges_g
+      estimate: 0.871
+      model: Moderator analysis in the three-level model, outliers removed
+      note: 'Difference from the no-technology subgroup: p < 0.01.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: unreported
+    source_quote: In those studies where technology was used, the overall effect was statistically
+      larger (g = 0.871) than when online technology was not used
+    source_location: Section 3.2
+
+  - id: pa-technology-not-used
+    comparison_ref: pa-notech-vs-control-or-pretest
+    outcome:
+      construct: Academic performance
+      source_language: academic performance
+      measure: 'Quantitative measure of student academic performance in each primary study: cognitive
+        knowledge (e.g. final test score) or skills (e.g. oral presentation performance)'
+      scale: Hedges' g; positive favours the assessment intervention
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the intervention, as measured in the primary studies
+    result:
+      measure_type: hedges_g
+      estimate: 0.444
+      model: Moderator analysis in the three-level model, outliers removed
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: unreported
+    source_quote: than when online technology was not used (g = 0.444, p-value of the difference
+      <0.01).
+    source_location: Section 3.2
+
+  - id: pa-experimental-studies
+    comparison_ref: pa-vs-control
+    outcome:
+      construct: Academic performance
+      source_language: academic performance
+      measure: 'Quantitative measure of student academic performance in each primary study: cognitive
+        knowledge (e.g. final test score) or skills (e.g. oral presentation performance)'
+      scale: Hedges' g; positive favours the assessment intervention
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the intervention, as measured in the primary studies
+    result:
+      measure_type: hedges_g
+      estimate: 0.29
+      model: Moderator analysis in the three-level model, outliers removed
+      note: 'Experimental studies are group comparisons with randomisation, by the review''s definition.
+        The estimate for quasi-experimental studies is not printed. Difference from repeated measures
+        studies: p < 0.05.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: unreported
+    source_quote: in experimental-group comparison studies, the overall effect was smaller (g = 0.290)
+      than that in repeated measures studies
+    source_location: Section 3.2
+
+  - id: pa-repeated-measures-studies
+    comparison_ref: pa-vs-pretest
+    outcome:
+      construct: Academic performance
+      source_language: academic performance
+      measure: 'Quantitative measure of student academic performance in each primary study: cognitive
+        knowledge (e.g. final test score) or skills (e.g. oral presentation performance)'
+      scale: Hedges' g; positive favours the assessment intervention
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the intervention, as measured in the primary studies
+    result:
+      measure_type: hedges_g
+      estimate: 0.877
+      model: Moderator analysis in the three-level model, outliers removed
+      note: Pre-post effects, computed with an imputed pre-post correlation of 0.50.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: unreported
+    source_quote: than that in repeated measures studies (g = 0.877, p-value of the difference <0.05).
+    source_location: Section 3.2
+
+  - id: pa-adjusted-publication-bias
+    comparison_ref: pa-vs-control-or-pretest
+    outcome:
+      construct: Academic performance
+      source_language: academic performance
+      measure: 'Quantitative measure of student academic performance in each primary study: cognitive
+        knowledge (e.g. final test score) or skills (e.g. oral presentation performance)'
+      scale: Hedges' g; positive favours the assessment intervention
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the intervention, as measured in the primary studies
+    result:
+      measure_type: hedges_g
+      estimate: 0.406
+      model: Vevea and Woods (2005) selection model assuming moderate publication bias
+      interpretation: The authors say the overall effects may be somewhat inflated
+      note: The discussion (section 4.1) prints 0.434 for the same adjusted effect.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: unreported
+    source_quote: the adjusted pooled effect of PA (compared to control) was 0.406.
+    source_location: Section 3.5
+
+  - id: pa-assessment-instrument-null
+    sample:
+      value: 338
+      unit: effect-sizes
+    comparison_ref: pa-vs-control-or-pretest
+    outcome:
+      construct: Academic performance
+      source_language: academic performance
+      measure: 'Quantitative measure of student academic performance in each primary study: cognitive
+        knowledge (e.g. final test score) or skills (e.g. oral presentation performance)'
+      scale: Hedges' g; positive favours the assessment intervention
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the intervention, as measured in the primary studies
+    result:
+      measure_type: other
+      interpretation: Not significant; no estimate, test statistic or p-value printed in the article
+      note: 'Covers every moderator tested for PA other than online technology and study design:
+        qualitative evaluation, quantitative evaluation, student training, teacher training, teacher
+        feedback, use of an assessment instrument (rubric, evaluation form, checklist, prompt), sample
+        and quality characteristics.'
+    moderators:
+      reported:
+        - variable: Use of an assessment instrument, training, teacher feedback and the other moderators
+            coded
+          relationship: Not significant for PA
+          source_quote: No significant effect was found for the other moderators.
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: unreported
+    observability_notes: 'The moderator list is in section 2.3; estimates would be in the supplementary
+      tables, which were not read. A null here does not show that instruments make no difference:
+      the authors themselves warn against that reading.'
+    source_quote: No significant effect was found for the other moderators.
+    source_location: Section 3.2
+
+  - id: sa-overall
+    sample:
+      value: 215
+      unit: effect-sizes
+    comparison_ref: sa-vs-control-or-pretest
+    outcome:
+      construct: Academic performance
+      source_language: academic performance
+      measure: 'Quantitative measure of student academic performance in each primary study: cognitive
+        knowledge (e.g. final test score) or skills (e.g. oral presentation performance)'
+      scale: Hedges' g; positive favours the assessment intervention
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the intervention, as measured in the primary studies
+    result:
+      measure_type: hedges_g
+      estimate: 0.584
+      standard_error: 0.096
+      p_value: < .001
+      statistic: Z = 6.105
+      k:
+        value: 215
+        unit: effect-sizes
+      heterogeneity:
+        statistic: tau2
+        value: 0.516
+        interpretation: between-studies variance, X2 = 116.15, p < .001; within-study variance =
+          0.080, X2 = 100.45, p < .001
+      publication_bias:
+        method: Funnel plot and three-level Egger regression test
+        p_value: < .001
+        finding: 'Asymmetry: less precise studies show larger effects favouring SA (B = 2.94)'
+      model: Three-level random-effects model, outliers removed; 215 effect sizes in 66 studies
+      note: The abstract and discussion print 0.585. 12 outliers of 227 effect sizes were removed.
+    moderators:
+      reported:
+        - variable: Study design
+          relationship: Larger effect in repeated measures studies than in experimental or quasi-experimental
+            group comparisons
+          source_quote: When the type of design was repeated measures, the overall effect was significantly
+            higher (g = 1.084) than when the design was experimental – group comparison (g = 0.363,
+            p-value of the difference 0.014)
+        - variable: Study quality
+          relationship: Smaller effect in moderate-quality than in weak-quality studies; high-quality
+            studies similar to weak ones
+          source_quote: when the quality of the studies was moderate, the overall effect was significantly
+            smaller (g = 0.246) than when the quality of the studies was weak (g = 0.699, p-value
+            of the difference <0.05).
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: The overall effect of SA intervention (compared to control) was 0.584, that was
+      statistically different from zero (SE = 0.096, Z = 6.105, p-value < .001, k = 215 in 66 studies).
+    source_location: Section 3.1
+
+  - id: sa-repeated-measures-studies
+    comparison_ref: sa-vs-pretest
+    outcome:
+      construct: Academic performance
+      source_language: academic performance
+      measure: 'Quantitative measure of student academic performance in each primary study: cognitive
+        knowledge (e.g. final test score) or skills (e.g. oral presentation performance)'
+      scale: Hedges' g; positive favours the assessment intervention
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the intervention, as measured in the primary studies
+    result:
+      measure_type: hedges_g
+      estimate: 1.084
+      model: Moderator analysis in the three-level model, outliers removed
+      note: Pre-post effects, computed with an imputed pre-post correlation of 0.50.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: unreported
+    source_quote: When the type of design was repeated measures, the overall effect was significantly
+      higher (g = 1.084)
+    source_location: Section 3.1
+
+  - id: sa-experimental-studies
+    comparison_ref: sa-vs-control
+    outcome:
+      construct: Academic performance
+      source_language: academic performance
+      measure: 'Quantitative measure of student academic performance in each primary study: cognitive
+        knowledge (e.g. final test score) or skills (e.g. oral presentation performance)'
+      scale: Hedges' g; positive favours the assessment intervention
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the intervention, as measured in the primary studies
+    result:
+      measure_type: hedges_g
+      estimate: 0.363
+      model: Moderator analysis in the three-level model, outliers removed
+      note: The p-value printed is for the difference from repeated measures studies.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: unreported
+    source_quote: than when the design was experimental – group comparison (g = 0.363, p-value of
+      the difference 0.014)
+    source_location: Section 3.1
+
+  - id: sa-quasi-experimental-studies
+    comparison_ref: sa-vs-control
+    outcome:
+      construct: Academic performance
+      source_language: academic performance
+      measure: 'Quantitative measure of student academic performance in each primary study: cognitive
+        knowledge (e.g. final test score) or skills (e.g. oral presentation performance)'
+      scale: Hedges' g; positive favours the assessment intervention
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the intervention, as measured in the primary studies
+    result:
+      measure_type: hedges_g
+      estimate: 0.476
+      model: Moderator analysis in the three-level model, outliers removed
+      note: The p-value printed is for the difference from repeated measures studies.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: unreported
+    source_quote: when the design was quasi-experimental – group comparison (g = 0.476, p-value of
+      the difference 0.007).
+    source_location: Section 3.1
+
+  - id: sa-adjusted-publication-bias
+    comparison_ref: sa-vs-control-or-pretest
+    outcome:
+      construct: Academic performance
+      source_language: academic performance
+      measure: 'Quantitative measure of student academic performance in each primary study: cognitive
+        knowledge (e.g. final test score) or skills (e.g. oral presentation performance)'
+      scale: Hedges' g; positive favours the assessment intervention
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the intervention, as measured in the primary studies
+    result:
+      measure_type: hedges_g
+      estimate: 0.343
+      model: Vevea and Woods (2005) selection model assuming moderate publication bias
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: unreported
+    source_quote: the adjusted pooled effect of SA (compared to control) assuming moderate publication
+      bias was 0.343
+    source_location: Section 3.5
+
+  - id: sa-pa-mixed-overall
+    sample:
+      value: 19
+      unit: effect-sizes
+    comparison_ref: mixed-vs-control-or-pretest
+    outcome:
+      construct: Academic performance
+      source_language: academic performance
+      measure: 'Quantitative measure of student academic performance in each primary study: cognitive
+        knowledge (e.g. final test score) or skills (e.g. oral presentation performance)'
+      scale: Hedges' g; positive favours the assessment intervention
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the intervention, as measured in the primary studies
+    result:
+      measure_type: hedges_g
+      estimate: 0.448
+      standard_error: 0.146
+      p_value: < .05
+      statistic: Z = 3.074
+      k:
+        value: 19
+        unit: effect-sizes
+      heterogeneity:
+        statistic: tau2
+        value: 0.159
+        interpretation: between-studies variance, X2 = 3.433, p = .064 (not significant); within-study
+          variance = 0.042, X2 = 12.219, p < .01
+      publication_bias:
+        method: Funnel plot and three-level Egger regression test
+        finding: No indication of bias
+      model: Three-level random-effects model; no outliers detected; 19 effect sizes in 11 studies
+    moderators:
+      reported:
+        - variable: Mean age of participants
+          relationship: Larger effect with higher mean age
+          source_quote: There was a positive effect of the mean age of the participants (B = 0.338,
+            SE = 0.159, Z = 2.128, p < .05, k = 6)
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: The overall effect of the combination of PA and SA (compared to a control) was
+      0.448, that was statistically different from zero (SE = 0.146, Z = 3.074, p-value < .05; k
+      = 19 within 11 studies).
+    source_location: Section 3.3
+
+  - id: mixed-age-slope
+    sample:
+      value: 6
+      unit: effect-sizes
+    comparison_ref: mixed-vs-control-or-pretest
+    outcome:
+      construct: Effect of mixed self- and peer-assessment on academic performance
+      source_language: academic performance
+      measure: 'Quantitative measure of student academic performance in each primary study: cognitive
+        knowledge (e.g. final test score) or skills (e.g. oral presentation performance)'
+      scale: change in Hedges' g with mean age (B); the unit of age is not stated
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the intervention, as measured in the primary studies
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.338
+      standard_error: 0.159
+      p_value: < .05
+      statistic: Z = 2.128
+      k:
+        value: 6
+        unit: effect-sizes
+      model: Meta-regression on participants' mean age
+      note: Rests on 6 effect sizes.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: There was a positive effect of the mean age of the participants (B = 0.338, SE
+      = 0.159, Z = 2.128, p < .05, k = 6), meaning that the higher the mean age, the higher the overall
+      effect
+    source_location: Section 3.3
+
+  - id: pa-vs-sa-direct
+    sample:
+      value: 29
+      unit: effect-sizes
+    comparison_ref: pa-vs-sa
+    outcome:
+      construct: Academic performance
+      source_language: academic performance
+      measure: 'Quantitative measure of student academic performance in each primary study: cognitive
+        knowledge (e.g. final test score) or skills (e.g. oral presentation performance)'
+      scale: Hedges' g; positive means peer-assessment works better than self-assessment
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the intervention, as measured in the primary studies
+    result:
+      measure_type: hedges_g
+      estimate: -0.065
+      standard_error: 0.144
+      p_value: '.65'
+      statistic: Z = -0.453
+      k:
+        value: 29
+        unit: effect-sizes
+      heterogeneity:
+        statistic: tau2
+        value: 0.208
+        interpretation: between-studies variance, X2 = 5.897, p < .05; within-study variance = 0.051,
+          X2 = 1.860, p = .173 (not significant)
+      publication_bias:
+        method: Funnel plot and three-level Egger regression test
+        finding: No indication of bias
+      model: Three-level random-effects model, outliers removed; 29 effect sizes in 13 studies
+      interpretation: No significant difference between peer- and self-assessment
+    moderators:
+      reported:
+        - variable: All moderators coded
+          relationship: None significant for the direct comparison
+          source_quote: None of the moderators was significant.
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: An overall effect of -0.065 was observed, which was not statistically different
+      from zero (SE = 0.144, Z =-0.453, p-value = .65; k = 29 within 13 studies).
+    source_location: Section 3.4
+
+  - id: screening-agreement
+    comparison_ref: coding-agreement
+    outcome:
+      construct: Inter-rater agreement
+      source_language: inter-rater agreement
+      measure: Two researchers independently screening a random 125 of the identified records
+      scale: percent
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during review
+    result:
+      measure_type: reliability
+      estimate: 91
+      reliability:
+        statistic: percent_agreement
+        over: raters
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: their inclusion decisions were compared, resulting in a 91% inter-rater agreement.
+    source_location: Section 2.2
+
+  - id: coding-agreement-percent
+    comparison_ref: coding-agreement
+    outcome:
+      construct: Inter-rater agreement
+      source_language: inter-rater agreement
+      measure: Two researchers independently coding a random 60 of the included records
+      scale: percent
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during review
+    result:
+      measure_type: reliability
+      estimate: 94
+      reliability:
+        statistic: percent_agreement
+        over: raters
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: resulting in a 94% inter-rater agreement.
+    source_location: Section 2.3
+
+not_yet_extracted:
+  - 'SA effect by study quality: moderate g = 0.246, weak g = 0.699, high g = 0.865 (k = 10), quoted
+    under the SA moderators'
+  - Second-round coding check, 97% agreement on 30 studies
+  - 'Share of negative effects: 22.79% of SA and 20.35% of PA interventions'
+  - Supplementary meta-regression tables (S2.1, S2.2 and following)

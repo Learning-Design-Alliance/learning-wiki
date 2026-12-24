@@ -62,8 +62,9 @@ Subscale t tests from Table 5: MI (t = 2.299, p = .025), DLE (t = 2.335, p = .02
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student-centered, problem-driven learning has a small, positive, heterogeneous effect on students' motivation compared to teacher-centered instruction (d = 0.498)](problem-driven-learning-small-positive-effect-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [PBL instruction significantly improved EFL learners' English reading comprehension compared with traditional reading instruction](pbl-significantly-improves-efl-reading-comprehension-taiwan-university.md) — related
 - [PBL participants reported spending significantly more weekly time reading English texts than non-PBL participants during the treatment](pbl-increases-out-of-class-reading-time.md) — related
 - [Reading comprehension was significantly positively correlated with active English learning attitudes in the PBL group but not in the non-PBL group](rc-attitude-correlation-pbl-only.md) — related

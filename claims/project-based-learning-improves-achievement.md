@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Project-based learning improves achievement
+title: "Project-based learning raises achievement on average in a meta-analysis and slightly in one large US trial, but a large English trial found no reliable effect"
 status: review
 generated:
   by: claude/unspecified
@@ -38,7 +38,7 @@ sources:
     rigour: 1
 ---
 
-# Project-based learning improves achievement
+# Project-based learning raises achievement on average in a meta-analysis and slightly in one large US trial, but a large English trial found no reliable effect
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r1`–`r2`, 1 quant-synthesis `r?` · `q3`–`q4` · `i0`–`i2`
@@ -85,18 +85,39 @@ In England, 24 secondary schools were randomly assigned to teach Year 7 pupils t
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does a real-world purpose (a project, a community need, a live event) improve learning beyond the product?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **8 distinct studies** (4 causal, 2 quant-synthesis, 1 review, 1 qualitative), `q2`–`q4`, 5 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does a real-world purpose (a project, a community need, a live event) improve learning beyond the product?* This table gathers the studies behind this claim and the 25 narrower claims that bear on it: **29 distinct studies** (20 causal, 6 quant-synthesis, 1 review, 1 qualitative, 1 design), `q2`–`q4`, 14 of 29 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Chen Yang 2019](https://doi.org/10.1016/j.edurev.2018.11.001) | q4 · quant-synthesis · r? | i2 · medium effect, d+=0.71 | this claim |
 | Saavedra et al. 2021 | q4 · causal · r2 | i1 · small effect, ES = 0.264 | this claim |
-| Menzies et al. 2016 | q3 · causal · r1 | i0 · no reliable effect, ES = -0.13 | this claim |
+| Menzies et al. 2016 | q3 · causal · r1 | i0 · no reliable effect, ES = -0.13; i1 | this claim; [A year of Learning through REAL Projects had no clear impact on Year 7 pupils' literacy at](pbl-real-projects-no-literacy-impact.md) (counts against) |
 | [Naval 2022](https://doi.org/10.3390/educsci12040240) | q2 · review · r2 | i? | [Service-learning is reported to improve students' self-efficacy, self-esteem and social re](service-learning-improves-civic-and-personal-outcomes.md) (supports) |
 | [Filges et al. 2022](https://doi.org/10.1002/cl2.1210) | q3 · quant-synthesis · r2 | i0 · pooled difference in self-esteem 0.13, not reliable | [Service-learning is reported to improve students' self-efficacy, self-esteem and social re](service-learning-improves-civic-and-personal-outcomes.md) (supports) |
 | [Rimm-Kaufman et al. 2021](https://doi.org/10.1016/j.appdev.2020.101236) | q3 · causal · r2 | i0 · d = 0.19 before adjustment, not reliable after it | [Service-learning is reported to improve students' self-efficacy, self-esteem and social re](service-learning-improves-civic-and-personal-outcomes.md) (supports) |
 | [Brozmanová Gregorová et al. 2024](https://doi.org/10.37333/001c.127553) | q2 · causal · r1 | i? | [Service-learning is reported to improve students' self-efficacy, self-esteem and social re](service-learning-improves-civic-and-personal-outcomes.md) (supports) |
 | [Miller & Li 2026](https://doi.org/10.1080/10508406.2025.2557896) | q2 · qualitative · r2 | i? | [Spontaneous responsiveness to real-world events in PBL can deepen student-directed inquiry](spontaneous-authenticity-in-pbl-deepens-student-directed-inquiry.md) (qualifies) |
+| [Mishra I and Orosz G 2026](https://doi.org/10.3389/feduc.2026.1695476) | q3 · causal · r1 | i2 | [Project-Based Learning outperformed Standards-Based Learning on the combined budgeting pos](pbl-outperformed-sbl-budgeting-posttest-middle-school.md) (supports) |
+| [Amangul Sagatbek 2024](https://doi.org/10.3390/educsci14121280) | q3 · causal · r1 | i? | [PBL produced significantly higher FCI mechanics achievement than traditional instruction i](pbl-fci-achievement-gain-high-school-physics.md) (qualifies) |
+| [Mahasneh 2018](https://doi.org/10.12973/iji.2018.11335a) | q2 · causal · r2 | i? | [Project-based learning produces significantly higher academic achievement than traditional](pbl-raises-achievement-24-percent-variance.md) (supports) |
+| [Mujiono 2023](https://doi.org/10.29333/iji.2023.16427a) | q3 · quant-synthesis · r2 | i2 | [Project-based learning has a moderate positive overall effect on English language proficie](pjbl-moderate-overall-effect-english-proficiency.md) (supports) |
+| [Santhosh 2023](https://doi.org/10.1007/s10956-023-10063-y) | q3 · quant-synthesis · r2 | i1 | [Informal STEM project-based learning shows a small-to-moderate positive effect on students](informal-pjbl-moderate-effect-learning-gains.md) (supports) |
+| [Sherzod Ramankulov 2026](https://doi.org/10.1038/s41598-026-55791-4) | q3 · quant-synthesis · r2 | i3; i? | [Meta-analysis of 15 STEM project-based learning studies finds a large pooled effect (d = 1](stem-pjbl-solar-energy-meta-analysis-large-effect.md) (supports); [Effects of STEM project-based learning vary widely across the 15 studies in a meta-analysi](stem-pjbl-solar-studies-heterogeneity.md) (qualifies) |
+| [Hariyanto 2023](https://doi.org/10.29333/iji.2023.16316a) | q2 · causal · r1 | i? | [In a two-class quasi-experiment, vocational students taught with the Entrepreneurship Lear](construction-project-model-achievement-beats-lecture.md) (supports) |
+| [Jiménez-Gaona Y and Vivanco-Galván O 2026](https://doi.org/10.3389/feduc.2026.1868066) | q2 · causal · r2 | i3; i? | [Two of three first-year bioscience sections taught mathematics with STEAM, project-based l](steam-pbl-df-biopolymer-intervention-improves-math-performance.md) (qualifies) |
+| [Kızkapan 2017](https://doi.org/10.12973/iji.2017.1013a) | q3 · causal · r1 | i? | [PBL produced no statistically significant post-test achievement difference compared with t](pbl-no-significant-achievement-effect-structure-properties-matter.md) (counts against) |
+| [Mustafa Çevik 2022](https://doi.org/10.29329/ijpe.2022.431.8) | q3 · quant-synthesis · r2 | i2 | [Project-based learning was the most frequently studied SEITLA approach but showed a modest](seitla-project-based-modest-effect.md) (supports) |
+| [Ton de Jong 2024](https://doi.org/10.1016/j.edurev.2024.100623) | q4 · causal · r? | i? | [Large randomized evaluations of project-based learning programs show advantages over tradi](project-based-learning-rct-advantage-traditional-instruction.md) (supports) |
+| [Gormally C. 2012](https://doi.org/10.1187/cbe.12-03-0026) | q3 · design · r3 | i? | [Project-based nonmajors students made significantly higher TOSLS learning gains than tradi](project-based-greater-tosls-gains.md) (supports) |
+| [Al-Barakat A 2026](https://doi.org/10.3389/fpsyg.2026.1880850) | q3 · causal · r2 | i3 | [Project-based environmental STEM learning raises kindergarten children's overall environme](stem-pbl-raises-kindergarten-environmental-knowledge.md) (supports) |
+| [Spirina Y 2025](https://doi.org/10.3389/feduc.2025.1668913) | q3 · causal · r2 | i3 | [PBL with professional cloud tools produced significantly higher post-test programming scor](cl-pbl-cloud-posttest-significant.md) (supports) |
+| [Rattikan Sarnkong 2025](https://doi.org/10.5539/jel.v14n4p136) | q3 · causal · r1 | i? | [Thai Grade 9 students learning IoT with project-based learning significantly outperformed ](pjbl-outperforms-conventional-teaching-iot-achievement.md) (supports) |
+| Shafaei 2015 | q3 · causal · r2 | i? | [PBL-taught Iranian EFL learners achieved significantly higher vocabulary recall (total pos](pbl-improves-efl-vocabulary-recall.md) (supports) |
+| [Santyasa 2020](https://doi.org/10.29333/iji.2020.13132a) | q2 · causal · r2 | i? | [PjBL students achieved higher physics achievement than DI students in a grade X quasi-expe](pjbl-higher-physics-achievement-than-di.md) (supports) |
+| [Rahardjanto 2019](https://doi.org/10.29333/iji.2019.12212a) | q2 · causal · r2 | i? | [Hybrid-PjBL produces significantly higher learning outcomes than lecture-based instruction](hybrid-pjbl-higher-learning-outcomes.md) (supports) |
+| [Shalanova 2026](https://doi.org/10.3390/educsci16111857) | q2 · causal · r1 | i3 | [Grade 11 students taught a geometrical optics unit via curriculum-integrated STEM PjBL sho](stem-pjbl-optics-higher-posttest-achievement.md) (supports) |
+| [Prtljaga 2017](https://doi.org/10.17810/2015.63) | q2 · causal · r1 | i? | [Project-method learners significantly outperformed control learners on the final test's ap](project-method-application-level-final-test.md) (supports) |
+| [Gerhátová 2021](https://doi.org/10.3390/educsci11090506) | q2 · causal · r1 | i? | [Third graders taught with project-based IBL and the INTe-L strategy scored significantly h](project-ibl-intel-posttest-significant-advantage.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -120,7 +141,7 @@ The two school-randomised trials found much less than the pooled average of 0.71
 ## Related Claims
 
 - [Active learning improves exam performance](../claims/active-learning-improves-exam-performance.md) — PBL is a structured form of active learning; this claim sets the broader baseline.
-- [Case-based learning improves exam performance](../claims/case-based-learning-improves-exam-performance.md) — a closely related inquiry format with a more bounded structure.
+- [In one college biology class, students scored higher on exam questions about topics taught with case studies than about topics taught with lectures and reading](../claims/case-based-learning-improves-exam-performance.md) — a closely related inquiry format with a more bounded structure.
 - [Collaborative learning improves outcomes](../claims/collaborative-learning-improves-outcomes.md) — most PBL designs are collaborative; conditions for effective collaboration apply.
 - [Authentic audiences improve student work](../claims/authentic-audiences-improve-student-work.md) — authentic products and audiences are a defining feature of PBL.
 - [Assessment for learning improves achievement](../claims/assessment-for-learning-improves-achievement.md) — formative assessment within projects is a plausible mechanism for achievement gains.

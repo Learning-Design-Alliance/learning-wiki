@@ -44,11 +44,12 @@ MANCOVA on Self-Regulatory Strategies Scale post-test scores in the 28-week quas
 
 ## Discussion
 
-
 ## Learner Variables
 - [Affect Regulation](../learner-variables/affect-regulation.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Sixth graders given formative self- or peer-assessment reported better self-regulation at posttest, and the gains persisted after the transition to secondary education](formative-assessment-self-regulation-gains-persist-transition.md) — the general claim this finding bears on, with the studies behind it
 - [A fifth-grade class taught with formative assessment reported more positive attitudes toward social studies than a comparison class](formative-assessment-improved-attitudes-toward-lesson.md) — related
 - [A fifth-grade class taught social studies with formative assessment for 28 weeks scored higher on the achievement post-test than a comparison class](formative-assessment-increased-achievement-fifth-grade-social-studies.md) — related
 - [Self-regulation based reading education significantly increases 5th graders' self-reported awareness and use of reading strategies relative to the current program](srl-reading-education-improves-reading-strategies.md) — related

@@ -45,8 +45,9 @@ One-way ANCOVA comparing posttest scores of experimental and control teachers in
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Sporadic, disconnected professional learning does not change practice long term, whereas well-structured programs can build differentiation skills with positive student outcomes](structured-professional-learning-builds-differentiation-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Project GIFT improved teachers' learning support practices for regular students relative to controls](project-gift-improved-learning-support-regular-students.md) — related
 - [Project GIFT marginally improved teachers' knowledge of gifted education relative to controls](project-gift-improved-teacher-knowledge-gifted-education.md) — related
 - [Project GIFT produced no improvement in teachers' attitudes toward school-based gifted education](project-gift-no-attitude-improvement.md) — related

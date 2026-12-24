@@ -43,8 +43,9 @@ Randomized controlled trial of 48 first- to third-year medical students at Vajir
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Deliberate practice students report significantly higher confidence and preparedness than conventional lecture students](deliberate-practice-higher-confidence-preparedness.md) — related
 - [Medical students at sites with simulation training scored higher on OSCE stations than those at sites with didactic lectures, in two year groups](simulation-higher-osce-scores-zhang.md) — a broader claim this one bears on
 - [Deliberate practice produces better overall competency grades than conventional lecture, with no clear failures and seven good passes versus five clear failures and none](deliberate-practice-better-overall-grades-trauma.md) — related

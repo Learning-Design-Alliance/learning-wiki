@@ -46,6 +46,8 @@ In the same experiment, 44 students randomly assigned to no cue, a circle cue or
 Problems in the article itself, found on checking this page against it: The printed eta squared for learning (0.008) does not follow from F(2, 41) = 1.092 (about 0.05); it repeats the value printed for saccade amplitude. Left as i?.
 
 ## Related Claims
+
+- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](signaling-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [In pre-recorded video instruction, showing where the teacher is looking guides learners' attention, but its effects on learning are inconsistent](pre-recorded-video-emme-eased-following-and-learning.md) — reports the opposite
 - [In a digital classroom, showing the teacher's eye movements in real time made students look closer to where the teacher was looking](real-time-emme-increased-gaze-following.md) — related
 - [The three groups did not differ significantly in prior knowledge, working memory capacity, spatial ability, learning motivation, or baseline eye-movement measures](control-variables-no-group-differences.md) — related

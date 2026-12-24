@@ -61,6 +61,25 @@ Comparison-treatment moderator analysis (Table 1). Small-group human instruction
 
 > "Indivi dual hum an instruction (i.e., hum an tutoring) appeared to offe r a small, non-significant advantage over the use of ITS."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does a computer or AI tutor teach as well as a human tutor, one to one or in a small group?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **10 distinct studies** (4 quant-synthesis, 3 review, 2 causal, 1 theoretical), `q1`–`q4`, 2 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Wenting Ma 2014](https://doi.org/10.1037/a0037123) | q4 · quant-synthesis · r3 | i2; i? | this claim |
+| [Olney 2025](https://doi.org/10.1007/978-3-031-98462-4_38) | q3 · causal · r1 | i? | [The ITS and human tutor conditions did not differ significantly at immediate or delayed po](guru-no-difference-human-tutors.md) (supports) |
+| [Curtis Northcutt 2026](https://doi.org/10.48550/arxiv.2609.28470) | q2 · causal · r2 | i? | [Pooled AI tutoring produces statistically equivalent GRE learning gains to expert human tu](pooled-ai-tutoring-equivalent-gre-learning-gains.md) (supports) |
+| [Graesser 2016](https://doi.org/10.1007/s40593-015-0086-4) | q3 · review · r2 | i? | [In one direct comparison on Newtonian physics, AutoTutor's learning gains were virtually e](autotutor-gains-equivalent-to-human-tutoring.md) (supports) |
+| [Nye 2014](https://doi.org/10.1007/s40593-014-0029-5) | q2 · review · r2 | i2; i? | [In WHY2 physics studies, AutoTutor outperformed read-textbook and no-materials controls an](why2-autotutor-physics-gains.md) (supports) |
+| [Benedict du Boulay 2015](https://doi.org/10.1007/s40593-015-0060-1) | q2 · review · r2 | i? | [VanLehn (2011) found step-based intelligent tutoring systems nearly as effective as averag](vanlehn-2011-step-based-its-nearly-average-human-tutors.md) (qualifies); [Classroom teaching plus sessions with GURU, a tutor modelled on expert teachers, gave lear](guru-evaluation-similar-gains-to-human-augmentation.md) (supports) |
+| [Cai Minhong 2026](https://doi.org/10.1186/s12909-026-10257-z) | q3 · quant-synthesis · r2 | i? | [AI-assisted surgical training shows no significant advantage over active human expert inst](ai-vs-active-expert-instruction-null.md) (supports) |
+| [Hanna Fouad et al 2026](https://doi.org/10.1186/s12909-026-09606-9) | q2 · quant-synthesis · r2 | i? | [AI tutoring yields a small, statistically significant improvement in expert-rated OSATS sc](ai-tutoring-small-osats-advantage-low-certainty.md) (qualifies) |
+| [Zawacki-Richter 2019](https://doi.org/10.1186/s41239-019-0171-0) | q2 · quant-synthesis · r? | i? | [A review reports a 2014 meta-analysis in which intelligent tutoring systems had a moderate](its-moderate-effect-less-than-human-tutoring.md) (qualifies) |
+| [VanLehn 2015](https://doi.org/10.1007/s40593-015-0056-x) | q1 · theoretical · r2 | i? | [Remediation-level advice matters: Why2-Atlas hints were less effective than human tutors w](why2-atlas-remediation-limit.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 ## Related Claims
@@ -68,10 +87,10 @@ Comparison-treatment moderator analysis (Table 1). Small-group human instruction
 - [A systematic literature review of intelligent tutoring systems asserts, citing one source, that students in personalized learning environments outperform peers in standardized settings](personalized-learning-outperforms-standardized-settings.md) — the general claim this finding bears on, with the studies behind it
 - [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — possibly the same claim (merge candidate)
 - [Learning with intelligent tutoring systems yields a moderate, statistically significant overall advantage in achievement over non-ITS modes of instruction](its-meta-analysis-overall-effect-0-41.md) — a broader claim this one bears on
-- [Intelligent tutoring systems show moderate learning benefits but are less effective than human tutoring](its-moderate-effect-less-than-human-tutoring.md) — possibly the same claim (merge candidate)
+- [A review reports a 2014 meta-analysis in which intelligent tutoring systems had a moderate effect on learning, smaller than human tutoring but larger than other instruction](its-moderate-effect-less-than-human-tutoring.md) — possibly the same claim (merge candidate)
 - [Meta-analytic evidence indicates intelligent tutoring systems yield positive learning outcomes compared with non-ITS conditions](its-meta-analytic-positive-outcomes.md) — possibly the same claim (merge candidate)
 - [The measured advantage of computer-based instruction over conventional teaching shrinks when the same teacher teaches both versions](cbi-advantage-shrinks-same-teacher-comparisons.md) — related
-- [AutoTutor's learning gains are virtually equivalent to those of 1-to-1 human tutoring in direct comparisons](autotutor-gains-equivalent-to-human-tutoring.md) — a narrower finding that bears on this claim
+- [In one direct comparison on Newtonian physics, AutoTutor's learning gains were virtually equivalent to those of one-to-one computer-mediated tutoring by experienced human tutors](autotutor-gains-equivalent-to-human-tutoring.md) — a narrower finding that bears on this claim
 - [Intelligent tutoring systems with dynamic student modeling increase learning gains over regular instruction](its-dynamic-modeling-effective.md) — possibly the same claim (merge candidate)
 - [ITS augmentation: meta-analyses find medium to large learning benefits of ITS over unsupported learning and small to medium gains over less adaptive computer-assisted learning](its-augmentation-benefits-over-unsupported-learning.md) — related
 - [Ma et al. (2014) meta-analysis: step-based ITSs outperformed no tutoring and large-group teacher-led instruction, but showed no differences against small-group or one-to-one human tutoring](ma-2014-its-beats-no-tutoring-large-group-not-small-or-one-to-one.md) — possibly the same claim (merge candidate)

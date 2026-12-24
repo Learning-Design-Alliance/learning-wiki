@@ -43,8 +43,9 @@ Random-effects moderator analysis of intervention duration. Table 4 reports g = 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Meta-analysis attributes a medium effect of ICT use on learning that dissipates and vanishes in studies assessing intervals longer than a year](ict-learning-medium-effect-vanishes-beyond-one-year.md) — the general claim this finding bears on, with the studies behind it
 - [mCSCL effects are larger in mathematics and science than in social studies and specific abilities](mcscl-domain-subject-moderator.md) — related
 - [mCSCL effects do not differ significantly by group size, though tetrads show the largest subgroup effect and dyads alone are not significant](mcscl-group-size-moderator.md) — related
 - [Effects of SRL scaffolds did not differ significantly by treatment duration, though 2–4 week studies had the largest mean effect](treatment-duration-moderates-scaffold-effects.md) — related

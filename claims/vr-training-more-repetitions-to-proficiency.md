@@ -43,8 +43,9 @@ The review's discussion states this qualification on its otherwise positive VR f
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Dry lab training is associated with higher post-test technical performance than virtual reality robotic training in the pooled meta-analysis](dl-higher-posttest-technical-performance-pooled.md) — the general claim this finding bears on, with the studies behind it
 - [Instructor feedback during VR laparoscopy training reduced time and repetitions to proficiency, but the no-feedback group achieved a higher final performance score](instructor-feedback-vr-training-mixed-effects.md) — related
 - [Multimodal feedback systems produced greater simulator score improvements than conventional feedback in basic robotic skills training](multimodal-feedback-outperforms-conventional.md) — related
 - [Several included studies found no significant difference between haptic VR and conventional dental training, rather than an advantage for VR](ir-dental-equivalence-mixed-findings.md) — related

@@ -63,8 +63,11 @@ Gain-score comparison in the same quasi-experiment: experimental group mean gain
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Three studies in a 20-article review reported higher achievement with problem-based learning, guided inquiry or cooperative learning than with traditional teaching or control groups](student-centred-methods-outperform-teacher-centred.md) — the general claim this finding bears on, with the studies behind it
+
+- [The 5E and related instructional models significantly improve pre-K–12 science achievement (g = 0.82)](5e-model-improves-science-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Undergraduate students taught organic chemistry with an analogy instructional strategy achieved significantly higher post-test scores than students taught by traditional lecture methods](analogy-strategy-improves-organic-chemistry-achievement.md) — related
 - [The 7E class's lead over the traditional class in science gains was significant among low- and average-intelligence students but not among high-intelligence students](7e-gains-vary-by-intelligence-level.md) — related
 - [Within the 7E experimental group, post-test achievement scores did not differ significantly among high, average, and low intelligence students](7e-posttest-no-difference-across-iq-groups.md) — related

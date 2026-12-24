@@ -43,6 +43,6 @@ Multiple regression using data from the IRS-supported group only (n = 51), who c
 Problems in the article itself, found on checking this page against it: Paired t values of 25.59 to 32.80 with n = 51 and Likert SDs near 0.8 need pretest-posttest correlations of about .95 or more over four weeks; implausibly high, though not impossible, and the partial eta squared values near .70 rest on it.
 
 ## Related Claims
-- [Teachers' technology acceptance follows the TAM: perceived usefulness, perceived ease of use, and attitude toward technology predict technology integration, moderated by organizational, technological, and individual factors](tam-predicts-teacher-technology-integration.md) — a broader claim this one bears on
+- [Reviews of teachers' technology acceptance name attitude towards technology most often, and perceived usefulness and ease of use less often](tam-predicts-teacher-technology-integration.md) — a broader claim this one bears on
 - [Perceived ease of use was the strongest predictor of both perceived usefulness (β = 1.02) and behavioral intention to use 3D Organon (β = 1.01)](ease-of-use-strongest-predictor-usefulness-intention.md) — related
 - [Including the moderating variables suggested in the literature increased the predictive validity of most of the eight models beyond their original specifications](moderator-extensions-increase-predictive-validity.md) — related

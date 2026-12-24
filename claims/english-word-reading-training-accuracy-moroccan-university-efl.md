@@ -44,12 +44,13 @@ Two selectively allocated groups tested before and after on a lexical decision t
 
 ## Discussion
 
-
 ## Learner Variables
 - [Decoding](../learner-variables/decoding.md) — outcome: measured as an outcome of the instruction studied
 - [Reading and Language](../learner-variables/reading-and-language.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Phonological-based instruction shows moderate median effects on non-word reading in primary-school EFL students, with all six comparisons significant](nonword-reading-moderate-effects-efl.md) — the general claim this finding bears on, with the studies behind it
 - [After word-level training, struggling Moroccan university learners respond more slowly to English words while a control group responds faster](english-word-reading-training-slower-responses-moroccan-efl.md) — related
 - [Training in English word recognition shows limited and inconsistently reported transfer to Arabic first-language word recognition in Moroccan university students](foreign-language-word-training-limited-transfer-to-arabic-l1.md) — related
 - [Systematic phonics outperforms unsystematic or no-phonics instruction on children's reading overall, but its advantage over whole-word teaching on novel words is untested in children and contested](phonics-instruction-outperforms-whole-word-for-generalization.md) — a broader claim this one bears on

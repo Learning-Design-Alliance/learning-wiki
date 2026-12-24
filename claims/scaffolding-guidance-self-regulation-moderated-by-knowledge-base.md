@@ -41,6 +41,22 @@ Meta-analytic moderator analysis comparing scaffolding types positioned on a sel
 
 > "Scaffolding types providing high levels of guidance are more effective for less advanced learners, whereas scaffolding types relying on high levels of self-regulation are more effective for advanced learners."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners who know less need more guidance than learners who know more?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (4 causal, 1 quant-synthesis, 1 associational, 1 design), `q2`–`q3`, 1 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Olga Chernikova 2020](https://doi.org/10.1007/s10648-019-09492-2) | q3 · quant-synthesis · r3 | i? | this claim |
+| [Hanna Grimm · Peter A. Edelsbrunner · Kornelia Möller 2023](https://doi.org/10.1007/s11251-022-09601-9) | q2 · causal · r2 | i? | [Prior knowledge predicted third-graders' posttest reasoning from irrelevant evidence in cl](scaffolds-mitigate-prior-knowledge-limit.md) (supports) |
+| [Bharat Anand 2026](https://doi.org/10.48550/arxiv.2605.18143) | q3 · causal · r2 | i? | [In one randomized working-paper experiment, conceptual-map scaffolding gave LLM-using novi](conceptual-map-scaffolding-reduces-novice-variance.md) (supports) |
+| [Hillary Dawkins 2017](https://doi.org/10.1103/physrevphyseducres.13.020117) | q2 · associational · r2 | i? | [Scaffolding does not preferentially benefit female students; apparent preferential gain is](scaffolding-gains-level-dependent-not-gender.md) (qualifies) |
+| [Rosemary Luckin & Benedict du Boulay 2016](https://doi.org/10.1007/s40593-015-0072-x) | q2 · design · r2 | i? | [In the Ecolab II evaluation, less able learners made the greatest learning gains](ecolab-ii-less-able-greatest-gains.md) (qualifies) |
+| Wu 2016 | q2 · causal · r2 | i? | [Direct scaffolding led to better hypotheses and conclusions in online inquiry than indirec](direct-scaffolding-outperforms-indirect-inquiry.md) (counts against) |
+| [Sarah Manlove 2007](https://doi.org/10.1007/s11409-007-9012-y) | q3 · causal · r2 | i3; i? | [Dyads given an empty planning and monitoring tool built better domain models than dyads gi](empty-pc-better-domain-models.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

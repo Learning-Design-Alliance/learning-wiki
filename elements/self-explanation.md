@@ -67,7 +67,7 @@ Self-explanation is the element in which learners explain to themselves why some
 
 ## The evidence by question
 - *Does prompting learners to explain what they study or solve improve their understanding, and on which outcomes?* [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [+S]
-- *When is self-explaining worth its extra time, and what can it cost compared with being given an explanation or practising retrieval?* [Self-explanation beats unguided studying for equal time, but instructional explanations, problem solving and retrieval practice can be equally or more effective](../claims/instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) [~M]
+- *When is self-explaining worth its extra time, and what can it cost compared with being given an explanation or practising retrieval?* [Self-explanation prompts beat unguided studying for equal time, but show no overall advantage over instructional explanations and can be weaker than repeated testing](../claims/instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) [~M]
 - *Which kinds of self-explanation prompt produce the best explanations and learning?* [The assisting self-explanation prompt effect: assisting prompts elicit high-quality self-explanations and deep understanding](../claims/assisting-self-explanation-prompt-effect.md) [+M]
 
 ## Related Elements

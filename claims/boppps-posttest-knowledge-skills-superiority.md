@@ -47,6 +47,10 @@ Between-group independent t-test comparison in a two-group pre-test–post-test 
 Problems in the article itself, found on checking this page against it: Control-group skill post-test differs between Table 2 (51.67 ± 6.68) and Table 3 (52.60 ± 4.79), and the pre-test p values do not fit their d values (d = 0.24 with p = 0.691; d = 0.07 with p = 0.351); the article also calls participants 'randomized' although allocation was non-random. The large skill difference holds with either table.
 
 ## Related Claims
+
+- [BOPPPS teaching significantly improves skill scores compared with lecture-based learning in Chinese medical education (SMD 1.15)](boppps-improves-skill-scores-vs-lbl.md) — the general claim this finding bears on, with the studies behind it
+
+- [BOPPPS teaching significantly improves final knowledge examination scores compared with LBL with a large effect (SMD 1.56)](boppps-improves-knowledge-examination-scores-vs-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [After baseline adjustment, the BOPPPS group scored significantly higher than controls on all three pre-anesthesia care skill subscales](boppps-skill-subscale-posttest-gains.md) — a narrower finding that bears on this claim
 - [The BOPPPS advantage in knowledge and skills remained statistically significant after ANCOVA adjustment for baseline scores](ancova-adjusted-boppps-effects.md) — a narrower finding that bears on this claim
 - [The BOPPPS group improved 26.47 points more than controls on a standardized composite of knowledge and skill scores](boppps-total-score-improvement.md) — a narrower finding that bears on this claim

@@ -26,8 +26,8 @@ Self-monitoring is the element in which learners track their own attention, beha
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Self Monitoring Improves On Task Behavior](../claims/self-monitoring-improves-on-task-behavior.md) [+S]
-- [Self Assessment Accuracy Is Low Without Training](../claims/self-assessment-accuracy-is-low-without-training.md) [+M]
+- [In small single-case studies, self-monitoring prompted by an app or vibrating device improves the on-task behaviour of school students, many of them with or at risk for disabilities](../claims/self-monitoring-improves-on-task-behavior.md) [+S]
+- [Students' self-assessments vary widely in accuracy, and studying modeled examples of self-assessment makes them more accurate](../claims/self-assessment-accuracy-is-low-without-training.md) [+M]
 - [Prior Knowledge Needed For Accurate Self Assessment](../claims/prior-knowledge-needed-for-accurate-self-assessment.md) [~M]
 - [Metacognitive strategy instruction, which includes comprehension monitoring, improves academic performance by a medium amount, and in one non-randomised study comprehension-monitoring training raised low achievers' reading scores](../claims/self-monitoring-comprehension-improves-learning.md) [+M]
 - [Scaffolded drawing showed no significant advantage over drawing from scratch for absolute monitoring accuracy](../claims/scaffolded-drawing-no-better-than-scratch-absolute-monitoring.md) [~W]
@@ -49,9 +49,9 @@ Self-monitoring is the element in which learners track their own attention, beha
 - [Fifth-graders taught Social Studies with self-monitoring strategies differed significantly from a formal-curriculum group on a self-monitoring post-test, which the authors read as scores closer to the scale's ideal value](../claims/self-monitoring-strategies-improve-self-monitoring-levels.md) [+W] — attached 2026-11-01 from Arslantas et al. (2017), which proposed "Set of self-monitoring strategies for Social Studies lessons (checklists, rubrics, self-created graphics, self-evaluation)"; tests this page's relationship.
 
 ## The evidence by question
-- *Does having learners record their own on-task behaviour at set intervals improve that behaviour, and for whom?* [Self Monitoring Improves On Task Behavior](../claims/self-monitoring-improves-on-task-behavior.md) [+S]
+- *Does having learners record their own on-task behaviour at set intervals improve that behaviour, and for whom?* [In small single-case studies, self-monitoring prompted by an app or vibrating device improves the on-task behaviour of school students, many of them with or at risk for disabilities](../claims/self-monitoring-improves-on-task-behavior.md) [+S]
 - *Does teaching learners to check their own work during a task improve their performance on it?* [Metacognitive strategy instruction, which includes comprehension monitoring, improves academic performance by a medium amount, and in one non-randomised study comprehension-monitoring training raised low achievers' reading scores](../claims/self-monitoring-comprehension-improves-learning.md) [+M]
-- *Can learners' own monitoring be trusted, and can it be trained?* [Self Assessment Accuracy Is Low Without Training](../claims/self-assessment-accuracy-is-low-without-training.md) [~S]
+- *Can learners' own monitoring be trusted, and can it be trained?* [Students' self-assessments vary widely in accuracy, and studying modeled examples of self-assessment makes them more accurate](../claims/self-assessment-accuracy-is-low-without-training.md) [~S]
 
 ## Related Elements
 - [Progress Tracking](progress-tracking.md)

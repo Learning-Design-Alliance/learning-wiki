@@ -43,7 +43,7 @@ sources:
 # Strengths-based Approach
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 27 claims (15 for, 10 mixed, 2 against) · 34 studies (10 review, 7 qualitative, 6 causal, 4 theoretical, 3 associational, 2 quant-synthesis, 2 design), `q1`–`q4` · 2 of 34 report an effect size · 19 claims rest on one study
+> **Evidence** · 27 claims (15 for, 10 mixed, 2 against) · 35 studies (10 review, 7 qualitative, 6 causal, 4 theoretical, 3 associational, 3 design, 2 quant-synthesis), `q1`–`q4` · 2 of 35 report an effect size · 18 claims rest on one study
 
 ## Conditional relationship
 
@@ -131,6 +131,7 @@ Learners, settings and outcomes differ across these claims (Dutch secondary stud
 
 - *Does how a teacher reads a learner, by deficits or by strengths, shape the teacher's expectations, and do those expectations bear on the learner's later performance?* [Teacher expectation bias predicted students' later performance in three correlational studies, for up to five years in a Dutch secondary cohort, though not in reading in a United States cohort](../claims/teacher-expectation-effects-on-achievement.md) [+M]
 - *Does crediting a learner's success to the person, rather than to what they did, change how they respond to later difficulty?* [Praise for intelligence, rather than for effort, after success undermines children's motivation and performance after a later failure](../claims/feedback-praise-reduces-learning.md) [-S]
+- *Does learning about learners' homes and communities change how educators read their students?* [Teachers who took part in funds of knowledge household research are reported to have come to view their minority students as competent and to have raised their expectations of them.](../claims/funds-of-knowledge-research-raises-teacher-expectations.md) [+W]
 
 ## Further evidence, not yet read against this model
 

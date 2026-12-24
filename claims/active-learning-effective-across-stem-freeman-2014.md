@@ -70,7 +70,7 @@ The commentary reports that Freeman et al.'s 2014 meta-analysis "summarized 225 
 ## Related Claims
 
 - [Active learning and inclusive practices are associated with better outcomes and reduced equity gaps, though evidence is contested and uptake remains low](active-learning-reduces-equity-gaps-contested.md) — a broader claim this one bears on
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — possibly the same claim (merge candidate)
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — possibly the same claim (merge candidate)
 - [Active learning's performance benefits hold across all STEM disciplines](active-learning-benefits-hold-across-stem-disciplines.md) — a narrower finding that bears on this claim
 - [Astro 101 students achieve similar learning gains regardless of institution type, class size, or background (as reported by the chapter, citing Prather et al. 2009)](astro101-similar-gains-regardless-institution-type.md) — a narrower finding that bears on this claim
 - [Active learning produces better student outcomes than lecture across STEM, including lower failure rates and higher test performance](active-learning-superior-to-lecture-stem.md) — related

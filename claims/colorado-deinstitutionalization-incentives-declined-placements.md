@@ -45,8 +45,9 @@ Descriptive policy case study of Colorado's deinstitutionalization effort in Sec
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom placement was highly stable across K–3, with no children moving between autism-labeled and inclusive settings, and initial placement was driven by district policy rather than child characteristics](placement-stability-district-policy-driven.md) — the general claim this finding bears on, with the studies behind it
 - [Tacoma, which moved special programs from a separate school into regular schools, reported only two out-of-district placements in twenty years](progressive-inclusion-limited-out-of-district-placements.md) — related
 - [Inconsistent terminology across agencies and restrictive data-sharing rules are central barriers to identifying and serving highly mobile youth in both states](terminology-and-data-sharing-barriers-hmy.md) — related
 - [Formal partnerships enhanced interagency collaboration but required time to form, service benchmarks, and regular communication](promise-formal-partnerships-enhance-collaboration-with-conditions.md) — related

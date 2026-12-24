@@ -47,4 +47,4 @@ Additional analyses repeating the models separately for each relationship type w
 ## Related Claims
 - [Closeness to parents and school friends before and during the transition predicts higher subsequent school satisfaction and lower school stress](closeness-parents-friends-predict-school-wellbeing.md) — related
 - [Closeness to parents and friends before the transition indirectly promotes subsequent academic achievement through increased school satisfaction after the transition](closeness-promotes-achievement-via-school-satisfaction.md) — related
-- [Conflict with teachers after the transition directly undermines subsequent academic achievement, and low achievement predicts increased later conflict with teachers](teacher-conflict-undermines-achievement.md) — related
+- [Conflict with teachers after a school transition predicts lower later achievement, and low achievement predicts more later conflict, while closeness to teachers has no unique effect on later achievement or well-being](teacher-conflict-undermines-achievement.md) — related

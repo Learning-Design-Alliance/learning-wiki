@@ -62,8 +62,9 @@ Same experiment, generalization problems at next-day follow-up: significant cond
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Gestures accompanying speech have a moderate, beneficial effect on comprehension of verbal information, whether produced or observed by a learner.](gesture-accompanying-speech-moderately-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Performance trajectories diverge over time: the simultaneous condition improves after instruction while sequential conditions hold or decline](condition-by-time-interaction-gesture-timing.md) — related
 - [Simultaneous speech-and-gesture instruction increases children's spoken use of the conceptual Equalizer strategy, which post-hoc mediates lasting learning](eq-strategy-use-mediation-simultaneous-gesture.md) — related
 - [Using two modalities per se does not drive the benefit: sequential speech-then-gesture instruction performed no better than speech-only instruction](multiple-modalities-alone-insufficient.md) — related

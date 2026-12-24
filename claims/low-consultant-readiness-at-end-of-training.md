@@ -47,4 +47,4 @@ Self-reported readiness survey item completed by 105 neonatal trainees. The arti
 ## Related Claims
 - [Trainee ANPs report feeling underprepared for personality disorder consultations, particularly around assessment, diagnosis and intervention.](anps-feel-underprepared-for-pd-consultations.md) — related
 - [Trainee ANPs frequently rely on specialist mental health colleagues due to gaps in their own training, which risks fragmenting care and reducing ANP scope of practice.](reliance-on-specialist-mental-health-colleagues.md) — related
-- [Trainees feel more ready to cascade MECC training when delivery fulfils their role and goals they helped set, and many attendees are not prepared to become trainers](preparedness-role-goals-mecc-cascade.md) — related
+- [People trained to pass on MECC training feel readier to deliver it when it fits their role and strategic goals, and are less motivated by goals imposed on them](preparedness-role-goals-mecc-cascade.md) — related

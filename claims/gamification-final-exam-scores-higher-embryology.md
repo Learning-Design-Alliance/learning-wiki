@@ -45,6 +45,8 @@ Learning-level comparison in the quasi-experiment: independent-samples t-test of
 Problems in the article itself, found on checking this page against it: Table 4's t = 8.79 does not follow from its own means, SDs and group sizes (17.32, 0.99, n=122 against 15.68, 1.02, n=143 give t of about 13.2). The direction and significance do not change.
 
 ## Related Claims
+
+- [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [At the behavior level, most enrolled students engaged with the gamification platform, and more extensive platform use with higher game scores was associated with better final exam scores](platform-usage-associated-with-final-exam-scores.md) — related
 - [Gamification-group students reported positive game-user satisfaction, with Enjoyment and Visual Aesthetics the highest-rated GUESS domains](guess-satisfaction-enjoyment-visual-aesthetics-highest.md) — related
 - [Adding Kahoot and TikTok to traditional teaching raised final exam scores by 12.9% in a radiation oncology course for third-year medical students](kahoot-tiktok-raised-radiotherapy-exam-scores.md) — related

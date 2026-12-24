@@ -45,4 +45,4 @@ The review reports mixed evidence for explicit CVS instruction efficacy: support
 
 
 ## Related Claims
-- [Direct instruction's advantages do not persist over the longer term](direct-instruction-advantages-vanish-long-term.md) — related
+- [Direct instruction is neither necessary nor sufficient for lasting learning, and problem-based learning does better on long-term retention, in the studies one article reports](direct-instruction-advantages-vanish-long-term.md) — related

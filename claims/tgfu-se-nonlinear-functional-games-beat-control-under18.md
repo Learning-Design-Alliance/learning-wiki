@@ -69,6 +69,8 @@ Problems in the article itself, found on checking this page against it: Table 4 
 
 ## Related Claims
 
+- [Sport Education and Traditional Teaching both increase students' learning outcomes, but higher values are observed when Sport Education is implemented](sport-education-higher-learning-gains-than-traditional-teaching.md) — the general claim this finding bears on, with the studies behind it
+
 - [In the adolescent subgroup network, Functional games had the highest P-score (0.830; SMD 2.568), but rankings differed by age stratum and inconsistency remained significant](adolescent-subgroup-functional-games-highest.md) — related
 - [Cooperative learning's top rank in the broad network rests entirely on a single visual-motor integration study and disappears when that study is removed](cooperative-rank-single-study-artifact.md) — related
 - [Standalone serious games show large, relatively consistent effects on knowledge acquisition compared with other gamification categories](serious-games-consistent-knowledge-effects.md) — related

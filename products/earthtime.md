@@ -29,7 +29,7 @@ EarthTime is an interactive geospatial data-visualization platform developed and
 - **EarthTime data visualizations provide interactive, time-lapse representations of large data sets for classroom discovery**: EarthTime, from the CREATE Lab, is a data-visualization technology used in the session to let students watch satellite time-lapse imagery of places such as Las Vegas, Lake Mead, and Dubai. The deck states the lab "provides interactive and visual representations of large data sets which reveal patterns that encourage discovery and facilitate communication." Teachers slow the playback, hone in on small areas, and capture gifs of change over time. (Computational Thinking Boosters: Data et al. (2020))
 
 ### Claims
-- [Multimedia Principle Improves Learning](../claims/multimedia-principle-improves-learning.md) [+M]
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](../claims/multimedia-principle-improves-learning.md) [+M]
 
 ## Related Products and Programmes
 
@@ -65,7 +65,7 @@ EarthTime, from the CREATE Lab, is a data-visualization technology used in the s
 
 ## Claims
 
-- [Multimedia Principle Improves Learning](../claims/multimedia-principle-improves-learning.md) [+M]
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](../claims/multimedia-principle-improves-learning.md) [+M]
 
 ## Related Elements
 

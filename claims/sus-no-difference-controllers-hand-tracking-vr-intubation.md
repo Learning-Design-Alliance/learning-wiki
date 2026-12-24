@@ -43,8 +43,9 @@ Quasi-experiment with 30 medical students in clinical training, 15 per group, us
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Technology acceptance was high for both VR variants, with the simpler controller-based VRlow rated significantly easier and more enjoyable than the hand-tracking VRhigh](vrlow-higher-technology-acceptance-than-vrhigh.md) — the general claim this finding bears on, with the studies behind it
 - [Interaction time per procedure does not differ significantly between controller and hand-tracking input across all seven VR intubation procedures](interaction-time-no-difference-vr-procedures.md) — related
 - [No statistically significant difference in usability ratings between the Oculus Quest controller and Oculus Quest hand tracking in a 13-participant study with 51% statistical power](quest-controller-vs-hand-tracking-sus-null.md) — related
 - [USEQ usefulness, ease of use, ease of learning, and satisfaction do not differ between controller and hand-tracking input](useq-no-difference-vr-intubation-input.md) — related

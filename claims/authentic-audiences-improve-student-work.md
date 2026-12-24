@@ -83,7 +83,7 @@ A review of research on the cognitive and social processes of writing, conceptio
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does writing or presenting for a real reader beyond the teacher-as-grader improve the product?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **9 distinct studies** (3 causal, 2 design, 2 qualitative, 1 review, 1 theoretical), `q1`–`q3`, 0 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does writing or presenting for a real reader beyond the teacher-as-grader improve the product?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **12 distinct studies** (5 causal, 2 review, 2 design, 2 qualitative, 1 theoretical), `q1`–`q3`, 1 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -96,6 +96,9 @@ A review of research on the cognitive and social processes of writing, conceptio
 | [Jiaojiao Zhao 2026](https://doi.org/10.48550/arxiv.2606.09041) | q1 · qualitative · r1 | i? | [Two undergraduates who presented a prototype to community partners reported pressure to ma](community-presentation-created-accountability-pressure.md) (supports) |
 | [Sturgill 2014](https://doi.org/10.20343/teachlearninqu.2.1.81) | q2 · causal · r1 | i? | [Public versus private reflection shows mixed results: private journal paragraphs were more](public-vs-private-reflection-mixed.md) (qualifies) |
 | [Kahn & Hall 2026](https://doi.org/10.1080/10508406.2026.2624531) | q2 · design · r2 | i? | [Personal connection to data supports critical data-literacy stance-taking](personal-connection-to-data-supports-critical-data-literacy-stance-taking.md) (qualifies) |
+| [Kingir 2013](https://doi.org/10.12973/eurasia.2013.922a) | q2 · causal · r2 | i2 | [Writing scores differed significantly by audience, with younger-student letters rated high](writing-scores-differ-by-audience.md) (supports) |
+| [Carlos R. del Blanco 2018](https://doi.org/10.48550/arxiv.1810.05421) | q2 · review · r3 | i? | [In a review of student blogging, the studies of writing agreed that students' writing impr](blogging-improved-writing-skills-writer-identities.md) (qualifies) |
+| [Hajar Kashani 2013](https://doi.org/10.5539/elt.v6n10p202) | q3 · causal · r2 | i? | [Blogging and pen-and-paper groups show no significant difference in posttest overall essay](blogging-pen-paper-no-posttest-overall-difference.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -114,7 +117,7 @@ A review of research on the cognitive and social processes of writing, conceptio
 - [Collaborative Writing Improves Text Quality](collaborative-writing-improves-text-quality.md) — socially embedded writing contexts improve products
 - [Assessment for Learning Improves Achievement](assessment-for-learning-improves-achievement.md) — real audiences supply meaningful feedback that drives revision
 - [Case-Based Learning Improves Exam Performance](case-based-learning-improves-exam-performance.md) — authentic problems and audiences both situate work in real contexts
-- [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — related
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — related
 - [Self-assessing against a rubric improved the quality of student work in two non-randomised studies, one of which also found more stress and performance-avoidance](rubrics-improve-student-work.md) — related
 - [The article argues extrinsic rewards such as grades can reduce intrinsic motivation and should be phased out](extrinsic-rewards-undermine-intrinsic-motivation-argument.md) — related
 - [Student-centered writing environments are argued to lower anxiety, increase confidence, and provide natural language contexts](student-centered-environments-lower-anxiety-increase-confidence.md) — related

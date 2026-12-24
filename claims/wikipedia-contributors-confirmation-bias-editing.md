@@ -45,8 +45,9 @@ The review reports a large-scale observational log analysis in which Jirschitzka
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Prior belief significantly biased argument evaluations, with a mean standardized prior-belief beta weight of .151 significantly different from zero](prior-belief-bias-aet.md) — the general claim this finding bears on, with the studies behind it
 - [Articles edited by more heterogeneous contributors are more balanced, indicating productive friction that counters polarization](heterogeneous-contributors-balance-articles.md) — related
 - [Three big data methods—text classification, cluster analysis, and social network analysis—can each yield insights into learning in mass collaboration](three-big-data-methods-insights-mass-collaboration.md) — a broader claim this one bears on
 - [New Wikipedia knowledge emerges around pivotal articles: high-centrality articles within domains and high-betweenness boundary-spanning articles between domains](new-knowledge-at-pivotal-central-boundary-articles.md) — related

@@ -41,6 +41,24 @@ Secondary meta-analysis including only studies with clearly defined low-achievin
 
 > "The mean effect size was large for low-achieving students (g = 2.019; k = 5) and moderate for high-achieving students (g = 0.610; k = 4), even though the between-groups differences did not reach statistical significance (p = 0.261)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do organizers and diagrams help weaker students more than stronger ones?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **9 distinct studies** (5 causal, 3 quant-synthesis, 1 review), `q2`–`q3`, 2 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Dimitris Anastasiou · Clare Nangsin Wirngo · Pantelis Bagos 2024](https://doi.org/10.1007/s10648-024-09877-y) | q3 · quant-synthesis · r2 | i? | this claim |
+| [Davenport et al. 2007](https://doi.org/10.22318/icls2008.1.191) | q2 · causal · r2 | i? | [Framework-designed molecular diagrams significantly improved open-ended transfer performan](framework-diagrams-benefit-lowest-performers.md) (supports) |
+| [Bharat Anand 2026](https://doi.org/10.48550/arxiv.2605.18143) | q3 · causal · r2 | i? | [In one randomized working-paper experiment, conceptual-map scaffolding gave LLM-using novi](conceptual-map-scaffolding-reduces-novice-variance.md) (qualifies) |
+| Eylon 1979 | q2 / q3 · causal · r2 | i? | [In one physics experiment, the hierarchical-organization advantage was significant for med](ability-moderates-hierarchical-organization-benefit.md) (qualifies) |
+| Alvermann 1981 | q3 · causal · r2 | i? | [In one physics experiment, the hierarchical-organization advantage was significant for med](ability-moderates-hierarchical-organization-benefit.md) (qualifies) |
+| [Amadieu et al. 2009](https://doi.org/10.1016/j.chb.2008.12.017) | q3 · causal · r2 | i2 · medium effect for low prior knowledge learners, Cohen's d = 0.67 | [In one physics experiment, the hierarchical-organization advantage was significant for med](ability-moderates-hierarchical-organization-benefit.md) (qualifies) |
+| [Luiten et al. 1980](https://doi.org/10.3102/00028312017002211) | q3 · quant-synthesis · r? | i1 · small effect, mean ES=0.21 on learning | [Advance organizers produce a small average learning benefit, larger for high-ability than ](advance-organizers-improve-learning.md) (qualifies) |
+| [Stone 1983](https://doi.org/10.1080/00220973.1983.11011862) | q3 · quant-synthesis · r? | i? | [Advance organizers produce a small average learning benefit, larger for high-ability than ](advance-organizers-improve-learning.md) (qualifies) |
+| [Mayer 1979](https://doi.org/10.3102/00346543049002371) | q2 · review · r? | i? | [Advance organizers produce a small average learning benefit, larger for high-ability than ](advance-organizers-improve-learning.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

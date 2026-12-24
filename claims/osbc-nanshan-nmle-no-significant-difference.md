@@ -44,4 +44,6 @@ Wilcoxon rank sum test of NMLE module, level, theory, skill and total scores bet
 Problems in the article itself, found on checking this page against it: In the gender and grade subgroup results the paired medians are labelled "Clinical Medicine" and "Nanshan" where the two genders or two grades belong, so those printed medians cannot be assigned to a group from the text; only the stated directions are usable.
 
 ## Related Claims
+
+- [Multidisciplinary integration of basic science courses improved pharmacology understanding, retention and performance](multidisciplinary-integration-pharmacology-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [Nanshan (organ system-based curriculum) students scored significantly higher than traditional clinical medicine students on the OSCE Medical History Collection and Physical Examination modules](osbc-nanshan-higher-osce-history-physical-exam.md) — related

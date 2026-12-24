@@ -43,8 +43,9 @@ ANCOVA on posttest scores of 95 junior nursing students (PPBL = 30, HPBL = 30, C
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Problem-based learning tends to help students apply and explain knowledge more than lectures do, while its effect on basic knowledge ranges from none or negative to positive across studies](pbl-null-basic-knowledge-positive-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [At delayed posttest, PBL groups retained better overall and higher-order performance, and HPBL alone outperformed lecturing on lower-order performance](delayed-posttest-retention-advantage-pbl.md) — related
 - [No significant difference among PPBL, HPBL, and lecturing groups on lower-order performance at posttest](no-posttest-difference-lower-order-performance.md) — related
 - [Performance declined from posttest to delayed posttest in all groups, but the decline was greater for the lecturing group, whose instructional efficiency fell while PBL groups' rose](time-by-strategy-interaction-retention.md) — related

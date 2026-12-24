@@ -43,8 +43,9 @@ D studies stratified by PGY estimated the minimum procedures needed for an index
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Performance assessments need a relatively large number of tasks to meet traditional generalizability standards](many-tasks-needed-performance-assessment-generalizability.md) — the general claim this finding bears on, with the studies behind it
 - [A substantial portion of trainees are assessed on too few procedures for reliable evaluation: 10.9% with only 1 procedure and 52.0% with fewer than 10 unique procedures over 5 years](insufficient-procedure-sampling-in-practice.md) — related
 - [A six-station sport medicine OSCE showed high reliability and construct validity, with senior residents outscoring junior residents](dwyer-sem-osce-reliability-validity.md) — related
 - [More senior trainees outperform junior residents on first attempt at simulated durotomy repair, supporting the simulator's validity](senior-surgeons-outperform-juniors-first-attempt-durotomy-simulator.md) — related

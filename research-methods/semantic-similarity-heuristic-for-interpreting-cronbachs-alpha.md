@@ -22,7 +22,7 @@ The article proposes a heuristic for judging when Cronbach's alpha can be read a
 - **Semantic similarity heuristic: alpha indicates reliability to the degree that test items are semantically similar**: The article proposes a heuristic for judging when Cronbach's alpha can be read as a reliability index: researchers should examine how semantically similar a test's items are. When items vary only in wording but not content, as in the Satisfaction with Life Scale, wording variation cancels measurement error across items and alpha is meaningful. The article states: "a good heuristic is to examine semantic similarity among items: the higher the similarity, the more accurately alpha indicates reliability." For knowledge tests, whose items tap different facets, the heuristic signals that alpha should not be read as reliability. (Peter A. Edelsbrunner et al. (2025))
 
 ### Claims
-- [Cronbach's alpha does not generally indicate the reliability of knowledge tests because knowledge is a heterogeneous construct](../claims/alpha-not-reliability-knowledge-tests.md) [+M]
+- [A commentary argues that a low Cronbach's alpha on a test of heterogeneous knowledge need not mean high measurement error](../claims/alpha-not-reliability-knowledge-tests.md) [+M]
 
 ## Related Research Methods
 -

@@ -43,8 +43,9 @@ ANOVA on the discrimination difference score in the same N = 305 randomized expe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interventions to improve monitoring accuracy in problem-solving tasks have a small positive overall effect (g = 0.25)](monitoring-accuracy-interventions-small-positive-effect-problem-solving.md) — the general claim this finding bears on, with the studies behind it
 - [Feedback training on monitoring did not change kindergarteners' ability to tell their correct from their incorrect answers between pretest and posttest](discrimination-unchanged-after-training.md) — related
 - [Monitoring discrimination and overconfidence improve with age between kindergarten and second grade](monitoring-accuracy-improves-kindergarten-to-second-grade.md) — related
 - [Neither monitoring feedback nor performance feedback improved kindergarteners' monitoring accuracy relative to an active control](feedback-training-no-improvement-kindergarten-monitoring-accuracy.md) — related

@@ -62,8 +62,9 @@ Null comparisons of active workstations versus traditional desks on exam scores;
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In-classroom physical activity breaks show no significant effect on primary school children's mathematics performance](icpab-no-effect-mathematics.md) — the general claim this finding bears on, with the studies behind it
 - [Behavioral engagement findings from classroom physical activity breaks are inconclusive](pa-breaks-behavioral-engagement-inconclusive.md) — related
 - [Evidence on selective attention from classroom physical activity breaks is inconclusive, with one study reporting a negative effect](pa-breaks-selective-attention-inconclusive.md) — related
 - [Classroom physical activity breaks show strong evidence of improving positive academic emotions in university students](pa-breaks-positive-emotions-strong-evidence.md) — related

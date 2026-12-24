@@ -1,0 +1,226 @@
+{
+  "principle": "patterns/story-based-lesson-cycle",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "digital-story-high-positive-effect-academic-achievement",
+      "question": "Do students learn more in lessons built on digital stories or media they make than in ordinary lessons?",
+      "members": [
+        [
+          "video-production-experiential-teaching-improves-theoretical-knowledge",
+          "+"
+        ],
+        [
+          "digital-posters-improve-efl-reading-comprehension",
+          "+"
+        ],
+        [
+          "podcast-listening-comprehension-gain-saudi-efl",
+          "+"
+        ],
+        [
+          "odst-authentic-listening-comprehension-gains",
+          "+"
+        ],
+        [
+          "podcasting-co-creation-outperformed-previous-years",
+          "+"
+        ],
+        [
+          "dst-flipped-classroom-improved-physics-achievement",
+          "~"
+        ],
+        [
+          "digital-storytelling-math-posttest-no-significant-difference",
+          "-"
+        ],
+        [
+          "ppt-games-no-performance-difference-studies",
+          "-"
+        ],
+        [
+          "dstnca-skills-knowledge-mixed-effects",
+          "-"
+        ],
+        [
+          "eds-higher-posttest-mean-economics",
+          "~"
+        ],
+        [
+          "ai-sbl-posttest-cognitive-gains",
+          "+"
+        ],
+        [
+          "digital-storytelling-math-delayed-posttest-no-significant-difference",
+          "-"
+        ],
+        [
+          "ds-posttest-tema3-higher-control",
+          "+"
+        ],
+        [
+          "talking-story-books-manova-omnibus-significant",
+          "+"
+        ],
+        [
+          "genai-storytelling-higher-engagement-and-cross-cultural-outcomes",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "narrative-advantage-over-expository-meta-analysis",
+      "question": "Do learners understand and remember more from a narrative than from an expository text?",
+      "members": [
+        [
+          "narrative-instruction-higher-transfer-biology",
+          "+"
+        ],
+        [
+          "narrative-expository-no-recall-understanding-difference",
+          "-"
+        ],
+        [
+          "prior-knowledge-moderates-narrative-effectiveness",
+          "~"
+        ],
+        [
+          "third-graders-narrative-advantage",
+          "+"
+        ],
+        [
+          "expository-comprehension-better-than-narrative",
+          "-"
+        ],
+        [
+          "story-advantage-persists-three-weeks",
+          "+"
+        ],
+        [
+          "text-genre-free-recall-interaction",
+          "~"
+        ],
+        [
+          "llm-stories-improve-non-native-comprehension",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "dialogic-reading-style-moderates-word-learning",
+      "question": "Do children learn more words when word teaching and talk are built into a story than from the story alone?",
+      "members": [
+        [
+          "embedded-lessons-vocabulary-gains-story-friends",
+          "+"
+        ],
+        [
+          "storybook-exposure-alone-little-learning",
+          "+"
+        ],
+        [
+          "story-friends-large-vocabulary-gains",
+          "+"
+        ],
+        [
+          "embedded-read-aloud-improves-receptive-vocabulary",
+          "+"
+        ],
+        [
+          "scaffolding-storytelling-better-word-learning-in-person",
+          "+"
+        ],
+        [
+          "dictionary-support-improves-word-explanation",
+          "+"
+        ],
+        [
+          "no-distal-language-effects-ppvt-celf",
+          "~"
+        ],
+        [
+          "comparable-vocabulary-gains-across-storytelling-conditions",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "embedded-read-aloud-improves-oral-comprehension",
+      "question": "Do questions and lessons built into a story improve young children's understanding of stories?",
+      "members": [
+        [
+          "embedded-read-aloud-no-inferential-comprehension-gain",
+          "~"
+        ],
+        [
+          "story-friends-modest-comprehension-effects",
+          "~"
+        ],
+        [
+          "no-comprehension-effect-asc",
+          "-"
+        ],
+        [
+          "no-group-differences-story-memory",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "story-mapping-improves-comprehension",
+      "question": "Does teaching how a story is built improve understanding, retelling and writing of stories?",
+      "members": [
+        [
+          "skill-improves-oral-narration-posttest",
+          "+"
+        ],
+        [
+          "visual-narrative-intervention-sgc-gains",
+          "+"
+        ],
+        [
+          "dual-language-narrative-intervention-improved-english-retells",
+          "+"
+        ],
+        [
+          "catalan-tnw-gains-mmn-narrative-intervention",
+          "+"
+        ],
+        [
+          "story-mapping-improves-short-story-writing-posttest",
+          "+"
+        ],
+        [
+          "visual-narrative-intervention-null-components",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "technology-enhanced-stories-small-benefit-comprehension-expressive-vocabulary",
+      "question": "Do digital or animated storybooks teach more than the same story in print?",
+      "members": [
+        [
+          "multimedia-only-benefits-interactive-features-detrimental",
+          "~"
+        ],
+        [
+          "technology-stories-no-receptive-vocabulary-effect",
+          "~"
+        ],
+        [
+          "ar-3d-books-improve-story-retention",
+          "+"
+        ],
+        [
+          "ebook-vocabulary-growth-both-groups-no-treatment-difference",
+          "-"
+        ],
+        [
+          "comprehension-benefit-dual-language-only",
+          "-"
+        ]
+      ]
+    }
+  ]
+}

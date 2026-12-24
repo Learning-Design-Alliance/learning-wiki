@@ -52,7 +52,9 @@ The brief's summary of its review of preventive self-regulation interventions re
 
 ## Related Claims
 
-- [The evidence base for school mindfulness interventions is promising but too variable for definitive practice recommendations](mbi-evidence-base-variability-limitation.md) — the general claim this finding bears on, with the studies behind it
+- [Universal self-regulation interventions improve self-regulation in children and adolescents, with a pooled effect size of d = 0.42 (95% CI, 0.32-0.53) on task performance scores.](universal-sr-interventions-improve-sr-pooled-d-042.md) — the general claim this finding bears on, with the studies behind it
+
+- [School mindfulness programmes share common practices but vary a lot in how they are carried out, for example in length](mbi-evidence-base-variability-limitation.md) — the general claim this finding bears on, with the studies behind it
 - [A practice brief reports, without printed effects, that self-regulation programmes improve cognitive regulation in high school students and young adults](sr-interventions-improve-cognitive-regulation-young-adults.md) — a broader claim this one bears on
 - [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — related
 - [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](sel-programs-improve-behavior-and-achievement.md) — related

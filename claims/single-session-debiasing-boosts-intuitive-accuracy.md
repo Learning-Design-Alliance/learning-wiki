@@ -62,8 +62,9 @@ Same Session 1 composite analysis: final deliberate accuracy increased +44.2 poi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Brief lessons on cognitive biases and ways to counter them are reported to reduce bias for at least two to three months](brief-bias-education-reduces-bias-for-months-review.md) — the general claim this finding bears on, with the studies behind it
 - [Debiasing training helps reasoners intuit the correct solution rather than correct an erroneous intuition through deliberation](debiasing-shifts-incorrect-to-correct-intuitions.md) — related
 - [No-conflict control accuracy remained at ceiling after training, arguing against guessing and a reversed-heuristic account](no-conflict-ceiling-rules-out-guessing.md) — related
 - [The training effect is somewhat weaker for tasks presented at the end of the one-hour battery, suggesting a fatigue effect](order-effect-weaker-training-late-in-battery.md) — related

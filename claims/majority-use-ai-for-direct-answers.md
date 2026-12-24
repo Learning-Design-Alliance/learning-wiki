@@ -42,6 +42,26 @@ Self-report multiple-choice question at the end of Experiment 2's AI condition. 
 
 > "We found that the majority of participants (61%, N= 189) in the AI condition self-report that they used the AI primarily to get answers directly."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*When AI use is left open, do students mostly use it to get answers?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **11 distinct studies** (4 causal, 3 associational, 2 qualitative, 2 design), `q1`–`q2`, 0 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Grace Liu 2026](https://doi.org/10.48550/arxiv.2604.04721) | q2 · causal · r2 | i? | this claim |
+| [Jake O'Brien 2026](https://doi.org/10.48550/arxiv.2609.21037) | q1 · causal · r1 | i? | [More than half of surveyed physics students reported using LLMs to get solutions more ofte](usage-exceeds-ideal-for-solution-generation.md) (qualifies) |
+| [Taylor A. W. R. 2026](https://doi.org/10.1111/tct.70360) | q2 · qualitative · r3 | i? | [Preclinical medical students use ChatGPT during case-based learning to automate answering ](chatgpt-automates-cbl-workbook-effort.md) (supports) |
+| [Alexandre Clin Deffarges 2026](https://doi.org/10.48550/arxiv.2609.00584) | q2 · causal · r2 | i? | [Most unrestricted-mode interactions were direct answer retrieval: 52.9% of exercise intera](unrestricted-mode-answer-retrieval-copy-paste.md) (supports) |
+| [Lars Krupp 2024](https://doi.org/10.3233/faia240195) | q1 · causal · r1 | i? | [Copy & paste was the most used interaction strategy with ChatGPT, and 62% of final answers](copy-paste-dominant-chatgpt-strategy.md) (supports) |
+| [Yan 2026](https://doi.org/10.14742/ajet.11725) | q2 · qualitative · r? | i? | [An efficiency paradox: well-intentioned students default to passive GenAI processes and ex](genai-efficiency-paradox-passive-processes.md) (supports) |
+| [Deliang Wang and Cunling Bian 2026](https://doi.org/10.48550/arxiv.2607.28630) | q2 · design · r2 | i? | [In unguided GenAI collaboration, ethnic minority preparatory students’ strategy talk co-oc](unguided-strategy-talk-plan-and-paste-loop.md) (supports) |
+| [Youjie Chen 2026](https://doi.org/10.48550/arxiv.2602.00447) | q2 · associational · r2 | i? | [Shallow, copy-pasting engagement occurred but was not the dominant mode of GenAI Tutor use](shallow-engagement-not-dominant-mode.md) (counts against) |
+| [Rania Abdelghani 2026](https://doi.org/10.48550/arxiv.2606.08568) | q2 · associational · r2 | i? | [Adolescent students' stated pre-chat intentions with an AI math tutor tilt strongly toward](forethought-intentions-learning-oriented-genai-tutor.md) (counts against) |
+| [Ruishi Chen 2026](https://doi.org/10.1007/s11423-026-10587-1) | q2 · associational · r2 | i? | [The most common reported AI chatbot use for school tasks is explaining concepts (81.63%), ](ai-chatbot-school-task-use-concept-explanation-most-common.md) (counts against) |
+| [İnan Onur; Akyüz Ali 2026](https://doi.org/10.1186/s12909-026-09952-8) | q1 · design · r2 | i? | [In a supervised 40-minute pilot, students mostly consulted an AI feedback module after for](ai-module-reflective-scaffold-use.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

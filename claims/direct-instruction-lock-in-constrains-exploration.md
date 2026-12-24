@@ -48,7 +48,7 @@ The article reports this solution-variety contrast from Kapur's (2014) experimen
 
 ## Related Claims
 
-- [Direct instruction's advantages do not persist over the longer term](direct-instruction-advantages-vanish-long-term.md) — the general claim this finding bears on, with the studies behind it
+- [Direct instruction is neither necessary nor sufficient for lasting learning, and problem-based learning does better on long-term retention, in the studies one article reports](direct-instruction-advantages-vanish-long-term.md) — the general claim this finding bears on, with the studies behind it
 -
 - [A validity problem in Kapur's standard deviation transfer item brackets its transfer findings as working hypotheses](kapur-sd-transfer-item-validity-problem.md) — related
 - [Invention Tasks Prepare Future Learning](invention-tasks-prepare-future-learning.md) — related

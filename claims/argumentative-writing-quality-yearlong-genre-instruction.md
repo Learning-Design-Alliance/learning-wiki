@@ -45,11 +45,12 @@ Quasi-experimental one-group pretest–posttest study with repeated measures in 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Genre-based instruction produces significantly better post-test writing performance than traditional instruction for Iranian EFL learners](genre-based-instruction-improves-efl-writing-posttest.md) — the general claim this finding bears on, with the studies behind it
 - [Narrative writing quality improved overall at each assessment of the yearlong curriculum, though eighth graders plateaued after cycle 1](narrative-writing-quality-continued-gains-cycle2.md) — related
 - [Self-efficacy and affect ratings fell when source-based argument and compare-and-contrast writing was introduced, most consistently among eighth graders](self-efficacy-affect-declines-source-based-writing.md) — related
 - [Compare-and-contrast writing quality improved significantly from pretest to end of cycle 1 but showed no further change when source-based writing was introduced in cycle 2](compare-contrast-quality-cycle1-gains-stable-cycle2.md) — related

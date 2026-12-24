@@ -65,6 +65,8 @@ Post-training questionnaire scores in the per-protocol set of the same cluster-r
 Problems in the article itself, found on checking this page against it: Table 4 cannot be right as printed: more video-group physicians improved in the per-protocol set (90 overall, 26 in respiratory departments) than in the full analysis set that contains it (89 and 19).
 
 ## Related Claims
+
+- [Replacing existing teaching with video produces small improvements in student learning in higher education (g = 0.28)](video-replacement-small-learning-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [Attending physicians in the video group showed greater invasive candidiasis score improvements than those in the PDF group](attending-physician-ic-video-advantage.md) — related
 - [Both video and PDF training formats achieve high engagement among physicians, with no significant difference between formats](high-engagement-both-formats.md) — related
 - [Physicians' pre-training knowledge of invasive fungal disease is suboptimal, with average pre-training scores of approximately 76 out of 100](physician-ifd-knowledge-gaps.md) — related

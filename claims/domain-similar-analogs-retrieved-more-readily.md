@@ -66,6 +66,6 @@ Same cited experiment: once the source analog was cued, solution generation "was
 ## Related Claims
 - [Spontaneous noticing of a disparate-domain analogy is rare even when the analog is available and applicable](spontaneous-analogy-noticing-gap.md) — related
 - [The more dissimilar the school subjects, the more negative the cross-domain paths (far comparisons), with near comparisons much less negative and sometimes positive](dct-subject-dissimilarity-gradient-cross-paths.md) — related
-- [Most trained participants do not transfer spontaneously, but virtually all solve the transfer problem when explicitly told to think about the training problem](hinted-analogical-transfer-spontaneous-failure.md) — related
+- [In Gick and Holyoak's radiation-problem studies, most trained participants did not transfer a solution without a hint, but virtually all solved the problem once told to use the earlier one](hinted-analogical-transfer-spontaneous-failure.md) — related
 - [Students who compared a climate model with non-climate analog models during productive failure scored significantly higher on far across domain transfer than students who used only the climate model](two-models-comparison-far-across-domain-transfer.md) — related
 - [Semantic similarity has greater impact on analogical access than on mapping, whereas isomorphism has greater impact on mapping than on access](semantic-similarity-greater-impact-on-access-than-mapping.md) — related

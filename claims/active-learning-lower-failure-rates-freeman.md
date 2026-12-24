@@ -48,7 +48,7 @@ The article reports, citing Freeman and collaborators, a study on 225 students i
 - [Students in traditional lecture STEM courses are 1.5 times more likely to fail than students in active-learning courses](lecturing-increases-stem-failure-rates.md) — possibly the same claim (merge candidate)
 - [The POGIL-specific findings confirm the Freeman et al. active-learning meta-analysis, with nearly identical failure rates and odds ratios](pogil-confirms-freeman-meta-analysis.md) — related
 - [Active-learning techniques improve STEM student performance relative to traditional lecture, including reduced failure and withdrawal among underrepresented groups](active-learning-outperforms-lecture-stem.md) — a broader claim this one bears on
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — related
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — related
 - [Active learning produces better student outcomes than lecture across STEM, including lower failure rates and higher test performance](active-learning-superior-to-lecture-stem.md) — related
 - [A 2014 meta-analysis summarized 225 research studies showing strong positive student effects of active learning across STEM](active-learning-effective-across-stem-freeman-2014.md) — a broader claim this one bears on
 - [Active learning in STEM significantly lowers failure rates and raises exam performance by nearly half a standard deviation compared to traditional lectures, as the review reports citing Freeman et al. (2014)](review-active-learning-half-sd-stem-freeman.md) — a broader claim this one bears on

@@ -43,5 +43,6 @@ The article reports, citing Koretz, Linn, Dunbar, and Shepard (1991), Linn, Grau
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Sanction threats on low-performing schools can raise student test scores in the short run, but the role of gaming behavior versus genuine reform has been uncertain](sanction-threats-short-run-score-gains-gaming-uncertain.md) — the general claim this finding bears on, with the studies behind it

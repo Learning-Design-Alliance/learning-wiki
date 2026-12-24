@@ -21,6 +21,140 @@
         [
           "virtual-communities-counter-supervision-isolation",
           "+"
+        ],
+        [
+          "coaching-group-community-of-support",
+          "~"
+        ],
+        [
+          "coaching-support-not-always-accessible",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "networks-reduce-school-community-isolation",
+      "question": "Do networks that connect educators across schools and districts ease isolation and bring useful contacts?",
+      "members": [
+        [
+          "cop-relationships-combat-aie-director-isolation",
+          "+"
+        ],
+        [
+          "pktp-plc-supported-implementation",
+          "+"
+        ],
+        [
+          "sel-working-group-cross-district-connections",
+          "+"
+        ],
+        [
+          "network-participation-time-resource-challenges",
+          "~"
+        ],
+        [
+          "nsi-network-cohesion-low-but-improving",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "contact-duration-predicts-new-collaboration-partner-selection",
+      "question": "Do new ties form when people spend repeated, structured time together?",
+      "members": [
+        [
+          "foci-mediate-lc-friendship-effect",
+          "+"
+        ],
+        [
+          "repeated-convenings-trust-enables-critique",
+          "+"
+        ],
+        [
+          "new-nodes-developed-through-field-based-activities",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "centrality-degree-closeness-persistence-physics",
+      "question": "Are students with more ties to classmates more likely to continue in the subject?",
+      "members": [
+        [
+          "centrality-predicts-physics-persistence-zwolak-2017",
+          "+"
+        ],
+        [
+          "out-of-class-network-predicts-persistence-intermediate-grades",
+          "~"
+        ],
+        [
+          "betweenness-null-persistence",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "collaboration-centrality-positive-remote-physics-grades",
+      "question": "Do students who work with more classmates get better grades?",
+      "members": [
+        [
+          "closeness-centrality-best-grade-predictor",
+          "+"
+        ],
+        [
+          "strong-ties-predict-math-grades-weak-ties-null",
+          "~"
+        ],
+        [
+          "traditional-centralities-inconsistent-literature",
+          "~"
+        ],
+        [
+          "information-seeking-outdegree-negative-physics-grades",
+          "-"
+        ],
+        [
+          "study-friends-no-exam-score-association",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "ur-mentoring-retention-persistence",
+      "question": "Does having a mentor help keep students in their field?",
+      "members": [
+        [
+          "peer-mentoring-phys167-to-168-retention-over-90-percent",
+          "+"
+        ],
+        [
+          "peer-mentors-transition-retention",
+          "+"
+        ],
+        [
+          "mentorship-timing-divergent-persistence-effects",
+          "~"
+        ],
+        [
+          "extra-mentor-no-effect-on-retention",
+          "-"
+        ],
+        [
+          "institutional-support-strategies-pell-success",
+          "+"
+        ],
+        [
+          "peer-socialization-persistence-astronomy",
+          "+"
+        ],
+        [
+          "female-mentorship-supports-persistence-women-physics",
+          "~"
+        ],
+        [
+          "reu-limited-long-term-impact-slater-2010",
+          "+"
         ]
       ]
     }

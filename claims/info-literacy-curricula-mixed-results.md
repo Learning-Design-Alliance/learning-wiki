@@ -43,8 +43,9 @@ The review's synthesis of seven comprehensive-curricula articles states that "th
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Civic Online Reasoning Instruction Improves Evaluation](civic-online-reasoning-instruction-improves-evaluation.md) — the general claim this finding bears on, with the studies behind it
 
 - [Feature-focused information-literacy trainings appear effective, but lack delayed-posttest evidence](feature-focused-info-literacy-trainings-effective.md) — related
 - [Explicit attention-focusing and discrepancy-detection interventions largely reduce susceptibility; mindfulness interventions do not](attention-focusing-discrepancy-detection-reduces-susceptibility.md) — related

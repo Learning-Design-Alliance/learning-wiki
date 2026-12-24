@@ -43,8 +43,9 @@ Two-way ANCOVA on a pretest-posttest nonequivalent control group design with 124
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Project-based learning raises achievement on average in a meta-analysis and slightly in one large US trial, but a large English trial found no reliable effect](project-based-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Learning model interacted with academic procrastination on physics achievement, strongest for PjBL with LAP students](model-procrastination-interaction-physics-achievement.md) — related
 - [PjBL groups moved from very low to low qualification while DI groups remained very poor](pjbl-groups-gained-di-groups-stagnated-descriptives.md) — related
 - [In a quasi-experiment with 40 fifth-grade girls in Kermanshah, Iran, those taught science through inquiry-based instruction supported by the 5E learning cycle achieved significantly higher post-test scores than those taught by traditional methods](5e-inquiry-higher-achievement-than-traditional.md) — related

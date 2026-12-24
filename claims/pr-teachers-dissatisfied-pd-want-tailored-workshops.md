@@ -40,8 +40,11 @@ Case study of 14 volunteer teachers from Puerto Rico's seven school regions, dur
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Only 18 percent of U.S. schools strongly agree that their teachers are sufficiently trained to use technology, and half of teachers name lack of training as one of their greatest obstacles](teacher-technology-training-gap.md) — the general claim this finding bears on, with the studies behind it
+
+- [Effective CPD programs are tailored to participating teachers' specific needs and grounded in deep understanding of their contexts](cpd-programs-tailored-teacher-needs.md) — the general claim this finding bears on, with the studies behind it
 - [Most partner professional development relied on traditional short-term workshops with little classroom-level intensive assistance](probation-support-relies-on-traditional-workshops.md) — related
 - [Academic integrity, professional development, and equity concerns about AI span all surveyed units, though interpreted differently](integrity-equity-concerns-span-all-units.md) — related
 - [Teachers described an ideal technology coach as prepared, patient, observant, and using current research-based methods](pr-ideal-coach-characteristics-teacher-voice.md) — related

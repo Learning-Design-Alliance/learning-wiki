@@ -43,11 +43,12 @@ The report attributes this to Digital Promise's prior "Dynamic Learning Project 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Preschool teachers receiving coaching and communities of practice report faster growth in classroom management self-efficacy than waitlist teachers](pyramid-model-coaching-teacher-self-reported-efficacy-growth.md) — the general claim this finding bears on, with the studies behind it
 - [After one year of DLP coaching, coached teachers reported more frequent and more powerful technology use than non-participating colleagues](dlp-teachers-more-frequent-powerful-technology-use.md) — related
 - [DLP teachers reported significant increases in using technology for both content and pedagogy, but no significant difference from non-DLP teachers in basic technology skills](dlp-content-pedagogy-gains-not-basic-skills.md) — related
 - [DLP teachers reported more confidence than non-DLP teachers in using technology to develop students' six 21st-century skill categories](dlp-teachers-confident-21st-century-skill-technology-use.md) — related

@@ -44,11 +44,14 @@ In the laboratory experiment's testing phase, groups collaborated without suppor
 
 ## Discussion
 
-
 ## Learner Variables
 - [Collaboration](../learner-variables/collaboration.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Learning with CSCL scripts yields a large positive effect on collaboration skills compared to unstructured CSCL](cscl-scripts-large-effect-collaboration-skills.md) — the general claim this finding bears on, with the studies behind it
+
+- [CSCL scripts have a medium significant positive effect on collaboration skills compared to unstructured collaborative learning](cscl-scripts-medium-positive-collaboration-skills-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Video-modeling of collaboration, especially with prompted reflection, produced more lasting learning about collaboration than scripted practice once script supports were withdrawn](modeling-outlasts-scripting-after-withdrawal.md) — related
 - [Learners who reflected collaboratively on their prior collaboration gained more knowledge about effective collaboration than unsupported learners; their gain did not differ significantly from that of learners guided by an external script](reflection-scaffold-beats-script-collaboration-knowledge.md) — related
 - [After working with the script, students improved their individual task representation of high-level tasks and their strategy reflection](post-script-improvement-task-representation-strategy-reflection.md) — related

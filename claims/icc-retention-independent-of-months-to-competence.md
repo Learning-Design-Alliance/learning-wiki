@@ -43,8 +43,9 @@ Observational 12-month simulation study of 118 healthcare students; groups were 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Skills decay over time: twelve level-3 studies fail to find lasting effects and reviewed studies show a predominant decrease in skills](procedural-skills-decay-after-cbe.md) — the general claim this finding bears on, with the studies behind it
 - [With reinforcement of up to 28 minutes after initial training, 90% of students achieved iCC competence within four months and 86% retained it at follow-up](icc-competence-90-percent-28-minutes-reinforcement.md) — related
 - [Only 27% of students performed adequately on infant chest compressions immediately after two-hour pediatric BLS training](only-27-percent-pass-immediately-after-bls-training.md) — related
 - [A 90-minute ERC-guideline BLS training in a block schedule yields acceptable short- and long-term retention of chain-of-survival activation and high-quality chest compressions](bls-block-training-effective-core-skills.md) — related

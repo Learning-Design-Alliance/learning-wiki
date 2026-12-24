@@ -33,6 +33,22 @@
         [
           "unsuccessful-retrieval-smaller-benefit-than-successful",
           "+"
+        ],
+        [
+          "testing-effect-conditional-on-retrieval-success",
+          "+"
+        ],
+        [
+          "fewer-cues-better-retention-exp2",
+          "~"
+        ],
+        [
+          "retrieval-success-not-causal-for-testing-effect",
+          "-"
+        ],
+        [
+          "inverted-u-oet-recall",
+          "~"
         ]
       ]
     },
@@ -71,6 +87,34 @@
         [
           "retrieval-format-by-retention-interval-interaction-not-significant",
           "~"
+        ],
+        [
+          "testing-effect-learning-performance-dissociation",
+          "+"
+        ],
+        [
+          "repeated-recall-without-feedback-beats-repeated-study-at-one-week-but-not-five-minutes",
+          "+"
+        ],
+        [
+          "testing-reduces-forgetting-rate-mixed-methods",
+          "~"
+        ],
+        [
+          "incoherent-material-testing-slows-forgetting",
+          "+"
+        ],
+        [
+          "retrieval-practice-delayed-not-immediate-benefit",
+          "+"
+        ],
+        [
+          "ttst-advantage-not-different-at-5min-24h",
+          "-"
+        ],
+        [
+          "coherent-text-no-testing-benefit-fill-in-blank",
+          "-"
         ]
       ]
     }

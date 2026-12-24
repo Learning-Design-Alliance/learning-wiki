@@ -43,7 +43,8 @@ Exploratory randomized evaluation of 52 first-year postgraduate interns randomiz
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Across 133 studies, mostly in higher education and with ChatGPT, learners who use a language model score higher on knowledge and skill outcomes than those who do not (g = 0.75), with widely varying results](qualification-moderators-role-duration.md) — the general claim this finding bears on, with the studies behind it
 - [The experimental group reported a higher maximum case-complexity stage than the control group in an exploratory self-reported analysis.](experimental-group-higher-self-reported-case-complexity-stage.md) — related
 - [MAPLE-CR produced greater pretest-to-posttest score gains than case-matched self-study, while the control group also improved significantly](maple-cr-greater-gain-control-also-improved.md) — related

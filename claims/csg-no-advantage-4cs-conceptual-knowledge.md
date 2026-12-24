@@ -43,8 +43,9 @@ One-way ANCOVA of post-test 4 Cs knowledge scores with pre-test scores as covari
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that students learning with serious games often perform better on content knowledge assessments than those in traditional settings](serious-games-better-content-knowledge-than-traditional.md) — the general claim this finding bears on, with the studies behind it
 - [Students in the CSG group reported higher 4 Cs skills than teacher-led students at post-test](csg-higher-self-reported-4cs-skills.md) — related
 - [CSG students outperformed teacher-led students on performance-based 4 Cs tasks](csg-outperform-performance-based-4cs-tasks.md) — related
 - [Gameplay distraction and class time constraints were reported as challenges to acquiring 4 Cs knowledge in CSG](gameplay-distraction-time-constraints-knowledge.md) — related

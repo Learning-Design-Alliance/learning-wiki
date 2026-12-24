@@ -1,0 +1,178 @@
+{
+  "principle": "patterns/train-the-trainer-cascade",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "rmt-implementation-forty-four-percent",
+      "question": "After a train-the-trainer workshop, how many of those trained go on to train or lead others?",
+      "members": [
+        [
+          "start-train-the-trainer-cascade-reach",
+          "+"
+        ],
+        [
+          "ttt-trained-114-learners-56-percent-of-target",
+          "~"
+        ],
+        [
+          "admiral-nurses-unable-to-cascade-start",
+          "~"
+        ],
+        [
+          "leader-teacher-diffusion-uneven",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "preparedness-role-goals-mecc-cascade",
+      "question": "Do new trainers pass the training on more when their role, their time and their organisation support it?",
+      "members": [
+        [
+          "ownership-tailoring-facilitates-cascade",
+          "+"
+        ],
+        [
+          "start-implementation-barriers-time-and-resources",
+          "+"
+        ],
+        [
+          "care-home-stability-associated-with-training-uptake",
+          "+"
+        ],
+        [
+          "workflow-integrated-teaching-greater-engagement",
+          "+"
+        ],
+        [
+          "facilitation-alone-insufficient-for-uptake",
+          "~"
+        ],
+        [
+          "cascading-knowledge-confidence-and-institutional-barriers",
+          "+"
+        ],
+        [
+          "trainer-reported-motivators-and-barriers-pfa-o",
+          "+"
+        ],
+        [
+          "admiral-nurses-unable-to-cascade-start",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "peer-and-non-physician-instructors-equally-effective",
+      "question": "Do students taught by trained peers learn as much as students taught by faculty or experts?",
+      "members": [
+        [
+          "peer-teaching-ultrasound-comparable-to-faculty",
+          "+"
+        ],
+        [
+          "peer-tutors-comparable-outcomes-ultrasound",
+          "~"
+        ],
+        [
+          "peer-assisted-learning-equivalent-faculty",
+          "+"
+        ],
+        [
+          "peer-taught-simulation-equivalent-knowledge-acquisition",
+          "+"
+        ],
+        [
+          "peer-led-resuscitation-osce-pass-non-inferior",
+          "+"
+        ],
+        [
+          "peer-vs-educator-led-clinical-group-teaching-no-score-difference",
+          "+"
+        ],
+        [
+          "vist-osce-total-score-comparable-to-faculty-course",
+          "+"
+        ],
+        [
+          "near-peer-vs-instructor-workshop-equivalent-outcomes",
+          "+"
+        ],
+        [
+          "high-pass-peer-vs-expert-inconclusive",
+          "~"
+        ],
+        [
+          "no-achievement-difference-year-one-peer-staff",
+          "~"
+        ],
+        [
+          "pe-higher-psychomotor-skills-imi-nursing",
+          "~"
+        ],
+        [
+          "peer-assisted-ece-higher-post-test-ospe",
+          "~"
+        ],
+        [
+          "peer-led-instruction-greater-breaststroke-kick-improvement",
+          "~"
+        ],
+        [
+          "staff-tutoring-small-achievement-advantage-pbl",
+          "-"
+        ],
+        [
+          "near-peer-staff-comparable-written-test-scores",
+          "+"
+        ],
+        [
+          "peer-led-cpr-training-non-inferior",
+          "+"
+        ],
+        [
+          "pal-fal-equivalent-suturing-osce",
+          "+"
+        ],
+        [
+          "peer-teaching-limits-complex-applications-novices",
+          "~"
+        ],
+        [
+          "sp-lecturer-osce-beats-sp-tutor",
+          "-"
+        ],
+        [
+          "ta-training-superior-immediate-clinical-skills",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "hbb-simulation-reduced-mortality-skill-decay",
+      "question": "Does short training for emergencies at birth, often passed on by newly trained trainers, cut deaths, and do its skills last without refreshers?",
+      "members": [
+        [
+          "mono-professional-obstetric-simulation-no-combined-mortality-change",
+          "-"
+        ],
+        [
+          "skills-decay-after-workshop-low-dose-high-frequency-practice",
+          "+"
+        ],
+        [
+          "low-nr-skill-retention-eastern-ethiopia",
+          "+"
+        ],
+        [
+          "knowledge-gaps-persist-despite-hbb-training",
+          "+"
+        ],
+        [
+          "hbb-qic-skill-scores-retained-6-months",
+          "-"
+        ]
+      ]
+    }
+  ]
+}

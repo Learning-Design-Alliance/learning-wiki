@@ -44,8 +44,9 @@ Pretest–posttest control-group experiment: 36 upper-intermediate/advanced EFL 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Concept mapping is effective in improving critical thinking, while problem-based learning is not significantly effective](concept-mapping-effective-pbl-not-significant.md) — the general claim this finding bears on, with the studies behind it
 - [Teacher-student interactive semantic mapping produced higher EFL reading comprehension posttest scores than teacher-initiated and student-mediated semantic mapping](interactive-semantic-mapping-outperforms-teacher-initiated-and-student-mediated.md) — related
 - [Ninth-graders taught English reading texts with electronic mind maps (IMindMap) scored higher on a reading comprehension posttest than a class taught the traditional way](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
 - [ESL students taught concept mapping show significantly greater pretest-to-posttest achievement gains than students taught an alternative learning strategy](concept-mapping-greater-achievement-gains-esl.md) — related

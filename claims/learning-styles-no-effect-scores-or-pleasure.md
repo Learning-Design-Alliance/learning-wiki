@@ -62,8 +62,9 @@ Table II pleasure means: infographic visual 5.2143 / verbal 6.4286; graphic+text
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](learning-styles-matching-does-not-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Cognitive style in the FDI dimension shows no significant main effect on self-efficacy or achievement when the scaffolding condition is pooled](fdi-cognitive-style-no-main-effect-pooled.md) — related
 - [Control-group learning styles showed no significant difference by gender at either pre-test or post-test](control-group-no-gender-difference-pre-post.md) — related
 - [No statistically significant difference in learning between students using infographics and students using graphics+text](no-significant-difference-infographics-graphics-plus-text-learning.md) — related

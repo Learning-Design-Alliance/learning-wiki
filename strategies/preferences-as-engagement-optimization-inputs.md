@@ -42,7 +42,7 @@ This strategy recasts adaptive instructional systems: instead of categorizing st
 
 ## Claims
 
-- [Aligning instructional modality with learner-stated VARK preference does not significantly improve short-term learning gains](../claims/preference-alignment-no-significant-learning-gains.md) [+W]
+- [In 37 graduate students taught in several modalities, knowledge did not change reliably from pre-test to post-test, and alignment with stated VARK preference did not reliably predict gains](../claims/preference-alignment-no-significant-learning-gains.md) [+W]
 - [Subjective preference modulates neural engagement states (theta/alpha patterns) even though it does not optimize test performance](../claims/preference-modulates-neural-engagement-not-performance.md) [+W]
 - [EEG theta and alpha spectral features classify preference-matched versus mismatched instructional epochs at 83.21% accuracy with OpenBCI hardware](../claims/eeg-classification-preference-matching-openbci-83.md) [+W]
 - [Exploratory subgroup analyses suggest modality-matched Visual and Kinesthetic learners showed marginal, uncorrected performance improvements](../claims/modality-matched-subgroup-marginal-improvements.md) [~W]

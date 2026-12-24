@@ -45,6 +45,8 @@ Quasi-experimental study of K-12 pre-engineering physics students (n=41 experime
 Problems in the article itself, found on checking this page against it: The printed means disagree: experimental post-test 6.71 in the text and 6.41 in Tables 2-4, experimental pre-test 2.61 in the text and 2.28 in Table 3, and Table 2 transposes the control post-test and experimental pre-test (2.28 and 3.47).
 
 ## Related Claims
+
+- [Students taught with digital stories scored higher on achievement measures than students taught with other methods, by an average of 0.75 standard deviations across 45 studies](digital-story-high-positive-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Pre-service mathematics teachers in a flipped instructional technologies course scored higher on the achievement posttest than a traditionally taught group, in a quasi-experiment](flipped-classroom-higher-achievement-preservice-math.md) — related
 - [A blended flipped classroom produced statistically significantly higher post-test scores than traditional teaching in one included histology study (p < 0.0001)](blended-flipped-classroom-higher-posttest-scores.md) — related
 - [BOPPPS-flipped classroom reform is linked to significantly higher regular academic grades in pediatric dentistry than traditional instruction](boppps-flipped-higher-regular-grades-pediatric-dentistry.md) — related

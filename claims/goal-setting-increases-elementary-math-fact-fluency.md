@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Experimental-group students who set achievement goals and tracked progress scored significantly higher on multiplication fact fluency post-test than comparison students, with a medium effect size (ηp2 = .40). [→ Sides 2020](#sides-2020)
+`q3 i3` Experimental-group students who set achievement goals and tracked progress scored significantly higher on multiplication fact fluency post-test than comparison students (ηp2 = .40, which the article calls medium). [→ Sides 2020](#sides-2020)
 
 ## Evidence
 
@@ -43,11 +43,14 @@ ANCOVA on post-test scores with pre-test as covariate in the 8-week quasi-experi
 
 ## Discussion
 
-
 ## Learner Variables
 - [Arithmetic Fact Retrieval](../learner-variables/arithmetic-fact-retrieval.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Self-management interventions significantly and positively impact academic outcomes (achievement and work completion) in single-case design studies](sm-interventions-improve-academic-outcomes-scd.md) — the general claim this finding bears on, with the studies behind it
+
+- [Goal setting improves performance](goal-setting-improves-performance.md) — the general claim this finding bears on, with the studies behind it
 - [The goal-setting and comparison groups were equivalent on multiplication fluency at pre-test](goal-setting-study-pretest-equivalence.md) — related
 - [Both an effective-instruction intervention and the same intervention plus alternative AC grouping produce significant pre-to-post gains in multiplication and division fact fluency for students with LD or MID](effective-instruction-improves-ac-fluency-ld-mid.md) — related
 - [Goal setting did not affect self-efficacy in mathematics for elementary students over eight weeks](goal-setting-no-effect-elementary-math-self-efficacy.md) — related

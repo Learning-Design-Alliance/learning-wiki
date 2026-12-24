@@ -45,4 +45,6 @@ Subgroup analysis of course contents across 13 courses within the KES meta-analy
 Problems in the article itself, found on checking this page against it: The text gives 2,305 BOPPPS students in all 41 studies, yet the knowledge analysis alone pools 2,568; Table 1 sums to 2,823, so the stated totals (2,305 and 5,042) omit the 518 in Liu et al. (34).
 
 ## Related Claims
+
+- [BOPPPS teaching significantly improves final knowledge examination scores compared with LBL with a large effect (SMD 1.56)](boppps-improves-knowledge-examination-scores-vs-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [BOPPPS effect on knowledge examination scores is larger for undergraduates (SMD 1.75) than for university graduates (SMD 0.80)](boppps-kes-larger-effect-undergraduates-than-graduates.md) — related

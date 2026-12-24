@@ -77,6 +77,58 @@
         [
           "prior-practices-mediate-class-interaction-appropriation",
           "~"
+        ],
+        [
+          "collaborative-inquiry-outperforms-individual-overall",
+          "+"
+        ],
+        [
+          "collaborative-learning-higher-posttest-knowledge-enteral-nutrition",
+          "+"
+        ],
+        [
+          "jpa-group-outperformed-traditional-group-post-test",
+          "+"
+        ],
+        [
+          "enhanced-tools-no-conceptual-understanding-advantage",
+          "-"
+        ],
+        [
+          "pf-collaborative-individual-no-conceptual-knowledge-difference",
+          "-"
+        ],
+        [
+          "collaboration-null-effects-pf-young-students",
+          "-"
+        ],
+        [
+          "collaborative-its-equal-conceptual-gains-elementary",
+          "-"
+        ],
+        [
+          "no-knowledge-difference-jigsaw-vs-tt",
+          "-"
+        ],
+        [
+          "group-work-no-significant-misconception-difference-newton-laws",
+          "-"
+        ],
+        [
+          "chen-2018-meta-analysis-cscl-positive-effects",
+          "+"
+        ],
+        [
+          "collaborative-learning-large-effect-turkish",
+          "+"
+        ],
+        [
+          "dyadic-self-study-beats-individual-inverted-classroom",
+          "+"
+        ],
+        [
+          "lo-modes-no-significant-difference-three-of-four-units",
+          "-"
         ]
       ]
     },
@@ -158,6 +210,18 @@
         ],
         [
           "structured-peer-tutoring-outperforms-unstructured",
+          "~"
+        ],
+        [
+          "dyadic-domination-unequal-engagement",
+          "+"
+        ],
+        [
+          "low-exclusion-reports-competency-predicts",
+          "~"
+        ],
+        [
+          "group-size-three-or-four-avoid-freeloading",
           "~"
         ]
       ]

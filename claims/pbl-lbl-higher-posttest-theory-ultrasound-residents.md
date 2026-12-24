@@ -45,6 +45,8 @@ Prospective single-center study in China of 50 ultrasound residents (25 per grou
 Problems in the article itself, found on checking this page against it: Satisfaction counts of 24/25 and 20/25 give P of about .08 (chi-square) or .19 (Fisher), not P < 0.05; the three-category table gives about .13.
 
 ## Related Claims
+
+- [PBL+LBL significantly increases knowledge scores compared with LBL alone in Chinese medical education](pbl-lbl-increases-knowledge-scores-china.md) — the general claim this finding bears on, with the studies behind it
 - [Ultrasound residents trained with PBL combined with LBL scored significantly higher on the proctored practical ultrasound examination than residents trained with LBL alone](pbl-lbl-higher-practical-score-ultrasound-residents.md) — related
 - [Eight new teaching methods (PBL + CBL, PBL + CP, CBL + WeChat, PBL + WeChat, TBL, PBL, PBL + EBM, CBL) each significantly outperform LBL on residents' theoretical scores](new-methods-outperform-lbl-theoretical-scores.md) — related
 - [Hybrid PBL+LBL pedagogy yields significantly better clinical theoretical knowledge assessment scores than LBL alone in Chinese medical students](pbl-lbl-hybrid-better-theory-scores-china.md) — related

@@ -67,6 +67,8 @@ Problems in the article itself, found on checking this page against it: The arti
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [TBL students achieve significantly higher post-test final scores than LBL students in medical education](tbl-higher-post-test-scores-than-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [Most implementations of TBL in clinical disciplines are modified versions missing one or more TBL steps, with the peer-review step most often omitted](tbl-clinical-disciplines-mostly-modified-implementation.md) — related
 - [In one medical ethics clerkship study, TBL groups outscored lecture groups at 1 and 2 years, although end-of-clerkship scores did not differ significantly](tbl-improves-ethics-knowledge-retention.md) — related
 - [The long-term impact of simulation-based learning on knowledge retention and clinical practice remains uncertain](sbl-long-term-retention-uncertain.md) — related

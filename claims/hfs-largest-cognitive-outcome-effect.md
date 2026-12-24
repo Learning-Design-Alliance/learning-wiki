@@ -46,6 +46,6 @@ Subgroup analysis of learning outcomes by fidelity level in the 40-study meta-an
 
 ## Related Claims
 - [Effect sizes are larger for high-fidelity simulation, medium-fidelity simulation, and standardized patients than for low-fidelity and hybrid simulation](fidelity-subgroup-hfs-mfs-sp-larger-than-lfs-hybrid.md) — related
-- [High-fidelity simulation shows only small-to-moderate benefits over low-fidelity simulation in skill performance (SMD 0.64) and knowledge (SMD 0.39)](hf-vs-lf-small-moderate-benefit.md) — related
+- [In neonatal resuscitation training, high-fidelity simulation gives moderately better skill and slightly better knowledge than low-fidelity simulation, with three trials behind each result](hf-vs-lf-small-moderate-benefit.md) — related
 - [HF simulation improves ALS knowledge at course conclusion more than LF simulation or traditional training (pooled SMD = 0.38)](hf-simulation-improves-als-knowledge-course-conclusion.md) — related
 - [For psychomotor outcomes, medium-fidelity simulation (1.76), standardized patients (1.27), and high-fidelity simulation (1.03) show the largest effect sizes](mfs-sp-hfs-largest-psychomotor-effect.md) — related

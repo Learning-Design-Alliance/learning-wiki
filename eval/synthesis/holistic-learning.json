@@ -29,6 +29,10 @@
         [
           "advance-organizers-improve-learning",
           "~"
+        ],
+        [
+          "hierarchical-schema-instruction-transfer",
+          "~"
         ]
       ]
     },
@@ -55,6 +59,154 @@
         [
           "skill-develops-through-engagement-not-drill",
           "-"
+        ],
+        [
+          "pretraining-transfer-benefit-brakes-experiments-1-2",
+          "+"
+        ],
+        [
+          "pretraining-order-effect-pump-transfer",
+          "+"
+        ],
+        [
+          "exp1-part-whole-transfer-advantage",
+          "+"
+        ],
+        [
+          "pretraining-retention-benefit-mixed-across-experiments",
+          "~"
+        ],
+        [
+          "exp1-high-element-interactivity-superiority",
+          "+"
+        ],
+        [
+          "exp3-conceptual-material-phase2-superiority",
+          "~"
+        ],
+        [
+          "exp2-no-performance-benefit-experienced-learners",
+          "~"
+        ],
+        [
+          "exp4-no-benefit-expert-learners",
+          "~"
+        ],
+        [
+          "educational-video-raises-robotic-simulation-overall-score",
+          "+"
+        ],
+        [
+          "web-course-improves-theoretical-knowledge",
+          "+"
+        ],
+        [
+          "web-course-before-cpr-no-skill-gain",
+          "-"
+        ],
+        [
+          "game-preparation-advantage-disappears-after-training",
+          "~"
+        ],
+        [
+          "zone0-iv-cpr-competence-retention-6-months",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "ptt-overall-transfer-cost",
+      "question": "Does practising or studying a task as a whole beat taking it in parts first?",
+      "members": [
+        [
+          "whole-method-study-beats-part-method",
+          "+"
+        ],
+        [
+          "hdpe-whole-task-higher-intrinsic-load-better-diagnostic-reasoning",
+          "+"
+        ],
+        [
+          "rats-whole-method-time-errors-advantage",
+          "~"
+        ],
+        [
+          "ptt-fractionation-cost-segmentation-null",
+          "~"
+        ],
+        [
+          "id-ptt-experience-moderator",
+          "~"
+        ],
+        [
+          "part-task-practice-reduces-load-for-novices",
+          "~"
+        ],
+        [
+          "whole-vs-part-practice-no-significant-difference",
+          "-"
+        ],
+        [
+          "difficult-problems-part-method-massed",
+          "-"
+        ],
+        [
+          "exp1-part-whole-transfer-advantage",
+          "-"
+        ],
+        [
+          "exp1-high-element-interactivity-superiority",
+          "-"
+        ],
+        [
+          "exp4-no-benefit-expert-learners",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "whole-task-performance-improves-transfer",
+      "question": "Does organising training around whole tasks (4C/ID) produce better learning and transfer than lectures or part- and topic-centred instruction?",
+      "members": [
+        [
+          "osce-advantage-4cid-not-significant",
+          "~"
+        ],
+        [
+          "no-knowledge-difference-lecture-vs-4cid-consent-training",
+          "~"
+        ],
+        [
+          "part-task-practice-reduces-load-for-novices",
+          "~"
+        ],
+        [
+          "skill-develops-through-engagement-not-drill",
+          "+"
+        ],
+        [
+          "entrepreneur-course-trial-matches-business-majors",
+          "+"
+        ],
+        [
+          "authentic-tasks-meaningful-l2-learning",
+          "+"
+        ],
+        [
+          "contextualized-teaching-facilitates-transfer",
+          "+"
+        ],
+        [
+          "4cid-digital-environment-better-transfer-than-conventional",
+          "+"
+        ],
+        [
+          "cbl-4cid-improves-case1-performance-kazakhstan",
+          "+"
+        ],
+        [
+          "hdpe-whole-task-higher-intrinsic-load-better-diagnostic-reasoning",
+          "+"
         ]
       ]
     }

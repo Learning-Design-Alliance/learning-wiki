@@ -98,6 +98,18 @@ Post-hoc comparison at the delayed posttest on representational effectiveness. T
 
 > "On representational effectiveness, we found an advantage for int-types over int-reps on the immediate posttest, t(100) ¼ 2.03, p < .05, d ¼ .09, and the delayed posttest, t(100) ¼ 4.74, p < .01, d ¼ .21."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*When a course uses several diagrams for one idea, should the diagrams be mixed or kept in blocks?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (3 causal), `q3`, 2 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Rau et al. 2013](https://doi.org/10.1016/j.learninstruc.2012.07.003) | q3 · causal · r2 | i2; i1; i? | this claim; [Interleaving graphical representations (while moderately interleaving task types) enhances](interleaving-graphical-representations-enhances-benefit.md) (counts against) |
+| [Rau 2010](https://doi.org/10.1007/978-3-642-13388-6_45) | q3 · causal · r2 | i? | [Blocked and increased sequencing of representations outperform interleaved sequencing for ](blocked-interleaved-representations-fractions-its.md) (supports) |
+| [Rau 2014](https://doi.org/10.1007/s40593-013-0011-7) | q3 · causal · r? | i1 · small effect (d=0.33, delayed conceptual transfer) | [Interleaving multiple graphical representations of fractions gave a qualified advantage ov](interleaved-representations-better-learning.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: The text and Table 4 swap the statistics for representational effectiveness and efficiency (F, partial eta squared and d), and Table 5 shows almost no delayed efficiency difference (0.45 vs 0.43) although the text prints d = .88 for it.
 

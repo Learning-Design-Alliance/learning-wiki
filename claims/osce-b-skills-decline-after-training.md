@@ -44,8 +44,9 @@ Paired t-tests of providers' standardised HBB OSCE B simulation scores at 4 and 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Trained skills show substantial loss over periods of nonuse, with decay growing from near zero immediately after training to over one standard deviation after more than a year](substantial-skill-loss-with-nonuse.md) — the general claim this finding bears on, with the studies behind it
 - [Presence of trained providers and other early resuscitation steps at birth rose from pre-training to post-training after HBB training, except stimulation, in one uncontrolled pre-post study](hbb-training-increases-early-resuscitation-process-indicators.md) — related
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — a broader claim this one bears on
 - [Mean simulated resuscitation skills scores dropped 10.2 percentage points from baseline to one year despite frequent in situ simulation training](mean-skills-score-drop-10-points-one-year.md) — related

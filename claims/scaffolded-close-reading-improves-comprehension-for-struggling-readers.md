@@ -83,7 +83,7 @@ A synthesis of 29 intervention studies (1994–2004) with Grades 6–12 students
 - [A hard core of non-attending students remained unresponsive to all offered support](hard-core-unresponsive-non-attenders.md) — related
 - [Reading Strategy Instruction Improves Comprehension](reading-strategy-instruction-improves-comprehension.md) — related
 - [Self-questioning improves comprehension](self-questioning-improves-comprehension.md) — related
-- [Metacognitive Strategies Improve Learning](metacognitive-strategies-improve-learning.md) — related
+- [Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement](metacognitive-strategies-improve-learning.md) — related
 - [Phonics instruction has a small but statistically confirmed effect for children with reading disabilities, while Orton-Gillingham structured-literacy programs show positive but non-significant effects](structured-literacy-interventions-help-struggling-readers.md) — related
 - [Disadvantaged children may struggle with reading comprehension because they often lack general vocabulary and strategies for organizing information from text](disadvantaged-students-lack-vocabulary-and-comprehension-strategies.md) — related
 - [Text generation interventions improve learning with texts compared to reading them, with a medium overall effect (g = 0.41)](text-generation-overall-effect.md) — related

@@ -43,8 +43,9 @@ The review describes a study by Puspitasari et al comparing trainer-led and self
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-regulated versus instructor-guided feedback in competency-based simulation shows a negligible, non-significant pooled difference](self-regulated-vs-instructor-feedback-negligible.md) — the general claim this finding bears on, with the studies behind it
 - [HelpCoach led to greater knowledge retention one week later than pre-task help-seeking training alone](helpcoach-greater-knowledge-retention-one-week.md) — related
 - [HelpCoach did not significantly outperform Baseline in improving or retaining self-reported self-regulation](helpcoach-no-self-regulation-gain.md) — related
 - [In a randomized trial of SRL interventions in an online mathematics preparation course, group and time interacted significantly on SRL knowledge, self-efficacy and the SRL overall score, with Group TDP (training + diary + peer feedback) showing the most prominent gains](srl-web-training-peer-feedback-group-by-time-interaction-online-math-prep.md) — related

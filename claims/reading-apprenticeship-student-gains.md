@@ -43,7 +43,8 @@ Study by Greenleaf et al. (2011) of California high school biology teachers in 1
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reading Apprenticeship® shows uncertain effects on reading comprehension across five studies](reading-apprenticeship-uncertain-reading-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [The principal professional development program did not improve student achievement in English language arts or math](principal-pd-no-student-achievement-improvement.md) — related
 - [Training high school English, history and biology teachers in Reading Apprenticeship produced no reliable difference in students' literacy scores overall after two years](raise-full-sample-literacy-impact-not-significant.md) — reports the opposite

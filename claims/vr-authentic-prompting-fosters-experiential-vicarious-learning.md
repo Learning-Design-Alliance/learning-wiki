@@ -47,7 +47,7 @@ Qualitative analysis within the mixed-method study of teaching-assistant trainin
 ## Related Claims
 - [Live classroom simulation developed class-teaching knowledge better than VR simulation among university teaching assistants, while the VR advantage in lab-teaching knowledge was not statistically significant](vr-vs-live-simulation-domain-specific-teaching-knowledge.md) — related
 - [The review reports that real-world experiential simulations offer affordances beyond virtual-only formats, including heightened presence through embodiment, place, and face-to-face social immersion](real-world-simulations-embodiment-affordances.md) — related
-- [High authenticity simulations show higher effects than low authenticity simulations](high-authenticity-simulations-higher-effects.md) — related
+- [High-authenticity simulations show larger average effects than low-authenticity ones across studies, but direct trials of realistic against simple manikins give mixed results](high-authenticity-simulations-higher-effects.md) — related
 - [In a multiuser VR teaching simulation, about 55% of trainees mostly watched or read rather than acting out teaching roles with their peers](vr-participants-lacked-mutual-engagement-role-playing.md) — related
 - [All participants reported higher teaching self-efficacy after the teaching-simulation training](teaching-simulation-training-raises-self-efficacy.md) — related
 - [An immersive anatomy education EMS placement fostered self-directed, active, experiential learning and enhanced motivation and clinical relevance of anatomy](anatomy-ems-quality-learning-theme.md) — related

@@ -41,7 +41,7 @@ Based on the finding that peer problems were the strongest behavioral correlate 
 
 - [Parent involvement is associated with higher academic achievement in meta-analyses of mostly correlational studies](../claims/parent-involvement-improves-achievement.md) [+M]
 - [Parent Involvement Improves Early Reading](../claims/parent-involvement-improves-early-reading.md) [+M]
-- [Parent Implemented Intervention Improves Outcomes](../claims/parent-implemented-intervention-improves-outcomes.md) [+M]
+- [Parent-delivered interventions improve outcomes for children with autism spectrum disorder, by small amounts in the early years and more in group studies at school age](../claims/parent-implemented-intervention-improves-outcomes.md) [+M]
 - [Students with low peer problems score significantly higher in reading comprehension than students with high peer problems](../claims/low-peer-problems-higher-reading-comprehension.md) [+W]
 - [Peer problems show a significant inverse correlation with reading comprehension (r = -.304)](../claims/peer-problems-inverse-correlation-reading-comprehension.md) [+W]
 - [Peer problems are the only statistically significant predictor of reading comprehension scores among hyperactivity, conduct problems, and peer problems](../claims/peer-problems-only-significant-predictor-reading-comprehension.md) [+W]

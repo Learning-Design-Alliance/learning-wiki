@@ -62,8 +62,9 @@ Same HLM series with math as outcome. In the initial model, the article reports 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self Regulated Learning Predicts Achievement](self-regulated-learning-predicts-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Effort regulation positively predicts 6th-graders' literacy and math achievement both within and between schools](effort-regulation-predicts-elementary-achievement.md) — related
 - [Rehearsal and time regulation show negative within-school associations with elementary achievement, and help-seeking is negatively linked to math](rehearsal-time-help-seeking-negative-elementary.md) — related
 - [Help-seeking's within-school effect on literacy varies by school location: positive in urban and suburban schools, negative in rural schools](help-seeking-literacy-varies-by-location.md) — related

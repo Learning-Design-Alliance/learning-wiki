@@ -45,9 +45,11 @@ Exploratory latent profile analysis (BIC-supported five-profile solution) follow
 
 ## Related Claims
 
+- [Personalized sequencing gains are larger for beginners and for students in lower-tier schools](sequencing-gains-larger-for-beginners-and-lower-tier-schools.md) — the general claim this finding bears on, with the studies behind it
+
 - [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 
-- [Learning Styles Matching Does Not Improve Learning](learning-styles-matching-does-not-improve-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](learning-styles-matching-does-not-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Adaptive versus non-adaptive ITS condition showed no significant differences in mental effort, subjective difficulty, or enjoyment](adaptive-its-no-difference-cognitive-load-enjoyment.md) — related
 - [Conscientiousness exploratorily moderated the effect of ITS condition on subjective difficulty and enjoyment](conscientiousness-moderates-difficulty-enjoyment-adaptive-its.md) — reports the opposite
 - [Three latent profiles of psychological adaptation to AI-assisted Japanese learning (maladaptive, moderate, positive) are identified at each of three waves](three-adaptation-profiles-ai-japanese-learning.md) — related
@@ -61,5 +63,5 @@ Exploratory latent profile analysis (BIC-supported five-profile solution) follow
 - [Latent profile analysis identifies three learner profiles differing in cognitive factors, self-concept, and extraneous load, with significant performance differences](three-inquiry-learner-profiles-lpa.md) — related
 - [Students' domain-specific self-concept moderates non-interactive teaching: low self-concept students profit, high self-concept students do not](self-concept-moderates-noninteractive-teaching.md) — related
 - [Prior knowledge moderates non-interactive teaching: low conceptual knowledge learners profit more, but very low-knowledge learners may not benefit at all](prior-knowledge-moderates-noninteractive-teaching.md) — related
-- [Adaptive task difficulty significantly improved performance for students at non-academic-track schools compared to control](adaptive-task-difficulty-benefits-nonacademic-track.md) — related
+- [Adaptive task difficulty had no significant main effect on students' fraction performance, but its advantage over the control condition was larger at non-academic-track schools](adaptive-task-difficulty-benefits-nonacademic-track.md) — related
 - [Adaptivity does not sacrifice enjoyment](bkt-adaptivity-no-enjoyment-cost.md) — related

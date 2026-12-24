@@ -64,5 +64,7 @@ Tukey HSD post hoc test on the same observation data (N = 43). Means were 4.07 (
 Problems in the article itself, found on checking this page against it: Observation means of 5.86 and 5.14 are printed for an instrument described as a 1-5 scale; the article does not explain this (it may be a sum over categories).
 
 ## Related Claims
+
+- [In one experiment, undergraduates recreated circuits slightly better after first-person than third-person demonstration videos](first-person-recording-angle-performance-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Written quiz scores did not differ significantly among the three point-of-view groups, though the reportorial group had the highest mean](quiz-scores-no-significant-pov-difference.md) — related
 - [The reportorial view was the only condition in which participants scored well on both hands-on demonstration and written comprehension](reportorial-only-group-strong-on-both-measures.md) — related

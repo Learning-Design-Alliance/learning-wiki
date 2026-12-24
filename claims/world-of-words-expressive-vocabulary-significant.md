@@ -41,13 +41,14 @@ Cluster randomized controlled trial with compromised random assignment (meets WW
 
 ## Discussion
 
-
 ## Learner Variables
 - [Communication Skills](../learner-variables/communication-skills.md) — outcome: instruction changes it
 - [Oral Language](../learner-variables/oral-language.md) — outcome: instruction changes it
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Linguistic comprehension programs raise children's general vocabulary only slightly (g = 0.13), probably too little to close the vocabulary gap](vocabulary-programs-insufficient-to-close-vocabulary-gap.md) — the general claim this finding bears on, with the studies behind it
 - [World of Words produced a statistically significant medium effect on a comprehension composite measure (effect size 0.54) after 12 weeks](world-of-words-comprehension-composite-significant.md) — related
 - [World of Words showed no statistically significant effects on the Woodcock-Johnson Picture Vocabulary Subtest or the PPVT-IV](world-of-words-null-standardized-vocabulary-measures.md) — related
 - [World of Words has positive effects on the language outcome domain for prekindergarten children, with an average effect size of 0.43 across four studies](world-of-words-positive-language-effects.md) — a broader claim this one bears on

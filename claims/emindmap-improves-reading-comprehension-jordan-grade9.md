@@ -46,8 +46,9 @@ Quasi-experimental study of two ninth-grade sections (30 students each) in two I
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Graphic organizers such as concept maps improve comprehension and retention with a medium average effect; that novices benefit more rests on a few small subgroups](graphic-organizers-support-novice-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Fifth-grade female students taught an English unit with e-Mind Maps scored significantly higher on the post achievement test than students taught with the traditional teacher-guide method](e-mind-maps-achievement-posttest-advantage.md) — related
 - [The effect of using electronic mind maps on ninth-graders' reading comprehension was medium in size](emindmap-medium-effect-size-reading.md) — possibly the same claim (merge candidate)
 - [Instruction through Telegram groups produces significantly higher intermediate EFL reading comprehension post-test scores than traditional classroom instruction](telegram-group-instruction-improves-reading-comprehension-posttest.md) — related

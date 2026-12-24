@@ -43,8 +43,9 @@ Quasi-experimental study with an experimental group using AI-based chatbots and 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [AI-powered corrective feedback and repeated practice enhance oral language skills (Communicative Capacity Pathway)](ai-improves-speaking-proficiency-feedback-practice.md) — the general claim this finding bears on, with the studies behind it
 - [Early childhood learners using AI chatbots showed significantly higher English learning engagement and achievement than control groups in a quasi-experiment at RA Labschool IIQ Jakarta](ai-chatbot-higher-engagement-outcomes-early-childhood.md) — related
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — a broader claim this one bears on
 - [AIGC-based digital scenario teaching produced larger language-proficiency gains than traditional methods in speech clarity, grammar accuracy and communicative flow](aigc-scenario-teaching-improves-language-proficiency.md) — related

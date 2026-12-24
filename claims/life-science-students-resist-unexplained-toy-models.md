@@ -46,5 +46,5 @@ Case-study analysis of classroom clicker episodes in the first-year NEXUS/Physic
 
 ## Related Claims
 - [Life-science students bring epistemological resources ('life is complex'; 'structure determines function') that make them dismissive of toy models, and engineering students may reject them as impractical](disciplinary-epistemological-resistance-to-toy-models.md) — a broader claim this one bears on
-- [Life science students accept and engage enthusiastically with physics and mathematical modeling when applications are perceived as biologically authentic, and resist when they perceive them as irrelevant to biology.](authentic-relevance-drives-life-science-student-engagement.md) — related
+- [Interviewed biology students at one university welcomed physics and mathematics applications when they saw them as relevant to biology, and some resisted when they did not](authentic-relevance-drives-life-science-student-engagement.md) — related
 - [Biology and physics faculty tend to hold dramatically different epistemological views of introductory knowledge, with biology favoring realistic systems and physics favoring idealized toy models.](physics-biology-epistemological-style-differences.md) — related

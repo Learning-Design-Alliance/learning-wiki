@@ -43,8 +43,9 @@ Quasi-experimental post-test-only study of 120 third-grade diploma vocational ac
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [Experiential learning and adversity quotient interact significantly, though weakly, on problem-solving ability](experiential-learning-adversity-quotient-interaction.md) — related
 - [Polya Method students outscore Dahmus Method students on the equation criterion for verbal problems](polya-method-beats-dahmus-on-equation-criterion.md) — related
 - [A class taught with sharing tasks based on creative problem solving scored higher on problem solving than a class taught conventionally](sharing-task-cps-better-than-conventional.md) — related

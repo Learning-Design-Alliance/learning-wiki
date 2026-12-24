@@ -38,7 +38,7 @@ Payne NJ, Bradley EB, Heald EB, Maughan KL, Michaelsen VE, Wang X-Q, Corbett EC 
 
 `q2 · i?` · `associational · r2`
 
-Descriptive comparison of students above and below the median OSCE score by critical action performance (Table 4) found "6% to 46% of students with above-average overall scores failed toin 9 of 10 cases. In Table 4 the four percentages for each case add to 100, so these are shares of all students tested, not of the above-median students.ical actions correctly" in 9 of 10 cases.
+Descriptive comparison of students above and below the median OSCE score by critical action performance (Table 4) found "6% to 46% of students with above-average overall scores failed to perform the critical actions correctly" in 9 of 10 cases. In Table 4 the four percentages for each case add to 100, so these are shares of all students tested, not of the above-median students.
 
 > "For 9 of 10 cases, 6% to 46% of students with above-average overall scores failed to perform the critical actions correctly."
 

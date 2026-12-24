@@ -62,7 +62,8 @@ Mann–Whitney exact tests on the direct measure found no significant condition 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Coached peer review improves the specificity of reviewer comments and receivers' uptake of feedback](coached-peer-review-improves-comment-quality-and-uptake.md) — the general claim this finding bears on, with the studies behind it
 - [Directly after training, students who observed a modeling example referred to assessment criteria in their feedback significantly more often than students who practiced](modeling-example-more-assessment-criteria-direct-measure.md) — related
 - [Directly after training, students who observed a modeling example generated significantly more overall feedback than students who practiced giving feedback](modeling-example-more-overall-feedback-direct-measure.md) — related

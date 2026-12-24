@@ -61,10 +61,25 @@ Meta-analytic moderator analysis across 18 passive-method comparison samples (N 
 
 > "However, the simulation game group learned more than the comparison group when the comparison group was taught with passive instructional methods (d = .38) or a combination of lecture and active instructional methods (d = .38). In addition, the effect size was largest when the comparison group did not receive instruction as a substitute for the instruction received in the simulation game (d = .61)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do games still win when the comparison group also learns actively?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **5 distinct studies** (3 causal, 1 quant-synthesis, 1 review), `q2`–`q3`, 2 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Traci Sitzmann 2011 | q3 · quant-synthesis · r2 | i0; i2 | this claim |
+| [Dankbaar Mary E. W. 2017](https://doi.org/10.1186/s12909-016-0836-5) | q3 · causal · r2 | i3 | [Patient safety knowledge improved equally after the serious game and the e-module compared](game-and-e-module-equal-knowledge-gains-patient-safety.md) (supports) |
+| [Shuanghong Shen 2021](https://doi.org/10.48550/arxiv.2105.15106) | q2 · review · r2 | i? | [The survey reports, citing Long and Aleven, that students who used DragonBox enjoyed the e](intelligent-tutor-lynnette-outperformed-dragonbox-on-test.md) (supports) |
+| [Lestari 2026](https://doi.org/10.33394/j-ps.v14i4.21336) | q2 · causal · r1 | i? | [After accounting for pretest performance, the adjusted posttest difference favoring Edu-Bo](adjusted-posttest-difference-not-significant-stad-pbl.md) (supports) |
+| [Middeke Angélina 2018](https://doi.org/10.1371/journal.pone.0203851) | q2 · causal · r1 | i? | [No significant performance difference between EMERGE and PBL groups on key feature cases d](no-difference-shared-content-cases.md) (supports); [Fifth-year medical students who chose training with the Serious Game EMERGE scored signifi](emerge-higher-key-feature-exam-than-pbl.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Entertainment value of simulation games did not moderate learning relative to comparison instruction](entertainment-value-does-not-moderate-simulation-game-learning.md) — related
 - [Simulation games are effective as a supplement to other instruction but not as standalone instruction, where comparison groups learned slightly more (a difference not statistically significant)](simulation-games-as-supplement-not-standalone.md) — related
 - [Simulation games are more effective when they actively rather than passively convey course material](simulation-games-effective-when-instruction-active.md) — related

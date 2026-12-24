@@ -45,8 +45,9 @@ Mann-Whitney U-test comparing final-exam MCQ test scores of a control group (N=1
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student-generated MCQ writing shows mostly positive effects on medical students' learning in terms of both perception and performance, with some countervailing results](mcq-writing-positive-learning-medical-students.md) — the general claim this finding bears on, with the studies behind it
 - [Authoring MCQs was not detrimental to problem-solving performance: problem-solving and global scores were higher but not significantly different](mcq-authoring-problem-solving-not-significant.md) — related
 - [Medical students taught with PA-PBL added to lectures scored significantly higher than lecture-only controls on the final examination total score and on knowledge-recall MCQs, case-based MCQs, and MEQs](pa-pbl-higher-final-exam-scores-than-lecture.md) — related
 - [Peer tutors and non-tutor participants in PA-PBL showed no statistically significant difference in examination performance](pa-pbl-tutor-nontutor-no-difference.md) — related

@@ -63,11 +63,14 @@ The review reports, citing Frederiksen et al. (2020) in surgical training, that 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Achievement Emotions](../learner-variables/achievement-emotions.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — the general claim this finding bears on, with the studies behind it
+
+- [The high-fidelity simulation game raised students' engagement more than text-based cases or the e-module alone, but engagement did not translate into more study time or better skills](game-engagement-higher-without-learning-gain.md) — the general claim this finding bears on, with the studies behind it
 - [Redundant and decorative elements, including emotional design embellishments, can enhance learning despite constituting potential extraneous load](emotional-design-redundancy-enhance-learning.md) — related
 - [Immersive VR simulation increased self-efficacy and intrinsic motivation more than a conventional safety manual in laboratory safety training](immersive-vr-boosted-self-efficacy-intrinsic-motivation.md) — related
 - [No difference in extraneous cognitive load between modality conditions in VR, contrary to the modality principle](vr-modality-no-extraneous-load-difference.md) — related
@@ -111,7 +114,7 @@ The review reports, citing Frederiksen et al. (2020) in surgical training, that 
 - [Most studies comparing HMD-based I-VR with less immersive methods found a significant advantage for I-VR in quantitative learning outcomes](ivr-most-studies-significant-advantage.md) — related
 - [HMDs increase motivation and enjoyment but do not improve anatomy knowledge test performance versus textbooks](hmd-anatomy-motivation-no-knowledge-gain.md) — related
 - [HMD-based VR training can foster empathy and increase surgical self-confidence](hmd-attitude-empathy-self-confidence.md) — related
-- [Learners report more positive emotions, satisfaction, and enjoyment toward instructor-present videos than instructor-absent videos](instructor-presence-positive-affective-outcomes.md) — related
+- [Students in reviewed studies report positive feelings towards videos that show the instructor, though less positive than towards face-to-face instruction](instructor-presence-positive-affective-outcomes.md) — related
 - [Trials of nonimmersive 2D virtual simulation showed larger skills effects than trials of immersive 3D environments, but the nonimmersive trials were also the ones with longer sessions](nonimmersive-virtual-simulation-more-effective-than-immersive.md) — related
 - [Modality principle made a minor contribution to retention outcomes in this review, conflicting with prior reviews](modality-minor-retention-contribution.md) — related
 - [Learner satisfaction, enjoyment, and willingness to repeat training are similar between VR and HFS despite lower VR familiarity](vr-hfs-satisfaction-similar.md) — related

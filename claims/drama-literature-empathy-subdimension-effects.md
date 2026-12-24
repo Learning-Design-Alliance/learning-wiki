@@ -42,11 +42,12 @@ MANCOVA controlling for respective pretest scores on the 17-item Empathic Tenden
 
 ## Discussion
 
-
 ## Learner Variables
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Reading fiction gives at most a very small gain on theory-of-mind and social-cognition tasks, and the single-passage literary-fiction effect did not replicate](reading-literary-fiction-improves-theory-of-mind.md) — the general claim this finding bears on, with the studies behind it
 - [Fourth-graders in a class given an eight-week inclusive children's literature and creative drama program rated their overall empathic tendency higher at posttest than a comparison class with regular practices, after adjusting for pretest](drama-inclusive-literature-raises-overall-empathic-tendency.md) — related
 - [Six of nine self-rated social–emotional competence sub-dimensions improved significantly in the LARP group, with Assertiveness showing a large interaction effect](larp-improved-six-sec-subdimensions.md) — related
 - [A significant multivariate group-by-time effect across the three outcome instruments](rmanova-omnibus-group-time-effect.md) — related

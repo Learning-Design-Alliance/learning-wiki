@@ -46,7 +46,11 @@ Descriptive comparison in a seven-week pilot with 33 master's students randomly 
 
 ## Related Claims
 
-- [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Across the reviewed corpus, explanation-first and solution-withholding designs, graduated hints, and test- and rubric-grounded assessment are consistently associated with more positive reported outcomes than unconstrained chat interfaces](genai-design-patterns-outcome-valence.md) — the general claim this finding bears on, with the studies behind it
+
+- [Open AI use gives as good or better supported work, while limits on the AI improve later unaided work in some studies and not in others](genai-supported-performance-independent-divergence.md) — the general claim this finding bears on, with the studies behind it
+
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](contingent-scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Students in the Coach condition reported higher confidence in their own competence and a larger confidence gain over the seven weeks than unrestricted-AI students](coach-condition-higher-confidence-gains.md) — related
 - [The Coach's hint budget was managed poorly: students split into early-spenders and savers, and within the Coach condition only those with a deliberate hint strategy scored higher](hint-budget-mismanaged-two-patterns.md) — related
 - [Students with the best self-taught understanding of how language models work used AI tools most deliberately and achieved the highest assignment scores](self-taught-model-understanding-highest-scores.md) — related

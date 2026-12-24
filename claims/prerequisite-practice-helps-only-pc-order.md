@@ -43,8 +43,9 @@ Interaction analysis in the randomized factorial experiment found a reliable ord
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In two randomized trials, young children taught each level of a mathematics learning trajectory in turn outscored children taught at the target level from the start](teaching-each-trajectory-level-beats-skipping-to-target.md) — the general claim this finding bears on, with the studies behind it
 - [Prerequisite Before Criterion Order Advantage](prerequisite-before-criterion-order-advantage.md)
 - [Groups with little new prerequisite material spent more time on routine and transfer problems](little-prerequisite-groups-more-problem-time.md) — related
 - [Merely reading prerequisite material did not produce problem-solving gains comparable to prelearning it](mere-reading-prerequisites-insufficient.md) — related

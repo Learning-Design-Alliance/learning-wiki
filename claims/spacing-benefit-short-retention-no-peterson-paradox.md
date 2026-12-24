@@ -43,11 +43,12 @@ Meta-analytic comparison collapsing massed-versus-spaced differences over seven 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Spaced study of word pairs gives about the same immediate performance as massed study but better recall a week later](spacing-effect-learning-performance-dissociation.md) — the general claim this finding bears on, with the studies behind it
 - [Spaced presentations produce markedly better final recall than massed presentations across retention intervals](spaced-practice-improves-retention.md) — a broader claim this one bears on
 - [With incidental orienting tasks that focus processing on individual words and give no incentive to form associations, distributed presentations produce better free recall than massed presentations](contextual-spacing-effect-survives-orienting-tasks.md) — a narrower finding that bears on this claim
 - [ISI effects on recall are nonmonotonic and depend jointly on retention interval](isi-effect-nonmonotonic-joint-retention-interval.md) — related
@@ -56,4 +57,4 @@ Meta-analytic comparison collapsing massed-versus-spaced differences over seven 
 - [Shorter retention intervals predict higher quiz grades, and the positive association between spacing and quiz grades did not vary significantly with retention interval](retention-interval-no-spacing-interaction.md) — a broader claim this one bears on
 - [Spaced and massed anatomy instruction produced no significant difference in long-term knowledge retention among DPT students](spaced-massed-anatomy-retention-null-dpt.md) — related
 - [Spaced presentations produce better final-test recall than massed presentations, and this spacing benefit is not modulated by retention interval](spacing-beats-massed-recall-regardless-of-retention-interval.md) — related
-- [Distributed presentation yields better recall than both clustered and massed presentation, while clustered is no better than massed, for children and adults alike](distributed-beats-clustered-and-massed.md) — related
+- [In one laboratory word-recall experiment, presenting words in a few long clusters gave no detectable advantage over massing them](distributed-beats-clustered-and-massed.md) — related

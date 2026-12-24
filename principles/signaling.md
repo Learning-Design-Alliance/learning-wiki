@@ -66,7 +66,7 @@ sources:
 # Signaling Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 48 claims (28 for, 19 mixed, 1 against) · 60 studies (36 causal, 13 review, 7 quant-synthesis, 2 qualitative, 1 associational, 1 theoretical), `q1`–`q4` · 24 of 60 report an effect size · 33 claims rest on one study
+> **Evidence** · 48 claims (29 for, 18 mixed, 1 against) · 60 studies (36 causal, 13 review, 7 quant-synthesis, 2 qualitative, 1 associational, 1 theoretical), `q1`–`q4` · 24 of 60 report an effect size · 33 claims rest on one study
 
 ## Conditional relationship
 
@@ -161,9 +161,10 @@ Taken together: designer-made cues that point at the essential material improve 
 
 Each question below links a general claim that gathers the studies behind it into one table, one row per distinct study, with each study's design and effect as recorded and no averaged verdict (`eval/synthesis/signaling.json`, `scripts/synthesize_claim.py`).
 
-- Do cues that highlight the essential material improve learning, and by how much? [Signaling Improves Learning](../claims/signaling-improves-learning.md) [+S]
+- Do cues that highlight the essential material improve learning, and by how much? [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](../claims/signaling-improves-learning.md) [+S]
 - Do the cues still help learners who already know the material? [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows](../claims/expertise-reversal-effect.md) [~S]
 - Does it matter what is cued, and what happens to attention elsewhere? [Test scores follow whether relevant or irrelevant text is underlined, though in one of the two studies recorded here irrelevant underlining hurt only when students did it themselves](../claims/relevancy-of-emphasis-directs-attention.md) [+M]
+- *Does making target words or forms stand out (bold type, louder audio) help second-language learners pick them up?* [Reading with textual input enhancement yields significantly higher incidental collocation learning gains than reading-only and reading-while-listening](../claims/textual-input-enhancement-highest-collocation-gains.md) [+W]
 
 ## Further evidence, not yet read against this model
 
@@ -207,7 +208,6 @@ The expectation should weaken if comparisons with comparable novice learners, ho
 - [Realism can serve as signaling when a drastic contrast in shading and rendering highlights relevant parts](../claims/realism-signaling-drastic-contrast.md) [~W]
 - [DHH students' feedback suggests the signaling principle may be a valuable design consideration](../claims/dhh-signaling-principle-valuable.md) [+W]
 - [Signalling, integrated pictures and words, and pedagogical agents probably improve learning outcomes.](../claims/signalling-integrated-pictures-and-pedagogical-agents-probably-improve-learning.md) [+W]
-- [Seventh-grade classes taught with soft-skill-based metacognitive learning gained more in mathematical problem solving than conventionally taught classes, with no significant interaction with prior knowledge](../claims/ssml-advantage-significant-only-middle-mpk.md) [~W]
 - [Both color coding and labeling increase looks between text and corresponding table information](../claims/color-coding-and-labeling-increase-text-table-looks.md) [+W]
 
 ## Related Principles

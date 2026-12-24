@@ -39,7 +39,7 @@ A Director MX multimedia module that taught resistance calculation for parallel 
 ## Claims
 
 - [In one study, backward fading and principle prompts each improved transfer in probability learning; in two later studies in other topics, backward fading was not reliably better than studying worked examples](../claims/fading-and-principle-prompts-improve-probability-transfer.md) [+W]
-- [Example-first conditions outperformed problem-first conditions on an immediate circuit test](../claims/worked-example-problem-sequences.md) [+W]
+- [Example-first practice beat problem-first practice on an immediate test in one experiment, while another found no overall difference between the orders](../claims/worked-example-problem-sequences.md) [+W]
 - [Textual instructional prompts yield significantly higher near-transfer posttest performance than pictorial prompts for novice circuit-analysis learners](../claims/textual-prompts-better-near-transfer-than-pictorial.md) [+M]
 - [Textual prompts yield significantly stronger continuing motivation than pictorial prompts](../claims/textual-prompts-stronger-continuing-motivation.md) [+M]
 - [Textual prompts produce higher first-attempt practice accuracy, while pictorial prompts produce higher second-attempt accuracy](../claims/prompt-format-first-second-attempt-accuracy.md) [~M]

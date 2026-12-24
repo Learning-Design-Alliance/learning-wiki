@@ -44,12 +44,13 @@ Null finding reported in the Discussion of the quasi-experimental evaluation. Th
 
 ## Discussion
 
-
 ## Learner Variables
 - [Collaboration](../learner-variables/collaboration.md) — outcome: measured as an outcome of the instruction studied
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Cooperative learning techniques in university classrooms improve teamwork social skills overall, while students in traditionally organised group work significantly decline in total score, self-assertion and imparting information](cooperative-learning-improves-teamwork-social-skills-university.md) — the general claim this finding bears on, with the studies behind it
 - [The review reports that jigsaw classrooms produced gains in self-esteem, interpersonal attraction, empathy, and minority academic achievement without cost to majority students](jigsaw-classroom-benefits-reported.md) — related
 - [The program significantly improved personal and social life skills versus control](childrens-literature-program-improves-personal-social-skills.md) — related
 - [The program significantly improved linguistic life skills (oral interpersonal communication) versus control](childrens-literature-program-improves-oral-communication.md) — related

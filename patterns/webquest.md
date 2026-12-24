@@ -14,7 +14,7 @@ grain_size: unit
 # WebQuest
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 26 claims (12 for, 11 mixed, 3 against) · 17 studies (9 causal, 3 qualitative, 3 design, 2 review), `q1`–`q3` · 1 of 17 report an effect size · 26 claims rest on one study
+> **Evidence** · 26 claims (13 for, 11 mixed, 2 against) · 17 studies (9 causal, 3 qualitative, 3 design, 2 review), `q1`–`q3` · 0 of 17 report an effect size · 26 claims rest on one study
 
 ## Description and scope
 
@@ -87,6 +87,13 @@ Ask for three facts when the brief omits them: **what the unit is for** (concept
 | Only one or two sessions, or `workplace` training | Compress to a single guiding question, three or four sources, one organizer and a short rubric | untested proposal |
 | The product is graded and stakes are high | Base part of the grade on each learner's own organizer or follow-up answer, not the team product alone | untested proposal |
 
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does teaching or prompting students in how to search help them find and judge information online?* [An analytical strategy training program embedded in a digital literacy course improved university students' performance on online search and evaluation tasks, though to varying extent.](../claims/analytical-strategy-training-improves-online-reading-performance.md) [+M]
+- *Do students know more, and inquire better, after a web-based inquiry project than before it?* [Secondary students' science knowledge scores rise from before to after a web-based collaborative inquiry project](../claims/web-based-collaborative-inquiry-significant-knowledge-gains.md) [+W]
+
 ## Elements and limits
 
 Elements that run through this pattern: [Advance Organizers](../elements/advance-organizers.md), [Problem Scenario](../elements/problem-scenario.md), [Research](../elements/research.md), [Graphic Organizers](../elements/graphic-organizers.md), [Application of Knowledge](../elements/application-of-knowledge.md) and [Performance-Based Assessment](../elements/performance-based-assessment.md). Related elements: [Guided Inquiry](../elements/guided-inquiry.md), [Scaffolded Inquiry](../elements/scaffolded-inquiry.md), [Team-Based Inquiry](../elements/team-based-inquiry.md) and [Mission-Based Learning](../elements/mission-based-learning.md). Principles it draws on: [Inquiry-based Learning](../principles/inquiry-based-learning.md), [Scaffolding](../principles/scaffolding.md), [Explicit Instruction: Internet Search](../principles/explicit-instruction-internet-search.md) and [Formative Assessment](../principles/formative-assessment.md).
@@ -114,7 +121,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 
 ## Claims
 
-- [No reliable difference in Year 7 reading comprehension was detected between Quest schools and schools teaching English as usual (g = -0.04)](../claims/quest-no-significant-reading-comprehension-effect.md) [-W]
 - [Physical education student teachers randomly assigned to learn teaching skills through a WebQuest with group work and peer teaching were rated higher on a taught lesson than those taught by lecture and modelling](../claims/webquest-outperforms-lecture-pe-teaching-performance.md) [+W]
 
 ## Related Patterns

@@ -43,8 +43,9 @@ Structural equation modeling of latent pretest-to-posttest gain factors from a r
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Targeted school-based interventions have positive short-term effects on standardised reading and mathematics tests for K-6 students with or at risk of academic difficulties](targeted-k6-interventions-positive-short-term-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Relations between early number skills gains and first-grade mathematics achievement were moderated by ROOTS intervention participation](intervention-moderates-skill-gain-achievement-relations.md) — related
 - [Relations between early number skills gains and first-grade mathematics achievement differ by intervention participation, with significant paths only for ROOTS participants](moderation-gains-achievement-by-intervention.md) — related
 - [Kindergartners with mathematics difficulties randomly assigned to the ROOTS intervention made significantly greater fall-to-spring gains than control students on the NSB, ASPENS, TEMA-3, and RAENS](roots-replication-significant-gains-four-measures.md) — related

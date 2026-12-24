@@ -43,8 +43,9 @@ Repeated-measures ANOVA in the same 27-participant randomized experiment found a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Agent-based computing enables learners to build multi-level explanations of complex phenomena by connecting agent-level intuitions to emergent aggregate behaviors](agent-based-computing-connects-agent-intuitions-to-emergent-phenomena.md) — the general claim this finding bears on, with the studies behind it
 
 - [Undergraduate students learning nanoscience with agent-based models show greater gains in explanatory knowledge than students learning with visualization videos](abm-greater-explanatory-knowledge-gains-nanoscience.md) — related
 - [ABM students engage more frequently in embodied reasoning strategies—first-to-third-person perspective shifts, causal inference making, and gestures—than video students, who rely more on third-person perspectives and information retrieval](abm-students-more-embodied-reasoning-strategies.md) — related

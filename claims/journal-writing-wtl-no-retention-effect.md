@@ -43,8 +43,9 @@ Independent samples t-test on SCAT administered as a retention test three weeks 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Writing about content during instruction gives a small gain in achievement over conventional teaching](writing-to-learn-improves-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [Journal writing as a writing-to-learn activity raises fourth-grade science achievement more than regular instruction alone](journal-writing-wtl-improves-fourth-grade-science-achievement.md) — related
 - [Achievement gains from educational games-based iPad applications were retained on a delayed test four to six weeks after the post-test, with significant delayed-test differences favoring the experimental group](ipad-games-learning-retention-delayed-test.md) — related
 - [Delayed-posttest retention scores did not significantly differ by digital storytelling, though experimental-group means were higher](digital-storytelling-math-delayed-posttest-no-significant-difference.md) — related

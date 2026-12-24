@@ -43,8 +43,9 @@ The abstract of this meta-analysis reports its main comparative finding: "post-i
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that students learning with serious games often perform better on content knowledge assessments than those in traditional settings](serious-games-better-content-knowledge-than-traditional.md) — the general claim this finding bears on, with the studies behind it
 - [The meta-analysis synthesized results from 79 empirical studies comparing instruction using serious games with more conventional instruction on science learning achievement](science-learning-serious-games-meta-synthesis.md) — related
 - [Five moderator variables produced significant effects on the relationship between playing serious games and learning outcomes, and three showed consistent variations that could lead to significance](moderators-serious-games-science-learning.md) — related
 - [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — related

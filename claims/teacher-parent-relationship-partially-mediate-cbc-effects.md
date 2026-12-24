@@ -43,8 +43,9 @@ The teacher-parent relationship was measured with the PTRS-II (α = .94) and med
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a study of 12 Chicago elementary schools, those with high relational trust are more likely to show marked gains in student learning than those with weak trust](relational-trust-predicts-learning-gains-chicago-elementary.md) — the general claim this finding bears on, with the studies behind it
 - [The BASC School Problems effect is driven by significant improvements in Learning Problems and Attention Problems subscales favoring CBC](cbc-improves-learning-attention-problems-subscale.md) — related
 - [CBC significantly improves directly observed classroom behaviors, including on-task, off-task, appropriate social behaviors, and motor movements, in rural classrooms](cbc-improves-observed-classroom-behaviors-rural.md) — related
 - [CBC improves teacher-reported school problems among rural K-3 students with disruptive behaviors more than business as usual](cbc-improves-teacher-reported-school-problems-rural.md) — related

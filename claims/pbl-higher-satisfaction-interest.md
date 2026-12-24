@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The PBL group had significantly higher satisfaction and interest levels in the course compared to the LBL group (both p < 0.001). [→ Chen Tu 2024](#chen-tu-2024)
+`q3 i?` The PBL group had significantly higher satisfaction and interest levels in the course compared to the LBL group (the text says both p < 0.001; Table 1 prints 0.0005 for satisfaction and 0.001 for interest). [→ Chen Tu 2024](#chen-tu-2024)
 
 ## Evidence
 
@@ -45,6 +45,8 @@ Randomized controlled trial of 57 pharmacy students; Table 1 reports satisfactio
 Problems in the article itself, found on checking this page against it: Table 2's final-exam SDs (1.38 and 1.76 on a 100-point exam) would give d of about 7; they, and most of Table 3's 'SDs' (for example 0.12 where the printed response shares give about 0.6), look like standard errors. No effect size should be computed from them.
 
 ## Related Claims
+
+- [PBL is superior to conventional instruction for skill development and for satisfaction of students and teachers](pbl-superior-skill-development-satisfaction.md) — the general claim this finding bears on, with the studies behind it
 - [More PBL than LBL students report satisfaction with improved learning interest (RR = 2.08)](pbl-satisfaction-learning-interest.md) — a narrower finding that bears on this claim
 - [Students report higher satisfaction with PBL-CBL teaching than with LBL in orthopedic education](pbl-cbl-higher-teaching-satisfaction.md) — related
 - [In the RCT, PBL students rated their own communication skills and critical thinking significantly higher on a questionnaire than LBL students did](pbl-rct-higher-communication-critical-thinking.md) — related

@@ -57,11 +57,27 @@ The study's outcome measures include both science test scores and proficiency on
 > "I used 6 years of student-level data to estimate the impact of field trips to informal science education institutions on New York City students' performance on the state's standardized eighth-grade science exam."
 -->
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does taking a class to a museum, a real site or outdoors raise what students know or can do, compared with staying in the classroom?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **7 distinct studies** (5 causal, 2 review), `q2`–`q3`, 0 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Emilyn Ruble Whitesell 2016](https://doi.org/10.1002/tea.21322) | q3 · causal · r2 | i? | this claim; [Field trip effects on science achievement are largest for Hispanic students and students q](field-trip-effects-largest-hispanic-frpl-students.md) (qualifies) |
+| [Wafa Labib and Amal Abdelsattar 2025](https://doi.org/10.3390/educsci15050562) | q2 · causal · r1 | i? | [Students in semesters with structured construction field trips earned higher Course Learni](field-trips-improve-clo-grades.md) (supports) |
+| [Kan Lin Ting & Nyet Moi Siew 2014](https://doi.org/10.5539/jel.v3n4p96) | q3 · causal · r2 | i? | [Outdoor school ground lessons produce significantly higher post-test science process skill](outdoor-lessons-improve-science-process-skills.md) (supports) |
+| [Pambudi 2022](https://doi.org/10.29333/iji.2022.15143a) | q2 · causal · r2 | i? | [Grade 4 students taught geometry with the OLM method achieve significantly higher post-tes](olm-improves-geometry-achievement.md) (supports) |
+| [Kuo M 2019](https://doi.org/10.3389/fpsyg.2019.00305) | q2 · review · r2 | i? | [Nature-based instruction improves academic achievement over traditional instruction, with ](nbi-outperforms-traditional-instruction-dose-response.md) (supports) |
+| [Dianne A. Vella-Brodrick · Krystyna Gilowska 2022](https://doi.org/10.1007/s10648-022-09658-5) | q2 · review · r3 | i? | [Long-term nature exposures produced inconsistent effects on long-term knowledge acquisitio](long-term-knowledge-inconsistent-nature-effects.md) (qualifies) |
+| [Szczytko R 2018](https://doi.org/10.3389/feduc.2018.00046) | q2 · causal · r2 | i? | [Nature of science understanding increased within the treatment group but showed no treatme](nature-of-science-gain-treatment-only.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
-
 ## Related Claims
+
+- [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 
 - [Field trip effects on science achievement are largest for Hispanic students and students qualifying for free or reduced-price lunch](field-trip-effects-largest-hispanic-frpl-students.md) — a narrower finding that bears on this claim
 - [In the PISG case study, occurrences of high-level grounding and high-level testing co-occurred with more occurrences of high-level inquiry processes](pisg-case-high-level-grounding-testing-linked-high-inquiry.md) — related

@@ -44,8 +44,9 @@ Systematic review synthesis of seven included studies (published 2002–2017, pa
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Distributed (spaced) practice retains surgical skills better than massed practice, though no optimal gap has been identified](distributed-practice-retains-surgical-skills-better-than-massed.md) — the general claim this finding bears on, with the studies behind it
 - [Daily training on consecutive days appears more effective than weekly or massed schedules for VR-based psychomotor skill acquisition](daily-consecutive-days-optimal-vr-spacing-interval.md) — a narrower finding that bears on this claim
 - [A simulation-based mastery-learning curriculum using the Guildford MATTU TEP model produced faster TEP repair, higher GOALS scores and fewer complications than standard apprenticeship training](guildford-mattu-mastery-learning-improves-tep-outcomes.md) — a narrower finding that bears on this claim
 - [Massed learners' performance declined after about four repetitions while spaced learners' performance rose toward a proficiency plateau](massed-declines-spaced-asymptotes-mastoidectomy.md) — a narrower finding that bears on this claim

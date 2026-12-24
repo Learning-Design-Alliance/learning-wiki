@@ -62,11 +62,12 @@ Same multilevel analysis of the CRT: for high average pretest classes the articl
 
 ## Discussion
 
-
 ## Learner Variables
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [SEL program effects vary by student risk level, sometimes larger for those least at risk and sometimes larger for those most at risk](sel-effects-vary-by-risk-level.md) — the general claim this finding bears on, with the studies behind it
 - [A 10-week classwide social skills program (SSIS-CIP) raised teachers' ratings of primary students' academic motivation (.34) and engagement (.29)](ssis-cip-academic-motivation-engagement-effects.md) — related
 - [SSIS-CIP produces small-to-medium positive effects on teacher-rated social skills in primary-grade classrooms](ssis-cip-teacher-rated-social-skills-effects.md) — related
 - [No reliable difference in observed positive social behavior or engaged time was detected between classrooms using a classwide social skills program (SSIS-CIP) and control classrooms](ssis-cip-no-observed-behavior-effects.md) — related

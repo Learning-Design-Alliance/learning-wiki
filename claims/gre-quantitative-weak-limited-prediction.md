@@ -45,8 +45,9 @@ Finding from the multivariate logistic regression; significance appears only whe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [GRE subtest scores do not predict graduating with a Ph.D. among biomedical graduate students after controlling for other admissions criteria](gre-no-predict-phd-completion.md) — the general claim this finding bears on, with the studies behind it
 - [GRE Physics Subject Test scores are not associated with physics PhD completion in any model studied](gre-physics-no-completion-prediction.md) — related
 - [GRE V and GRE Q scores do not predict STEM PhD completion for women](gre-scores-no-prediction-women-stem-phd.md) — related
 - [Quantitative GRE percentiles negatively correlate with PhD time to degree for all students, females, and international students](gre-quant-percentiles-correlated-ttd.md) — related

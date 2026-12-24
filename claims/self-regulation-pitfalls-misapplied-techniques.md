@@ -62,5 +62,5 @@ Author assertions in the same pitfalls paragraph: misapplied meditation "may red
 ## Related Claims
 - [Effortful regulation is maximized at moderate levels of emotional and physiological reactivity and declines at very low or very high levels](inverted-u-arousal-executive-function.md) — related
 - [Learners reported uneven strategy use and transfer, with limited-improvement students failing to deploy strategies under high evaluative pressure](ert-efl-uneven-strategy-transfer-qualitative.md) — related
-- [Self Talk Improves Learning And Performance](self-talk-improves-learning-and-performance.md) — related
+- [Self-talk interventions improve performance on tasks, mostly in sport, by a medium amount on average](self-talk-improves-learning-and-performance.md) — related
 - [Stress predominantly impairs team performance through a narrow task-execution focus, unclear responsibilities, diminished situational understanding and emotional effects](stress-impairs-team-performance-narrow-focus-unclear-responsibilities.md) — related

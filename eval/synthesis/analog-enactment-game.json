@@ -1,0 +1,126 @@
+{
+  "principle": "patterns/analog-enactment-game",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "qookies-significant-learning-gains-all-groups",
+      "question": "Do learners understand quantum ideas better after playing a quantum game?",
+      "members": [
+        [
+          "particle-builder-n225-learned-core-mechanic-concepts",
+          "+"
+        ],
+        [
+          "georgia-tech-quantum-games-evaluations",
+          "+"
+        ],
+        [
+          "quantum-tiqtaqtoe-school-intervention-effective",
+          "+"
+        ],
+        [
+          "visual-intuition-without-mathematics-quantum-concepts",
+          "+"
+        ],
+        [
+          "qtris-activity-150-students-preliminary-indications",
+          "~"
+        ],
+        [
+          "endless-fun-trial-games-improved-understanding",
+          "~"
+        ],
+        [
+          "gui-interpretations-game-science-conceptual-frames",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "role-play-enhances-21st-century-skills",
+      "question": "Does acting out content (role-play, or embodying a concept with movement) improve understanding and skill more than describing or discussing it?",
+      "members": [
+        [
+          "kinesthetic-experience-enhances-understanding-physics-of-dance",
+          "+"
+        ],
+        [
+          "embodied-dance-improvisation-supports-physics-engagement-and-sensemaking",
+          "+"
+        ],
+        [
+          "owl-game-body-based-experience-needed-for-solids",
+          "+"
+        ],
+        [
+          "embodied-collaborative-construction-can-build-shared-geometric-reasoning",
+          "+"
+        ],
+        [
+          "role-play-transformative-consent-clarity-confidence",
+          "+"
+        ],
+        [
+          "readers-theater-alone-no-unique-eb-gains-evidence",
+          "-"
+        ],
+        [
+          "embodied-modeling-group-higher-states-of-matter-explanations",
+          "+"
+        ],
+        [
+          "embodied-choreography-deepened-science-concept-understanding",
+          "+"
+        ],
+        [
+          "bodily-activation-deepened-physics-understanding-digital-performance",
+          "+"
+        ],
+        [
+          "alignment-concept-emerged-from-learners-overtaking",
+          "~"
+        ],
+        [
+          "some-science-students-no-benefit-from-movement",
+          "-"
+        ],
+        [
+          "role-play-higher-sp-history-taking-test-score",
+          "+"
+        ],
+        [
+          "role-playing-larger-triage-performance-gains-than-lecture",
+          "+"
+        ],
+        [
+          "role-playing-improves-triage-performance-ability",
+          "+"
+        ],
+        [
+          "role-playing-no-overall-triage-competency-gain",
+          "~"
+        ],
+        [
+          "role-play-posttest-scores-exceeded-control",
+          "+"
+        ],
+        [
+          "peer-roleplay-improves-nontechnical-clinical-competencies",
+          "+"
+        ],
+        [
+          "role-play-no-significant-theory-exam-difference",
+          "-"
+        ],
+        [
+          "structured-role-play-vs-flashcards-preschool-vocabulary-scores",
+          "+"
+        ],
+        [
+          "role-play-most-effective-idiom-teaching-mode",
+          "+"
+        ]
+      ]
+    }
+  ]
+}

@@ -44,8 +44,9 @@ The commentary reports, citing Bannert et al., process mining of verbal protocol
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Prior knowledge moderates learning from hypermedia: structured maps and built-in prompts help learners with little of it and make no reliable difference to those with more](learner-characteristics-moderate-hypermedia-effectiveness.md) — the general claim this finding bears on, with the studies behind it
 - [Process models of successful students come closer to self-regulated learning theory expectations than those of unsuccessful students, who do not evaluate their learning](process-mining-successful-unsuccessful-srl-models.md) — possibly the same claim (merge candidate)
 - [Studies on the effectiveness of hypermedia learning have produced ambiguous results](ambiguous-hypermedia-effectiveness-results.md) — related
 - [Hypermedia learners show the lowest total engagement in learning processes, devoting most processing to superficial activities](hypermedia-lowest-total-process-engagement.md) — related

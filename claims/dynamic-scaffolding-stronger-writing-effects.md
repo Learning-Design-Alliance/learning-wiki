@@ -49,7 +49,7 @@ Three-level meta-regression moderator analysis of scaffolding features across 53
 
 ## Related Claims
 - [Contextual variables (educational level, language context, study design, duration, intensity) do not significantly moderate the effects of ICT-supported writing interventions](contextual-variables-no-moderation-ict-writing.md) — related
-- [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md) — related
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](contingent-scaffolding-improves-learning.md) — related
 - [Teaching type, intervention duration, subject area, group size, and learning scaffold significantly moderate the effect of collaborative problem-solving on critical thinking](five-significant-moderators-cps-critical-thinking.md) — related
 - [Merrill's instructional design principles and feedback features did not significantly moderate the effects of ICT-supported writing interventions](merrill-principles-feedback-no-moderation.md) — related
 - [Written presentation of objectives and direct instruction are instructional activities linked to stronger effects of ICT-supported writing interventions](written-objectives-direct-instruction-moderate-effects.md) — related

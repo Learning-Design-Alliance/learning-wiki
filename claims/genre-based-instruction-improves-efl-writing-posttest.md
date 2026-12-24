@@ -41,6 +41,21 @@ Independent-samples t-test on holistic post-writing scores of 15 experimental vs
 
 > "Table 7 indicated to significant differences between the performances of the two groups of experimental and control on the post-writing test. It means th at genre-based instruction influenced the process of reading proficiency of the writing-based participants."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching how a type of text works, with models and guided writing, improve what learners write?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (6 causal), `q2`–`q3`, 4 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Kalali and Pishkar 2015](https://doi.org/10.7575/aiac.alls.v.6n.6p.119) | q2 · causal · r2 | i? | this claim |
+| [Wiboonwachara 2022](https://doi.org/10.61508/refl.v29i3.262658) | q2 · causal · r1 | i? | [GBSRI significantly improved Thai undergraduates' overall English paragraph writing scores](gbsri-improves-thai-undergraduate-writing-scores.md) (supports) |
+| [Zoi A. Traga Philippakos 2026](https://doi.org/10.3390/educsci16040603) | q2 · causal · r1 | i3 | [Argumentative writing quality rose overall from pretest through cycle 2 of a yearlong genr](argumentative-writing-quality-yearlong-genre-instruction.md) (supports) |
+| [Khodabandeh 2016](https://doi.org/10.5539/elt.v9n3p139) | q2 · causal · r2 | i3 | [EFL students given explicit or task-based genre instruction made fewer lexical and discour](explicit-task-based-outperform-implicit-self-study-classified-ads.md) (qualifies) |
+| [Kimberly Wolbers 2026](https://doi.org/10.3390/bs16010086) | q3 · causal · r2 | i2; i? | [SIWI improves deaf students' genre writing traits relative to business-as-usual instructio](siwi-improves-genre-writing-traits.md) (supports); [No statistically significant SIWI effect on the Woodcock–Johnson IV broad written language](siwi-no-effect-broad-written-language.md) (counts against) |
+| [Wolbers 2018](https://doi.org/10.5539/jedp.v8n1p99) | q2 · causal · r2 | i2 | [SIWI improved discourse-level writing traits in both personal narrative and persuasive gen](siwi-writing-trait-gains-elementary-dhh.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

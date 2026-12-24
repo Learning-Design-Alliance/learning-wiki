@@ -42,17 +42,18 @@ In the same interview study of 25 students, participants imbued interactions wit
 
 ## Discussion
 
-
 ## Learner Variables
 - [Belonging](../learner-variables/belonging.md) — outcome: instruction changes it
 - [Social Supports](../learner-variables/social-supports.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Students working with a human partner reported more collaboration and social presence than students working with only an AI partner or alone](human-pairing-highest-collaboration-social-presence.md) — the general claim this finding bears on, with the studies behind it
 - [Low-proficiency EFL undergraduates report feeling more competent in English tasks through ChatGPT-assisted writing feedback, conversational practice, and translation support](chatgpt-competence-experience-efl-undergraduates.md) — related
 - [Students perceived AIvaluate assessments as reducing social pressure and offering flexible pacing and ease of use, but noted technical challenges and lack of dynamic human interaction](aivaluate-thematic-advantages-and-limitations.md) — related
 - [Students report negative experiences with ChatGPT including inaccurate outputs, lack of emotional connection, and risk of overreliance, which constrain competence](chatgpt-negative-experiences-inaccuracy-overreliance.md) — related
 - [A 2024 vendor white paper cites research that avatars provide social presence and that realistic avatars in intelligent tutoring systems can increase student-tutor engagement](avatar-social-presence-increases-tutor-engagement.md) — related
-- [Student engagement in online courses is associated with satisfaction, motivation, reduced isolation, and improved performance](engagement-benefits-satisfaction-motivation-isolation-performance.md) — related
+- [An article on engagement strategies asserts, without giving data for it, that student engagement in online courses raises satisfaction, motivation and performance and reduces isolation](engagement-benefits-satisfaction-motivation-isolation-performance.md) — related
 - [Forums fostered feelings of relatedness through positive peer connections and shared struggles](forums-fostered-relatedness-peer-connections.md) — related
 - [Lack of interpersonal engagement, interaction and collaboration, plus reduced social contact and isolation (45%), negatively impacted many students' online learning experience](lost-interaction-community-lockdown.md) — related
 - [The authors interpret the achievement gain as arising from students feeling more at ease with a peer tutor and from increased time in active learning](peer-tutor-ease-of-interaction-interpretation.md) — related

@@ -43,8 +43,9 @@ Large-scale randomized controlled trial in the iTheorie Führerschein Auto app. 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Review scheduled by a model of each student's memory improved end-of-semester retention in a middle-school language course more than massed or uniformly spaced review of the same duration](personalized-spaced-review-improves-course-retention.md) — the general claim this finding bears on, with the studies behind it
 - [ML-based question selection (SELECT) lowers learners' normalized empirical forgetting rate relative to difficulty-ordered and random selection after controlling for review time and number of reviews](select-algorithm-lower-forgetting-rate-rct.md) — related
 - [Algorithm-selected learners remember content over ~69% longer, with median half-life increases of ~92% vs random and ~40% vs difficulty groups](select-group-longer-retention-half-life.md) — possibly the same claim (merge candidate)
 - [The selection algorithm affects engagement: select and difficulty groups were more likely to return within 4–7 days than the random group, but select-group learners were more likely to stop using the app in the initial 2 days](select-algorithm-engagement-effects.md) — related

@@ -49,6 +49,6 @@ Methodological claim from the study combining observation of collaborative writi
 - [Struggling adult writers have relatively extensive knowledge about themselves as writers, distinguishing them from younger writers](struggling-adult-writers-extensive-self-knowledge.md) — related
 - [Struggling adult writers show limited planning and revision in their writing process, similar to younger writers](struggling-adult-writers-limited-planning-revision.md) — related
 - [Process measures distinguish how text was entered: classroom writers revised most, left the editor often, and wrote actively for 77% of the session](process-view-reflects-how-text-was-entered.md) — related
-- [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — related
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — related
 - [High school students looking back on three video lessons with different content rated the synthesized-voice lessons and the instructor-voice lesson about the same](tts-narration-equivalent-instructor-voice-retrospective.md) — related
 - [Questionnaire methods showed weaknesses for observing younger students, who struggled to articulate answers in writing](questionnaire-weaknesses-younger-students.md) — related

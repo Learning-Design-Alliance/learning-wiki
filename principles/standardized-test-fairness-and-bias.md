@@ -27,7 +27,7 @@ sources:
 # Standardized Test Fairness and Bias
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 87 claims (31 for, 51 mixed, 5 against) · 63 studies (23 associational, 19 causal, 9 review, 5 design, 4 theoretical, 2 quant-synthesis, 1 qualitative), `q1`–`q4` · 9 of 63 report an effect size · 84 claims rest on one study
+> **Evidence** · 93 claims (33 for, 56 mixed, 4 against) · 70 studies (27 associational, 20 causal, 10 review, 5 design, 4 theoretical, 3 quant-synthesis, 1 qualitative), `q1`–`q4` · 9 of 70 report an effect size · 90 claims rest on one study
 
 ## Conditional relationship
 
@@ -126,6 +126,13 @@ The claims differ in learners, instruments and settings (1980s SAT figures, gift
 - *Does a standardized score predict later performance equally well for each group of learners it is used to select?* [Testimony at a 1987 congressional hearing argued that the SAT underpredicts girls' academic performance, citing averages 61 points below boys' despite higher grades](../claims/sat-underpredicts-girls-performance.md) [+W]
 - *How far does a statistical item-bias (DIF) flag identify a biased item, rather than the method, sample or form that produced it?* [The ICC and LDF methods identify substantially different sets of items as exhibiting DIF on a state science performance assessment](../claims/icc-and-ldf-methods-identify-different-dif-items.md) [~M]
 - *Do identification and award decisions made from test scores under-select some groups of learners, and is the test the cause?* [An essay extending sociocultural theory to gifted education, citing Ford (2003), attributes the underrepresentation of culturally and linguistically diverse students in gifted education to identification measures biased toward another cultural background](../claims/culturally-diverse-underrepresentation-biased-measures.md) [+W]
+- *Does knowing who the learner is bias the mark, so that work should be graded blind?* [Blind versus open grading shows no significant ethnic bias in university exam grades](../claims/no-ethnic-bias-blind-grading-quasi-experiment.md) [~M]
+- *How many items in an established test work differently for equally able learners from different groups?* [Only eight of 2773 questions (0.29%) in a high-stakes postgraduate medical examination showed notable DIF after multiple-comparison correction, seven with medium and one with large effects](../claims/eight-of-2773-questions-notable-dif-mrcpuk.md) [~M]
+- *Do GRE scores predict which doctoral students finish?* [GRE subtest scores do not predict graduating with a Ph.D. among biomedical graduate students after controlling for other admissions criteria](../claims/gre-no-predict-phd-completion.md) [+W]
+- *Do admission score cutoffs shut out applicants from some groups more than others?* [GRE score gaps by race, gender, and citizenship, combined with cutoff use, select against underrepresented groups in physics admissions](../claims/gre-cutoffs-select-against-underrepresented-groups.md) [+W]
+- *Do candidates from minority ethnic groups pass medical examinations less often, once prior attainment and background are allowed for?* [Candidates from minority ethnic backgrounds, especially Black or Black British candidates, are significantly less likely to pass postgraduate medical examinations at first attempt](../claims/minority-ethnic-lower-first-attempt-pass-odds.md) [~M]
+- *Do multiple-choice questions favour male learners compared with open questions?* [Test format moderates the gender difference: multiple-choice items predict relatively better male performance, short-answer and open-ended items relatively better female performance](../claims/problem-type-moderates-gender-difference.md) [~M]
+- *Do reminders of a group stereotype lower that group's test scores?* [Stereotype threat does little to explain subgroup differences in selection contexts](../claims/stereotype-threat-not-supported-in-selection.md) [~W]
 
 ## Further evidence, not yet read against this model
 
@@ -203,11 +210,10 @@ Item bias, differential prediction and the effect of testing conditions are sepa
 - [Across everyday-mathematics studies, individuals tended to score higher on tasks linked to their everyday practices than on school-format versions of the same questions](../claims/everyday-practice-tasks-scored-higher-than-school-format.md) [~W]
 - [The authors interpret stereotype threat as a partial explanation for the standardized-test achievement gap between low- and high-SES students](../claims/stereotype-threat-partly-explains-ses-achievement-gap.md) [~W]
 - [Interviewees judged a 'heart and soul' effort item suitable for learning only in Mandarin Chinese and Spanish, yet it later improved the effort scale in English, Chinese and German samples](../claims/lifeblood-item-culture-limited.md) [~W]
-- [Experimental and statistical norms are practically useful only when determined for a group of the same general type with equal opportunity to acquire the measured characteristics](../claims/norms-valid-only-for-comparable-groups.md) [+W]
+- [A 1910 paper argues, without data, that norms are useful only for groups of the same general type with equal opportunity to acquire what is measured](../claims/norms-valid-only-for-comparable-groups.md) [+W]
 - [Binet-Simon intelligence tests are applicable only to European and American conditions; other tests are needed for primitive peoples](../claims/binet-simon-tests-culturally-limited.md) [+W]
 - [Tests may appear to measure an ability while actually measuring an unintended one, such as speed of writing figures or attention](../claims/face-validity-failure-speed-attention.md) [+W]
-- [The SES achievement gap produced by evaluators occurs even in the absence of actual performance differences](../claims/gap-created-absent-performance-differences.md) [-W]
-- [Evaluators using assessment for selection find more mistakes in tests attributed to low-SES than high-SES students, creating an artificial SES achievement gap](../claims/selection-assessment-creates-ses-gap.md) [-W]
+- [The SES achievement gap produced by evaluators occurs even in the absence of actual performance differences](../claims/selection-assessment-creates-ses-gap.md) [-W]
 - [Large language models scoring ten NAEP maths items showed no meaningful demographic bias relative to human scores](../claims/no-meaningful-demographic-bias-naep-scoring-models.md) [+W]
 - [A test of teachers' computational thinking knowledge gave no significant overall advantage by home language or teaching subject, although three items favoured one group](../claims/ctck-dif-dtf-results.md) [+W]
 - [After online or face-to-face training, physical therapy students scored the synergistic ankle dorsiflexion and plantar flexion items of the FMA-LE least accurately, and no item differed significantly between groups](../claims/ankle-items-hardest-fma-le.md) [+W]

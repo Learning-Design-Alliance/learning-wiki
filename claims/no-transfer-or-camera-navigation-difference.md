@@ -43,8 +43,11 @@ Randomized single-center superiority trial with 36 randomized surgical novices a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — the general claim this finding bears on, with the studies behind it
+
+- [Skills lab training shows transfer of procedural skills to clinical practice, though transfer evidence is limited](skills-lab-transfer-to-clinical-practice.md) — the general claim this finding bears on, with the studies behind it
 - [Camera navigation training reduced total angular path length relative to no training, while procedure training did not](camera-training-reduced-angular-path-length.md) — related
 - [Naïve surgical residents show a wide baseline range of laparoscopic skill, and a single repeated cholecystectomy alone yields minimal improvement](wide-baseline-skill-range-minimal-control-gain.md) — related
 - [Six weeks of ex vivo laparoscopic basic-skills simulation training significantly improves residents' GOALS-scored operating-room performance between their first and second laparoscopic cholecystectomy](laparoscopic-simulation-training-improves-goals-performance.md) — related

@@ -62,8 +62,11 @@ Same within-subjects experiment: cognitive load self-ratings on Paas's nine-poin
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Video replacing static media (e.g., text) benefits learning more than video replacing a teacher](video-vs-static-media-stronger-than-vs-teacher.md) — the general claim this finding bears on, with the studies behind it
+
+- [Replacing existing teaching with video produces small improvements in student learning in higher education (g = 0.28)](video-replacement-small-learning-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [Exploratory analyses found videos more beneficial for retention among boys than girls and among fifth graders more than sixth graders](modality-gender-grade-interactions.md) — related
 - [Videos and illustrated texts showed no significant difference in retrieval from materials or transfer among fifth and sixth graders](no-modality-difference-retrieval-transfer.md) — related
 - [Faster initial-pass studying rate predicted better retention, delayed retention, and transfer and lower cognitive load, but the effect was mostly due to modality](faster-studying-rate-predicts-outcomes-and-load.md) — related

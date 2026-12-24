@@ -62,9 +62,10 @@ Percentile potential measure from the same Stage 2 assessment; the Race × Condi
 
 ## Discussion
 
-
 ## Learner Variables
 - [Belonging](../learner-variables/belonging.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Brief belonging interventions raise grades or first-year completion among college students from groups that have historically progressed at lower rates, where the college gives them opportunities to belong](belonging-interventions-improve-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [The belonging intervention increased students' selection of challenging courses, significantly for Black students and marginally for White students](belonging-intervention-increases-challenge-seeking.md) — related

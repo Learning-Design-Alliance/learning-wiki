@@ -46,4 +46,4 @@ Literature-based theoretical statement in the framework section, attributed to D
 
 ## Related Claims
 - [Metacognitive strategies such as self-monitoring and reflective questioning have been shown to mitigate epistemic uncertainty](metacognitive-strategies-mitigate-epistemic-uncertainty.md) — related
-- [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — related
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](metacognitive-prompts-improve-learning.md) — related

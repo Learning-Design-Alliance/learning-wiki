@@ -43,8 +43,9 @@ Replication regression with 101 students assigned to five conditions (0%, 12.5%,
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Coherence Principle Irrelevant Material Hurts Learning](coherence-principle-irrelevant-material-hurts-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [Seductive detail amount did not increase learners' intrinsic motivation in either study](sd-amount-no-motivation-effect.md)
 - [In Study 1, a greater seductive detail amount linearly worsened recall performance (b = −0.11, p = .030)](sd-amount-linear-negative-recall-study1.md) — related

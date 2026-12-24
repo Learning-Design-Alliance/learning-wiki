@@ -60,6 +60,19 @@ Repeated-measures mixed-effects regression of test scores on time, cluster, and 
 
 > "Students in this cluster showed significantly greater learning gains than the grand mean across clusters (β= 0.72,p= 0.044), see Figure 3."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners who prompt to understand, and question what comes back, learn more than those who prompt for answers?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 theoretical), `q2`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Jérôme Brender 2026](https://doi.org/10.1007/978-3-032-29763-1_37) | q3 · causal · r2 | i?; i2 | this claim |
+| [Jingwei Yi 2026](https://doi.org/10.48550/arxiv.2607.10101) | q2 · causal · r2 | i? | [Among GPT-assisted students, proactive and critical engagement patterns are associated wit](proactive-critical-ai-engagement-higher-exam-scores.md) (supports) |
+| [Brender 2025](https://doi.org/10.1007/978-3-032-03870-8_7) | q3 · causal · r2 | i? | [Students who wrote more of their prompts themselves tended to gain more, but not significa](self-generated-prompt-input-marginal-learning-association.md) (qualifies) |
+| [Rummel 2026](https://doi.org/10.48550/arxiv.2609.09856) | q2 · theoretical · r3 | i? | [Active engagement with AI outputs (cross-verifying, refining prompts, revising) supports p](active-ai-engagement-depends-on-prior-knowledge.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

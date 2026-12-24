@@ -60,11 +60,23 @@ Subgroup result for conceptual scaffolding within the scaffolding intervention m
 
 > "and conceptual scaffolding (g = 0.126, 95% CrI = 0.003 to 0.260)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does support for planning and checking one's work teach more than support about the concepts?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (1 quant-synthesis, 1 design, 1 causal), `q2`–`q3`, 2 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Nam Ju Kim 2018](https://doi.org/10.1007/s10648-017-9419-1) | q3 · quant-synthesis · r3 | i1; i0 | this claim |
+| [Rodríguez Rincón 2025](https://doi.org/10.1007/s11423-025-10516-8) | q2 · design · r1 | i? | [Metacognitive scaffolding outperforms conceptual scaffolding alone in online learning envi](metacognitive-scaffolding-outperforms-conceptual.md) (supports) |
+| [Molenaar 2010](https://doi.org/10.1007/s11251-010-9154-1) | q3 · causal · r2 | i0 | [Metacognitive scaffolding had no significant effect on individual domain knowledge (recall](scaffolding-no-domain-knowledge-effect.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
 ## Related Claims
 - [Computer-based scaffolding improves cognitive outcomes in problem-based learning in STEM education with an overall effect of g = 0.385](cbs-pbl-stem-overall-effect-g-0-385.md) — a broader claim this one bears on
 - [Scaffolding effects in PBL are higher in Engineering, Technology, and Mathematics than in Science, and relatively low in integrated STEM education](discipline-moderator-scaffolding-effects-bma.md) — related
-- [Scaffolding's effect did not vary by customization (fading/adding), change logic, or scope, and motivation scaffolds alone showed no significant effect](scaffolding-design-features-no-moderation.md) — reports the opposite
+- [In a meta-analysis of scaffolding, motivation scaffolds were the only type whose effect on learning was not significantly greater than zero](scaffolding-design-features-no-moderation.md) — reports the opposite
 - [Cognitive, metacognitive, and strategic learning supports show the largest intervention-category benchmarks, while assessment and contextual interventions show the smallest](intervention-category-benchmark-heterogeneity.md) — a broader claim this one bears on

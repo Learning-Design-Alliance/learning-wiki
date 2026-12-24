@@ -44,8 +44,9 @@ Thematic analysis (Atlas.ti, hermeneutic approach) of pre/post surveys, 40 inter
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Hackathon participants reported increases in understanding, interest, skills, and confidence, and most expected to apply what they learned within the following year](hackathon-self-reported-gains-and-adoption.md) — the general claim this finding bears on, with the studies behind it
 
 - [Individual and teamwork challenges (language barriers, personality, competition, skill screening, software, duration) can affect game jam learning processes](game-jam-challenges-4c-affected.md)
 - [Game jam activity unfolds in five phases (brainstorming, conceptualization, prototype creation, testing, pitch), each linked to different 4C skills](game-jam-five-phases-4c-links.md)

@@ -62,8 +62,11 @@ Study II table row (Table 7) for the student-laboratory intervention: experiment
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](physical-experience-enhances-science-learning.md) — the general claim this finding bears on, with the studies behind it
+
+- [Fourth- and fifth-graders taught to design unconfounded experiments with physical or virtual materials did not differ reliably when the instruction was the same](physical-virtual-materials-equal-cvs-learning.md) — the general claim this finding bears on, with the studies behind it
 - [The simulation advantage was larger in a study on a complex Baltic Sea topic than in one on a simpler ocean acidification topic, which the authors attribute to complexity](complexity-moderates-simulation-advantage.md) — related
 - [The simulation advantage and interest differences hold across subgroups of age, gender, school form, and grade](no-subgroup-differences-method-comparison.md) — related
 - [Hands-on experiments promote epistemic and value-related situational interest more than computer simulations, while emotional situational interest does not differ](experiments-promote-epistemic-value-interest.md) — related

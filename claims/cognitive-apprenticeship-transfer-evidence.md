@@ -62,8 +62,9 @@ The review reports, citing Chiu, Chou, and Liu (2002), an experiment in which gr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that cognitive apprenticeship instructional methods were significantly more effective than traditional methods for college-level writing skills](ca-methods-more-effective-than-traditional-writing-college.md) — the general claim this finding bears on, with the studies behind it
 - [Community college technical mathematics classes taught by cognitive apprenticeship scored higher than lecture classes on hourly trigonometry tests, with no reliable difference detected on the end-of-course exams](hourly-exam-differences-trigonometry-not-algebra.md) — related
 - [Green chemistry practicums produced significantly higher learning outcomes on chemical equilibrium shifts than traditional chemistry practicums](green-chemistry-practicum-higher-learning-outcomes.md) — related
 - [Cognitive apprenticeship instruction produced no significant differences from traditional instruction on post-treatment problem-solving, final, and standardized mathematics exams in community college technical mathematics](cognitive-apprenticeship-no-significant-exam-differences-technical-math.md) — related

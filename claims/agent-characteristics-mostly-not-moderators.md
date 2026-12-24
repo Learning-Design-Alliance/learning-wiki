@@ -42,6 +42,24 @@ Meta-analytic moderator analyses across the 32 pooled effect sizes examined agen
 
 > "As predicted by the computers are social actors hypothesis, most of the agents' characteristics, including nonverbal communication, motion, and voice, appeared not to moderate their effectiveness."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do a tutor character's looks, voice or gestures change how much learners learn from it?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **9 distinct studies** (4 review, 4 causal, 1 quant-synthesis), `q2`–`q4`, 1 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Castro-Alonso 2021](https://doi.org/10.1007/s10648-020-09587-1) | q4 · quant-synthesis · r3 | i? | this claim |
+| [Woo 2009](https://doi.org/10.1111/j.1365-2729.2008.00299.x) | q3 · review · r2 | i? | [Agent appearance (iconic vs realistic) shows no significant difference in retention, trans](apa-appearance-null-effect.md) (supports); [Redundant speech-gesture cooperation improves recall and social perception more than compl](speech-gesture-redundancy-better.md) (counts against) |
+| [Graesser 2016](https://doi.org/10.1007/s40593-015-0086-4) | q3 · review · r2 | i? | [The talking head contributes little to AutoTutor's learning gains; the content of the conv](autotutor-content-matters-not-talking-head.md) (supports) |
+| [Shihao Yang 2026](https://doi.org/10.48550/arxiv.2609.23958) | q2 / q3 · causal · r2 | i? | [Voice and text tutoring produced statistically equivalent weekly mastery within students, ](voice-text-mastery-equivalent-interaction-transformed.md) (supports) |
+| [Ackermann 2025](https://doi.org/10.1038/s41539-024-00293-z) | q2 · causal · r2 | i? | [Physical presence of a robotic tutor agent is not significantly related to students' task ](physical-presence-no-task-performance-effect.md) (supports) |
+| [Nicole C. Krämer & Gary Bente 2010](https://doi.org/10.1007/s10648-010-9123-x) | q2 · review · r2 | i? | [Beneficial effects of pedagogical agents are attributed primarily to the agent's voice rat](agent-effects-due-to-voice-not-visual-presence.md) (qualifies); [Effects of agent nonverbal behavior depend on the task: facial expressions were valuable f](nonverbal-effects-depend-on-task-type.md) (qualifies) |
+| [Maik Beege 2019](https://doi.org/10.1016/j.compedu.2018.05.001) | q2 · causal · r? | i2 | [Matching a pedagogical agent's age to the age the learning text is aimed at raised transfe](age-coherence-agent-material-fosters-learning.md) (qualifies) |
+| [W. Lewis Johnson & James C. Lester 2015](https://doi.org/10.1007/s40593-015-0065-9) | q2 · review · r2 | i? | [Animated personas produce better learning than static ones, and agent voice contributes si](animated-persona-and-voice-effects.md) (counts against) |
+| [Juan C. Castro-Alonso 2024](https://doi.org/10.1007/s10648-024-09847-4) | q2 · causal · r? | i? | [Specific pointing by pedagogical agents was more effective than nonspecific pointing, whic](specific-pointing-signaling-more-effective.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: abstract only
 

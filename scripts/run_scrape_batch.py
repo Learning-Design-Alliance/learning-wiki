@@ -505,6 +505,8 @@ def run(args) -> None:
         print(f"\n=== linking inline author-year citations ===", flush=True)
         _run_chained_step([sys.executable, "-u", "scripts/link_inline_citations.py", "--apply"],
                           SCRAPE_CONSOLE_LOG_PATH)
+        # The plain-language question pages link claims a merge may have folded: re-point those links.
+        _run_chained_step([sys.executable, "-u", "scripts/check_questions.py", "--fix"], SCRAPE_CONSOLE_LOG_PATH)
         print(f"\n=== re-rendering study tables ===", flush=True)
         _run_chained_step([sys.executable, "-u", "scripts/synthesize_claim.py", "--tidy"], SCRAPE_CONSOLE_LOG_PATH)
         for spec in sorted((WIKI_ROOT / "eval" / "synthesis").glob("*.json")):

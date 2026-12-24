@@ -28,7 +28,7 @@ sources:
 # Competency-Based Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 76 claims (39 for, 36 mixed, 1 against) · 78 studies (18 causal, 18 design, 14 associational, 11 review, 10 theoretical, 4 quant-synthesis, 3 qualitative), `q1`–`q4` · 8 of 78 report an effect size · 69 claims rest on one study
+> **Evidence** · 81 claims (42 for, 38 mixed, 1 against) · 83 studies (19 causal, 18 design, 15 review, 14 associational, 10 theoretical, 4 quant-synthesis, 3 qualitative), `q1`–`q4` · 8 of 83 report an effect size · 73 claims rest on one study
 
 ## Conditional relationship
 
@@ -106,6 +106,12 @@ How far each may be carried: the rubric studies are self-assessment with one rub
 
 - *Does a pass on the check mean what the criterion says: are the items, cut scores and raters dependable?* [Criterion-referenced tests require empirically-based construct validation studies](../claims/criterion-referenced-tests-need-construct-validation.md) [~W]
 - *Does giving learners the criteria, and having them apply them to their own or peers' work, improve the work?* [Self-assessing against a rubric improved the quality of student work in two non-randomised studies, one of which also found more stress and performance-avoidance](../claims/rubrics-improve-student-work.md) [~M]
+- *Does a pass score set by comparing novices with experienced performers put few people on the wrong side?* [Pass/fail standards set by the contrasting-groups method separated novice from experienced colonoscopists on two simulator tests, with few participants misclassified](../claims/contrasting-groups-pass-fail-standards-colonoscopy.md) [+W]
+- *Do scores on a simulated task separate trainees from experienced performers, and also neighbouring training levels?* [HFPS assessment scores showed moderate-to-strong concurrent criteria validity distinguishing early trainees from faculty, but predictive validity was low and discrimination between training levels was inconsistent](../claims/hfps-concurrent-validity-predictive-low.md) [~M]
+- *Is an expert's overall rating as dependable as an item-by-item checklist for judging a skill?* [Global rating scales by expert practitioners are as reliable as item-specific checklists and less labour intensive to devise](../claims/global-rating-scales-as-reliable-as-checklists.md) [~W]
+- *Do raters applying a rubric agree, and what in the rubric's design brings their scores closer?* [Rubrics with parallel sentence structure, unambiguous wording and well-specified dimensions have lower grading variance, and revising rubrics decreased median grading error from 12.4% to 9.9%](../claims/rubric-wording-lower-grading-variance.md) [+W]
+- *How many separate tasks, stations or samples of work does it take before a learner's performance score can be relied on?* [Performance assessments need a relatively large number of tasks to meet traditional generalizability standards](../claims/many-tasks-needed-performance-assessment-generalizability.md) [+M]
+- *Does training to a fixed standard before moving on beat ordinary training of the same skill, in the lab and with patients?* [A meta-analysis of 12 medical simulation studies found proficiency-based progression training reduces procedural errors by 60%, procedure time by 15%, and increases correctly executed steps by 47% versus conventional simulation](../claims/pbp-meta-analysis-errors-time-steps.md) [+M]
 
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-02: claims this page cited before the 2026-10-02 rewrite. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
@@ -261,7 +267,7 @@ The burden it creates is specification. Competencies, acceptable evidence, and m
 
 #### Contradicting / Qualifying
 - Novices often need process coaching and scaffolding before they can demonstrate mastery independently, so early competency judgments can misread developmental stage as incapability [Process goals lead to better skill acquisition for novices than outcome goals.](../claims/process-goals-outperform-outcome-goals-for-novices.md) [+M]
-- Support should fade toward independent demonstration rather than becoming a permanent feature of the assessment [Fading support promotes the transfer of responsibility from instructor to learner.](../claims/fading-support-promotes-transfer-of-responsibility.md) [~S]
+- Support should fade toward independent demonstration rather than becoming a permanent feature of the assessment [Fading worked steps improves near transfer over fixed example-problem pairs, while the idea that fading hands responsibility to the learner is a concept that studies have not isolated](../claims/fading-support-promotes-transfer-of-responsibility.md) [~S]
 
 ### Claims
 
@@ -326,7 +332,7 @@ Competency-based learning and assessment are strongest when mastery is defined a
 - [Courses built around whole tasks with the 4C/ID model went with higher performance on average in one meta-analysis of mostly quasi-experiments, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+M] — competency claims are stronger when based on integrated performances that resemble real use
 - [Specific, difficult goals lead to higher performance than easy or vague "do your best" goals.](../claims/specific-difficult-goals-lead-to-higher-performance.md) [+M] — well-specified mastery criteria focus effort and clarify expectations
 - [Process goals lead to better skill acquisition for novices than outcome goals.](../claims/process-goals-outperform-outcome-goals-for-novices.md) [+M] — learners often need process-level guidance before they can demonstrate mastery
-- [Fading support promotes the transfer of responsibility from instructor to learner.](../claims/fading-support-promotes-transfer-of-responsibility.md) [~S] — supports and reassessment opportunities should gradually lead toward independent demonstration, not permanent dependence on scaffolds
+- [Fading worked steps improves near transfer over fixed example-problem pairs, while the idea that fading hands responsibility to the learner is a concept that studies have not isolated](../claims/fading-support-promotes-transfer-of-responsibility.md) [~S] — supports and reassessment opportunities should gradually lead toward independent demonstration, not permanent dependence on scaffolds
 
 ## Related Principles
 - [Competency-Based Assessment](competency-based-assessment.md) — the assessment component of this model: specifying competencies, eliciting evidence, and setting defensible mastery thresholds

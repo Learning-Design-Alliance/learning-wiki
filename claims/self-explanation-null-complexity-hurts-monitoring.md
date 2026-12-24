@@ -63,12 +63,15 @@ The review reports the complexity effect from the same study: judgments were "mo
 
 ## Discussion
 
-
 ## Learner Variables
 - [Metacognition](../learner-variables/metacognition.md) — outcome: instruction changes it
 - [Self-Regulation](../learner-variables/self-regulation.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Interventions to improve monitoring accuracy in problem-solving tasks have a small positive overall effect (g = 0.25)](monitoring-accuracy-interventions-small-positive-effect-problem-solving.md) — the general claim this finding bears on, with the studies behind it
+
+- [A self-explanation instruction during rereading improves monitoring accuracy for all readers above mere rereading (Experiment 2)](self-explanation-improves-metacomprehension-accuracy.md) — the general claim this finding bears on, with the studies behind it
 - [Effortful generative learning activities during problem-solving example study provide cues that improve students' item-level self-monitoring accuracy](generative-activities-improve-problem-solving-monitoring.md) — related
 - [Monitoring accuracy interventions are more effective for retrospective confidence judgments than for judgments of learning](interventions-more-effective-rcj-than-jol.md) — related
 - [Monitoring accuracy interventions are less effective for secondary school students than for elementary students and adults](monitoring-accuracy-interventions-least-effective-secondary-students.md) — related

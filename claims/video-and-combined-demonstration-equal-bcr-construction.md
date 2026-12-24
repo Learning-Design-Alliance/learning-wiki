@@ -47,7 +47,7 @@ Pairwise post hoc comparison (Table 4) between video-recorded and combined live-
 ## Related Claims
 - [Live demonstration produces higher manual construction scores than video-recorded demonstration in orthodontic wire bending](live-demonstration-higher-bcr-construction-scores-than-video.md) — related
 - [Theoretical knowledge scores did not differ significantly across live, video and combined demonstration groups](theoretical-essay-scores-no-difference-three-groups.md) — related
-- [Procedural video and live demonstration produce equivalent blind-assessed Adam's Clasp fabrication scores in fourth-year dental students](procedural-video-equivalent-live-demonstration-adams-clasp.md) — related
+- [Fourth-year dental students taught by procedural video or live demonstration did not differ significantly in blind-assessed Adam's clasp fabrication scores](procedural-video-equivalent-live-demonstration-adams-clasp.md) — related
 - [Meta-analysis of three trials finds knowledge scores significantly improved following video demonstrations compared to live demonstrations (Cohen's d = 0.28), with heterogeneity attributable to one study](video-demonstration-knowledge-scores-dental-meta-analysis.md) — related
 - [Meta-analysis of seven dental-education trials finds psychomotor skills scores significantly improved following video demonstrations compared to live demonstrations (Cohen's d = 0.68), with high heterogeneity driven by one study](video-demonstration-psychomotor-skills-dental-meta-analysis.md) — related
 - [The review's meta-analysis reports a combined effect size (Cohen's d) of 1.4597 indicating a substantial positive impact of video-based learning over live demonstrations across measures](video-based-learning-combined-effect-size-1-4597.md) — related

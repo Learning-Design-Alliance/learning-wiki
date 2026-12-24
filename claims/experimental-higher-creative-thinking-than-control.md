@@ -44,11 +44,12 @@ Independent-samples t-test comparing creative thinking of the experimental group
 
 ## Discussion
 
-
 ## Learner Variables
 - [Creativity](../learner-variables/creativity.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [A 50-minute metacognitive strategy lesson raised secondary students' fluency, flexibility and originality of ideas more than a regular brainstorm lesson in both cohorts](strategy-instruction-improves-divergent-thinking.md) — the general claim this finding bears on, with the studies behind it
 - [Brainstorming instruction raised 10th-grade students' total creative-thinking posttest scores in English relative to conventional teaching](brainstorming-improves-creative-thinking-posttest-english.md) — related
 - [Gamification of web-based learning improves creative thinking among primary school students learning English](gamification-web-learning-improves-creative-thinking.md) — related
 - [The model's efficiency index was 76.25% based on achievement scores and 61.67% based on creative thinking scores](model-efficiency-index-achievement-creative-thinking.md) — related

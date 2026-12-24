@@ -43,11 +43,12 @@ Thematic analysis of the open-ended questionnaire items on enjoyment. Students' 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Interest](../learner-variables/interest.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Providing meaningful choice during a lesson increases perceived autonomy and triggered situational interest in undergraduates learning statistics](choice-increases-autonomy-triggered-situational-interest.md) — the general claim this finding bears on, with the studies behind it
 - [Students said that choosing their own book motivated them to read more and enjoy it more](rsa-free-book-choice-motivates.md) — related
 - [Autonomy, meaningful purpose, and interest improve intrinsic motivation and deeper processing](interest-autonomy-purpose-boost-motivation.md) — a broader claim this one bears on
 - [When choosing Layered Curriculum activities, students prioritized enjoyable activities and activities they believed they could do](students-choose-enjoyable-feasible-activities.md) — related

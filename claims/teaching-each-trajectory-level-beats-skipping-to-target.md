@@ -12,29 +12,29 @@ newest_evidence: 2021
 sources:
   - id: clements-2019
     resource: "https://doi.org/10.3102/0002831219842788"
-    title: "Clements, D. H., Sarama, J., Baroody, A. J., Joswick, C., & Wolfe, C. B. (2019). Evaluating the efficacy of a learning trajectory for early shape composition. American Educational Research Journal, 56(6), 2509–2530. https://doi.org/10.3102/0002831219842788"
+    title: "Clements, D. H., Sarama, J., Baroody, A. J., Joswick, C., & Wolfe, C. B. (2019). Evaluating the efficacy of a learning trajectory for early shape composition. *American Educational Research Journal, 56*(6), 2509–2530. [doi:10.3102/0002831219842788](https://doi.org/10.3102/0002831219842788)"
     author: "Clements, D. H., Sarama, J., Baroody, A. J., Joswick, C., & Wolfe, C. B."
     q: 3
     i: 2
-    n: "145 preschoolers"
+    n: 145 preschoolers
     kind: causal
     rigour: 2
   - id: clements-2020
     resource: "https://doi.org/10.1007/s11858-019-01122-z"
-    title: "Clements, D. H., Sarama, J., Baroody, A. J., & Joswick, C. (2020). Efficacy of a learning trajectory approach compared to a teach-to-target approach for addition and subtraction. ZDM, 52(4), 637–648. https://doi.org/10.1007/s11858-019-01122-z"
+    title: "Clements, D. H., Sarama, J., Baroody, A. J., & Joswick, C. (2020). Efficacy of a learning trajectory approach compared to a teach-to-target approach for addition and subtraction. *ZDM, 52*(4), 637–648. [doi:10.1007/s11858-019-01122-z](https://doi.org/10.1007/s11858-019-01122-z)"
     author: "Clements, D. H., Sarama, J., Baroody, A. J., & Joswick, C."
     q: 2
     i: "?"
-    n: "25 kindergartners in 2 classes"
+    n: 25 kindergartners in 2 classes
     kind: causal
     rigour: 1
   - id: clements-2021
     resource: "https://doi.org/10.1037/edu0000633"
-    title: "Clements, D. H., Sarama, J., Baroody, A. J., Kutaka, T. S., Chernyavskiy, P., Joswick, C., Cong, M., & Joseph, E. (2021). Comparing the efficacy of early arithmetic instruction based on a learning trajectory and teaching-to-a-target. Journal of Educational Psychology, 113(7), 1323–1337. https://doi.org/10.1037/edu0000633"
+    title: "Clements, D. H., Sarama, J., Baroody, A. J., Kutaka, T. S., Chernyavskiy, P., Joswick, C., Cong, M., & Joseph, E. (2021). Comparing the efficacy of early arithmetic instruction based on a learning trajectory and teaching-to-a-target. *Journal of Educational Psychology, 113*(7), 1323–1337. [doi:10.1037/edu0000633](https://doi.org/10.1037/edu0000633)"
     author: "Clements, D. H., Sarama, J., Baroody, A. J., Kutaka, T. S., Chernyavskiy, P., Joswick, C., Cong, M., & Joseph, E."
     q: 3
     i: 3
-    n: "291 kindergartners"
+    n: 291 kindergartners
     kind: causal
     rigour: 2
 ---
@@ -99,6 +99,25 @@ Kindergartners from 16 classrooms in four schools of an urban district in a US M
 The outcome was an arithmetic test after the intervention; the article does not say how long after, and there was no delayed test. Mean posttest scores were 0.368 and −0.299 on a z-scored Rasch scale. The adjusted treatment estimate was 0.53 (95% credible interval 0.37 to 0.68). The printed d of 1.20 is from the baseline model, and the article does not say how it was standardised; it is larger than either of those differences on the z-scored scale, so read it with care. Level-by-level children answered 46.18% of posttest items correctly and skip children 30.27%. The estimated advantage excluded zero in eight of nine combinations of starting arithmetic and counting (Tables 2 and 4, Figure 2, manuscript pages 23–28).
 
 Limits the authors state: volunteer schools; time taught varied by child; level-by-level children sat a midpoint test that used the posttest's items, which skip children did not, so they met some items once more; instructors were not at first trained for the higher levels; little demographic information; one-to-one teaching. The authors add that the result for children who started high may partly reflect a target that stayed fixed even after a child reached it. Whether testers knew the children's group is not stated. Numbers were read from the accepted manuscript, not the published version.
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Should learners work up through easier versions of a task, or start at full complexity?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **10 distinct studies** (7 causal, 3 review), `q2`–`q3`, 4 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Clements 2019](https://doi.org/10.3102/0002831219842788) | q3 · causal · r2 | i2 · medium effect, g = 0.55 | this claim |
+| [Clements 2020](https://doi.org/10.1007/s11858-019-01122-z) | q2 · causal · r1 | i? | this claim |
+| [Clements 2021](https://doi.org/10.1037/edu0000633) | q3 · causal · r2 | i3 · large effect as printed, d = 1.20, with the standardiser not stated | this claim |
+| [Sarama 2021](https://doi.org/10.1177/23328584211026657) | q3 · causal · r2 | i? | [In one randomized trial, kindergartners taught length measurement in learning-trajectory o](trajectory-order-beats-reverse-order-length-kindergarten.md) (supports) |
+| [Mahmood T 2018](https://doi.org/10.3748/wjg.v24.i48.5439) | q3 · review · r2 | i? | [Progressive learning, with increasing task difficulty as ability improves, improves techni](progressive-learning-improves-endoscopy-simulation-skills.md) (supports) |
+| Ton de Jong 1998 | q2 · review · r3 | i? | [Model progression benefits learning only in sufficiently complex simulations; in a simple ](model-progression-complexity-boundary.md) (qualifies) |
+| [Ines Zeitlhofer 2024](https://doi.org/10.1016/j.learninstruc.2024.102001) | q2 · causal · r2 | i2; i0 | [Students who practised a problem at full complexity from the start solved it faster in the](high-complexity-faster-immediate-performance.md) (counts against) |
+| [Ines Zeitlhofer 2026](https://doi.org/10.1007/s11251-026-09807-1) | q3 · causal · r? | i2 | [Constantly high task complexity improves delayed posttest performance compared with gradua](constantly-high-complexity-improves-posttest-performance.md) (counts against) |
+| Scandura 1966 | q3 · causal · r2 | i? | [Prerequisite practice improved problem solving only when prerequisite material preceded th](prerequisite-practice-helps-only-pc-order.md) (qualifies); [Presenting prerequisite material before criterion material improved early problem solving,](prerequisite-before-criterion-order-advantage.md) (qualifies) |
+| White 1973 | q2 · review · r3 | i? | [Experimental sequence studies using the rigorous transfer method support hypothesized prer](rigorous-sequence-studies-support-hierarchies.md) (supports) |
+<!-- synthesis:end -->
 
 ## Discussion
 

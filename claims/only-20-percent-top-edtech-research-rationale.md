@@ -44,8 +44,9 @@ The brief reports, in Recommendation 5, that there is limited evidence for the e
 
 ## Discussion
 
-
 ## Related Claims
+
+- [School district staff report having no readily accessible source of rigorous evidence on ed-tech products and rely largely on peers' and their own educators' recommendations](no-rigorous-evidence-ed-tech-products.md) — the general claim this finding bears on, with the studies behind it
 - [A strong majority of surveyed edtech products agree that products rooted in learning sciences research have the greatest impact on learning](survey-products-rooted-in-research-greatest-impact.md) — related
 - [Certified edtech developers report that learning sciences research helps them name and evaluate their product's expected impact on learning](edtech-developers-report-research-clarifies-impact.md) — related
 - [The report calls for reframing edtech certification applications to help developers identify equity gaps in the research they use](certification-equity-gap-reframing.md) — related

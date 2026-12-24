@@ -43,8 +43,9 @@ Between-subjects experiment with 54 participants randomly assigned to No (M = 30
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Included studies suggest engagement increases when adaptive platform activities are tailored to learners' personal needs and emotional state](adaptivity-emotional-tailoring-increases-engagement.md) — the general claim this finding bears on, with the studies behind it
 - [Moderate adaptivity, but not high adaptivity, significantly increases visual attention to the AI tutor avatar relative to a non-adaptive baseline](moderate-adaptivity-increases-avatar-dwell-time.md) — related
 - [Moderate adaptivity significantly reduces exploratory head movement compared with a non-adaptive baseline](moderate-adaptivity-reduces-head-movement.md) — related
 - [Adaptivity condition shows no significant association with optional verbal interaction with the AI tutor](adaptivity-no-effect-verbal-interaction.md) — related

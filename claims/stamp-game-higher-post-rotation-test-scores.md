@@ -43,8 +43,9 @@ Objective evaluation of the pilot RCT: prior test scores did not differ (means 7
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Instructor-rated proficiency was higher in the stamp-game group for Neonatal Resuscitation Training but not for Teaching Rounds](proficiency-gain-resuscitation-not-teaching-rounds.md) — related
 - [In regression models, the stamp collecting game explained 13.1% of variance in total self-evaluation (β = 0.398) and 19.2% in post-rotation test scores (β = 0.447)](regression-stamp-game-self-evaluation-test-scores.md) — related
 - [In a pilot RCT on a neonatology rotation, students using a stamp collecting game scored higher on total self-evaluation than standard-education controls](stamp-game-higher-total-self-evaluation.md) — related

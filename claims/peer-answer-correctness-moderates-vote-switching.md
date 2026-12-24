@@ -43,10 +43,11 @@ Descriptive flowchart analysis (Fig. 4) comparing cooperative-condition subgroup
 
 ## Discussion
 
-
 ## Related Claims
+
+- [When peers disagree, students are more likely to keep their answer when it is correct, when they are more confident and when their partner is less confident](confidence-predicts-answer-switching.md) — the general claim this finding bears on, with the studies behind it
 - [Students who switch from an incorrect to a correct vote after peer discussion transfer the learning to a new isomorphic question at a rate exceeding a no-feedback reference group](potential-learner-group-transfers-peer-learning.md) — related
 - [Students answering both clicker votes correctly score significantly higher on isomorphic exam questions than all other vote patterns](correct-correct-clicker-pattern-higher-exam-performance.md) — related
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — related
 - [Learning gains after peer discussion reflect more than copying, but revote improvements may overestimate understanding](pi-peer-discussion-more-than-copying.md) — related
 - [Initially answering the parent item correctly did not significantly predict subsequent transfer performance](parent-score-no-significant-effect.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Cronbach's alpha does not generally indicate the reliability of knowledge tests because knowledge is a heterogeneous construct"
-description: "Cronbach's alpha does not generally indicate the reliability of knowledge tests because knowledge is a heterogeneous construct"
+title: "A commentary argues that a low Cronbach's alpha on a test of heterogeneous knowledge need not mean high measurement error"
+description: "A commentary argues that a low Cronbach's alpha on a test of heterogeneous knowledge need not mean high measurement error"
 id: alpha-not-reliability-knowledge-tests
 status: review
 generated:
@@ -22,7 +22,7 @@ sources:
     rigour: 2
 ---
 
-# Cronbach's alpha does not generally indicate the reliability of knowledge tests because knowledge is a heterogeneous construct
+# A commentary argues that a low Cronbach's alpha on a test of heterogeneous knowledge need not mean high measurement error
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
@@ -42,6 +42,20 @@ Peter A. Edelsbrunner, Bianca A. Simonsmeier, Michael Schneider. (2025). The Rel
 Theoretical argument in this commentary: for heterogeneous knowledge tests like the bMCU, item interrelatedness is influenced by how interrelated the construct facets are in learners' knowledge, so "it may be misleading to conclude that low item interrelatedness ... indicates high measurement error."
 
 > "Thus, it may be misleading to conclude that low item interrelatedness (i.e., low alpha) always and necessarily indicates high measurement error (i.e., low reliability)."
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does Cronbach's alpha tell you whether a knowledge test is a good test?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (5 theoretical), `q1`–`q2`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Peter A. Edelsbrunner 2025](https://doi.org/10.1007/s10648-025-10023-5) | q2 · theoretical · r2 | i? | this claim |
+| [Stadler 2021](https://doi.org/10.1016/j.newideapsych.2020.100832) | q1 · theoretical · r3 | i? | [A high Cronbach's alpha across items measuring distinct knowledge aspects indicates the te](high-alpha-indicates-domain-knowledge-test-failure.md) (supports) |
+| [Taber 2018](https://doi.org/10.1007/s11165-016-9602-2) | q2 · theoretical · r3 | i? | [Cronbach's alpha does not provide evidence of scale unidimensionality, and overall alpha f](alpha-not-unidimensionality-evidence.md) (qualifies) |
+| [Tavakol 2011](https://doi.org/10.5116/ijme.4dfb.8dfd) | q2 · theoretical · r2 | i? | [Alpha is affected by test length, so a high alpha does not always mean high internal consi](alpha-affected-by-test-length.md) (qualifies) |
+| [Steffen Zitzmann 2025](https://doi.org/10.1007/s10648-025-10015-5) | q1 · theoretical · r3 | i? | [When test items are parallel, Cronbach's alpha equals the reliability of the scale score, ](alpha-is-reliability-coefficient-knowledge-tests.md) (qualifies) |
+<!-- synthesis:end -->
 
 ## Discussion
 

@@ -44,8 +44,9 @@ Same randomized study's immediate posttest analysis: "a marginally significant e
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Comparing incorrect with correct examples can improve understanding more than studying correct examples only, as in one experiment on decimals](erroneous-examples-build-conceptual-knowledge.md) — the general claim this finding bears on, with the studies behind it
 - [The delayed erroneous-examples advantage replicated at one school but was not statistically significant at the other](delayed-advantage-mixed-across-schools.md) — related
 - [The delayed erroneous-examples benefit holds for both low and high prior knowledge students](erroneous-examples-benefit-both-prior-knowledge-levels.md) — related
 - [Erroneous examples produce significantly higher delayed-test learning gains than problem solving for decimal learning](erroneous-examples-delayed-learning-gain-decimals.md) — related

@@ -43,8 +43,11 @@ In the RCT of 70 medical students, domain-level ANCOVA comparisons of interventi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Simulation games are effective as a supplement to other instruction but not as standalone instruction, where comparison groups learned slightly more (a difference not statistically significant)](simulation-games-as-supplement-not-standalone.md) — the general claim this finding bears on, with the studies behind it
+
+- [In ten randomised trials with nursing students, serious games have a very large average effect on clinical skill that varies widely between trials](gamified-learning-skill-performance-largest-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Adding a serious game to standard burn training produces a large improvement in Mini-CEX total clinical competence scores relative to standard training alone](serious-game-burn-mini-cex-total-score.md) — related
 - [The adjusted intervention effect varied across Mini-CEX domains, largest for therapeutic planning (MD 3.96) and diagnostic planning (MD 3.70) and smallest for history taking (MD 2.87)](serious-game-domain-effect-size-variation.md) — a narrower finding that bears on this claim
 - [At baseline, the intervention and control groups showed no statistically significant differences in demographics, evaluation location, or referral type, and comparable low pre-intervention Mini-CEX scores](serious-game-burn-trial-baseline-equivalence.md) — related

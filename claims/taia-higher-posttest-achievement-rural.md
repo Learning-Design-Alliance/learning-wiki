@@ -54,7 +54,7 @@ One-way ANCOVA in the six-week quasi-experiment (final sample 94 students; EG n 
 - [AI-peer integrated feedback produces significantly higher posttest behavioral engagement than conventional peer feedback in EFL writing](ai-peer-feedback-higher-behavioral-engagement.md) — related
 - [Teachers report AI tools enhance students' higher-order scientific skills including experimental design, inquiry, hypothesis testing, and argumentation](ai-enhances-higher-order-scientific-skills.md) — related
 - [Perceived teacher support in the hypothesis and experimentation phases correlated positively with post-test achievement in both groups; argumentation-support and enjoyment correlations emerged only across the pooled sample](perceived-support-correlates-achievement.md) — related
-- [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) — related
+- [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](argumentation-improves-reasoning.md) — related
 - [Reviewed studies link open inquiry in science with more positive environmental values and with growing expressions of competence and autonomy](open-inquiry-science-literacy-skills.md) — related
 - [Reviewed studies report higher metacognitive skills under open inquiry than under conventional models, and progress in inquiry performance and creative thinking](open-inquiry-scientific-thinking-skills.md) — related
 - [Accuracy of experimentation shows no condition differences but a small condition effect and correlates strongly with conceptual understanding at post-test](experimentation-accuracy-correlates-with-understanding.md) — related

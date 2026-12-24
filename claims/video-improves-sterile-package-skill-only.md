@@ -62,8 +62,9 @@ Same laboratory assessment (Table 5): for the other three skills the means were 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Meta-analysis of seven dental-education trials finds psychomotor skills scores significantly improved following video demonstrations compared to live demonstrations (Cohen's d = 0.68), with high heterogeneity driven by one study](video-demonstration-psychomotor-skills-dental-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
 - [Video-assisted teaching yields a larger knowledge improvement over time for wearing gowns and gloves than skill demonstration](video-greater-gown-glove-knowledge-gain.md) — related
 - [Video-assisted teaching and skill demonstration produce equivalent post-test knowledge of surgical aseptic technique in first-year nursing students](video-vs-demonstration-equivalent-aseptic-knowledge.md) — related
 - [At one-month follow-up the experimental group outperformed controls on six specific checklist tasks](modified-peyton-six-checklist-tasks-retention.md) — related

@@ -60,6 +60,19 @@ The article's narrative summary, citing Clegg and colleagues: "game-based format
 
 > "Similar research suggests that game-based formats and spaced reminders may be especially beneﬁcial for minimizing bias (Clegg et al., 2014)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching people to spot and counter their own biases reduce biased judgement, and does it carry over?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 theoretical), `q2`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Birch SAJ 2025](https://doi.org/10.3389/fpsyg.2025.1534125) | q2 · theoretical · r2 | i? | this claim |
+| [Nina Franiatte 2024](https://doi.org/10.1016/j.learninstruc.2023.101845) | q3 · causal · r2 | i? | [A single debiasing training session significantly increases both intuitive and deliberate ](single-session-debiasing-boosts-intuitive-accuracy.md) (supports) |
+| [Lara M. van Peppen 2021](https://doi.org/10.1007/s11251-021-09559-0) | q3 · causal · r2 | i? | [Explicit CT instruction combined with practice improves students' unbiased reasoning on in](ct-instruction-practice-improves-unbiased-reasoning.md) (supports) |
+| [Poos 2017](https://doi.org/10.1016/j.compedu.2017.04.004) | q2 / q3 · causal · r2 | i? | [Bias training made no significant difference to confirmation bias within the second murder](no-cb-reduction-in-context.md) (qualifies); [Fundamental-attribution-error training effects did not transfer to independent out-context](fae-training-no-transfer.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

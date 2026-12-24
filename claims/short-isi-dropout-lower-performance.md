@@ -43,8 +43,9 @@ Experiment 1, 161 undergraduates, five schedule groups. The omnibus schedule mai
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Allowing learners to drop flashcards they deem learned slightly lowered later recall (59% vs. 63%), and learners rated dropped items only about 50% likely to be recalled](dropping-flashcards-hurts-recall.md) — the general claim this finding bears on, with the studies behind it
 - [The effectiveness of dropout retrieval schedules may depend on the interval between presentations of an item: a 23-item initial interval matched conventional recall in fewer trials, a 5-item interval lowered recall](dropout-effectiveness-depends-on-interval.md) — a broader claim this one bears on
 - [A 23-item-ISI dropout schedule achieved final cued-recall performance similar to conventional schedules while using significantly fewer test-restudy trials in two experiments](dropout-long-isi-similar-performance-fewer-trials.md) — related
 - [Dropping initially correct items incurred a cost relative to a long-ISI conventional schedule in Experiment 2, but this was offset by gains on initially incorrect items](dropout-cost-for-initially-correct-items.md) — related

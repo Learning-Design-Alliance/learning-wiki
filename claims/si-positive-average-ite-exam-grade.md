@@ -44,8 +44,11 @@ ITE analysis of the Fall 2013 STAT 119 offering, where 17% of students voluntari
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Face-to-face peer-led learning is associated with higher achievement in college courses than comparison conditions without it, with an average effect of g = 0.36 across 28 studies](pll-moderate-positive-effect-cognitive-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [Drop-in one-to-one tutorial attendees improved P1X-to-P1Y marks while the class average declined](drop-in-tutorials-improve-p1y-marks.md) — the general claim this finding bears on, with the studies behind it
 - [Underrepresented minority students in the course showed significantly positive individualized treatment effects from supplemental instruction](si-urm-subgroup-positive-ite.md) — a narrower finding that bears on this claim
 - [Chatbot outreach increased supplemental instruction tutoring attendance by about two percentage points, mediating a small share of the grade effect](chatbot-increases-tutoring-attendance.md) — related
 - [Offering Supplemental Instruction raises first-year students' course grades (d = 0.26) in a randomized field experiment](si-offer-raises-grades-rct.md) — related

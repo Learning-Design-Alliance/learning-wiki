@@ -65,6 +65,8 @@ Descriptive analysis of the structured reflection instrument (Table 4): AI impro
 Problems in the article itself, found on checking this page against it: Printed statistics are implausible, though not impossible: control-group self-ratings changed by M = 0.05 (SD 0.21) on a 20-100 scale over 11 weeks, alpha = 0.99, r = 0.94 between self-rated critical thinking and essay scores; the methods say raters were blind while the limitations say scoring was not blinded.
 
 ## Related Claims
+
+- [Any AI writing support decreases feelings of ownership compared to no AI support, with ownership following a gradient by stage (highest with no AI, then planning, revision, and AI-generated draft lowest).](ai-support-any-stage-decreases-ownership.md) — the general claim this finding bears on, with the studies behind it
 - [PGR students rejected GenAI generation of research ideas, original arguments, or whole papers as violating authorship norms, while accepting surface-level support](genai-authorship-boundary-rejected-substitution.md) — related
 - [Nearly all postgraduate research students in the study used GenAI across multiple research stages, positioning it as a supportive assistant with human oversight retained](pgr-genai-supportive-assistant-human-oversight.md) — a broader claim this one bears on
 - [Planning-stage AI ideas were often redundant with or rejected in favor of writers' own ideas: idea attribution was 17.8% among users versus 2.9% among non-users, but ownership did not differ between users and non-users within ai plan.](planning-ai-ideas-redundant-unused.md) — related

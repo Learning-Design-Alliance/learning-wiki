@@ -45,6 +45,8 @@ Meta-analysis of four studies with 567 students (288 receiving TBL) pooling ques
 Problems in the article itself, found on checking this page against it: The printed p values do not fit their confidence intervals (e.g. SMD = 4.37, 95% CI [1.33, 7.40] is given p < 0.00001 but implies about .005; RR = 1.45 [1.04, 2.02] is given p < 0.0001 but implies about .03); the results stay significant.
 
 ## Related Claims
+
+- [In a review of six studies, TBL was favoured over lectures on some competencies in one trial, while results for problem-solving were mixed](tbl-competency-effects-mixed.md) — the general claim this finding bears on, with the studies behind it
 - [More TBL than LBL students report that their pedagogy greatly developed their learning enthusiasm](tbl-increases-learning-enthusiasm-questionnaires.md) — related
 - [More PBL than LBL students report satisfaction with improved self-study ability (RR = 1.44)](pbl-satisfaction-self-study-ability.md) — related
 - [In Chinese neurology education, TBL alone or combined with other methods is associated with improved self-study ability, communication skills, and teamwork ability versus LBL](tbl-improves-self-study-communication-teamwork.md) — related

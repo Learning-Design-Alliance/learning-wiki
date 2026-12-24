@@ -51,7 +51,7 @@ One-way ANOVA on 9-point mental-effort ratings during practice printed a main ef
 - [Erroneous examples generally imposed higher cognitive load than correct examples, while comparisons with problem-solving were contradictory](errex-higher-cognitive-load.md) — related
 - [Example–problem pairs lowered self-rated effort during learning but raised it on near transfer problems, compared with problem–example pairs](effort-reversal-learning-versus-transfer-phase.md) — related
 - [Time-on-task during practice was significantly higher for correct and erroneous examples than for contrasting examples and practice problems](time-on-task-example-conditions-higher.md) — related
-- [Example-first conditions outperformed problem-first conditions on an immediate circuit test](worked-example-problem-sequences.md) — related
+- [Example-first practice beat problem-first practice on an immediate test in one experiment, while another found no overall difference between the orders](worked-example-problem-sequences.md) — related
 - [For novice learners, worked examples are more effective and often more efficient than conventional problem solving (the worked example effect)](worked-example-effect-novices-review.md) — reports the opposite
 - [Badges alone significantly raised cognitive load compared to the challenges group and the all-elements group, contrary to the hypothesis that gamification reduces load](badges-alone-increase-cognitive-load.md) — related
 - [Novice engineering students rated their mental effort significantly higher with problem-based learning than with example-based learning](pbl-higher-cognitive-load-than-ebl.md) — related

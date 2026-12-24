@@ -46,7 +46,7 @@ The article's analysis of the evidence-of-student-understanding critical compone
 
 
 ## Related Claims
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — related
 - [Questioning Strategies Improve Learning](questioning-strategies-improve-learning.md) — related
 - [A structured feedback-and-reflection cycle (pre-lesson plan review, immediate verbal comments, written feedback, take-up time, and open-ended questioning) supported the mentee's reflective development](structured-feedback-reflection-cycle-mentoring.md) — related
 - [An instructor observed that popular vote picked similar peer-customer projects, and in the next offering chose mainly by instructor discretion](popular-vote-selection-issues.md) — related

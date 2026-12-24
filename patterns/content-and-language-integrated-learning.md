@@ -14,7 +14,7 @@ grain_size: unit
 # Content and Language Integrated Learning (CLIL)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 25 claims (11 for, 14 mixed) · 17 studies (8 causal, 5 review, 1 quant-synthesis, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q3` · 2 of 17 report an effect size · 25 claims rest on one study
+> **Evidence** · 26 claims (11 for, 15 mixed) · 18 studies (8 causal, 6 review, 1 quant-synthesis, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q3` · 2 of 18 report an effect size · 26 claims rest on one study
 
 ## Description and scope
 
@@ -86,6 +86,15 @@ Ask for three facts when the brief omits them: **what learners can currently do 
 | `online-self-paced` | Provide glossaries, audio and quick self-check items in steps 2 and 3, and collect the step-6 artifact for scoring by a person | untested proposal |
 | Subject teachers have little CLIL training | Co-plan step 1 with a language teacher and share the rubric | [Future teachers' knowledge was superficial in one analysis](../claims/superficial-polylingual-knowledge-future-teachers.md) [~W] |
 | Group projects with many learners per group (`classroom`) | Use cooperative task structures, assign roles and add an individual part to the output | [Perceived increase in collaboration](../claims/clil-pe-perceived-increase-collaboration.md) [+W] |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do learners taught a subject through a second language gain more of that language than learners taught in the usual way?* [Sixth-graders taught three science lessons in English scored higher on the lessons' English vocabulary than classes taught in their first language, though the difference was reliable in only one of two small experiments](../claims/clil-better-than-l1-for-l2-vocabulary.md) [+W]
+- *Do learners taught a subject through a second language learn the subject as well as learners taught in their first language?* [Sixth-graders taught science in English learned the content, with no reliable difference detected from classes taught in their first language](../claims/content-knowledge-gains-both-groups.md) [+W]
+- *Does using learners' first language in second-language lessons help them follow and learn?* [L1 serves academic functions such as explaining target-language aspects, facilitating comprehension, and scaffolding](../claims/l1-academic-functions-facilitate-comprehension.md) [~M]
+- *Does teaching through the learner's home language (dual language or mother-tongue instruction), rather than early transfer to the school language, improve school-language and subject learning?* [Teaching students in a language they understand benefits both language learning and broader learning](../claims/cl-teaching-in-language-students-understand-improves-learning.md) [~M]
 
 ## Elements and limits
 

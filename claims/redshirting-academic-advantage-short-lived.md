@@ -45,7 +45,7 @@ The fact sheet summarizes multiple studies comparing redshirted students with st
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does holding a child back a year until judged ready (delayed entry or repeating kindergarten) give a lasting academic advantage over on-time entry?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **4 distinct studies** (2 associational, 1 review, 1 causal), `q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does holding a child back a year until judged ready (delayed entry or repeating kindergarten) give a lasting academic advantage over on-time entry?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **5 distinct studies** (3 associational, 1 review, 1 causal), `q2`–`q3`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -53,6 +53,7 @@ The fact sheet summarizes multiple studies comparing redshirted students with st
 | [Johnson Kuhfeld 2021](https://doi.org/10.1080/19345747.2021.1894519) | q2 · causal · r? | i? | [Children who enter kindergarten a year older start ahead and grow faster in kindergarten, ](entry-age-growth-rate-tradeoff.md) (supports) |
 | Megan Kuhfeld 2026 | q2 · associational · r2 | i? | [Redshirting kindergartners likely carries costs that outweigh its academic benefits](redshirting-costs-outweigh-academic-benefits.md) (supports) |
 | Malone 2006 | q2 · associational · r? | i? | [At the end of first grade, children whose kindergarten entry was delayed were behind their](delayed-entrants-behind-in-math-first-grade.md) (supports); [At the end of first grade, children whose kindergarten entry was delayed scored about the ](delayed-entrants-slightly-higher-reading-first-grade.md) (qualifies); [At the end of first grade, children who repeated kindergarten had lower reading and math k](repeaters-lower-reading-math-end-first-grade.md) (qualifies) |
+| [Todd E. Elder and Darren H. Lubotsky 2009](https://doi.org/10.3368/jhr.44.3.641) | q3 · associational · r? | i? | [The positive relationship between kindergarten entrance age and achievement primarily refl](entrance-age-advantage-reflects-prior-skill-accumulation.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

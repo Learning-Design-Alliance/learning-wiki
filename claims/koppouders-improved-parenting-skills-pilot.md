@@ -43,8 +43,9 @@ Pre/post pilot study of 48 parents with mental illness; completers-only paired t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Behavioral parent training improves parenting behaviors, by more in parents' own ratings (SMD 0.70) than in observations (0.41)](behavioral-parent-training-parenting-behaviors-smd-070.md) — the general claim this finding bears on, with the studies behind it
 - [The online course significantly improved parental sense of competence, with a large effect on feelings of incompetence (d = 0.61) and a moderate effect on feelings of competence (d = 0.46)](koppouders-improved-parental-competence-pilot.md) — related
 - [Course adherence was low: only 20% of parents who began the course attended all eight sessions, and 42% attended fewer than four](koppouders-low-course-adherence.md) — related
 - [Course satisfaction was high (mean 7.8 on a 10-point scale), and 74% of parents considered the online intervention a better way to receive professional help than face-to-face](koppouders-high-course-satisfaction.md) — related

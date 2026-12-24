@@ -43,8 +43,9 @@ Null finding from the exploratory pilot study's two cohorts (pre-task n = 11, ba
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a systematic review of 20 healthcare simulation studies, 11 found poorer performance under stress, eight found no significant difference and one found better performance](high-stress-simulation-impairs-performance.md) — the general claim this finding bears on, with the studies behind it
 - [In the pre-task cohort, lower HRV recorded immediately before airway simulation is associated with higher supervisor-rated performance](pre-task-hrv-negative-performance-association.md) — related
 - [In the baseline cohort, higher HRV measured several days before airway simulation is associated with higher supervisor-rated performance](baseline-hrv-positive-performance-association.md) — related
 - [HRV–performance association direction differs between cohorts measured pre-task versus at resting baseline, but this is hypothesis-generating only](hrv-performance-direction-differs-by-measurement-context.md) — related

@@ -45,6 +45,8 @@ Semi-experimental ANCOVA on post-test scores of 70 fourth graders (experimental 
 Problems in the article itself, found on checking this page against it: The article has printing errors: Table 3 (no group difference) is labelled post-test but seems to be the pretest; Table 4 prints a control post-test total of 8.13 beside subgroup means of 14.00; the procedure says the experimental group was taught through 'cognitive maps' although the study is of Jigsaw. The ANCOVA eta squared agrees with its sums of squares.
 
 ## Related Claims
+
+- [The jigsaw classroom overall leads to positive effects, but findings vary depending on the academic subjects and psychosocial variables measured](jigsaw-overall-positive-effects-vary-by-subject-and-variable.md) — the general claim this finding bears on, with the studies behind it
 - [The jigsaw group's post-test attitude mean (24.96) exceeded the conventional group's (17.65) in estimated marginal means](jigsaw-higher-post-mean-than-conventional.md) — related
 - [Both jigsaw and traditionally taught groups showed statistically significant pre-test to post-test gains, with a larger gain in the jigsaw group](jigsaw-and-control-both-gain-significantly-pre-to-post.md) — related
 - [Third-graders taught science with technology-oriented differentiated instruction were rated higher on motivation to learn science than a regularly taught group](technology-oriented-di-raises-third-grade-science-motivation.md) — related

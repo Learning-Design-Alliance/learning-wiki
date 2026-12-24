@@ -42,8 +42,11 @@ Pairwise post-hoc comparisons in the same randomized 3x4 experiment (N = 274). T
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one small programming course, instructor feedback improved lab scores more than AI feedback; trials in other subjects find a teacher advantage on some outcomes and equivalence on others](instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) — the general claim this finding bears on, with the studies behind it
+
+- [ITS substitution: meta-analyses find no significant cognitive learning differences between ITS and human tutoring or small-group instruction](its-substitution-equivalent-to-human-tutoring.md) — the general claim this finding bears on, with the studies behind it
 - [Both hint conditions took more time-on-task than control, but ChatGPT and human tutor conditions did not differ in session time](hint-conditions-time-on-task.md) — related
 - [Learners receiving ChatGPT-generated hints showed statistically significant learning gains compared to a no-hint control in an online mathematics tutoring experiment](chatgpt-hints-significant-gains-versus-control.md) — related
 - [Learning gains showed significant main effects of hint condition and subject, with no significant condition-by-subject interaction](condition-subject-main-effects-no-interaction.md) — related

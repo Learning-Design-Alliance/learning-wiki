@@ -1,0 +1,974 @@
+# Contractor & Reyes (2026): does access to off-the-shelf generative AI change how much
+# undergraduates learn in a timed assignment? One preregistered randomised experiment,
+# tested without AI immediately and about one week later. Read from arXiv v2 (4 October 2026).
+# 
+# Labs, not single students, were assigned to the condition within each time slot, but
+# students were first assigned at random to a lab, and the authors call the study an RCT and
+# analyse it at student level; it is recorded that way.
+# 
+# Test-score effects are recorded in control-group SDs, as Table 4 prints them (three
+# decimals); the text rounds them (0.285 to "0.28", 0.213 to "0.21"). The raw effects in
+# fraction correct sit in `descriptives`. Nothing was converted here.
+# 
+# The augmentation, automation and mixed users are self-selected parts of the AI-allowed arm,
+# recorded as arms because the source contrasts each with the control group. Those contrasts
+# are not randomised, and only seven students were automation users.
+
+schema_version: 2
+
+study:
+  key: contractor-2026
+  citation: Contractor, Z., & Reyes, G. (2026). Experimental Evidence on the Learning Impact of Generative
+    AI. arXiv:2607.08849.
+  doi: 10.48550/arxiv.2607.08849
+  design:
+    family: randomized-controlled-trial
+    design_detail: Proctored in-person experiment, between subjects. Students were randomly assigned to
+      a computer in one of two parallel labs in each of eight time slots; in each slot one lab was randomly
+      assigned to the AI-allowed condition and the other to the AI-forbidden condition. Everyone was tested
+      without AI immediately and about one week later. Analysed at student level with time-slot fixed
+      effects and heteroskedasticity-robust standard errors.
+    preregistration:
+      status: preregistered
+      registry: AEA RCT Registry
+      id: AEARCTR-0015806
+      source_quote: This RCT was registered as AEARCTR-0015806 (Contractor and Reyes, 2026).
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-arxiv-fulltext
+  verification: unverified
+
+appears_in:
+- claim: genai-access-raises-immediate-test-scores
+  bearing: supports
+  anchor: zara-contractor-and-germán-reyes-2026
+- claim: genai-first-stage-usage-patterns
+  bearing: supports
+  anchor: zara-contractor-and-germán-reyes-2026
+- claim: genai-learning-gain-persists-one-week
+  bearing: supports
+  anchor: zara-contractor-and-germán-reyes-2026
+- claim: genai-outcomes-differ-by-use-type
+  bearing: supports
+  anchor: zara-contractor-and-germán-reyes-2026
+
+evidence_base:
+  unit: participants
+  size:
+    value: 211
+    unit: participants
+  additional_sizes:
+  - value: 256
+    unit: participants
+    note: signed up, scheduled a Session One slot and were randomised (126 AI-forbidden, 130 AI-allowed)
+  - value: 205
+    unit: participants
+    note: attended both sessions
+  - value: 309
+    unit: other
+    note: graders recruited through Prolific with a master’s or PhD degree, of whom 23 were excluded after
+      failing a comprehension check
+  population:
+    description: 'Undergraduates at Middlebury College, Spring 2025, recruited for "a study on learning"
+      with no mention of AI. Those who attended Session One: 35.1 percent male, 50.0 percent white, 26.9
+      percent international, 54.3 percent from a public high school; mean GPA 3.68, mean SAT 1386. AI
+      adoption on the campus already exceeded 80 percent.'
+    prior_knowledge: 'Low: self-rated 1.5 on a 0-10 scale, and 30.3 percent correct on the five-question
+      baseline test'
+    age:
+      unit: years
+      mean: 20.1
+      note: students who attended Session One
+  context:
+    setting: 'Campus computer labs with privacy dividers, two proctors per lab. Topic randomly assigned:
+      blockchain technology, carbon capture systems or CRISPR gene editing.'
+    incentives: $5 for Session One alone or $50 for both sessions, and lottery tickets for correct answers
+      and essay quality
+  arms:
+  - id: ai-allowed
+    description: Up to 35 minutes to learn an unfamiliar topic and write an analytical essay of about
+      500 words on it, with any generative AI tool allowed alongside traditional resources; a logged-in
+      ChatGPT (GPT-4o) account, Wikipedia and the library site were open on the computer.
+    elements:
+    - term: access to off-the-shelf generative AI
+    dose:
+      amount: 35
+      unit: minutes (maximum)
+      detail: One learning phase, in Session One only
+    delivery:
+      grouping: individual
+      basis: stated
+    implementation_notes:
+    - 'Use was optional: about 70 percent of the group used AI.'
+    - In the first time slot the spoken welcome script did not mention AI; students learned their condition
+      from written instructions only.
+  - id: ai-forbidden
+    description: The same task, time and reading, with generative AI prohibited; Google, Wikipedia and
+      the library site were open on the computer.
+    size:
+      value: 104
+      unit: participants
+    dose:
+      amount: 35
+      unit: minutes (maximum)
+      detail: One learning phase, in Session One only
+    delivery:
+      grouping: individual
+      basis: stated
+  - id: augmentation-users
+    description: 'AI-allowed students, grouped afterwards by a research assistant from their ChatGPT logs:
+      the AI worked with the student, for example explaining concepts or giving feedback on the student’s
+      own writing.'
+    size:
+      value: 46
+      unit: participants
+  - id: automation-users
+    description: 'AI-allowed students, grouped afterwards by a research assistant from their ChatGPT logs:
+      the AI did the work for the student, mainly drafting and editing the essay.'
+    size:
+      value: 7
+      unit: participants
+  - id: mixed-users
+    description: 'AI-allowed students, grouped afterwards by a research assistant from their ChatGPT logs:
+      the AI did both.'
+    size:
+      value: 20
+      unit: participants
+
+comparisons:
+- id: ai-allowed-vs-forbidden
+  kind: between-groups
+  index_arm: ai-allowed
+  reference_arm: ai-forbidden
+  description: Randomised contrast, by assignment (intent to treat) unless the observation says treatment
+    on the treated.
+- id: augmentation-vs-control
+  kind: between-groups
+  index_arm: augmentation-users
+  reference_arm: ai-forbidden
+  description: 'Descriptive, not randomised: AI-allowed students who chose augmentation use against the
+    whole AI-forbidden group.'
+- id: mixed-vs-control
+  kind: between-groups
+  index_arm: mixed-users
+  reference_arm: ai-forbidden
+  description: 'Descriptive, not randomised: AI-allowed students who chose mixed use against the whole
+    AI-forbidden group.'
+- id: automation-vs-control
+  kind: between-groups
+  index_arm: automation-users
+  reference_arm: ai-forbidden
+  description: 'Descriptive, not randomised: AI-allowed students who chose automation use against the
+    whole AI-forbidden group.'
+
+observations:
+- id: used-chatgpt-account
+  sample:
+    value: 211
+    unit: participants
+  comparison_ref: ai-allowed-vs-forbidden
+  outcome:
+    construct: Use of generative AI during the learning phase, from account logs
+    source_language: Used ChatGPT account
+    measure: At least one prompt recorded in the ChatGPT account provided in Session One
+    scale: fraction of students
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the 35-minute Session One learning phase
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.659
+    standard_error: 0.049
+    p_value: <0.001
+    unit: fraction of students
+    model: 'ITT: linear regression on assignment with time-slot fixed effects and double-lasso controls;
+      heteroskedasticity-robust standard errors'
+    descriptives: Control group mean 0.000
+    note: First stage of the experiment (Table 3). The introduction summarises it as about 70 percent
+      of the AI-allowed group used AI.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Assign- ment to the AI-allowed group increased AI usage by ˆβ = 65.9 pp as measured by
+    activity in the provided ChatGPT account (p < 0.001).
+  source_location: Section 4.1; Table 3, Panel A
+- id: used-any-ai-self-report
+  sample:
+    value: 211
+    unit: participants
+  comparison_ref: ai-allowed-vs-forbidden
+  outcome:
+    construct: Use of any generative AI during the learning phase, self-reported
+    source_language: Used any AI
+    measure: Self-report collected in the Session Two exit survey
+    scale: fraction of students
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the 35-minute Session One learning phase
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.609
+    standard_error: 0.05
+    p_value: <0.001
+    unit: fraction of students
+    model: 'ITT: linear regression on assignment with time-slot fixed effects and double-lasso controls;
+      heteroskedasticity-robust standard errors'
+    descriptives: Control group mean 0.010; use of other AI models rose 0.029 (SE 0.022, p = 0.182)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: any generative AI use increased by ˆβ = 60.9 pp (p < 0.001).
+  source_location: Section 4.1; Table 3, Panel B
+- id: explaining-concepts-share
+  arm_ref: ai-allowed
+  outcome:
+    construct: Purpose of AI use, explaining concepts
+    source_language: explain concepts
+    measure: ChatGPT conversation logs, prompts classified by an LLM
+    scale: percent of treated students
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the 35-minute Session One learning phase
+  result:
+    measure_type: other
+    estimate: 56
+    unit: percent of treated students
+    descriptives: 'Drafting responses 29 percent, editing responses 23 percent, summarizing readings 16
+      percent. In self-reports: explaining concepts 46, drafting 17, editing 14 percent.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: A share in one arm, not an effect; the source gives no interval, and no count of
+    students beside the percentage.
+  source_quote: In the logs, explaining concepts is the most common use (56 percent of treated students),
+    followed among the substantive categories by drafting responses (29 percent), editing responses (23
+    percent), and summarizing readings (16 percent).
+  source_location: Section 4.1; Figure 3
+- id: test-session1-itt
+  sample:
+    value: 210
+    unit: participants
+  comparison_ref: ai-allowed-vs-forbidden
+  outcome:
+    construct: Knowledge of the studied topic, unaided test
+    source_language: test scores
+    measure: Five multiple-choice questions on the assigned topic, different from the baseline test, taken
+      without AI, internet or other resources
+    scale: fraction correct, standardized to the control group mean and SD of that session
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Session One, immediately after the learning phase
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.285
+    standard_error: 0.123
+    p_value: '0.021'
+    model: 'ITT: linear regression on assignment with time-slot fixed effects and double-lasso controls;
+      heteroskedasticity-robust standard errors'
+    descriptives: 'Fraction correct: control mean 0.563, ITT 0.072 (SE 0.031), which the text gives as
+      7.2 percentage points'
+    note: The text rounds this to 0.28 SD. AI access also raised rule violations on this test (proctor-observed
+      +5.6 pp, p = 0.076; self-reported +9.6 pp, p = 0.003); excluding students who violated the rules
+      gives 0.24 SD (proctor measure), 0.15 SD (self-report) and 0.27 SD (both).
+  moderators:
+    reported:
+    - variable: How the student used AI (augmentation, mixed or automation), chosen by the student
+      relationship: Mixed and augmentation users scored above the control group; the difference for automation
+        users was not significant
+      source_quote: Students show different patterns of effects depending on how they use AI (Table 7).
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Test score (SD) 0.000 0.285∗∗ 0.408∗∗ 0.000 0.213∗ 0.300∗ (0.123) (0.176) (0.116) (0.166)
+  source_location: Table 4; Section 4.2
+- id: test-session1-tot
+  sample:
+    value: 210
+    unit: participants
+  comparison_ref: ai-allowed-vs-forbidden
+  outcome:
+    construct: Knowledge of the studied topic, unaided test
+    source_language: test scores
+    measure: Five multiple-choice questions on the assigned topic, different from the baseline test, taken
+      without AI, internet or other resources
+    scale: fraction correct, standardized to the control group mean and SD of that session
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Session One, immediately after the learning phase
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.408
+    standard_error: 0.176
+    p_value: '0.022'
+    model: 'TOT: two-stage least squares, ChatGPT use instrumented with random assignment; same controls'
+    descriptives: 'Fraction correct: TOT 0.104 (SE 0.045)'
+    note: A local average effect for students whose AI use was changed by assignment. The text rounds
+      it to 0.41 SD.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The corresponding TOT estimate is 10.4 pp, or 0.41 SD (p = 0.022, column 3).
+  source_location: Section 4.2; Table 4
+- id: self-assessed-knowledge-session1-itt
+  sample:
+    value: 210
+    unit: participants
+  comparison_ref: ai-allowed-vs-forbidden
+  outcome:
+    construct: Self-assessed knowledge of the topic
+    source_language: Self-assessed knowledge
+    measure: Single rating in the post-learning survey
+    scale: 0-10 scale (0 = I know nothing about this topic, 10 = I am an expert)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Session One, immediately after the learning phase
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.098
+    standard_error: 0.203
+    unit: points on a 0-10 scale
+    model: 'ITT: linear regression on assignment with time-slot fixed effects and double-lasso controls;
+      heteroskedasticity-robust standard errors'
+    descriptives: Control mean 4.788
+    interpretation: 'Not distinguishable from zero: AI access raised test scores but not self-assessed
+      knowledge.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Self-assessed 4.788 −0.098 −0.142 3.833 0.223 0.310 (0.203) (0.296) (0.193) (0.268)
+  source_location: Table 4
+- id: test-session2-itt
+  sample:
+    value: 205
+    unit: participants
+  comparison_ref: ai-allowed-vs-forbidden
+  outcome:
+    construct: Knowledge of the studied topic, unaided test one week later
+    source_language: Session Two test
+    measure: Ten-item multiple-choice test, taken by everyone without AI or other resources
+    scale: fraction correct, standardized to the control group mean and SD of that session
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Session Two, about one week after Session One (mean gap 6.98 days)
+    offset:
+      value: 6.98
+      unit: days
+      from: Session One
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.213
+    standard_error: 0.116
+    p_value: '0.068'
+    model: 'ITT: linear regression on assignment with time-slot fixed effects and double-lasso controls;
+      heteroskedasticity-robust standard errors'
+    descriptives: 'Fraction correct: control mean 0.500, ITT 0.039 (SE 0.021), which the text gives as
+      3.9 percentage points; TOT 0.300 SD (SE 0.166)'
+    interpretation: Positive and smaller than in Session One; not significant at the 5 percent level.
+    note: The p-value is printed beside the 3.9 pp estimate. No student broke the rules in Session Two.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The resulting ITT of ˆβ = 3.9 pp (p = 0.068) is 54 percent of the 7.2 pp Session One effect
+    ... Standardized, this corresponds to a ˆβ = 0.21 SD effect.
+  source_location: Section 4.2; Table 4
+- id: test-effect-session1-vs-session2
+  comparison_ref: ai-allowed-vs-forbidden
+  outcome:
+    construct: Change in the AI-access effect on test scores over one week
+    source_language: the two estimates are not statistically distinguishable
+    measure: Ten-item multiple-choice test, taken by everyone without AI or other resources
+    scale: fraction correct, standardized to the control group mean and SD of that session
+    direction: contextual
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Session One against Session Two, about one week apart
+  result:
+    measure_type: other
+    p_value: '0.321'
+    interpretation: The Session One effect (7.2 pp) and the Session Two effect (3.9 pp) are not statistically
+      distinguishable.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: partial
+  observability_notes: Only the p-value of the difference between the two estimates is printed.
+  source_quote: though given the standard errors, the two estimates are not statistically distinguishable,
+    p = 0.321
+  source_location: Section 4.2
+- id: essay-quality-session1-itt
+  sample:
+    value: 207
+    unit: participants
+  comparison_ref: ai-allowed-vs-forbidden
+  outcome:
+    construct: Quality of the essay written with or without AI access
+    source_language: overall quality
+    measure: Holistic 0-10 rating of an essay of about 500 words, averaged over human graders (three or
+      four per essay, blind to condition) and an AI grader; the Session One essay was written while treated
+      students could use AI
+    scale: 0-10 rating
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the 35-minute Session One learning phase
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.453
+    standard_error: 0.2
+    p_value: '0.024'
+    unit: points on a 0-10 scale
+    model: 'ITT: linear regression on assignment with time-slot fixed effects and double-lasso controls;
+      heteroskedasticity-robust standard errors'
+    descriptives: Control mean 5.503; the text gives the effect as 0.34 SD
+    note: 'Measures the submitted work, which AI could help write, not learning: the share of text flagged
+      as AI-generated rose by 22.2 pp in the same essays.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: treated essays score ˆβ = 0.45 points higher in overall quality (or 0.34 SD, p = 0.024),
+    an 8 percent increase over the control mean of 5.50 points
+  source_location: Section 4.3; Table 5, Panel C
+- id: essay-quality-session2-itt
+  sample:
+    value: 198
+    unit: participants
+  comparison_ref: ai-allowed-vs-forbidden
+  outcome:
+    construct: Quality of an unaided essay one week later
+    source_language: overall quality
+    measure: Holistic 0-10 rating of an essay of about 500 words, averaged over human graders (three or
+      four per essay, blind to condition) and an AI grader; written in 20 minutes without AI, on the other
+      prompt for the topic
+    scale: 0-10 rating
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Session Two, about one week after Session One (mean gap 6.98 days)
+    offset:
+      value: 6.98
+      unit: days
+      from: Session One
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.327
+    standard_error: 0.188
+    p_value: '0.083'
+    unit: points on a 0-10 scale
+    model: 'ITT: linear regression on assignment with time-slot fixed effects and double-lasso controls;
+      heteroskedasticity-robust standard errors'
+    descriptives: Control mean 4.466; the text gives the effect as 0.24 SD
+    interpretation: Positive, not significant at the 5 percent level.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: In Session Two, overall quality rises by ˆβ = 0.33 points (or 0.24 SD, p = 0.083)
+  source_location: Section 4.3; Table 5, Panel C
+- id: time-on-learning-itt
+  sample:
+    value: 210
+    unit: participants
+  comparison_ref: ai-allowed-vs-forbidden
+  outcome:
+    construct: Time spent in the learning phase
+    source_language: Time spent learning (Qualtrics, minutes)
+    measure: Duration of the learning phase recorded by Qualtrics (35-minute maximum)
+    scale: minutes
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the 35-minute Session One learning phase
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.205
+    standard_error: 0.678
+    unit: minutes
+    model: 'ITT: linear regression on assignment with time-slot fixed effects and double-lasso controls;
+      heteroskedasticity-robust standard errors'
+    descriptives: Control mean 32.611 minutes
+    interpretation: 'Not significant: the test-score effect is an effect at the same time on task.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Time spent learning (Qualtrics, minutes) 32.611 −0.205 −0.292 (0.678) (0.968)
+  source_location: Table 6, Panel A
+- id: writing-share-itt
+  sample:
+    value: 210
+    unit: participants
+  comparison_ref: ai-allowed-vs-forbidden
+  outcome:
+    construct: Share of learning time spent on writing activities
+    source_language: Share on writing activities
+    measure: Self-reported minutes drafting, editing, note-taking and organizing, as a share of total
+      self-reported learning time
+    scale: percent of learning time
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the 35-minute Session One learning phase
+  result:
+    measure_type: regression_coefficient
+    estimate: -5.347
+    standard_error: 2.407
+    p_value: '0.028'
+    unit: percentage points
+    model: 'ITT: linear regression on assignment with time-slot fixed effects and double-lasso controls;
+      heteroskedasticity-robust standard errors'
+    descriptives: Control mean 53.381 percent; the share on research activities rose 4.435 points (SE
+      2.245, p = 0.050) from 44.462 percent
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Share on writing activities (percent) 53.381 −5.347∗∗ −7.719∗∗ (2.407) (3.450)
+  source_location: Table 6, Panel B; Section 5.1
+- id: enjoyment-itt
+  sample:
+    value: 210
+    unit: participants
+  comparison_ref: ai-allowed-vs-forbidden
+  outcome:
+    construct: Enjoyment of the learning task
+    source_language: Enjoyed learning
+    measure: Single self-report rating after the learning phase
+    scale: 0-10 scale
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Session One, immediately after the learning phase
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.579
+    standard_error: 0.31
+    p_value: '0.063'
+    unit: points on a 0-10 scale
+    model: 'ITT: linear regression on assignment with time-slot fixed effects and double-lasso controls;
+      heteroskedasticity-robust standard errors'
+    descriptives: Control mean 5.221; feeling skilled or effective changed by 0.059 (SE 0.283, p = 0.834)
+    interpretation: Not significant at the 5 percent level.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Enjoyment of the learning task rises by ˆβ = 0.58 points on the 0–10 scale (p = 0.063),
+    an 11 percent improvement over the control mean of 5.22.
+  source_location: Section 5.1; Table 6, Panel C
+- id: augmentation-test-session1
+  sample:
+    value: 150
+    unit: participants
+  comparison_ref: augmentation-vs-control
+  outcome:
+    construct: Knowledge of the studied topic, unaided test
+    source_language: test scores
+    measure: Five multiple-choice questions on the assigned topic, different from the baseline test, taken
+      without AI, internet or other resources
+    scale: fraction correct, standardized to the control group mean and SD of that session
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Session One, immediately after the learning phase
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.345
+    standard_error: 0.158
+    p_value: '0.031'
+    model: 'Difference from the full control group: linear regression with strata fixed effects and double-lasso
+      controls; robust standard errors. AI-use type was chosen by the students, not assigned.'
+  moderators:
+    reported: []
+    candidate:
+    - Use type was self-selected. The authors call these comparisons descriptive, and automation users
+      entered with higher baseline test scores than augmentation users.
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: mixed users by ˆβ = 0.58 SD (p = 0.009) and augmentation users by ˆβ = 0.34 SD (p = 0.031),
+    compared with ˆβ = 0.29 SD for automation users.
+  source_location: Section 5.3; Table 7, Panel B
+- id: mixed-test-session1
+  sample:
+    value: 124
+    unit: participants
+  comparison_ref: mixed-vs-control
+  outcome:
+    construct: Knowledge of the studied topic, unaided test
+    source_language: test scores
+    measure: Five multiple-choice questions on the assigned topic, different from the baseline test, taken
+      without AI, internet or other resources
+    scale: fraction correct, standardized to the control group mean and SD of that session
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Session One, immediately after the learning phase
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.581
+    standard_error: 0.218
+    p_value: '0.009'
+    model: 'Difference from the full control group: linear regression with strata fixed effects and double-lasso
+      controls; robust standard errors. AI-use type was chosen by the students, not assigned.'
+  moderators:
+    reported: []
+    candidate:
+    - Use type was self-selected. The authors call these comparisons descriptive, and automation users
+      entered with higher baseline test scores than augmentation users.
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: mixed users by ˆβ = 0.58 SD (p = 0.009) and augmentation users by ˆβ = 0.34 SD (p = 0.031),
+    compared with ˆβ = 0.29 SD for automation users.
+  source_location: Section 5.3; Table 7, Panel B
+- id: automation-test-session1
+  sample:
+    value: 111
+    unit: participants
+  comparison_ref: automation-vs-control
+  outcome:
+    construct: Knowledge of the studied topic, unaided test
+    source_language: test scores
+    measure: Five multiple-choice questions on the assigned topic, different from the baseline test, taken
+      without AI, internet or other resources
+    scale: fraction correct, standardized to the control group mean and SD of that session
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Session One, immediately after the learning phase
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.293
+    standard_error: 0.292
+    model: 'Difference from the full control group: linear regression with strata fixed effects and double-lasso
+      controls; robust standard errors. AI-use type was chosen by the students, not assigned.'
+    interpretation: Not significant; only seven automation users.
+  moderators:
+    reported: []
+    candidate:
+    - Use type was self-selected. The authors call these comparisons descriptive, and automation users
+      entered with higher baseline test scores than augmentation users.
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: mixed users by ˆβ = 0.58 SD (p = 0.009) and augmentation users by ˆβ = 0.34 SD (p = 0.031),
+    compared with ˆβ = 0.29 SD for automation users.
+  source_location: Section 5.3; Table 7, Panel B
+- id: augmentation-test-session2
+  sample:
+    value: 147
+    unit: participants
+  comparison_ref: augmentation-vs-control
+  outcome:
+    construct: Knowledge of the studied topic, unaided test one week later
+    source_language: Session Two test
+    measure: Ten-item multiple-choice test, taken by everyone without AI or other resources
+    scale: fraction correct, standardized to the control group mean and SD of that session
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Session Two, about one week after Session One (mean gap 6.98 days)
+    offset:
+      value: 6.98
+      unit: days
+      from: Session One
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.243
+    standard_error: 0.145
+    p_value: '0.095'
+    model: 'Difference from the full control group: linear regression with strata fixed effects and double-lasso
+      controls; robust standard errors. AI-use type was chosen by the students, not assigned.'
+  moderators:
+    reported: []
+    candidate:
+    - Use type was self-selected. The authors call these comparisons descriptive, and automation users
+      entered with higher baseline test scores than augmentation users.
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: augmentation users’ test-score difference remains positive ( ˆβ = 0.24 SD, p = 0.095)
+  source_location: Section 5.3; Table 7, Panel B
+- id: mixed-test-session2
+  sample:
+    value: 121
+    unit: participants
+  comparison_ref: mixed-vs-control
+  outcome:
+    construct: Knowledge of the studied topic, unaided test one week later
+    source_language: Session Two test
+    measure: Ten-item multiple-choice test, taken by everyone without AI or other resources
+    scale: fraction correct, standardized to the control group mean and SD of that session
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Session Two, about one week after Session One (mean gap 6.98 days)
+    offset:
+      value: 6.98
+      unit: days
+      from: Session One
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.282
+    standard_error: 0.228
+    p_value: '0.220'
+    model: 'Difference from the full control group: linear regression with strata fixed effects and double-lasso
+      controls; robust standard errors. AI-use type was chosen by the students, not assigned.'
+  moderators:
+    reported: []
+    candidate:
+    - Use type was self-selected. The authors call these comparisons descriptive, and automation users
+      entered with higher baseline test scores than augmentation users.
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Mixed users’ Session Two differences are positive but imprecise ( ˆβ = 0.28 SD, p = 0.220,
+    on the test
+  source_location: Section 5.3; Table 7, Panel B
+- id: automation-test-session2
+  sample:
+    value: 109
+    unit: participants
+  comparison_ref: automation-vs-control
+  outcome:
+    construct: Knowledge of the studied topic, unaided test one week later
+    source_language: Session Two test
+    measure: Ten-item multiple-choice test, taken by everyone without AI or other resources
+    scale: fraction correct, standardized to the control group mean and SD of that session
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Session Two, about one week after Session One (mean gap 6.98 days)
+    offset:
+      value: 6.98
+      unit: days
+      from: Session One
+  result:
+    measure_type: standardized_mean_difference
+    estimate: -0.244
+    standard_error: 0.395
+    p_value: '0.538'
+    model: 'Difference from the full control group: linear regression with strata fixed effects and double-lasso
+      controls; robust standard errors. AI-use type was chosen by the students, not assigned.'
+  moderators:
+    reported: []
+    candidate:
+    - Use type was self-selected. The authors call these comparisons descriptive, and automation users
+      entered with higher baseline test scores than augmentation users.
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: their test-score difference is negative but imprecise ( ˆβ =−0.24 SD, p = 0.538).
+  source_location: Section 5.3; Table 7, Panel B
+- id: automation-essay-session1
+  sample:
+    value: 110
+    unit: participants
+  comparison_ref: automation-vs-control
+  outcome:
+    construct: Quality of the essay written with or without AI access
+    source_language: overall quality
+    measure: Holistic 0-10 rating of an essay of about 500 words, averaged over human graders (three or
+      four per essay, blind to condition) and an AI grader; the Session One essay was written while treated
+      students could use AI
+    scale: rating standardized to the control group mean and SD of that session
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the 35-minute Session One learning phase
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 1.498
+    standard_error: 0.535
+    p_value: '0.006'
+    model: 'Difference from the full control group: linear regression with strata fixed effects and double-lasso
+      controls; robust standard errors. AI-use type was chosen by the students, not assigned.'
+    note: Essays written with AI access; 85.7 percent of automation users’ text was flagged as AI-generated.
+  moderators:
+    reported: []
+    candidate:
+    - Use type was self-selected. The authors call these comparisons descriptive, and automation users
+      entered with higher baseline test scores than augmentation users.
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: automation users by ˆβ = 1.50 SD (p = 0.006) and mixed users by ˆβ = 0.89 SD (p = 0.005),
+    compared with ˆβ = 0.09 SD for augmentation users.
+  source_location: Section 5.3; Table 7, Panel B
+- id: automation-essay-session2
+  sample:
+    value: 104
+    unit: participants
+  comparison_ref: automation-vs-control
+  outcome:
+    construct: Quality of an unaided essay one week later
+    source_language: overall quality
+    measure: Holistic 0-10 rating of an essay of about 500 words, averaged over human graders (three or
+      four per essay, blind to condition) and an AI grader; written in 20 minutes without AI, on the other
+      prompt for the topic
+    scale: rating standardized to the control group mean and SD of that session
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Session Two, about one week after Session One (mean gap 6.98 days)
+    offset:
+      value: 6.98
+      unit: days
+      from: Session One
+  result:
+    measure_type: standardized_mean_difference
+    estimate: -0.144
+    standard_error: 0.451
+    model: 'Difference from the full control group: linear regression with strata fixed effects and double-lasso
+      controls; robust standard errors. AI-use type was chosen by the students, not assigned.'
+    note: The fall for automation users exceeds the change for augmentation users by 1.78 SD (p = 0.014).
+      At this session mixed users were at 0.246 SD (SE 0.247) and augmentation users at 0.231 SD (SE 0.186).
+  moderators:
+    reported: []
+    candidate:
+    - Use type was self-selected. The authors call these comparisons descriptive, and automation users
+      entered with higher baseline test scores than augmentation users.
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: their essay-quality difference falls by 1.64 SD (p = 0.023) to ˆβ =−0.14 SD
+  source_location: Section 5.3; Table 7, Panel B
+
+not_yet_extracted:
+- Five essay-quality dimensions in each session (Appendix Table A5); in Session Two, use of evidence and
+  examples 0.431 points (SE 0.180) and writing style 0.378 points (SE 0.171).
+- 'AI-detected share of essay text: Session One ITT 0.222 (SE 0.048), Session Two 0.007 (SE 0.010); no
+  change in similarity between essays or in plagiarism (Table 5).'
+- Standardized quality index and essay results for augmentation and mixed users (Table 7).
+- 'Students’ beliefs about AI’s effect on their scores: control students predicted a gain of 25.5 pp,
+  treated students 3.0 pp (Section 6.1).'
+- Random-effects mean over 14 other AI-and-learning studies, 0.19 SD (95 percent CI 0.08 to 0.29), a synthesis
+  inside the paper (Section 4.2; Figure 5).
+- 'Agreement between the research assistant’s and an LLM’s labels of AI use: 87, 82 and 100 percent on
+  three indicators (Section 5.3, note 21).'

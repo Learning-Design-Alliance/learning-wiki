@@ -43,8 +43,9 @@ Randomized controlled trial of 90 fifth-year Italian medical students (30 per gr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In neonatal resuscitation training, high-fidelity simulation gives moderately better skill and slightly better knowledge than low-fidelity simulation, with three trials behind each result](hf-vs-lf-small-moderate-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [High-fidelity simulation raised psychiatry residents' ECT procedural skills more than traditional training in two small randomised trials, while results for knowledge and confidence were mixed](hfs-ect-procedural-skills.md) — related
 - [In a review of ultrasound training, practice with simulators, 3D models or cadavers was associated with better retention of scanning (image acquisition) skill, though some studies found the opposite](high-fidelity-simulation-associated-with-superior-acquisition-retention.md) — a broader claim this one bears on
 - [Adding task interruptions to ALS simulation to increase realism did not improve technical or non-technical performance, including at 3-month retention](task-interruptions-no-performance-benefit.md) — related

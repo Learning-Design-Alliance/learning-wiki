@@ -45,8 +45,9 @@ Fifty parents and teachers acted as proxy users of a website for children aged 5
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students rated a user-centred redesign prototype of a university information system about 6 points more usable than the current system, though still below the acceptable level](ucd-redesign-significant-sus-improvement-ais.md) — the general claim this finding bears on, with the studies behind it
 - [A university e-learning system's mean SUS score was 44.56, and a Lean UX prototype of its redesign scored 62.37 from the same users, still short of acceptable](lean-ux-redesign-sus-44-56-to-62-37.md) — related
 - [Users rated the Open Library Telkom University interface prototype as more usable after a User-Centered Design redesign (SUS 79.5, Good) than the original interface (47.5, Poor)](open-library-sus-79-5-good-after-ucd-redesign.md) — related
 - [An English learning app prototype's mean SUS score was 71.8 before a user-centred redesign and 78.6 after it, rated by five users each time](sus-scores-71-8-to-78-6-good.md) — related

@@ -43,8 +43,9 @@ Conclusion of two experimental studies in which Russian words were taught to col
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](multimedia-principle-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Motion in pictures is of no value for teaching foreign vocabulary measured by written recall](motion-in-pictures-no-value-vocabulary.md) — related
 - [Gesture enrichment enhanced children's vocabulary test performance compared with non-enriched learning for up to 6 months, and picture enrichment did not differ from gesture enrichment](enrichment-benefits-persist-six-months.md) — related
 - [Gesture-enriched learning improves 8-year-olds' L2 vocabulary translation and free recall compared with non-enriched learning, persisting up to 6 months](gesture-enrichment-l2-vocabulary-children.md) — related

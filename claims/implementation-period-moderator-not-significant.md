@@ -44,8 +44,9 @@ Moderator analysis reported in Table 7 across implementation periods from 11-15 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The effect of cooperative learning did not differ statistically by teaching style, outcome type, publication quality, bias status, or report type](cooperative-learning-nonsignificant-moderators.md) — the general claim this finding bears on, with the studies behind it
 - [The effect of cooperative learning on mathematics achievement does not differ significantly by educational level](educational-level-moderator-not-significant.md) — related
 - [The effect of games on mathematics achievement does not differ significantly by implementation period](game-math-effect-no-difference-implementation-period.md) — related
 - [Creative drama's effect on achievement does not significantly differ by implementation period (QB = 7.63, df = 4, p > .05), though the 9–18-week group showed the largest descriptive ES (2.55)](creative-drama-effect-no-implementation-period-difference.md) — related

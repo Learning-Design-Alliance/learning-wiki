@@ -14,7 +14,7 @@ grain_size: course
 # Linked-Course Learning Community
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 22 claims (7 for, 11 mixed, 4 against) · 16 studies (7 causal, 5 qualitative, 2 review, 1 quant-synthesis, 1 associational), `q1`–`q3` · 2 of 16 report an effect size · 22 claims rest on one study
+> **Evidence** · 23 claims (8 for, 11 mixed, 4 against) · 17 studies (8 causal, 5 qualitative, 2 review, 1 quant-synthesis, 1 associational), `q1`–`q4` · 3 of 17 report an effect size · 23 claims rest on one study
 
 ## Description and scope
 
@@ -87,6 +87,13 @@ Ask for three facts when the brief omits them: **what the content course demands
 | `advanced` students who already read and study effectively, or students who dislike a remedial label | Shorten modeling, make the support course a practice and feedback space, and let students choose which tasks to bring | untested proposal |
 | `online-self-paced` content course with no fixed cohort | The cohort and weekly sync cannot be assumed; use a mentor or scheduled check-ins tied to the content course's tasks instead (see Related Patterns) | untested proposal |
 | The brief reports only satisfaction or retention as success | Collect content-course work and an individual task on unseen material as well; satisfaction and retention rates alone do not show strategy use | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do students who take linked courses as a group earn more credits, stay enrolled and get better grades than students who take the courses separately?* [Across six randomized trials, one-semester learning communities for community college students in developmental English or math added about half a credit in the targeted subject and had no detectable effect on persistence](../claims/learning-communities-short-term-pooled-modest-impacts.md) [~W]
+- *Does a study-support course or group session attached to a content course raise grades in that course?* [Offering Supplemental Instruction raises first-year students' course grades (d = 0.26) in a randomized field experiment](../claims/si-offer-raises-grades-rct.md) [+M]
 
 ## Elements and limits
 

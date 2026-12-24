@@ -83,6 +83,8 @@ Student self-reported health behaviors in the Chicago trial. The article charact
 Problems in the article itself, found on checking this page against it: Text and Table 1 disagree: the text calls reading for African American students (ES .50), empathy (.26) and Terra Nova reading and maths significant, while Table 1 gives p = .20, .10, .10 and ns; Hawai'i effect sizes also differ (HCPS .65/1.1 in text, .72/.69 in table). The author discloses that his spouse has a financial interest in the program.
 
 ## Related Claims
+
+- [SEL programs improve social emotional skills](sel-programs-improve-social-emotional-skills.md) — the general claim this finding bears on, with the studies behind it
 - [The Positive Action program produced more favorable change over time in peer self-esteem among low-income urban youth](positive-action-improved-peer-self-esteem-trajectories.md) — related
 - [The Positive Action program produced more favorable change over time in school self-esteem among low-income urban youth](positive-action-improved-school-self-esteem-trajectories.md) — related
 - [School-based PSC programs improve students' self-esteem, relationships, school performance and reduce stress, anxiety, depression, bullying and violence compared to controls](psc-programs-improve-mental-health-and-school-outcomes.md) — a broader claim this one bears on

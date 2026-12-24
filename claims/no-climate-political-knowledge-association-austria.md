@@ -43,6 +43,7 @@ In the multilevel models on political knowledge, the direct path from open class
 
 ## Discussion
 
-
 ## Related Claims
+
+- [An open and democratic classroom climate with discussion and dialogue appears to effectively promote citizenship development among secondary school students](open-democratic-classroom-climate-promotes-citizenship.md) — the general claim this finding bears on, with the studies behind it
 -

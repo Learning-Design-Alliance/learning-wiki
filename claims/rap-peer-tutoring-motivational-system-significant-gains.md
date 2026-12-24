@@ -62,8 +62,9 @@ Before-after tests for the 10 tutees who had regular lessons for the first three
 
 ## Discussion
 
-
 ## Related Claims
+
+- [School tutoring programmes that are more structured tend to show larger achievement effects than less structured ones](structured-peer-tutoring-outperforms-unstructured.md) — the general claim this finding bears on, with the studies behind it
 - [RAP strategy instruction without a motivational system produced no noteworthy reading comprehension enhancement in either group during the first three weeks](rap-alone-no-significant-gain.md) — related
 - [Three weeks of peer-tutored practice in a paraphrasing strategy with a sticker reward produced no reliable reading comprehension advantage for struggling fourth graders over regular lessons](rap-between-group-differences-nonsignificant.md) — related
 - [Peer Tutoring Improves Achievement](peer-tutoring-improves-achievement.md) — a broader claim this one bears on

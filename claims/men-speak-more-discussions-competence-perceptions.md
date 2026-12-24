@@ -44,11 +44,12 @@ The essay's minoritized-identities section reports observational studies attribu
 
 ## Discussion
 
-
 ## Learner Variables
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
+
+- [Deliberation produces a substantial gender gap in voice and authority](deliberation-substantial-gender-gap-voice-authority.md) — the general claim this finding bears on, with the studies behind it
 - [Students who remain in STEM majors report greater sense of belonging than leavers, and lack of science identity distinguishes leavers](belonging-associated-with-persistence-science-identity-differentiates-leavers.md) — related
 - [Multimodal theme-sets foster more balanced, multicultural small-group and whole-class discussion](theme-sets-foster-balanced-multicultural-discussion.md) — related
 - [Representation in the sub-discipline relates to belonging: women of color in pSTEM report belonging less frequently than white men](field-representation-relates-to-womens-belonging.md) — related

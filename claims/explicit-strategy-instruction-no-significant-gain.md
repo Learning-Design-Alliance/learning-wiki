@@ -47,22 +47,25 @@ A pre-test/post-test comparison in a single classroom of 24 students, with no co
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does explicitly teaching a strategy or plan for word problems improve how learners set up and solve them?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **3 distinct studies** (3 causal), `q1`–`q2`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does explicitly teaching a strategy or plan for word problems improve how learners set up and solve them?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **5 distinct studies** (5 causal), `q1`–`q3`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | Stein 1998 | q1 · causal · r1 | i? | this claim |
 | Bassler 1972 | q1 / q2 · causal · r2 | i? | [Polya Method students outscore Dahmus Method students on the equation criterion for verbal](polya-method-beats-dahmus-on-equation-criterion.md) (qualifies); [Polya and Dahmus methods do not differ on the problem solution criterion](no-treatment-difference-problem-solution-criterion.md) (qualifies); [Dahmus Method students translated phrases successfully but failed to combine them into a s](dahmus-students-translate-but-no-single-equation.md) (qualifies) |
 | Zambo 1994 | q2 · causal · r1 | i? | [Sixth-grade classes whose word-problem posttest had a seven-step plan printed on each page](formatted-problem-solving-plan-posttest-advantage.md) (supports) |
+| Şen 2017 | q2 · causal · r2 | i? | [Sixth graders taught several strategies for solving ratio problems scored higher on a prop](strategy-teaching-improves-proportional-reasoning-posttest.md) (counts against) |
+| Kousar Perveen 2010 | q3 · causal · r1 | i? | [Tenth-grade girls taught mathematics for six weeks with explained content followed by Poly](problem-solving-approach-beats-expository-secondary-math.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion
-
 
 ## Learner Variables
 - [Algebraic Thinking](../learner-variables/algebraic-thinking.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Teaching problem-solving strategies shows positive effects, with larger ranges for reflection on problem solving than for multiple-strategy instruction](problem-solving-strategies-positive-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Gains from a one-week intensive second-language course held at a three-week follow-up with no structured practice afterwards, in a single-group pilot.](l2-fluency-gains-persist-weeks-without-practice.md) — related
 - [GBSRI significantly improved Thai undergraduates' overall English paragraph writing scores after eight weeks](gbsri-improves-thai-undergraduate-writing-scores.md) — related
 - [Final-test reading comprehension after retrieval practice does not differ significantly between an immediate test and a test delayed by three weeks](retrieval-practice-reading-comprehension-no-significant-retention-interval-difference.md) — related

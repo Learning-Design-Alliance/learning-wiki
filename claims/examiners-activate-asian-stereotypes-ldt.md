@@ -66,5 +66,5 @@ Between-group comparison in the same ANOVA found no difference between the stere
 ## Related Claims
 - [In culturally discordant OSCE encounters, stereotype activation can influence decision-making and the judgments reached regardless of whether performances are stereotypical](cultural-discordance-stereotype-activation-osce-judgments.md) — a broader claim this one bears on
 - [Examiners' memories of performances showed no stereotype bias: recognition rates for real stereotype-inconsistent and invented stereotype-consistent statements did not differ between groups recalling an Asian vs a white student](no-ethnicity-effect-examiner-memory.md) — related
-- [Efforts to eradicate implicit bias with OSCE training have been unsuccessful](implicit-bias-eradication-osce-training-unsuccessful.md) — related
+- [A commentary asserts, citing earlier work and giving no new data, that training for objective structured clinical examinations has not eradicated implicit bias](implicit-bias-eradication-osce-training-unsuccessful.md) — related
 - [Student ethnicity (Asian vs white) had no influence on examiners' OSCE scores for knowledge, communication or overall performance](no-ethnicity-effect-examiner-scores.md) — related

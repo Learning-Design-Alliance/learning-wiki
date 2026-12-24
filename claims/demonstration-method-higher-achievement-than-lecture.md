@@ -41,6 +41,18 @@ Quasi-experimental pre-test post-test control group study of 480 SSII students i
 
 > "Since the calculated F-ratio was greater than table F-value at df1, 476 at 0.05 level of significance, the stated null hypothesis is therefore rejected meaning there was significant difference between the mean achievement scores of students taught with demonstration method and conventional lecture method."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching by demonstration raise achievement more than lecturing?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 design), `q2`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Daluba 2013](https://doi.org/10.5430/wje.v3n6p1) | q2 · causal · r2 | i? | this claim |
+| [Inuwa 2018](https://doi.org/10.12973/iji.2018.11436a) | q3 · causal · r2 | i? | [Descriptive post-test means show the demonstration group (M = 58.57) scored higher than th](descriptive-posttest-means-demonstration-versus-control.md) (supports) |
+| [Muhammad Sabieh Anwar 2013](https://doi.org/10.48550/arxiv.1308.4359) | q2 · design · r2 | i? | [Student grades were higher in the 2013 demonstration-rich course than in the conventionall](demonstration-rich-course-grade-improvement-2013.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

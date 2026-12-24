@@ -42,6 +42,23 @@ Meta-analytic regression with log-transformed number of items (range 3–150, me
 
 > "there was a substantial relation between the number of items and Alpha, potentially with a moderate exponential or quadratic tail in the lower end of the distribution"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do longer tests give more reliable scores?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **8 distinct studies** (2 theoretical, 2 design, 2 causal, 1 quant-synthesis, 1 associational), `q1`–`q3`, 0 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Peter A. Edelsbrunner 2025](https://doi.org/10.1007/s10648-024-09982-y) | q3 · quant-synthesis · r2 | i? | this claim |
+| [Tavakol 2011](https://doi.org/10.5116/ijme.4dfb.8dfd) | q2 · theoretical · r2 | i? | [Alpha is affected by test length, so a high alpha does not always mean high internal consi](alpha-affected-by-test-length.md) (supports) |
+| Otis 1918 | q2 · associational · r2 | i? | [Duplicate-form reliability coefficients placed the Spelling Test highest among the ten tes](duplicate-form-reliability-spelling-highest.md) (supports) |
+| [Talbot 2017](https://doi.org/10.48550/arxiv.1702.06592) | q2 · design · r2 | i? | [D Studies show adding items, not raters, is the best way to improve FASCI reliability: dou](d-study-adding-items-beats-adding-raters.md) (supports) |
+| [Lertsakulbunlue Sethapong 2024](https://doi.org/10.1186/s12909-024-05569-x) | q2 · design · r2 | i? | [Generalizability decision study: one occasion of ISF-VSAQ requires about 25 items for acce](gtheory-vsaq-items-occasions-dstudy.md) (supports) |
+| [Steffen Zitzmann 2025](https://doi.org/10.1007/s10648-025-10015-5) | q1 · theoretical · r3 | i? | [Adding items to a knowledge test can increase reliability without requiring the added item](adding-items-increases-reliability-without-redundancy.md) (supports) |
+| Weiss 1980 | q3 · causal · r? | i? | [Adaptive testing yields more precise achievement-level estimates than conventional classro](adaptive-testing-more-precise-achievement-measurement.md) (qualifies) |
+| [den Ouden M 2019](https://doi.org/10.3389/fpsyg.2019.01313) | q3 · causal · r2 | i? | [Test length under combined word- and sentence-level scaffolding reduced reliability of the](test-length-reduced-global-understanding-reliability.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: The article disagrees with itself: the text calls the mathematics-science difference in alpha significant, but Table 2 gives p = .235.
 

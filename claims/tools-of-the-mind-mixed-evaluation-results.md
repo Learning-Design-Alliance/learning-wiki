@@ -60,6 +60,19 @@ The review reports that a randomized evaluation of the prekindergarten version "
 
 > "However, a randomized evaluation of the prekindergarten version of the curriculum with a larger, more diverse sample found no effects of Tools on any aspect of academic ability or any aspect of self-regulation, including direct assessments of executive functions and teacher ratings of emotion regulation (Wilson & Farran 2012)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does a play-based self-regulation curriculum such as Tools of the Mind improve young children's executive function and learning?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (2 review, 2 causal), `q2`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Blair 2015](https://doi.org/10.1146/annurev-psych-010814-015221) | q2 / q3 · review · r3 | i2; i? | this claim |
+| [Solomon T 2018](https://doi.org/10.3389/fpsyg.2017.02366) | q3 · causal · r2 | i? | [Tools of the Mind produced greater gains on a behavioral executive function measure than Y](tools-ef-gains-moderated-by-hyperactivity.md) (qualifies) |
+| [Blair C 2014](https://doi.org/10.1371/journal.pone.0112393) | q3 · causal · r2 | i? | [Tools of the Mind improves kindergarten mathematics in the full sample, with vocabulary an](tools-mind-kindergarten-academic-gains.md) (supports); [Tools of the Mind speeds children's reaction time on an executive function interference co](tools-mind-faster-ef-reaction-time.md) (supports) |
+| [Diamond Adele 2011](https://doi.org/10.1126/science.1204529) | q3 · review · r2 | i? | [Tools of the Mind and Montessori curricula improve children's EFs, with Tools children out](tools-montessori-curricula-improve-efs.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -41,6 +41,21 @@ Independent-samples t-tests on post-test Cooperative Learning Questionnaire scor
 
 > "Small effect sizes (d < .50) can be observed for "Social skills" and "Positive interdependence" and medium (0.50 < d < 0.80) for the variables "Promoter interaction" and "Individual responsibility"."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do escape rooms improve teamwork, or how students rate it?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (3 causal, 2 review, 1 qualitative), `q1`–`q3`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Rodríguez-Ferrer 2022](https://doi.org/10.1186/s12909-022-03879-6) | q3 · causal · r2 | i2 | this claim |
+| [Rafi Alireza 2025](https://doi.org/10.1186/s12909-025-07367-5) | q2 · review · r2 | i? | [An escape room intervention improved clinical reasoning and teamwork skills among fourth-y](escape-room-nursing-clinical-reasoning-teamwork.md) (supports) |
+| [Qiulan Hu 2025](https://doi.org/10.1186/s12909-025-06906-4) | q2 · causal · r1 | i? | [T-TAQ total and all five dimension scores rose from pre-test to post-test after escape roo](escape-room-ttaq-teamwork-attitudes-icu-new-nurses.md) (supports) |
+| [Baessler F 2025](https://doi.org/10.1186/s12909-025-07990-2) | q3 · qualitative · r3 | i? | [Students most frequently named collaborative teamwork as the best aspect of escape room te](escape-room-teamwork-best-aspect.md) (supports) |
+| [Sarin Jyoti 2025](https://doi.org/10.4103/aam.aam_66_25) | q2 · review · r2 | i? | [Educational escape rooms are reported to improve critical thinking, clinical reasoning, te](escape-rooms-improve-healthcare-student-outcomes.md) (supports) |
+| [López-Belmonte 2020](https://doi.org/10.3390/ijerph17072224) | q1 · causal · r1 | i? | [Qualitative thematic analysis yielded three categories — motivation, group cohesion, and e](escape-room-qualitative-motivation-cohesion-engagement.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: The gender MANOVA is reported as Pillai F = 1.421, p = .000 and read as no difference by sex; the p value contradicts both the F value and the conclusion.
 

@@ -44,7 +44,7 @@ Xu's (2010) study assigned 125 ESL freshmen from a Chinese university, divided i
 
 ## Discussion
 
-The review's list of Xu's four tasks does not match the original study. Xu (2010), "An Empirical Study on the Effect of Task on L2 Incidental Vocabulary Acquisition through Reading", *Asian Social Science, 6*(7), 126-131 ([doi:10.5539/ass.v6n7p126](https://doi.org/10.5539/ass.v6n7p126)), compared reading with marginal glosses, marginal glosses plus making sentences with the target words, a dictionary, and no external aid; its higher-involvement task is the glosses-plus-sentences one, and it concludes that marginal glosses were more efficient than dictionary use, which beat no aid. The task list on [Reading with marginal glosses is the most beneficial task condition for incidental vocabulary acquisition gains](marginal-glosses-most-beneficial-task.md), taken from another review, agrees with the original.
+The review's list of Xu's four tasks does not match the original study. Xu (2010), "An Empirical Study on the Effect of Task on L2 Incidental Vocabulary Acquisition through Reading", *Asian Social Science, 6*(7), 126-131 ([doi:10.5539/ass.v6n7p126](https://doi.org/10.5539/ass.v6n7p126)), compared reading with marginal glosses, marginal glosses plus making sentences with the target words, a dictionary, and no external aid; its higher-involvement task is the glosses-plus-sentences one, and it concludes that marginal glosses were more efficient than dictionary use, which beat no aid. The task list on [In one study of 125 ESL freshmen, as reported in a review, reading with marginal glosses gave the largest incidental vocabulary gains of four reading tasks](marginal-glosses-most-beneficial-task.md), taken from another review, agrees with the original.
 
 ## Related Claims
 
@@ -52,7 +52,7 @@ The review's list of Xu's four tasks does not match the original study. Xu (2010
 - [Meaningful L2 learning is achieved through a conducive environment and authentic tasks and materials](authentic-tasks-meaningful-l2-learning.md) — related
 - [Combining intentional and incidental vocabulary learning produces greater gains and better retention than either mode alone](combined-intentional-incidental-greater-gains.md) — related
 - [Intentional vocabulary learning can give higher early scores than incidental learning through reading, but findings on whether the words are better retained are mixed](intentional-beats-incidental-vocabulary-gains.md) — related
-- [Reading with marginal glosses is the most beneficial task condition for incidental vocabulary acquisition gains](marginal-glosses-most-beneficial-task.md) — related
+- [In one study of 125 ESL freshmen, as reported in a review, reading with marginal glosses gave the largest incidental vocabulary gains of four reading tasks](marginal-glosses-most-beneficial-task.md) — related
 - [Marginal glosses, dictionary use, and repeated occurrence of unknown words each positively affect incidental vocabulary learning](marginal-glosses-dictionary-recurrence-improve-incidental-learning.md) — related
 - [Higher L2 reading proficiency, motivation, and involvement load are associated with larger incidental vocabulary gains](proficiency-motivation-involvement-gains.md) — related
 - [Combining textual and pictorial glosses improves incidental vocabulary learning more than single-mode glosses](multimodal-glosses-improve-incidental-vocabulary-learning.md) — related

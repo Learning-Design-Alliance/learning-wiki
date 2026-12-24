@@ -41,7 +41,8 @@ ANCOVA group-by-time interaction for promotion of academic competencies [F (1.29
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Experiential learning significantly improves healthcare students' attitudes towards dementia (WMD = 9.46 on the DAS)](experiential-learning-improves-dementia-attitudes.md) — the general claim this finding bears on, with the studies behind it
 - [The cognitive component of attitudes toward inclusion rose in all three groups; the rise in IG 2 was larger than in IG 1 but did not differ from the control group's](ig2-cognition-attitude-increase-exceeds-ig1.md) — related
 - [Willingness to teach inclusively increased significantly only in IG 2, and its increase was significantly higher than in IG 1](willingness-teach-inclusively-increased-only-ig2.md) — related

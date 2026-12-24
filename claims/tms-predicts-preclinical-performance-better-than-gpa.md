@@ -63,8 +63,9 @@ Regression analysis of the mediocre school leavers (grades 2.0-2.3) found no GPA
 
 ## Discussion
 
-
 ## Related Claims
+
+- [High school GPA predicts four-year college graduation more strongly than achievement test scores among Chicago graduates](hsgpa-predicts-college-graduation-more-than-tests.md) — the general claim this finding bears on, with the studies behind it
 - [Many best school leavers without TMS participation or with mediocre TMS scores performed less well than mediocre school leavers with high TMS scores](best-leavers-low-tms-underperform-mediocre-high-tms.md) — related
 - [Mediocre school leavers with exceptionally high TMS scores (≥125) performed as well as the best school leavers in pre-clinical examinations](mediocre-leavers-high-tms-match-best-leavers.md) — related
 - [Mediocre school leavers with TMS scores of 117-124 performed significantly less well than most TMS-taking best school leavers but clearly above the 60% pass standard](mediocre-leavers-tms-117-124-above-pass-standard.md) — related

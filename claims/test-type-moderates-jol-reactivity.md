@@ -43,8 +43,9 @@ Fixed-effects meta-analysis of the paper's experiments (including Experiment 4b 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Making JOLs is not a neutral act: metacognitive ratings reactively affect subsequent learning, so experiments need judgment-free conditions](jol-reactivity-requires-judgment-free-control-condition.md) — the general claim this finding bears on, with the studies behind it
 - [Experiment 2's cued-recall replication of JOL reactivity for related pairs was numerically but not significantly different](exp2-cued-recall-marginal-reactivity.md) — a narrower finding that bears on this claim
 - [JOLs benefit related pairs more than unrelated pairs, though this pair-type moderation did not reach the alpha threshold](pair-type-moderates-jol-reactivity.md) — related
 - [Both JOLs and JOFs reactively enhance cued recall of word pairs, with minimal difference between their reactivity effects](jol-jof-reactivity-word-pairs-cued-recall.md) — related

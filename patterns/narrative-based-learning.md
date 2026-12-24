@@ -14,7 +14,7 @@ grain_size: unit
 # Narrative-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 26 claims (13 for, 10 mixed, 3 against) · 17 studies (8 causal, 3 quant-synthesis, 3 qualitative, 3 design), `q1`–`q4` · 4 of 17 report an effect size · 25 claims rest on one study
+> **Evidence** · 27 claims (14 for, 10 mixed, 3 against) · 18 studies (8 causal, 4 quant-synthesis, 3 qualitative, 3 design), `q1`–`q4` · 5 of 18 report an effect size · 26 claims rest on one study
 
 ## Description and scope
 
@@ -84,6 +84,14 @@ Ask for three facts when the brief omits them: **what the learners already know 
 | `classroom` with sharing in small groups | Share within the small group first, then sample narratives for the whole class; group size is a local choice. | [Peer comments shaped a visual narrative](../claims/peer-comments-shaped-visual-narratives.md) [+W], one small group only |
 | `online-self-paced`, no peers | Replace peer critique with a rubric self-check plus an automated or instructor concept question; use the debrief as written feedback. | untested proposal |
 | High stakes or graded | Grade concept accuracy from the character-to-concept note, not artistic quality, and use ungraded drafts. | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do learners understand and remember more from a narrative than from an expository text?* [Narrative texts are better recalled and comprehended than expository texts, with an average advantage of just over half a standard deviation](../claims/narrative-advantage-over-expository-meta-analysis.md) [+M]
+- *Does teaching with digital stories raise achievement over other methods?* [Students taught with digital stories scored higher on achievement measures than students taught with other methods, by an average of 0.75 standard deviations across 45 studies](../claims/digital-story-high-positive-effect-academic-achievement.md) [+W]
+- *Does reading and writing patients' stories raise health students' empathy?* [Narrative medicine education improves residents' empathy ability compared with lecture-based learning, though with publication bias detected](../claims/narrative-medicine-improves-empathy.md) [+M]
 
 ## Elements and limits
 

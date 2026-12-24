@@ -43,8 +43,9 @@ Randomized between-subjects experiment with 36 early elementary children (12 per
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one laboratory word-recall experiment, presenting words in a few long clusters gave no detectable advantage over massing them](distributed-beats-clustered-and-massed.md) — the general claim this finding bears on, with the studies behind it
 - [Clumped schedules do not differ from massed schedules on complex generalization gains](clumped-massed-no-difference-complex.md) — related
 - [Children enter with higher simple than complex generalization performance](pretest-simple-higher-than-complex.md) — related
 - [Spaced lessons produce greater gains in complex generalization than both clumped and massed lessons](spaced-beats-clumped-and-massed-complex-generalization.md) — related

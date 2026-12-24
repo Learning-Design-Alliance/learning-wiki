@@ -45,6 +45,6 @@ The review reports, citing Webb and colleagues, that "elaborate explanations wer
 
 
 ## Related Claims
-- [Elaborative Interrogation Improves Learning](elaborative-interrogation-improves-learning.md) — related
+- [Asking learners why a stated fact is true helps memory in some studies but not others, and evidence from classrooms is limited](elaborative-interrogation-improves-learning.md) — related
 - [Prompting learners to self-explain, one generative strategy, improves learning by a moderate average amount; other generative activities are not tested by the evidence recorded here](generative-processing-improves-learning.md) — related
 - [Across ten learning techniques, distributed practice and practice testing have the largest effects and underlining and summarization the smallest](ten-learning-techniques-ranked-distributed-practice-and-practice-testing-highest.md) — related

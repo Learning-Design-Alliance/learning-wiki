@@ -62,8 +62,11 @@ Cluster-randomized trial comparing change (year 3 minus baseline) between interv
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Physically active lessons produce a small, significant improvement in overall educational outcomes (academic achievement)](active-lessons-small-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [A significant overall improvement in academic achievement was detected after physical activity programs compared with controls](pa-interventions-improve-overall-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [In the prior PAAC trial, a secondary analysis showed significant improvements in reading, math and spelling for students in physically active lessons but not control students](paac-secondary-analysis-academic-gains.md) — related
 - [Student and teacher physical activity levels during lessons were higher in A+PAAC schools, and lesson intensity averaged 4.2 METs versus 1.9 in controls](apaac-sofit-and-intensity-higher-intervention.md) — related
 - [The earlier PAAC trial observed significantly greater academic improvement in intervention students, motivating the powered A+PAAC trial](paac-prior-trial-positive-achievement-exploratory.md) — related

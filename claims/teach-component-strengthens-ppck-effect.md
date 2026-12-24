@@ -42,6 +42,18 @@ Interaction effect between treatment and time in the mixed ANOVA comparing the f
 
 > "Results showed a medium interaction effect on pre-service biology teachers' (a) pPCK (F(1,28) = 2.92, p = 0.04, part. η2 = 0.10, d = 0.67)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does adding real teaching to a teacher-education course build more teaching knowledge than coursework alone?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 review), `q2`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Franziska Behling 2022](https://doi.org/10.3390/educsci12100654) | q2 · causal · r1 | i2 | this claim |
+| [Lancaster 2019](https://doi.org/10.14221/ajte.2018v44n2.4) | q2 · causal · r1 | i? | [Pre-service teachers whose course added eleven hours of in-school work with students to tr](insitu-hours-no-achievement-gain.md) (counts against) |
+| [Winter Lone 2024](https://doi.org/10.1186/s12909-024-06345-7) | q2 · review · r3 | i? | [Course-based, internship, and combined peer teacher training approaches yield equivalent l](training-format-equivalence-celebi.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: Several printed p values do not match their F as ordinary F tests: F(1,28) = 3.51 gives p = .07, not .04, and F(1,28) = 2.92 gives p = .10, not .04 (they look halved); the pretest t(26) = −0.63 is printed with p = .001 and d = 1.37. The two pPCK effects are not significant at .05 on the usual test.
 

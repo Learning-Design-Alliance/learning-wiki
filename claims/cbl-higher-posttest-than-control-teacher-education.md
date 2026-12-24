@@ -44,6 +44,7 @@ Semi-experimental pretest-posttest control group study with 334 freshmen; one-wa
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one college biology class, students scored higher on exam questions about topics taught with case studies than about topics taught with lectures and reading](case-based-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [CBL1 and CBL2 implementations did not differ significantly from each other in post-test acquisition scores](cbl1-cbl2-no-significant-difference.md) — related

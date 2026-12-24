@@ -45,6 +45,8 @@ Null MANOVA result from the randomized simulation study (N = 331) on the decisio
 Problems in the article itself, found on checking this page against it: The effect size printed for social relatedness (partial eta squared .032) does not match its F(2,328) = 3.48, which gives about .021. The means and SDs support the F value.
 
 ## Related Claims
+
+- [Gamification positively and significantly affects students' perceptions of autonomy](gamification-enhances-perceived-autonomy.md) — the general claim this finding bears on, with the studies behind it
 - [Avatars, meaningful stories, and teammates significantly increase social relatedness need satisfaction compared with control and with the badges/leaderboards condition](avatars-stories-teammates-social-relatedness.md) — related
 - [Badges, leaderboards, and performance graphs together, but not avatars, a story, and teammates together, significantly increase perceived task meaningfulness, an unexpected result](badges-leaderboards-graphs-task-meaningfulness.md) — related
 - [Receptivity frequently intersects with freedom of action in tools affording learner creativity and exploration](receptivity-freedom-of-action-intersection.md) — related

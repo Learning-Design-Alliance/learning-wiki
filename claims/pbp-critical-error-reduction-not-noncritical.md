@@ -56,14 +56,15 @@ Mascheroni J, Stockburger M, Patwala A, Mont L, Rao A, Retzlaff H, Garweg C, Gal
 
 `q4 · i?` · `causal · r2`
 
-Not used for this subclaim; see the separate duration and knowledge claims for these results.
+The 57.1% reduction in non-critical Errors was the one difference in performance not reported as significant (P = 0.140 in the abstract). The passage quoted here covers procedure duration and the knowledge assessment instead.
 
 > "The data on procedure duration, presented in Table 1, did not show a statistically significant difference between groups, and the observed effect size was small. In the online summative knowledge assessment, all PBP trainees demonstrated the proficiency benchmark"
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Fewer non-critical Errors and no procedure-duration difference: PBP advantage did not extend to every measure](pbp-noncritical-errors-and-duration-not-significant.md) — related
 - [Proficiency-based progression simulation training produces superior objectively assessed surgical performance in novice CIED implanters than traditional simulation training](pbp-superior-surgical-performance-novel-cied-implanters.md) — a broader claim this one bears on
 - [Requiring the proficiency benchmark in the eLearning module raised surgical knowledge scores: the PBP group scored 23% higher on surgical-task questions](pbp-elearning-benchmark-higher-knowledge-scores.md) — related

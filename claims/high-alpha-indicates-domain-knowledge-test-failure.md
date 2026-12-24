@@ -60,7 +60,7 @@ Analytical argument in the article's section on inadequate selection criteria. F
 - [An exam with low internal consistency cannot be used to verify peer assessment validity](low-reliability-exam-excluded-from-validity-check.md) — related
 - [The TQsrl and SQsrl questionnaires are validated instruments measuring SRL sub-processes with emphasis on reflection](t-sqsrl-validated-srl-questionnaires.md) — related
 - [Single-item effort ratings show high internal consistency but their reliability is difficult to establish](single-item-effort-rating-reliability-problematic.md) — related
-- [Cronbach's alpha does not generally indicate the reliability of knowledge tests because knowledge is a heterogeneous construct](alpha-not-reliability-knowledge-tests.md) — related
+- [A commentary argues that a low Cronbach's alpha on a test of heterogeneous knowledge need not mean high measurement error](alpha-not-reliability-knowledge-tests.md) — related
 - [Retest reliability may be more appropriate than alpha for knowledge tests, but requires a testing interval without learning](retest-reliability-knowledge-tests.md) — related
 - [The seven-item AR usability questionnaire showed high internal consistency (α = 0.97) that may reflect item redundancy](ar-usability-questionnaire-high-alpha-redundancy.md) — a narrower finding that bears on this claim
 - [The self-developed evaluation instrument showed high internal consistency across its three parts (Cronbach's α = 0.941, 0.973, 0.953)](self-developed-training-evaluation-instrument-reliability.md) — reports the opposite

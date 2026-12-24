@@ -65,9 +65,9 @@ The article reports, citing Moll and Greenberg (1990), that students judged 'fai
 
 ## Discussion
 
-
-
 ## Related Claims
+
+- [Type III students tend to do well in classrooms whose norms match their family and peer worlds, and are often less successful where they do not](hazardous-crossing-classroom-congruence.md) — the general claim this finding bears on, with the studies behind it
 
 - [Teachers who took part in funds of knowledge household research are reported to have come to view their minority students as competent and to have raised their expectations of them.](funds-of-knowledge-research-raises-teacher-expectations.md) — related
 - [In the Tucson household ethnography, exchanges within households' social networks were often reciprocal and built mutual trust through shared practical activities.](household-exchange-networks-are-reciprocal-and-build-trust.md) — related

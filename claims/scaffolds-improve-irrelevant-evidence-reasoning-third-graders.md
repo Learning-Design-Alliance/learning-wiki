@@ -79,9 +79,9 @@ Numerical results of the general additive model (Table 4), where condition was t
 
 ## Discussion
 
-
-
 ## Related Claims
+
+- [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [Inhibition ability predicted third-graders' posttest reasoning from irrelevant events in classes given extra scaffolds, but not in classes without them](scaffolds-enable-inhibition-contribution.md) — related
 - [Prior knowledge predicted third-graders' posttest reasoning from irrelevant evidence in classes without extra scaffolds, but not significantly in scaffolded classes](scaffolds-mitigate-prior-knowledge-limit.md) — related

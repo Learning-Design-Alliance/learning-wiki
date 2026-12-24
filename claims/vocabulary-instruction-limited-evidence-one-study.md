@@ -45,7 +45,7 @@ Experimental study (Xin & Rieth, 2001) with 76 students with learning disabiliti
 
 
 ## Related Claims
-- [Vocabulary Instruction Improves Comprehension](vocabulary-instruction-improves-comprehension.md) — a broader claim this one bears on
+- [Teaching word meanings improves comprehension of texts that contain those words, with little effect on standardised comprehension tests](vocabulary-instruction-improves-comprehension.md) — a broader claim this one bears on
 - [Multimedia glosses improve EFL students' immediate vocabulary acquisition relative to reading the same texts without glosses](multimedia-glosses-improve-efl-vocabulary-acquisition.md) — related
 - [Intermediate EFL learners taught vocabulary through online Wikipedia texts outperformed learners taught with printed Wikipedia handouts on a researcher-made vocabulary posttest](wikipedia-online-texts-improve-efl-vocabulary.md) — related
 - [Teaching vocabulary through TMM software produced significantly higher post-test vocabulary scores than conventional instruction in Iranian intermediate EFL learners](tmm-call-outperforms-conventional-vocabulary-instruction.md) — related

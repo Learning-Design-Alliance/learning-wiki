@@ -65,7 +65,7 @@ Discussion section statement that the teaching activities participants mentioned
 
 ## Related Claims
 - [In one capstone, the authors report that public ePortfolio showcases gave students an authentic audience and renewed energy and focus for integrative work](public-capstone-epportfolio-showcase-audience-effect.md) — a narrower finding that bears on this claim
-- [Project-based learning improves achievement](project-based-learning-improves-achievement.md) — related
+- [Project-based learning raises achievement on average in a meta-analysis and slightly in one large US trial, but a large English trial found no reliable effect](project-based-learning-improves-achievement.md) — related
 - [Authentic Audiences Improve Student Work](authentic-audiences-improve-student-work.md) — related
 - [Most assessment methods for dispositions were suggestions rather than implemented practices, and some designers had no assessment ideas](disposition-assessment-mostly-unimplemented.md) — a narrower finding that bears on this claim
 - [Drill-based, exam-oriented teaching environments are associated with negative thinking dispositions such as indifference, bias and negligence](drill-approach-negative-thinking-dispositions.md) — related

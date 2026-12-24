@@ -41,6 +41,18 @@ Chi-square analysis of student CQ responses in three groups (N = 239). Of the co
 
 > "The results of the analyses of the student responses to the CQ revealed significant differences between the responses of the co-designing students, the rest of the class, and the control group, v2(8, N = 239) = 107.29, p\ 0.01. Of the co-designers 86.8% noticed improvement in educational practice, 13.2% noticed no changes, and nobody noticed worsening."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do the people who co-design a change judge that it made things better, and do those outside the design group agree?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (1 causal, 1 qualitative, 1 design), `q2`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Karin D. Könings 2010](https://doi.org/10.1007/s11251-010-9152-3) | q2 · causal · r2 | i? | this claim; [Perceived-desired discrepancies fell more than in controls for co-designers in one class, ](pd-discrepancy-negative-for-rest-of-class.md) (qualifies) |
+| [interviews-all-districts](https://doi.org/10.51388/20.500.12265/214) | q2 · qualitative · r2 | i? | [District-community Core Team participants across four pilot districts perceived their co-d](inclusive-innovation-solutions-perceived-met-outcomes.md) (supports) |
+| [Kosmas 2025](https://doi.org/10.1007/s11423-025-10492-z) | q2 · design · r2 | i? | [Teachers perceived the co-design process as beneficial for collaboration, ownership, profe](teachers-positive-perception-codesign-ai-materials.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

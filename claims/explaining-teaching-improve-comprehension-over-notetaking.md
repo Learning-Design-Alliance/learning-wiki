@@ -62,10 +62,11 @@ Pairwise comparison of teaching versus explaining on the comprehension test show
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning By Teaching Improves Tutor Learning](learning-by-teaching-improves-tutor-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Teaching students reported higher stress and mental effort during the intervention than comparison groups](teaching-raises-stress-and-mental-effort.md) — related
 - [Writing teaching scripts or textbook explanations improves university students' create-level research question generation more than writing study notes for their own learning](generating-for-others-beats-notetaking-question-generation.md) — related
 - [Learning conditions did not differ in total questions attempted, ruling out differential effort quantity as the source of create-question differences](no-condition-difference-total-questions-generated.md) — related
-- [Self-explanation beats unguided studying for equal time, but instructional explanations, problem solving and retrieval practice can be equally or more effective](instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) — related
+- [Self-explanation prompts beat unguided studying for equal time, but show no overall advantage over instructional explanations and can be weaker than repeated testing](instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) — related
 - [Notetaking was not a significant predictor of knowledge acquisition](notetaking-not-significant-predictor.md) — related

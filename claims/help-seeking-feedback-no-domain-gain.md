@@ -62,6 +62,19 @@ Study 2 found no effect of the help-seeking support on domain learning during su
 
 > "In addition to the described measures, Study 2 found no effect of the help-seeking support on domain learning during Months 1 and 3"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does feedback on how learners ask for help raise what they learn of the subject?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 review), `q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Roll 2011](https://doi.org/10.1016/j.learninstruc.2010.07.004) | q3 · causal · r2 | i? | this claim |
+| [Koedinger 2008](https://doi.org/10.4324/9780203876428-29) | q3 · review · r2 | i? | [Help Tutor metacognitive instruction produced no domain-level geometry learning gains and ](help-tutor-no-domain-learning-gains.md) (supports) |
+| [Hyoungwook Jin 2026](https://doi.org/10.48550/arxiv.2609.28918) | q3 · causal · r2 | i3 | [HelpCoach led to greater knowledge retention one week later than pre-task help-seeking tra](helpcoach-greater-knowledge-retention-one-week.md) (counts against) |
+| [Sebastian Maier 2026](https://doi.org/10.48550/arxiv.2609.20143) | q3 · causal · r3 | i? | [In one preregistered experiment, metacognitive feedback on learners' own LLM use lowered t](metacognitive-feedback-reduces-llm-answer-offloading-improves-unaided-performance.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

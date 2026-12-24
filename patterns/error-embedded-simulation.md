@@ -14,7 +14,7 @@ grain_size: lesson
 # Error-Embedded Simulation (Room of Horrors)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 27 claims (13 for, 11 mixed, 3 against) · 17 studies (7 causal, 4 review, 3 qualitative, 2 design, 1 associational), `q1`–`q3` · 2 of 17 report an effect size · 27 claims rest on one study
+> **Evidence** · 28 claims (14 for, 11 mixed, 3 against) · 18 studies (7 causal, 5 review, 3 qualitative, 2 design, 1 associational), `q1`–`q3` · 2 of 18 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -82,6 +82,15 @@ Ask for three facts when the brief omits them: **what the errors are for** (noti
 | The aim is a `concept` or `principle` (why a rule exists), not just detection | After the hunt, have learners make the errors themselves, for example write a flawed scenario for a peer, before re-practice | [Deliberate erring outperformed spot-explain-fix](../claims/deliberate-erring-improves-near-transfer-experimental-design.md) [~M]; use in clinical hazards is an untested proposal |
 | Under 45 minutes | Plant three or four errors, shorten the hunt and keep the debrief of each error and one correct repeat | untested proposal |
 | The session will be graded or used for certification | Do not grade the count of errors found. Grade the individual re-practice, and say in advance what is assessed | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *How many of the errors planted in a simulation do participants find?* [Prior physical Room of Error evaluations found participants detected fewer than half of embedded hazards, with interprofessional group interaction enhancing error detection](../claims/physical-roe-hazard-detection-under-half.md) [~M]
+- *Does practice that invites or includes errors lead to better later performance than practice that avoids them?* [Both errorful learning methods (self- and other-generated invalid designs) improve near transfer of experimental design principles more than errorless practice, and self-generated deliberate errors yield the best near transfer](../claims/deliberate-erring-improves-near-transfer-experimental-design.md) [~M]
+- *Does simulation training reduce the errors people make afterwards, compared with conventional training or none?* [A review of simulation-based laparoscopic training argues it has the potential to increase patient safety, citing fewer operating-room errors by trained residents](../claims/simulation-training-contributes-to-patient-safety.md) [+M]
+- *Does running a simulation in the real workplace bring hidden safety hazards to light?* [ISS used to assess performance and identify risks: eighteen studies, mostly observational, reported positive benefits for identifying hazards, latent safety threats and guideline non-adherence](../claims/iss-assessment-identifies-risks.md) [+M]
 
 ## Elements and limits
 

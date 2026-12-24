@@ -42,6 +42,19 @@ The authors report the scientific quality and authenticity of the course via pub
 
 > "In all four publications participating medical students were first author. The authors wrote the articles after the course as an extracurricular activity."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Can research done by students in a course or training programme lead to published papers?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (3 design, 1 causal), `q1`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [M. W. C. Vereijken 2013](https://doi.org/10.1007/s40037-013-0072-1) | q2 · design · r2 | i? | this claim |
+| [Baxter AL 2023](https://doi.org/10.48550/arxiv.2303.05384) | q2 · design · r2 | i? | [Undergraduate research from the CURE fed into peer-reviewed publications from the XENON, C](cure-student-research-led-to-publications.md) (supports) |
+| [Michael Hilke 2012](https://doi.org/10.22329/celt.v6i0.3732) | q1 · design · r2 | i? | [An instructor reports that a graduate course built around producing a publishable review a](publication-goal-graduate-course-learning-outcomes.md) (supports) |
+| [Lu Wang 2025](https://doi.org/10.1186/s12909-025-07641-6) | q3 · causal · r2 | i? | [RTCi students published significantly more papers per student than OSBC students, across a](rtci-higher-publication-output-than-osbc.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -106,7 +106,7 @@ Students read weakly related word pairs or guessed the second word first; all pa
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Should corrective feedback come immediately after a response, or can it wait?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **12 distinct studies** (6 review, 5 causal, 1 theoretical), `q1`–`q3`, 3 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Should corrective feedback come immediately after a response, or can it wait?* This table gathers the studies behind this claim and the 14 narrower claims that bear on it: **17 distinct studies** (8 review, 6 causal, 2 theoretical, 1 quant-synthesis), `q1`–`q3`, 4 of 17 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -122,6 +122,11 @@ Students read weakly related word pairs or guessed the second word first; all pa
 | Roschelle 2020 | q2 / q3 · review · r2 | i? | [Timely feedback on homework increases learning, and computer platforms providing immediate](timely-feedback-improves-homework-learning.md) (supports) |
 | [Dongming Mei 2026](https://doi.org/10.48550/arxiv.2605.09624) | q1 · theoretical · r2 | i? | [Intelligent tutoring systems can improve learning outcomes, particularly with immediate ac](its-improve-learning-outcomes-with-actionable-feedback.md) (supports) |
 | [Meriem Zerkouk 2025](https://doi.org/10.48550/arxiv.2507.18882) | q2 · review · r2 | i? | [Immediate Elaborated Feedback in a formative assessment game significantly improved studen](immediate-elaborated-feedback-improves-programming-learning.md) (supports) |
+| [Kulik 1988](https://doi.org/10.3102/00346543058001079) | q3 · quant-synthesis · r2 | i1; i2; i? | [In applied classroom studies, immediate feedback on quizzes outperformed delayed feedback ](applied-studies-immediate-feedback-es-028.md) (supports); [In list-learning studies, immediate feedback helped when delayed feedback came after each ](list-learning-delay-timing-moderator-after-item-vs-after-test.md) (qualifies); [In experiments on acquisition of test content, delayed feedback was superior to immediate ](test-content-experiments-delayed-feedback-superior-es-neg036.md) (qualifies) |
+| [Fyfe Emily R. 2023](https://doi.org/10.1080/00461520.2022.2108426) | q2 · review · r3 | i? | [Immediate trial-by-trial feedback was more helpful than delayed feedback for children ages](immediate-feedback-better-than-delayed-children.md) (supports) |
+| [Roediger 2011](https://doi.org/10.1016/j.tics.2010.09.003) | q2 · review · r3 | i? | [Correct-answer feedback enhances the benefits of testing, and delayed feedback produces be](feedback-enhances-testing-effect-delayed-better.md) (qualifies) |
+| [Hepburn CY 2026](https://doi.org/10.1002/bcp.70302) | q2 · causal · r1 | i? | [Feedback timing (immediate vs delayed) shows mixed effects, with no timing effect found in](feedback-timing-mixed-evidence.md) (qualifies) |
+| [Lachner 2024](https://doi.org/10.1007/s10648-024-09876-z) | q2 · theoretical · r3 | i? | [ManyClasses study found no effect of delayed versus immediate feedback or study incentives](manyclasses-no-feedback-timing-incentive-effect.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -130,7 +135,7 @@ The later studies weaken the word-pair half of this claim. Mera et al. 2025 foun
 
 ## Related Claims
 - [A review reports that feedback after initial multiple-choice tests cut lure intrusions on final short-answer tests roughly in half, with immediate and delayed feedback equally effective](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) — related
-- [Pretesting enhances learning](pretesting-enhances-learning.md) — a broader claim this one bears on
+- [Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong](pretesting-enhances-learning.md) — a broader claim this one bears on
 - [Pretesting benefits for paired associates depend on semantic association between pair members, with cued-recall benefits typically not observed for unrelated pairs](semantic-association-moderates-pretesting.md) — related
 - [Learners fail to recognize the benefits of pre-instruction testing, ranking it as least effective despite benefiting from it](metacognitive-illusion-pretesting-underrated.md) — related
 - [Pre-instruction testing enhances memory for directly tested video content, with benefits shown for videos from 5 to 30 minutes](pretesting-enhances-memory-tested-video.md) — related

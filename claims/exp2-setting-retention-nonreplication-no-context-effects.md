@@ -45,10 +45,11 @@ Experiment 2 repeated the authentic-versus-neutral setting comparison and added 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Domain Context](../learner-variables/domain-context.md) — moderator: an instructional effect differs with it
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [High-authenticity simulations show larger average effects than low-authenticity ones across studies, but direct trials of realistic against simple manikins give mixed results](high-authenticity-simulations-higher-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Exp1 Authentic Setting Retention Benefit](exp1-authentic-setting-retention-benefit.md)

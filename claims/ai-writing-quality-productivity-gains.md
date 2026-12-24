@@ -50,7 +50,7 @@ Writing-quality and time outcomes from the pilot experiment (Figures 3 and 4). T
 
 ## Related Claims
 - [AI-assisted guided active reading lowers comprehension accuracy by 12% on average relative to manual writing, with the most variable (bimodal) outcomes across participants](ai-assisted-reading-accuracy-decline-bimodal.md) — related
-- [Complete reliance on generative AI for summary-writing tasks reduces reading-comprehension accuracy by 25.1% relative to manual writing, after adjusting for background knowledge and demographics](ai-writing-reliance-reduces-comprehension-accuracy.md) — related
+- [In a pilot with 32 college-educated adults, reading-comprehension accuracy was lower when AI wrote the summary than when participants wrote it themselves (25.1% lower after adjustment)](ai-writing-reliance-reduces-comprehension-accuracy.md) — related
 - [Practicing with AI improved unassisted writing skill more than practicing with Google Search for cover letter examples and tips](ai-practice-beat-editor-feedback-and-google-search.md) — related
 - [AI-assisted journal entries show higher lexical diversity and more emotion-word usage than unassisted entries](ai-questions-deepen-reflective-writing-quality.md) — related
 - [The availability of AI assistants improved the quality of submitted admissions essays, particularly mechanical aspects and especially for international applicants](ai-availability-improved-essay-quality.md) — related

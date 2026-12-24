@@ -43,8 +43,11 @@ Pre/post comparison in the RCT's primary outcome (Table 2): simulator group's sc
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review of 42 nursing studies judged simulation as good as or better than its comparison in every study, although some individual measures favoured less simulation](no-study-worse-for-simulation.md) — the general claim this finding bears on, with the studies behind it
+
+- [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — the general claim this finding bears on, with the studies behind it
 - [Both simulator-based and traditional training significantly improved residents' routine mid-trimester fetal ultrasound performance in a randomized controlled trial](sbme-and-traditional-training-both-improve-obstetric-ultrasound-scores.md) — a broader claim this one bears on
 - [Residents scored significantly higher on simulator assessments than on assessments with pregnant volunteers at both pre-test and post-test](simulator-scores-higher-than-real-patient-scores.md) — related
 - [Obstetric ultrasound residents' simulator assessment scores correlated strongly and positively with their scores on assessments with pregnant volunteers](simulator-assessment-scores-correlate-with-real-patient-performance.md) — related

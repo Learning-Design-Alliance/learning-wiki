@@ -43,8 +43,9 @@ Categorical analysis of Item 2 adjective-pair responses across levels in the 220
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A theoretical review of earlier behavioural and brain-imaging work argues that learning science suppresses earlier intuitions rather than replacing them](alternative-conceptions-persist-coexist.md) — the general claim this finding bears on, with the studies behind it
 - [Secondary students view radioactivity as destructive, harmful and dangerous, while trainee teachers increasingly select both-and options, though danger associations persist more robustly than destruction ones](emotional-misconceptions-persist-danger-more-than-destruction.md) — related
 - [Only 'gas', 'smoke' and 'electricity' show statistically significant response differences across educational levels, indicating formal instruction shapes association of radioactivity with intermediate ontological categories](fisher-significant-entities-gas-smoke-electricity.md) — related
 - [Positive associations with radioactivity increase with the cognitive complexity of the ontological category, from below 30% for perceptible entities to above 60% for microscopic ones](radioactivity-positive-answers-rise-with-cognitive-complexity.md) — related

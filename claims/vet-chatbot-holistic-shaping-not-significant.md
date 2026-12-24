@@ -43,8 +43,9 @@ Table 2 of the quasi-experiment prints experimental mean 0.72 (SD 1.15, n = 52) 
 
 ## Discussion
 
-
 ## Related Claims
-- [Decision-tree chatbot support produced no statistically significant improvement in Excel test performance compared with traditional instruction](decision-tree-chatbot-no-significant-achievement-gain.md) — related
+
+- [Across 133 studies, mostly in higher education and with ChatGPT, learners who use a language model score higher on knowledge and skill outcomes than those who do not (g = 0.75), with widely varying results](qualification-moderators-role-duration.md) — the general claim this finding bears on, with the studies behind it
+- [Decision-tree chatbot support produced no statistically significant improvement in Excel test performance compared with traditional instruction](decision-tree-chatbot-no-significant-achievement-difference.md) — related
 - [Vocational students taught with an LLM-based chatbot and its teaching model scored higher on functional competence than a traditionally taught group after four weeks](vet-chatbot-improved-functional-competence.md) — related
 - [Vocational students taught with an LLM-based chatbot and its teaching model scored higher on processual competence than a traditionally taught group after four weeks](vet-chatbot-improved-processual-competence.md) — related

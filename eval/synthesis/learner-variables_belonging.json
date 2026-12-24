@@ -29,6 +29,22 @@
         [
           "ampt-other-attitudes-unchanged",
           "~"
+        ],
+        [
+          "customized-belonging-intervention-persistence-gains",
+          "+"
+        ],
+        [
+          "prematriculation-belonging-raised-charter-graduate-enrollment",
+          "+"
+        ],
+        [
+          "social-belonging-intervention-college-outcomes",
+          "+"
+        ],
+        [
+          "belonging-intervention-raises-black-students-fit",
+          "~"
         ]
       ]
     },
@@ -67,6 +83,34 @@
         [
           "four-academic-mindsets-increase-perseverance-and-behaviors",
           "+"
+        ],
+        [
+          "school-belonging-positive-correlation-achievement",
+          "+"
+        ],
+        [
+          "school-belonging-mediation-achievement",
+          "+"
+        ],
+        [
+          "school-belonging-mediation-dominican-intrinsic-motivation",
+          "+"
+        ],
+        [
+          "pisa2018-belonging-achievement-correlation-heterogeneity",
+          "~"
+        ],
+        [
+          "relative-belonging-predicts-achievement-chinese-adolescents",
+          "~"
+        ],
+        [
+          "belonging-to-achievement-dominant-iv-3-5-times-ols",
+          "+"
+        ],
+        [
+          "demographic-predictors-of-school-belonging",
+          "-"
         ]
       ]
     },

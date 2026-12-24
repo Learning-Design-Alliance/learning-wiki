@@ -43,7 +43,7 @@ Kruskal–Wallis H tests on Kirkpatrick level 1 (Reaction) and level 2 (Learning
 
 
 ## Related Claims
-- [Across Kirkpatrick Levels 1 and 2, most studies found no statistically significant differences between observer and active participant roles in simulation-based education](observer-vs-active-role-mostly-no-difference-kirkpatrick-1-2.md) — a broader claim this one bears on
+- [A systematic review of 15 healthcare simulation studies compares what active participants and observers learn](observer-vs-active-role-mostly-no-difference-kirkpatrick-1-2.md) — a broader claim this one bears on
 - [Social presence elicited by virtual humans did not differ significantly between the VH-VR and VH-MR conditions](social-presence-vh-vr-vh-mr-no-difference.md) — related
 - [Simulator acceptability was high with no differences between groups in either population](high-simulator-acceptability-across-groups.md) — related
 - [Virtual human role-players produce learning performance scores with no statistically significant difference from real-human role-players in leadership practice scenarios](vh-role-players-no-significant-learning-performance-difference.md) — related

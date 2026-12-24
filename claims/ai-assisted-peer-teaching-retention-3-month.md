@@ -51,7 +51,7 @@ Follow-up assessment completed by 174 of 190 participants (91.6%); the quote rep
 - [A marginal exam advantage for deep-processing over shallow-processing prompts was gone at a 5-month follow-up](deep-prompt-advantage-fades-at-follow-up.md) — related
 - [Gains from a one-week intensive second-language course held at a three-week follow-up with no structured practice afterwards, in a single-group pilot.](l2-fluency-gains-persist-weeks-without-practice.md) — related
 - [Mannequin and combined simulation groups maintain consistently higher non-technical skill scores than the computer group across all five follow-up assessments](nontechnical-advantage-persists-across-timepoints.md) — related
-- [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — related
+- [A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed](cpr-skills-decay-3-6-months.md) — related
 - [The accuracy advantage of MExplore-supported learning persisted at a 2-week retention test](mexplore-retention-advantage-two-weeks.md) — related
 - [The G-Jump group maintained and slightly improved its mean score from post-test to two-week follow-up, showing better short-term retention than the other groups](gjump-sustained-retention-follow-up.md) — related
 - [One month after the course, knowledge retention did not differ significantly between the AI-assisted and traditional-teaching groups](deepseek-assistant-no-retention-advantage-one-month.md) — related

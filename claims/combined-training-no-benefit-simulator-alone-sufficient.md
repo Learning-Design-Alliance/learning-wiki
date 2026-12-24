@@ -43,8 +43,9 @@ Authors' interpretation of the randomized trial's between-group ANOVA results in
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A narrative review reports that combining real and virtual experiments beats real experiments alone, with one study of 202 secondary students as its quoted example](combined-real-virtual-labs-outperform-single-modes.md) — the general claim this finding bears on, with the studies behind it
 - [Combining VR and layered model training produced no statistically significant additive benefit over either modality alone in this short-term trial](no-additive-effect-dual-modality-simulation.md) — possibly the same claim (merge candidate)
 - [Combined virtual-simulation and jaw-model training yields higher second theoretical examination scores than either method alone, with Group V-J best](combined-training-higher-second-theoretical-scores.md) — reports the opposite
 - [Chest-worn ECG provides the strongest cardiac-sensing performance for attention-difficulty prediction, and fusing all cardiac streams does not improve upon chest ECG alone](chest-ecg-strongest-cardiac-engagement-signal.md) — related

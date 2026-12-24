@@ -73,7 +73,7 @@ The review reports a preliminary Newtonian physics study, still incomplete, in w
 - [AutoTutor achieved learning gains comparable to human tutors in physics and computer literacy](autotutor-learning-gains-comparable-human-tutors.md) — related
 - [In WHY2 physics studies, AutoTutor outperformed read-textbook and no-materials controls and performed comparably to WHY2/Atlas and non-expert human tutors](why2-autotutor-physics-gains.md) — related
 - [AutoTutor yields average learning gains of 0.3 to 0.8 sigma compared to reading text for an equivalent amount of time](autotutor-learning-gains-0-3-to-0-8-sigma-vs-reading.md) — related
-- [AutoTutor's learning gains are virtually equivalent to those of 1-to-1 human tutoring in direct comparisons](autotutor-gains-equivalent-to-human-tutoring.md) — related
+- [In one direct comparison on Newtonian physics, AutoTutor's learning gains were virtually equivalent to those of one-to-one computer-mediated tutoring by experienced human tutors](autotutor-gains-equivalent-to-human-tutoring.md) — related
 - [The review reports that AutoTutor improves learning by nearly one letter grade compared with reading a textbook for an equivalent time or with a pretest](autotutor-improves-learning-one-letter-grade.md) — related
 - [Both deep-level-reasoning-questions conditions (dialogue and monologue) significantly outperformed the interactive and yoked–vicarious conditions in Experiment 2](exp2-dlrq-conditions-outperformed-interactive-yoked.md) — related
 - [Deep-level-reasoning-question conditions yielded an average pretest-to-posttest effect size of 2.11 in Experiment 2, versus 1.42 for the interactive and yoked–vicarious conditions](exp2-dlrq-monologue-equivalent-to-dialogue.md) — related

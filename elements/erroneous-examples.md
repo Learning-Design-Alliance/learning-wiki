@@ -47,7 +47,7 @@ Erroneous examples are worked examples that intentionally contain a mistake for 
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Erroneous examples improve conceptual understanding by forcing comparison with correct models.](../claims/erroneous-examples-build-conceptual-knowledge.md) [+S]
+- [Comparing incorrect with correct examples can improve understanding more than studying correct examples only, as in one experiment on decimals](../claims/erroneous-examples-build-conceptual-knowledge.md) [+S]
 - [The delayed erroneous-examples advantage replicated at one school but was not statistically significant at the other](../claims/delayed-advantage-mixed-across-schools.md) [+W]
 - [In the acquisition of negative knowledge, erroneous examples outperformed correct examples](../claims/errex-negative-knowledge-advantage.md) [+W]
 - [In clinical-scenario studies by one research group, erroneous examples were beneficial only in combination with elaborated feedback, not with corrective feedback alone](../claims/errex-beneficial-only-with-elaborated-feedback.md) [~W]

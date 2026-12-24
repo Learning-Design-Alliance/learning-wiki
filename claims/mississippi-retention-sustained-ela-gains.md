@@ -44,8 +44,9 @@ The toolkit reports key findings from Mumma and Winters (2023) on Mississippi's 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Chicago students who were promoted made larger achievement gains than retained students with a similar propensity for retention, in almost all grades, with third grade the notable exception](retention-associated-smaller-gains-than-promotion-chicago.md) — the general claim this finding bears on, with the studies behind it
 - [A policy toolkit, citing one study of test-based promotion, reports that the threat of retention raised 3rd-grade math and reading performance before the retention decision](retention-threat-raises-grade-3-performance.md) — related
 - [Third-grade retention under the Chicago policy produced no sustained academic benefits or substantial negative effects](third-grade-retention-no-sustained-benefit.md) — related
 - [Retained sixth graders had lower achievement growth than promoted low-achieving counterparts](sixth-grade-retention-lowered-achievement-growth.md) — reports the opposite

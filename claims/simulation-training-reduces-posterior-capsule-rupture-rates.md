@@ -43,8 +43,9 @@ Patient-specific outcomes for all surgical procedures performed during the 12-mo
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — the general claim this finding bears on, with the studies behind it
 - [Simulation-trained cataract surgery trainees perform 2.5 times as many live surgical procedures as conventionally trained controls in the first year](simulation-training-increases-live-cataract-surgery-output.md) — related
 - [Adding an intensive 5-day cataract surgery simulation program to standard training lowered posterior capsule rupture rates versus standard training alone, with the difference in competency scores gone by 15 months](cataract-simulation-lower-rupture-competency-normalizes.md) — possibly the same claim (merge candidate)
 - [Prior VR simulator training is associated with lower PCR rates in live cataract surgery (2.2% vs 4.8%, p = 0.032), as reported by a cited study](vr-simulation-training-lower-pcr-rates-cited.md) — related

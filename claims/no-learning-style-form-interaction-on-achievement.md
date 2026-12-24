@@ -43,11 +43,12 @@ Two-way ANOVA in a one-semester pedagogical quasi-experiment (online experimenta
 
 ## Discussion
 
-
 ## Learner Variables
 - [Learning-Style Preferences](../learner-variables/learning-style-preferences.md) — moderator: an effect differed by reported style in this study; matching to style is not supported overall
 
 ## Related Claims
+
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](learning-styles-matching-does-not-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Learning styles have no significant effect on academic achievement in this quasi-experiment](learning-styles-no-effect-on-achievement.md) — related
 - [Online and in-class students do not statistically significantly differ in academic achievement](online-in-class-no-achievement-difference.md) — related
 - [Multimedia treatment, prior science level and unit pre-test level were each related to electricity achievement gains, with no significant two-way or three-way interactions](treatment-science-pretest-independent-effects.md) — related

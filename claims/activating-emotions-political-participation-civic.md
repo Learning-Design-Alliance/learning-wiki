@@ -43,11 +43,12 @@ Multilevel mediation models on intended political participation (N = 1,117, 90 c
 
 ## Discussion
 
-
 ## Learner Variables
 - [Achievement Emotions](../learner-variables/achievement-emotions.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [An open and democratic classroom climate with discussion and dialogue appears to effectively promote citizenship development among secondary school students](open-democratic-classroom-climate-promotes-citizenship.md) — the general claim this finding bears on, with the studies behind it
 - [Enjoyment relates positively and shame, anxiety, and boredom relate negatively to political knowledge, but classroom climate is not significantly mediated via emotions for knowledge](emotions-political-knowledge-civic-education.md) — related
 - [Open classroom climate is positively related to enjoyment and negatively related to anxiety and boredom in civic education, with no relation to shame](open-classroom-climate-enjoyment-anxiety-boredom-civic.md) — related
 - [Climate-emotion associations and the enjoyment-participation indirect effect hold when controlling for topic emotions and discussion frequency, but some emotion-outcome paths do not](robustness-topic-emotions-controls-civic-emotions.md) — related

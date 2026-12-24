@@ -45,7 +45,8 @@ Quasi-experimental study of 112 kindergarteners in six schools, with one class f
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Dialogic Reading Improves Language Outcomes](dialogic-reading-improves-language-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [The Adapted Dialogic Reading Program promoted language and early literacy skills of Turkish kindergarteners from low socio-economic backgrounds in treatment conditions including home-based intervention](adr-effective-language-early-literacy-low-ses-kindergarteners.md) — a broader claim this one bears on
 - [Training in a single setting (home only or center/school only) yields larger comprehension-related effects than training in both contexts or no training](flp-single-setting-training-larger-comprehension-effects.md) — related

@@ -64,5 +64,5 @@ The review's synthesis of situated expectancy-value theory research found no stu
 
 
 ## Related Claims
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — related
 - [Students' perceived self-efficacy is positively associated with their reported time management](self-efficacy-positive-association-time-management.md) — related

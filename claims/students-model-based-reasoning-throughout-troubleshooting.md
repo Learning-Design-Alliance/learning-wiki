@@ -48,7 +48,7 @@ Qualitative Interaction Analysis of think-aloud interviews in which 4 pairs of p
 ## Related Claims
 - [For one pair of physics students, constructing a model of the circuit enabled a prediction, which facilitated the Split-Half troubleshooting strategy](model-construction-enables-prediction-and-split-half.md) — a narrower finding that bears on this claim
 - [The Socially Mediated Metacognition Framework coding scheme adequately captures students' metacognitive interactions during circuit troubleshooting](smmf-suitable-for-troubleshooting-analysis.md) — related
-- [Troubleshooting in the lab can become rapid model-based reasoning cycles of qualitative prediction and test](model-based-troubleshooting-episodes.md) — related
+- [In think-aloud interviews, some physics students' troubleshooting in the lab took the form of rapid cycles of qualitative prediction and measurement](model-based-troubleshooting-episodes.md) — related
 - [Students in an upper-division physics lab engage in meaningful modeling of measurement tools, not just knob-turning](students-meaningfully-model-measurement-tools.md) — related
 - [The framework reliably captures and differentiates students' model-based reasoning in think-aloud lab interviews](framework-captures-and-differentiates-student-reasoning.md) — a broader claim this one bears on
 - [Collaborative negotiation about whether and when to move between modeling phases lies beyond the scope of the EMF](phase-navigation-negotiation-beyond-emf.md) — related

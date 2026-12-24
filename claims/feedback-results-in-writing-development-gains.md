@@ -41,6 +41,25 @@ The report's own statistical meta-analysis of previously published quantitative 
 
 > "The meta-analysis compared the gains in writing development with respect to several different kinds of feedback. Overall, feedback was found to result in gains in writing development."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does feedback on a draft make learners write better than no feedback?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **10 distinct studies** (6 causal, 3 quant-synthesis, 1 review), `q2`–`q4`, 3 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Douglas Biber 2011 | q3 · quant-synthesis · r2 | i2 | this claim |
+| [Panadero 2025](https://doi.org/10.1016/j.learninstruc.2025.102168) | q3 · causal · r2 | i? | [Process-based and product-based feedback produce larger performance gains than no feedback](process-product-feedback-strongest-performance-gains.md) (qualifies) |
+| [Fleckenstein J 2023](https://doi.org/10.3389/frai.2023.1162454) | q3 · quant-synthesis · r3 | i? | [AWE feedback has a medium positive overall effect on students' writing performance (g = 0.](awe-feedback-medium-overall-effect-writing.md) (supports) |
+| [Nunes 2022](https://doi.org/10.1111/jcal.12635) | q3 · review · r3 | i? | [AWE systems show a positive effect on at least one writing-related measure in all but one ](awe-positive-effect-most-studies.md) (supports) |
+| [Liu Y and Shi M 2026](https://doi.org/10.3389/fpsyg.2026.1918748) | q3 · causal · r2 | i2 | [Both AI-generated and teacher feedback produced higher revised-essay quality than a no-fee](ai-and-teacher-feedback-beat-control-revised-essay-quality.md) (supports) |
+| [Huisman et al. 2019](https://doi.org/10.1080/02602938.2018.1545896) | q4 · quant-synthesis · r? | i3 · large effect vs. no-feedback control, g=0.91 (2 studies) | [Peer feedback improves university students' writing compared with no feedback; adding it t](peer-feedback-improves-writing.md) (supports) |
+| [Erman Aslanoğlu 2022](https://doi.org/10.21449/ijate.1127815) | q2 · causal · r2 | i? | [Peer feedback improves university students' writing compared with no feedback; adding it t](peer-feedback-improves-writing.md) (supports) |
+| [Legese et al. 2019](https://doi.org/10.18415/ijmmu.v6i3.929) | q2 · causal · r1 | i? | [Peer feedback improves university students' writing compared with no feedback; adding it t](peer-feedback-improves-writing.md) (supports) |
+| [Wihastyanang et al. 2020](https://doi.org/10.17718/tojde.728157) | q2 · causal · r1 | i? | [Peer feedback improves university students' writing compared with no feedback; adding it t](peer-feedback-improves-writing.md) (supports) |
+| Khanlarzadeh and Nemati 2016 | q2 · causal · r1 | i? | [Accuracy gains from unfocused WCF during revision do not extend to a new piece of writing ](unfocused-wcf-gains-do-not-extend-to-delayed-posttest.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

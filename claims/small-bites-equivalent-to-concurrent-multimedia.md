@@ -80,8 +80,9 @@ General Discussion summary: the small bites group was "statisti- cally indisting
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Split Attention Effect Degrades Learning](split-attention-effect-degrades-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Concurrent presentation outperformed successive large-bites presentation on retention, transfer, and matching in two multimedia learning experiments](concurrent-outperforms-large-bites-multimedia.md) — related
 - [On the Experiment 2 matching test only the concurrent group was significantly higher; small bites did not significantly exceed large bites](exp2-matching-concurrent-only-higher.md) — related
 - [Third graders taught with simultaneous speech and gesture retain math equivalence problems better at a one-day delay than children taught the same strategies sequentially](simultaneous-speech-gesture-next-day-retention.md) — related

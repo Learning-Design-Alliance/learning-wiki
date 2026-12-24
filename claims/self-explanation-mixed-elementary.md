@@ -62,8 +62,9 @@ A study of second- through fourth-graders compared self-explanation with solving
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-explanation prompts beat unguided studying for equal time, but show no overall advantage over instructional explanations and can be weaker than repeated testing](instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) — the general claim this finding bears on, with the studies behind it
 - [Practice testing is effective across all age groups, including lower elementary school, though some age-related increases in effectiveness emerge](practice-testing-effective-all-ages.md) — related
 - [Prompting learners to self-explain, one generative strategy, improves learning by a moderate average amount; other generative activities are not tested by the evidence recorded here](generative-processing-improves-learning.md) — a broader claim this one bears on
 - [Across ten learning techniques, distributed practice and practice testing have the largest effects and underlining and summarization the smallest](ten-learning-techniques-ranked-distributed-practice-and-practice-testing-highest.md) — related

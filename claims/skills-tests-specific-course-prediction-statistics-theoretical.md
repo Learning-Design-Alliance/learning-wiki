@@ -44,8 +44,9 @@ Specific-course analyses in Study 1 correlating admission tests with statistics-
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The cognitive ability test battery (CATB) added small but significant incremental validity over the CPST and SJT](catb-small-incremental-validity.md) — the general claim this finding bears on, with the studies behind it
 - [A literature-based curriculum-sampling admission test shows high, cohort-consistent operational predictive validity for first-year GPA (rc = .56) in an undergraduate psychology program](curriculum-sampling-test-high-predictive-validity-fygpa.md) — related
 - [Scaffolding level provides no consistent additional predictive information about subsequent exam performance beyond prior achievement and observed dialogue behavior](scaffolding-little-incremental-exam-prediction.md) — related
 - [AI-context variables and personality traits add incremental variance to self-directed learning beyond covariates, but personality-trait × AI-dimension interactions add only a substantively small increment](hierarchical-regression-incremental-variance-sdl.md) — related

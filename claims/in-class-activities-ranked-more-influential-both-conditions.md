@@ -45,8 +45,8 @@ Survey ranking item (n = 47 nonflipped, 50 flipped): cross-tabulation showed the
 
 
 ## Related Claims
-- [Flipped and nonflipped active classrooms perform equally on a comprehensive final exam, on both low-level and high-level items](flipped-vs-nonflipped-final-exam-equivalent.md) — related
-- [Active flipped and active nonflipped classrooms produce equivalent unit exam scores when the instructor's role is the only varied factor](flipped-vs-nonflipped-unit-exams-equivalent.md) — related
+- [Flipped and nonflipped sections of a biology course that both used active learning did not differ significantly on a comprehensive final exam, on either low-level or high-level items](flipped-vs-nonflipped-final-exam-equivalent.md) — related
+- [Flipped and nonflipped sections of a biology course that both used active learning did not differ significantly on any of three unit exams](flipped-vs-nonflipped-unit-exams-equivalent.md) — related
 - [Students rated the peer-tutoring homework assignments among the most helpful at-home activities, and most TQ students preferred the tutoring portion over the writing portion](tqw-ranked-helpful-at-home-activity.md) — related
 - [Flipped students rated technology-facilitated activities more negatively but saw clearer purpose in activities, with other attitudes equal](flipped-attitudes-technology-negative-purpose-positive.md) — related
 - [The learning activity may be a stronger factor for student learning than the modality of instruction](activity-stronger-factor-than-modality.md) — related

@@ -43,8 +43,9 @@ Quasi-experiment with 30 control and 30 experimental intermediate EFL learners a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [English learners taught pragmatic routines explicitly scored higher at post-test than learners taught them implicitly, though they had also started ahead](explicit-teaching-beats-implicit-for-pragmatic-routines.md) — the general claim this finding bears on, with the studies behind it
 - [The authors interpret their results as showing that explicit metapragmatic instruction provides input enhancement that facilitates interlanguage pragmatic development](input-enhancement-facilitates-pragmatic-development.md) — related
 - [Prompts raised learners' pragmatic awareness of refusals more than explicit feedback or control after a 10-week treatment](prompts-beat-explicit-feedback-refusal-awareness.md) — related
 - [Iranian EFL classes given extra explicit instruction in apologies wrote more appropriate apologies than classes without it, at both intermediate and advanced levels](explicit-apology-instruction-improves-pragmatic-appropriateness.md) — related

@@ -70,6 +70,8 @@ Problems in the article itself, found on checking this page against it: The arti
 
 ## Related Claims
 
+- [The jigsaw classroom overall leads to positive effects, but findings vary depending on the academic subjects and psychosocial variables measured](jigsaw-overall-positive-effects-vary-by-subject-and-variable.md) — the general claim this finding bears on, with the studies behind it
+
 - [Seventh graders taught with jigsaw scored higher on a retention test after 11 weeks than a traditionally taught class](jigsaw-better-retention-eleven-weeks.md) — related
 - [A university EFL class taught a grammar unit with self-regulated jigsaw IV gained more on the achievement test than a class taught traditionally](self-regulated-jigsaw-iv-achievement-gains.md) — related
 - [Jigsaw cooperative learning produces higher posttest achievement than traditional teaching for preschool sense-organs instruction](jigsaw-outperforms-traditional-preschool-sense-organs.md) — a narrower finding that bears on this claim

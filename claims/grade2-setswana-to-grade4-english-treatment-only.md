@@ -63,8 +63,9 @@ Same multigroup structural equation model, comparison condition (n = 2574): "Thi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [L1 orthographic, phonological, and morphological awareness each significantly predict the corresponding L2 skill (construct-level transfer facilitation), with PA showing the largest path coefficient](construct-level-transfer-metalinguistic-awareness.md) — the general claim this finding bears on, with the studies behind it
 - [Grade 1 Setswana literacy skill weakly predicted Grade 2 English reading skill in both instructional conditions](grade1-setswana-weakly-predicts-grade2-english.md) — related
 - [Setswana literacy skill strongly predicted English reading skill in both conditions at Times 3 and 4](setswana-strongly-predicts-concurrent-english-reading.md) — related
 - [Setswana literacy skill at earlier time points strongly predicted later Setswana literacy skill, except weakly from the beginning of Grade 1](setswana-literacy-strong-stability-across-grades.md) — related

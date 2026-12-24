@@ -43,11 +43,12 @@ A data mining study analyzing Geometry Cognitive Tutor log data examined whether
 
 ## Discussion
 
-
 ## Learner Variables
 - [Geometric Reasoning](../learner-variables/geometric-reasoning.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Learners receiving ChatGPT-generated hints showed statistically significant learning gains compared to a no-hint control in an online mathematics tutoring experiment](chatgpt-hints-significant-gains-versus-control.md) — the general claim this finding bears on, with the studies behind it
 - [Understanding of Help Avoidance is evolving: persistence may beat help at low mastery, yet Help Avoidance predicted poorer transfer performance](help-avoidance-understanding-evolving.md) — possibly the same claim (merge candidate)
 - [Not requesting any hints in at least one problem is related to greater wheel-spinning, consistent with help avoidance](hint-avoidance-related-greater-wheel-spinning.md) — related
 - [Learning decomposition analysis finds a negative benefit for help in the Reading Tutor](learning-decomposition-negative-benefit-help.md) — related

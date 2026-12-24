@@ -40,12 +40,13 @@ Cluster-randomised trial with 50 teachers and 2,082 sixth graders in 14 urban mi
 
 ## Discussion
 
-
 ## Learner Variables
 - [Morphological Awareness](../learner-variables/morphological-awareness.md) — outcome: measured as an outcome of the instruction studied
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](morphological-instruction-improves-literacy.md) — the general claim this finding bears on, with the studies behind it
 - [Initial vocabulary knowledge moderated the Tier-2 intervention effect on target word learning, favoring students with higher initial PPVT scores](initial-vocabulary-moderates-target-word-intervention-effect.md) — reports the opposite
 - [The impact of A2i on second- and third-grade reading comprehension was greater for students with lower initial GM scores](a2i-baseline-literacy-interaction-gm.md) — related
 - [A 20-week academic vocabulary program raised sixth graders' knowledge of the taught words more for language minority students than for English-only students, with no reliable difference between the groups on seven other measures](alias-effects-larger-for-language-minority-students.md) — related

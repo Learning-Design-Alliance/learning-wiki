@@ -47,8 +47,8 @@ Random-effects meta-analysis of 26 independent effect sizes (Hedges's g) extract
 ## Related Claims
 - [Cooperative learning produces a medium, positive, significant effect on mathematics achievement compared with traditional methods (d++ = 0.59)](cooperative-learning-medium-positive-effect-math-achievement.md) — related
 - [Small-group learning improves undergraduate STEM achievement](small-group-learning-improves-stem-achievement.md) — a broader claim this one bears on
-- [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — related
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — related
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](collaborative-learning-improves-outcomes.md) — related
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — related
 - [Small-group learning methods appear more effective for first-year freshmen than for higher-level college students in engineering and technology courses](small-group-more-effective-freshmen-than-higher-levels.md) — a narrower finding that bears on this claim
 - [Cooperative and collaborative learning show larger achievement effects than problem-based and peer-led team learning in engineering and technology classrooms](cooperative-collaborative-larger-effects-than-pbl-peer-led.md) — a narrower finding that bears on this claim
 - [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) — related

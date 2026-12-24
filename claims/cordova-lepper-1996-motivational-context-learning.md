@@ -81,8 +81,9 @@ On the same delayed written posttest, 'children in the choice conditions scored 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Perceived control and choice benefit motivation and simple-fact learning, but most students do not manage their learning effectively when given choice](choice-benefits-motivation-but-learners-manage-poorly.md) — the general claim this finding bears on, with the studies behind it
 - [Fantasy contextualization increased preference for the more challenging game version, while personalization and choice did not](cordova-lepper-1996-challenge-preference.md) — related
 - [Embedding arithmetic practice in a fantasy context increased children's liking of the activity relative to an abstract presentation](cordova-lepper-1996-fantasy-context-liking.md) — related
 - [Fantasy contextualization and personalization increased children's depth of task involvement during game play](cordova-lepper-1996-task-involvement.md) — related

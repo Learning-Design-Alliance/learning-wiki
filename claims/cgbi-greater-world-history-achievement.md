@@ -45,6 +45,8 @@ Quasi-experiment comparing two randomly selected classes (103 students aged 17-1
 Problems in the article itself, found on checking this page against it: The article compares two separate classes with paired-samples t-tests, which do not suit independent groups, so its p values are doubtful.
 
 ## Related Claims
+
+- [The review reports that students learning with serious games often perform better on content knowledge assessments than those in traditional settings](serious-games-better-content-knowledge-than-traditional.md) — the general claim this finding bears on, with the studies behind it
 - [A class taught World History with a computer game rated its instruction slightly more motivating overall than a class taught without it, because of ease of use and graphics rather than appeal or educational value](cgbi-higher-motivation-availability.md) — related
 - [Learning achievement under CGBI does not differ significantly between boys and girls](no-gender-achievement-difference-cgbi.md) — related
 - [Boys are significantly more motivated than girls by computer game-based instruction in both the CGBI and NCGBI classes](boys-more-motivated-than-girls.md) — related

@@ -29,6 +29,34 @@
         [
           "clicker-participation-and-homework-completion-predict-exam-performance",
           "~"
+        ],
+        [
+          "pi-peer-discussion-more-than-copying",
+          "+"
+        ],
+        [
+          "potential-learner-group-transfers-peer-learning",
+          "+"
+        ],
+        [
+          "pi-conceptest-ideas-retained-semester-end",
+          "+"
+        ],
+        [
+          "pi-outperforms-se-physiology-comprehension",
+          "+"
+        ],
+        [
+          "wilcoxon-significant-for-ti-not-pi",
+          "-"
+        ],
+        [
+          "peer-social-conflict-promotes-conservation",
+          "+"
+        ],
+        [
+          "ti-higher-normalized-gain-than-pi-similar-lenz-questions",
+          "~"
         ]
       ]
     },
@@ -42,6 +70,10 @@
         ],
         [
           "questioning-strategies-improve-learning",
+          "+"
+        ],
+        [
+          "wait-time-increases-participation",
           "+"
         ]
       ]
@@ -132,6 +164,244 @@
         ],
         [
           "active-participation-in-interaction-drives-development",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "tps-roundtable-cooperative-learning-critical-thinking-gains",
+      "question": "Do Think-Pair-Share and similar cooperative routines raise critical thinking more than traditional teaching?",
+      "members": [
+        [
+          "tps-greater-ct-gain-nursing-students",
+          "+"
+        ],
+        [
+          "tps-posttest-subscale-significant",
+          "~"
+        ],
+        [
+          "cl-greater-cct-gains-than-lecture",
+          "+"
+        ],
+        [
+          "cooperative-methods-raise-cct-skills-over-lecture",
+          "+"
+        ],
+        [
+          "stad-elt-raises-critical-thinking-posttest",
+          "+"
+        ],
+        [
+          "collaborative-problem-solving-improves-critical-thinking-overall",
+          "+"
+        ],
+        [
+          "cooperative-learning-skill-specific-ct-gains",
+          "~"
+        ],
+        [
+          "jigsaw-improves-ct-dispositions-group-investigation-not",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "tps-improves-efl-speaking-performance-sman5-palu",
+      "question": "Does talking in pairs or small groups raise second-language speaking scores more than conventional teaching?",
+      "members": [
+        [
+          "tps-higher-speaking-skill-than-conventional",
+          "+"
+        ],
+        [
+          "cl-vs-conventional-no-significant-pronunciation-improvement-difference",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "group-formation-and-size-moderate-small-group-effects",
+      "question": "How large should a cooperative group be?",
+      "members": [
+        [
+          "large-group-size-limited-participation-confidence",
+          "~"
+        ],
+        [
+          "small-group-size-three-or-four-responsibility",
+          "+"
+        ],
+        [
+          "simulation-optimal-group-size-three-or-four",
+          "+"
+        ],
+        [
+          "off-task-more-common-in-larger-making-teams",
+          "~"
+        ],
+        [
+          "pairs-better-than-triads-in-stellar-inquiry",
+          "-"
+        ],
+        [
+          "mcscl-group-size-moderator",
+          "~"
+        ],
+        [
+          "four-member-outperformed-dyads-alone-not-triads",
+          "+"
+        ],
+        [
+          "group-size-no-effect-skills-transfer",
+          "-"
+        ],
+        [
+          "ringelmann-effect-group-size-contribution-declines",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "heterogeneous-teams-more-benefits-than-homogeneous",
+      "question": "Should groups mix learners of different ability or put similar learners together?",
+      "members": [
+        [
+          "heterogeneous-groups-greater-achievement",
+          "~"
+        ],
+        [
+          "homogeneous-ability-grouping-negative-low-ability",
+          "~"
+        ],
+        [
+          "heterogeneous-group-second-rank-gains",
+          "~"
+        ],
+        [
+          "group-composition-productivity-effects",
+          "~"
+        ],
+        [
+          "homogeneous-groups-greater-learning-gains-than-heterogeneous",
+          "-"
+        ],
+        [
+          "asymmetrical-scaffolding-outperforms-symmetrical-reading-comprehension",
+          "~"
+        ],
+        [
+          "unequal-rule-lower-improve-higher-decline",
+          "~"
+        ],
+        [
+          "fine-matching-optimal-except-very-low-pairs",
+          "-"
+        ],
+        [
+          "grouping-method-no-significant-improvement-difference-cs1",
+          "+"
+        ],
+        [
+          "dyad-composition-not-confounding-knowledge",
+          "+"
+        ],
+        [
+          "abra-similar-ability-grouping-suggestion",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "collaborative-situations-often-fail-productive",
+      "question": "What makes joint work fail: the task, group size and composition, or how members take part?",
+      "members": [
+        [
+          "high-performing-groups-fail-without-collaboration",
+          "+"
+        ],
+        [
+          "collective-working-memory-effect-task-complexity",
+          "~"
+        ],
+        [
+          "large-group-size-limited-participation-confidence",
+          "+"
+        ],
+        [
+          "role-design-enhances-collaborative-knowledge-construction-quality",
+          "~"
+        ],
+        [
+          "mixed-dyads-negotiate-more-than-matched",
+          "~"
+        ],
+        [
+          "stereotype-threat-undermines-collaborative-contribution",
+          "+"
+        ],
+        [
+          "pairs-better-than-triads-in-stellar-inquiry",
+          "+"
+        ],
+        [
+          "cooperative-conceptual-change-chemistry-misconceptions",
+          "~"
+        ],
+        [
+          "mixed-homogeneous-heterogeneous-grouping",
+          "~"
+        ],
+        [
+          "nd-prefer-teams-of-3-to-5-nt-prefer-pairs",
+          "~"
+        ],
+        [
+          "well-defined-tasks-and-accessible-materials-support-shared-creative-influence",
+          "~"
+        ],
+        [
+          "belonging-prerequisite-for-collaborative-learning",
+          "~"
+        ],
+        [
+          "cooperative-learning-versus-individual-endeavors",
+          "+"
+        ],
+        [
+          "collaboration-interest-belonging-worse-online",
+          "+"
+        ],
+        [
+          "plc-norms-three-categories-trust-prerequisite",
+          "~"
+        ],
+        [
+          "dr-outperforms-ci-task-performance",
+          "~"
+        ],
+        [
+          "genai-collaborative-troubleshooting-varied-by-group",
+          "~"
+        ],
+        [
+          "seeding-groups-alternative-ideas-improves-learning",
+          "~"
+        ],
+        [
+          "structured-peer-tutoring-outperforms-unstructured",
+          "~"
+        ],
+        [
+          "dyadic-domination-unequal-engagement",
+          "+"
+        ],
+        [
+          "low-exclusion-reports-competency-predicts",
+          "~"
+        ],
+        [
+          "group-size-three-or-four-avoid-freeloading",
           "~"
         ]
       ]

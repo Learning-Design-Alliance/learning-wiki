@@ -43,8 +43,9 @@ The article's summary of its Bayesian network meta-analysis findings states "the
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reading Strategy Instruction Improves Comprehension](reading-strategy-instruction-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Instruction of more strategies did not necessarily produce stronger reading comprehension effects in struggling readers](more-strategies-not-stronger-effects.md) — related
 - [In a network meta-analysis, teaching main idea, text structure and retell together ranked highest of 35 strategy interventions for struggling readers, on the evidence of one 36-student comparison](mtr-combination-highest-ranked-strategy-combination.md) — related
 - [No single reading comprehension strategy proved strongest for struggling readers; taught alone, only main idea and graphic organizers significantly outperformed control](no-single-strongest-strategy.md) — related

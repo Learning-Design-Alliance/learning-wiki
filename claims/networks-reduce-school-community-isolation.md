@@ -41,6 +41,20 @@ Principal survey self-report findings on the Challenge's isolation theme, examin
 
 > "Likewise, most principals in implementation networks report moderate reductions in school-community isolation as a result of network participation."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do networks that connect educators across schools and districts ease isolation and bring useful contacts?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **5 distinct studies** (2 associational, 1 qualitative, 1 design, 1 causal), `q1`–`q2`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Initial Accomplishments of Implementation Networks: A Baseline Technical Report of the Chicago Annenberg Research Project 1998 | q2 · associational · r? | i? | this claim; [Network participation faced challenges of teacher time, resources, and fragmentation, with](network-participation-time-resource-challenges.md) (qualifies) |
+| Listening Deeply and Responding Accordingly: R15CC Facilitates a Community of Practice Rooted in the Perspectives of American Indian Education Directors 2024 | q1 · qualitative · r? | i? | [State American Indian Education Directors described a facilitated Community of Practice as](cop-relationships-combat-aie-director-isolation.md) (supports) |
+| Spain 2018 | q1 · design · r2 | i? | [Teachers in one community's pre-K-to-kindergarten transition project reported that monthly](pktp-plc-supported-implementation.md) (supports) |
+| [survey-2](https://doi.org/10.51388/20.500.12265/177) | q2 · associational · r1 | i? | [District leaders reported the working group created a valued cross-district network, with ](sel-working-group-cross-district-connections.md) (supports) |
+| Evaluation of the Networks for School Improvement Initiative: Interim Summary Report 2024 | q2 · causal · r2 | i? | [Network cohesion in NSI increased over time but remained low, with about 16 percent of pos](nsi-network-cohesion-low-but-improving.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -62,8 +62,13 @@ Same between-condition analysis for the subjective measures: flow via ANOVA and 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Increasing-difficulty training benefited transfer when difficulty increased adaptively but cost transfer when increased in fixed steps](id-adaptive-benefit-fixed-cost.md) — the general claim this finding bears on, with the studies behind it
+
+- [Included studies suggest engagement increases when adaptive platform activities are tailored to learners' personal needs and emotional state](adaptivity-emotional-tailoring-increases-engagement.md) — the general claim this finding bears on, with the studies behind it
+
+- [Adaptive scaffolding shows descriptively higher effects than adaptable scaffolding in simulation-based learning, though the difference is not statistically significant](adaptive-scaffolding-descriptively-higher-than-adaptable.md) — the general claim this finding bears on, with the studies behind it
 - [Clustering practice behavior in an open-ended task yields five behavior types that differ significantly in normalized learning gain](five-practice-behavior-clusters-differ-learning-gain.md) — related
 - [In one quasi-experimental VR shooting study (n = 50), reported in a review, rule-based dynamic difficulty outperformed progressive difficulty](dda-adaptation-direction-determines-outcomes.md) — reports the opposite
 - [Task correctness and perceived difficulty varied less across learners in difficulty-adapted game levels than in the basic levels before them](adaptation-balances-outcome-variance-across-learners.md) — related

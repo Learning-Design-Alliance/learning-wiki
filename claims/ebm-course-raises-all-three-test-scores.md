@@ -62,8 +62,9 @@ Control group (n = 28) tested before and after an unrelated non-EBM course showe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Some courses in evidence-based practice show large effects on total test scores that combine knowledge and skills](ebp-teaching-large-effects-total-test-scores-some-studies.md) — the general claim this finding bears on, with the studies behind it
 - [A multifaceted EBM course for pharmacy students significantly improved overall EBM test scores (11.4 vs. 12.6, P<0.0001)](pharmacy-ebm-workshop-test-score-gain.md) — related
 - [Intervention group achieved significantly higher post-intervention total EBM scores than control group (13.11 vs 10.12)](intervention-group-higher-post-test-total-ebm.md) — related
 - [A multifaceted EBM course for medical students produced a mean pre-post Fresno test difference of 92.8 points (P<0.001)](barghouti-fresno-mean-difference-92-8.md) — related

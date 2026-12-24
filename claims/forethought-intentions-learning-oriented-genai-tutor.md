@@ -43,8 +43,9 @@ Preliminary descriptive results from the forethought phase of the classroom stud
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The majority of participants given an AI assistant reported using it primarily to get answers directly](majority-use-ai-for-direct-answers.md) — the general claim this finding bears on, with the studies behind it
 - [Students' stated pre-interaction intentions only weakly correspond to their enacted help-seeking with an LLM](stated-intentions-weakly-match-enacted-help-seeking.md) — reports the opposite
 - [Students' help requests to the AI tutor were predominantly instrumental rather than executive, with procedural content and low verification](instrumental-help-seeking-procedural-low-verification.md) — related
 - [Learning-oriented intentions did not significantly predict enacted in-chat behavior; only selecting final solutions predicted executive and answer-seeking requests](intent-enactment-gap-genai-help-seeking.md) — related

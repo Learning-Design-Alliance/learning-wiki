@@ -45,7 +45,7 @@ Review attributes to Brasel and Gips (2014) that captioned television commercial
 
 
 ## Related Claims
-- [Providing captions of any type improved general listening comprehension of EFL students compared with no captions](captions-any-type-effective-listening.md) — related
+- [Providing captions of any type improved general listening comprehension of EFL students compared with no captions](caption-mode-anova-full-beats-keyword-beats-none.md) — related
 - [Same-language captions improve second-language learners' listening comprehension across languages and genres](captions-improve-l2-listening-comprehension-across-genres.md) — related
 - [Same-language (English) captions yield better second-language recall than native-language (Japanese) captions](same-language-captions-beat-native-language-captions-l2-recall.md) — related
 - [Same-language subtitling of broadcast music videos accelerated adult literacy growth in India](same-language-subtitling-accelerates-adult-literacy.md) — related

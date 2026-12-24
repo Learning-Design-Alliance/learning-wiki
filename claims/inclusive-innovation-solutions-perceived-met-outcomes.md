@@ -41,8 +41,9 @@ Semi-structured Zoom interviews with current and former Core Team members across
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student awareness of improvement differed sharply by role: most co-designers noticed improvement, most control students noticed none](pd-student-change-question-differences.md) — the general claim this finding bears on, with the studies behind it
 - [One school district experienced a 25 percent increase in the recruitment of Black male educators through Inclusive Innovation](black-male-educator-recruitment-25-percent-increase.md) — related
 - [Core Teams identified communication challenges, school and district leadership turnover, and teacher burnout as barriers that influenced solution success](inclusive-innovation-implementation-barriers.md) — related
 - [In Pilot District 4, student-led Small Writing Groups showed growing attendance and increased writing confidence among participating students, per Core Team reflections](small-writing-groups-attendance-confidence-growth.md) — a narrower finding that bears on this claim

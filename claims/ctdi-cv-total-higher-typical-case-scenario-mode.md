@@ -44,11 +44,12 @@ Semiexperimental study with historical controls at one Chinese university: 104 s
 
 ## Discussion
 
-
 ## Learner Variables
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Case-based learning significantly improves critical thinking dispositions among Chinese nursing students (pooled MD = 26.39 on CTDI-CV)](cbl-improves-ctdi-cv-chinese-nursing.md) — the general claim this finding bears on, with the studies behind it
 - [Midwifery students' critical thinking disposition (CTDI-CV) scores showed no statistically significant change from pre-test to post-test over one semester of bedside case-based learning, in one group with no comparison group](bcbl-no-significant-ctdi-cv-change.md) — reports the opposite
 - [Midwifery students taught with the \"typical case discussion and scenario simulation\" mode report higher course satisfaction than traditionally taught students](course-satisfaction-higher-case-scenario-mode.md) — related
 - [The teaching mode raises four CTDI-CV dimensions — Open-Mindedness, Analyticity, Systematicity and Critical Thinking Self-Confidence — relative to traditional teaching](four-ctdi-cv-dimensions-higher-case-scenario-mode.md) — a narrower finding that bears on this claim

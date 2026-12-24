@@ -44,9 +44,10 @@ Cluster randomised controlled trial in six obstetrics and gynaecology department
 
 ## Discussion
 
-
 ## Related Claims
-- [Computer-based EBM teaching produces knowledge gains equivalent to lecture-based teaching in postgraduate doctors](computer-based-ebm-teaching-equivalent-knowledge-gains.md) — possibly the same claim (merge candidate)
+
+- [In one cluster trial of 147 third-year medical students, blended and didactic teaching of evidence-based medicine showed no reliable difference on the Berlin Questionnaire a month later](bl-vs-dl-no-competency-difference-berlin.md) — the general claim this finding bears on, with the studies behind it
+- [A small trial found no significant difference in knowledge gains between computer-based and lecture-based teaching of evidence-based medicine for foundation year one doctors](computer-based-ebm-teaching-equivalent-knowledge-gains.md) — possibly the same claim (merge candidate)
 - [Attitudinal change towards evidence-based medicine does not differ significantly between e-learning and lecture-based course groups](ebm-attitude-gain-similar-elearning-lecture.md) — related
 - [Both e-learning and lecture-based EBM courses improve basic EBM knowledge from pre- to post-course](both-formats-improve-ebm-knowledge-post-course.md) — related
 - [In a randomised trial of 80 first-year postgraduate oncology trainees, a CBL group that also had PowerPoint teaching reported significantly higher examination scores and satisfaction than lecture-based teaching, though confidence intervals crossed the null for examination results](bi-rct-cbl-higher-posttest-scores-satisfaction.md) — related

@@ -43,8 +43,9 @@ Subgroup of Dallas second graders who took the Spanish-language Logramos test. T
 
 ## Discussion
 
-
 ## Related Claims
+
+- [No reliable difference in GCSE Maths, English or Science was detected when Year 11 pupils were paid for effort](financial-effort-incentives-no-gcse-attainment-impact.md) — the general claim this finding bears on, with the studies behind it
 - [Paying second-grade students to read books increases reading comprehension by roughly 0.18–0.25 standard deviations in Dallas](dallas-reading-incentive-comprehension-gains.md) — reports the opposite
 - [Financial incentives do not decrease intrinsic motivation, though point estimates are too imprecise to detect any effect](incentives-no-intrinsic-motivation-harm.md) — related
 - [Input-based incentives produce achievement gains at lower cost than major education reforms of recent decades](input-incentives-cost-effective-comparison.md) — a broader claim this one bears on

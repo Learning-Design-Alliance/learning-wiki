@@ -62,7 +62,8 @@ Stress sub-theme from the same written-reflection corpus, coded in 13 of 26 refl
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Grade 7 EFL learners in an online digital storytelling class reported higher behavioral, emotional and cognitive engagement than a class given conventional instruction](odst-engagement-dimensions-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Seventh graders in an argumentation-based science unit most often said they liked the experiments and disliked filling out worksheets](student-views-argumentation-activities-fun-instructive.md) — related
 - [Students perceive peer interaction—companionship, support as a social buffer, and cooperation toward shared goals—as a key element of fun in learning](peer-interaction-fun-element.md) — related

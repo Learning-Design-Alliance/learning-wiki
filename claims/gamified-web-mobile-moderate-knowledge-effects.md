@@ -48,7 +48,7 @@ Problems in the article itself, found on checking this page against it: The flip
 - [Gamified flipped classroom/animation knowledge effects are inconclusive due to few studies and extreme heterogeneity](gamified-flipped-classroom-inconclusive-knowledge.md) — related
 - [Gamified clinical skill learning produces a large positive effect on knowledge acquisition in undergraduate nursing students](gamified-learning-large-knowledge-gains-nursing.md) — a broader claim this one bears on
 - [Gamified clinical skill learning moderately improves student attitudes toward learning, based on a small evidence base](gamified-learning-moderate-attitude-gains.md) — related
-- [Gamified clinical skill learning produces the largest effects on skill performance, with very high between-study heterogeneity](gamified-learning-skill-performance-largest-effect.md) — related
+- [In ten randomised trials with nursing students, serious games have a very large average effect on clinical skill that varies widely between trials](gamified-learning-skill-performance-largest-effect.md) — related
 - [Gamified simulation-based learning shows a large knowledge effect but with substantial heterogeneity](gamified-simulation-large-variable-knowledge-effect.md) — related
 - [Standalone serious games show large, relatively consistent effects on knowledge acquisition compared with other gamification categories](serious-games-consistent-knowledge-effects.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on

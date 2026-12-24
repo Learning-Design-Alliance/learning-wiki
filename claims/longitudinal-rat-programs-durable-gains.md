@@ -43,8 +43,9 @@ The review's comparative synthesis (Theme 4) across 15 intervention studies, inc
 
 ## Discussion
 
-
 ## Related Claims
+
+- [CPD programs extending beyond short-term interventions, with follow-up sessions and embedded support, are more likely to impact teaching practices](cpd-long-term-engagement-impact.md) — the general claim this finding bears on, with the studies behind it
 - [Confidence gains after brief RaT workshops do not automatically translate into improved teaching performance](confidence-gains-not-translate-performance.md) — related
 - [Effective skill training combines theory presentation, demonstration, practice with feedback, and coaching for transfer (review attribution)](skill-training-effective-techniques.md) — a broader claim this one bears on
 - [Parent Coaching Outperforms Information Only](parent-coaching-outperforms-information-only.md) — related
@@ -55,7 +56,7 @@ The review's comparative synthesis (Theme 4) across 15 intervention studies, inc
 - [Residents across specialties and regions consistently request structured teaching training with explicit objectives](residents-request-structured-teaching-training.md) — related
 - [The review reports that an AI-plus-faculty-guidance approach outperformed both AI-only and traditional teaching in ultrasonography training](faculty-guided-ai-outperformed-ai-only-ultrasonography.md) — a narrower finding that bears on this claim
 - [Residents recognize teaching as central to their professional identity yet carry substantial informal teaching loads without formal preparation](residents-informal-teaching-load-underprepared.md) — related
-- [Near-peer-led and instructor-led documentation workshops produced equivalent H&P and OSCE HPI scores](near-peer-vs-instructor-workshop-equivalent-outcomes.md) — related
+- [In one randomised trial reported in a review, students in documentation workshops led by residents and by faculty did not differ in written H&P or OSCE HPI scores](near-peer-vs-instructor-workshop-equivalent-outcomes.md) — related
 - [Training active listening as a stand-alone component before other interpreting skills contributes more to selective listening development than training it as a built-in part](standalone-active-listening-mode-contributes-more.md) — related
 - [Effects of the brief gatekeeper training were measured only immediately after the intervention; durability is unknown](gatekeeper-training-durability-unknown.md) — related
 - [The implicit-measure-change literature consists mostly of brief, single-session manipulations producing short-term changes](brief-single-session-manipulations-dominant.md) — related

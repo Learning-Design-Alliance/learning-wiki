@@ -43,8 +43,9 @@ Meta-analysis of 71 studies with meta-regressions on 194 effect sizes. Effect si
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cohen's generic small, medium, and large conventions mislead for education outcomes; by appropriate norms an effect size of .25 on standardized achievement tests is large and .50 is huge](cohen-benchmarks-misleading-education-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Interventions in higher Grades tend to have slightly lower effect sizes (about 0.03 less per Grade); other study characteristics show no significant moderation](grade-level-moderates-effect-size.md) — reports the opposite
 - [Content domain shows little association with effect sizes, except fractions in mathematics](content-domain-little-effect-fractions-exception.md) — related
 - [In adjusted meta-regressions, peer-assisted and small-group instruction outperform computer-assisted instruction, coaching, incentives, and progress monitoring](peer-small-group-outperform-other-methods.md) — related

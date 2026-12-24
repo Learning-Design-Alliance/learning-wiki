@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Computer-based EBM teaching produces knowledge gains equivalent to lecture-based teaching in postgraduate doctors
-description: Computer-based EBM teaching produces knowledge gains equivalent to lecture-based teaching in postgraduate doctors
+title: "A small trial found no significant difference in knowledge gains between computer-based and lecture-based teaching of evidence-based medicine for foundation year one doctors"
+description: "A small trial found no significant difference in knowledge gains between computer-based and lecture-based teaching of evidence-based medicine for foundation year one doctors"
 id: computer-based-ebm-teaching-equivalent-knowledge-gains
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Computer-based EBM teaching produces knowledge gains equivalent to lecture-based teaching in postgraduate doctors
+# A small trial found no significant difference in knowledge gains between computer-based and lecture-based teaching of evidence-based medicine for foundation year one doctors
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In a randomised trial of foundation year one doctors, knowledge improvement in the computer-based group was statistically equivalent to the lecture-based group, with a non-significant ANCOVA difference (p = 0.078). [→ Davis J 2007](#davis-j-2007)
+`q3 i?` In a randomised trial of foundation year one doctors, knowledge improvement did not differ significantly between the computer-based and lecture-based groups (ANCOVA, p = 0.078). [→ Davis J 2007](#davis-j-2007)
 
 ## Evidence
 
@@ -43,8 +43,11 @@ Randomised controlled trial of 55 foundation year one doctors randomised to comp
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Online training and taught lectures showed no significant difference in knowledge or practical skills among licensed health professionals, on very low quality evidence](online-vs-lecture-no-difference-hcp.md) — the general claim this finding bears on, with the studies behind it
+
+- [In one cluster trial of 147 third-year medical students, blended and didactic teaching of evidence-based medicine showed no reliable difference on the Berlin Questionnaire a month later](bl-vs-dl-no-competency-difference-berlin.md) — the general claim this finding bears on, with the studies behind it
 - [Attitudinal gains from computer-based EBM teaching are similar to those from lectures](attitudinal-gains-similar-computer-versus-lecture.md) — related
 - [Both computer-based and lecture-based EBM sessions significantly improve postgraduate knowledge scores immediately after teaching](both-formats-improve-ebm-knowledge-scores.md) — related
 - [A clinically integrated e-learning EBM course produces knowledge gains not statistically different from an equivalent lecture-based course among postgraduate trainees](elearning-ebm-knowledge-gain-not-significant-vs-lectures.md) — possibly the same claim (merge candidate)

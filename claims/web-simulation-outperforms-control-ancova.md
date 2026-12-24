@@ -43,7 +43,8 @@ ANCOVA comparing posttest scores between the web-based simulation group (N=35) a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Virtual patients improve clinical skills more than traditional education on average (pooled SMD 0.90), but results vary widely and some trials find no difference](vp-traditional-skills-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Web-based simulation significantly improved hospital nurses' clinical performance in managing deteriorating patients within the experimental group](web-simulation-improves-nurse-clinical-performance-within-group.md) — related
 - [Clinical performance gains after virtual patient simulation decayed significantly at 2.5 months, while mannequin-based simulation gains were sustained](virtual-simulation-gain-decay-2-5-months.md) — related

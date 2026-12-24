@@ -43,7 +43,8 @@ Correlational analysis of the new self-explanation data (N = 74). Self-explanati
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning gains from worked-out examples are substantially predicted by qualitative differences in self-explanation characteristics even when time-on-task is controlled](self-explanation-quality-predicts-learning-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Self-explanation quality does not mediate the worked example effect on learning gains in ill-defined statistics problems](no-self-explanation-quality-mediation-worked-example-effect.md) — related
 - [Prior knowledge and working memory capacity did not moderate the worked example effect](no-prior-knowledge-wmc-moderation-worked-examples.md) — related

@@ -43,9 +43,10 @@ Randomised controlled noninferiority follow-up of 129 laypersons tested in a sim
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Peyton’s 4-step teaching approach produces small-to-moderately better procedural skill performance than standard teaching at post-acquisition testing](peyton-four-step-post-acquisition-skill-acquisition.md) — the general claim this finding bears on, with the studies behind it
 - [Most laypersons felt capable of performing BLS/AED three months after course completion irrespective of teaching technique](bls-aed-self-confidence-retained-three-months.md) — related
 - [BLS/AED skills decay markedly over the first three months after training regardless of teaching technique](bls-aed-skill-decay-three-months.md) — related
 - [At three months, the two-stage and four-stage groups differed in one individual skill (ensuring safety) but not in quality of chest compressions or rescue breaths](two-stage-four-stage-secondary-outcomes-null.md) — related
-- [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — a broader claim this one bears on
+- [A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed](cpr-skills-decay-3-6-months.md) — a broader claim this one bears on

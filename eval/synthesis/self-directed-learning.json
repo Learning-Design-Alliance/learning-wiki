@@ -89,6 +89,46 @@
         [
           "pacing-calendars-standardized-assessments-impediments",
           "+"
+        ],
+        [
+          "learner-controlled-homework-comparable-exam-performance",
+          "~"
+        ],
+        [
+          "learner-control-improves-transfer-animated-instruction",
+          "+"
+        ],
+        [
+          "pacing-control-video-model-understanding",
+          "+"
+        ],
+        [
+          "learner-control-no-retention-benefit",
+          "~"
+        ],
+        [
+          "learner-control-pace-versus-pedagogical",
+          "~"
+        ],
+        [
+          "participant-computer-controller-no-recall-difference",
+          "~"
+        ],
+        [
+          "design-moderators-unadjusted-only-hypothesis-generating",
+          "~"
+        ],
+        [
+          "guiding-questions-and-video-control-improve-learning",
+          "+"
+        ],
+        [
+          "system-pacing-beats-self-pacing-with-narration",
+          "-"
+        ],
+        [
+          "navigation-features-no-learning-benefit-controlled-time",
+          "~"
         ]
       ]
     },
@@ -194,6 +234,224 @@
         ],
         [
           "learning-diary-alone-no-self-regulation-gain",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "sdl-ibl-equal-study-outcomes-pt",
+      "question": "Do learners who direct their own study learn as much as learners who are taught?",
+      "members": [
+        [
+          "chatbot-sdl-no-knowledge-difference",
+          "+"
+        ],
+        [
+          "self-directed-genai-no-literacy-gain",
+          "+"
+        ],
+        [
+          "teacher-guided-genai-higher-literacy",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "connectivist-courses-student-agency-problems",
+      "question": "How much choice, for whom: what happens when self-direction is wide open?",
+      "members": [
+        [
+          "ai-mediated-feedback-in-hands-on-exhibits-improves-learning-and-engagement",
+          "+"
+        ],
+        [
+          "moderate-agency-better-learning-outcomes",
+          "+"
+        ],
+        [
+          "minimal-persistence-everyday-problem-solving-youth",
+          "+"
+        ],
+        [
+          "youth-skip-assess-phase-free-choice-heuristics",
+          "+"
+        ],
+        [
+          "choice-rich-infrastructure-supports-productive-deviation-and-learning",
+          "~"
+        ],
+        [
+          "claim-shared-control-roles-and-content",
+          "+"
+        ],
+        [
+          "claim-collab-starts-when-students-ready",
+          "+"
+        ],
+        [
+          "choice-autonomy-rarely-tested-in-retention-programs",
+          "~"
+        ],
+        [
+          "autonomy-at-one-level-may-inhibit-another",
+          "~"
+        ],
+        [
+          "self-regulatory-burden-harms-low-performers",
+          "+"
+        ],
+        [
+          "choice-benefits-motivation-but-learners-manage-poorly",
+          "~"
+        ],
+        [
+          "teacher-control-versus-student-autonomy-online",
+          "+"
+        ],
+        [
+          "flex-negative-perceptions-self-regulation-interaction",
+          "+"
+        ],
+        [
+          "student-engagement-needs-incentives-support",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "pbl-attitude-skills-outcomes-china",
+      "question": "Does problem-based, team-based or flipped teaching build learners' ability to direct their own learning more than lecturing?",
+      "members": [
+        [
+          "pbl-no-advantage-self-directed-communication-hands-on",
+          "-"
+        ],
+        [
+          "pbl-null-first-year-medical-students",
+          "-"
+        ],
+        [
+          "flipped-classroom-self-directed-learning-readiness-gain",
+          "+"
+        ],
+        [
+          "fcm-greater-sdlr-gain-than-ctm",
+          "+"
+        ],
+        [
+          "tbl-improves-self-study-communication-teamwork",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "self-determination-instruction-improves-outcomes",
+      "question": "Does teaching students with intellectual or other disabilities to set goals, make decisions and lead their own planning raise their self-determination and participation?",
+      "members": [
+        [
+          "self-determined-learning-model-of-instruction-improves-self-determination",
+          "~"
+        ],
+        [
+          "self-directed-iep-increases-student-participation",
+          "+"
+        ],
+        [
+          "family-involved-sdlmi-improves-goal-attainment",
+          "+"
+        ],
+        [
+          "students-exceeded-teacher-gas-expectations",
+          "+"
+        ],
+        [
+          "sdlmi-self-determination-rating-increases",
+          "+"
+        ],
+        [
+          "sdlmi-goal-attainment-scaling-outcomes",
+          "~"
+        ],
+        [
+          "self-determination-instruction-increased-targeted-skill-capacity",
+          "+"
+        ],
+        [
+          "problem-solving-instruction-increases-target-behaviors-developmental-disabilities",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "goal-setting-improves-performance",
+      "question": "Does a specific, challenging goal raise performance over no goal or a vague 'do your best'?",
+      "members": [
+        [
+          "specific-difficult-goals-lead-to-higher-performance",
+          "+"
+        ],
+        [
+          "implementation-intentions-improve-goal-attainment",
+          "+"
+        ],
+        [
+          "process-goals-outperform-outcome-goals-for-novices",
+          "~"
+        ],
+        [
+          "goal-intention-alone-insufficient-for-achievement",
+          "~"
+        ],
+        [
+          "young-children-set-goals-sdlmi-achieve",
+          "+"
+        ],
+        [
+          "proximal-goals-feedback-peer-models-build-learning-efficacy",
+          "~"
+        ],
+        [
+          "learning-plans-effects-limited-goal-setting",
+          "~"
+        ],
+        [
+          "reflective-goal-setting-increases-course-credits",
+          "+"
+        ],
+        [
+          "goal-setting-increases-elementary-math-fact-fluency",
+          "+"
+        ],
+        [
+          "goal-specificity-difficulty-performance-d-0-4441",
+          "+"
+        ],
+        [
+          "goal-setting-moderate-effect-size",
+          "+"
+        ],
+        [
+          "goal-setting-intervention-boosts-ects-credits",
+          "+"
+        ],
+        [
+          "goal-setting-training-improves-english-performance-enugu",
+          "+"
+        ],
+        [
+          "word-targets-increase-treatment-reading-amount",
+          "+"
+        ],
+        [
+          "smart-goal-setting-groups-differ-from-control-retention-soccer-pass-novices",
+          "+"
+        ],
+        [
+          "smart-goal-setting-no-group-by-phase-effect-acquisition-soccer-pass-novices",
+          "-"
+        ],
+        [
+          "goal-condition-null-on-performance-and-other-outcomes",
           "-"
         ]
       ]

@@ -63,8 +63,9 @@ The review attributes to the Alfieri et al. (2011) meta-analysis of 164 primary 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Three studies in a 20-article review reported higher achievement with problem-based learning, guided inquiry or cooperative learning than with traditional teaching or control groups](student-centred-methods-outperform-teacher-centred.md) — the general claim this finding bears on, with the studies behind it
 - [Problem-based learning tends to help students apply and explain knowledge more than lectures do, while its effect on basic knowledge ranges from none or negative to positive across studies](pbl-null-basic-knowledge-positive-transfer.md) — related
 - [Teacher Guided Inquiry Outperforms Student Led](teacher-guided-inquiry-outperforms-student-led.md) — related
 - [Guidance during inquiry learning improves post-inquiry learning outcomes (d = 0.50)](guidance-improves-inquiry-learning-outcomes.md) — related

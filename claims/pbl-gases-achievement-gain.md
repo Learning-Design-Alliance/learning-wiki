@@ -43,8 +43,9 @@ Quasi-experimental embedded mixed-methods study in a high school chemistry cours
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](pbl-overall-effect-modest-large-heterogeneity.md) — the general claim this finding bears on, with the studies behind it
 - [PBL is applicable to the gases subject of the 9th-grade chemistry course in a high school setting](pbl-applicability-gases-chemistry.md) — related
 - [Prior chemistry studies cited by the authors also favor PBL over traditional methods](prior-pbl-chemistry-studies-favor-pbl.md) — a broader claim this one bears on
 - [A brain-based learning teaching-learning program produced statistically significantly higher chemistry achievement than traditional teaching for 9th-grade female students](bbl-program-improves-chemistry-achievement-grade9.md) — related

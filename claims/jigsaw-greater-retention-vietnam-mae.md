@@ -41,6 +41,23 @@ ANCOVA on delay-test scores (administered in the tenth week) with pre-test as co
 
 > "The results showed that the experimental group produced a higher overall improvement in scores on the MAE delay test (p = .002) when adjusted for pre-test scores."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do students taught with jigsaw still know more weeks or months later?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **8 distinct studies** (8 causal), `q2`–`q3`, 0 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Van Dat Tran & Ramon (Rom) Lewis 2012](https://doi.org/10.5539/ies.v5n1p86) | q2 · causal · r2 | i? | this claim |
+| Yapıcı 2016 | q2 · causal · r1 | i? | [Seventh graders taught with jigsaw scored higher on a retention test after 11 weeks than a](jigsaw-better-retention-eleven-weeks.md) (supports) |
+| [Koç 2016](https://doi.org/10.5897/err2016.2861) | q2 · causal · r1 | i? | [Seventh graders taught the Light unit with Jigsaw II scored higher on a knowledge test two](jigsaw-ii-highest-knowledge-retention.md) (supports) |
+| [Gambari 2016](https://doi.org/10.30935/cedtech/6181) | q2 · causal · r2 | i? | [Computer-assisted Jigsaw II students retained physics concepts significantly better than I](caj2-retention-gains-over-ici.md) (supports) |
+| [Morén Constanza 2026](https://doi.org/10.1186/s12909-026-09484-1) | q2 · causal · r1 | i? | [Nursing cohorts offered a voluntary jigsaw-style activity on antibiotics scored higher on ](puzzle-higher-final-exam-accuracy-than-controls.md) (qualifies) |
+| [Khodadadeh Alireza 2025](https://doi.org/10.1186/s12909-025-07662-1) | q2 · causal · r2 | i? | [No statistically significant difference in retention of course content among flipped class](no-retention-difference-three-methods.md) (counts against) |
+| [Stokstad JM 2026](https://doi.org/10.1186/s12909-026-08608-x) | q3 · causal · r2 | i? | [No statistically significant differences in anatomy and physiology knowledge between Jigsa](no-knowledge-difference-jigsaw-vs-tt.md) (counts against) |
+| [Er 2017](https://doi.org/10.13189/ujer.2017.050516) | q2 · causal · r1 | i? | [Achievement declined significantly from post-test to one-month follow-up in both groups, w](jigsaw-followup-decline-no-between-group-difference.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

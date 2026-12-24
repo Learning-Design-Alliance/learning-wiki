@@ -107,11 +107,11 @@ The nearest independent test agrees: marking the main concepts of a text improve
 
 ## Related Claims
 
-- [Signaling Improves Learning](signaling-improves-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](signaling-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [Test scores follow whether relevant or irrelevant text is underlined, though in one of the two studies recorded here irrelevant underlining hurt only when students did it themselves](relevancy-of-emphasis-directs-attention.md) — the general claim this finding bears on, with the studies behind it
 
-- [Clear Structure Improves Learning](clear-structure-improves-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Signals that mark how a material is organised give a small average learning gain in multimedia lessons, while in text they mainly change what is recalled and not how much](clear-structure-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 -
 - [A practice-oriented article reports that the signaling studies it cites found higher learning outcomes with signaled multimedia (illustrations with labeled text) than without](signaling-principle-increased-learning-outcomes.md) — a broader claim this one bears on
 - [DHH students' feedback suggests the signaling principle may be a valuable design consideration](dhh-signaling-principle-valuable.md) — a narrower finding that bears on this claim

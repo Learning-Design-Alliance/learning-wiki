@@ -43,8 +43,11 @@ One-way ANOVA on the EPA test, built from the control group's web portal end-of-
 
 ## Discussion
 
-
 ## Related Claims
+
+- [An article on STEAM teaching cites, through another paper, a meta-analysis of 30 studies (Hartzler, 2000) as evidence that integrated instruction raises student achievement, and gives no effect size](hartzler-2000-meta-analysis-integrated-instruction-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [Integrated instruction significantly improves content knowledge of taught science and social studies material (g = 0.89), but not on standardized knowledge measures](integrated-instruction-content-knowledge-g-089.md) — the general claim this finding bears on, with the studies behind it
 - [GPA-based interdisciplinary science instruction produced significantly higher science achievement than regular instruction after five weeks](gpa-interdisciplinary-science-posttest-advantage.md) — reports the opposite
 - [All three GPA-based groups retained significantly more science knowledge than the control group six months after instruction](gpa-science-retention-six-months-advantage.md) — reports the opposite
 - [On the EPA retention test, only the group taught concepts during the activities significantly outperformed the control group](epa-retention-during-activities-advantage.md) — related

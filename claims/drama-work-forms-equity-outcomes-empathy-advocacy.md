@@ -52,4 +52,4 @@ The review's synthesis of outcomes across the 26 included articles reports teach
 - [Drama and theatre-based work forms can enhance teachers' equity literacy skills, or prerequisites to those skills](drama-work-forms-enhance-equity-literacy-skills.md) — related
 - [A systematic review identified 26 eligible articles on drama and theatre-based work forms in teacher education, analysed using Gorski's equity literacy approach as a framework](systematic-review-26-articles-drama-equity-literacy.md) — related
 - [Students perceive that interacting with others in experiential learning fosters empathy and a sense of community by enhancing perspective-taking (beauty)](students-interaction-empathy-perspective-taking.md) — related
-- [Building Empathy Improves Intergroup Attitudes](building-empathy-improves-intergroup-attitudes.md) — related
+- [Inducing empathy or teaching perspective-taking improves self-reported attitudes toward outgroups in several experiments, though publication bias and mostly light-touch tests leave the usual size of the effect uncertain](building-empathy-improves-intergroup-attitudes.md) — related

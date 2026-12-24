@@ -47,7 +47,7 @@ MMA rubric scoring of pretest and posttest answers (Table 8) for the EDI group (
 
 ## Related Claims
 - [Expert validation rated the hypothetical EDI model as feasible across macro-strategy, micro-strategy, potential, and accommodation aspects](edi-expert-validation-ratings.md) — related
-- [Both groups improved significantly on harder-to-guess questions, and the experimental group outperformed the control group on them at post-test](se-prompts-harder-to-guess-questions.md) — related
+- [Both groups using a Python tutor improved on harder-to-guess questions; the group given self-explanation prompts scored higher at post-test, but the printed effect on normalized gains was slightly negative (d = -0.263)](se-prompts-harder-to-guess-questions.md) — related
 - [Ninth-grade students in a Productive Failure design scored significantly higher than Direct Instruction students on complex systems explanatory knowledge about climate](pf-beats-di-complex-systems-explanatory-knowledge.md) — related
 - [PBLCCS shows no significant advantage over EDI for mathematical curiosity attitude gains](pblccs-no-mca-advantage-over-edi.md) — related
 - [PjBL groups moved from very low to low qualification while DI groups remained very poor](pjbl-groups-gained-di-groups-stagnated-descriptives.md) — related

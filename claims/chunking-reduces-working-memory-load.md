@@ -106,7 +106,7 @@ This has a direct design consequence: chunking imposed from outside only helps w
 
 - [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) — the general claim this finding bears on, with the studies behind it
 - [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](expertise-reversal-effect.md)
-- [Clear Structure Improves Learning](clear-structure-improves-learning.md) — related
+- [Signals that mark how a material is organised give a small average learning gain in multimedia lessons, while in text they mainly change what is recalled and not how much](clear-structure-improves-learning.md) — related
 - [Cognitive Overload Degrades Learning](cognitive-overload-degrades-learning.md) — related
 - [A dissertation retells Ericsson's digit-recall experiment, in which deliberate practice let a subject recall far more than seven digits](deliberate-practice-expands-memory-capacity.md) — related
 - [Normal adults typically can keep in mind only about 3 or 4 items, a limit replicated across many methods](adult-working-memory-limit-3-4-chunks.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Coping versus mastery model benefits depend on task difficulty and observers' prior success"
-description: "Coping versus mastery model benefits depend on task difficulty and observers' prior success"
+title: "On a fractions task at which they had had few successes, children benefit more from coping models than from mastery models"
+description: "On a fractions task at which they had had few successes, children benefit more from coping models than from mastery models"
 id: coping-versus-mastery-models-task-difficulty
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# Coping versus mastery model benefits depend on task difficulty and observers' prior success
+# On a fractions task at which they had had few successes, children benefit more from coping models than from mastery models
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q3`
@@ -60,6 +60,19 @@ Schunk, D. H. (1995). Self-efficacy, motivation, and performance. Journal of App
 Second study in the same fractions research program; children observing single models judged themselves more similar in competence to coping than mastery models, while multiple-model benefits were not due to perceived similarity.
 
 > "multiple models—coping or mastery—promoted achievement out-comes as well as a single coping model and better than a single mastery model."
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Should the model be an expert performing without errors, or a peer who struggles and corrects mistakes?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (3 review, 1 causal), `q2`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Schunk 1995 | q2 / q3 · review · r2 | i? | this claim; [Peer models raised self-efficacy and skill better than teacher models, but model-competenc](peer-model-similarity-effects-mixed-evidence.md) (qualifies) |
+| [Wouters 2007](https://doi.org/10.1007/s10648-007-9045-4) | q2 · review · r2 | i? | [Observers of peer models who made and corrected key errors learned to identify and elimina](peer-model-error-correction-observers.md) (qualifies) |
+| [Kim M. Mitchell 2023](https://doi.org/10.1007/s10648-023-09798-2) | q2 · review · r3 | i? | [Writing interventions had variable effects on writing self-efficacy and performance, with ](writing-interventions-variable-effects-coping-model.md) (qualifies) |
+| [Harris David J. 2017](https://doi.org/10.1371/journal.pone.0188233) | q3 · causal · r2 | i2; i? | [Watching either a novice or an expert video model improves robotic ring-carrying performan](novice-expert-observation-beat-control-post-intervention.md) (qualifies) |
+<!-- synthesis:end -->
 
 ## Discussion
 

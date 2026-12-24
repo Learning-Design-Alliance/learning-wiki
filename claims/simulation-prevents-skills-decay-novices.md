@@ -49,7 +49,7 @@ The review attributes this finding to Hoopes et al. (2020) on home surgical skil
 - [Novice learners may require more training sessions and more time to retain non-technical skills trained by simulation](novice-residents-need-more-simulation-sessions-for-retention.md) — related
 - [Improved one-year ratings cannot be attributed to SBPT retention because superimposed clinical training likely masked skill decay](delayed-gains-confounded-by-clerkship-training.md) — related
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — related
-- [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — related
+- [A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed](cpr-skills-decay-3-6-months.md) — related
 - [Novice UGRA skill attrition can occur as fast as 24 hours after initial learning, motivating periodic retraining](rapid-skill-attrition-within-24-hours-novices.md) — related
 - [WriteSim TCExam has been used informally to train roughly 25-30 novice researchers, with positive informal reports but no measured outcomes](writesim-informally-trained-novice-researchers.md) — a narrower finding that bears on this claim
 - [Extended simulation training, when used appropriately and with attention to motivation and flow, can help develop and maintain technical skills and combat skill decay during healthcare crises](extended-simulation-training-maintains-skills-during-crisis.md) — related

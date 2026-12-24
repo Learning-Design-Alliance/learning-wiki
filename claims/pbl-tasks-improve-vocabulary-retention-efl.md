@@ -49,6 +49,8 @@ Problems in the article itself, found on checking this page against it: Delayed 
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [PBL is superior to conventional instruction for long-term retention, according to a meta-synthesis of meta-analyses](pbl-superior-long-term-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Intermediate Iranian EFL learners taught with authentic problem-based vocabulary tasks scored higher on an immediate vocabulary test than learners taught with conventional input-based tasks](pbl-tasks-improve-vocabulary-recall-efl.md) — related
 - [Multimedia glosses improve EFL students' vocabulary retention two weeks after treatment relative to no glosses](multimedia-glosses-improve-efl-vocabulary-retention.md) — related
 - [The authors interpret the PBL group's better retention of later-module (harder) items as evidence that authentic learning environments aid difficult vocabulary](pbl-authentic-environment-difficult-words-interpretation.md) — related

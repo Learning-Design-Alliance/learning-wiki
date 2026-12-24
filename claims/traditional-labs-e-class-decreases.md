@@ -43,11 +43,12 @@ Matched pre/post E-CLASS responses collected in the traditional laboratory cours
 
 ## Discussion
 
-
 ## Learner Variables
 - [Epistemic Beliefs](../learner-variables/epistemic-beliefs.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Students' expert-like beliefs about physics fell on average in ordinary physics courses and rose in courses focused on model-building or on developing beliefs](physics-instruction-belief-shifts-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
 - [Transformed DATA Lab courses produced higher expert-like attitudes about experimental physics than traditional lab courses after controlling for incoming E-CLASS scores](data-lab-e-class-gains-over-traditional-labs.md) — related
 - [CLASP students' expert-like epistemologies (MPEX-II) were statistically unchanged over the quarter, unlike the declines reported for most standard and many reformed physics classes](clasp-mpex-epistemologies-unchanged.md) — related
 - [Pre/post E-CLASS scores showed a small decrease in expert-like responses and no statistically significant pre-post differences in a partially reformed lab course](e-class-pre-post-no-significant-change-mixed-labs.md) — possibly the same claim (merge candidate)

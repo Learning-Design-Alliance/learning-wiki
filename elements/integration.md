@@ -65,7 +65,7 @@ Integration activities convert learning from an isolated instructional event int
 
 ## The evidence by question
 - *Do specific, guided prompts produce better reflection and learning than generic or free reflection?* [Reflective Practice Improves Outcomes When Structured](../claims/reflective-practice-improves-outcomes-when-structured.md) [+S]
-- *Does seeing a task as interesting, important or useful raise the effort learners invest in it?* [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](../claims/task-value-increases-motivation-and-engagement.md) [+M]
+- *Does seeing a task as interesting, important or useful raise the effort learners invest in it?* [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](../claims/task-value-increases-motivation-and-engagement.md) [+M]
 
 ## Related Elements
 - [Reflection Activities](reflection-activities.md) — the primary vehicle for integration; structured prompts turn experience into learning

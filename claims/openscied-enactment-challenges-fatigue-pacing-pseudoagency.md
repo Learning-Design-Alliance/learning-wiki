@@ -69,8 +69,9 @@ SEET analysis across three units from the 2020-2021 field test, summarized by th
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Complex problems promote learning more than well-structured ones, and in one 15-lesson climate unit rising complexity repeatedly triggered situational interest](complex-problems-repeatedly-trigger-situational-interest.md) — the general claim this finding bears on, with the studies behind it
 - [Collective enterprise and care in equitable classroom cultures are positively associated with students' science interest](collective-enterprise-care-science-interest.md) — related
 - [OpenSciEd curriculum design goals, especially coherence from the student perspective, come into tension during unit design](open-scied-design-tensions-coherence.md) — related
 - [OpenSciEd grade 7 units align with some data-practice frameworks but are less aligned with digital tools, large data sets, and full data cycles](open-scied-units-data-practice-gaps.md) — related

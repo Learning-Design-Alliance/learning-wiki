@@ -43,8 +43,9 @@ Review synthesis of knowledge outcomes measured at completion of the interventio
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Some courses in evidence-based practice show large effects on total test scores that combine knowledge and skills](ebp-teaching-large-effects-total-test-scores-some-studies.md) — the general claim this finding bears on, with the studies behind it
 - [Health students' self-reported evidence-based practice skills were higher after theory-based teaching, but the gains rose and fell over time](ebp-skills-gains-fluctuations.md) — related
 - [A theory-based EBP intervention produced a small significant increase in EBP use but no significant difference in EBP future use](ebp-use-increase-future-use-null.md) — related
 - [Educational interventions improve nurse leaders' EBP knowledge (SMD = 1.05)](ebp-education-improves-nurse-leader-knowledge.md) — related

@@ -40,7 +40,7 @@ The authors created problems in conversation with biologist colleagues, matching
 
 - [In one interdisciplinary course reform, the designers adopted biological authenticity as a problem-selection criterion: a physics problem is valuable when solving it gives a deeper understanding of why a biological system behaves as it does (an author case study, not a test of benefits).](../claims/biological-authenticity-criterion-interdisciplinary-problems.md) [+W]
 - [Biology and physics faculty tend to hold dramatically different epistemological views of introductory knowledge, with biology favoring realistic systems and physics favoring idealized toy models.](../claims/physics-biology-epistemological-style-differences.md) [+W]
-- [Life science students accept and engage enthusiastically with physics and mathematical modeling when applications are perceived as biologically authentic, and resist when they perceive them as irrelevant to biology.](../claims/authentic-relevance-drives-life-science-student-engagement.md) [+W]
+- [Interviewed biology students at one university welcomed physics and mathematics applications when they saw them as relevant to biology, and some resisted when they did not](../claims/authentic-relevance-drives-life-science-student-engagement.md) [+W]
 - [Designing a physics course for life-science majors shifted content selection away from mathematically derivable canonical topics and toward phenomenologically introduced topics such as diffusion.](../claims/physics-content-selection-for-life-sciences.md) [+W]
 
 ## Related Strategies

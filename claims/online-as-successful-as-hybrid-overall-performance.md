@@ -45,5 +45,7 @@ Quasi-experimental comparison of online (n = 104) and hybrid (n = 203) sections 
 Problems in the article itself, found on checking this page against it: The printed F-values and p-values are Levene-type tests of equal variances (the article says each 'measured the difference between hybrid and online variances'), not tests of the means. t recomputed from the printed means and standard errors gives the same conclusions: weekly about 2.1, second major about 3.2, final about 0.7, overall about 1.4.
 
 ## Related Claims
+
+- [Blended learning shows an upper-medium positive effect on student performance compared to online learning (SMD = 0.611)](bl-outperforms-ol-meta-analytic-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [No significant difference in final examination scores between online and hybrid students](no-significant-difference-final-examination.md) — possibly the same claim (merge candidate)
 - [Hybrid students significantly outperformed online students on the second major assignment](hybrid-outperform-second-major-assignment.md) — reports the opposite

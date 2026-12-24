@@ -68,6 +68,6 @@ ANCOVAs on Experiment 2 quiz and recall scores with NQ as covariate. Genre effec
 
 ## Related Claims
 - [In Experiment 2, reading the textbook-plus-story produced higher quiz scores than reading either version of the textbook alone, while the story outperformed the photocopied textbook](combined-story-textbook-highest-quiz.md) — related
-- [The advantage of having read the story was evident up to three weeks later on both quiz and recall measures](story-advantage-persists-three-weeks.md) — related
+- [The authors report that students who had read the story still did better on quiz and recall three weeks later, though in Experiment 2 the effect on recall was only marginal by then (p = .08)](story-advantage-persists-three-weeks.md) — related
 - [Reading the story produced greater transportation into the discourse than reading the textbook excerpt](story-greater-transportation-than-textbook.md) — related
 - [Quiz accuracy declines from immediate to 1-week delayed testing regardless of text medium](quiz-accuracy-declines-after-one-week-delay.md) — related

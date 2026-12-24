@@ -46,7 +46,7 @@ Experiment 2 pretest-posttest analysis: 132 students completed a 90-item pretest
 
 ## Related Claims
 
-- [Elaborative Interrogation Improves Learning](elaborative-interrogation-improves-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Asking learners why a stated fact is true helps memory in some studies but not others, and evidence from classrooms is limited](elaborative-interrogation-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](misconceptions-interfere-with-new-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Elaborative-interrogation students are less confident in their incorrect recognition selections than reading controls, who express great confidence in erroneous answers](elaborative-interrogation-reduces-confidence-in-errors.md) — related

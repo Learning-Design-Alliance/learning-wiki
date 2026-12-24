@@ -48,5 +48,5 @@ Longitudinal models across weeks 12, 24 and 36 in the SMART trial showed TDWR an
 - [The adaptive intervention beginning with JASP+EMT+SGD and intensifying it for slow responders led to the greatest TSCU at week 24](adaptive-intervention-sgd-start-intensify-best.md) — related
 - [Adding an SGD only after slow response to JASP+EMT did not significantly outperform intensifying JASP+EMT for slow responders](late-sgd-augmentation-not-superior-intensification.md) — related
 - [Beginning with the speech-generating device also increased novel word roots and comments at week 24](sgd-first-greater-novel-words-comments.md) — related
-- [Beginning treatment with a speech-generating device within blended JASP+EMT produced more spontaneous communicative utterances than beginning with spoken intervention alone](sgd-first-greater-tscu-week-24.md) — related
+- [The week-24 advantage in spontaneous communicative utterances from beginning blended JASP+EMT with a speech-generating device shrank but remained significant when only spoken utterances were counted for that group (effect size 0.51)](sgd-first-greater-tscu-week-24.md) — related
 - [Initial SGD assignment produced a higher but statistically non-significant early-response rate at week 12](sgd-start-higher-early-response-rate-nonsignificant.md) — related

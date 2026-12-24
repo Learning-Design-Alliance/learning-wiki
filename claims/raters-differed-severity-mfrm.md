@@ -46,7 +46,7 @@ MFRM analysis (FACETS) of the crossed-design rating data; Table 2 reports a rate
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do markers scoring the same responses agree, and do written criteria bring their judgements closer?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **8 distinct studies** (3 associational, 3 causal, 2 design), `q2`–`q3`, 0 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do markers scoring the same responses agree, and do written criteria bring their judgements closer?* This table gathers the studies behind this claim and the 15 narrower claims that bear on it: **17 distinct studies** (9 associational, 4 design, 3 causal, 1 quant-synthesis), `q1`–`q3`, 1 of 17 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -58,6 +58,15 @@ MFRM analysis (FACETS) of the crossed-design rating data; Table 2 reports a rate
 | [Kulkarni 2015](https://doi.org/10.1007/978-3-319-06823-7_9) | q2 · associational · r? | i? | [Rubrics with parallel sentence structure, unambiguous wording and well-specified dimension](rubric-wording-lower-grading-variance.md) (qualifies) |
 | [Li et al. 2022](https://doi.org/10.1145/3543321.3543344) | q2 · causal · r1 | i? | [In two online comparisons, a rubric changed what peer reviewers commented on (one study) a](rubrics-improve-peer-feedback-quality.md) (qualifies) |
 | [Ashton And Davies 2015](https://doi.org/10.1080/01587919.2015.1081733) | q2 · causal · r? | i? | [In two online comparisons, a rubric changed what peer reviewers commented on (one study) a](rubrics-improve-peer-feedback-quality.md) (qualifies) |
+| [Yeates P 2019](https://doi.org/10.1111/medu.13783) | q2 · design · r2 | i3 | [In a fully nested multi-circuit OSCE, examiner cohorts differ substantially in stringency ](examiner-cohort-stringency-global-score-osce.md) (supports) |
+| Messer et al. 2025 | q2 · associational · r1 | i? | [Groups of four graders showed low inter-rater reliability when grading the same CS1 progra](low-inter-rater-reliability-grading-cs1.md) (supports) |
+| Baldwin 1911 | q2 · associational · r1 | i? | [School grades show very wide variation among teachers, shrinking little within a single in](starch-wide-variation-school-grades.md) (supports) |
+| [Gao Xiaoxing 2026](https://doi.org/10.2196/95578) | q3 · associational · r2 | i? | [Rater variability accounted for 37% of residual variance in faculty total scores and 52% i](rater-variability-37-percent-residual-variance.md) (supports) |
+| [Sa Bidyadhar 2019](https://doi.org/10.1186/s12909-019-1508-z) | q2 · associational · r2 | i? | [The most lenient and most stringent PBL tutors differ significantly in their mean ratings](lenient-stringent-rater-difference-t2-t13.md) (supports) |
+| [Kumar 2020](https://doi.org/10.1007/s40593-020-00211-5) | q2 · design · r2 | i? | [Two human raters of the ASAP D7 essays agreed at 0.60 QWK on average across four rubrics, ](d7-human-rater-agreement-qwk-060.md) (qualifies) |
+| Jennie Y. Jiang 2014 | q2 · associational · r2 | i? | [Most Chicago principals applied a classroom observation rubric consistently, but in a samp](reach-evaluator-consistency-and-severity.md) (qualifies) |
+| [Bobos Pavlos 2021](https://doi.org/10.1371/journal.pone.0255696) | q3 · quant-synthesis · r1 | i? | [Inter-assessor agreement on OSCE scores is substantial, with a pooled intraclass correlati](pt-osce-icc-assessors-substantial.md) (qualifies) |
+| [Alonso-Carracedo 2026](https://doi.org/10.48550/arxiv.2607.02432) | q1 · associational · r2 | i? | [Three instructors grading 1200 short bash exam responses independently with a shared quest](expert-triad-high-inter-rater-reliability-bash-grading.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

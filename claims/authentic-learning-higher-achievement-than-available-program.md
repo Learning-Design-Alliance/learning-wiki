@@ -44,6 +44,7 @@ Quasi-experimental pretest-posttest study with 92 experimental and 92 control st
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In controlled studies from Turkish theses, students taught through context-based learning achieve more than control groups (g = 0.97)](cbl-positive-overall-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Time-by-method interaction shows authentic learning and the available program differ in achievement growth](time-method-interaction-achievement-growth.md) — possibly the same claim (merge candidate)

@@ -45,7 +45,7 @@ The review reports, citing its included studies, that "engagement increases when
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does adapting to the learner raise engagement and motivation, and when does it backfire?* This table gathers the studies behind this claim and the 13 narrower claims that bear on it: **10 distinct studies** (5 review, 2 qualitative, 2 causal, 1 associational), `q2`–`q3`, 2 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does adapting to the learner raise engagement and motivation, and when does it backfire?* This table gathers the studies behind this claim and the 19 narrower claims that bear on it: **15 distinct studies** (6 review, 6 causal, 2 qualitative, 1 associational), `q2`–`q3`, 2 of 15 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -59,6 +59,11 @@ The review reports, citing its included studies, that "engagement increases when
 | [Digital Promise 2020](https://doi.org/10.51388/20.500.12265/99) | q2 · qualitative · r2 | i? | [Students in focus groups were positive about adaptive courseware but reported alignment, a](student-focus-group-perceptions-courseware.md) (qualifies) |
 | [Sibley 2026](https://doi.org/10.1016/j.caeo.2026.100420) | q3 · causal · r3 | i0 · negligible, partial η² ≤ .01, not significant | [Adaptive versus non-adaptive ITS condition showed no significant differences in mental eff](adaptive-its-no-difference-cognitive-load-enjoyment.md) (qualifies) |
 | [Li J 2026](https://doi.org/10.3389/fpsyg.2026.1915839) | q3 · associational · r2 | i?; i2 | [Negative emotional associations of AI-adaptive environments are pronounced among students ](simple-slopes-ai-literacy-low-high.md) (qualifies); [Perceived AI-adaptive learning environments are negatively associated with college student](ai-adaptive-environment-negative-srl-longitudinal.md) (counts against) |
+| [Ka Hei Carrie Lau 2025](https://doi.org/10.1145/3716553.3750760) | q3 · causal · r2 | i? | [Both moderate and high adaptivity significantly increase total VR session time compared wi](adaptive-gen-ai-increases-session-duration-vr.md) (supports); [Moderate adaptivity, but not high adaptivity, significantly increases visual attention to ](moderate-adaptivity-increases-avatar-dwell-time.md) (qualifies) |
+| [Anan Schütt 2024](https://doi.org/10.1145/3636555.3636876) | q2 · causal · r2 | i? | [No significant difference in learning gain, flow, or perceived difficulty between predefin](difficulty-adjustment-methods-no-difference-open-ended-task.md) (counts against) |
+| [Ali Darzi 2021](https://doi.org/10.2196/25771) | q2 · causal · r1 | i? | [Five ways of adjusting an exercise game's difficulty, from player-controlled to physiology](difficulty-adjustment-methods-exergame-motivation-flow-no-difference.md) (counts against) |
+| [du Plooy Eileen 2024](https://doi.org/10.1016/j.heliyon.2024.e39630) | q3 · review · r2 | i? | [Personalized adaptive learning increased student engagement in 25 of 69 studies (36%), whi](adaptive-learning-increased-engagement-25-of-69-studies.md) (qualifies) |
+| [Tiffany D. Do 2025](https://doi.org/10.1145/3706598.3713460) | q2 · causal · r2 | i? | [Personalization did not improve Attractiveness ratings, and no significant effects were fo](personalization-no-enjoyment-benefit.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

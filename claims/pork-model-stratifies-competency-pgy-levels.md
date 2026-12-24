@@ -103,6 +103,8 @@ The comparison between PGY-3 and PGY-2 residents on the rating scale showed no s
 Problems in the article itself, found on checking this page against it: The text gives the PGY-1 total score as 68.17 with SD 12.14, the table as 68.2 with SD 16.5; 12.14 is the PGY-3 SD, so the text figure looks like a slip.
 
 ## Related Claims
+
+- [HFPS assessment scores showed moderate-to-strong concurrent criteria validity distinguishing early trainees from faculty, but predictive validity was low and discrimination between training levels was inconsistent](hfps-concurrent-validity-predictive-low.md) — the general claim this finding bears on, with the studies behind it
 - [Residents rated the pork-based model higher in fidelity and satisfaction than the silicone model, with no difference in operational difficulty](pork-model-higher-fidelity-satisfaction-than-silicone.md) — related
 - [Surgical technique subcomponents of the rating scale discriminate PGY levels better than non-technical subcomponents](technical-subcomponents-greater-discernibility.md) — related
 - [The pork-based model's validation evidence is limited to feasibility and face and construct validity, with key gaps acknowledged](pork-model-validation-gaps.md) — a broader claim this one bears on

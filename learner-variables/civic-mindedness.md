@@ -13,7 +13,7 @@ generated:
 # Civic Mindedness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 83 claims (62 show a difference, 9 mixed, 12 no difference) · 52 studies (32 causal, 9 associational, 3 review, 3 qualitative, 3 theoretical, 2 quant-synthesis), `q1`–`q4` · 18 of 52 report an effect size · 77 claims rest on one study
+> **Evidence** · 82 claims (61 show a difference, 9 mixed, 12 no difference) · 52 studies (32 causal, 9 associational, 3 review, 3 qualitative, 3 theoretical, 2 quant-synthesis), `q1`–`q4` · 18 of 52 report an effect size · 76 claims rest on one study
 
 ## Description
 Civic mindedness is a learner's orientation toward their community: seeing themselves as someone who can contribute, being informed about and attentive to the needs and goals of others (including needs that differ from their own), and joining with others to pursue shared aims. It includes thinking critically about civic content and social movements and about the democratic systems that govern communities, including the inequities those systems can produce and how they might be addressed. Prosocial behaviour, acting with others in mind, is described as one of its foundations. It is measured with sets of civic-outcome instruments for elementary classrooms (knowledge, thinking, dispositions and participation) and with critical-consciousness scales for older adolescents and adults.
@@ -42,7 +42,7 @@ It is related to [social awareness and relationship skills](social-awareness-and
 ## Claims
 <!-- Claims reporting findings about this variable, with evidence tags -->
 - [A specific civic education subject provides valuable knowledge but is insufficient on its own to develop civic competence](../claims/civic-subject-alone-insufficient.md) [~M] — instruction changes it
-- [A syllabus that clearly connects service work to course content had the strongest correlation with students' self-reported civic competence in community-based learning courses](../claims/syllabus-service-content-connection-strongest-pedagogical-relationship.md) [+M] — instruction changes it
+- [A syllabus that clearly connects service work to course content had the strongest correlation with students' self-reported civic competence in community-based learning courses](../claims/syllabus-service-content-connection-strongest-pedagogical-relationship.md) [+M] — instruction changes it; measured as an outcome of the instruction studied
 - [An open classroom climate fosters adolescents' intention to be an informed voter](../claims/open-classroom-climate-fosters-informed-voter-intention.md) [+W] — instruction changes it
 - [An open classroom climate has a positive impact on adolescents' civic knowledge and appreciation of political conflict, controlling for individual, classroom, school, and district characteristics](../claims/open-classroom-climate-boosts-civic-knowledge-conflict-appreciation.md) [+W] — instruction changes it
 - [Civic-education-focused schooling can boost civic participation in adulthood](../claims/civic-focused-education-boosts-adult-participation.md) [+W] — instruction changes it
@@ -123,7 +123,6 @@ It is related to [social awareness and relationship skills](social-awareness-and
 - [Self-rated internal political efficacy rose more among Maranao adults in barangays that had mobile civic education sessions than in matched comparison barangays](../claims/mobile-civic-sessions-higher-self-rated-political-efficacy.md) [+M] — measured as an outcome of the instruction studied
 - [Stated intent to take part in civic life rose more among Maranao adults in barangays that had mobile civic education sessions than in matched comparison barangays, by less than knowledge did](../claims/mobile-civic-sessions-higher-participatory-intent.md) [+M] — measured as an outcome of the instruction studied
 - [Young athletes who report more prosocial behaviour report less aggressive behaviour and less exposure to violence in sport](../claims/prosocial-behaviour-associated-with-less-aggression-young-athletes.md) [+W] — learners who differ on it differ in outcomes
-- [In one university's community-based learning courses, students' self-reported civic competence was associated with exploring diversity and with a syllabus that clearly connected the service work to course content](../claims/discussion-common-race-political-topics-underused.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Civic Outcomes for Elementary School** (Chi et al., 2006): instruments for civic knowledge, thinking, dispositions and participation in elementary classrooms.

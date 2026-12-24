@@ -38,7 +38,7 @@ The presentation lists examples of co-designed research questions, including "Ho
 
 ## Claims
 
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](../claims/task-value-increases-motivation-and-engagement.md) [+M]
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](../claims/task-value-increases-motivation-and-engagement.md) [+M]
 - [Expected tangible rewards reduce later free-choice engagement with a rewarded task, while verbal praise does not](../claims/rewards-undermine-intrinsic-motivation.md) [+M]
 
 ## Related Elements

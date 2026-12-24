@@ -44,8 +44,9 @@ In the same quasi-experimental study of 131 first-year medical students, ANOVA c
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Concept mapping is effective in improving critical thinking, while problem-based learning is not significantly effective](concept-mapping-effective-pbl-not-significant.md) — the general claim this finding bears on, with the studies behind it
 - [No CCTST sub-scale (inductive, deductive, analysis and interpretation, inference, evaluation and explanation) shows a significant pre-to-post change for peer leaders, and no sub-scale differs significantly between groups](pltl-no-subscale-cctst-change.md) — related
 - [Overall critical thinking scores did not significantly change from pre-test to post-test in either group](integrated-training-no-critical-thinking-gain.md) — related
 - [Standardized pre-to-post quiz change favored SNT over MM by about two-tenths of a standard deviation](z-score-quiz-change-favors-snt-over-mm.md) — related

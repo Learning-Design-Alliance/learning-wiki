@@ -47,6 +47,8 @@ Problems in the article itself, found on checking this page against it: Some pri
 
 ## Related Claims
 
+- [Higher extraneous cognitive load predicted lower post-test scores after controlling for prior knowledge](extraneous-load-predicts-lower-post-test.md) — the general claim this finding bears on, with the studies behind it
+
 - [An irrelevance prompt eliminates the recall cost of seductive details, supporting the diversion explanation](irrelevance-prompt-eliminates-seductive-details-recall-cost.md)
 - [Seductive detail amount did not increase extraneous cognitive load in either study](sd-amount-no-extraneous-load-effect.md) — related
 - [Anger does not mediate the effect of concessive refutation statements on conceptual change or transfer](anger-does-not-mediate-concession-effects.md) — related

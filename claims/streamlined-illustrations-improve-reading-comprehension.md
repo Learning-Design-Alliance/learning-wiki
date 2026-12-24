@@ -43,8 +43,9 @@ LMM on publisher-provided open-ended comprehension questions in the same within-
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Coherence Principle Irrelevant Material Hurts Learning](coherence-principle-irrelevant-material-hurts-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Control experiment suggests streamlined-book effects are not solely due to enhanced text saliency, and replicates the negative gaze-comprehension association](control-experiment-rules-out-text-saliency.md) — related
 - [Beginning readers make more gaze shifts away from text when reading a book with extraneous illustrations than a streamlined version](extraneous-illustrations-increase-gaze-shifts-away-from-text.md) — related
 - [Children most prone to looking away from text and fixating extraneous details gain the most comprehension from the streamlined book](greatest-comprehension-gains-for-attentionally-vulnerable-children.md) — a narrower finding that bears on this claim

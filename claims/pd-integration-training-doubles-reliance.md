@@ -47,7 +47,7 @@ The report cites survey statistics on teacher training and technology reliance i
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does professional development that shows teachers how to use digital tools in their own teaching go with more classroom use of those tools?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **9 distinct studies** (4 associational, 3 qualitative, 1 theoretical, 1 review), `q1`–`q2`, 0 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does professional development that shows teachers how to use digital tools in their own teaching go with more classroom use of those tools?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **13 distinct studies** (6 associational, 3 qualitative, 2 review, 1 theoretical, 1 causal), `q1`–`q3`, 0 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -60,6 +60,10 @@ The report cites survey statistics on teacher training and technology reliance i
 | Tareena Musaddiq 2023 | q2 · associational · r? | i? | [Teachers used Ecree less than intended, and some reported they did not have enough time to](teachers-used-ecree-less-than-intended-lacking-time.md) (qualifies) |
 | [Digital Promise 2018](https://doi.org/10.51388/20.500.12265/52) | q2 · qualitative · r2 | i? | [Interviewed teachers tended to use the tools their district provided, and one technology c](district-provided-tools-single-tool-training.md) (qualifies) |
 | Niess 2018 | q1 · qualitative · r1 | i? | [Case studies of three mathematics teachers in an online TPACK program describe a shift fro](online-tpack-program-shift-student-centered-strategies.md) (supports) |
+| Llorente 2015 | q3 · causal · r2 | i? | [More preschool teachers reported teaching math with technology after getting classroom tec](supplement-teachers-increased-technology-math-teaching.md) (supports) |
+| Sáez-López 2016 | q1 · associational · r2 | i? | [Teachers are more likely to integrate technology into their teaching when they perceive pr](escuela2-teacher-training-alignment-integration.md) (qualifies) |
+| Mahsa Bakhshaei 2020 | q2 · associational · r1 | i? | [Coached teachers more often report that technology use by their students and in their cour](coaching-increases-technology-use-frequency.md) (supports) |
+| [Sanusi 2025](https://doi.org/10.11591/edulearn.v19i4.22026) | q2 · review · r2 | i? | [Supportive coaching had no direct impact on technology integration strategies due to stand](coaching-no-direct-impact-tech-integration.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

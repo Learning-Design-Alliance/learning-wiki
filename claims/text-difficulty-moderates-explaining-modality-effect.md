@@ -42,6 +42,18 @@ Mixed factorial ANCOVA on inference-based questions with learning activity as be
 
 > "However, in line with our hypothesis, we found a significant interaction between learning activity and text difficulty, F(2, 111) = 4.67, p = .011, η²p = .023."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners learn more from explaining aloud than from explaining in writing?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 review), `q2`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Jacob 2019](https://doi.org/10.1016/j.learninstruc.2020.101344) | q3 · causal · r3 | i? | this claim; [After an easier text, oral explaining, written explaining and retrieval practice showed no](low-difficult-text-no-modality-differences.md) (supports) |
+| [Jacob Leonie 2021](https://doi.org/10.1371/journal.pone.0250406) | q3 · causal · r3 | i? | [Explaining did not outperform retrieval on comprehension, failing to replicate prior expla](explaining-did-not-outperform-retrieval-null-replication.md) (counts against) |
+| [Kobayashi 2022](https://doi.org/10.3389/fpsyg.2022.842668) | q2 · review · r2 | i? | [A review reports that giving instructional explanations benefits learning when they are or](modality-challenge-oral-written-explanations.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
@@ -54,4 +66,4 @@ Mixed factorial ANCOVA on inference-based questions with learning activity as be
 - [For a difficult text, the advantage of oral over written explaining on inference questions was statistically mediated by more personal references and then more concepts in the explanations](serial-mediation-social-presence-comprehensiveness.md) — related
 - [Oral explanations contain more personal references and more concepts than written explanations, but not more elaborations](oral-explanations-more-references-concepts.md) — related
 - [Explaining did not outperform retrieval on comprehension, failing to replicate prior explaining effects](explaining-did-not-outperform-retrieval-null-replication.md) — related
-- [Learning benefits of providing instructional explanations appear for oral but not written explanations, challenging the retrieval practice hypothesis](modality-challenge-oral-written-explanations.md) — related
+- [A review reports that giving instructional explanations benefits learning when they are oral but not when they are written, which it sees as a challenge to the retrieval practice hypothesis](modality-challenge-oral-written-explanations.md) — related

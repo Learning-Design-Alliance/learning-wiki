@@ -66,7 +66,6 @@ Problems in the article itself, found on checking this page against it: The stat
 ## Related Claims
 - [In classes taught with argument-based inquiry students took 71% of the talk turns, against 14% in the class taught as usual, though post-test achievement did not differ](absi-conclusion-success-practice.md) — related
 - [No significant difference in achievement between ABSI and control groups on pre-test or post-test scores](absi-control-posttest-no-difference.md) — related
-- [In ABSI-taught lessons, student turn-taking frequency is high (71%) while in conventionally taught lessons it is low (14%), with the teacher dominant in the control group](absi-raises-student-dialogue-share.md) — related
 - [The experimental group's achievement scores rose significantly from pre-test to post-test under the technology-supported program](experimental-group-significant-pretest-posttest-gain.md) — related
 - [Within the experimental group, achievement scores rose significantly from pre-test to post-test after Multiple Intelligence Theory-based instruction](mi-group-pretest-posttest-gain.md) — related
 - [The collocation group's mean score rose from 8.2 to 17.7 while the control group's rose from 8.7 to 11.1](collocation-group-gain-9-5-versus-control-2-4.md) — related

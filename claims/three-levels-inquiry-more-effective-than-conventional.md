@@ -45,6 +45,8 @@ Authors' synthesis of the three independent-samples t-tests in the quasi-experim
 Problems in the article itself, found on checking this page against it: The text and Table 7 disagree on the creating scores (3.93 to 9.32 in the text; 10.26 to 87.89 in the table), and p values above .05 are read as showing non-normal data. The direction of the results is the same throughout.
 
 ## Related Claims
+
+- [In a meta-analysis of six Turkish studies, students taught with the 5E learning model scored much higher on science process skills than students taught traditionally](5e-model-large-effect-science-process-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Free inquiry improves students' creating competence more than conventional teaching](free-inquiry-improves-creating-competence.md) — a narrower finding that bears on this claim
 - [Structured inquiry improves students' analyzing competence more than conventional teaching](structured-inquiry-improves-analyzing-competence.md) — a narrower finding that bears on this claim
 - [Biology education students who used guided inquiry worksheets in plant ecology scored higher on critical and creative thinking post-tests than a class using conventional worksheets](guided-inquiry-worksheets-critical-creative-thinking.md) — related

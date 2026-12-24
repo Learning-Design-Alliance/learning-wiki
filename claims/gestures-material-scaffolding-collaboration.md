@@ -67,7 +67,6 @@ The review attributes, citing Goldin-Meadow and colleagues and Roth's review, th
 - [The authors report that acting out a dance-physics video with gestures and poses helped three students and their teacher understand its physics concepts](bodily-activation-deepened-physics-understanding-digital-performance.md) — related
 - [The diverse perspectives of others profoundly enrich the problem-solving process, while collaboration poses its own challenges](diverse-perspectives-enrich-problem-solving.md) — related
 - [Cognitive offloading via gesture can exceed manipulatives but carries long-term skill costs](cognitive-offloading-gesture-vs-manipulatives.md) — related
-- [Gesturing during explanation reduces cognitive load, freeing resources for a concurrent memory task](gesturing-reduces-cognitive-load-dual-task.md) — related
 - [Newly introduced freewriting eased students’ problems starting writing and supported idea generation and imaginative engagement](freewriting-eases-starting-and-idea-generation.md) — related
 - [Gesturing supports working memory processing by off-loading information to the motor modality](gesturing-offloads-working-memory.md) — related
 - [VR enables collaborative learning through shared virtual spaces regardless of physical location](vr-shared-virtual-space-collaboration.md) — related

@@ -43,8 +43,11 @@ Narrative review reports, citing Crisafio & Cho (n=518), that increasing active 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [TBL students achieve significantly higher post-test final scores than LBL students in medical education](tbl-higher-post-test-scores-than-lbl.md) — the general claim this finding bears on, with the studies behind it
+
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Flipped classrooms are associated with higher learner satisfaction in medical education (pooled SMD = 0.69), with residents showing larger improvement than undergraduates (SMD 1.69 vs 0.37)](flipped-classroom-learner-satisfaction-residents.md) — related
 - [Flipped classroom residents report higher perceived teaching effectiveness in clinical skills, learning interest, self-learning, problem-solving, and team collaboration, but not theoretical knowledge](fc-higher-perceived-effectiveness-domains.md) — related
 - [Flipped classrooms are associated with improved case analysis/problem-solving ability in medical education (pooled SMD = 1.50), though statistical significance was not retained in all leave-one-out analyses](flipped-classroom-case-analysis-problem-solving.md) — related

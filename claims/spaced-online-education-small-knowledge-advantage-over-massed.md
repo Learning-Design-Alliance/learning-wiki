@@ -43,8 +43,9 @@ Meta-analysis (random effects, RevMan) of 9 studies with 1691 participants compa
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Research findings show that various types of learning benefit from spaced study, with demonstrations of these benefits in educational settings](spacing-benefits-diverse-learning-educational-settings.md) — the general claim this finding bears on, with the studies behind it
 - [Spaced digital simulation produces a large improvement in learners' skills compared with massed simulation](spaced-digital-simulation-large-skill-gain-over-massed.md) — related
 - [Spaced online education modestly improves learners' confidence compared with massed online education](spaced-online-education-improves-confidence.md) — related
 - [Spaced online education yields a small advantage in knowledge retention over massed education at follow-up](spaced-online-education-knowledge-retention-advantage.md) — related

@@ -100,6 +100,20 @@ In the second experiment, online workers decided whether to send police or medic
 
 > "However, none of the conditions by race interactions were statistically significant (see Table 5)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does making learners stop, reflect or give their own reasons keep them from accepting wrong AI advice?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 theoretical), `q1`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Ren S 2026](https://doi.org/10.3389/fpsyg.2026.1926110) | q3 · causal · r2 | i? | this claim |
+| [Tao et al. 2026](https://doi.org/10.48550/arxiv.2609.23936) | q3 · causal · r2 | i? | this claim |
+| [Buçinca et al. 2021](https://doi.org/10.1145/3449287) | q3 · causal · r2 | i1 · small effect, d = 0.36; i2 | this claim; [Cognitive forcing interventions benefited participants high in Need for Cognition more tha](nfc-moderates-cognitive-forcing-effectiveness.md) (qualifies) |
+| [Vejandla et al. 2025](https://doi.org/10.1038/s41598-025-30506-3) | q3 · causal · r2 | i? | this claim |
+| [Sander de Jong 2026](https://doi.org/10.48550/arxiv.2609.27726) | q1 · theoretical · r2 | i? | [Reflective strategies such as cognitive forcing, pre-commitment, and uncertainty communica](reflective-strategies-short-term-only-evidence.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 Problems in the article itself, found on checking this page against it: Printed statistics do not fit together. (1) Table 3's behavioural reliance (0.59 open, 0.47 reflection, defined as the share of all AI trials where the final answer matched ChatGPT) cannot hold with 62.4% acceptance of incorrect advice and 72.4% final accuracy when ChatGPT was right on 66.3% of trials: that accuracy needs about 90% agreement with correct advice, so reliance near 0.8. (2) Signed discrepancies are differences of z-scores standardised across the two AI groups, so equal-sized groups must average to zero, but the printed means are -0.22 and -0.02.
@@ -107,6 +121,8 @@ Problems in the article itself, found on checking this page against it: Printed 
 Independent studies show that the kind of intervention matters. Requiring a written reason for each decision lowered acceptance of flawed AI writing suggestions among students, which is the closest match to a reflection prompt. Designs that only delay or gate the advice gave a partial reduction in one online experiment and no reduction in biased decisions in another. None of the three repeats the brief reflection prompt studied here, so its effect still rests on one study.
 
 ## Related Claims
+
+- [Expert annotation found nearly 20% of AI interactions contained a definitively incorrect statement, yet 86% of students accepted the AI explanation](ai-peer-interaction-quality-annotations.md) — the general claim this finding bears on, with the studies behind it
 
 - [Evidence suggests over-reliance on generative AI may negatively affect students' self-regulated learning behaviors, potentially harming retention and transfer to novel contexts](genai-overreliance-harms-self-regulated-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Better awareness calibration co-occurs with lower incorrect-advice acceptance and lower attribution bias, interpreted associationally only](calibration-negatively-associated-overreliance.md) — related

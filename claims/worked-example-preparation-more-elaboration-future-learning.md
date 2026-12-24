@@ -37,7 +37,7 @@ Inga Glogger-Frey, Anne-Katrin Treier, Alexander Renkl. (2022). How preparation-
 
 `q3 · i2` · `causal · r2`
 
-Think-aloud protocols coded by two independent raters (κ = 0.89) during learning of the quality-criteria unit in the CBLE; Table 2 reports elaboration means of 11.25 (worked example) versus 7.50 (inventing), d = .68, supporting that the "worked example group showed more cognitive processes of elaboration".
+Think-aloud protocols coded by two independent raters (κ = 0.89) during learning of the quality-criteria unit in the CBLE (five recordings could not be transcribed, so fewer than the 45 participants were coded); Table 2 reports elaboration means of 11.25 (worked example) versus 7.50 (inventing), d = .68, supporting that the "worked example group showed more cognitive processes of elaboration".
 
 > "During learning, the worked example group showed more cognitive processes of elaboration than the inventing group, BF +0 = 3.608 (see Table 2)."
 

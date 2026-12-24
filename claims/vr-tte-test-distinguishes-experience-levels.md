@@ -63,8 +63,9 @@ Same Bonferroni analysis of the 36-participant test data: the novice-intermediat
 
 ## Discussion
 
-
 ## Related Claims
+
+- [HFPS assessment scores showed moderate-to-strong concurrent criteria validity distinguishing early trainees from faculty, but predictive validity was low and discrimination between training levels was inconsistent](hfps-concurrent-validity-predictive-low.md) — the general claim this finding bears on, with the studies behind it
 - [On a robotic suturing task, completion time, mean force, maximum impulse and force volume differed between novices, intermediates and experts, supporting their use in assessing tissue handling](force-parameters-distinguish-robotic-surgery-experience-groups.md) — related
 - [The complete VR TTE test shows high internal consistency reliability (alpha = .88) and consistent performer performance (ICC r(35) = .81)](vr-tte-test-reliability-alpha-icc.md) — related
 - [The EyeSi Surgical Simulator can differentiate VRS novices from experts, providing construct validity evidence](eyesi-differentiates-novices-from-experts-vrs.md) — related

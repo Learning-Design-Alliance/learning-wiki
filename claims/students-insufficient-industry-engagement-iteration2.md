@@ -43,7 +43,8 @@ Qualitative analysis of student blogs and open-ended survey responses in iterati
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students in design studio courses report high personal motivation and attribute it to world impact, authentic career-relevant work, autonomy and outside collaboration](studio-authentic-motivation-beyond-grades.md) — the general claim this finding bears on, with the studies behind it
 - [In iteration 3, when student teams partnered with start-up entrepreneurs, industry partners rated student conduct highest of the three iterations on 7 of 10 items, but innovation usefulness highest on only 3 of 10](industry-feedback-improved-iteration3.md) — related
 - [Students responded most positively to projects that felt authentic and were organized in a clear sequence with manageable milestones](student-engagement-authenticity-clear-sequence.md) — related

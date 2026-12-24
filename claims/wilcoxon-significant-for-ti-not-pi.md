@@ -43,8 +43,9 @@ Paired samples Wilcoxon test (used instead of the t-test because neither Q1 nor 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [Teacher's instruction yields about twice the normalized gain of peer instruction for a highly challenging pair of similar Lenz's law questions in the authors' protocol](ti-higher-normalized-gain-than-pi-similar-lenz-questions.md) — related
 - [Peers slightly under-mark their comrades' papers while self-assessors over-mark their own](peers-undermark-self-assessors-overmark.md) — related
 - [Primary and middle school students scored higher on an evolution test after four lessons than before, with effect sizes above 0.40 in both tranches and no untaught comparison group](evolution-sow-improve-understanding-large-effect.md) — related

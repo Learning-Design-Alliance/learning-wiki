@@ -44,7 +44,7 @@ After diagnosing learners' sensory styles with Reid's (1987) questionnaire, the 
 
 - [Pairwise comparison shows the NLP group scored about 3.2 points higher than the control group on the reading posttest](../claims/nlp-control-pairwise-mean-difference-reading.md) [+W]
 - [NLP instruction significantly improves ESP reading comprehension of Iranian undergraduate EFL learners](../claims/nlp-instruction-improves-esp-reading-comprehension.md) [+W]
-- [Learning Styles Matching Does Not Improve Learning](../claims/learning-styles-matching-does-not-improve-learning.md) [-S]
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](../claims/learning-styles-matching-does-not-improve-learning.md) [-S]
 
 ## Related Strategies
 

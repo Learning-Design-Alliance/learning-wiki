@@ -63,8 +63,9 @@ Descriptive comparison of the two groups in the summative test: CTA was "descrip
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students learning chemistry with project-based e-learning show higher critical thinking skills than students learning with direct e-learning](pjbel-higher-critical-thinking-than-del.md) — the general claim this finding bears on, with the studies behind it
 - [Pjbf Vs Conventional Multivariate Difference](pjbf-vs-conventional-multivariate-difference.md)
 - [Expert and user validation found the project-based flipped learning media very valid for nursing training](pjbf-media-expert-validation-very-valid.md) — related
 - [Nurses practicing with PjBFL media achieved higher creative thinking than those practicing with conventional online media](pjbf-media-higher-ct-than-conventional.md) — related

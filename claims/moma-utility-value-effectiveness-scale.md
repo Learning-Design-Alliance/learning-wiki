@@ -42,6 +42,20 @@ Cluster-randomized trial with 78 classrooms (N = 1,744 ninth-graders) randomly a
 
 > "Although students reported a decline in their self-reported utility value on average, the intervention groups reported higher utility value 3 months after the intervention compared with the control group."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does an activity about why a subject matters make learners value it more or find it more interesting?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 review), `q2`–`q3`, 3 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Gaspard 2021](https://doi.org/10.1037/edu0000663) | q2 / q3 · causal · r3 | i?; i1 | this claim; [In the prior researcher-delivered efficacy trial, the quotations condition produced strong](moma-efficacy-quotations-beat-text-condition.md) (qualifies); [Higher adherence and lower discipline problems during delivery were associated with more p](adherence-discipline-utility-value-changes.md) (qualifies) |
+| [Linnenbrink-Garcia et al. 2016](https://doi.org/10.1177/2372732216644450) | q3 · review · r3 | i? | [Utility-value writing interventions enhance science interest and grades for students with ](utility-value-writing-intervention-science-interest.md) (qualifies) |
+| [Erickson 2021](https://doi.org/10.1187/cbe.20-08-0164) | q3 · causal · r2 | i? | [Brief written utility-value reflections tended to improve situational interest in introduc](uvr-tended-improve-situational-interest.md) (qualifies) |
+| [Guo 2026](https://doi.org/10.31234/osf.io/srxga_v1) | q2 / q3 · causal · r1 | i2; i?; i0 · negligible (η² = .003) | [A collective generative AI relevance intervention significantly improved high school stude](collective-ai-intervention-improves-relevance-identification-math.md) (supports); [The generative AI relevance intervention did not significantly increase students' interest](ai-relevance-intervention-no-interest-effect.md) (counts against) |
+| [Rochnia M and Gräsel C 2022](https://doi.org/10.3389/feduc.2022.1006079) | q3 · causal · r2 | i0 | [The utility value short intervention (essay writing) added no effect beyond reading exampl](utility-value-essay-intervention-no-additional-effect.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

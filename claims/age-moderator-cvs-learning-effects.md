@@ -43,11 +43,12 @@ The review reports that cross-sectional studies with elementary and secondary sc
 
 ## Discussion
 
-
 ## Learner Variables
 - [Age and Developmental Stage](../learner-variables/age-and-developmental-stage.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Explicit CVS training combined with probe questions increased children's use of unconfounded experimental designs across hands-on phases, with transfer gains sustained in both transfer tasks.](cvs-training-probe-improves-cvs-use.md) — the general claim this finding bears on, with the studies behind it
 - [Older elementary school children outperformed younger children in using the control of variables strategy.](cvs-use-increases-with-grade.md) — related
 - [Explicit instruction plus practice in controlling variables transfers to new materials seven months later, with stronger transfer in older children](control-of-variables-instruction-transfers-seven-months.md) — related
 - [Older children (over 3.5 years) outperformed younger children on the posttest regardless of instructional condition](older-children-outperform-younger-regardless-of-instruction.md) — related

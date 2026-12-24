@@ -60,6 +60,19 @@ Post hoc comparison from the same mixed ANOVA on the rate of correct EI trials. 
 
 > "The coaching group also showed significantly higher rates than the workshop group (Mdiff = 0.26, p = 0.01)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does adding coaching to a workshop do more than the workshop alone?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 quant-synthesis), `q2`–`q3`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Serife Balikci 2026](https://doi.org/10.3390/educsci16050724) | q3 · causal · r2 | i? | this claim |
+| [Niglio de Figueiredo M 2018](https://doi.org/10.1371/journal.pone.0205315) | q3 · causal · r2 | i?; i2 | [Workshop plus coaching produced significant improvements in oncologists' rated communicati](workshop-plus-coaching-changes-oncologist-behavior.md) (qualifies) |
+| [Dana Assakayeva 2025](https://doi.org/10.3390/educsci15121662) | q2 · causal · r2 | i3; i? | [Rural teachers' self-rated digital and instructional competence rose more in a course with](coached-cpd-self-rated-teacher-competence-gain-vs-conventional-training.md) (supports) |
+| [Anita V. Franklin and Mido Chang 2025](https://doi.org/10.3390/educsci15091156) | q3 · quant-synthesis · r2 | i? | [PD modality (workshop only, workshop plus coaching, workshop plus other support) showed no](pd-modality-no-significant-achievement-effect.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -41,6 +41,18 @@ Results of the cross-sectional survey: chi-square tests on the long-term consequ
 
 > "students in the spiral curriculum identified dementia (X21, 148 = 12.57, p < 0.001), second impact (X21, 148 = 8.60, p = 0.003), Parkinsonism (X21, 148 = 14.87, p < 0.001), and CTE (X21, 148 = 8.35, p = 0.004) significantly more frequently than those in the block curriculum"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do students remember more when a curriculum returns to topics in a spiral than when each topic is taught once in a block?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **3 distinct studies** (1 associational, 1 causal, 1 qualitative), `q1`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Fraser S 2019](https://doi.org/10.1186/s12909-018-1439-0) | q2 / q3 · associational · r1 | i? | this claim; [Spiral-curriculum students more often correctly identified that concussion can be caused b](spiral-curriculum-better-concussion-mechanism-knowledge.md) (supports); [No significant difference between spiral and block students in self-rated concussion knowl](no-curriculum-difference-self-rated-knowledge-desire.md) (counts against) |
+| [Maltagliati AJ 2023](https://doi.org/10.1080/10872981.2023.2167258) | q2 · causal · r1 | i? | [USMLE Step 1 class-average scores did not differ significantly between the spiral-curricul](step1-scores-no-significant-class-difference.md) (counts against); [All three classes endorsed neutral confidence in Step 1 preparation and neutral perceived ](neutral-confidence-retention-no-class-differences.md) (counts against) |
+| [Bergman EM 2013](https://doi.org/10.1186/1472-6920-13-152) | q1 · qualitative · r3 | i? | [Senior medical students judge that repetition, not stricter assessment, promotes retention](repetition-not-stricter-assessment-promotes-anatomy-retention.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: Table 2 and the results give Parkinsonism as 47.4% spiral vs 17.1% block; the discussion prints 59% vs 66% (the prolonged-fatigue row), a slip in the article.
 

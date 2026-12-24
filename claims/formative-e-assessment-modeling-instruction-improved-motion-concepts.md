@@ -43,8 +43,9 @@ Single-group embedded experimental study of 34 senior high school students (20 w
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Modeling Instruction is demonstrably effective at teaching physics concepts, developing self-efficacy, enriching notions of the nature of science, and improving traditional problem-solving competence](modeling-instruction-demonstrably-effective-multiple-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Learning physics with the interactive Motion and Vector Analysis software produced higher conceptual understanding than traditional instruction in a quasi-experiment with XI-grade students](interactive-motion-vector-software-improves-conceptual-understanding.md) — related
 - [After instruction, students still had difficulty distinguishing between speed and acceleration when interpreting velocity-time graphs](difficulty-distinguishing-speed-and-acceleration-vt-graph.md) — related
 - [A science learning video integrated with a local MHP plant improves junior high students' concept mastery more than PowerPoint images-narration](mhp-video-improves-concept-mastery-gain.md) — related

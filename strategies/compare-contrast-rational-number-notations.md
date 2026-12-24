@@ -39,7 +39,7 @@ The authors suggest providing students with strategies for explicitly comparing 
 
 ## Claims
 
-- [Erroneous examples improve conceptual understanding by forcing comparison with correct models.](../claims/erroneous-examples-build-conceptual-knowledge.md) [+M]
+- [Comparing incorrect with correct examples can improve understanding more than studying correct examples only, as in one experiment on decimals](../claims/erroneous-examples-build-conceptual-knowledge.md) [+M]
 
 ## Related Patterns
 - [Develop Understanding](../patterns/develop-understanding.md): carries out Explain and refute

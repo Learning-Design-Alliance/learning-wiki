@@ -44,8 +44,9 @@ Subgroup analysis of theoretical knowledge scores by intervention method (TBL al
 
 ## Discussion
 
-
 ## Related Claims
+
+- [TBL outperforms lecture-based learning on short-term cognitive outcomes such as theoretical exam performance](tbl-superior-lecture-short-term-cognitive.md) — the general claim this finding bears on, with the studies behind it
 - [Of 22 included studies on active learning in public health education, 11 used PBL only, 6 used TBL, 3 integrated PBL and CBL, and 2 used CBL only](22-studies-pbl-11-tbl-6-cbl-2-both-3.md) — related
 - [Students in TBL groups report higher satisfaction than students in LBL groups](tbl-higher-student-satisfaction-neurology.md) — related
 - [TBL is associated with higher practical skill scores than LBL in Chinese neurology education (SMD = 1.72)](tbl-higher-practical-skill-scores-neurology-china.md) — related

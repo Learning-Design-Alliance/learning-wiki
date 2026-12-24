@@ -58,11 +58,12 @@ The review reports Risko and Gilbert's caution that "reliance on external tools 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Spatial Ability](../learner-variables/spatial-ability.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Offloading information to external stores is associated with lower memory performance, moderated by awareness of a later test](offloading-associated-with-lower-memory-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Gesturing facilitates thinking by offloading cognition and providing kinesthetic information that can change predictions](gesturing-facilitates-idea-construction.md) — a broader claim this one bears on
 - [Cognitive offloading — using physical external elements to reduce task cognitive demand — improves performance in perception, memory, mathematical thinking, and spatial reasoning](cognitive-offloading-improves-performance-extended-mind.md) — a broader claim this one bears on
 - [Gestures and bodily actions lighten cognitive load and extend mathematical ideas across group members during collaboration](gestures-material-scaffolding-collaboration.md) — related

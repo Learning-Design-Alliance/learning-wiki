@@ -62,8 +62,9 @@ The review reports non-significant effects on GPA in the Aboalshamat RCT and on 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Comprehensive, integrated advising interventions improve progression, academic achievement, and postsecondary degree attainment for postsecondary students](comprehensive-integrated-advising-improves-persistence-and-degree-attainment.md) — the general claim this finding bears on, with the studies behind it
 - [In a standardized faculty-guidance and coaching remediation program, 96% of learners with clinical reasoning deficits passed reassessment](guerrasio-standardized-remediation-reassessment-outcomes.md) — possibly the same claim (merge candidate)
 - [Suh et al. (2019) found a positive but non-significant effect on course passing rate (effect size 0.80) and a negative non-significant effect on final exam score](suh-2019-mixed-achievement-findings.md) — related
 - [Evidence on RJ's impact on academic outcomes is limited and mixed, with graduation-rate gains in one study and no GPA change in another](rj-academic-outcomes-evidence-mixed.md) — related

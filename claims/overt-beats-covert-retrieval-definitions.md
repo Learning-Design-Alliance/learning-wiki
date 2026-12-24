@@ -61,6 +61,20 @@ In the high-powered Experiment 2 (382 undergraduates), for participants who prac
 
 > "Recall was also higher following overt retrieval compared to covert retrieval (M = 0.43, SE = 0.02), t(100) = 5.66, p < 0.001, 95% CI [0.06, 0.14], g av = 0.44."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Must learners write or say each answer, or is thinking it enough?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **5 distinct studies** (5 causal), `q2`–`q3`, 2 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Michelle L. Rivers 2025](https://doi.org/10.1007/s10648-025-10040-4) | q3 · causal · r2 | i2; i1; i3 | this claim; [Overt retrieval also outperforms covert retrieval for key terms, but with a smaller advant](overt-beats-covert-retrieval-key-terms-smaller.md) (supports); [Covert retrieval is the most time-efficient practice strategy, yielding the largest gains ](covert-retrieval-most-efficient-gains-per-minute.md) (qualifies) |
+| [Putnam 2013](https://doi.org/10.3758/s13421-012-0245-x) | q3 · causal · r2 | i1; i? | [Covert retrieval via delayed JOL yielded a weaker testing effect than overt retrieval in E](jol-covert-weaker-with-feedback.md) (supports); [Covert retrieval produces a testing effect equivalent to overt retrieval when covert retri](covert-retrieval-equivalent-testing-effect.md) (counts against) |
+| [Carpenter et al. 2008](https://doi.org/10.3758/mc.36.2.438) | q3 · causal · r2 | i? | [Covert retrieval followed by feedback, with no overt response, is enough to produce a test](covert-retrieval-produces-testing-effect.md) (qualifies) |
+| [Higham 2023](https://doi.org/10.1007/s10648-023-09809-2) | q3 · causal · r2 | i? | [Response format (overt vs. covert retrieval) did not affect final cued recall in spaced re](covert-overt-retrieval-no-effect-spaced-practice.md) (counts against) |
+| Michael 1953 | q2 · causal · r1 | i? | [No significant difference in learning between overt (observable) and covert (mental) pract](overt-covert-practice-no-difference.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

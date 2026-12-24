@@ -43,8 +43,9 @@ Non-randomized controlled trial in the Infection and Immunity module: 134 PA-PBL
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL+LBL significantly increases knowledge scores compared with LBL alone in Chinese medical education](pbl-lbl-increases-knowledge-scores-china.md) — the general claim this finding bears on, with the studies behind it
 - [Students' academic rankings were significantly higher after four PA-PBL sessions than after two](four-pa-pbl-rounds-beat-two-rankings.md) — related
 - [PBL is associated with significantly higher total medical psychology examination scores than traditional lecture-based teaching in China (Hedges' g = 1.510)](pbl-higher-medical-psychology-scores-china.md) — related
 - [Integrated online-PBL-CBL teaching yields higher total theoretical examination scores than traditional lecture-based teaching in breast surgery education](online-pbl-cbl-higher-theoretical-exam-scores-breast-surgery.md) — related

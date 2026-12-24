@@ -45,8 +45,9 @@ DIF analysis using the Mantel-Haenszel procedure and independent t tests of Rasc
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Only eight of 2773 questions (0.29%) in a high-stakes postgraduate medical examination showed notable DIF after multiple-comparison correction, seven with medium and one with large effects](eight-of-2773-questions-notable-dif-mrcpuk.md) — the general claim this finding bears on, with the studies behind it
 - [Item familiarity relates to differential test functioning by gender: males tended to incorporate fewer KCs for unfamiliar taxa, while females tended to incorporate fewer NIs for familiar taxa](item-familiarity-dtf-gender.md) — related
 - [On oral explanation tasks, males used more KCs for animal-taxa items (d = −0.40), and females had significantly more difficulty with the Opossum trait-loss item (d = 0.67)](oral-explanation-gender-dif-opossum.md) — related
 - [No significant gender effects emerged when comparing MC (CINS) and CR (ACORNS) mean performance, though pairwise comparisons suggested females were more frequently ranked higher on CR items](mc-cr-format-gender-comparison.md) — related

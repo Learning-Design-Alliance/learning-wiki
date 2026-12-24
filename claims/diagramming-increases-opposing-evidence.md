@@ -45,11 +45,14 @@ Coded presence/absence of opposing citations in introductions from the three coh
 
 ## Discussion
 
-
 ## Learner Variables
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [EFL students taught paper-and-pencil concept mapping before writing raised their argumentative essay scores significantly on five writing aspects, while the randomly assigned control group did not](concept-mapping-prewriting-improves-efl-argumentative-essays.md) — the general claim this finding bears on, with the studies behind it
+
+- [Groups using the Graphical Debate-tool constructed representations of significantly higher quality than groups using the Textual Debate-tool, for both debate positions.](gd-tool-higher-quality-representations.md) — the general claim this finding bears on, with the studies behind it
 - [The benefits of argument diagramming for citation relevance and opposing evidence are robust across diagramming framework, with no difference between the domain-general and domain-specific frameworks on those measures](diagramming-benefits-robust-across-frameworks.md) — related
 - [Argument diagramming tools increase relevant citations and opposing evidence in college writing, with domain-specific diagrams adding citation validity](argument-diagramming-increases-citations-opposing-evidence.md) — possibly the same claim (merge candidate)
 - [A psychology-specific diagramming framework produces trend-level increases in writing about the validity of supporting citations, compared with no support](psychology-specific-framework-validity-writing.md) — related

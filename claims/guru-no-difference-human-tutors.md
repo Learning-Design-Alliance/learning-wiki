@@ -43,8 +43,9 @@ Tukey-adjusted between-condition contrasts from the logistic mixed model in the 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [ITS significantly outperform large-group human instruction, individual computer-based instruction, and textbooks or workbooks, but not small-group or individual human tutoring](its-beats-large-group-cbi-textbooks-not-human-tutoring.md) — the general claim this finding bears on, with the studies behind it
 - [Scores in the Guru ITS group were significantly higher on immediate and delayed tests than at pre-test in a 9-week biology tutoring study](guru-its-immediate-delayed-gains.md) — related
 - [Both the ITS and human tutoring conditions outperformed classroom-only instruction on immediate and delayed tests](tutoring-beats-classroom-biology.md) — related
 - [In the Human condition, learning scores rose from pre-test to immediate and delayed tests, with gains of similar magnitude to the ITS](human-tutors-immediate-delayed-gains.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students who corrected their mistakes under grade incentives outperformed non-correctors on a related final exam problem
-description: Students who corrected their mistakes under grade incentives outperformed non-correctors on a related final exam problem
+title: "In one class of 19, students who chose to correct their posttest mistakes for grade credit averaged higher on a related exam problem than those who did not (85% against 71%), with no significance test"
+description: "In one class of 19, students who chose to correct their posttest mistakes for grade credit averaged higher on a related exam problem than those who did not (85% against 71%), with no significance test"
 id: ilm-correctors-outperform-non-correctors-final-exam
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Students who corrected their mistakes under grade incentives outperformed non-correctors on a related final exam problem
+# In one class of 19, students who chose to correct their posttest mistakes for grade credit averaged higher on a related exam problem than those who did not (85% against 71%), with no significance test
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In class B, students who corrected their posttest mistakes scored an average of 85% on the final exam problem on addition of angular momentum, versus 71% for students who did not correct their mistakes. [→ Paul Justice 2026](#paul-justice-2026)
+`q2 i?` In class B, students who corrected their posttest mistakes scored an average of 85% on the exam problem on addition of angular momentum, versus 71% for students who did not correct their mistakes. [→ Paul Justice 2026](#paul-justice-2026)
 
 ## Evidence
 
@@ -43,8 +43,8 @@ Observational comparison within class B after the ILM pedagogy: 12 of 19 student
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that incentivizing students to self-diagnose and correct their mistakes before receiving solutions best helped them learn from mistakes](incentivized-self-diagnosis-mistakes-review.md) — the general claim this finding bears on, with the studies behind it
 - [Quantum mechanics classes given grade incentives to correct midterm exam mistakes scored higher than classes without the incentive on the same problems repeated on the final exam](grade-incentives-to-correct-mistakes-improve-final-exam-performance.md) — related
-- [The incentive to correct mistakes had the greatest impact on students who performed poorly on the midterm exam, shrinking the low-high performance gap](mistake-correction-incentive-greatest-benefit-low-performers.md) — related
-- [The incentive to correct mistakes had greater impact on final exam performance of students who had not performed well on the midterm exam](mistake-correction-incentives-benefit-low-performers-most.md) — related
+- [The incentive to correct mistakes had the greatest impact on students who performed poorly on the midterm exam, shrinking the low-high performance gap](mistake-correction-incentives-benefit-low-performers-most.md) — related

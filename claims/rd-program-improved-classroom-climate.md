@@ -45,6 +45,8 @@ Follow-up univariate test from the repeated measures MANCOVA in the quasi-experi
 Problems in the article itself, found on checking this page against it: The teacher-rating effect sizes cannot be right: partial eta = .97 is printed for F(1, 209) = 3.9 (about .02), and .15, .10 and .11 for F = 5.15, 3.72 and 4.07.
 
 ## Related Claims
+
+- [Only three reviewed SEL studies measured classroom-level outcomes, and effects on CLASS-measured classroom environments ranged from moderate to large](sel-classroom-level-class-effects.md) — the general claim this finding bears on, with the studies behind it
 - [A 12-session game-based learning program improves secondary students' perception of classroom climate in socially deprived communities, with post-test differences favoring both experimental groups over the control group](gbl-improves-classroom-climate-znts.md) — related
 - [Perceived drive classroom climate increased from pre-intervention to post-intervention and both follow-ups in the intervention group only](me-us-drive-increased-intervention-only.md) — a narrower finding that bears on this claim
 - [Perceived soothing classroom climate increased from pre-intervention to post-intervention and both follow-ups in the intervention group only](me-us-soothing-increased-intervention-only.md) — a narrower finding that bears on this claim

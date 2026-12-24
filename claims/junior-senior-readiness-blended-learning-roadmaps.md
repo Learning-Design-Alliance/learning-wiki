@@ -62,8 +62,9 @@ A second experience-based conclusion from the same multi-university application:
 
 ## Discussion
 
-
 ## Related Claims
+
+- [After experiencing exclusive e-learning, a majority of Croatian health sciences students preferred a future combination of classroom and e-learning over either alone](students-prefer-blended-future.md) — the general claim this finding bears on, with the studies behind it
 - [SDL and SRL are developmental processes: senior students show more self-directed and self-regulated learning across several reviewed studies](sdl-srl-developmental-processes-pbl.md) — related
 - [Training modality preferences differ by proficiency level: juniors favor box-trainers and theory, intermediates perfused organs and box-trainers, seniors perfused and ex vivo organs](level-stratified-training-modality-preferences.md) — related
 - [First-year dental students showed higher preference for distance learning than their senior students](year-of-study-influences-distance-learning-preference.md) — related

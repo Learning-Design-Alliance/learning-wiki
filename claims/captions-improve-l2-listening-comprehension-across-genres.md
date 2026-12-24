@@ -70,11 +70,11 @@ Review describes Garza (1991): 70 college students learning English and 40 Engli
 
 ## Related Claims
 - [Captions benefit even highly literate adults, improving brand-name memory and lecture content memory](captions-benefit-highly-literate-adults.md) — related
-- [Providing captions of any type improved general listening comprehension of EFL students compared with no captions](captions-any-type-effective-listening.md) — a broader claim this one bears on
+- [Providing captions of any type improved general listening comprehension of EFL students compared with no captions](caption-mode-anova-full-beats-keyword-beats-none.md) — a broader claim this one bears on
 - [Full captions significantly improved EFL learners' general listening comprehension from pre-test to post-test](full-captions-improve-listening-comprehension.md) — a broader claim this one bears on
 - [Keyword captions significantly improved EFL learners' general listening comprehension from pre-test to post-test](keyword-captions-improve-listening-comprehension.md) — a broader claim this one bears on
 - [The no-captions control group also improved significantly in listening comprehension over the treatment period](control-group-listening-gains-without-captions.md) — related
-- [Captioning second-language videos produces large benefits for comprehension and vocabulary acquisition](captioning-second-language-videos-large-benefits.md) — a broader claim this one bears on
+- [Captions improve second-language learners' comprehension and vocabulary from video, by a large amount on average but with wide variation between studies](captioning-second-language-videos-large-benefits.md) — a broader claim this one bears on
 - [Viewing captioned instructional videos significantly improves EFL learners' overall language proficiency compared to viewing without captions.](captions-improve-language-proficiency-efl.md) — a broader claim this one bears on
 - [Bimodal captioned input improved L2 listening skills, generalizing to unfamiliar sentences and speakers (attributed to Charles & Trenkic, 2015)](bimodal-captioned-input-improves-segmentation.md) — a broader claim this one bears on
 - [Between-class accuracy differences were not correlated with performance on listening comprehension tests](accuracy-differences-uncorrelated-listening-comprehension.md) — related

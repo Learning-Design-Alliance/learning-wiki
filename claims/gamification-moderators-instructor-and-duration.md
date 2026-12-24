@@ -63,8 +63,11 @@ Moderator analysis of intervention duration across the interventions. The 1-mont
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In longitudinal studies, activity in gamified settings is high at first and drops once the novelty wears off](gamification-novelty-effect-short-term-gains.md) — the general claim this finding bears on, with the studies behind it
+
+- [In a review's highest-rated studies, all seven that addressed it found that gamification improves intrinsic motivation](gamification-improves-intrinsic-motivation-review.md) — the general claim this finding bears on, with the studies behind it
 - [Interventions lasting one to two months show the largest effect, and effects do not increase consistently with longer duration](ai-effect-duration-one-to-two-months-peak.md) — related
 - [Effect sizes were larger in studies where online and face-to-face conditions differed in curriculum materials and instructional approach (+0.42) than where curriculum and instruction were nearly identical (+0.20; Q = 5.40, p < .05).](curriculum-equivalence-moderates-effect-size.md) — related
 - [Reviewed studies report that application times of gamified strategies were too short to notice significant changes, and researchers recommend larger groups and longer durations](short-application-times-limit-gamification-effects.md) — related

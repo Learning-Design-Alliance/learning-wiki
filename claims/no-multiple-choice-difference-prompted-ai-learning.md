@@ -45,7 +45,7 @@ Same randomized controlled experiment (n = 95). Multiple-choice accuracy means w
 
 ## Related Claims
 
-- [Scaffolding improves learning](scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Prompted AI-supported learning raises overall post-test scores above both slide-based and unprompted AI conditions](prompted-ai-raises-overall-post-test-score.md) — reports the opposite
 - [Theory-guided five-step prompting of AI interaction improves open-ended explanation performance in construction education review, while unprompted AI access alone does not](structured-prompting-improves-open-ended-ai-learning.md) — related
 - [Students rated AI-supported review clearer but less novel than slide-based review, with structured prompting rated slightly higher than unprompted AI on clarity and dependability](prompting-raises-perspicuity-dependability-lowers-novelty.md) — related

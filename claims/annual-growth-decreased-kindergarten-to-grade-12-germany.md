@@ -47,6 +47,5 @@ Same IPD meta-analysis; mathematics learning gains from Kindergarten to Grade 1 
 
 ## Related Claims
 - [Annual mathematics learning gains from Kindergarten to Grade 1 in Germany are considerably larger (ESGrowth = 1.16) than from Grade 1 to 2 (ESGrowth = 0.68)](german-math-gains-kindergarten-grade1-largest.md) — possibly the same claim (merge candidate)
-- [Annual academic growth varies considerably across domains, grade levels, and school types in Germany, implying the same intervention effect would be judged differently by target outcome and population](german-growth-benchmark-heterogeneity.md) — a broader claim this one bears on
-- [Growth benchmarks varied considerably across domains, grade levels, and school types within Germany](growth-benchmarks-heterogeneous-across-domains-grades-school-types.md) — a broader claim this one bears on
+- [Annual academic growth varies considerably across domains, grade levels, and school types in Germany, implying the same intervention effect would be judged differently by target outcome and population](growth-benchmarks-heterogeneous-across-domains-grades-school-types.md) — a broader claim this one bears on
 - [Mean foundational-skills scores rise from fall to spring with the largest gains in kindergarten and grade 1, and growth flattens by grades 2-3](spanish-foundational-skills-fall-to-spring-gain-pattern.md) — related

@@ -44,8 +44,9 @@ Qualitative thematic analysis of semi-structured teacher interviews in the mixed
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Effective CPD programs are tailored to participating teachers' specific needs and grounded in deep understanding of their contexts](cpd-programs-tailored-teacher-needs.md) — the general claim this finding bears on, with the studies behind it
 - [Only 18 percent of U.S. schools strongly agree that their teachers are sufficiently trained to use technology, and half of teachers name lack of training as one of their greatest obstacles](teacher-technology-training-gap.md) — possibly the same claim (merge candidate)
 - [Professional learning on emerging technologies is widely available but misaligned with faculty workload, time, and incentives](professional-learning-misaligned-faculty-workload.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related

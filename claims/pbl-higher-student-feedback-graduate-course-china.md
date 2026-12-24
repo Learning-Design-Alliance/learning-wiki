@@ -42,8 +42,9 @@ Post-course Likert survey (11 items, scored 1-5) of the randomized PBL vs. tradi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL is superior to conventional instruction for skill development and for satisfaction of students and teachers](pbl-superior-skill-development-satisfaction.md) — the general claim this finding bears on, with the studies behind it
 - [Undergraduate medical laboratory students taught with the BOPPPS-PBL model achieved significantly higher summative assessment scores than students taught with traditional methods](boppps-pbl-higher-summative-scores-hematology.md) — related
 - [Dictionary-integrated PBL produced a far higher excellence rate than traditional PBL (22.9% vs 2.9%)](mcd-pbl-higher-excellence-rate.md) — related
 - [In an RCT of trauma orthopedic teaching, PBL combined with virtual simulation produced significantly higher written examination scores than lecture-based teaching (88.48 ± 4.02 vs. 77.04 ± 5.31, p < 0.01)](pbl-virtual-simulation-higher-written-exam-trauma-orthopedics.md) — related

@@ -65,9 +65,9 @@ Same randomized pilot trial; random-effects Condition-by-Time tests on EN-CBM an
 
 ## Discussion
 
-
-
 ## Related Claims
+
+- [Meta-analytic evidence attributes a substantively important positive effect of explicit instruction on mathematics achievement for students with math disabilities](explicit-instruction-positive-effect-math-disabilities.md) — the general claim this finding bears on, with the studies behind it
 
 - [At-risk first graders receiving Fusion showed significantly greater gains than control peers on the proximal conceptual-understanding measure ProFusion, with a large effect](fusion-greater-profusion-gains-large-effect.md) — related
 - [In a large RCT (n = 871), Fusion Reading produced a small significant effect on word reading efficiency (Glass Δ = 0.11) but no significant differences on reading comprehension measures](fusion-striving-readers-rct-small-effects.md) — related

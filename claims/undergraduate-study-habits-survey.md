@@ -82,7 +82,8 @@ Consistent with the flashcard findings, "64% of students" would put aside materi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Most surveyed undergraduates say they test themselves, but many also reread and cram, about half do not space their study, and few quiz themselves in order to learn](learners-underuse-effective-learning-strategies.md) — the general claim this finding bears on, with the studies behind it
 - [Learners misjudge which learning strategies are effective](learners-misjudge-effective-learning-strategies.md) — related
 - [Learning with ChatGPT produced a feeling of knowing that overestimated actual knowledge, which external expert assessment later revealed](overestimated-knowledge-feeling-of-knowing-chatgpt.md) — related

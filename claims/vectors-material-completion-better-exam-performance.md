@@ -65,7 +65,7 @@ Cross-exam comparison of Relevance Index values (Exam 1 RI = 0.6, Exam 2 RI = 0.
 
 ## Related Claims
 - [Completing supplemental math material 1 might benefit PEER students more than WA students, per a marginally significant interaction](math-material1-peer-interaction-tentative.md) — related
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — related
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — related
 - [The positive practice–exam score relationship holds when accounting for education level, though no individual education level differs significantly from the A Levels baseline](doing-exam-score-adjusting-education.md) — a broader claim this one bears on
 - [Offering scaled extra credit is associated with higher completion of supplemental math assignments and reduced PEER/WA completion disparities](scaled-extra-credit-higher-math-completion-reduced-disparity.md) — related
 - [Use of AI-generated homework hints was positively associated with scores on the one exam of three that shared questions with the homework, and not on the other two](ai-hints-aligned-exam-performance-only.md) — related

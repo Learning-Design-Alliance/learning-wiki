@@ -55,7 +55,7 @@ Emotional intelligence is the ability to perceive emotions accurately, use them 
 - [RJ serves a preventative purpose by building students' social and emotional skills, not only responding to offenses](../claims/rj-preventative-social-emotional-skill-building.md) [+W] — instruction changes it
 - [School-based SEL programs promote the development of social and emotional competencies across grade levels](../claims/sel-programs-promote-social-emotional-competencies.md) [+M] — instruction changes it
 - [SEL programs improve social emotional skills](../claims/sel-programs-improve-social-emotional-skills.md) [+S] — instruction changes it
-- [SEL programs reduce disruptive behavior problems and emotional distress and foster prosocial behavior](../claims/sel-programs-reduce-behavior-problems-distress.md) [+M] — instruction changes it
+- [SEL programs reduce conduct problems and emotional distress by small amounts](../claims/sel-programs-reduce-behavior-problems-distress.md) [+M] — instruction changes it
 - [Single-case evidence on FBA-based interventions for social-emotional competence does not reach the threshold for an effectiveness rating](../claims/fba-social-emotional-competence-below-threshold.md) [-M] — instruction changes it
 - [Social and emotional competence can be enhanced through explicit instruction, teaching practices, and curriculum integration](../claims/sel-classroom-approaches-three-types.md) [+M] — instruction changes it
 - [Social and emotional learning programs promote competencies, reduce behavior problems, and improve engagement and achievement, with sustained longer-term benefits](../claims/sel-programs-improve-behavior-engagement-achievement.md) [+M] — instruction changes it

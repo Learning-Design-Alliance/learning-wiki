@@ -8,7 +8,7 @@ from different families read each one and answer whether a learning designer cou
 claim both models would remove is removed; a split vote keeps it, as INCLUSION.md's default is to keep.
 
 Exempt, as in Tier A (2026-11-28): claims from sources a person or the simulator asked for (manifest ids
-drive*, sim*, gap*, reg-, regd-), and claims an observations/ record names.
+drive*, sim*, gap*, reg-, regd-), claims an observations/ record names, and claims in a study table (eval/synthesis/).
 
     python3 scripts/prune_tier_b.py --candidates            # count them; free
     python3 scripts/prune_tier_b.py --judge --sample 300     # judge a random sample (a pilot)
@@ -82,6 +82,11 @@ def candidates():
             exempt.update(Path(p).stem for p in e.get("pages") or [] if str(p).startswith("claims/"))
     for y in (WIKI_ROOT / "observations").glob("*.yaml"):
         exempt.update(re.findall(r"claim:\s*([a-z0-9][a-z0-9-]*)", y.read_text(encoding="utf-8", errors="replace")))
+    # A claim in a study table is evidence a principle or pattern page reaches through the table's general claim, and
+    # it is often the null or contrary result (2026-12-24).
+    for spec in (WIKI_ROOT / "eval" / "synthesis").glob("*.json"):
+        for f in json.loads(spec.read_text(encoding="utf-8"))["findings"]:
+            exempt.update([f["hub"], *(m[0] for m in f["members"])])
     out = []
     for p in (WIKI_ROOT / "claims").glob("*.md"):
         slug = p.stem

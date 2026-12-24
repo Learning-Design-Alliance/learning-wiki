@@ -42,6 +42,18 @@ Within-subjects experiment with 33 Dutch secondary teachers judging anonymous st
 
 > "teachers' judgments were significantly more accurate in condition 2 (diagnostic cues only; B = -2.06, p < 0.001, SE = 0.12, R2 = 0.997) and 3 (mixed cues; B = -0.92, SE = 0.07, p < 0.001; R2 = 0.995) than in condition 1 (non-diagnostic cues only)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do teachers judge what students understand more accurately when they see students' work or other diagnostic evidence?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 review), `q1`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Janneke van de Pol 2024](https://doi.org/10.1007/s11409-024-09383-0) | q3 · causal · r2 | i? | this claim |
+| [Janneke van de Pol 2020](https://doi.org/10.1007/s10648-020-09560-y) | q1 / q3 · review · r2 | i? | [Teachers monitored students' text comprehension more accurately when they judged the value](accurate-cue-manifestation-judgment-improves-teacher-monitoring.md) (qualifies); [Giving teachers access to students' diagrams improves teachers' regulation accuracy but no](teacher-diagram-access-improves-regulation-not-monitoring.md) (qualifies) |
+| [Jan A. A. Engelen 2018](https://doi.org/10.1007/s11409-018-9187-4) | q3 · causal · r2 | i? | [Teachers' intra-individual monitoring accuracy of students' text-by-text learning is not b](teacher-intra-individual-monitoring-accuracy-low-not-improved-by-cue-prompts.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -79,6 +79,18 @@ Multigroup model-invariance testing of the hypothesized mediation model in AMOS;
 
 > "for the males, the path from the interaction of PEET and PEST to Sense of Belonging and the path from SAT to Intent were both nonsignificant (ps ⬎ .5), suggesting that these paths may be a source of noninvariance across the two groups"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do messages that ability is fixed lower the sense of belonging of learners from stereotyped groups?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **3 distinct studies** (1 associational, 1 causal, 1 review), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Good 2012](https://doi.org/10.1037/a0026659) | q2 · associational · r2 | i? | this claim; [Perceived malleable-ability environments buffered women's sense of belonging against perce](malleable-environment-buffers-women-belonging.md) (supports) |
+| [Bauer C and Hannover B 2021](https://doi.org/10.3389/fpsyg.2021.631142) | q3 · causal · r2 | i1; i2 | [The effect of fixed versus malleable organizational excellence messages on students' antic](prototype-match-moderates-excellence-theory-belonging.md) (supports); [Females from negatively stereotyped ethnic minority groups, who do not match the gifted pr](minority-females-lower-belonging-fixed-excellence.md) (supports); [White/Asian males, who fully match the gifted prototype, anticipated higher belonging in t](white-asian-males-higher-belonging-fixed-excellence.md) (qualifies) |
+| [Eunjin Seo 2025](https://doi.org/10.1007/s10648-025-10082-8) | q2 · review · r2 | i? | [Minoritized students reported lower belonging where peers endorsed more fixed mindset beli](minoritized-students-belonging-peer-fixed-mindset.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

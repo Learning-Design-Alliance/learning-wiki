@@ -44,8 +44,9 @@ Descriptive demographic analysis of 27,265 active UDMOOC participants and 4894 D
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Open access does not equalize benefit: MOOCs are disproportionately used by high-SES students, but social-belonging and value-affirmation interventions increased persistence and completion for students from less developed countries](mooc-ses-gap-belonging-intervention.md) — the general claim this finding bears on, with the studies behind it
 - [Completing the UDMOOC significantly increases dementia knowledge scores from pre- to post-course](udmooc-increases-dementia-knowledge-scores.md) — related
 - [The UDMOOC shows an equalising effect: participants with the least dementia exposure gain the most knowledge](udmooc-equalising-effect-least-exposed-gain-most.md) — related
 - [A discussion article on music education asserts that MOOC completion is typically under 10% and that embodied musical learning resists short video lectures and self-graded quizzes](moocs-low-completion-embodied-music-learning.md) — a broader claim this one bears on

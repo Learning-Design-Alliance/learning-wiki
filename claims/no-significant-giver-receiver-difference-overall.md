@@ -43,8 +43,9 @@ LSD post-hoc analysis on the translation test found the giver-receiver differenc
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The quality of feedback students give peers predicts gains in their own work, but no recorded study isolates a causal benefit of the assessor role](peer-assessment-benefits-assessor.md) — the general claim this finding bears on, with the studies behind it
 - [The gloss-giver group outscored the control group on both fill-in-the-blank posttests, but the gloss-receiver group significantly only on the delayed posttest](giver-group-best-fill-in-blank-posttests.md) — reports the opposite
 - [The gloss-giver group made the most favorable vocabulary-learning progress over time compared with the receiver and control groups](giver-group-most-favorable-progress-over-time.md) — reports the opposite
 - [Both giving and receiving marginal L1 glosses improve L2 vocabulary learning on a fill-in-the-blank test relative to no glosses](marginal-l1-glosses-improve-fill-in-blank-vocabulary.md) — related

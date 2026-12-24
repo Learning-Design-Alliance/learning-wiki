@@ -14,7 +14,7 @@ grain_size: course
 # Research-Integrated Teaching
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (22 for, 6 mixed, 2 against) · 23 studies (8 causal, 7 design, 4 qualitative, 2 review, 1 quant-synthesis, 1 associational), `q1`–`q3` · 2 of 23 report an effect size · 30 claims rest on one study
+> **Evidence** · 31 claims (23 for, 6 mixed, 2 against) · 24 studies (8 causal, 7 design, 4 qualitative, 3 review, 1 quant-synthesis, 1 associational), `q1`–`q3` · 2 of 24 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -86,6 +86,13 @@ Ask for three facts when the brief omits them: **what students can already do wi
 | The instructor is new to the design | Consider co-teaching the first run within a pre-structured course; in the co-taught introductory physics course reported in the cited study, a new instructor used research-based instructional practices immediately, and this evidence does not show other courses or subjects | [Co-teaching in a pre-structured course](../claims/coteaching-immediate-reformed-practices.md) [+W] |
 | `online-self-paced`, no supervisor available | Use self-sufficient readings and auto-checked computer exercises for steps 1 and 2, and make the artifact a proposal reviewed against a rubric | untested proposal |
 | `online-instructor-led` with breakout groups | Run guided tasks in groups and collect individual write-ups of the limitation and next step | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does doing real research inside a course build scientific skills more than a traditional lab course?* [CUREs develop students' critical thinking, experimental design, and quantitative analysis skills and provide a more inclusive research environment](../claims/cures-develop-skills-inclusive-environment.md) [+W]
+- *Can research done by students in a course or training programme lead to published papers?* [Student research in the course led to publications in journals, with participating medical students as first authors](../claims/student-research-course-publication-output.md) [+W]
 
 ## Elements and limits
 

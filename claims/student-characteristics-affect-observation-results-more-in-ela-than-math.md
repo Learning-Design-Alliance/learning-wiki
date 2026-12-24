@@ -47,6 +47,6 @@ The report's potential-bias analysis using Measures of Effective Teaching projec
 
 ## Related Claims
 - [Eight of ten dimensions of instructional practice are common across all five examined teacher observation instruments](eight-of-ten-dimensions-common-across-five-observation-instruments.md) — related
-- [Classroom Design Affects Learning Progress](classroom-design-affects-learning-progress.md) — related
+- [In English primary schools, pupils' yearly progress is associated with the physical features of their classrooms](classroom-design-affects-learning-progress.md) — related
 - [English/language arts classes in high-performing CHSRI schools required high academic demand, with high-level skill activities in 21 of 23 observed classes](chsri-classes-high-academic-demand.md) — related
 - [Learner characteristics, class assignment, and WIC benefits significantly predicted persistence in adult literacy classes (Greenberg et al.)](learner-characteristics-predict-adult-persistence.md) — related

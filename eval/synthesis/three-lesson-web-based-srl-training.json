@@ -79,6 +79,70 @@
         [
           "srl-interventions-improve-activity-achievement",
           "+"
+        ],
+        [
+          "planning-prompts-increase-mooc-completion",
+          "+"
+        ],
+        [
+          "epsrl-higher-course-completion-deadline-rate",
+          "~"
+        ],
+        [
+          "commitment-devices-mixed-effectiveness-education",
+          "~"
+        ],
+        [
+          "srl-interventions-raised-exit-quiz-scores-mooc",
+          "+"
+        ],
+        [
+          "personalized-srl-interventions-raised-srl-scores-mooc",
+          "~"
+        ],
+        [
+          "regulatory-support-no-increase-srl-aptitude",
+          "~"
+        ],
+        [
+          "srl-scaffolds-positive-effect-academic-performance",
+          "+"
+        ],
+        [
+          "srl-ivr-posttest-outperformed-nsrl",
+          "+"
+        ],
+        [
+          "srl-cgf-improves-multimedia-knowledge-performance",
+          "+"
+        ],
+        [
+          "mrs-strategy-increased-exam-scores",
+          "~"
+        ],
+        [
+          "yoon-2021-srl-modules-fc-benefits",
+          "+"
+        ],
+        [
+          "multiple-scaffolds-dls-achievement-srl",
+          "~"
+        ],
+        [
+          "srl-interventions-math-overall-score-marginal-focus-score-significant-online-prep-course",
+          "~"
+        ],
+        [
+          "metacognitive-prompts-no-added-benefit-video-modeling",
+          "-"
+        ],
+        [
+          "fcs-vs-fcn-significant-learning-gain",
+          "~"
+        ],
+        [
+          "learning-diary-alone-no-significant-srl-gains-online-math-prep-course",
+          "-"
         ]
       ]
     }

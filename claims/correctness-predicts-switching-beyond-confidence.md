@@ -45,7 +45,7 @@ Counterfactual comparison in the semester-long classroom dataset: the confidence
 
 
 ## Related Claims
-- [Answer switching during peer disagreement is driven by both one's own confidence and the partner's confidence](confidence-predicts-answer-switching.md) — related
+- [When peers disagree, students are more likely to keep their answer when it is correct, when they are more confident and when their partner is less confident](confidence-predicts-answer-switching.md) — related
 - [Answer accuracy rose from pre-discussion to post-discussion across classes and question difficulty levels in one uncontrolled pre-post study](peer-discussion-improves-accuracy-pre-to-post.md) — related
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — a broader claim this one bears on
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — a broader claim this one bears on
 - [Peer pairs co-constructed correct responses in 29% of eligible cases, at a frequency roughly ten times higher than predicted by random guessing.](peer-co-construction-correct-group-response.md) — related

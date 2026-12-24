@@ -140,7 +140,7 @@ actions:
       anchor: Fitting the design to a situation
       quote: Set a task that requires integration, such as an argument about causes, before adjusting layout
     evidence:
-    - claim: argument-writing-task-better-understanding-electronic-text
+    - claim: argument-writing-better-understanding-than-narrative-essay
       marker: +M
       anchor: Fitting the design to a situation
       contrast: causal
@@ -212,7 +212,7 @@ actions:
       quote: Learners are given two windows with no direction | Expect many to close or ignore the second window; direct their
         use explicitly
     evidence:
-    - claim: student-reluctance-two-window-browsers
+    - claim: students-reluctant-two-window-browser
       marker: ~W
       anchor: Fitting the design to a situation
       contrast: causal

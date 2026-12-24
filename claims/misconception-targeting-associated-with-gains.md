@@ -43,8 +43,9 @@ Results of the CINS-abbr linear regression model (Table 5), where both misconcep
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](misconceptions-interfere-with-new-learning.md) — the general claim this finding bears on, with the studies behind it
 - [In a random sample of introductory college biology courses, the weekly frequency of active-learning exercises is not associated with student learning gains on natural selection](active-learning-frequency-no-association-typical-instructors.md) — related
 - [Explaining one's own potentially incorrect ideas can reduce learning, while explaining known-correct content supports it](explaining-own-incorrect-ideas-reduces-learning.md) — related
 - [Learning gains in typical introductory biology courses were modest, and students showed little ability to apply natural-selection knowledge to novel questions](modest-natural-selection-gains-typical-courses.md) — related

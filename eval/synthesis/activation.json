@@ -13,6 +13,42 @@
         [
           "ai-warmups-activate-prior-knowledge-solution-generation",
           "~"
+        ],
+        [
+          "prior-knowledge-questions-improve-reading-comprehension",
+          "+"
+        ],
+        [
+          "prior-knowledge-activation-raises-english-achievement",
+          "+"
+        ],
+        [
+          "knowledge-relevance-and-level-moderate-activation-effects",
+          "~"
+        ],
+        [
+          "pbl-discussion-prior-to-text-increases-free-recall",
+          "+"
+        ],
+        [
+          "topic-preparation-highest-listening-scores",
+          "~"
+        ],
+        [
+          "activation-techniques-outcome-distribution-88-instances",
+          "~"
+        ],
+        [
+          "openers-benefit-partial-understanding-students",
+          "~"
+        ],
+        [
+          "problem-analysis-facilitates-text-recall",
+          "+"
+        ],
+        [
+          "prior-knowledge-text-connections-related-to-growth",
+          "+"
         ]
       ]
     },
@@ -59,6 +95,10 @@
         [
           "strong-acquisition-tasks-improve-internalization",
           "~"
+        ],
+        [
+          "advance-organizers-retention-college-students",
+          "+"
         ]
       ]
     },
@@ -108,6 +148,34 @@
         ],
         [
           "condition-multivariate-effect-posttest-effort",
+          "+"
+        ],
+        [
+          "pre-testing-effect-trained-questions-latimier",
+          "+"
+        ],
+        [
+          "prequestions-postquestions-beat-restudy-children-exp1",
+          "+"
+        ],
+        [
+          "prequestioning-effect-environmental-chemistry",
+          "+"
+        ],
+        [
+          "prequestioning-null-climate-change-topic",
+          "~"
+        ],
+        [
+          "errorful-learning-no-benefit-equated-time-trivia",
+          "-"
+        ],
+        [
+          "related-question-guessing-no-benefit-over-short-reading",
+          "~"
+        ],
+        [
+          "pretesting-enhances-learning-mc-beats-cued-recall",
           "+"
         ]
       ]
@@ -167,6 +235,66 @@
         [
           "belief-consistent-facts-better-recognized",
           "~"
+        ],
+        [
+          "refutation-text-moderate-overall-effect",
+          "+"
+        ],
+        [
+          "refutation-texts-greater-conceptual-change-than-standard",
+          "+"
+        ],
+        [
+          "refutation-texts-combined-score-advantage",
+          "+"
+        ],
+        [
+          "refutational-text-light-conceptual-change-fifth-grade",
+          "+"
+        ],
+        [
+          "biology-cc-interventions-large-effects-refutational-text-best",
+          "+"
+        ],
+        [
+          "conceptual-change-texts-concept-maps-beat-traditional-air-pressure-posttest",
+          "+"
+        ],
+        [
+          "cct-posttest-favors-experimental-group",
+          "+"
+        ],
+        [
+          "tecct-greater-conceptual-change-than-traditional",
+          "+"
+        ],
+        [
+          "personalized-refutation-text-conceptual-change-misconception-holders",
+          "~"
+        ],
+        [
+          "refutation-expository-short-term-fraction-gains",
+          "-"
+        ],
+        [
+          "energy-knowledge-gains-maintained-regardless-of-text-type",
+          "-"
+        ],
+        [
+          "misconception-targeting-associated-with-gains",
+          "+"
+        ],
+        [
+          "refutation-texts-explanation-knowledge-revision-adults",
+          "+"
+        ],
+        [
+          "refutation-texts-no-tf-effect",
+          "-"
+        ],
+        [
+          "refutation-text-think-sheet-compensate-misconception-comprehension",
+          "+"
         ]
       ]
     },
@@ -233,6 +361,66 @@
         [
           "prior-knowledge-not-related-to-performance",
           "-"
+        ]
+      ]
+    },
+    {
+      "hub": "problem-analysis-facilitates-text-recall",
+      "question": "Does discussing a problem before reading help learners remember the text?",
+      "members": [
+        [
+          "pbl-discussion-prior-to-text-increases-free-recall",
+          "+"
+        ],
+        [
+          "pbl-recall-benefit-general-not-explanation-specific",
+          "+"
+        ],
+        [
+          "pbl-discussion-no-increase-in-immediate-inferences",
+          "~"
+        ],
+        [
+          "elaboration-prior-knowledge-interaction-immediate-recall",
+          "~"
+        ],
+        [
+          "elaboration-without-prior-knowledge-harms-recall",
+          "~"
+        ],
+        [
+          "no-main-effect-of-elaboration-on-recall",
+          "~"
+        ],
+        [
+          "explaining-during-discussion-improves-delayed-recall",
+          "~"
+        ],
+        [
+          "prior-knowledge-activation-little-effect-on-retention",
+          "~"
+        ],
+        [
+          "elaboration-with-prior-knowledge-beats-elaboration-without",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "knowledge-relevance-and-level-moderate-activation-effects",
+      "question": "Does it matter which prior knowledge the activity brings to mind?",
+      "members": [
+        [
+          "relevance-irrelevant-knowledge-hampers",
+          "+"
+        ],
+        [
+          "relevant-not-breadth-prior-knowledge-activation",
+          "+"
+        ],
+        [
+          "prior-knowledge-activation-little-effect-on-retention",
+          "~"
         ]
       ]
     }

@@ -43,11 +43,12 @@ Momentary time-sampling observation (2-second sweeps with an in-ear metronome, b
 
 ## Discussion
 
-
 ## Learner Variables
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — the general claim this finding bears on, with the studies behind it
 - [Physically active learning weeks increase children's cumulative weekly step counts compared with non-active learning weeks](pal-increases-weekly-steps.md) — related
 - [PAL lessons elicit moderate-to-vigorous heart-rate responses (73% HRmax) versus very light-to-light intensity in NAL lessons (51% HRmax)](pal-moderate-vigorous-heart-rate.md) — related
 - [PAL produces no difference in academic outcomes compared with NAL, though teaching raised scores in both conditions](pal-no-academic-difference.md) — related

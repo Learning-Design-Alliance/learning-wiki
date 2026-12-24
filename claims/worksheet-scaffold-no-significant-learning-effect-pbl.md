@@ -43,8 +43,11 @@ Randomized quasi-experiment in which 17 PBL classes (N = 241) were assigned to w
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Computer-based scaffolding improves cognitive outcomes in problem-based learning in STEM education with an overall effect of g = 0.385](cbs-pbl-stem-overall-effect-g-0-385.md) — the general claim this finding bears on, with the studies behind it
+
+- [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Second-year students' prior PBL experience may reduce reliance on worksheet scaffolds](prior-pbl-experience-reduces-worksheet-reliance.md) — related
 - [Control group scored significantly higher than worksheet group on raw post-test, driven by pre-existing knowledge differences](raw-posttest-advantage-control-group-pretest-difference.md) — possibly the same claim (merge candidate)
 - [Multi-agent scaffolding showed no significant difference from the structured control in binary diagnostic accuracy or worksheet completion](no-diagnostic-accuracy-difference.md) — related

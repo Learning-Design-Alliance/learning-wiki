@@ -43,8 +43,9 @@ OLS regression on exam and student record data from 741 first-year accounting st
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Sixth graders using a web annotation tool scored higher than paper-and-pen classes when they could see classmates' annotations, with no reliable difference detected before sharing was added](annotation-tool-effect-only-with-sharing.md) — the general claim this finding bears on, with the studies behind it
 - [Tablet-supported annotation and sharing is associated with lower performance on theoretical, extended-response exam questions](tablet-annotation-lower-theoretical-performance.md) — reports the opposite
 - [The tablet intervention appears to have motivated students to focus on procedural rather than theoretical homework exercises](tablet-motivates-procedural-focus.md) — related
 - [Step-by-step automated annotations accelerated correction of procedural misconceptions, with intervention students rectifying fundamental errors weeks before control peers](automated-annotations-accelerate-misconception-correction.md) — a narrower finding that bears on this claim

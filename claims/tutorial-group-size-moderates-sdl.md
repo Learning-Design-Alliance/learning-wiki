@@ -52,7 +52,7 @@ Review reports Lohman and Finkelstein's pretest–posttest comparison of small, 
 - [Staff-tutored tutorial groups achieve slightly but significantly higher marks than peer-tutored groups in problem-based learning](staff-tutoring-small-achievement-advantage-pbl.md) — related
 - [Student tutors are rated as more cognitively congruent than staff tutors in problem-based tutorial groups](student-tutors-more-cognitively-congruent-than-staff.md) — related
 - [No differences between student and staff tutors in focus on cooperation among group members](no-difference-tutor-cooperation-orientation.md) — related
-- [Project-based learning improves achievement](project-based-learning-improves-achievement.md) — related
+- [Project-based learning raises achievement on average in a meta-analysis and slightly in one large US trial, but a large English trial found no reliable effect](project-based-learning-improves-achievement.md) — related
 - [AI-supported PBL students reported higher computational thinking on a self-report scale than traditional-lecture students, controlling for pretest scores](ai-pbl-higher-posttest-computational-thinking.md) — related
 - [A scoping review reports that PBL and active learning support self-directed learning while lectures and tests do not, though evidence is inconsistent](pbl-promotes-sdl-lectures-deter.md) — related
 - [Higher SDL ability is reported when students work in small groups with peers and an educator rather than one-on-one](small-groups-peers-educator-higher-sdl.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Efforts to eradicate implicit bias with OSCE training have been unsuccessful
-description: Efforts to eradicate implicit bias with OSCE training have been unsuccessful
+title: "A commentary asserts, citing earlier work and giving no new data, that training for objective structured clinical examinations has not eradicated implicit bias"
+description: "A commentary asserts, citing earlier work and giving no new data, that training for objective structured clinical examinations has not eradicated implicit bias"
 id: implicit-bias-eradication-osce-training-unsuccessful
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Efforts to eradicate implicit bias with OSCE training have been unsuccessful
+# A commentary asserts, citing earlier work and giving no new data, that training for objective structured clinical examinations has not eradicated implicit bias
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
@@ -43,8 +43,9 @@ The commentary asserts, citing prior analyses including an examiner-bias study o
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Experimental DEI interventions produce modest but statistically significant decreases in implicit and explicit bias and positive changes in behavior](dei-interventions-modest-significant-bias-reductions.md) — the general claim this finding bears on, with the studies behind it
 - [In culturally discordant OSCE encounters, stereotype activation can influence decision-making and the judgments reached regardless of whether performances are stereotypical](cultural-discordance-stereotype-activation-osce-judgments.md) — related
 - [OSCEs provide standardized, objective practical assessment but carry high organizational effort and scenario-preparation risks](osce-advantages-limitations-ultrasound.md) — related
 - [OSCE examiners show activation of Asian stereotypes on a lexical decision task, responding faster to Asian-stereotypical than neutral words regardless of whether they viewed stereotype-consistent or stereotype-inconsistent performances](examiners-activate-asian-stereotypes-ldt.md) — related

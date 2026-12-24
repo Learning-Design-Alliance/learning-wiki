@@ -43,8 +43,9 @@ System-design test within the FACET multi-agent pipeline, reported in the Multi-
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Iterative generate-then-refine with multi-axis critiques raises the share of generated simulations that pass all of the system's own critiques from 3.5% after first generation to 69.3% after 10 improvement rounds](generate-then-refine-raises-usable-simulations-3-5-to-69-3.md) — the general claim this finding bears on, with the studies behind it
 - [Agent-based evaluation of FACET-generated worksheets returns consistently high, stable ratings across four learner profiles and ten iterations](facet-agent-evaluation-high-stable-ratings.md) — related
 - [GenAI content generation requires iterative refinement, accurate training material, and pre-processing of image-heavy reference data](genai-content-generation-iterative-refinement-accuracy.md) — reports the opposite
 - [GenAI use involves substantial hidden labor of prompting, verification, and correction that remains invisible in productivity evaluation](genai-hidden-verification-labor-invisible.md) — related

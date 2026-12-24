@@ -44,8 +44,9 @@ Class-assigned trial, repeated teacher ratings: for physical, verbal and relatio
 
 ## Discussion
 
-
 ## Related Claims
+
+- [SEL programs reduce conduct problems and emotional distress by small amounts](sel-programs-reduce-behavior-problems-distress.md) — the general claim this finding bears on, with the studies behind it
 - [Sel Program Increases Teacher Observed Emotion Recognition Ages 5 9 Poland](sel-program-increases-teacher-observed-emotion-recognition-ages-5-9-poland.md)
 - [Sel Program Increases Teacher Observed Constructive Anger Expression Ages 5 9 Poland](sel-program-increases-teacher-observed-constructive-anger-expression-ages-5-9-poland.md)
 - [Teacher-observed aggression fell and emotion recognition rose over a few months in both program and control classes of children aged 5–9](teacher-observed-aggression-falls-emotion-recognition-rises-over-time-both-groups-ages-5-9.md) — related

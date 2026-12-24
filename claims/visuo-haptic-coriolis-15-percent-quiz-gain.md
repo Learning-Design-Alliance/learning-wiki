@@ -51,4 +51,4 @@ Quasi-experiment with 24 undergraduates in Principles of Physics I divided into 
 - [94% of participating students gave positive comments on the effectiveness of the physics simulation](student-feedback-94-percent-positive.md) — related
 - [Haptic simulator trials more frequently show superior accuracy outcomes when force-feedback and structured guidance are included](haptic-simulator-force-feedback-accuracy-gains.md) — a broader claim this one bears on
 - [The article reports, citing prior systematic review evidence, that haptic-enhanced VR simulation is significantly more effective than simulation without haptics for surgical skill training, particularly in novices](haptic-enhanced-vr-more-effective-skill-training.md) — a broader claim this one bears on
-- [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) — related
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](physical-experience-enhances-science-learning.md) — related

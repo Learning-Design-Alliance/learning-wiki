@@ -43,8 +43,9 @@ The overview authors prepared plain language summaries for 37 teaching strategie
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Retrieval Practice Improves Transfer](retrieval-practice-improves-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Retrieval practice improves long-term retention](retrieval-practice-improves-retention.md) — related
 - [No testing effect was found for acquiring problem-solving skills through worked example study across eight experiments](testing-effect-absent-worked-example-study.md) — reports the opposite
 - [Across eight delayed-test comparisons, testing after worked examples showed only a small, non-significant advantage over restudy (d = 0.19, p = .076)](small-scale-meta-analysis-testing-restudy-imprecise.md) — related

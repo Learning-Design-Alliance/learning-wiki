@@ -43,8 +43,9 @@ The article's weekly-and-monthly-review findings report that "classes that had w
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one classroom comparison, classes with an exam every day got better grades and lost fewer students than classes with only a few exams](frequent-exams-better-outcomes-leeming.md) — the general claim this finding bears on, with the studies behind it
 - [Replacing weekly recitation quizzes with peer reflection activities did not adversely affect the PR group's exam performance](peer-reflection-without-quizzes-not-harmful.md) — related
 - [Full engagement with weekly Smartwork active-learning quizzes is associated with significantly higher marks on class test, exam, coursework and overall module performance](full-engagement-smartwork-higher-performance-all-assessments.md) — related
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — a broader claim this one bears on

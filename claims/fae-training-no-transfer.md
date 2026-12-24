@@ -43,8 +43,9 @@ A 2 (Test Moment) x 2 (Context) x 2 (Training) mixed ANOVA on the FAE out-contex
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Brief lessons on cognitive biases and ways to counter them are reported to reduce bias for at least two to three months](brief-bias-education-reduces-bias-for-months-review.md) — the general claim this finding bears on, with the studies behind it
 - [Critical-reflective thinking training reduces the tendency to commit the fundamental attribution error on in-context measurements during murder case two](training-reduces-fae-in-context.md) — related
 - [Training in critical-reflective thinking produced no change on the Cognitive Reflection Test](no-crt-effect-of-training.md) — related
 - [Contrasting examples, correct examples, erroneous examples, and practice problems produced no differences in learning gains or transfer of unbiased-reasoning skills](no-condition-differences-ct-practice-formats.md) — related

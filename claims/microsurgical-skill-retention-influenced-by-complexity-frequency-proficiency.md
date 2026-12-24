@@ -48,7 +48,7 @@ Narrative mini-review synthesis of the skill-retention literature, reporting tha
 - [Trainees proficient in vessel anastomosis after a microsurgical course may show measurable skill decline within weeks to months without reinforcement](anastomosis-proficiency-declines-weeks-to-months.md) — a narrower finding that bears on this claim
 - [The proficiency-based training program is resistant to skills decay over 3-5 weeks for both training approaches](proficiency-based-training-resistant-skills-decay.md) — related
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — related
-- [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — related
+- [A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed](cpr-skills-decay-3-6-months.md) — related
 - [Resuscitation skills deteriorate after one-day HBB workshops, and ongoing low-dose high-frequency practice maintains skills and is associated with reduced mortality](skills-decay-after-workshop-low-dose-high-frequency-practice.md) — related
 - [Among first-year MBBS students, mean DOPS skill scores were comparable at one month but worse at six months and one year than immediately after BLS training, in a single-group pre-post study](bls-skill-retention-one-month-decay-six-months-one-year.md) — related
 - [Improved one-year ratings cannot be attributed to SBPT retention because superimposed clinical training likely masked skill decay](delayed-gains-confounded-by-clerkship-training.md) — related

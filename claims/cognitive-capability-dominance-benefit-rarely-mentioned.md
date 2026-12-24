@@ -65,6 +65,8 @@ Benefit-of-use coding of direct strategy promotion instances showed most lacked 
 Problems in the article itself, found on checking this page against it: Two figures in the text contradict the tables: "29 out of the 78 tasks" should be 29 of 107 (Table 6: 78 tasks had no choice), and "85.5% of the total 38" explicit-strategy instances is 34 of 38, 89.5%, in Table 8. The quotations on the pages keep the article's wording.
 
 ## Related Claims
+
+- [Explicit instruction of SRL strategies is rare among primary teachers in both an iSELF-trained group and an untrained control group](explicit-srl-instruction-rare-primary-teachers-both-conditions.md) — the general claim this finding bears on, with the studies behind it
 - [Direct SRL promotion in observed classrooms was dominated by implicit strategy instruction, metacognitive support, and metacognitive reflection, with explicit strategy instruction rare](implicit-strategy-instruction-dominates-direct-srl-promotion.md) — related
 - [AI's direct impact on SRL concentrates on metacognitive and cognitive aspects while motivation remains underexplored](ai-srl-impact-metacognitive-cognitive-motivation-underexplored.md) — related
 - [SRL interventions combining metacognitive, cognitive, and motivational components were most frequent and, per the authors, had the greatest impact](mixed-srl-strategy-interventions-greatest-impact.md) — related

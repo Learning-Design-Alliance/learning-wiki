@@ -43,7 +43,8 @@ Pearson product moment correlations computed within the online sections (n = 69)
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In asynchronous online courses, students who interacted more often had higher posttest scores or grades, though not in every case](interaction-quantity-correlates-posttest-online-groups.md) — the general claim this finding bears on, with the studies behind it
 - [Undergraduate students in online sections using asynchronous peer text discussion scored significantly higher on course exams than students in a classroom section using synchronous lecture-discussion (d = 0.66)](asynchronous-discussion-online-sections-higher-exam-scores.md) — related
 - [Engagement with online quizzes is associated with higher practical exam scores](quiz-engagement-linked-to-practical-exam.md) — related

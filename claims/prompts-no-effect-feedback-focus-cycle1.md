@@ -43,8 +43,13 @@ Piecewise multilevel regressions on the Cycle 1 feedback-focus dimensions of tea
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback provision support improves quality of feedback provision (g = 0.72) and quality of feedback reception (g = 0.69) but not subject-matter-related knowledge](provision-support-improves-both-process-qualities.md) — the general claim this finding bears on, with the studies behind it
+
+- [Coached peer review improves the specificity of reviewer comments and receivers' uptake of feedback](coached-peer-review-improves-comment-quality-and-uptake.md) — the general claim this finding bears on, with the studies behind it
+
+- [Students trained to give feedback wrote a higher percentage of comments with traits of high-quality feedback than untrained students, though no test of the difference is reported](feedback-guide-increases-spark-trait-presence.md) — the general claim this finding bears on, with the studies behind it
 - [In Cycle 2, strategy instruction combined with prompts did not change the focus of peer feedback](strategy-instruction-no-effect-feedback-focus-cycle2.md) — related
 - [In a randomized trial of SRL interventions in an online mathematics preparation course, group and time interacted significantly on SRL knowledge, self-efficacy and the SRL overall score, with Group TDP (training + diary + peer feedback) showing the most prominent gains](srl-web-training-peer-feedback-group-by-time-interaction-online-math-prep.md) — related
 - [In Cycle 2, strategy instruction combined with prompts reduced praise comments and increased problem diagnosis comments in peer feedback](strategy-instruction-reduced-praise-increased-diagnosis.md) — related

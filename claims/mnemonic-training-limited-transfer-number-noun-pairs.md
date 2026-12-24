@@ -43,8 +43,9 @@ A series of Group × Session ANOVAs on a cognitive test battery spanning percept
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A meta-analysis found a large pooled effect of the method of loci on immediate serial recall compared with rehearsal in adults (d = 0.88), but with strong publication bias and small-study effects](mol-large-effect-immediate-serial-recall-adults.md) — the general claim this finding bears on, with the studies behind it
 - [22-day digit-image mnemonic training improves children's short-term digit memory relative to a no-contact control group](mnemonic-training-improves-children-digit-memory.md) — related
 - [Cognitive training gains are maintained or further enhanced at two-month follow-up](act-cognitive-gains-sustained-follow-up.md) — related
 - [Multitasking training transferred to untrained working memory and sustained attention tasks in older adults, unlike control training](multitasking-training-transfers-working-memory-sustained-attention.md) — related

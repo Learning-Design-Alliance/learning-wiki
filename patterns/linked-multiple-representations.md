@@ -14,7 +14,7 @@ grain_size: lesson
 # Linked Multiple Representations
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (18 for, 7 mixed, 4 against) · 22 studies (8 design, 4 causal, 4 qualitative, 3 review, 2 theoretical, 1 associational), `q1`–`q3` · 4 of 22 report an effect size · 28 claims rest on one study
+> **Evidence** · 32 claims (20 for, 8 mixed, 4 against) · 24 studies (8 design, 5 causal, 4 qualitative, 3 review, 2 theoretical, 1 quant-synthesis, 1 associational), `q1`–`q4` · 6 of 24 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -84,6 +84,16 @@ Ask for three facts when the brief omits them: **how well learners can already r
 | The class works in pairs or small groups on `classroom` devices | Have each partner commit to a prediction before comparing, then reconcile mismatches together | untested proposal |
 | `online-instructor-led` with breakout rooms | Share the simulation screen, collect predictions in a poll or shared document, then run the change for the whole group | untested proposal |
 | The aim is a `procedure` such as computing from a formula, or a high-stakes recall test | Use direct practice instead; the pattern targets conceptual coordination | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does adding a second representation of the same idea help, and when?* [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](../claims/multiple-representations-improve-learning.md) [~M]
+- *Do learners need help connecting several representations before the extra ones pay off?* [Learning with more than two representations raised performance over two representations when instructional support was given, but not without it](../claims/mer-benefits-depend-on-instructional-support.md) [~M]
+- *Does linking a graph live to a real or simulated motion improve learners' understanding of motion graphs?* [Embodied learning environments using students' own motion immediately linked to its graphical representation are most effective in terms of learning outcomes for graphing motion](../claims/immediate-own-motion-most-effective-graphing-motion.md) [+W]
+- *Does teaching with software that links figure, graph and formula live raise maths and physics understanding over the usual teaching?* [Students in intact classes taught with GeoGebra-supported instruction scored higher in geometry achievement than conventionally taught classes, with a small difference](../claims/geogebra-instruction-higher-geometry-achievement.md) [+M]
+- *Do students find it hard to translate between, or work across, two representations of the same thing?* [Students answered questions requiring coordination of two or more representations less accurately than questions answerable from a single representation](../claims/coordination-of-two-representations-correctless.md) [-W]
 
 ## Elements and limits
 

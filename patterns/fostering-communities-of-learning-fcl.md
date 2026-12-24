@@ -21,7 +21,7 @@ sources:
 # Fostering Communities of Learning (FCL)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 56 claims (36 for, 19 mixed, 1 against) · 69 studies (29 causal, 17 quant-synthesis, 12 review, 6 qualitative, 3 theoretical, 2 associational), `q1`–`q4` · 22 of 69 report an effect size · 41 claims rest on one study
+> **Evidence** · 59 claims (38 for, 20 mixed, 1 against) · 72 studies (31 causal, 17 quant-synthesis, 13 review, 6 qualitative, 3 theoretical, 2 associational), `q1`–`q4` · 23 of 72 report an effect size · 44 claims rest on one study
 
 ## Description and scope
 
@@ -108,6 +108,11 @@ Do not rank Fostering Communities of Learning against direct instruction, cooper
 - *Does preparing to teach a part, and then teaching it, improve the teaching learner's own understanding?* [Learning By Teaching Improves Tutor Learning](../claims/learning-by-teaching-improves-tutor-learning.md) [+M]
 - *Which structure matters: group rewards tied to each member's learning, assigned roles, or interdependence of any kind?* [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](../claims/cooperative-learning-group-rewards-and-individual-accountability.md) [+M]
 - *Does modelling strategies and handing the lead to learners improve reading comprehension, and on which measures?* [Reciprocal Teaching Improves Reading Comprehension](../claims/reciprocal-teaching-improves-reading-comprehension.md) [+M]
+- *Does the jigsaw method raise achievement over ordinary or individual teaching?* [The jigsaw classroom overall leads to positive effects, but findings vary depending on the academic subjects and psychosocial variables measured](../claims/jigsaw-overall-positive-effects-vary-by-subject-and-variable.md) [~W]
+- *Do students taught with jigsaw still know more weeks or months later?* [Jigsaw cooperative learning produces greater knowledge retention than lecture-based teaching in delayed testing](../claims/jigsaw-greater-retention-vietnam-mae.md) [+W]
+- *Does jigsaw raise students' motivation, engagement or attitude to the subject?* [Post-intervention academic motivation was significantly higher for dental students taught with the jigsaw method than for those taught with tutorials, with no baseline difference between groups](../claims/jigsaw-tutorial-academic-motivation-postintervention.md) [+M]
+- *What do students find hard or dislike about jigsaw?* [Students also reported disadvantages of the jigsaw technique, most often that it is time consuming and boring](../claims/student-reported-jigsaw-disadvantages-time-consuming.md) [-W]
+- *Does having a class review its own shared inquiry deepen what the community and its members learn?* [In one study of four classes, the class using portfolios guided by knowledge-building principles scored higher on a 300-word essay than the other three](../claims/portfolio-principles-higher-conceptual-understanding.md) [+W]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -254,7 +259,7 @@ FCL is strongest when the curriculum can be organized around sustained inquiry a
 
 ### Claims
 #### Supporting
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M]
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M]
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [~S]
 - [Self-monitoring improves self-regulation and supports better learning decisions.](../claims/self-monitoring-improves-self-regulation.md) [~M]
 #### Contradicting
@@ -362,7 +367,7 @@ Two documented variants differ in when specialization happens. In the original v
 - [Learning By Teaching Improves Tutor Learning](../claims/learning-by-teaching-improves-tutor-learning.md) [+M]
 #### Supporting
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [~S]
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M]
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M]
 - [Self-monitoring improves self-regulation and supports better learning decisions.](../claims/self-monitoring-improves-self-regulation.md) [~M]
 #### Contradicting
 - [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](../claims/chunking-reduces-working-memory-load.md) [~S]

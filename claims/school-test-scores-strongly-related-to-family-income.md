@@ -55,7 +55,7 @@ Observational analysis of 2019 data for Illinois schools plotted in Figure 1, re
 | [Kuhfeld 2019](https://doi.org/10.3102/0013189x20931078) | q2 · associational · r2 | i? | [Achievement gaps between high-poverty and low-poverty schools at kindergarten entry narrow](school-poverty-entry-gaps-narrowed-2010-2017.md) (qualifies) |
 | Lemke 2023 | q2 · associational · r2 | i? | [Economically disadvantaged, English learner, special education, Black, and Hispanic studen](student-group-early-literacy-disparities.md) (supports) |
 | Mariann Lemke 2023 | q2 · associational · r2 | i? | [Risk identification varies by grade and student group: kindergarten and grade 3 students w](risk-varies-by-grade-and-student-group.md) (supports) |
-| Lemke 2025 | q2 · associational · r2 | i? | [Students from low income, English learner, special education, and several racial/ethnic gr](massachusetts-k3-risk-inequities-student-groups.md) (supports) |
+| Lemke 2025 | q2 · associational · r2 | i? | [In one statewide analysis, students from low-income backgrounds were 2.5 times as likely a](massachusetts-k3-risk-inequities-student-groups.md) (supports) |
 | Hanson 2020 | q2 · associational · r3 | i? | [About 27 percent of 2018 graduates statewide met all CCR graduation requirements, with gap](ccr-met-27-percent-with-equity-gaps.md) (supports) |
 | [Melissa Roderick 2009](https://doi.org/10.1353/foc.0.0024) | q2 · review · r2 | i? | [High-SES graduates were more than three times as likely as low-SES graduates to take an AP](ap-access-gaps-by-ses-race.md) (supports) |
 | Easton 2017 | q2 · associational · r2 | i? | [Ninth-grade GPAs varied substantially by gender, race/ethnicity, neighborhood SES, incomin](ninth-grade-gpa-demographic-variation.md) (supports) |

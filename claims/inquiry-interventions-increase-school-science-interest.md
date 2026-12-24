@@ -45,6 +45,10 @@ Quasi-experimental pre/post comparison of gains on the six-item interest subcons
 Problems in the article itself, found on checking this page against it: The authors write of 'increases' and 'gains', but Tables 2 and 3 and the discussion show decreases in both groups; three-decimal means used.
 
 ## Related Claims
+
+- [Complex problems promote learning more than well-structured ones, and in one 15-lesson climate unit rising complexity repeatedly triggered situational interest](complex-problems-repeatedly-trigger-situational-interest.md) — the general claim this finding bears on, with the studies behind it
+
+- [IBSE has a demonstrably positive impact on the affective dimensions of learning (systematic review of studies published 2015–2025)](review-ibse-positive-impact-affective-dimensions.md) — the general claim this finding bears on, with the studies behind it
 - [Inquiry-based interventions show no detectable difference from control teaching on students' school science and technology self-concept](inquiry-interventions-no-self-concept-difference.md) — related
 - [The 5E intervention produced no significant differences on any of the three attitude-scale subfactors](5e-attitude-scale-no-significant-differences.md) — reports the opposite
 - [Digital tool use in secondary mathematics and science classes has a medium positive effect on student learning outcomes (g = 0.65)](digital-tools-secondary-math-science-positive-effect.md) — related

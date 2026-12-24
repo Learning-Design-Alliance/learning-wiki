@@ -45,6 +45,8 @@ Moderator analysis by educational level across the 55 datasets (random effects m
 Problems in the article itself, found on checking this page against it: Text and tables disagree: conference papers called 'significant and in the negative direction' though the 95% CI is -0.533 to 0.261; educational level given as p > 0.5 in the text and 0.346 in Table 6; science subject Q is 0.263 in the text and 0.233 in Table 5; middle and high school values are swapped in the text.
 
 ## Related Claims
+
+- [PBL effect sizes do not differ significantly by grade, intervention duration, session length, or weekly frequency.](pbl-moderators-no-significant-differences.md) — the general claim this finding bears on, with the studies behind it
 - [Instructional method does not significantly moderate Gen-AI's effect on HOT, though project-based learning shows the largest subgroup effect (ES = 0.717) and lecture-based instruction a small non-significant effect (ES = 0.396)](genai-instructional-method-moderator.md) — related
 - [PBL effect sizes on science achievement do not differ significantly between studies conducted in Turkey and abroad](pbl-effect-similar-national-vs-international.md) — related
 - [PBL has a high positive effect on science academic achievement compared to traditional instruction (random-effects g = 1.009)](pbl-high-effect-science-achievement-meta-analysis.md) — related

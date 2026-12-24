@@ -60,6 +60,20 @@ Narrative synthesis of the six included reviews, categorising reported outcomes 
 
 > "the majority of outcomes are at level 2a (Learner perceptions) and 2b (Knowledge & Skills acquisition) where the reported evidence base is stronger and intervention groups significantly outperformed controls"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does rehearsing a procedure in the mind improve how well people then perform it?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 review), `q2`–`q3`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Snelgrove Huon; Gabbott Ben 2020](https://doi.org/10.1186/s12909-020-02131-3) | q2 · review · r3 | i? | this claim |
+| [Komesu Yuko 2009](https://doi.org/10.1016/j.ajog.2009.04.008) | q3 · causal · r2 | i? | [Preoperative mental imagery produces higher first-cystoscopy surgical performance scores t](mental-imagery-improves-first-cystoscopy-performance-novice-residents.md) (supports) |
+| [Mahoney B 2021](https://doi.org/10.1016/j.anclin.2021.08.001) | q2 · causal · r? | i? | [Mental imagery training developed epidural anesthesia technical skills as effectively as l](mental-imagery-as-effective-as-haptic-simulator.md) (supports) |
+| [Levy Manon 2025](https://doi.org/10.1186/s12909-025-07782-8) | q2 · causal · r1 | i? | [Novice anesthesia residents who were assigned repeated mental imagery of a cognitive aid s](mental-imagery-cognitive-aid-improves-nontechnical-skills-cpr-simulation.md) (qualifies); [Mental imagery training showed no significant difference in technical skills (ACAT1) betwe](mental-imagery-no-technical-skills-difference-acat1.md) (counts against) |
+| [Sparn Moritz B. 2025](https://doi.org/10.1007/s00464-025-12012-9) | q3 · causal · r2 | i? | [Mental imagery before VRST did not significantly improve novice surgeons' overall OSATS sc](mental-imagery-no-overall-osats-improvement.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

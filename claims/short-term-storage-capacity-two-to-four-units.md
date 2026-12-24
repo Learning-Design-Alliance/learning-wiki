@@ -44,8 +44,9 @@ The review reports developmental findings on short-term storage capacity, citing
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Normal adults typically can keep in mind only about 3 or 4 items, a limit replicated across many methods](adult-working-memory-limit-3-4-chunks.md) — the general claim this finding bears on, with the studies behind it
 - [Extensive Chinese logographic literacy training is associated with higher visuospatial short-term storage that does not generalize to phonological storage](chinese-training-visuospatial-storage-domain-specific.md) — related
 - [Two subsets of rational-number CCS items demand working memory capacities of 4 or 5 units respectively](rational-number-item-subsets-capacity-demands.md) — related
 - [The focus of attention factor was the only significant predictor of both fluid reasoning and visual processing intelligence when all three working memory factors were entered](focus-of-attention-predicts-gf-gv-children.md) — related

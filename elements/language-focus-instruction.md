@@ -84,7 +84,7 @@ Typical moves are noticing and analysing model texts, short explicit explanation
 - [Ninth graders taught English vocabulary through prefixes, roots and suffixes scored higher on a post-test than matched classmates taught definitions](../claims/smtv-outperforms-dmtv-posttest.md) [+W]
 - [A 20-week academic vocabulary program that included writing gave sixth graders small gains in standardised writing and larger gains in taught words, but no reliable gain in standardised reading comprehension](../claims/alias-vocabulary-improves-written-expression.md) [~W]
 - [Nine skilled EFL writers in Taiwan all reported having learned English conventions such as the thesis statement and topic sentence, and using them when they write](../claims/skilled-writers-rhetoric-conventions-knowledge.md) [+W]
-- [Corpus-based collocation instruction produced significantly higher collocation post-test scores than traditional single-item vocabulary instruction in Iranian EFL learners](../claims/corpus-collocation-instruction-posttest-advantage.md) [+W] — attached 2026-12-24 from Ashouri et al. (2014), which proposed "Corpus-based collocation instruction treatment for EFL learners"; tests this page's relationship.
+- [Iranian EFL learners taught collocations with corpus-based materials scored higher on a collocation post-test than learners who were not taught collocations](../claims/corpus-collocation-instruction-posttest-advantage.md) [+W] — attached 2026-12-24 from Ashouri et al. (2014), which proposed "Corpus-based collocation instruction treatment for EFL learners"; tests this page's relationship.
 
 ## Related Elements
 - [Explicit Teaching](../elements/explicit-teaching.md): the general stance this element applies to language.

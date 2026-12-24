@@ -62,8 +62,9 @@ Same synthesis section: each of these design- and delivery-related factors was r
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching presence is moderately positively correlated with actual learning in online and blended courses (r = .353)](teaching-presence-moderate-correlation-actual-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Convenience showed a significant positive relationship with medical students' satisfaction with e-learning during the COVID-19 pandemic](convenience-positive-relationship-elearning-satisfaction.md) — related
 - [Satisfactory levels of acceptance of distance learning were reported in 3 of 4 studies during the pandemic](covid-elearning-satisfactory-acceptance.md) — related
 - [About half (51.79%) of medical science students were satisfied with e-learning during the COVID-19 pandemic across 24 cross-sectional studies](medical-students-elearning-satisfaction-51-79-percent-covid.md) — related

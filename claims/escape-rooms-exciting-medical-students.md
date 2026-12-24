@@ -44,8 +44,9 @@ Thematic analysis of semi-structured focus group interviews with 34 Round 1 pilo
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The combined escape room significantly improved learning motivation overall and in the affect and executive volition dimensions, but not in value and expectation](escape-room-improves-learning-motivation-affect-volition.md) — the general claim this finding bears on, with the studies behind it
 - [Some medical students experienced the digital escape rooms as overwhelming, with cognitive overload and a few quitting within 20–25 minutes](escape-rooms-overwhelming-cognitive-overload.md) — reports the opposite
 - [Pilot students requested clearer instructions, more accessible hints, and more mystery in escape room design](escape-room-improvement-suggestions.md) — related
 - [The vast majority of nursing students report positive emotional experiences in virtual simulation teaching, including excitement, reduced psychological burden, and boosted confidence](vs-positive-emotional-experiences.md) — related

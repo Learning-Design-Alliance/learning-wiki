@@ -90,6 +90,19 @@ Categorical moderator analysis in Study 1; the presence of "multiple choice ques
 > "Problem type (presence of multiple choice, short answer, and open ended questions) was the only aspect of the tests that significantly predicted heterogeneity among the effects, Qb (3, 178) = 8.11, p < .05. The presence of multiple choice questions on exams predicted relatively better performance by males (β = .16)"
 -->
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do multiple-choice questions favour male learners compared with open questions?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (2 associational, 1 quant-synthesis, 1 causal), `q2`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Lindberg 2010](https://doi.org/10.1037/a0021276) | q3 · quant-synthesis · r2 | i? | this claim |
+| [Nicholas T. Young 2023](https://doi.org/10.48550/arxiv.2306.11068) | q2 · associational · r2 | i? | [Female students had a wider accuracy gap on complex multiple-choice physics questions than](cmc-questions-disproportionately-harm-marginalized-groups.md) (qualifies) |
+| [Hillary Dawkins 2017](https://doi.org/10.1103/physrevphyseducres.13.020117) | q2 · associational · r2 | i? | [Multiple-choice question format shows no evidence of disadvantaging female students](no-female-disadvantage-multiple-choice.md) (counts against) |
+| [Alexandru Maries and Chandralekha Singh 2016](https://doi.org/10.48550/arxiv.1602.07648) | q3 · causal · r2 | i? | [No gender gap appeared on the multiple-choice final exam, which included both conceptual a](no-gender-gap-final-exam.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

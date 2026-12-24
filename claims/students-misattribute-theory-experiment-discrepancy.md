@@ -44,7 +44,8 @@ Authors' qualitative account of student behavior during the adiabatic stretching
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students frequently reject anomalous data on methodological grounds even when the data are correct](students-reject-anomalous-data-methodological-error.md) — the general claim this finding bears on, with the studies behind it
 - [Adiabatic stretching of rubber raises its temperature and adiabatic unstretching lowers it, while students' model predictions of the temperature change generally exceed the measured change by one or more orders of magnitude](adiabatic-stretching-temperature-change-sign-agreement.md) — related
 - [Most students misattribute the source of statistical uncertainty in radiation counting to the measuring device rather than to the random nature of the emitted radiation](students-attribute-counting-uncertainty-to-device.md) — related

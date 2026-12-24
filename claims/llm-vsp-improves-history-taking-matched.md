@@ -43,8 +43,9 @@ Propensity-matched comparison (40 pairs) of end-of-term OSCE scores with real st
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Clinical reasoning and history-taking performance shows the most consistent favorable direction, with 7 of 8 studies (88%) favoring AI-enhanced virtual patients](ai-vp-history-taking-performance-favor-ai.md) — the general claim this finding bears on, with the studies behind it
 - [Medical students who volunteered to practise with an LLM virtual standardized patient scored higher than matched non-users on both the content and the skills parts of a history-taking exam](llm-vsp-content-and-skills-subscores.md) — related
 - [ITT sensitivity analysis shows effect persists and enlarges (d=0.70)](llm-vsp-itt-sensitivity-effect.md) — a narrower finding that bears on this claim
 - [Regression confirms robust intervention effect after covariate adjustment (B=3.924)](llm-vsp-regression-robust-effect.md) — a narrower finding that bears on this claim

@@ -43,6 +43,7 @@ The authors' own initial implementation experience with the Duesseldorf Curricul
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Residents taught with integrated clinical pathways and cases rated the teaching higher for learning interest, disease comprehension and clinical reasoning, but not for research awareness or communication](integrated-teaching-approach-survey-mixed.md) — the general claim this finding bears on, with the studies behind it
 - [Phase-change confusion was eliminated for both groups after instruction](phase-change-confusion-eliminated-post-test.md) — related

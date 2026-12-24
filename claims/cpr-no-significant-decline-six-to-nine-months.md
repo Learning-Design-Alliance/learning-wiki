@@ -43,11 +43,14 @@ Wilcoxon test comparison of theoretical test scores at six and nine months after
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Procedural skill performance declines significantly from immediately after simulation to 6 months after training](skill-decay-6-months-after-simulation.md) — the general claim this finding bears on, with the studies behind it
+
+- [Trained skills show substantial loss over periods of nonuse, with decay growing from near zero immediately after training to over one standard deviation after more than a year](substantial-skill-loss-with-nonuse.md) — the general claim this finding bears on, with the studies behind it
 - [Nine months after retraining, CPR knowledge and skills were statistically higher than nine months after the first training](cpr-nine-month-scores-higher-after-retraining.md) — related
 - [After retraining nine months after first training, theoretical knowledge and practical skills declined less over nine months than after first training among nursing professionals, in a single-group pre-post study](cpr-retraining-greater-retention-than-first-training.md) — related
-- [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — related
+- [A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed](cpr-skills-decay-3-6-months.md) — related
 - [CPR knowledge and technical skills remained at a sufficient level at 6-month and 1-year follow-ups, with refresher courses recommended](cpr-knowledge-skills-retention-follow-up.md) — related
 - [High-fidelity simulation training produced knowledge and skill gains in nursing students that persisted at three months](high-fidelity-simulation-cpr-gains-retained-3-months.md) — related
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — related

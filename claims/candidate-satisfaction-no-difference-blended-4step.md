@@ -43,8 +43,9 @@ Candidates rated satisfaction on a 5-point Likert scale covering explanation, fe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learners hold significantly more positive attitudes toward blended learning than traditional learning with a medium pooled effect size (d = 0.63)](attitudes-more-positive-toward-blended-meta.md) — the general claim this finding bears on, with the studies behind it
 - [Instructors reported significantly higher satisfaction teaching the blended approach than the traditional 4-step approach](blended-approach-higher-instructor-satisfaction.md) — related
 - [A blended modification of the 4-step technique is non-inferior to the traditional 4-step approach for immediate pelvic binder application skill performance](blended-approach-non-inferior-pelvic-binder-performance.md) — related
 - [Blended GC-plus-traditional teaching produced non-inferior learning satisfaction and academic achievement compared with traditional teaching, with no significant between-group differences in progress](blended-gc-non-inferior-outcomes.md) — related

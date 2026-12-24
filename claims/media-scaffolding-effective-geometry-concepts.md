@@ -62,11 +62,12 @@ After a Kolmogorov-Smirnov normality check on gain values, an independent t-test
 
 ## Discussion
 
-
 ## Learner Variables
 - [Geometric Reasoning](../learner-variables/geometric-reasoning.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Media scaffolding helped students investigate geometry properties, form mental concrete shapes, and complete geometry tasks](media-scaffolding-three-helps-geometry.md) — related
 - [Male and female students show different tendencies in which media scaffolding they use](gender-tendencies-media-scaffolding-choice.md) — related
 - [Experimental-class students showed higher diagrammatic representation gains than control-class students after using the Android media](diagrammatic-gain-higher-experimental-class.md) — related

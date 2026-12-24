@@ -19,7 +19,7 @@ sources:
 # ParentCorps
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (3 causal), `q3` · 2 of 3 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (2 for) · 3 studies (3 causal), `q3` · 2 of 3 report an effect size
 
 ## Description
 ParentCorps is a family-engagement and social-emotional learning program that equips early-childhood educators and families through structured professional development, materials, and facilitator support, including the ParentCorps Portal.
@@ -32,8 +32,7 @@ ParentCorps is a family-engagement and social-emotional learning program that eq
 - **ParentCorps professional development theory of action: five essential in-session elements for building educator capacity with families**: ParentCorps PD is a two-year, manualized professional development series for pre-K leaders and teachers delivered in facilitator-consistent pods of up to 40. Its theory of action specifies that in-session experiences strengthen capacity in "knowledge of evidence-based and culturally responsive practice, awareness of self and others, intentional and responsive interactions with children and families, and problem-solving and support-seeking". In-session experiences comprise "building authentic relationships, honoring culture, examining race and racism, practicing self-reflection, and learning about the science of early childhood development". Facilitation models a way of being with families—empathy, candid sharing, and scaffolding of specific relationship-building skills such as empathic listening and challenging assumptions. (Dawson-McClure S et al. (2026))
 
 ### Claims
-- [ParentCorps improves family engagement measures (Inclusive Leadership, Trust in School Leader, Communication and Trust in Teacher) in a 61-school trial](../claims/parentcorps-family-engagement-school-survey.md) [+W]
-- [ParentCorps professional development improved parents' ratings of inclusive leadership and of communication and trust in teachers in pre-K schools (Study 1); its gain in trust in leaders is less certain](../claims/parentcorps-pd-schools-family-engagement-impact.md) [+M]
+- [ParentCorps improves family engagement measures (Inclusive Leadership, Trust in School Leader, Communication and Trust in Teacher) in a 61-school trial](../claims/parentcorps-pd-schools-family-engagement-impact.md) [+M]
 - [ParentCorps professional development improved parents' ratings of inclusive leadership and trust in leaders in early education centers (Study 2); its gain in communication and trust in teachers did not hold in a sensitivity analysis](../claims/parentcorps-pd-centers-family-engagement-impact.md) [+M]
 
 ## Related Products and Programmes
@@ -109,7 +108,7 @@ ParentCorps, developed by New York University Langone Health's Center for Early 
 
 ## Claims
 
-- [ParentCorps improves family engagement measures (Inclusive Leadership, Trust in School Leader, Communication and Trust in Teacher) in a 61-school trial](../claims/parentcorps-family-engagement-school-survey.md) [+W]
+- [ParentCorps improves family engagement measures (Inclusive Leadership, Trust in School Leader, Communication and Trust in Teacher) in a 61-school trial](../claims/parentcorps-pd-schools-family-engagement-impact.md) [+W]
 
 ## Related Elements
 

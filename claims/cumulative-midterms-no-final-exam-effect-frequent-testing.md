@@ -43,8 +43,11 @@ Repeated measures ANOVA (Greenhouse-Geisser correction) on shared midterm items 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Weekly spaced recall quizzes on fundamental concepts significantly improve 6-month retention of those concepts in a precalculus course](spaced-recall-quizzes-improve-long-term-retention-fundamental-math-concepts.md) — the general claim this finding bears on, with the studies behind it
+
+- [Spaced Retrieval Improves Retention](spaced-retrieval-improves-retention.md) — the general claim this finding bears on, with the studies behind it
 - [A small format-by-topic-order interaction on shared midterm items favors cumulative students only on later topics](cumulative-midterms-later-topic-advantage.md) — related
 - [Midterm format has no overall effect on retention exam scores five months after the course](midterm-format-no-overall-retention-effect.md) — related
 - [Midterm format shifts the timing of past-exam review: cumulative students review before the next midterm, non-cumulative students before the final](midterm-format-review-timing.md) — related

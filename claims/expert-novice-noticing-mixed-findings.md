@@ -43,11 +43,12 @@ Review of five expert–novice comparison studies; the quoted standardized-testi
 
 ## Discussion
 
-
 ## Learner Variables
 - [Domain Context](../learner-variables/domain-context.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Expert teachers interpret complex classroom phenomena more accurately and fluidly than novices and postulants](expert-teachers-interpret-classroom-phenomena-better.md) — the general claim this finding bears on, with the studies behind it
 - [Expert and novice teachers do not differ significantly in the number of alternative teaching strategies they mention when reflecting on their own MET videos](expert-novice-no-difference-alternatives-count.md) — related
 - [Expert and novice teachers do not differ significantly in the number of classroom events they notice when reflecting on their own MET video footage](expert-novice-no-difference-noticed-events-met.md) — related
 - [Expert teachers show expertise-related eye movement patterns in some classroom tasks but not others, indicating task and context specificity](expert-teacher-gaze-context-specific.md) — related

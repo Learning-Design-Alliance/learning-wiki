@@ -68,4 +68,4 @@ Same single-case design, second triad: from a baseline of zero, the student clin
 - [Two Spanish-speaking caregivers used naturalistic communication techniques with autistic preschoolers more often after bilingual student clinicians coached them in Spanish](spanish-speaking-caregivers-use-more-ndbi-techniques-student-coaching.md) — related
 - [Caregivers' use of taught techniques dropped when student coaches carried out techniques themselves and rose again after a short fidelity check-in](coaches-demonstrating-too-much-reduces-caregiver-practice-fidelity-check-in.md) — related
 - [Student clinicians and caregivers valued Spanish-language coaching materials but wanted a longer programme and more translation support](participants-value-spanish-coaching-want-longer-program-translation.md) — related
-- [Parent Implemented Intervention Improves Outcomes](parent-implemented-intervention-improves-outcomes.md) — related
+- [Parent-delivered interventions improve outcomes for children with autism spectrum disorder, by small amounts in the early years and more in group studies at school age](parent-implemented-intervention-improves-outcomes.md) — related

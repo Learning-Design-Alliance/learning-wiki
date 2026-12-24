@@ -44,8 +44,9 @@ Independent samples t test on the Kember et al. reflective-thinking questionnair
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a meta-analysis (descriptively) and two small randomised studies of journals, feedback on learners' self-monitoring entries went with higher outcomes than monitoring without feedback](teacher-feedback-and-revision-descriptive-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [University students in a class using self-regulated learning with chatbot-guided feedback reported higher learning motivation than a class using conventional self-regulated learning](srl-cgf-improves-learning-motivation.md) — related
 - [University students in a class using self-regulated learning with chatbot-guided feedback rated their meta-cognition tendency and self-regulated learning higher than a class using conventional self-regulated learning](srl-cgf-improves-metacognition-and-srl.md) — related
 - [University students in a class using self-regulated learning with chatbot-guided feedback scored higher on multimedia knowledge than a class using conventional self-regulated learning](srl-cgf-improves-multimedia-knowledge-performance.md) — related

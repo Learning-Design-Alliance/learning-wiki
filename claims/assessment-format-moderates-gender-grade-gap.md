@@ -43,8 +43,9 @@ The article's own interpretation of its two parallel descriptive analyses (thesi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Some studies find women score lower than men on examinations but not on other assessment, while others find no such gap](high-stakes-exams-disadvantage-marginalised-groups.md) — the general claim this finding bears on, with the studies behind it
 - [Female bachelor's thesis students in pedagogy at one Norwegian university show systematically higher cumulative grade distributions than male students over a decade (N = 924)](female-higher-cumulative-grades-pedagogy-bachelor-thesis.md) — a narrower finding that bears on this claim
 - [In a core pedagogy course assessed by a six-hour written examination, male and female cumulative grade distributions are nearly overlapping, with small and inconsistent threshold differences](no-gender-gap-written-exam-pedagogy-course.md) — a narrower finding that bears on this claim
 - [Evidence on gender gaps in surgical examination pass rates is mixed, with lower female MRCS pass rates in some UK studies but no differences in several other examinations](gender-exam-pass-rate-gaps-mixed.md) — related

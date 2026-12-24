@@ -44,8 +44,9 @@ Convergent evidence analysis in the results section of the same 109-student OSCE
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Global rating scales by expert practitioners are as reliable as item-specific checklists and less labour intensive to devise](global-rating-scales-as-reliable-as-checklists.md) — the general claim this finding bears on, with the studies behind it
 - [Global rating scores correlate strongly positively with checklist scores (r = 0.78)](global-rating-checklist-correlation-cvc.md) — related
 - [Checklist and GRS scores correlate very strongly in a high-stakes undergraduate OSCE](checklist-grs-strong-correlation-osce.md) — related
 - [Rater reliability was good for the adapted checklist, and objective and subjective scores correlated strongly](adapted-checklist-irr-and-score-coherence.md) — related

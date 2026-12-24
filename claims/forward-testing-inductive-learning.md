@@ -43,8 +43,9 @@ The review reports Lee and Ahn's category learning experiment with three groups 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Retrieval practice boosts learning, and the testing effect generalizes to the acquisition of entirely new material (forward testing effect)](testing-effect-backward-and-forward.md) — the general claim this finding bears on, with the studies behind it
 - [The forward testing effect transfers across domains, from verbal text learning to visual concept classification, and across test format changes](forward-testing-transfers-across-domains.md) — related
 - [In complex materials, interim testing improves learning of new lecture-video segments and passage sections, including comprehension and integration](forward-testing-complex-materials.md) — related
 - [In Experiment 1, interim tasks with high retrieval probability (overt retrieval, cue-only JOLs) enhanced new inductive learning more than low-retrieval tasks (cue–target JOLs, restudy) on both memory and transfer](high-retrieval-tasks-forward-effect-inductive-learning.md) — related

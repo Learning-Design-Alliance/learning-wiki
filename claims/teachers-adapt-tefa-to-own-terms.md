@@ -43,8 +43,9 @@ Preliminary case narratives of four teachers, chosen to show different paths, fr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Program teachers showed more complete cycles of contingent teaching at postmeasurement than the other teachers](mct-pd-more-complete-contingent-teaching-cycles.md) — the general claim this finding bears on, with the studies behind it
 - [Fiber crafting develops proportional reasoning through nested, personally-defined units](fiber-crafting-develops-proportional-reasoning-through-unitizing.md) — related
 - [Teachers reported that CRS-and-TEFA use gave them more information about student thinking and that they changed lessons in response to that formative information](tefa-formative-information-changed-lessons.md) — related
 - [Teachers learning to teach with classroom response systems tended to struggle first with the technology, then with writing good questions, and then with leading discussion](tefa-skill-areas-sequential-order.md) — related

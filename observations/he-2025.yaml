@@ -1,0 +1,877 @@
+# He, Fiorella & Lemons (2025): instruction first or problem solving first for a
+# biochemistry topic. Two randomised classroom experiments with the same materials:
+# introductory biology students (n = 367) and biochemistry students (n = 138).
+#
+# Both experiments are in this one record: evidence_base.size is Experiment 1 and
+# Experiment 2 is in additional_sizes; arms and observations name their experiment.
+# The article prints no total for the two together and none is computed here.
+#
+# Experiment 2's far-transfer result is printed as F(1, 136) = 4.14, p = .44,
+# partial eta squared = .030. Those do not fit together (see that observation's
+# note). They are recorded as printed.
+#
+# Because the order of the phases differs, the gap between watching the video and
+# the post-test also differs: I-PS watched on Day 2, PS-I on Day 4 or 5, both were
+# tested on Day 6.
+
+schema_version: 2
+study:
+  key: he-2025
+  citation: He, C.-W., Fiorella, L., & Lemons, P. P. (2025). Does instruction-first or problem-solving-first
+    depend on learners' prior knowledge? Educational Psychology Review, 37, 18.
+  doi: 10.1007/s10648-025-09993-3
+  design:
+    family: randomized-controlled-trial
+    design_detail: Two classroom experiments. In each, students of one course were randomly assigned to
+      instruction first (I-PS) or problem solving first (PS-I); prior knowledge test on Day 1, post-test
+      on Day 6. Prior knowledge differs between the experiments (course level), so its role across them
+      is not randomised, and the authors say the difference in results cannot be directly attributed to
+      it.
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: exp1-process-measures-problem-solving-and-quiz
+  bearing: supports
+  anchor: cheng-wen-he-2025
+- claim: exp1-process-measures-problem-solving-and-quiz
+  bearing: supports
+  anchor: cheng-wen-he-2025-2
+- claim: guidance-advantage-recedes-with-high-prior-knowledge
+  bearing: contradicts
+  anchor: he-et-al-2025
+- claim: ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions
+  bearing: supports
+  anchor: he-et-al-2025
+evidence_base:
+  unit: participants
+  size:
+    value: 367
+    unit: participants
+  additional_sizes:
+  - value: 138
+    unit: participants
+    note: Experiment 2, a separate sample of biochemistry students; the size above is Experiment 1
+  population:
+    description: 'Undergraduates at a large southeastern university in the USA. Experiment 1: an introductory
+      biology class (prior knowledge test median 12 of 22). Experiment 2: a biochemistry class whose students
+      had completed two semesters of general chemistry, organic chemistry 1 and one semester of introductory
+      biology (median 16 of 22, significantly higher, U = 11,904.5, p < .001).'
+    age_or_stage: Undergraduates
+    age: unreported
+  context:
+    setting: Regular courses. The video was watched outside class through the course learning management
+      system; the prior knowledge test, problem solving and post-test were done in class.
+    topic: Physical basis of noncovalent interactions in biochemistry
+  arms:
+  - id: ips-introbio
+    description: 'Instruction first (I-PS), introductory biology students: watched the four-part instructional
+      video with embedded quizzes on Day 2, then solved the noncovalent-interaction problem in class on
+      Day 3, prompted to use the video.'
+    size:
+      value: 183
+      unit: participants
+    elements:
+    - term: explicit instruction before problem-solving (I-PS)
+    delivery:
+      grouping: individual
+      basis: stated
+  - id: psi-introbio
+    description: 'Problem solving first (PS-I), introductory biology students: tried the same problem
+      in class on Day 3, told that the goal was to imagine possible solutions rather than get a correct
+      answer, then watched the same video with embedded quizzes (Days 4 and 5, a weekend).'
+    size:
+      value: 184
+      unit: participants
+    elements:
+    - term: problem-solving before explicit instruction (PS-I)
+      anchors:
+      - principles/productive-failure
+    delivery:
+      grouping: individual
+      basis: stated
+  - id: ips-biochem
+    description: 'Instruction first (I-PS), biochemistry students: watched the four-part instructional
+      video with embedded quizzes on Day 2, then solved the noncovalent-interaction problem in class on
+      Day 3, prompted to use the video.'
+    size:
+      value: 64
+      unit: participants
+    elements:
+    - term: explicit instruction before problem-solving (I-PS)
+    delivery:
+      grouping: individual
+      basis: stated
+  - id: psi-biochem
+    description: 'Problem solving first (PS-I), biochemistry students: tried the same problem in class
+      on Day 3, told that the goal was to imagine possible solutions rather than get a correct answer,
+      then watched the same video with embedded quizzes (one day, after the problem-solving phase).'
+    size:
+      value: 74
+      unit: participants
+    elements:
+    - term: problem-solving before explicit instruction (PS-I)
+      anchors:
+      - principles/productive-failure
+    delivery:
+      grouping: individual
+      basis: stated
+comparisons:
+- id: psi-vs-ips-introbio
+  kind: between-groups
+  index_arm: psi-introbio
+  reference_arm: ips-introbio
+  description: 'Experiment 1: problem solving before the video against the same problem after the video.
+    Same materials, order changed.'
+- id: whole-sample-introbio
+  kind: none
+  description: 'Experiment 1: association across both groups together; no contrast.'
+- id: psi-vs-ips-biochem
+  kind: between-groups
+  index_arm: psi-biochem
+  reference_arm: ips-biochem
+  description: 'Experiment 2: problem solving before the video against the same problem after the video.
+    Same materials, order changed.'
+- id: whole-sample-biochem
+  kind: none
+  description: 'Experiment 2: association across both groups together; no contrast.'
+observations:
+- id: exp1-near-transfer
+  sample:
+    value: 367
+    unit: participants
+  comparison_ref: psi-vs-ips-introbio
+  outcome:
+    construct: 'Near transfer: noncovalent-interaction problems like those in the lesson'
+    source_language: near-transfer test
+    measure: Three near-transfer problems with the same solution structure as the lesson problems, written
+      answers coded for evidence, claim and reasoning by two raters
+    scale: points; three items, each worth a total of 8 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Post-test in class on Day 6 of the study, after both the problem-solving and the instruction
+      phase
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.019
+    p_value: '.008'
+    statistic: F(1, 365) = 7.18
+    model: Quade ANCOVA (non-parametric), prior knowledge test score as covariate
+    descriptives: PS-I M = 6.34 (SD 4.21); I-PS M = 5.07 (SD 3.76)
+    interpretation: Problem solving first scored higher than instruction first.
+  moderators:
+    reported:
+    - variable: Prior knowledge test score, within the experiment
+      relationship: Tested in supplementary analyses and not a significant moderator of the sequence effect
+        in either experiment; the authors note the restricted range of scores within each experiment.
+        No statistic is printed in the article.
+      source_quote: The results indicated that prior knowledge was not a significant moderator in either
+        experiment.
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The results indicated that the PS-I stu- dents ( M=6.34,SD = 4.21 ) significantly outperformed
+    the I-PS students ( M=5.07,SD = 3.76 ) on the near-transfer test, F(1, 365) = 7.18 , p = .008 , 𝜂2
+    p = .019
+  source_location: Experiment 1, Results, Post-Test Performance
+- id: exp1-mean-near-psi
+  sample:
+    value: 184
+    unit: participants
+  arm_ref: psi-introbio
+  outcome:
+    construct: 'Near transfer: noncovalent-interaction problems like those in the lesson'
+    source_language: near-transfer test
+    measure: Three near-transfer problems with the same solution structure as the lesson problems, written
+      answers coded for evidence, claim and reasoning by two raters
+    scale: points; three items, each worth a total of 8 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Post-test in class on Day 6 of the study, after both the problem-solving and the instruction
+      phase
+  result:
+    measure_type: mean
+    estimate: 6.34
+    sd: 4.21
+    unit: points on the three items (unadjusted mean)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The results indicated that the PS-I stu- dents ( M=6.34,SD = 4.21 ) significantly outperformed
+    the I-PS students ( M=5.07,SD = 3.76 ) on the near-transfer test, F(1, 365) = 7.18 , p = .008 , 𝜂2
+    p = .019
+  source_location: Experiment 1, Results, Post-Test Performance
+- id: exp1-mean-near-ips
+  sample:
+    value: 183
+    unit: participants
+  arm_ref: ips-introbio
+  outcome:
+    construct: 'Near transfer: noncovalent-interaction problems like those in the lesson'
+    source_language: near-transfer test
+    measure: Three near-transfer problems with the same solution structure as the lesson problems, written
+      answers coded for evidence, claim and reasoning by two raters
+    scale: points; three items, each worth a total of 8 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Post-test in class on Day 6 of the study, after both the problem-solving and the instruction
+      phase
+  result:
+    measure_type: mean
+    estimate: 5.07
+    sd: 3.76
+    unit: points on the three items (unadjusted mean)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The results indicated that the PS-I stu- dents ( M=6.34,SD = 4.21 ) significantly outperformed
+    the I-PS students ( M=5.07,SD = 3.76 ) on the near-transfer test, F(1, 365) = 7.18 , p = .008 , 𝜂2
+    p = .019
+  source_location: Experiment 1, Results, Post-Test Performance
+- id: exp1-far-transfer
+  sample:
+    value: 367
+    unit: participants
+  comparison_ref: psi-vs-ips-introbio
+  outcome:
+    construct: 'Far transfer: drug-binding problems with a different solution structure'
+    source_language: far-transfer test
+    measure: Three far-transfer problems (choose an amino acid that interacts with a drug and explain),
+      written answers coded by two raters
+    scale: points; three items, each worth a total of 8 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Post-test in class on Day 6 of the study, after both the problem-solving and the instruction
+      phase
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.007
+    p_value: '.108'
+    statistic: F(1, 365) = 2.59
+    model: Quade ANCOVA (non-parametric), prior knowledge test score as covariate
+    descriptives: PS-I M = 7.95 (SD 6.28); I-PS M = 6.40 (SD 5.07)
+    interpretation: No significant difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The results indicated no significant differ- ences between I-PS ( M=6.40,SD = 5.07 ) and
+    PS-I students’ ( M=7.95,SD = 6.28 ) on the far-transfer test, F(1, 365) = 2.59 , p = .108 , 𝜂2 p =
+    .007
+  source_location: Experiment 1, Results, Post-Test Performance
+- id: exp1-mean-far-psi
+  sample:
+    value: 184
+    unit: participants
+  arm_ref: psi-introbio
+  outcome:
+    construct: 'Far transfer: drug-binding problems with a different solution structure'
+    source_language: far-transfer test
+    measure: Three far-transfer problems (choose an amino acid that interacts with a drug and explain),
+      written answers coded by two raters
+    scale: points; three items, each worth a total of 8 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Post-test in class on Day 6 of the study, after both the problem-solving and the instruction
+      phase
+  result:
+    measure_type: mean
+    estimate: 7.95
+    sd: 6.28
+    unit: points on the three items (unadjusted mean)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The results indicated no significant differ- ences between I-PS ( M=6.40,SD = 5.07 ) and
+    PS-I students’ ( M=7.95,SD = 6.28 ) on the far-transfer test, F(1, 365) = 2.59 , p = .108 , 𝜂2 p =
+    .007
+  source_location: Experiment 1, Results, Post-Test Performance
+- id: exp1-mean-far-ips
+  sample:
+    value: 183
+    unit: participants
+  arm_ref: ips-introbio
+  outcome:
+    construct: 'Far transfer: drug-binding problems with a different solution structure'
+    source_language: far-transfer test
+    measure: Three far-transfer problems (choose an amino acid that interacts with a drug and explain),
+      written answers coded by two raters
+    scale: points; three items, each worth a total of 8 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Post-test in class on Day 6 of the study, after both the problem-solving and the instruction
+      phase
+  result:
+    measure_type: mean
+    estimate: 6.4
+    sd: 5.07
+    unit: points on the three items (unadjusted mean)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The results indicated no significant differ- ences between I-PS ( M=6.40,SD = 5.07 ) and
+    PS-I students’ ( M=7.95,SD = 6.28 ) on the far-transfer test, F(1, 365) = 2.59 , p = .108 , 𝜂2 p =
+    .007
+  source_location: Experiment 1, Results, Post-Test Performance
+- id: exp1-problem-solving-phase
+  sample:
+    value: 367
+    unit: participants
+  comparison_ref: psi-vs-ips-introbio
+  outcome:
+    construct: Performance on the problem of the problem-solving phase
+    source_language: problem-solving performance
+    measure: Noncovalent-interaction problem with two sub-items, 25 min in class, written answers coded
+      by two raters
+    scale: points for evidence, claim and reasoning
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 'During the problem-solving phase (Day 3): after the video for I-PS, before it for PS-I'
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.109
+    p_value: <.001
+    statistic: F(1, 365) = 44.54
+    model: Quade ANCOVA (non-parametric), prior knowledge test score as covariate
+    descriptives: I-PS M = 2.72 (SD 3.37); PS-I M = 0.93 (SD 1.58)
+    interpretation: Instruction first scored higher on the practice problem.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: the I-PS students ( M=2.72,SD = 3.37 ) significantly outperformed the PS-I students (
+    M=0.93,SD = 1.58 ) during the problem-solving phase, F(1, 365) = 44.54 , p < .001 , 𝜂2 p = .109
+  source_location: Experiment 1, Results, Performance During the Problem-Solving Phase
+- id: exp1-video-quiz
+  sample:
+    value: 367
+    unit: participants
+  comparison_ref: psi-vs-ips-introbio
+  outcome:
+    construct: Embedded quiz score while watching the instructional video
+    source_language: embedded quizzes during the instruction phase
+    measure: Six multiple-choice items embedded in the four-part video
+    scale: number correct of six
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 'During the instruction phase, while watching the video: after problem solving for PS-I, before
+      it for I-PS'
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.018
+    p_value: '.010'
+    statistic: F(1, 365) = 6.69
+    model: Quade ANCOVA (non-parametric), prior knowledge test score as covariate
+    descriptives: PS-I M = 5.38 (SD 0.91); I-PS M = 5.10 (SD 1.04)
+    interpretation: Problem solving first scored higher on the embedded quizzes.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: the PS-I group ( M=5.38,SD = 0.91 ) scored significantly higher on the quizzes than the
+    I-PS group ( M=5.10,SD = 1.04 ), F(1, 365) = 6.69 , p = .010 , 𝜂2 p = .018
+  source_location: Experiment 1, Results, Performance During the Problem-Solving Phase and the Instruction
+    Phase
+- id: exp2-near-transfer
+  sample:
+    value: 138
+    unit: participants
+  comparison_ref: psi-vs-ips-biochem
+  outcome:
+    construct: 'Near transfer: noncovalent-interaction problems like those in the lesson'
+    source_language: near-transfer test
+    measure: Three near-transfer problems with the same solution structure as the lesson problems, written
+      answers coded for evidence, claim and reasoning by two raters
+    scale: points; three items, each worth a total of 8 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Post-test in class on Day 6 of the study, after both the problem-solving and the instruction
+      phase
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.033
+    p_value: '.036'
+    statistic: F(1, 136) = 4.51
+    model: ANCOVA, prior knowledge test score as covariate
+    descriptives: I-PS M = 10.72 (SD 5.34); PS-I M = 9.47 (SD 4.88)
+    interpretation: Instruction first scored higher than problem solving first, the reverse of Experiment
+      1.
+  moderators:
+    reported:
+    - variable: Prior knowledge test score, within the experiment
+      relationship: Tested in supplementary analyses and not a significant moderator of the sequence effect
+        in either experiment; the authors note the restricted range of scores within each experiment.
+        No statistic is printed in the article.
+      source_quote: The results indicated that prior knowledge was not a significant moderator in either
+        experiment.
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: the I-PS students ( M = 10.72,SD = 5.34 ) significantly outperformed the PS-I stu- dents
+    ( M=9.47,SD = 4.88 ) on the near-transfer test, F(1, 136) = 4.51 , p = .036 , 𝜂2 p = .033
+  source_location: Experiment 2, Results, Post-Test Performance
+- id: exp2-mean-near-psi
+  sample:
+    value: 74
+    unit: participants
+  arm_ref: psi-biochem
+  outcome:
+    construct: 'Near transfer: noncovalent-interaction problems like those in the lesson'
+    source_language: near-transfer test
+    measure: Three near-transfer problems with the same solution structure as the lesson problems, written
+      answers coded for evidence, claim and reasoning by two raters
+    scale: points; three items, each worth a total of 8 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Post-test in class on Day 6 of the study, after both the problem-solving and the instruction
+      phase
+  result:
+    measure_type: mean
+    estimate: 9.47
+    sd: 4.88
+    unit: points on the three items (unadjusted mean)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the I-PS students ( M = 10.72,SD = 5.34 ) significantly outperformed the PS-I stu- dents
+    ( M=9.47,SD = 4.88 ) on the near-transfer test, F(1, 136) = 4.51 , p = .036 , 𝜂2 p = .033
+  source_location: Experiment 2, Results, Post-Test Performance
+- id: exp2-mean-near-ips
+  sample:
+    value: 64
+    unit: participants
+  arm_ref: ips-biochem
+  outcome:
+    construct: 'Near transfer: noncovalent-interaction problems like those in the lesson'
+    source_language: near-transfer test
+    measure: Three near-transfer problems with the same solution structure as the lesson problems, written
+      answers coded for evidence, claim and reasoning by two raters
+    scale: points; three items, each worth a total of 8 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Post-test in class on Day 6 of the study, after both the problem-solving and the instruction
+      phase
+  result:
+    measure_type: mean
+    estimate: 10.72
+    sd: 5.34
+    unit: points on the three items (unadjusted mean)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the I-PS students ( M = 10.72,SD = 5.34 ) significantly outperformed the PS-I stu- dents
+    ( M=9.47,SD = 4.88 ) on the near-transfer test, F(1, 136) = 4.51 , p = .036 , 𝜂2 p = .033
+  source_location: Experiment 2, Results, Post-Test Performance
+- id: exp2-far-transfer
+  sample:
+    value: 138
+    unit: participants
+  comparison_ref: psi-vs-ips-biochem
+  outcome:
+    construct: 'Far transfer: drug-binding problems with a different solution structure'
+    source_language: far-transfer test
+    measure: Three far-transfer problems (choose an amino acid that interacts with a drug and explain),
+      written answers coded by two raters
+    scale: points; three items, each worth a total of 8 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Post-test in class on Day 6 of the study, after both the problem-solving and the instruction
+      phase
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.03
+    p_value: '.44'
+    statistic: F(1, 136) = 4.14
+    model: Quade ANCOVA (non-parametric), prior knowledge test score as covariate
+    descriptives: I-PS M = 12.67 (SD 6.37); PS-I M = 11.25 (SD 6.63)
+    interpretation: Reported by the authors as no significant difference.
+    note: 'The printed figures do not agree with each other: an F of 4.14 on 1 and 136 degrees of freedom
+      does not go with p = .44, and the near-transfer F of 4.51 on the same degrees of freedom is printed
+      with p = .036. Either the F and partial eta squared or the p value is misprinted, so the null should
+      be read with caution.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: there were no significant differences between the I-PS ( M = 12.67,SD = 6.37 ) and PS-I
+    ( M = 11.25,SD = 6.63 ) groups on the far-transfer test, F(1, 136) = 4.14 , p = .44 , 𝜂2 p = .030
+  source_location: Experiment 2, Results, Post-Test Performance
+- id: exp2-mean-far-psi
+  sample:
+    value: 74
+    unit: participants
+  arm_ref: psi-biochem
+  outcome:
+    construct: 'Far transfer: drug-binding problems with a different solution structure'
+    source_language: far-transfer test
+    measure: Three far-transfer problems (choose an amino acid that interacts with a drug and explain),
+      written answers coded by two raters
+    scale: points; three items, each worth a total of 8 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Post-test in class on Day 6 of the study, after both the problem-solving and the instruction
+      phase
+  result:
+    measure_type: mean
+    estimate: 11.25
+    sd: 6.63
+    unit: points on the three items (unadjusted mean)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: there were no significant differences between the I-PS ( M = 12.67,SD = 6.37 ) and PS-I
+    ( M = 11.25,SD = 6.63 ) groups on the far-transfer test, F(1, 136) = 4.14 , p = .44 , 𝜂2 p = .030
+  source_location: Experiment 2, Results, Post-Test Performance
+- id: exp2-mean-far-ips
+  sample:
+    value: 64
+    unit: participants
+  arm_ref: ips-biochem
+  outcome:
+    construct: 'Far transfer: drug-binding problems with a different solution structure'
+    source_language: far-transfer test
+    measure: Three far-transfer problems (choose an amino acid that interacts with a drug and explain),
+      written answers coded by two raters
+    scale: points; three items, each worth a total of 8 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Post-test in class on Day 6 of the study, after both the problem-solving and the instruction
+      phase
+  result:
+    measure_type: mean
+    estimate: 12.67
+    sd: 6.37
+    unit: points on the three items (unadjusted mean)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: there were no significant differences between the I-PS ( M = 12.67,SD = 6.37 ) and PS-I
+    ( M = 11.25,SD = 6.63 ) groups on the far-transfer test, F(1, 136) = 4.14 , p = .44 , 𝜂2 p = .030
+  source_location: Experiment 2, Results, Post-Test Performance
+- id: exp2-problem-solving-phase
+  sample:
+    value: 138
+    unit: participants
+  comparison_ref: psi-vs-ips-biochem
+  outcome:
+    construct: Performance on the problem of the problem-solving phase
+    source_language: problem-solving performance
+    measure: Noncovalent-interaction problem with two sub-items, 25 min in class, written answers coded
+      by two raters
+    scale: points for evidence, claim and reasoning
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 'During the problem-solving phase (Day 3): after the video for I-PS, before it for PS-I'
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.308
+    p_value: <.001
+    statistic: F(1, 136) = 60.51
+    model: Quade ANCOVA (non-parametric), prior knowledge test score as covariate
+    descriptives: I-PS M = 6.64 (SD 4.07); PS-I M = 2.66 (SD 2.34)
+    interpretation: Instruction first scored higher on the practice problem.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: the I-PS students ( M=6.64,SD = 4.07 ) outperformed the PS-I students ( M=2.66,SD = 2.34
+    ) in the problem-solving phase, F(1, 136) = 60.51 , p < .001 , 𝜂2 p = .308
+  source_location: Experiment 2, Results, Performance During the Problem-Solving Phase
+- id: exp2-video-quiz
+  sample:
+    value: 138
+    unit: participants
+  comparison_ref: psi-vs-ips-biochem
+  outcome:
+    construct: Embedded quiz score while watching the instructional video
+    source_language: embedded quizzes during the instruction phase
+    measure: Six multiple-choice items embedded in the four-part video
+    scale: number correct of six
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 'During the instruction phase, while watching the video: after problem solving for PS-I, before
+      it for I-PS'
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.077
+    p_value: '.001'
+    statistic: F(1, 136) = 11.41
+    model: Quade ANCOVA (non-parametric), prior knowledge test score as covariate
+    descriptives: I-PS M = 5.77 (SD 0.50); PS-I M = 5.40 (SD 0.83)
+    interpretation: Instruction first scored higher on the embedded quizzes, the reverse of Experiment
+      1.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: the I-PS group ( M=5.77,SD = 0.50 ) scored significantly higher on the quizzes than the
+    PS-I group ( M=5.40,SD = 0.83 ), F(1, 136) = 11.41 , p = .001 , 𝜂2 p = .077
+  source_location: Experiment 2, Results, Performance During the Problem-Solving Phase and the Instruction
+    Phase
+- id: exp1-prior-knowledge-near-correlation
+  sample:
+    value: 367
+    unit: participants
+  comparison_ref: whole-sample-introbio
+  outcome:
+    construct: 'Near transfer: noncovalent-interaction problems like those in the lesson'
+    source_language: near-transfer test
+    measure: Three near-transfer problems with the same solution structure as the lesson problems, written
+      answers coded for evidence, claim and reasoning by two raters
+    scale: points; three items, each worth a total of 8 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Post-test in class on Day 6 of the study, after both the problem-solving and the instruction
+      phase
+  result:
+    measure_type: correlation
+    estimate: 0.541
+    p_value: <.001
+    statistic: r(365) = .541
+    model: Pearson correlation with the 22-point prior knowledge test taken on Day 1
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Prior knowledge test performance was positively associ- ated with near-transfer performance,
+    r(365) = .541 , p < .001
+  source_location: Experiment 1, Results, Preliminary Analyses
+- id: exp1-prior-knowledge-far-correlation
+  sample:
+    value: 367
+    unit: participants
+  comparison_ref: whole-sample-introbio
+  outcome:
+    construct: 'Far transfer: drug-binding problems with a different solution structure'
+    source_language: far-transfer test
+    measure: Three far-transfer problems (choose an amino acid that interacts with a drug and explain),
+      written answers coded by two raters
+    scale: points; three items, each worth a total of 8 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Post-test in class on Day 6 of the study, after both the problem-solving and the instruction
+      phase
+  result:
+    measure_type: correlation
+    estimate: 0.448
+    p_value: <.001
+    statistic: r(365) = .448
+    model: Pearson correlation with the 22-point prior knowledge test taken on Day 1
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: far-transfer per- formance, r(365) = .448 , p < .001
+  source_location: Experiment 1, Results, Preliminary Analyses
+- id: exp2-prior-knowledge-near-correlation
+  sample:
+    value: 138
+    unit: participants
+  comparison_ref: whole-sample-biochem
+  outcome:
+    construct: 'Near transfer: noncovalent-interaction problems like those in the lesson'
+    source_language: near-transfer test
+    measure: Three near-transfer problems with the same solution structure as the lesson problems, written
+      answers coded for evidence, claim and reasoning by two raters
+    scale: points; three items, each worth a total of 8 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Post-test in class on Day 6 of the study, after both the problem-solving and the instruction
+      phase
+  result:
+    measure_type: correlation
+    estimate: 0.591
+    p_value: <.001
+    statistic: r(136) = .591
+    model: Pearson correlation with the 22-point prior knowledge test taken on Day 1
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Prior knowledge test performance was positively associ- ated with the near-transfer performance,
+    r(136) = .591 , p < .001
+  source_location: Experiment 2, Results, Preliminary Analyses
+- id: exp2-prior-knowledge-far-correlation
+  sample:
+    value: 138
+    unit: participants
+  comparison_ref: whole-sample-biochem
+  outcome:
+    construct: 'Far transfer: drug-binding problems with a different solution structure'
+    source_language: far-transfer test
+    measure: Three far-transfer problems (choose an amino acid that interacts with a drug and explain),
+      written answers coded by two raters
+    scale: points; three items, each worth a total of 8 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Post-test in class on Day 6 of the study, after both the problem-solving and the instruction
+      phase
+  result:
+    measure_type: correlation
+    estimate: 0.563
+    p_value: <.001
+    statistic: r(136) = .563
+    model: Pearson correlation with the 22-point prior knowledge test taken on Day 1
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: positively associated with the far-transfer performance, r(136) = .563 , p < .001
+  source_location: Experiment 2, Results, Preliminary Analyses
+not_yet_extracted:
+- 'Number of ideas generated in the problem-solving phase, higher for I-PS in both experiments: Experiment
+  1 F(1, 365) = 11.53, partial eta squared .031; Experiment 2 F(1, 136) = 20.56, partial eta squared .131.'
+- Baseline checks on the prior knowledge test (Mann-Whitney U, not significant in either experiment).
+- 'Reliabilities: prior knowledge test alpha 0.67 and 0.69; post-test alpha 0.80 and 0.84; coder kappas
+  0.59 to 0.83.'
+- 'Correlation of near with far transfer: r(365) = .671 and r(136) = .715.'
+- Coding of the ideas in student answers (Appendices 5 and 6).

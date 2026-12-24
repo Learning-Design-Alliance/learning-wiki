@@ -39,7 +39,7 @@ The article recommends extending chunking theory to education: "Such results hav
 ## Claims
 
 - [Chunking effects arise during complex physics problem solving, with solution stages matching model-predicted chunks](../claims/physics-circuit-diagram-chunk-stages.md) [+W]
-- [Chess masters show a small recall advantage over novices even for random positions when studies are pooled](../claims/chess-random-positions-masters-slight-advantage.md) [+W]
+- [A computer model of chess memory (CHREST) showed a small but robust increase in recall of random chess positions as its chunks grew in number and size](../claims/chess-random-positions-masters-slight-advantage.md) [+W]
 - [EPAM explains a wide range of verbal learning phenomena with a single theory](../claims/epam-single-theory-verbal-learning-phenomena.md) [+W]
 - [MOSAIC's chunk-combination error patterns conform to those of young children acquiring syntax](../claims/mosaic-syntactic-error-patterns-conform.md) [+W]
 

@@ -62,8 +62,9 @@ On posttest-only memory questions about text details (maximum 17 points), Experi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Realism effects on learning depend on knowledge type: advantages for surface learning, disadvantages for abstract content](knowledge-type-moderates-realism-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Diagram condition did not affect scores on inference questions in Experiment 1](no-diagram-effect-inference-questions-exp1.md) — related
 - [Adding diagrams to text improved students' mental models of the heart and circulatory system](diagrams-with-text-improved-mental-models.md) — related
 - [In Experiment 2 the simplified-diagram group outperformed the detailed-diagram and text-only groups on mental model improvement](simplified-diagrams-mental-model-gains-exp2.md) — related

@@ -43,8 +43,13 @@ Review narrative of VIST validation studies. Chaer et al. was a randomized, cont
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — the general claim this finding bears on, with the studies behind it
+
+- [In a review of image-guided procedure training, simulator or phantom practice carried over to procedures on real patients in the studies described, but most transfer studies were not randomised](ir-simulation-clinical-transfer-limited.md) — the general claim this finding bears on, with the studies behind it
+
+- [Skills lab training shows transfer of procedural skills to clinical practice, though transfer evidence is limited](skills-lab-transfer-to-clinical-practice.md) — the general claim this finding bears on, with the studies behind it
 - [A systematic review identified 76 eligible articles validating 34 vascular surgery simulators and training courses for open and endovascular procedures](76-studies-34-vascular-simulators.md) — a broader claim this one bears on
 - [ANGIO Mentor was the most highly validated and effective vascular simulator and the only simulator to achieve an LoE of 5/5](angio-mentor-most-validated-loe-5.md) — related
 - [Only seven studies of vascular surgery simulation achieved a level of effectiveness greater than 3/5, with the majority scoring LoE 1-2/5](few-simulators-loe-above-3.md) — a broader claim this one bears on

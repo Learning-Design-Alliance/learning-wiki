@@ -53,7 +53,7 @@ Theoretical argument in this essay, not an empirical test: the author contends c
 - [Criterion-referenced tests indicate whether a particular skill or objective has been achieved rather than comparing performance to other test takers](criterion-referenced-tests-measure-mastery-not-relative-standing.md) — the general claim this finding bears on, with the studies behind it
 - [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) — related
 - [Abandoning assessment entirely is not an acceptable alternative to competitive grading, per the author's argument](nonassessment-unacceptable-alternative.md) — related
-- [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — related
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](collaborative-learning-improves-outcomes.md) — related
 - [Meta-analyses by Johnson and Johnson find cooperative learning promotes higher achievement than competition or individual work across ages, subjects, and tasks](cooperative-learning-higher-achievement-than-competitive-individualistic.md) — related
 - [In an early telelecture seminar, students felt that having to pass individual microphones around discouraged some of them from asking questions](microphone-use-discourages-student-questions.md) — related
 - [Grade cutoffs are arbitrary because adjacent scores receiving different grades are not significantly different, per the author's statistical argument](grade-cutoffs-arbitrary-adjacent-scores.md) — related

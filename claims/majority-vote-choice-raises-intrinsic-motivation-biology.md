@@ -45,13 +45,14 @@ Quasi-experimental comparison of five intact fifth-grade classes (N=118) in a ch
 
 ## Discussion
 
-
 ## Learner Variables
 - [Motivation](../learner-variables/motivation.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Providing meaningful choice during a lesson increases perceived autonomy and triggered situational interest in undergraduates learning statistics](choice-increases-autonomy-triggered-situational-interest.md) — the general claim this finding bears on, with the studies behind it
 - [Students whose vote did not select the winning topic report the same intrinsic motivation as students whose choice was received](non-received-choice-no-motivation-deficit.md) — related
 - [The voting process itself, rather than topic-congruence with individual interests, appears responsible for the motivation benefit](voting-process-itself-fosters-motivation.md) — related
 - [Expected tangible rewards reduce later free-choice engagement with a rewarded task, while verbal praise does not](rewards-undermine-intrinsic-motivation.md) — a broader claim this one bears on
 - [Votes for the most surprising minicourse meeting were evenly distributed, with the three most-voted meetings tied to current Astrobiology research topics and to the scientists' own everyday experience](balanced-votes-top-three-astrobiology-meetings.md) — related
-- [Autonomy-supportive practices, including homework choice, increase engagement, intrinsic motivation, and test performance](autonomy-support-choice-engagement-motivation.md) — related
+- [Students given a choice of homework were more motivated to do it and scored better on unit tests, and students of teachers trained to support autonomy were more engaged in class](autonomy-support-choice-engagement-motivation.md) — related

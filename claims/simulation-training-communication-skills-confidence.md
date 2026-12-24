@@ -44,8 +44,9 @@ Prospectively registered cluster randomised trial (12 boards, 57 members, no bli
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Studies of simulated patient-based CST report positive effects on trainee confidence and communication performance](sp-cst-positive-effects-confidence-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Health service board members rated the simulation-based training as relevant and useful, and reported behaviour change in board meetings](board-members-rated-simulation-training-useful.md) — related
 - [Simulation-based training improved health service board members' perceptions of board meeting processes at 3 months (d=0.54)](simulation-training-improved-board-meeting-processes.md) — related
 - [Simulation training effects on board communication were smaller than typical simulation effects in clinical settings, possibly due to self-assessed outcomes and brief dosage](simulation-effect-smaller-than-clinical-meta-analyses.md) — related

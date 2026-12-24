@@ -65,9 +65,9 @@ The review cites a meta-analysis (Suggate, 2016) of long-term intervention effec
 
 ## Discussion
 
-
-
 ## Related Claims
+
+- [Long-term effects of systematic phonics are short-lived, reducing from d = 0.29 immediately after training to d = 0.07 after about a year](suggate-phonics-long-term-effects-short-lived.md) — the general claim this finding bears on, with the studies behind it
 
 - [Interventions providing dosage additional to the control condition show greater effects than interventions matched to control dosage](additional-dosage-greater-reading-intervention-effects.md) — related
 - [Phonemic awareness interventions show a distinct follow-up advantage over phonics interventions (dw = 0.29 vs. dw = 0.07), contrary to the phonological linkage hypothesis](phonemic-awareness-beats-phonics-at-followup.md) — a narrower finding that bears on this claim

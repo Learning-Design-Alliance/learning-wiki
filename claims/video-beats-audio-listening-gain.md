@@ -45,6 +45,8 @@ Pre-test/post-test control-group study of two eleventh-grade classes of 32 stude
 Problems in the article itself, found on checking this page against it: Table 3 prints df = 32 for paired t-tests on groups of 32 students (it should be 31); a small slip that does not change the result.
 
 ## Related Claims
+
+- [Undergraduates understand lecture clips with slides and the instructor's image better than audio-only clips](audio-visual-outperforms-audio-only-at-speed.md) — the general claim this finding bears on, with the studies behind it
 - [Interactive multimedia materials using Wondershare Quizcreator produced significantly higher posttest listening scores than audio materials in a quasi-experiment with 72 undergraduates](wondershare-quizcreator-multimedia-higher-posttest-listening.md) — related
 - [Audio-visual listening tasks produce higher oral accuracy than audio-only listening tasks for intermediate Iranian EFL learners](av-listening-tasks-higher-oral-accuracy-than-audio-only.md) — related
 - [Both the experimental and control classes improved significantly from pre-test to post-test in listening](otil-both-classes-significant-pre-post-gains.md) — related

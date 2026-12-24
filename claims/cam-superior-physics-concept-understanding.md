@@ -43,8 +43,9 @@ Quasi-experimental study of 228 ninth-grade students in two Mohindergarh schools
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Grade-10 mathematics learning outcomes are higher under the concept attainment model than under direct instruction](concept-attainment-higher-math-outcomes-than-direct.md) — the general claim this finding bears on, with the studies behind it
 - [Students taught with concept attainment model report higher liking of instruction than traditional-method students](cam-higher-student-liking.md) — related
 - [Treatment effect on physics concept understanding holds in 2x2 factorial ANCOVA controlling pretest only](cam-treatment-effect-factorial-ancova.md) — possibly the same claim (merge candidate)
 - [Ninth-grade students taught Newton's Laws through project-based learning game techniques scored significantly higher on a concept achievement post-test than students taught by traditional methods](pbl-game-techniques-higher-physics-posttest.md) — related

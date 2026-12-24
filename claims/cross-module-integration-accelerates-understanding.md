@@ -44,8 +44,9 @@ Integration-test evaluation drawing on student and staff reflections and the IOP
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Residents taught with integrated clinical pathways and cases rated the teaching higher for learning interest, disease comprehension and clinical reasoning, but not for research awareness or communication](integrated-teaching-approach-survey-mixed.md) — the general claim this finding bears on, with the studies behind it
 - [After a physics course built around life science examples, 9 of 15 interviewed students could give specific, physically correct examples linking physics to their interests](life-science-examples-increase-interest-and-relevance.md) — related
 - [Designing a physics course for life-science majors shifted content selection away from mathematically derivable canonical topics and toward phenomenologically introduced topics such as diffusion.](physics-content-selection-for-life-sciences.md) — related
 - [The redesigned programme was fully validated by IOP accreditation in 2023, with the panel highlighting the redesign as good practice](iop-accreditation-validated-redesign.md) — related

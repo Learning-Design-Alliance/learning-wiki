@@ -75,6 +75,8 @@ Problems in the article itself, found on checking this page against it: The arti
 
 ## Related Claims
 
+- [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](self-explanation-improves-conceptual-understanding.md) — the general claim this finding bears on, with the studies behind it
+
 - [The multi-component measurement-focused fraction intervention outperforms part-whole-focused control on NAEP items, number line estimation, and calculations](measurement-fraction-intervention-beats-control-generalized-knowledge.md) — related
 - [Reasoning moderates the word-problem intervention's advantage, and the intervention did not compensate for low reasoning](reasoning-moderator-word-problem-intervention.md) — related
 - [Supported self-explaining produces higher-quality explanations of fraction magnitude differences than a word-problem component](supported-self-explaining-improves-explanation-quality.md) — related

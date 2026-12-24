@@ -62,8 +62,9 @@ Same regression analyses of parent survey data. The authors state they cannot kn
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Inclusion in general is very unlikely to increase or decrease learning and psychosocial adjustment of children with special needs](inclusion-general-no-increase-or-decrease-learning-psychosocial.md) — the general claim this finding bears on, with the studies behind it
 - [Among children with cochlear implants, later implantation correlates with more positive math self-views and longer use correlates negatively with math and scholastic self-views](implant-timing-correlates-academic-self-perceptions.md) — related
 - [Current adolescent characteristics including digit span, sentence duration and sign enhancement predict high school language outcomes](late-predictors-ci-high-school-language.md) — related
 - [Age at implantation accounts for significant variance in word-learning performance when pre-CI hearing is in the typical range for CI candidates](age-at-implantation-predicts-word-learning.md) — related

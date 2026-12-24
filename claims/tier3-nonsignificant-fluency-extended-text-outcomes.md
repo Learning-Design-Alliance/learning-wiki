@@ -43,11 +43,12 @@ In the same RCT (N = 72), repeated-measures ANOVA found "no significant time-by-
 
 ## Discussion
 
-
 ## Learner Variables
 - [Reading Fluency](../learner-variables/reading-fluency.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Tier 3 interventions produce significant positive effects for K–3 inadequate responders when compared with control groups of also-inadequate responders, in three of four studies with comparable controls](tier3-significant-growth-inadequate-responders.md) — the general claim this finding bears on, with the studies behind it
 - [In Gilbert et al. (2013), an intensified one-on-one Tier 3 intervention produced negative effects for grade 1 inadequate responders compared with inadequate responders continuing Tier 2](gilbert-2013-intensified-tier3-negative-effects.md) — a narrower finding that bears on this claim
 - [The intervention yields only a small, non-significant effect on phonemic decoding fluency](small-nonsignificant-phonemic-decoding-fluency-effect.md) — related
 - [No statistically significant group differences on untimed word reading, word attack, or passage comprehension measures, though a small effect favored treatment on passage comprehension](no-significant-untimed-reading-measure-differences.md) — related

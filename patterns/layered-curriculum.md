@@ -14,7 +14,7 @@ grain_size: unit
 # Layered Curriculum (Choice-Based Tiered Activity Progression)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 23 claims (8 for, 12 mixed, 3 against) · 18 studies (8 causal, 5 design, 3 qualitative, 1 quant-synthesis, 1 associational), `q1`–`q2` · 0 of 18 report an effect size · 23 claims rest on one study
+> **Evidence** · 27 claims (10 for, 14 mixed, 3 against) · 23 studies (11 causal, 5 design, 3 qualitative, 2 quant-synthesis, 1 review, 1 associational), `q1`–`q3` · 2 of 23 report an effect size · 26 claims rest on one study
 
 ## Description and scope
 
@@ -83,6 +83,15 @@ Ask for three facts when the brief omits them: **what each layer's outcome is an
 | The brief wants students to choose their own sequence | Fix layer order and let students choose within layers, because simple-to-complex ordering was least often fully applied in one study | [Task selections and design principles](../claims/task-selections-match-instructional-design-principles.md) [~M] |
 | Points feed a graded record (higher stakes) | Tie credit to gate-checked work, not to logs alone; tell students how credit is assigned | [Tiered scheme judged to work by its authors](../claims/authors-judge-tiered-scheme-works-student-feedback.md) [+W]; [log quality did not track grades](../claims/superficial-reflection-no-correlation-with-grades.md) [-W] |
 | Only two or three lessons are available | Run one menu with a single gate, not a full three-layer scheme | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does giving learners a choice of activities raise their interest and motivation?* [Providing meaningful choice during a lesson increases perceived autonomy and triggered situational interest in undergraduates learning statistics](../claims/choice-increases-autonomy-triggered-situational-interest.md) [+M]
+- *Does letting learners choose their tasks improve what they learn, and do they choose well?* [Perceived control and choice benefit motivation and simple-fact learning, but most students do not manage their learning effectively when given choice](../claims/choice-benefits-motivation-but-learners-manage-poorly.md) [~M]
+- *Does teaching that is tiered or differentiated to learners' needs raise achievement over the same teaching for everyone?* [Teacher PD on differentiated instruction produced a small significant positive effect on mathematics achievement growth in Year 1 (β = 0.15, p = .007)](../claims/pd-differentiation-year1-positive-growth-effect.md) [+M]
+- *Does handing learners control over pace, path or tasks improve learning, and when?* [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](../claims/learner-paced-beats-system-paced-complex-material.md) [~M]
 
 ## Elements and limits
 

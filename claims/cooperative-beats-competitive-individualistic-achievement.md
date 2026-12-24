@@ -51,5 +51,5 @@ The review reports a follow-up meta-analysis of 111 studies by Johnson and Johns
 - [Prior meta-analysis reported an effect size of 0.76 for academic controversy versus individualistic learning on achievement](johnson-johnson-controversy-meta-analysis-076.md) — a narrower finding that bears on this claim
 - [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) — related
 - [With scrambled randomization and novel material, jigsaw produced no difference versus individualistic learning on a life-sciences test](jigsaw-vs-individualistic-null-sleep-cycle-e2.md) — reports the opposite
-- [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — related
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](collaborative-learning-improves-outcomes.md) — related
 - [Cooperative goal structures are associated with higher achievement and more positive peer relationships than competitive or individualistic structures](cooperative-goal-structures-achievement-peer-relationships.md) — a narrower finding that bears on this claim

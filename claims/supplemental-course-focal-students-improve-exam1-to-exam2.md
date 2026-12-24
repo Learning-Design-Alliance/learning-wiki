@@ -62,8 +62,9 @@ Repeated-measures ANOVA of exam scores for 44 self-selected focal and 506 contro
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Face-to-face peer-led learning is associated with higher achievement in college courses than comparison conditions without it, with an average effect of g = 0.36 across 28 studies](pll-moderate-positive-effect-cognitive-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Normalized change in exam scores was higher for focal students than control students across all pairs of exams in both semesters](normalized-change-higher-focal-students.md) — a broader claim this one bears on
 - [Enrollment in the supplemental instruction section is associated with significantly positive average individualized treatment effects on final exam score and course grade](si-positive-average-ite-exam-grade.md) — related
 - [Offering Supplemental Instruction raises first-year students' course grades (d = 0.26) in a randomized field experiment](si-offer-raises-grades-rct.md) — related

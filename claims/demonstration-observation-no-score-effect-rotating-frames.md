@@ -43,8 +43,11 @@ POE test-score analysis of 21 freshman physics majors in a Predict-Observe-Expla
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students who passively observe a demonstration learn no more than students who have not seen it, so demonstrations need to engage students actively, for instance by having them predict the outcome](passive-observation-demonstrations-no-learning-gain.md) — the general claim this finding bears on, with the studies behind it
+
+- [One article, citing earlier literature, names frames of reference as a main cause of students' difficulty interpreting motions in astronomy](referential-change-difficulty-astronomy-students.md) — the general claim this finding bears on, with the studies behind it
 - [The inversion error persists through both observation of the demonstration and augmented-video instruction](inversion-error-persists-instruction.md) — related
 - [In one uncontrolled study of 21 physics students, answer errors about rotating frames fell after watching a demonstration, although correct answers did not rise significantly, and fell further after instruction with text and augmented videos](distractor-analysis-hidden-conceptual-learning.md) — reports the opposite
 - [During the Predict task, unconfident physics students focus significantly longer on relevant task areas than confident students with comparable scores](eye-tracking-confidence-visit-duration-predict.md) — related

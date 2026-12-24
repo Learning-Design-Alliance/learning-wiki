@@ -47,5 +47,5 @@ Subgroup analysis of the same experiment: ten low achievers per group (below 45 
 ## Related Claims
 - [Average achievers taught with the structural method significantly outscored average achievers taught with the definitional method on the posttest](smtv-average-achievers-posttest.md) — related
 - [Ninth-grade students taught vocabulary with the structural method significantly outscored students taught with the definitional method on the posttest](smtv-beats-dmtv-posttest-secondary.md) — a broader claim this one bears on
-- [Students taught with the structural method retained vocabulary significantly better than students taught with the definitional method on the retention test](smtv-better-retention-test.md) — related
+- [Students taught with the structural method retained vocabulary significantly better than students taught with the definitional method on the retention test](smtv-outperforms-dmtv-retention.md) — related
 - [High achievers taught with the structural method significantly outscored high achievers taught with the definitional method on the posttest](smtv-high-achievers-posttest.md) — related

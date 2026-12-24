@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Student confidence ratings strongly predicted exam performance, with higher confidence associated with approximately 6.3% better performance"
-description: "Student confidence ratings strongly predicted exam performance, with higher confidence associated with approximately 6.3% better performance"
+title: "Students' confidence ratings predicted their performance on exam questions, with higher confidence associated with about 6.3% better performance"
+description: "Students' confidence ratings predicted their performance on exam questions, with higher confidence associated with about 6.3% better performance"
 id: confidence-ratings-predict-exam-performance
 status: review
 generated:
@@ -17,7 +17,7 @@ sources:
     rigour: 2
 ---
 
-# Student confidence ratings strongly predicted exam performance, with higher confidence associated with approximately 6.3% better performance
+# Students' confidence ratings predicted their performance on exam questions, with higher confidence associated with about 6.3% better performance
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible

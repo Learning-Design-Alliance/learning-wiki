@@ -43,8 +43,9 @@ Qualitative thematic analysis of 188 students' reflective portfolio summaries; s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teams in one two-day hackathon faced cognitive, motivational, emotional, behavioral and external challenges that hampered teamwork](hackathon-teamwork-challenges-sixteen-general-seven-types.md) — the general claim this finding bears on, with the studies behind it
 - [Research protocol writing in small groups enhanced medical students' critical thinking skills, as perceived by most participants](protocol-writing-enhanced-critical-thinking-perceptions.md) — related
 - [Collaborative research protocol writing enhanced medical students' team working skills, as perceived by participants](protocol-writing-enhanced-teamwork-perceptions.md) — related
 - [Collaborative practice develops students' interprofessional communication competency, including conflict resolution and adapting language to patients](ipe-develops-communication-competency.md) — related

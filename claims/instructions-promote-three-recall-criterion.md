@@ -65,7 +65,7 @@ Problems in the article itself, found on checking this page against it: Experime
 
 ## Related Claims
 
-- [Learners underuse effective learning strategies such as spacing and retrieval practice](learners-underuse-effective-learning-strategies.md) — the general claim this finding bears on, with the studies behind it
+- [Most surveyed undergraduates say they test themselves, but many also reread and cram, about half do not space their study, and few quiz themselves in order to learn](learners-underuse-effective-learning-strategies.md) — the general claim this finding bears on, with the studies behind it
 - [Instructed students allocated more total time to learning, and time was correlated with successful retrieval attempts](instructions-increase-learning-time-allocation.md) — related
 - [Students given retrieval practice instructions spontaneously used a repeated retrieval strategy on new materials one week later without further instructions](spontaneous-strategy-transfer-one-week-delay.md) — possibly the same claim (merge candidate)
 - [Effects of instructions on some measures were inconsistent across experiments, and instructed students did not recall all items to criterion](mixed-effects-across-experiments-criterion-failures.md) — related
@@ -74,6 +74,6 @@ Problems in the article itself, found on checking this page against it: Experime
 - [Socratic participants required nearly twice as many attempts to reach the 80% mastery threshold as Full participants (d = -2.01), and 58% of the exercises of Socratic participants who abandoned the dialogue mid-way never reached the threshold](socratic-more-attempts-many-never-reach-mastery.md) — related
 - [Self-regulated multiple-choice students scored lower on final tests than experimenter-controlled groups but spent less time practicing, making their one-correct criterion comparatively time-efficient.](srl-mc-lower-final-test-less-time.md) — related
 - [Mental effort did not explain the testing effect: retrieval practice effort did not predict delayed test scores](mental-effort-does-not-explain-testing-effect.md) — related
-- [Mastery learning shifted the post-test score distribution upward: 69.08% of mastery students scored 80% and above versus 17.53% of control students](mastery-learning-score-distribution-shift-chemistry.md) — related
+- [Mastery learning shifted the post-test score distribution upward: 69.08% of mastery students scored 80% and above versus 17.53% of control students](mastery-learning-higher-quantitative-chemistry-posttest.md) — related
 - [In a transfer session without instructions, students who earlier received retrieval practice strategy instructions used testing as a study choice significantly more than control students](strategy-instructions-increase-testing-transfer-session.md) — related
 - [Dropping a word pair from practice after one correct recall following a delay leaves it often forgotten: such pairs were recalled 57% of the time at the final session](dropping-items-after-one-delayed-recall-57-percent-later-recall.md) — related

@@ -82,8 +82,11 @@ Hake's gain analysis of the same study found FCI gain scores "varied between 11 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](pbl-overall-effect-modest-large-heterogeneity.md) — the general claim this finding bears on, with the studies behind it
+
+- [Project-based learning raises achievement on average in a meta-analysis and slightly in one large US trial, but a large English trial found no reliable effect](project-based-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Both blended learning and problem-based learning produced significantly higher algebra achievement than traditional lecture method, while BL and PBL did not differ significantly](bl-pbl-outperform-tlm-algebra.md) — a broader claim this one bears on
 - [Traditional curriculum students outperformed M&I students on every FCI concept category.](traditional-outperforms-mi-all-fci-concepts.md) — related
 - [TTU students in the inquiry-based algebra-based course showed FCI gains of about 30% absolute and normalized gain about 0.4, significantly better than traditionally taught TTU classes](fci-gains-inquiry-algebra-based-ttu.md) — related

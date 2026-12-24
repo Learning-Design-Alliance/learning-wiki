@@ -43,8 +43,9 @@ Qualitative case illustration from the pilot debriefings: in a scenario with int
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Video-based self-reflection helped some medical students identify mistakes in communication and technical skills of which they were previously unaware](video-self-reflection-reveals-unnoticed-mistakes.md) — the general claim this finding bears on, with the studies behind it
 - [Both leaders spent approximately 80% of scenario time fixating on predefined relevant areas](fpa-leaders-80-percent-fixation-relevant-areas.md) — related
 - [The expert leader showed greater patient-directed fixation and balanced gaze transitions, whereas the resident leader showed prolonged fixation within nonspecific areas](fpa-expert-vs-resident-gaze-distribution.md) — related
 - [Other facial action units, face tilt, and gaze direction did not show significant differences as indicators of L2 comprehension](other-aus-gaze-tilt-null-difference.md) — related

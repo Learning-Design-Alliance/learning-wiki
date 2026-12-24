@@ -125,9 +125,9 @@ Key finding comparing credential completion between CBE participants and nonpart
 
 ## Discussion
 
-
-
 ## Related Claims
+
+- [Self-paced mastery programs (PSI) tend to have lower college course completion than conventional classes, a gap that did not explain their examination advantage in a meta-analysis](self-paced-mastery-programs-reduce-college-course-completion.md) — the general claim this finding bears on, with the studies behind it
 
 - [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 

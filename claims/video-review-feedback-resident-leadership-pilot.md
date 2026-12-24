@@ -43,8 +43,9 @@ Prospective randomised controlled pilot study in which postgraduate year 2 and 3
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In surgical training, video-based coaching produces significantly larger improvement in technical skill from baseline to final assessment than control conditions](vbc-larger-change-scores-baseline.md) — the general claim this finding bears on, with the studies behind it
 - [The CALM tool showed only weak inter-rater agreement (weighted Kappa 0.45) in its single ED video-review study](calm-weak-kappa-045-single-study.md) — related
 - [Video review improves resident behaviours in clinical practice (Kirkpatrick level 3), including leadership, prescribing accuracy and communication](video-review-kirkpatrick-level-3-behaviour.md) — a broader claim this one bears on
 - [Introducing a designated nursing team leader was associated with lower cognitive load for the medical team leader and improved objective performance in the CANLEAD trial](designated-nurse-leader-lower-cognitive-load.md) — related

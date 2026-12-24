@@ -43,8 +43,9 @@ Individual interviews probed whether participants imagine the thoughts or feelin
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Inducing empathy or teaching perspective-taking improves self-reported attitudes toward outgroups in several experiments, though publication bias and mostly light-touch tests leave the usual size of the effect uncertain](building-empathy-improves-intergroup-attitudes.md) — the general claim this finding bears on, with the studies behind it
 - [The two radio programs produced no differences in attendance, session engagement, or amount of listener discussion](no-engagement-or-discussion-quantity-differences-between-programs.md) — related
 - [The reconciliation radio program did not change listeners' personal beliefs about prejudice, violence, and trauma, and shifted some beliefs in the opposite direction](reconciliation-radio-did-not-change-personal-beliefs.md) — related
 - [Reconciliation radio listeners showed more open dissent and cooperation talk in a group deliberation task](reconciliation-radio-increased-dissent-and-cooperation.md) — related

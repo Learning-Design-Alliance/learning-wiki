@@ -82,8 +82,9 @@ Same ratings variance decomposition for mean scores: the rater-stringency compon
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adding tasks raises score reliability markedly and regularly, while adding raters yields irregular gains depending on the rater-to-score reliability ratio](claim-adding-tasks-raises-score-reliability-more-than-raters.md) — the general claim this finding bears on, with the studies behind it
 - [The theoretical upper limit for the regression-based scoring approach is a generalizability of .82 for a 16-task test, above the .79 observed](clauser-1999-upper-limit-generalizability-82-regression-based.md) — possibly the same claim (merge candidate)
 - [The person x occasion variance component is estimated at zero even though students changed their approach to tasks across occasions](person-occasion-component-zero.md) — related
 - [In a person x rater x task x occasion G study, the person x task x occasion interaction was the largest error source (59%) and one-task G coefficients were very low (.04)](occasion-study-pxto-interaction.md) — related

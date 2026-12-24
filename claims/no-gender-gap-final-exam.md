@@ -43,11 +43,12 @@ Comparison of male and female scores on the instructor-developed multiple-choice
 
 ## Discussion
 
-
 ## Learner Variables
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
+
+- [Test format moderates the gender difference: multiple-choice items predict relatively better male performance, short-answer and open-ended items relatively better female performance](problem-type-moderates-gender-difference.md) — the general claim this finding bears on, with the studies behind it
 - [The same student cohorts show no statistically significant gender gap in end-of-course examination performance](no-exam-gender-gap-same-cohorts.md) — a broader claim this one bears on
 - [Conceptual understanding and motivation gains were similar for male and female students using the software](no-gender-difference-motion-vector-software-outcomes.md) — related
 - [Quizzical participation showed no gender difference even though males outperformed females on course exams in both cohorts](no-gender-difference-quizzical-participation.md) — related

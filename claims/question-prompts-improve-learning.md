@@ -93,7 +93,7 @@ This paper synthesizes meta-analytic evidence on learning strategies into a mode
 - [Expertise reversal effect](../theories/expertise-reversal-effect.md) — prompt benefits may shrink or reverse as learner expertise grows.
 - [Questioning Strategies Improve Learning](questioning-strategies-improve-learning.md) — related
 - [Practicing retrieval of some portions of an educational text can enhance retention of related nontested portions (retrieval-induced facilitation), but not when relational encoding is disrupted](retrieval-induced-facilitation-of-nontested-text-material-requires-relational-encoding.md) — related
-- [Pretesting enhances learning](pretesting-enhances-learning.md) — related
+- [Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong](pretesting-enhances-learning.md) — related
 - [Subjects with a more developed schema for a body of knowledge show higher recall for materials related to that knowledge](developed-schema-higher-recall.md) — related
 - [Promoting higher-order thinking through questions requiring analysis, explanation, and idea development is among the practices most consistently related to student growth](higher-order-thinking-questions-related-to-growth.md) — related
 - [Error correction may support learning when it requires substantive cognitive work such as explanation and reconstruction](error-correction-effort-supports-learning.md) — related

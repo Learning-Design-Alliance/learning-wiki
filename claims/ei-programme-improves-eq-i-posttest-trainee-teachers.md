@@ -49,6 +49,8 @@ Problems in the article itself, found on checking this page against it: Table 2 
 - [Emotional Intelligence](../learner-variables/emotional-intelligence.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [An emotional intelligence program significantly increased adolescent emotional intelligence (attention, clarity, repair) relative to control](ei-program-increases-adolescent-ei.md) — the general claim this finding bears on, with the studies behind it
 - [A 10-week SEL-oriented emotional intelligence training program significantly increased pre-service primary teachers' emotional intelligence scores relative to the existing program, with a large effect size](eq-training-sel-ancova-large-effect.md) — related
 - [The training program increases teachers' emotional intelligence on the EQ-i](teacher-training-increases-emotional-intelligence-eqi.md) — related
 - [Trainee teachers given a curriculum-integrated EI programme score higher on post-test ability EI (MSCEIT) than control classes, with a large difference](ei-programme-improves-msceit-posttest-trainee-teachers.md) — related

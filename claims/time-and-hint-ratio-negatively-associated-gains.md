@@ -43,10 +43,13 @@ Secondary regression analysis (Model A). Time spent on learning task had β=−0
 
 ## Discussion
 
-
 ## Learner Variables
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Students frequently used on-demand help ineffectively, and raw help frequency correlated negatively with learning gains](ineffective-help-seeking-log-data-findings.md) — the general claim this finding bears on, with the studies behind it
+
+- [AHS is frequently positively associated with academic performance among preservice teachers, but one study found a negative association explained by help-abuse](ahs-academic-performance-mixed-pst.md) — the general claim this finding bears on, with the studies behind it
 - [Learners spent significantly more time on learning materials in EDBook than with equivalent webpage content plus ChatGPT](edbook-more-time-on-learning-materials.md) — related
 - [Both hint conditions took more time-on-task than control, but ChatGPT and human tutor conditions did not differ in session time](hint-conditions-time-on-task.md) — related

@@ -64,6 +64,8 @@ Authors' interpretation of the plotted significant interactions in Fig. 2, which
 Problems in the article itself, found on checking this page against it: The article contradicts itself: the text calls grade 6 the steepest slope and grades 4, 7, 8 and 12 flatter than grade 3, while Table 3 prints positive interactions for all of them and the largest for grade 7.
 
 ## Related Claims
+
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — the general claim this finding bears on, with the studies behind it
 - [Students' perception of science instruction as interesting is positively associated with their emotional engagement in science](interesting-science-instruction-associated-emotional-engagement.md) — a broader claim this one bears on
 - [Emotional engagement is moderately correlated with perceptions of interesting (r = 0.55) and understandable (r = 0.48) science instruction, and the two perceptions correlate at r = 0.65](perceptions-engagement-correlations.md) — related
 - [Students' perception of science instruction as clear and understandable is positively associated with their emotional engagement in science](understandable-science-instruction-associated-emotional-engagement.md) — related

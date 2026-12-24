@@ -69,7 +69,7 @@ Discussion improves achievement when it is structured around a clear goal and re
 ## The evidence by question
 - *Does class time spent with learners talking, explaining and discussing, rather than listening, change what they think about and understand, and does more talk alone do it?* [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](../claims/discussion-promotes-more-active-thought-than-lecture.md) [+M]
 - *Which discussion structures and facilitation make open discussion produce learning, rather than just more talk?* [Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them](../claims/structured-discussion-methods-improve-comprehension.md) [+S]
-- *Does discussing a committed answer with peers improve a later individual answer on a new question?* [Peer Discussion Improves Conceptual Understanding](../claims/peer-discussion-improves-conceptual-understanding.md) [+M]
+- *Does discussing a committed answer with peers improve a later individual answer on a new question?* [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](../claims/peer-discussion-improves-conceptual-understanding.md) [+M]
 
 ## Related Elements
 - [Argumentation](argumentation.md) — the claim-evidence-reasoning structure that raises discussion quality

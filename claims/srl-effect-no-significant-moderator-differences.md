@@ -45,12 +45,14 @@ Moderator analysis of the 15 included studies under the random effects model, us
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*For whom, at which school level and in which subjects?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **2 distinct studies** (2 quant-synthesis), `q3`, 0 of 2 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*For whom, at which school level and in which subjects?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (3 quant-synthesis, 1 theoretical), `q2`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Guntur 2024](https://doi.org/10.24059/olj.v28i3.4025) | q3 · quant-synthesis · r2 | i? | this claim |
 | [Ergen 2017](https://doi.org/10.14689/ejer.2017.69.4) | q3 · quant-synthesis · r2 | i? | [The pooled effect of self-regulated learning does not differ significantly by school level](srl-effect-no-school-level-difference.md) (supports); [The pooled effect of self-regulated learning does not differ significantly by course type,](srl-effect-no-course-type-difference.md) (supports) |
+| [Mathias Allemand 2026](https://doi.org/10.1007/s10648-026-10127-6) | q2 · theoretical · r3 | i? | [SRL intervention effects are moderated by delivery agent, duration, domain, and student ag](srl-intervention-moderators-agent-domain-age.md) (counts against) |
+| [Theobald 2021](https://doi.org/10.1016/j.cedpsych.2021.101976) | q3 · quant-synthesis · r? | i? | [SRL training programs based on a metacognitive theoretical background show larger effects ](metacognitive-theory-background-larger-achievement-effects.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

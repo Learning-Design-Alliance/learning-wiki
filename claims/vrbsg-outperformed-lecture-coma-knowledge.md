@@ -43,6 +43,7 @@ Independent t-test comparison in a randomized pretest-posttest trial of 50 medic
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Individually played serious games with objective knowledge assessment outperform traditional learning for health professions knowledge, with moderate-to-large effect sizes](serious-gaming-knowledge-superior-traditional-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Both lecture and VRBSG instruction produced significant pretest-to-posttest knowledge gains about the approach to coma](both-methods-significant-prepost-gains-coma.md) — related

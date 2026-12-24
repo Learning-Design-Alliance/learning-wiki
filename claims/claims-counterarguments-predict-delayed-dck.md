@@ -63,8 +63,9 @@ Same set of regressions on delayed DCK with time of group work and pre-test cont
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](argumentation-improves-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [The proportional frequency of individual argumentative utterances during group work predicted delayed content knowledge scores, even when controlling for pre-test scores and total time devoted to group work](argumentation-frequency-predicts-delayed-dck.md) — a broader claim this one bears on
 - [Pre- to post-test gains in individual argumentation skills did not predict delayed content knowledge gains once initial content knowledge, proportional argumentation and group-work time were controlled](argumentation-skill-gains-no-delayed-effect.md) — related
 - [Students' initial level of argumentation skills predicted their formulation of claims during group work, but not arguments, counter-arguments, or argumentative questions](argumentation-skills-predict-claims.md) — related

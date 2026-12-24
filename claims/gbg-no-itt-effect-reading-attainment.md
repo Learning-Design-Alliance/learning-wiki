@@ -43,8 +43,9 @@ Two-level multiple linear regression ITT models in a 2-year cluster-randomized t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom structure interventions produce significant positive average effects on achievement and engagement and reduce disengagement, with a non-significant effect on competence beliefs](classroom-structure-intervention-average-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Disruptive behavior and FSM eligibility predict intervention compliance in the Good Behavior Game trial](disruptive-behavior-fsm-predict-gbg-compliance.md) — related
 - [CACE estimation reveals a small sleeper effect of the Good Behavior Game on reading attainment among moderate compliers at 1-year follow-up](gbg-cace-sleeper-effect-moderate-compliers.md) — related
 - [No intervention effect among high compliers at follow-up, suggesting an optimal dosage range of 1030–1347 minutes over two years](gbg-no-high-complier-effect-optimal-dosage.md) — related

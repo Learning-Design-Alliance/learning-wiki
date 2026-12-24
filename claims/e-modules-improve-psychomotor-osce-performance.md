@@ -43,8 +43,9 @@ In the same randomized controlled study (N=690), OSCE manipulation scores (6 mar
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Video-based teaching interventions significantly improved surgical knowledge or skills in 14 of 22 included studies](video-based-surgical-education-improves-skills-14-of-22.md) — the general claim this finding bears on, with the studies behind it
 - [CBME-aligned e-modules added to lectures improved first-year medical students' performance at all four assessed Bloom cognitive levels compared with lectures alone](e-modules-improve-all-cognitive-levels-medical-students.md) — related
 - [E-modules produced the largest improvement in the affective domain (OSCE responding) of all assessed outcomes](e-modules-largest-affective-domain-gain.md) — related
 - [Candidates receiving additional musculoskeletal training (lectures, workshops, video, spaced education, or SCIM) scored higher or similar on OSCEs compared with controls](additional-msk-training-osce-higher-or-similar.md) — a broader claim this one bears on

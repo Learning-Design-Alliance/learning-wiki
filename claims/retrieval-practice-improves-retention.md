@@ -149,7 +149,7 @@ The article summarizes the retrieval-practice literature: experiments compare st
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does retrieving material (quizzes, practice tests, recall) improve later retention more than restudying it?* This table gathers the studies behind this claim and the 27 narrower claims that bear on it: **23 distinct studies** (13 causal, 6 quant-synthesis, 4 review), `q2`–`q4`, 14 of 23 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does retrieving material (quizzes, practice tests, recall) improve later retention more than restudying it?* This table gathers the studies behind this claim and the 32 narrower claims that bear on it: **28 distinct studies** (18 causal, 6 quant-synthesis, 4 review), `q2`–`q4`, 18 of 28 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -176,6 +176,11 @@ The article summarizes the retrieval-practice literature: experiments compare st
 | [Butler 2010](https://doi.org/10.1037/a0019902) | q3 · causal · r? | i? | [Retrieval Practice Improves Transfer](retrieval-practice-improves-transfer.md) (qualifies) |
 | [Racsmány et al. 2020](https://doi.org/10.3758/s13421-020-01041-5) | q3 · causal · r2 | i?; i3 · large effects, d = 1.33 and 1.71, at higher recall success; medium, d = 0.43, at low success | [Retrieval Failure Reduces Benefit](retrieval-failure-reduces-benefit.md) (qualifies); [A review reports that retrieval practice effects grow more robust as initial retrieval suc](retrieval-practice-effects-more-robust-when-initial-retrieval-success-exceeds-75-percent.md) (qualifies) |
 | [Fiechter & Benjamin 2017](https://doi.org/10.3758/s13423-017-1366-9) | q3 · causal · r2 | i?; i2 · medium effect, d = 0.51, for letter cues over plain retrieval practice at 25% first recall; small, d = 0.28, at 66% | [Retrieval Failure Reduces Benefit](retrieval-failure-reduces-benefit.md) (qualifies); [A review reports that retrieval practice effects grow more robust as initial retrieval suc](retrieval-practice-effects-more-robust-when-initial-retrieval-success-exceeds-75-percent.md) (qualifies) |
+| [Carpenter et al. 2008](https://doi.org/10.3758/mc.36.2.438) | q3 · causal · r2 | i3 | [Testing with feedback enhances overall cued recall more than restudying across obscure fac](testing-with-feedback-enhances-recall-over-restudy.md) (supports) |
+| [Liu 2016](https://doi.org/10.1002/brb3.476) | q3 · causal · r2 | i3 | [Without feedback, restudy conditions outperformed repeated testing when all trials were an](no-testing-advantage-24h-all-trials.md) (counts against) |
+| [Latimier 2019](https://doi.org/10.1038/s41539-019-0053-1) | q3 · causal · r2 | i2 | [Post-testing after reading produces a large retention benefit over re-reading at a 7-day d](post-testing-effect-dna-course-latimier.md) (supports) |
+| [Higham 2023](https://doi.org/10.1007/s10648-023-09809-2) | q3 · causal · r3 | i2 | [In spaced practice with post-feedback memory ratings, restudied Swahili–English pairs were](restudy-beat-retrieval-with-memory-ratings-spaced-practice.md) (counts against) |
+| Edward L. Thorndike 1911 | q2 · causal · r1 | i? | [Attempted recall during vocabulary study showed no demonstrable superiority over mere read](recall-no-superiority-vocabulary-learning-thorndike.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -267,7 +272,7 @@ Open questions that evidence entries should address include: how retrieval pract
 - [Chunking Reduces Working Memory Load](../claims/chunking-reduces-working-memory-load.md) — chunked material is easier to retrieve successfully
 - [Advance organizers aided learning in a 1980 meta-analysis, but activating prior topic knowledge did not improve primary pupils' text comprehension in one experiment](../claims/activation-improves-learning.md) — prior retrieval of related knowledge primes new learning
 - [Assessment for Learning Improves Achievement](../claims/assessment-for-learning-improves-achievement.md) — assessment used as a learning event overlaps with retrieval practice
-- [Active Learning Improves Exam Performance](../claims/active-learning-improves-exam-performance.md) — retrieval-based classroom activity is a core active-learning mechanism
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](../claims/active-learning-improves-exam-performance.md) — retrieval-based classroom activity is a core active-learning mechanism
 - [Distributed practice improves retention.](spaced-practice-improves-retention.md) — spaced retrievals amplify the testing effect relative to massed testing
 - [Retrieval practice and spaced retrieval improve achievement and retention by medium amounts, while interleaving helps category learning only for some materials and blocking beats it for words](desirable-difficulties-enhance-learning.md) — possibly the same claim (merge candidate)
 - [Feedback Enhances Retrieval Practice](feedback-enhances-retrieval-practice.md) — related

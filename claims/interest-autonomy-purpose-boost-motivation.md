@@ -53,7 +53,7 @@ The synthesis reports that autonomy and meaningful goals improve intrinsic motiv
 
 ## Related Claims
 
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — related
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — related
 - [Expected tangible rewards reduce later free-choice engagement with a rewarded task, while verbal praise does not](rewards-undermine-intrinsic-motivation.md) — related
 - [Adding friction to objectively meaningless tasks increases their appraised sense of purpose and meaning](added-friction-increases-appraised-purpose.md) — related
@@ -77,5 +77,5 @@ The synthesis reports that autonomy and meaningful goals improve intrinsic motiv
 - [Students’ enjoyment of writing was enhanced by creative freedom, autonomy, ownership and imagination, and detracted from by non-fiction, prescribed tasks and inflexible routines](writing-enjoyment-enhancers-detractors.md) — a narrower finding that bears on this claim
 - [Active methodologies increase student motivation and engagement, with durability contingent on guided autonomy, meaningful tasks, and regular low-stakes feedback](active-methodologies-motivation-engagement-gains.md) — possibly the same claim (merge candidate)
 - [Personalized learning experiences lead to increased student engagement, motivation, and deeper understanding of the material](personalized-learning-experiences-lead-to-increased-engagement-motivation-and-understanding.md) — a narrower finding that bears on this claim
-- [Autonomy-supportive practices, including homework choice, increase engagement, intrinsic motivation, and test performance](autonomy-support-choice-engagement-motivation.md) — a narrower finding that bears on this claim
+- [Students given a choice of homework were more motivated to do it and scored better on unit tests, and students of teachers trained to support autonomy were more engaged in class](autonomy-support-choice-engagement-motivation.md) — a narrower finding that bears on this claim
 - [In a pilot experiment, the purpose manipulation increased the personal meaningfulness of tedious academic tasks relative to a neutral control](purpose-manipulation-increases-task-meaningfulness.md) — a narrower finding that bears on this claim

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The growth mindset intervention reduced fixed-mindset beliefs among lower-achieving adolescents, with no significant variation in this effect detected across schools
-description: The growth mindset intervention reduced fixed-mindset beliefs among lower-achieving adolescents, with no significant variation in this effect detected across schools
+title: "A two-session growth mindset intervention reduced students' self-reported fixed-mindset beliefs in a national randomized experiment (0.33 SD)"
+description: "A two-session growth mindset intervention reduced students' self-reported fixed-mindset beliefs in a national randomized experiment (0.33 SD)"
 id: growth-mindset-reduces-fixed-mindset-beliefs
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-13
 evidence_strength: strong
 newest_evidence: 2019
-source_checked: 2026-12-05
 sources:
   - id: yeager-2019
     resource: "https://doi.org/10.1038/s41586-019-1466-y"
@@ -21,11 +20,11 @@ sources:
     rigour: 3
 ---
 
-# The growth mindset intervention reduced fixed-mindset beliefs among lower-achieving adolescents, with no significant variation in this effect detected across schools
+# A two-session growth mindset intervention reduced students' self-reported fixed-mindset beliefs in a national randomized experiment (0.33 SD)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q4` · `i1` small
-> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q4 i1` Relative to control, the intervention reduced the prevalence of fixed mindset self-reports among lower-achieving adolescents, standardized effect size 0.33. [→ Yeager 2019](#yeager-2019)
@@ -45,13 +44,20 @@ Self-reported fixed mindset measured at the end of the second session in the nat
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Can a brief intervention, a programme or a teacher change a learner's mindset?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 associational), `q2`–`q4`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Can a brief intervention, a programme or a teacher change a learner's mindset?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **10 distinct studies** (9 causal, 1 associational), `q2`–`q4`, 7 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Yeager 2019](https://doi.org/10.1038/s41586-019-1466-y) | q4 · causal · r3 | i1 | this claim |
 | Gregory Chojnacki 2023 | q2 · causal · r? | i? | [Evidence of changes in growth mindset or math confidence after the summer programs was min](summer-math-programs-minimal-mindset-confidence-change.md) (counts against) |
 | David Blazar 2015 | q3 · associational · r? | i? | [Teachers who are effective at improving academic behaviors and mindsets are often not the ](teacher-effectiveness-noncognitive-uncorrelated-test-scores.md) (qualifies) |
+| [Yeager 2016](https://doi.org/10.1037/edu0000098) | q3 · causal · r2 | i? | [In Study 1, the revised intervention reduced self-reported fixed mindset more than the ori](revised-mindset-intervention-larger-fixed-mindset-reduction.md) (supports) |
+| [Chang S 2026](https://doi.org/10.3389/fpsyg.2026.1684354) | q3 · causal · r2 | i3 | [The single-session intervention significantly increased growth mindset levels compared wit](brief-online-intervention-increases-growth-mindset-chinese-students.md) (supports) |
+| [Burnette 2018](https://doi.org/10.1111/bjep.12192) | q3 · causal · r2 | i2 | [An online growth mindset intervention significantly increased rural adolescent girls' grow](growth-mindset-intervention-posttest-shift-rural-girls.md) (supports) |
+| [Dagmar Platte 2025](https://doi.org/10.3390/educsci15030327) | q3 · causal · r2 | i1 | [A growth mindset reading–writing intervention significantly enhances growth mindset belief](growth-mindset-reading-writing-raises-mindset-beliefs-primary.md) (supports) |
+| [Kate M. Xu 2024](https://doi.org/10.1007/s10648-024-09880-3) | q3 · causal · r2 | i3 | [The growth mindset intervention successfully fostered mindset beliefs but this did not tra](mindset-belief-fostered-without-outcome-change.md) (supports) |
+| [Orosz G 2017](https://doi.org/10.3389/fpsyg.2017.00311) | q2 · causal · r2 | i2 | [A growth mindset intervention sustained Hungarian high achievers' intelligence mindset bel](mindset-intervention-sustained-iq-mindset-short-term.md) (qualifies) |
+| Rienzo et al. 2015 | q3 · causal · r2 | i2; i1 | [Pupils eligible for free school meals agreed less that intelligence is fixed when their te](fsm-pupils-teacher-training-malleability-understanding.md) (qualifies); [No reliable difference in Year 5 pupils' beliefs about intelligence was detected ten month](mindset-scores-higher-low-security.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

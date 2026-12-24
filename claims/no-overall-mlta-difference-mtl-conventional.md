@@ -43,8 +43,9 @@ Independent-samples t-test on MLTA post-test for all 70 students (t = .914, df =
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement](metacognitive-strategies-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [The effect of metacognitive versus conventional teaching depended on mathematical prior knowledge for self-regulated learning, but not for mathematical logical thinking](interaction-approach-mpk-srl-not-mlta.md) — related
 - [Mathematical proof was the most difficult MLTA component for students in both teaching approaches](mathematical-proof-most-difficult-mlta-item.md) — related
 - [Metacognitive teaching-learning produced higher MLTA post-test scores and N-gain than conventional teaching among medium-MPK students, but not among low-MPK students or the total sample](mtl-better-mlta-medium-mpk-only.md) — related

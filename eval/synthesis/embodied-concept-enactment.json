@@ -1,0 +1,192 @@
+{
+  "principle": "patterns/embodied-concept-enactment",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "embodied-learning-moderate-positive-effect",
+      "question": "Does learning a concept through body movement raise test scores over teaching it without movement?",
+      "members": [
+        [
+          "physical-experience-enhances-science-learning",
+          "~"
+        ],
+        [
+          "embodied-modeling-group-higher-astronomy-explanations",
+          "+"
+        ],
+        [
+          "embodied-modeling-group-higher-states-of-matter-explanations",
+          "+"
+        ],
+        [
+          "full-body-movement-improves-number-building-test",
+          "+"
+        ],
+        [
+          "movement-phonemes-improve-letter-sound-knowledge-grade-1",
+          "+"
+        ],
+        [
+          "whole-body-movement-improves-letter-sound-naming",
+          "+"
+        ],
+        [
+          "whole-body-embodied-learning-outperforms-desktop",
+          "+"
+        ],
+        [
+          "embodied-math-modules-geometry-advantage-numeracy-null",
+          "~"
+        ],
+        [
+          "embodied-phonics-no-word-reading-transfer",
+          "-"
+        ],
+        [
+          "movement-videos-no-knowledge-gain-young-children",
+          "-"
+        ],
+        [
+          "vr-no-medium-knowledge-gain",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "movement-meaning-congruency-moderates-vocabulary-learning",
+      "question": "Must the movement match the meaning of what is being learned?",
+      "members": [
+        [
+          "task-integration-improves-embodied-learning-outcomes",
+          "+"
+        ],
+        [
+          "high-integration-relevance-motor-activity-memory-effects",
+          "+"
+        ],
+        [
+          "functional-alignment-boundary-condition-embodied",
+          "+"
+        ],
+        [
+          "action-helps-when-concept-relevant-relations-easier",
+          "+"
+        ],
+        [
+          "iconic-congruent-gestures-improve-retention",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "embodied-learning-level-moderator",
+      "question": "Does more bodily involvement bring more learning?",
+      "members": [
+        [
+          "non-significant-moderators-embodied-vocabulary",
+          "-"
+        ],
+        [
+          "high-bodily-engagement-not-always-better-learning",
+          "~"
+        ],
+        [
+          "mr-haptics-no-general-chemistry-advantage",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "gesture-accompanying-speech-moderately-improves-comprehension",
+      "question": "Do gestures made or seen while learning help understanding and memory?",
+      "members": [
+        [
+          "gesturing-during-learning-retention-load",
+          "+"
+        ],
+        [
+          "simultaneous-speech-gesture-next-day-retention",
+          "~"
+        ],
+        [
+          "tracing-pointing-improve-comprehension-chinese-sample",
+          "+"
+        ],
+        [
+          "gesture-learning-sustained-l2-retention",
+          "+"
+        ],
+        [
+          "gesture-production-no-benefit-narrative-comprehension",
+          "-"
+        ],
+        [
+          "touchscreen-tracing-hinders-timed-worked-examples",
+          "-"
+        ],
+        [
+          "simultaneous-speech-gesture-four-week-retention",
+          "~"
+        ],
+        [
+          "typical-gestures-benefit-narrative-comprehension",
+          "~"
+        ],
+        [
+          "deictic-gestures-transfer-mixed",
+          "~"
+        ],
+        [
+          "observing-gestures-in-instruction-aids-learning",
+          "~"
+        ],
+        [
+          "gesture-instruction-hinders-low-propensity-gesturers",
+          "~"
+        ],
+        [
+          "gesture-speech-incongruency-disrupts-processing",
+          "~"
+        ],
+        [
+          "instructed-gesture-hinders-narrative-free-recall",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "embodied-choreography-deepened-science-concept-understanding",
+      "question": "Do learners and teachers say that acting a concept out helped understanding?",
+      "members": [
+        [
+          "embodied-nerf-activities-increase-self-reported-understanding-neural-communication",
+          "+"
+        ],
+        [
+          "bodily-activation-deepened-physics-understanding-digital-performance",
+          "+"
+        ],
+        [
+          "kinesthetic-experience-enhances-understanding-physics-of-dance",
+          "+"
+        ],
+        [
+          "embodied-dance-improvisation-supports-physics-engagement-and-sensemaking",
+          "+"
+        ],
+        [
+          "pal-movement-academic-consolidates-learning-perceived",
+          "+"
+        ],
+        [
+          "dramatization-increases-student-confidence",
+          "+"
+        ],
+        [
+          "some-science-students-no-benefit-from-movement",
+          "~"
+        ]
+      ]
+    }
+  ]
+}

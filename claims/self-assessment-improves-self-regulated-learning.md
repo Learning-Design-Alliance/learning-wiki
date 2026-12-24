@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Self Assessment Improves Self Regulated Learning
+title: "Self-assessment has a small and inconsistent effect on self-regulated learning, and a larger one on self-efficacy"
 status: review
 generated:
   by: claude/unspecified
@@ -57,7 +57,7 @@ sources:
     rigour: 2
 ---
 
-# Self Assessment Improves Self Regulated Learning
+# Self-assessment has a small and inconsistent effect on self-regulated learning, and a larger one on self-efficacy
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 5 studies · 4 causal `r1`–`r2`, 1 quant-synthesis `r?` · `q2`–`q4` · `i1`–`i3`
@@ -126,7 +126,7 @@ Two existing classes of pre-service teachers in Turkey (79 students, one instruc
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Should learners assess their own work, and can their self-ratings be trusted?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **20 distinct studies** (11 causal, 3 quant-synthesis, 3 review, 1 associational, 1 theoretical, 1 qualitative), `q2`–`q4`, 6 of 20 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Should learners assess their own work, and can their self-ratings be trusted?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **21 distinct studies** (12 causal, 3 quant-synthesis, 3 review, 1 associational, 1 theoretical, 1 qualitative), `q2`–`q4`, 7 of 21 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -135,8 +135,8 @@ Two existing classes of pre-service teachers in Turkey (79 students, one instruc
 | [Beekman et al. 2021](https://doi.org/10.3389/feduc.2021.746819) | q3 · causal · r2 | i? | this claim |
 | [Fathi et al. 2017](https://doi.org/10.5296/jsr.v8i2.11252) | q2 · causal · r1 | i3 · large difference among the three classes, partial eta squared = .451 | this claim |
 | [Karaman 2024](https://doi.org/10.1007/s10212-024-00867-w) | q2 · causal · r2 | i3 · large effect, partial eta squared = 0.144 for the three self-regulation scales together | this claim |
-| [Kostons et al. 2012](https://doi.org/10.1016/j.learninstruc.2011.08.004) | q3 · causal · r? | i2 · medium effect, ηp²=.10 | [Self Assessment Accuracy Is Low Without Training](self-assessment-accuracy-is-low-without-training.md) (qualifies) |
-| [Falchikov & Boud 1989](https://doi.org/10.2307/1170205) | q4 · quant-synthesis · r? | i? | [Self Assessment Accuracy Is Low Without Training](self-assessment-accuracy-is-low-without-training.md) (qualifies) |
+| [Kostons et al. 2012](https://doi.org/10.1016/j.learninstruc.2011.08.004) | q3 · causal · r? | i2 · medium effect, ηp²=.10 | [Students' self-assessments vary widely in accuracy, and studying modeled examples of self-](self-assessment-accuracy-is-low-without-training.md) (qualifies) |
+| [Falchikov & Boud 1989](https://doi.org/10.2307/1170205) | q4 · quant-synthesis · r? | i? | [Students' self-assessments vary widely in accuracy, and studying modeled examples of self-](self-assessment-accuracy-is-low-without-training.md) (qualifies) |
 | [Zell & Krizan 2014](https://doi.org/10.1177/1745691613518075) | q4 · quant-synthesis · r? | i2 · medium, mean r=.29 (SD=.11), individual meta-analytic effects .09–.63 | [Prior Knowledge Needed For Accurate Self Assessment](prior-knowledge-needed-for-accurate-self-assessment.md) (qualifies) |
 | [Hacker et al. 2000](https://doi.org/10.1037/0022-0663.92.1.160) | q2 · associational · r? | i? | [Prior Knowledge Needed For Accurate Self Assessment](prior-knowledge-needed-for-accurate-self-assessment.md) (qualifies) |
 | [Carpenter et al. 2013](https://doi.org/10.3758/s13423-013-0442-z) | q3 · causal · r? | i3 · large effect on predicted recall, d = 1.03; no significant effect on actual recall | [Fluent Illusions Mislead Self Assessment](fluent-illusions-mislead-self-assessment.md) (qualifies) |
@@ -150,6 +150,7 @@ Two existing classes of pre-service teachers in Turkey (79 students, one instruc
 | [Ying Zhan 2025](https://doi.org/10.1007/s10734-025-01588-9) | q2 · review · r2 | i? | [Students are typically passive users of assessment rubrics in authentic assessment designs](aa-students-passive-users-of-rubrics.md) (qualifies) |
 | [Pedlow 2026](https://doi.org/10.53761/39ey1895) | q2 · qualitative · r1 | i? | [Students reported increased personal responsibility and described the reflective self-asse](reflection-builds-responsibility-and-confidence-transition.md) (supports); [Guided reflection embedded in self-assessment supports commencing students to engage respo](guided-reflection-self-assessment-responsible-genai-engagement.md) (supports) |
 | [Omar Alsaiari 2026](https://doi.org/10.48550/arxiv.2608.11625) | q3 · causal · r? | i? | [Workflow condition is associated with students' self-assessment confidence](workflow-condition-self-assessment-confidence-effect.md) (qualifies) |
+| [Steven F. Raaijmakers 2019](https://doi.org/10.1007/s11409-019-09189-5) | q3 · causal · r2 | i2 | [In Experiment 1, receiving self-assessment feedback during the learning phase led to less ](self-assessment-feedback-reduced-learning-phase-task-selection.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -202,7 +203,7 @@ Independent studies disagree in a way that may reflect the programme. Gains appe
 - [Rubric use has a small, statistically non-significant pooled effect on self-regulated learning (g = 0.23)](rubrics-small-effect-self-regulated-learning.md) — related
 - [For self-regulated learning outcomes, rubrics combined with both self- and peer assessment show a significantly larger effect than rubrics with self-assessment alone](rubrics-srl-self-plus-peer-assessment-larger-effect.md) — a narrower finding that bears on this claim
 - [Regulating GA proceeds via metacognitive monitoring of adequacy and accuracy plus control through outward- and inward-oriented strategies](ga-regulation-monitoring-control-strategies.md) — a narrower finding that bears on this claim
-- [Formative assessment shows gains in student self-efficacy and motivation and particular benefits for disadvantaged and low-achieving students](formative-assessment-self-efficacy-low-achievers.md) — related
+- [A review chapter reports, citing a few studies, that formative assessment can raise students' self-efficacy and motivation](formative-assessment-self-efficacy-low-achievers.md) — related
 - [Across both experiments, self-assessment feedback failed to improve self-assessment accuracy in the absence of feedback, and learners' self-assessments did not track practice-driven performance gains](self-assessment-feedback-no-benefit-absence-of-feedback.md) — related
 - [Monitoring tools show low effects on self-regulated learning (d = 0.19)](monitoring-tools-srl-d019.md) — related
 - [Air traffic control students in a training program with built-in self-regulation prompts showed a more favorable change in reported self-regulation than an earlier cohort, in monitoring, reflective evaluation, and error analysis](integrated-training-increases-srl-utterances-selectively.md) — related

@@ -43,8 +43,9 @@ Trial with 24 primary schools in the West Midlands of England, matched in pairs 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [K-12 flipped classrooms yield neutral or positive effects on student achievement compared with traditional classrooms, with no reported detrimental effect](k12-flipped-classroom-achievement-neutral-or-positive.md) — the general claim this finding bears on, with the studies behind it
 - [MathsFlip gave no reliable difference in Key Stage 2 maths for pupils eligible for free school meals](mathsflip-fsm-subgroup-effect.md) — related
 - [MathsFlip gave no reliable difference in Key Stage 2 maths for boys, girls, or low, medium or high achievers](mathsflip-subgroup-null-achievers.md) — related
 - [MathsFlip gave no reliable difference in Key Stage 2 reading or writing, though both estimates were above the one for maths](mathsflip-secondary-literacy-outcomes-caution.md) — related

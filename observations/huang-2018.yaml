@@ -1,0 +1,643 @@
+# Huang (2018): two ways of managing intrinsic load in sixth-grade fraction problems. Pretraining teaches
+# the component skills first; segmented learning starts from the whole problem and teaches it in steps.
+# Random assignment within high and low prior-knowledge halves; 99 pupils analysed.
+#
+# The article prints F and p values and cell means with SDs, but no standardised effect size, so the
+# contrasts are `measure_type: other` with effect_size unreported. Its F tests print 3 numerator degrees
+# of freedom even for single effects; they are recorded as printed. High and low prior knowledge are
+# halves of one grade that had not been taught the unit, so "low" does not mean beginners in the domain.
+
+schema_version: 2
+study:
+  key: huang-2018
+  citation: Huang, Y.-H. (2018). Influence of instructional design to manage intrinsic cognitive load
+    on learning effectiveness. EURASIA Journal of Mathematics, Science and Technology Education, 14(6),
+    2653-2668.
+  doi: 10.29333/ejmste/90264
+  design:
+    family: randomized-controlled-trial
+    design_detail: 'Experiment with random assignment within prior-knowledge groups: pupils were split
+      at the median of their midterm mathematics exam, and those in each half were randomly assigned to
+      pretraining or segmented learning. No untreated group and no pretest. The article calls it an experiment,
+      not a randomized controlled trial.'
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+  - claim: part-task-practice-reduces-load-for-novices
+    bearing: supports
+    anchor: huang-2018
+evidence_base:
+  unit: participants
+  size:
+    value: 99
+    unit: participants
+  additional_sizes:
+    - value: 105
+      unit: participants
+      note: pupils who took part; six with incomplete tests were removed
+    - value: 4
+      unit: classes
+      note: classes the pupils came from
+  population:
+    description: Sixth-graders from four classes in one elementary school in Central Taiwan, tested one
+      week after the first-semester midterm; the unit was one they would have been taught in the second
+      semester.
+    age_or_stage: Grade 6
+    age: unreported
+  context:
+    setting: Two-step fraction word problems ("Reference Quantities and Comparison Quantities") learned
+      from paper materials with no teacher
+  arms:
+    - id: pretraining-high-pk
+      description: 'Pretraining: pupils first learned the component skills (identify the reference and
+        comparison quantity, draw a line segment diagram, then write the expression from a diagram) on
+        pairs of worked example and completion task, and only then met whole problems, with no further
+        explanation of the two steps. Pupils above the median in prior knowledge.'
+      size:
+        value: 24
+        unit: participants
+      elements:
+        - term: pretraining
+      dose:
+        amount: 32
+        unit: minutes
+        detail: 28 minutes of learning from paper materials and two 2-minute load questionnaires
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+    - id: pretraining-low-pk
+      description: 'Pretraining: pupils first learned the component skills (identify the reference and
+        comparison quantity, draw a line segment diagram, then write the expression from a diagram) on
+        pairs of worked example and completion task, and only then met whole problems, with no further
+        explanation of the two steps. Pupils below the median in prior knowledge.'
+      size:
+        value: 25
+        unit: participants
+      elements:
+        - term: pretraining
+      dose:
+        amount: 32
+        unit: minutes
+        detail: 28 minutes of learning from paper materials and two 2-minute load questionnaires
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+    - id: segmented-high-pk
+      description: 'Segmented learning: the complete problem is shown at the start and its solution is
+        taught in two explained steps, on pairs of worked example and completion task. Pupils above the
+        median in prior knowledge.'
+      size:
+        value: 26
+        unit: participants
+      elements:
+        - term: segmented learning
+      dose:
+        amount: 32
+        unit: minutes
+        detail: 28 minutes of learning from paper materials and two 2-minute load questionnaires
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+    - id: segmented-low-pk
+      description: 'Segmented learning: the complete problem is shown at the start and its solution is
+        taught in two explained steps, on pairs of worked example and completion task. Pupils below the
+        median in prior knowledge.'
+      size:
+        value: 24
+        unit: participants
+      elements:
+        - term: segmented learning
+      dose:
+        amount: 32
+        unit: minutes
+        detail: 28 minutes of learning from paper materials and two 2-minute load questionnaires
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+comparisons:
+  - id: pretraining-vs-segmented
+    kind: between-groups
+    index_arm:
+      - pretraining-high-pk
+      - pretraining-low-pk
+    reference_arm:
+      - segmented-high-pk
+      - segmented-low-pk
+    description: Pretraining against segmented learning, both prior-knowledge groups together.
+  - id: pretraining-vs-segmented-high
+    kind: between-groups
+    index_arm: pretraining-high-pk
+    reference_arm: segmented-high-pk
+    description: Pretraining against segmented learning among pupils with high prior knowledge.
+  - id: pretraining-vs-segmented-low
+    kind: between-groups
+    index_arm: pretraining-low-pk
+    reference_arm: segmented-low-pk
+    description: Pretraining against segmented learning among pupils with low prior knowledge.
+  - id: strategy-by-prior-knowledge
+    kind: other
+    index_arm:
+      - pretraining-high-pk
+      - pretraining-low-pk
+    reference_arm:
+      - segmented-high-pk
+      - segmented-low-pk
+    description: Whether the difference between the two strategies depends on prior knowledge (interaction).
+  - id: questionnaire
+    kind: none
+    description: Properties of the cognitive load questionnaire; no contrast.
+observations:
+  - id: posttest-mean-pretraining-high-pk
+    sample:
+      value: 24
+      unit: participants
+    arm_ref: pretraining-high-pk
+    outcome:
+      construct: Solving two-step fraction problems
+      source_language: posttest scores
+      measure: Paper posttest of five problems, three near transfer and two far transfer, two points each
+      scale: 0 to 10 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest directly after the 32-minute learning phase
+    result:
+      measure_type: mean
+      estimate: 7.25
+      sd: 2.17
+      unit: points out of 10
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: 7.25(2.17) 3.28(1.60) 5.35(2.47) 3.67(2.26)
+    source_location: 'Table 1 (columns: pretraining high, pretraining low, segmented high, segmented low)'
+  - id: posttest-mean-segmented-high-pk
+    sample:
+      value: 26
+      unit: participants
+    arm_ref: segmented-high-pk
+    outcome:
+      construct: Solving two-step fraction problems
+      source_language: posttest scores
+      measure: Paper posttest of five problems, three near transfer and two far transfer, two points each
+      scale: 0 to 10 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest directly after the 32-minute learning phase
+    result:
+      measure_type: mean
+      estimate: 5.35
+      sd: 2.47
+      unit: points out of 10
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: 7.25(2.17) 3.28(1.60) 5.35(2.47) 3.67(2.26)
+    source_location: 'Table 1 (columns: pretraining high, pretraining low, segmented high, segmented low)'
+  - id: posttest-mean-pretraining-low-pk
+    sample:
+      value: 25
+      unit: participants
+    arm_ref: pretraining-low-pk
+    outcome:
+      construct: Solving two-step fraction problems
+      source_language: posttest scores
+      measure: Paper posttest of five problems, three near transfer and two far transfer, two points each
+      scale: 0 to 10 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest directly after the 32-minute learning phase
+    result:
+      measure_type: mean
+      estimate: 3.28
+      sd: 1.6
+      unit: points out of 10
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: 7.25(2.17) 3.28(1.60) 5.35(2.47) 3.67(2.26)
+    source_location: 'Table 1 (columns: pretraining high, pretraining low, segmented high, segmented low)'
+  - id: posttest-mean-segmented-low-pk
+    sample:
+      value: 24
+      unit: participants
+    arm_ref: segmented-low-pk
+    outcome:
+      construct: Solving two-step fraction problems
+      source_language: posttest scores
+      measure: Paper posttest of five problems, three near transfer and two far transfer, two points each
+      scale: 0 to 10 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest directly after the 32-minute learning phase
+    result:
+      measure_type: mean
+      estimate: 3.67
+      sd: 2.26
+      unit: points out of 10
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: 7.25(2.17) 3.28(1.60) 5.35(2.47) 3.67(2.26)
+    source_location: 'Table 1 (columns: pretraining high, pretraining low, segmented high, segmented low)'
+  - id: posttest-high-prior-knowledge
+    sample:
+      value: 50
+      unit: participants
+    comparison_ref: pretraining-vs-segmented-high
+    outcome:
+      construct: Solving two-step fraction problems
+      source_language: posttest scores
+      measure: Paper posttest of five problems, three near transfer and two far transfer, two points each
+      scale: 0 to 10 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest directly after the 32-minute learning phase
+    result:
+      measure_type: other
+      statistic: F(1, 48) = 8.339
+      p_value: '.006'
+      model: Simple main effect after a two-factor ANOVA (strategy by prior knowledge)
+      descriptives: pretraining 7.25 (SD 2.17) vs segmented 5.35 (SD 2.47)
+      interpretation: Higher with pretraining, the opposite of what the author had predicted for this
+        group
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: In the high prior knowledge group, the posttest score result was F(1, 48) = 8.339, p
+      = .006, which indicates that the means of posttest score of the pretraining group, 7.25, is significantly
+      higher than that of the segmented learning group, 5.35.
+    source_location: Results, Posttest score analysis
+  - id: posttest-low-prior-knowledge
+    sample:
+      value: 49
+      unit: participants
+    comparison_ref: pretraining-vs-segmented-low
+    outcome:
+      construct: Solving two-step fraction problems
+      source_language: posttest scores
+      measure: Paper posttest of five problems, three near transfer and two far transfer, two points each
+      scale: 0 to 10 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest directly after the 32-minute learning phase
+    result:
+      measure_type: other
+      statistic: F(1, 47) = .482
+      p_value: '.491'
+      model: Simple main effect after a two-factor ANOVA (strategy by prior knowledge)
+      descriptives: pretraining 3.28 (SD 1.60) vs segmented 3.67 (SD 2.26)
+      interpretation: No significant difference. The author suggests both sets of materials exceeded the
+        capacity of this group
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: In the low prior knowledge group, the posttest score result was F(1, 47) = .482, p =
+      .491, which indicates no significant difference between the means of posttest score of the pretraining
+      group, 3.28, and that of the segmented learning group, 3.67.
+    source_location: Results, Posttest score analysis
+  - id: posttest-strategy-by-prior-knowledge
+    sample:
+      value: 99
+      unit: participants
+    comparison_ref: strategy-by-prior-knowledge
+    outcome:
+      construct: Solving two-step fraction problems
+      source_language: posttest scores
+      measure: Paper posttest of five problems, three near transfer and two far transfer, two points each
+      scale: 0 to 10 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest directly after the 32-minute learning phase
+    result:
+      measure_type: other
+      statistic: F(3, 95) = 7.021
+      p_value: '.009'
+      model: Two-factor ANOVA, strategy by prior knowledge
+      interpretation: The advantage of pretraining appeared only for pupils with high prior knowledge
+    moderators:
+      reported:
+        - variable: Prior knowledge (median split on midterm exam)
+          relationship: Pretraining led to higher posttest scores among high prior knowledge pupils and
+            to no reliable difference among low prior knowledge pupils
+          source_quote: Thus, significant interaction effects existed between the two strategy groups
+            and high and low prior knowledge groups.
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The degrees of freedom are recorded as printed; the article writes 3 numerator
+      degrees of freedom for each single effect of the two-by-two design.
+    source_quote: The result of interaction effects between the two strategy groups and high and low prior
+      knowledge groups was F(3, 95) = 7.021, p = .009, which reaches significance.
+    source_location: Results, Posttest score analysis
+  - id: intrinsic-load-mean-pretraining
+    sample:
+      value: 49
+      unit: participants
+    arm_ref:
+      - pretraining-high-pk
+      - pretraining-low-pk
+    outcome:
+      construct: Intrinsic cognitive load
+      source_language: intrinsic load
+      measure: Mean of the first three items of a simplified Leppink cognitive load questionnaire, completed
+        after each pair of worked examples
+      scale: 1 (not complicated) to 5 (completely complicated)
+      direction: lower-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the learning phase
+    result:
+      measure_type: mean
+      estimate: 1.26
+      sd: 0.61
+      unit: points on a 1 to 5 scale
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Subtotal 1.26(0.61) 1.50(0.59)
+    source_location: Table 1, Intrinsic load, Subtotal
+  - id: intrinsic-load-mean-segmented
+    sample:
+      value: 50
+      unit: participants
+    arm_ref:
+      - segmented-high-pk
+      - segmented-low-pk
+    outcome:
+      construct: Intrinsic cognitive load
+      source_language: intrinsic load
+      measure: Mean of the first three items of a simplified Leppink cognitive load questionnaire, completed
+        after each pair of worked examples
+      scale: 1 (not complicated) to 5 (completely complicated)
+      direction: lower-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the learning phase
+    result:
+      measure_type: mean
+      estimate: 1.5
+      sd: 0.59
+      unit: points on a 1 to 5 scale
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Subtotal 1.26(0.61) 1.50(0.59)
+    source_location: Table 1, Intrinsic load, Subtotal
+  - id: intrinsic-load-strategy
+    sample:
+      value: 99
+      unit: participants
+    comparison_ref: pretraining-vs-segmented
+    outcome:
+      construct: Intrinsic cognitive load
+      source_language: intrinsic load
+      measure: Mean of the first three items of a simplified Leppink cognitive load questionnaire, completed
+        after each pair of worked examples
+      scale: 1 (not complicated) to 5 (completely complicated)
+      direction: lower-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the learning phase
+    result:
+      measure_type: other
+      statistic: F(3, 95) = 4.333
+      p_value: '.040'
+      model: Two-factor ANOVA, main effect of strategy
+      descriptives: pretraining 1.26 (SD 0.61) vs segmented 1.50 (SD 0.59)
+      interpretation: Lower rated intrinsic load with pretraining
+    moderators:
+      reported:
+        - variable: Prior knowledge (median split on midterm exam)
+          relationship: No interaction with strategy, F(3, 95) = .077, p = .783
+          source_quote: Thus, no interaction effects existed between the two strategy groups and high
+            and low prior knowledge groups.
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: The analysis result for the two strategy groups in intrinsic load was F(3, 95) = 4.333,
+      p = .040, which reaches the level of significance. Thus, the mean of intrinsic load of the pretraining
+      group, 1.26, is significantly lower than that of the segmented learning group, 1.50.
+    source_location: Results, Cognitive load indicator analysis
+  - id: extraneous-load-strategy
+    sample:
+      value: 99
+      unit: participants
+    comparison_ref: pretraining-vs-segmented
+    outcome:
+      construct: Extraneous cognitive load
+      source_language: extraneous load
+      measure: Mean of the last three items of the same questionnaire
+      scale: 1 to 5
+      direction: lower-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the learning phase
+    result:
+      measure_type: other
+      statistic: F(3, 95) = .749
+      p_value: '.389'
+      model: Two-factor ANOVA, main effect of strategy
+      descriptives: pretraining 1.28 (SD 0.64) vs segmented 1.37 (SD 0.53)
+      interpretation: 'No significant difference, as the author intended: the two sets of materials used
+        the same format'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: The analysis result for the two strategy groups in extraneous load was F(3, 95) = .749,
+      p = .389, which does not reach the level of significance.
+    source_location: Results, Cognitive load indicator analysis
+  - id: practice-score-strategy
+    sample:
+      value: 99
+      unit: participants
+    comparison_ref: pretraining-vs-segmented
+    outcome:
+      construct: Completion-task performance during learning
+      source_language: practice scores
+      measure: Scores on the completion tasks in the learning materials
+      scale: 0 to 5 points
+      direction: higher-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the learning phase
+    result:
+      measure_type: other
+      statistic: Mann-Whitney U test
+      p_value: .000 (as printed)
+      descriptives: pretraining 4.94 (SD .24) vs segmented 4.52 (SD .79)
+      interpretation: Higher with pretraining; most pupils had full marks
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: The results of a Mann-Whitney U test showed significant differences between the two
+      strategy groups with p = .000.
+    source_location: Discussion; means from Table 1
+  - id: alpha-intrinsic-load
+    sample:
+      value: 99
+      unit: participants
+    comparison_ref: questionnaire
+    outcome:
+      construct: Internal consistency of the intrinsic load items
+      source_language: intrinsic load (Cronbach’s alpha)
+      measure: Mean of the first three items of a simplified Leppink cognitive load questionnaire, completed
+        after each pair of worked examples
+      scale: Cronbach's alpha
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the learning phase
+    result:
+      measure_type: reliability
+      estimate: 0.95
+      reliability:
+        statistic: cronbach_alpha
+        over: items
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: The internal consistency of our questionnaires was satisfactory for both intrinsic load
+      (Cronbach’s alpha = .95) and extraneous load (Cronbach’s alpha = .91).
+    source_location: Results, Cognitive load indicator analysis
+  - id: alpha-extraneous-load
+    sample:
+      value: 99
+      unit: participants
+    comparison_ref: questionnaire
+    outcome:
+      construct: Internal consistency of the extraneous load items
+      source_language: extraneous load (Cronbach’s alpha)
+      measure: Mean of the last three items of the same questionnaire
+      scale: Cronbach's alpha
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the learning phase
+    result:
+      measure_type: reliability
+      estimate: 0.91
+      reliability:
+        statistic: cronbach_alpha
+        over: items
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: The internal consistency of our questionnaires was satisfactory for both intrinsic load
+      (Cronbach’s alpha = .95) and extraneous load (Cronbach’s alpha = .91).
+    source_location: Results, Cognitive load indicator analysis
+not_yet_extracted:
+  - Intrinsic and extraneous load means of the four cells (Table 1).
+  - 'Prior-knowledge main effects: intrinsic load 1.24 vs 1.52, F(3, 95) = 5.899, p = .017; extraneous
+    load 1.17 vs 1.48, F(3, 95) = 7.187, p = .009.'
+  - Which solution methods pupils applied on the three near-transfer problems (Table 2).

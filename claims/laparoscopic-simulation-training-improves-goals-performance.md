@@ -43,8 +43,9 @@ Multicenter prospective randomized two-arm single-blind trial at 11 German surgi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Skills lab training shows transfer of procedural skills to clinical practice, though transfer evidence is limited](skills-lab-transfer-to-clinical-practice.md) — the general claim this finding bears on, with the studies behind it
 - [Simulation training showed no statistically significant differences on secondary operating-room endpoints (operation time, resident operating proportion, takeovers, conversion)](no-significant-secondary-endpoint-differences.md) — a narrower finding that bears on this claim
 - [Naïve surgical residents show a wide baseline range of laparoscopic skill, and a single repeated cholecystectomy alone yields minimal improvement](wide-baseline-skill-range-minimal-control-gain.md) — a narrower finding that bears on this claim
 - [The GOALS domain depth perception improved significantly more after simulation training, while the other four domains did not differ significantly](depth-perception-domain-significant-gain.md) — a narrower finding that bears on this claim

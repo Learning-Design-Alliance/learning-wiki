@@ -62,8 +62,9 @@ Spearman rank correlation in the same survey between total knowledge score and s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student self-assessments correlate moderately with expert ratings, with correlations varying widely across educational contexts](self-assessment-accuracy-correlations-vary-context.md) — the general claim this finding bears on, with the studies behind it
 - [Awareness of MIH was nearly universal among surveyed clinicians, but detailed diagnostic knowledge showed substantial gaps](mih-high-awareness-variable-diagnostic-knowledge.md) — related
 - [Self-rated confidence predicts diagnostic accuracy in oral disease recognition after controlling for case and participant characteristics](confidence-predicts-oral-cancer-diagnosis-accuracy.md) — related
 - [Post-course ML self-efficacy was moderately correlated with performance on an objective ML knowledge exam](self-efficacy-correlated-with-knowledge-exam.md) — related

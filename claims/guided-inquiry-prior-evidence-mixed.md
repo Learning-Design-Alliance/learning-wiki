@@ -43,7 +43,8 @@ Narrative review of prior theses in the introduction: the article attributes to 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Three studies in a 20-article review reported higher achievement with problem-based learning, guided inquiry or cooperative learning than with traditional teaching or control groups](student-centred-methods-outperform-teacher-centred.md) — the general claim this finding bears on, with the studies behind it
 - [Students taught light and sound waves with guided inquiry teaching method scored significantly higher at post-test than students taught with the conventional method](gitm-beats-conventional-light-sound-waves.md) — related
 - [Secondary physics students taught heat energy by guided discovery scored higher on a transfer test about sound and light than those taught by demonstration, and both scored higher than those taught by expository teaching](guided-discovery-most-effective-physics-transfer.md) — related

@@ -43,8 +43,9 @@ Post-intervention survey of 72 OMS II students included two new items evaluating
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In focus groups, medical students described peer evaluation as the most challenging aspect of TBL, citing difficulty of honest review and relationship-dependent fairness](tbl-peer-evaluation-challenge.md) — the general claim this finding bears on, with the studies behind it
 - [Faculty at one osteopathic medical school reported wide variation in how often they implemented the standard steps and components of the TBL process, with peer evaluation and appeals least frequently implemented](faculty-variation-tbl-implementation.md) — related
 - [Students' self-rated attitudes toward team-based learning rose significantly from pre-test to post-test after a TBL course, except satisfaction with group member evaluation, in one uncontrolled pre-post study](tbl-improves-teamwork-attitudes-except-peer-assessment.md) — related
 - [In one uncontrolled pre-test/post-test study, after implementation of the standardized TBL framework in a 6-week course, students' self-reported perception of the TBL process rose significantly from pre-test to post-test on all items except pre-class preparation](tbl-process-perception-improved-post-intervention.md) — related

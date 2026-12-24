@@ -43,11 +43,12 @@ Descriptive comparison of post-test IPPI competency levels between the control (
 
 ## Discussion
 
-
 ## Learner Variables
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Segmenting Improves Multimedia Learning](segmenting-improves-multimedia-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Students learning venipuncture with a segmented-interactive video scored significantly higher on the communication component than students using a continuous video](segmented-interactive-video-communication-component-significant.md) — related
 - [Students learning venipuncture with a segmented-interactive video scored significantly higher on the technical component than students using a continuous video](segmented-interactive-video-technical-component-significant.md) — related
 - [Questions interpolated between video lecture segments improve subsequent test performance and reduce mind wandering](interpolated-questions-improve-video-learning.md) — a broader claim this one bears on

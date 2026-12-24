@@ -1,0 +1,126 @@
+{
+  "principle": "patterns/interdisciplinary-theme-integration",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "hartzler-2000-meta-analysis-integrated-instruction-achievement",
+      "question": "Does teaching school subjects together raise achievement more than teaching them separately?",
+      "members": [
+        [
+          "integrated-instruction-comprehension-g-040",
+          "+"
+        ],
+        [
+          "integrated-instruction-content-knowledge-g-089",
+          "~"
+        ],
+        [
+          "gpa-interdisciplinary-science-posttest-advantage",
+          "+"
+        ],
+        [
+          "gpa-science-retention-six-months-advantage",
+          "+"
+        ],
+        [
+          "epa-posttest-no-difference",
+          "-"
+        ],
+        [
+          "idt-biology-pe-greater-knowledge-growth-than-subject-related",
+          "+"
+        ],
+        [
+          "fine-art-integration-improves-math-test-scores",
+          "+"
+        ],
+        [
+          "music-math-lessons-posttest-achievement-advantage",
+          "+"
+        ],
+        [
+          "juggling-math-no-multiplication-effect",
+          "-"
+        ],
+        [
+          "integrated-instruction-standardized-vocabulary-null",
+          "~"
+        ],
+        [
+          "science-literacy-integration-cervetti-outcomes",
+          "~"
+        ],
+        [
+          "more-sustained-content-literacy-science-comprehension-es18",
+          "+"
+        ],
+        [
+          "integrated-stem-preschool-math-competence-gains",
+          "+"
+        ],
+        [
+          "integrated-stem-aat-posttest-no-significant-difference",
+          "-"
+        ],
+        [
+          "integrated-syllabus-exit-grades-compatible-with-no-effect",
+          "~"
+        ],
+        [
+          "cl-no-final-score-difference-traditional-vs-active",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "interdisciplinary-humanities-units-improve-interdisciplinary-competences",
+      "question": "Do designs that have groups integrate disciplinary perspectives together (themed units, simulations, guided deliberation) develop interdisciplinary competences and practices?",
+      "members": [
+        [
+          "organization-simulation-knowledge-practices-support-interdisciplinary-learning",
+          "+"
+        ],
+        [
+          "mixed-disciplinary-teacher-making-supports-transdisciplinary-epistemic-liberation",
+          "+"
+        ],
+        [
+          "interdisciplinary-collab-deepens-disciplinary-and-cross-disciplinary-skills",
+          "+"
+        ],
+        [
+          "subtle-teacher-guidance-not-imposition-enables-interdisciplinary-integration",
+          "~"
+        ],
+        [
+          "interdisciplinary-collab-challenges-workload-vocabulary-feedback",
+          "~"
+        ],
+        [
+          "collaboration-fundamentally-relational",
+          "~"
+        ],
+        [
+          "modeling-task-elicits-four-interdisciplinary-processes",
+          "+"
+        ],
+        [
+          "course-based-research-experience-boundary-objects-support-disciplinary-integration-and-authentic-research-networks",
+          "+"
+        ],
+        [
+          "three-interdisciplinary-discourse-patterns",
+          "~"
+        ],
+        [
+          "no-self-assessed-gain-differences",
+          "-"
+        ],
+        [
+          "half-students-met-expectations-atp-essay-rubric",
+          "~"
+        ]
+      ]
+    }
+  ]
+}

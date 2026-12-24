@@ -63,8 +63,9 @@ Follow-up multilevel analysis with grade estimate as the dependent variable, che
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interventions to improve monitoring accuracy in problem-solving tasks have a small positive overall effect (g = 0.25)](monitoring-accuracy-interventions-small-positive-effect-problem-solving.md) — the general claim this finding bears on, with the studies behind it
 - [Secondary students' French exam performance improved over the school year, but this improvement was not attributable to the intervention groups](exam-performance-improved-not-due-to-intervention.md) — related
 - [The level of reflection support (practice-only, grade comparison, or reflection prompts) did not differentially affect the improvement of secondary students' calibration accuracy over time](reflection-support-no-differential-calibration-gain.md) — possibly the same claim (merge candidate)
 - [Calibration accuracy improvements on French did not transfer to German and Math courses without the intervention, arguing against a maturation explanation](no-calibration-transfer-german-math.md) — related

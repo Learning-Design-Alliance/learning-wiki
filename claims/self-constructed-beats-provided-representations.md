@@ -43,6 +43,10 @@ Randomized experiment with 36 first-year physics students, 18 per group, in whic
 
 ## Discussion
 ## Related Claims
+
+- [In one physics course, giving students a diagram makes no reliable difference on a late quiz problem or on midterm and final exam scores](providing-diagrams-never-beneficial.md) — the general claim this finding bears on, with the studies behind it
+
+- [Learner-constructed graphic organizers are not shown to outperform provided ones: the one direct test, with college readers, favoured provided organizers on transfer](learner-constructed-graphic-organizers-outperform-provided.md) — the general claim this finding bears on, with the studies behind it
 - [Among students not provided with diagrams, self-construction of free-body diagrams strongly and positively correlated with problem-solving performance and prior Mechanics achievement](self-constructed-fbd-correlates-with-performance.md) — related
 - [Reducing extraneous load can also remove affordances for germane processes](extraneous-load-reduction-may-remove-germane-affordances.md) — related
 - [Constructive learning beats active and passive learning](constructive-learning-beats-active-passive.md) — a broader claim this one bears on

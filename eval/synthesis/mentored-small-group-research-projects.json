@@ -1,0 +1,96 @@
+{
+  "principle": "patterns/mentored-small-group-research-projects",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "deeper-programmes-measurable-aspiration-impacts",
+      "question": "Do research projects and other long science programmes raise young people's interest in studying or working in science?",
+      "members": [
+        [
+          "prise-aspirations-physics-stem",
+          "+"
+        ],
+        [
+          "psc-student-identity-self-efficacy-gains",
+          "+"
+        ],
+        [
+          "discovery-survey-attitudes-comfort-pursuit",
+          "+"
+        ],
+        [
+          "iayc-survey-career-choice-influence",
+          "~"
+        ],
+        [
+          "short-series-interventions-limited-aspiration-evidence",
+          "~"
+        ],
+        [
+          "prise-lasting-longitudinal-impacts",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "mentoring-residents-improves-mentor-practice",
+      "question": "Do mentors themselves gain from mentoring?",
+      "members": [
+        [
+          "psc-mentor-research-self-efficacy-increase",
+          "+"
+        ],
+        [
+          "psc-mentor-leadership-communication-improvement",
+          "+"
+        ],
+        [
+          "reverse-mentoring-reciprocal-learning-both-parties",
+          "+"
+        ],
+        [
+          "bidirectional-mentorship-in-responsive-cop",
+          "+"
+        ],
+        [
+          "peer-tutor-role-benefits-to-tutors",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "pll-moderate-positive-effect-cognitive-achievement",
+      "question": "Do peer-led sessions added to a college course raise grades or exam scores?",
+      "members": [
+        [
+          "pbl-facilitation-moderates-pll-effect",
+          "~"
+        ],
+        [
+          "si-offer-raises-grades-rct",
+          "+"
+        ],
+        [
+          "si-positive-average-ite-exam-grade",
+          "+"
+        ],
+        [
+          "si-benefit-highest-risk-group",
+          "~"
+        ],
+        [
+          "supplemental-course-focal-students-improve-exam1-to-exam2",
+          "~"
+        ],
+        [
+          "near-peer-addition-improves-osce-total-score",
+          "+"
+        ],
+        [
+          "mock-osce-osce-performance-non-significant-trend",
+          "-"
+        ]
+      ]
+    }
+  ]
+}

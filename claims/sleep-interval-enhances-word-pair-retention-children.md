@@ -44,8 +44,9 @@ Within-subject experiment with 27 children (aged 9-12) learning word pairs in Sl
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Sleep in the retention interval after learning reduces forgetting of declarative memories compared with wakefulness](sleep-after-learning-reduces-forgetting.md) — the general claim this finding bears on, with the studies behind it
 - [Retention of word pairs across sleep correlates positively with the percentage of NonREM sleep and negatively with the percentage of REM sleep](nonrem-positive-rem-negative-retention-correlations.md) — related
 - [Sleep after learning enhances retention of 2D object locations in both children and adults](sleep-enhances-object-location-retention-children-adults.md) — related
 - [In the Sleep-Wake condition, children's recall increased significantly after the post-learning sleep interval but showed no further increase after the subsequent wake interval](sleep-wake-condition-recall-gain-after-sleep-only.md) — a narrower finding that bears on this claim

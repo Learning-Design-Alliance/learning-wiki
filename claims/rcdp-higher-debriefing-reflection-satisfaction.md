@@ -60,6 +60,19 @@ Visual Assessment Simulation (VAS) 0–100 self-rated confidence measure collect
 
 > "Confidence levels in independent operations were comparable between RCDP and TTM groups (80.00 [range: 76.50–84.00]) vs. [80.0 (77.75–84.25)], z = 0.223; p = 8.24)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners rate rapid-cycle deliberate practice better than other teaching, or find it more of a strain?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (4 causal), `q1`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Wang Xiaoxue 2024](https://doi.org/10.1080/07853890.2023.2301596) | q3 · causal · r2 | i? | this claim |
+| [da Silva Gisele Cabral 2025](https://doi.org/10.1590/0034-7167-2024-0632) | q3 · causal · r2 | i? | [Students rate RCDP higher than SWSP on the Simulation Design Scale overall, including the ](rcdp-higher-simulation-design-scale.md) (supports) |
+| Raper Jaron D. MD 2024 | q3 · causal · r2 | i? | [Residents taught resuscitation by rapid cycle deliberate practice rated their ability to t](rcdp-higher-rated-ability-to-participate.md) (qualifies) |
+| [Kang Kyungja; Yu Mi 2025](https://doi.org/10.1038/s41598-025-97222-w) | q1 · causal · r1 | i? | [RCDP can impose high cognitive load and lower learning satisfaction compared to traditiona](rcdp-cognitive-load-and-satisfaction-concerns.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: The article prints p = 8.24 for confidence and a debrief median of 41.00 below its own lower quartile (41.50); its abstract also calls the z = 3.49 decay result a "performance improvement".
 

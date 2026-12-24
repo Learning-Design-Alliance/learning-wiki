@@ -44,8 +44,9 @@ Meta-synthesis of 33 empirical studies. The review reports that user experience 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Hardware and software problems including small screens and system crashes hinder mLearning](hardware-software-problems-hinder-mlearning.md) — the general claim this finding bears on, with the studies behind it
 - [Challenges interact dynamically to form a self-reinforcing recursive constraint](self-reinforcing-recursive-constraint-srl-recommenders.md) — related
 - [The concept-map interface let teachers generate scaffolds matching their content focuses, class activities, and teaching styles](concept-catalyst-scaffold-diversity-matches-practices.md) — related
 - [AAC users report device useability difficulties, high cognitive load when learning communication systems, and poor physical and sensory access](aac-user-barriers-cognitive-load-access.md) — related

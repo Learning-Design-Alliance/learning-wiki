@@ -44,8 +44,15 @@ Quasi-experimental comparison of 42 observation-group and 38 control-group third
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review of 42 nursing studies judged simulation as good as or better than its comparison in every study, although some individual measures favoured less simulation](no-study-worse-for-simulation.md) — the general claim this finding bears on, with the studies behind it
+
+- [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
+
+- [Case-based scenario simulation teaching produced higher theoretical CPR exam scores than conventional lecture-based instruction in medical and nursing interns](case-scenario-simulation-higher-cpr-theoretical-scores.md) — the general claim this finding bears on, with the studies behind it
+
+- [Situational simulation with CBL produces higher hands-on CPR skill scores than traditional teaching in pediatric interns](simulation-cbl-higher-hands-on-cpr-scores-pediatric-interns.md) — the general claim this finding bears on, with the studies behind it
 - [Students in the integrated mode reported higher satisfaction and better perceived mastery of clinical basic skills than traditionally taught students](integrated-mode-higher-student-satisfaction.md) — reports the opposite
 - [Pathophysiology grades were higher in cohorts taught case studies through clinical simulation than in an earlier cohort](clinical-simulation-improves-pathophysiology-grades.md) — related
 - [Students report higher satisfaction and more positive emotional responses with simulation-based teaching than with traditional practical instruction](simulation-higher-satisfaction-positive-emotions.md) — related

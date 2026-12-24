@@ -46,7 +46,7 @@ Longitudinal tracking of Massachusetts early literacy screening data: over 37,00
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does reading risk flagged at screening persist, and when in the year and in which grades do flagged students get back on track?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **6 distinct studies** (5 associational, 1 design), `q2`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does reading risk flagged at screening persist, and when in the year and in which grades do flagged students get back on track?* This table gathers the studies behind this claim and the 13 narrower claims that bear on it: **8 distinct studies** (6 associational, 2 design), `q1`–`q2`, 0 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -56,6 +56,8 @@ Longitudinal tracking of Massachusetts early literacy screening data: over 37,00
 | Mariann Lemke 2023 | q2 · associational · r2 | i? | [Risk status is largely stable within the year, but 40 percent of students at risk at begin](boy-risk-40-percent-recover-by-eoy.md) (qualifies) |
 | Lemke 2023 | q2 · associational · r1 | i? | [Most students at risk at BOY remain at risk later, but students who meet benchmark by midy](midyear-ontrack-students-stay-ontrack.md) (supports); [Across school years, students identified as at risk in earlier grades were more likely to ](cross-year-recovery-higher-earlier-grades.md) (supports); [The percentage of students who stay at risk across time periods increases across grade lev](staying-at-risk-increases-with-grade-level.md) (supports); [Across grades K–3, the percentage of students below literacy benchmarks decreases more fro](k3-at-risk-decreases-larger-earlier-grades.md) (qualifies) |
 | Kristin Reedy 2015 | q2 · design · r2 | i? | [Universal screening data from a small sample of full-implementation schools show fall-to-s](kansas-mtss-screening-gains-small-sample-inconclusive.md) (qualifies) |
+| Reedy 2015 | q1 · design · r3 | i? | [Universal screening data from a small sample of full-implementation schools show fall-to-s](kansas-mtss-screening-gains-small-sample-inconclusive.md) (qualifies) |
+| Megan Kuhfeld 2026 | q2 · associational · r? | i? | [Nearly half of US children who start kindergarten in the bottom fifth in reading or maths ](kindergarten-scores-predict-third-grade-trajectories.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

@@ -62,8 +62,9 @@ The review attributes to Kule et al. that "so called overtraining did not increa
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Across studies, larger mastery learning effects go with group pacing, higher standards and locally made tests, but one trial found no effect of the standard](mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) — the general claim this finding bears on, with the studies behind it
 - [A one-hour web-based e-learning program was equally efficient as a one-hour traditional classroom lecture for USG-PVC training](elearning-equally-efficient-classroom-usg-pvc.md) — related
 - [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — a broader claim this one bears on
 - [Accumulated deliberate practice is associated with performance, explaining a domain-dependent share of its variance: about a quarter in games, 4% in education and under 1% in professions](deliberate-practice-improves-performance.md) — related

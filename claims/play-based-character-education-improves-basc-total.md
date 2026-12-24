@@ -41,8 +41,9 @@ In this randomized pretest–posttest control group study with first-graders, th
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Positive Action has positive effects on elementary school students' behavior, with a WWC domain average effect size of 0.51 and an improvement index of +19 percentile points](positive-action-positive-effects-behavior.md) — the general claim this finding bears on, with the studies behind it
 - [Play Based Character Education Prepost Decreases](play-based-character-education-prepost-decreases.md)
 - [Control Group No Basc Change](control-group-no-basc-change.md)
 - [Basc Subdimension Posttest Group Differences](basc-subdimension-posttest-group-differences.md)

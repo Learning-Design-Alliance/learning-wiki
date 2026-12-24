@@ -41,6 +41,24 @@ Random-effects meta-analysis of 27 academic achievement effect sizes from studie
 
 > "The mean effect size was found to be 0.442 with a standard error of 0.061 as a result of the analysis based on the random effects model (REM). In the 95% confidence interval, the lower limit of the effect size is 0.322, and the upper limit is calculated as .561."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching science, technology, engineering and maths together raise achievement over the usual teaching?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **9 distinct studies** (6 causal, 3 quant-synthesis), `q2`–`q3`, 6 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Saraç 2018 | q3 · quant-synthesis · r2 | i2 | this claim |
+| [Taşdemir 2022](https://doi.org/10.31014/aior.1993.05.02.489) | q2 · quant-synthesis · r2 | i1 | [STEM education has a positive average effect on students' academic achievement in a random](stem-education-positive-effect-academic-achievement-meta-analysis.md) (supports) |
+| [Yasemin Yüzbaşıoğlu and Ayber Acar 2026](https://doi.org/10.3390/bs16122283) | q3 · causal · r1 | i3 | [Preschool children participating in a 16-week integrated STEM programme showed significant](integrated-stem-preschool-math-competence-gains.md) (supports) |
+| [Shalanova Z 2026](https://doi.org/10.3389/feduc.2026.1949241) | q2 · causal · r1 | i3 | [Students in classes taught with an integrated STEM-PjBL intervention scored higher on phys](integrated-intervention-higher-achievement-interest-research-skills.md) (supports); [Grade 11 students taught a geometrical optics unit via curriculum-integrated STEM PjBL sho](stem-pjbl-optics-higher-posttest-achievement.md) (supports) |
+| [Abylkassymova A 2026](https://doi.org/10.3389/feduc.2026.1928084) | q2 · causal · r1 | i3 | [Grade 11 students taught with STEM–PBL achieved significantly higher mathematical literacy](stem-pbl-higher-mathematical-literacy-grade-11.md) (supports) |
+| [Guadalupe Martínez-Borreguero 2022](https://doi.org/10.3390/educsci12070470) | q2 / q3 · causal · r2 | i? | [Practical integrated STEM workshops favour STEM content learning of trainee primary teache](stem-workshops-improve-trainee-teacher-knowledge.md) (supports); [Trainee teachers using hyper-realistic simulations and STEM experiences show no statistica](stem-simulations-no-short-term-knowledge-difference-optics.md) (counts against) |
+| [Jiménez-Gamboa D 2026](https://doi.org/10.3389/feduc.2026.1945882) | q3 · causal · r1 | i2 | [Students in the integrated PBL–STEAM–UDL condition achieved significantly greater physics ](pbl-steam-udl-greater-physics-learning-gains.md) (supports) |
+| [Mustafa Çevik 2022](https://doi.org/10.29329/ijpe.2022.431.8) | q3 · quant-synthesis · r2 | i? | [STEM education with 7E instruction, flipped learning, problem-based learning or technology](seitla-nonsignificant-approaches.md) (qualifies) |
+| [Sarican 2018](https://doi.org/10.18844/cjes.v13i1.3372) | q2 · causal · r1 | i? | [Integrated STEM education and constructivist teaching did not differ significantly on the ](integrated-stem-aat-posttest-no-significant-difference.md) (counts against); [Integrated STEM education and constructivist teaching did not differ significantly on one-](integrated-stem-aat-permanence-no-significant-difference.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

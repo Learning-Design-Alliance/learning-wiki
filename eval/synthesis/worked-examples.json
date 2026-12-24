@@ -93,6 +93,42 @@
         [
           "split-attention-effect-in-worked-examples",
           "~"
+        ],
+        [
+          "worked-examples-classroom-exp1-main-effect",
+          "+"
+        ],
+        [
+          "worked-examples-improve-near-transfer-research-methods",
+          "+"
+        ],
+        [
+          "worked-example-textbook-improves-probability-learning",
+          "~"
+        ],
+        [
+          "worked-examples-no-improvement-knowledge-application",
+          "-"
+        ],
+        [
+          "practice-format-no-difference-near-transfer-probability",
+          "-"
+        ],
+        [
+          "we-self-explanation-no-advantage-over-bau",
+          "-"
+        ],
+        [
+          "example-based-assignments-high-minority-classrooms-procedural-gains",
+          "-"
+        ],
+        [
+          "low-prior-knowledge-worked-examples-best-conceptual-understanding",
+          "+"
+        ],
+        [
+          "no-condition-differences-ct-practice-formats",
+          "-"
         ]
       ]
     },
@@ -107,6 +143,18 @@
         [
           "alternating-example-problem-pairs",
           "+"
+        ],
+        [
+          "example-problem-ordering-novices",
+          "+"
+        ],
+        [
+          "example-problem-pairs-more-efficient-both-gifted-nongifted",
+          "~"
+        ],
+        [
+          "we-ps-sequence-no-effect-inquiry-competencies",
+          "-"
         ]
       ]
     },
@@ -145,6 +193,46 @@
         [
           "worked-examples-reduce-novice-search",
           "+"
+        ],
+        [
+          "no-prior-knowledge-wmc-moderation-worked-examples",
+          "-"
+        ],
+        [
+          "problem-solving-trend-experts-not-significant",
+          "~"
+        ],
+        [
+          "we-intervention-effective-across-prior-knowledge-gender",
+          "-"
+        ],
+        [
+          "fading-pace-effect-depends-on-prior-knowledge",
+          "+"
+        ],
+        [
+          "redundancy-effect-problem-solving-superior-experienced-learners",
+          "+"
+        ],
+        [
+          "expertise-reversal-effect-worked-examples-redundant",
+          "+"
+        ],
+        [
+          "delayed-test-three-way-interaction-element-interactivity-guidance-expertise",
+          "~"
+        ],
+        [
+          "expertise-reversal-conceptual-understanding-statistics",
+          "+"
+        ],
+        [
+          "prior-knowledge-moderates-worked-example-benefit",
+          "+"
+        ],
+        [
+          "prior-knowledge-math-moderate-example-reflection-benefits",
+          "~"
         ]
       ]
     },
@@ -171,6 +259,14 @@
         [
           "adaptive-fading-worked-examples-benefits",
           "+"
+        ],
+        [
+          "fading-largest-prepost-gain-g108",
+          "+"
+        ],
+        [
+          "fading-pace-effect-depends-on-prior-knowledge",
+          "~"
         ]
       ]
     },
@@ -201,6 +297,22 @@
         [
           "multiple-examples-per-problem-type",
           "+"
+        ],
+        [
+          "self-explanation-higher-posttest-problem-solving-physiotherapy",
+          "+"
+        ],
+        [
+          "concept-map-study-higher-posttest-conceptual-knowledge",
+          "~"
+        ],
+        [
+          "self-explanation-prompts-improve-conceptual-fraction-division-learning",
+          "+"
+        ],
+        [
+          "self-explanation-prompts-no-added-benefit",
+          "-"
         ]
       ]
     },
@@ -218,6 +330,372 @@
         ],
         [
           "variability-effect-format-interaction",
+          "~"
+        ],
+        [
+          "worked-example-effect-split-attention-replication-history",
+          "+"
+        ],
+        [
+          "integrated-beats-split-source-compare-problems",
+          "+"
+        ],
+        [
+          "integrated-examples-inference-making-rereads",
+          "+"
+        ],
+        [
+          "unitary-format-worked-examples-superior-conventional-problems",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "example-based-assignments-high-minority-classrooms-procedural-gains",
+      "question": "In ordinary lessons and homework over weeks, do worked-example assignments raise scores over the usual problem sets?",
+      "members": [
+        [
+          "comparison-curriculum-negligible-impact-algebra-i",
+          "+"
+        ],
+        [
+          "we-self-explanation-no-advantage-over-bau",
+          "+"
+        ],
+        [
+          "worked-examples-classroom-exp1-main-effect",
+          "-"
+        ],
+        [
+          "worked-examples-improve-uss-omr-knowledge",
+          "-"
+        ],
+        [
+          "visualization-worked-examples-ancova-algebra-effect",
+          "-"
+        ],
+        [
+          "example-learning-exponent-geometry-less-time-equal-or-better",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "worked-example-transfer-effects-inconclusive",
+      "question": "Do worked examples help learners solve problems unlike the examples?",
+      "members": [
+        [
+          "worked-example-test-speed-similar-only",
+          "+"
+        ],
+        [
+          "practice-format-no-difference-near-transfer-probability",
+          "~"
+        ],
+        [
+          "no-condition-differences-ct-practice-formats",
+          "~"
+        ],
+        [
+          "near-far-transfer-condition-effects-statistics",
+          "~"
+        ],
+        [
+          "worked-examples-improve-near-transfer-research-methods",
+          "~"
+        ],
+        [
+          "worked-examples-improve-problem-solving-strategy-transfer-in-a-puzzle-game",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "worked-example-effect-novices-review",
+      "question": "Do worked examples take less time or effort than solving problems for the same or better learning?",
+      "members": [
+        [
+          "worked-examples-less-acquisition-time-algebra",
+          "+"
+        ],
+        [
+          "example-learning-exponent-geometry-less-time-equal-or-better",
+          "+"
+        ],
+        [
+          "worked-example-demonstrations-increase-instructional-efficiency",
+          "+"
+        ],
+        [
+          "pbl-higher-cognitive-load-than-ebl",
+          "+"
+        ],
+        [
+          "equal-mental-effort-during-instruction",
+          "-"
+        ],
+        [
+          "mental-effort-transfer-test-conventional-higher",
+          "+"
+        ],
+        [
+          "practice-problems-lower-mental-effort",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "productive-failure-improves-conceptual-learning",
+      "question": "Teach the method first, or let learners attempt problems before instruction?",
+      "members": [
+        [
+          "invention-tasks-prepare-future-learning",
+          "+"
+        ],
+        [
+          "ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions",
+          "~"
+        ],
+        [
+          "domain-general-skills-favor-ips",
+          "~"
+        ],
+        [
+          "initial-guidance-does-not-improve-learning-from-instruction",
+          "+"
+        ],
+        [
+          "publication-bias-corrected-psi-effect-strong",
+          "+"
+        ],
+        [
+          "psi-procedural-knowledge-null-pooled-effect",
+          "~"
+        ],
+        [
+          "psi-effect-increases-with-grade-level",
+          "~"
+        ],
+        [
+          "pf-fidelity-predicts-psi-effect-size",
+          "~"
+        ],
+        [
+          "psi-fidelity-time-span-interaction",
+          "~"
+        ],
+        [
+          "worked-example-problem-sequences",
+          "~"
+        ],
+        [
+          "identical-example-problem-order-advantage-not-detected-at-final-test",
+          "~"
+        ],
+        [
+          "pf-outperformed-lp-fcps-post-test-problems",
+          "+"
+        ],
+        [
+          "fcps-lp-difference-not-significant",
+          "~"
+        ],
+        [
+          "pf-greater-representation-flexibility-graphical",
+          "+"
+        ],
+        [
+          "generating-solutions-beats-studying-peer-failures",
+          "~"
+        ],
+        [
+          "exp2-explicit-first-superior-similar-and-transfer",
+          "-"
+        ],
+        [
+          "no-posttest-differences-mvc-convergence",
+          "-"
+        ],
+        [
+          "di-ps-outperforms-ps-di-supplier-reasoning-criteria",
+          "-"
+        ],
+        [
+          "overall-problem-solving-performance-no-significant-difference",
+          "~"
+        ],
+        [
+          "pf-outperformed-di-variance-conceptual-transfer",
+          "+"
+        ],
+        [
+          "solution-rate-moderates-ps-i-benefits",
+          "~"
+        ],
+        [
+          "pf-effect-not-replicated-non-stem-research-methods",
+          "-"
+        ],
+        [
+          "micro-productive-failure-improves-isomorphic-procedural-problems",
+          "~"
+        ],
+        [
+          "input-timing-no-effect-knowledge-case-comparison",
+          "-"
+        ],
+        [
+          "pf-no-advantage-young-students-conceptual-knowledge",
+          "-"
+        ],
+        [
+          "exploration-first-versus-instruction-first-sequencing-mixed",
+          "~"
+        ],
+        [
+          "icc-greater-ratio-transfer",
+          "+"
+        ],
+        [
+          "telling-first-reduces-deep-structure-recall",
+          "+"
+        ],
+        [
+          "equal-word-problem-proficiency",
+          "~"
+        ],
+        [
+          "invention-vs-tell-and-practice-learning-performance",
+          "~"
+        ],
+        [
+          "procedural-knowledge-unaffected-by-order",
+          "~"
+        ],
+        [
+          "solve-before-instruct-better-conceptual-knowledge",
+          "+"
+        ],
+        [
+          "pf-beats-di-complex-systems-explanatory-knowledge",
+          "+"
+        ],
+        [
+          "ps-i-beats-i-ps-near-transfer-low-prior-knowledge",
+          "+"
+        ],
+        [
+          "exploration-first-transfer-mvc-reasoning",
+          "+"
+        ],
+        [
+          "instruction-order-no-effect-math-equivalence-second-grade",
+          "-"
+        ],
+        [
+          "ps-i-no-effect-conceptual-bayesian-replication",
+          "-"
+        ],
+        [
+          "i-ps-beats-ps-i-near-transfer-higher-prior-knowledge",
+          "-"
+        ],
+        [
+          "exp1-explicit-first-superior-similar-questions",
+          "-"
+        ],
+        [
+          "practice-problems-favor-ps-i-first-worksheets",
+          "~"
+        ],
+        [
+          "worked-example-preparation-higher-transfer-than-inventing",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "erroneous-examples-build-conceptual-knowledge",
+      "question": "Does comparing an incorrect solution with a correct one, and explaining the error, improve understanding more than studying correct examples alone?",
+      "members": [
+        [
+          "comparing-contrasting-cases-improves-learning",
+          "~"
+        ],
+        [
+          "ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions",
+          "+"
+        ],
+        [
+          "contrasting-cases-gatekeeper-repositioning",
+          "+"
+        ],
+        [
+          "error-correction-effort-supports-learning",
+          "~"
+        ],
+        [
+          "student-reflections-buggy-genai-learning-benefits",
+          "~"
+        ],
+        [
+          "correct-exemplars-improve-pst-fraction-explanations",
+          "-"
+        ],
+        [
+          "errexs-vs-correx-mixed-benefit",
+          "~"
+        ],
+        [
+          "incorrect-solutions-no-near-transfer-effect",
+          "-"
+        ],
+        [
+          "con-errex-more-often-effective",
+          "+"
+        ],
+        [
+          "errex-negative-knowledge-advantage",
+          "+"
+        ],
+        [
+          "errex-beneficial-only-with-elaborated-feedback",
+          "~"
+        ],
+        [
+          "prior-knowledge-moderates-errex-effectiveness",
+          "~"
+        ],
+        [
+          "erroneous-examples-prior-knowledge-interaction",
+          "~"
+        ],
+        [
+          "error-highlighting-helps-low-prior-knowledge-near-transfer",
+          "~"
+        ],
+        [
+          "incorrect-examples-no-overall-learning-effect",
+          "-"
+        ],
+        [
+          "error-analysis-proportional-reasoning-gain",
+          "+"
+        ],
+        [
+          "derring-far-transfer-facorial-design-advantage",
+          "~"
+        ],
+        [
+          "no-condition-differences-ct-practice-formats",
+          "-"
+        ],
+        [
+          "erroneous-examples-delayed-learning-gain-decimals",
+          "+"
+        ],
+        [
+          "erroneous-examples-no-immediate-difference",
           "~"
         ]
       ]

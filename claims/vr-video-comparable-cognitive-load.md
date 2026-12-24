@@ -62,8 +62,9 @@ Secondary analyses in the same experiment examined the three load subscales sepa
 
 ## Discussion
 
-
 ## Related Claims
+
+- [VR induces higher extraneous cognitive load than video, and extraneous load is negatively associated with self-efficacy](vr-higher-extraneous-cognitive-load-than-video.md) — the general claim this finding bears on, with the studies behind it
 - [High-immersion VR produced a significantly higher sense of presence than video instruction, with a large effect size](vr-higher-presence-than-video.md) — related
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related

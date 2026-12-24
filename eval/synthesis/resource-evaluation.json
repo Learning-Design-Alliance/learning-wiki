@@ -33,6 +33,34 @@
         [
           "collaborative-evidence-critique-shifts-students-toward-procedural-objectivity",
           "~"
+        ],
+        [
+          "sourcing-intervention-improves-credibility-judgments-written-products",
+          "+"
+        ],
+        [
+          "video-explicit-instruction-justifying-credibility",
+          "+"
+        ],
+        [
+          "video-explicit-instruction-questioning-credibility",
+          "+"
+        ],
+        [
+          "video-explicit-instruction-confirming-null",
+          "~"
+        ],
+        [
+          "training-impact-higher-evaluation-than-search",
+          "+"
+        ],
+        [
+          "info-literacy-curricula-mixed-results",
+          "~"
+        ],
+        [
+          "analytical-strategy-training-improves-online-reading-performance",
+          "+"
         ]
       ]
     },

@@ -40,7 +40,7 @@ The review suggests presenting the instructor strategically (hidden during criti
 ## Claims
 
 - [On-screen instructor presence does not reliably improve learning performance, retention, or transfer](../claims/instructor-presence-cognitive-outcomes-inconclusive.md) [+W]
-- [Learners report more positive emotions, satisfaction, and enjoyment toward instructor-present videos than instructor-absent videos](../claims/instructor-presence-positive-affective-outcomes.md) [-W]
+- [Students in reviewed studies report positive feelings towards videos that show the instructor, though less positive than towards face-to-face instruction](../claims/instructor-presence-positive-affective-outcomes.md) [-W]
 - [Findings on social presence and parasocial interaction from instructor presence are inconclusive](../claims/instructor-presence-social-outcomes-inconclusive.md) [~W]
 
 ## Related Strategies

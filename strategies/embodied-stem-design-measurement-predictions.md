@@ -43,7 +43,7 @@ The commentary positions its account as generative for research and design, stat
 
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](../claims/manipulatives-require-connection-to-concept.md) [+W]
 - [Manipulatives Improve Math Learning](../claims/manipulatives-improve-math-learning.md) [+M]
-- [Physical Experience Enhances Science Learning](../claims/physical-experience-enhances-science-learning.md) [+M]
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](../claims/physical-experience-enhances-science-learning.md) [+M]
 
 ## Related Strategies
 

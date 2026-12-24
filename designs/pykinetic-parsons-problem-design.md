@@ -42,7 +42,7 @@ The article's Parsons problems differ from common implementations in four ways t
 - Menu Based Se Prompts Increase Normalized Gains [+M]
 - [Low prior knowledge students learned more from PyKinetic's Parsons problems than high prior knowledge students, especially in the experimental group with SE prompts](../claims/parsons-problems-benefit-low-prior-knowledge-students.md) [+W]
 - [The experimental group spent significantly more time per problem and completed significantly fewer problems than the control group](../claims/se-prompts-increase-time-per-problem.md) [~W]
-- [Both groups improved significantly on harder-to-guess questions, and the experimental group outperformed the control group on them at post-test](../claims/se-prompts-harder-to-guess-questions.md) [+W]
+- [Both groups using a Python tutor improved on harder-to-guess questions; the group given self-explanation prompts scored higher at post-test, but the printed effect on normalized gains was slightly negative (d = -0.263)](../claims/se-prompts-harder-to-guess-questions.md) [+W]
 - [High prior knowledge students scored significantly higher on SE prompts overall and on conceptual SE prompts, but not on procedural SE prompts](../claims/hp-students-score-higher-se-prompts.md) [~W]
 
 ## Sequence

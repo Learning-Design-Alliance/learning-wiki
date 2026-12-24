@@ -43,8 +43,9 @@ ANOVA with between-subject factor Group (HFF vs. LFF) and within-subject factor 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback timing and frequency do not significantly affect CPR skill retention: overall follow-up scores did not differ among concurrent-100%, concurrent-50%, terminal-100%, and terminal-50% groups](feedback-timing-frequency-no-effect-cpr-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Students' nasogastric tube checklist scores rose from the first to the sixth practice repetition under both high- and low-frequency feedback](repetitive-practice-intermittent-feedback-improves-procedural-skills.md) — a broader claim this one bears on
 - [During practice sessions, concurrent feedback produced significantly higher CPR performance than terminal feedback, but this advantage did not carry over to retention tests](concurrent-feedback-superior-during-practice-only.md) — related
 - [Learners self-rated trainers' feedback as more valuable after repeated practice than after the first independent performance, in pre-post assessments within each group](feedback-valued-more-after-repeated-practice.md) — related

@@ -44,8 +44,9 @@ Second clinical trial: 31 calculus-based mechanics students randomized to master
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [The mastery-homework advantage in trial one was significant on nearer-transfer questions but not on farther-transfer questions](mastery-benefit-near-transfer-only.md) — related
 - [In trial one the mastery benefit was significant for weaker students but stronger students in the two conditions performed almost identically](mastery-benefit-weaker-students-only.md) — related
 - [Mastery-style homework outperformed traditional-style homework on 9 of 12 post-test questions in the first clinical trial, significantly on 3](mastery-homework-outperformed-trial-one.md) — related

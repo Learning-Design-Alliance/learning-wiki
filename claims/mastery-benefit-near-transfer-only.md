@@ -63,8 +63,9 @@ Same expert-rating analysis of the first clinical trial, farther-transfer half. 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Mastery-style homework outperformed traditional-style homework on 9 of 12 post-test questions in the first clinical trial, significantly on 3](mastery-homework-outperformed-trial-one.md) — a broader claim this one bears on
 - [No mastery-versus-traditional difference was seen in the calculus-based friction trial (trial two)](no-difference-calculus-friction-trial.md) — related
 - [No mastery-versus-traditional difference was seen in the end-of-semester Newton's laws trial (trial three)](no-difference-newtons-laws-trial.md) — related

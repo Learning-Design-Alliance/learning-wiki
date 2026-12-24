@@ -43,8 +43,9 @@ The review reports a multicentre stratified randomised controlled trial across 1
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Brief frame-of-reference rater training made raters grade more stringently, closer to observers' overall level, but did not improve rating accuracy](rater-training-increases-stringency-toward-observers.md) — the general claim this finding bears on, with the studies behind it
 - [Reported effects of examiner training and calibration in SOCCAs on scoring outcomes are inconsistent across studies](socca-examiner-training-calibration-inconsistent-effects.md) — a broader claim this one bears on
 - [Rater disagreement is significantly larger for low-performing candidates than for high-performing candidates in rater-based assessment](rater-disagreement-larger-for-low-performers.md) — related
 - [Calibration may be most useful near critical decision thresholds where examiners have difficulty discriminating performance](calibration-most-useful-near-decision-thresholds.md) — a broader claim this one bears on

@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Active Learning Improves Exam Performance
+title: "In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing"
 status: review
 generated:
   by: claude/unspecified
@@ -46,11 +46,11 @@ sources:
     rigour: 2
 ---
 
-# Active Learning Improves Exam Performance
+# In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 quant-synthesis `r2`–`r3`, 2 theoretical `r2` · `q2`–`q4` · `i1`–`i2`
-> **Currency** · newest study 2025 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 Students taught through active-learning approaches (e.g., in-class problem-solving, discussion, peer instruction) tend to perform better on examinations than students taught through traditional lecture alone.
 
@@ -121,14 +121,14 @@ The article reports the 2014 Freeman et al. meta-analysis of 225 studies compari
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does replacing part of lecture with active learning raise exam scores and pass rates?* This table gathers the studies behind this claim and the 15 narrower claims that bear on it: **13 distinct studies** (7 causal, 2 quant-synthesis, 2 theoretical, 1 associational, 1 review), `q2`–`q4`, 6 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does replacing part of lecture with active learning raise exam scores and pass rates?* This table gathers the studies behind this claim and the 27 narrower claims that bear on it: **25 distinct studies** (13 causal, 3 quant-synthesis, 3 theoretical, 3 associational, 3 review), `q2`–`q4`, 8 of 25 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Freeman et al. 2014](https://doi.org/10.1073/pnas.1319030111) | q4 · quant-synthesis · r2 | i2 · medium effect, 0.47 SD; i2; i? | this claim; [Students in traditional lecture STEM courses are 1.5 times more likely to fail than studen](lecturing-increases-stem-failure-rates.md) (supports); [The active-learning advantage is robust to publication bias and to variation in methodolog](active-learning-effect-robust-bias-and-rigor.md) (supports); [Active learning's performance benefits hold across all STEM disciplines](active-learning-benefits-hold-across-stem-disciplines.md) (supports) |
 | [Theobald et al. 2020](https://doi.org/10.1073/pnas.1916903117) | q3 · quant-synthesis · r3 | i1 · small effect, exam gap narrowed by 0.20 SD (−0.62 to −0.42) | this claim |
 | [Finkelstein 2025](https://doi.org/10.48550/arxiv.2510.01467) | q2 · theoretical · r2 | i? | this claim |
-| [Lebert 2024](https://doi.org/10.1111/nyas.15238) | q2 · theoretical · r2 | i2 | this claim |
+| [Lebert 2024](https://doi.org/10.1111/nyas.15238) | q2 · theoretical · r2 | i2; i? | this claim; [Active learning benefits college humanities and social science students, with larger effec](active-learning-humanities-kozamitis-moderators.md) (supports) |
 | [Deslauriers L. 2019](https://doi.org/10.1073/pnas.1821936116) | q3 · causal · r3 | i? | [Students in active classrooms scored higher on tests of learning than students in passive ](active-learning-higher-test-scores-than-lecture.md) (supports) |
 | [Özgür Tutal 2026](https://doi.org/10.1038/s41598-026-50770-1) | q2 · causal · r1 | i3 | [Prospective teachers in a department taught with CCCT scored higher on a curriculum-develo](ccct-outperformed-lecture-achievement.md) (supports) |
 | Julia B. Smith 2001 | q2 · associational · r2 | i? | [Interactive instruction is positively associated with one-year achievement gains in readin](interactive-instruction-positive-achievement-gains-chicago.md) (supports) |
@@ -138,6 +138,18 @@ The article reports the 2014 Freeman et al. meta-analysis of 225 studies compari
 | [S. P. Formica 2010](https://doi.org/10.1103/physrevstper.6.020106) | q2 · causal · r? | i? | [Introductory physics students taught with Just-in-Time Teaching showed larger overall Forc](jitt-larger-fci-gains-than-lecture.md) (supports) |
 | [Kala 2023](https://doi.org/10.36681/tused.2023.027) | q3 · causal · r1 | i?; i2 | [In one study of 37 thermodynamics freshmen, a CLT-based instructional design yields higher](clt-instructional-design-raises-retention-transfer-thermodynamics.md) (supports); [No significant difference between groups on the thermodynamics achievement post-test or co](no-group-difference-tat-posttest-cls.md) (qualifies) |
 | [Pau Benazet i Montobbio 2026](https://doi.org/10.48550/arxiv.2607.20047) | q2 / q3 · causal · r2 | i2; i? | [Students in a hands-on session reported larger immediate gains in AI engagement and metaco](experiential-beats-instructional-immediate-aie-mkc.md) (supports); [Instructional lecture produced no immediate significant change in metacognitive knowledge ](instructional-no-immediate-mkc-mrc-change.md) (supports) |
+| Efe M.Omwirhiren 2015 | q2 · causal · r1 | i? | [Senior secondary students taught organic chemistry naming by discussion gained more on an ](discussion-method-beats-lecture-chemistry-achievement.md) (supports) |
+| [Maria Entezari & Mohammad Javdan 2016](https://doi.org/10.5430/ijhe.v5n4p222) | q2 · causal · r1 | i? | [Exam-score advantage of active learning held on exams one and two but not on exam three](active-learning-exam-advantage-varies-by-exam.md) (qualifies) |
+| [Walker L 2017](https://doi.org/10.1371/journal.pone.0186203) | q3 · quant-synthesis · r3 | i? | [The POGIL-specific findings confirm the Freeman et al. active-learning meta-analysis, with](pogil-confirms-freeman-meta-analysis.md) (supports) |
+| [Richard R. Hake 2002](https://doi.org/10.5751/es-00286-050228) | q2 · associational · r2 | i? | [Interactive Engagement introductory mechanics courses achieve average normalized gains abo](ie-courses-double-normalized-gain-of-traditional.md) (supports) |
+| [William J. Gerace & Ian D. Beatty 2005](https://doi.org/10.48550/arxiv.physics/0508131) | q2 · theoretical · r2 | i? | [Interactive Engagement introductory mechanics courses achieve average normalized gains abo](ie-courses-double-normalized-gain-of-traditional.md) (supports) |
+| Hake 1998 | q2 · associational · r1 | i? | [Interactive Engagement introductory mechanics courses achieve average normalized gains abo](ie-courses-double-normalized-gain-of-traditional.md) (supports) |
+| [Vickrey T. 2015](https://doi.org/10.1187/cbe.14-11-0198) | q2 · review · r2 | i?; i2 | [In introductory physics, courses using peer instruction show larger normalized gains on th](pi-larger-normalized-learning-gains-than-lecture.md) (supports) |
+| [Astroth C 2026](https://doi.org/10.1080/10872981.2026.2708427) | q2 · review · r2 | i? | [Active learning and team-based learning interventions have not consistently improved shelf](active-learning-no-consistent-shelf-improvement.md) (counts against) |
+| [Junsay 2016](https://doi.org/10.17810/2015.34) | q2 · causal · r2 | i? | [Prospective teachers in a reflective learning class gained more in conceptual understandin](reflective-learning-higher-conceptual-understanding-gains.md) (supports) |
+| [Freeman S. 2007](https://doi.org/10.1187/cbe.06-09-0194) | q3 · causal · r2 | i? | [Students in prescribed active-learning designs earned significantly more exam points and s](prescribed-active-learning-higher-exam-scores.md) (supports); [The failure rate in introductory biology was lower in the first term of prescribed active ](prescribed-active-learning-lower-failure-rate-biology.md) (qualifies) |
+| [Dalman Mark M 2026](https://doi.org/10.1186/s12909-026-10222-w) | q2 · causal · r1 | i?; i2 | [Active learning sessions were associated with greater short-term quiz gains than passive l](active-gains-exceed-passive-short-term.md) (supports) |
+| Yenen 2019 | q2 · causal · r2 | i? | [Fifth graders taught an English unit with active learning activities scored higher on the ](active-learning-higher-posttest-achievement-my-town-unit.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -219,5 +231,5 @@ The article reports the 2014 Freeman et al. meta-analysis of 225 studies compari
 - [After a physics escape room, on average about 0.44 ± 0.15 of the answers students had not known beforehand were correct at posttest (0.47 ± 0.13 without the heat-engine efficiency question)](eerp-normalized-knowledge-increase-means.md) — related
 - [Active learning in STEM significantly lowers failure rates and raises exam performance by nearly half a standard deviation compared to traditional lectures, as the review reports citing Freeman et al. (2014)](review-active-learning-half-sd-stem-freeman.md) — a broader claim this one bears on
 - [Incoming knowledge moderated the impact of the activities: Concept Inventory scores correlated with assessments only in the experimental group (r = 0.20–0.35), and high-Concept-Inventory students appeared to benefit more](incoming-knowledge-moderates-simulation-activities.md) — related
-- [Peer instruction produces larger normalized learning gains on concept inventories than traditional lecture across STEM disciplines](pi-larger-normalized-learning-gains-than-lecture.md) — a narrower finding that bears on this claim
+- [In introductory physics, courses using peer instruction show larger normalized gains on the Force Concept Inventory than traditional lecture courses](pi-larger-normalized-learning-gains-than-lecture.md) — a narrower finding that bears on this claim
 - [Active instruction raises college humanities and social science students' assessment scores by about half a standard deviation compared with traditional lecturing](active-learning-hss-achievement-gain-0-489.md) — related

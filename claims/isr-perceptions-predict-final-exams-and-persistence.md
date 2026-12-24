@@ -45,8 +45,9 @@ Exploratory regression analyses on the experiment's data, including objectively 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Perceived faculty-student relationships show a small but statistically significant positive correlation with postsecondary students' academic outcomes (r = .18)](fsr-positive-correlation-academic-outcomes-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
 - [A relationship perception gap: instructors reported less positive ISRs with first-generation students and students of color, while students in those groups perceived equally positive relationships](instructor-student-relationship-perception-gap-subgroups.md) — related
 - [Student and instructor perceptions of the ISR both predict college course grades, with instructor perceptions more robustly predictive](isr-perceptions-predict-college-course-grades.md) — related
 - [The intervention's theory of change was supported correlationally: similarity perceptions predict ISR perceptions, which predict academic outcomes](similarity-isr-theory-of-change-supported-correlationally.md) — a broader claim this one bears on

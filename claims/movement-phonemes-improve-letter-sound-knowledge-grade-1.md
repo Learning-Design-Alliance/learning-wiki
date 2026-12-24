@@ -46,11 +46,14 @@ Randomized controlled trial with 53 grade 1 children assigned to MOVE (n=24) or 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Alphabet Knowledge and Print Awareness](../learner-variables/alphabet-knowledge-and-print-awareness.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Physically active lessons produce a small, significant improvement in overall educational outcomes (academic achievement)](active-lessons-small-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [Embodied learning has a moderately positive effect on students’ learning performance (g = 0.406)](embodied-learning-moderate-positive-effect.md) — the general claim this finding bears on, with the studies behind it
 - [High baseline word-reading performers also benefit from the embodied learning intervention in letter-sound knowledge and spelling](high-performers-benefit-embodied-letter-sound-spelling.md) — a narrower finding that bears on this claim
 - [Low baseline word-reading performers in the embodied learning group improve letter-sound knowledge and spelling more than low performers in regular teaching](low-performers-benefit-embodied-letter-sound-spelling.md) — a narrower finding that bears on this claim
 - [An 11-week teacher-delivered phonological awareness intervention significantly improves kindergarten children's phoneme segmentation, letter knowledge, reading, and invented spelling](teacher-delivered-phoneme-awareness-kindergarten-improves-early-literacy.md) — related

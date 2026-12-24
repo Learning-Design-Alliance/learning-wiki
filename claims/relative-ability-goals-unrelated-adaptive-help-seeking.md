@@ -43,7 +43,8 @@ Path analysis and hierarchical regression (N = 203). Relative ability goals did 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Children under salient task goals requested help for more unsolved puzzles than children under salient ego goals](task-goal-prompts-more-help-requests-than-ego-goal.md) — the general claim this finding bears on, with the studies behind it
 - [Perceived benefits and threats partially mediate the effects of achievement goals and perceived cognitive competence on avoidance of help seeking](attitudes-partially-mediate-avoidance-help-seeking.md) — related
 - [Perceived benefits partially mediate the effect of task-focused goals on adaptive help seeking](benefits-partially-mediate-task-goals-adaptive-help-seeking.md) — related

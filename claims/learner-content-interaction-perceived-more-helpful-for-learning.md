@@ -43,8 +43,9 @@ Two-tailed independent samples t test in the same randomized trial (n = 66, 33 p
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one survey of 155 online students, learner-to-instructor engagement strategies seemed to be the most valued of the three interaction types](learner-to-instructor-strategies-most-valued-online.md) — the general claim this finding bears on, with the studies behind it
 - [Interaction type significantly moderated the perception-of-learning–performance relationship: positive in the learner–content group, absent in the learner–learner group](interaction-type-moderates-perception-learning-performance.md) — related
 - [Interaction type did not significantly moderate the relationship between perception of workload and measured performance](interaction-type-no-moderator-workload-performance.md) — related
 - [Homogeneous problem perceptions predict better regulation outcomes in collaborative groups](homogeneous-problem-perceptions-predict-regulation-success.md) — a broader claim this one bears on

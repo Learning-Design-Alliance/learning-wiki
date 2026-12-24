@@ -44,8 +44,9 @@ Systematic review of 20 studies covering 18 interventions, all meeting WWC 5.0 s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Tier 2 type reading interventions in grades K-3 show a moderate positive effect on standardized measures of foundational reading skills (mean ES = 0.49)](tier2-standardized-foundational-skills-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Common strategies across reviewed Tier 2 interventions include structured curriculum, small group instruction, and progress-monitoring assessment tools](common-strategies-structured-curriculum-small-group-progress-monitoring.md) — related
 - [Core5 students in grades 3-5 showed significantly larger reading achievement gains than a matched comparison group (ES = +0.11)](core5-matched-comparison-es-011.md) — related
 - [None of the WWC-standards-meeting studies of Tier 2 literacy interventions were conducted in CNMI or other Pacific islands, limiting generalizability](no-tier2-literacy-studies-conducted-in-cnmi.md) — related

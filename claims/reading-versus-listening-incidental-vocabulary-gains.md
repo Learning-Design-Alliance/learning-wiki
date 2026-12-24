@@ -66,7 +66,7 @@ This meta-analysis (open-access full text read) pooled 24 studies of second-lang
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does a learner who listens to a text, or reads while listening, lose anything against reading it?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **5 distinct studies** (3 quant-synthesis, 2 review), `q2`–`q3`, 3 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does a learner who listens to a text, or reads while listening, lose anything against reading it?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **7 distinct studies** (3 quant-synthesis, 2 review, 2 causal), `q2`–`q3`, 3 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -75,6 +75,8 @@ This meta-analysis (open-access full text read) pooled 24 studies of second-lang
 | [de Vos 2018](https://doi.org/10.1111/lang.12296) | q3 · quant-synthesis · r3 | i3 | [Meaning-focused exposure to spoken L2 input yields large vocabulary gains (g = 1.05) in in](spoken-input-incidental-l2-word-learning-large-gains.md) (supports) |
 | [Adesope 2012](https://doi.org/10.1037/a0026147) | q3 · quant-synthesis · r3 | i1 | [Spoken–written presentations do not outperform written-only presentations but do outperfor](spoken-written-beats-spoken-only-not-written-only.md) (qualifies) |
 | Salarvand 2022 | q2 · review · r1 | i? | [In one seven-week study of 75 second graders, the Listening Only group gained more in oral](repeated-listening-improves-oral-reading-fluency.md) (qualifies) |
+| [Brown 2008](https://doi.org/10.64152/10125/66816) | q3 · causal · r2 | i? | [Vocabulary pickup from listening-only is significantly harder than from reading-only or re](listening-only-harder-than-reading-modes.md) (counts against) |
+| [Duy Van Vu and Elke Peters 2021](https://doi.org/10.1017/s0272263121000462) | q3 · causal · r2 | i? | [Reading-while-listening is more beneficial for incidental collocation learning than readin](reading-while-listening-beats-reading-only-collocations.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

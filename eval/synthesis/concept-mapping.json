@@ -45,6 +45,14 @@
         [
           "teacher-initiated-and-student-mediated-mapping-no-difference",
           "~"
+        ],
+        [
+          "concept-maps-moderate-overall-science-achievement-effect",
+          "+"
+        ],
+        [
+          "concept-map-effects-vary-by-science-subject",
+          "~"
         ]
       ]
     }

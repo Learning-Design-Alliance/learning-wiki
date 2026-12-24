@@ -44,8 +44,9 @@ Randomized controlled teaching experiment with 59 undergraduates (VR n=29, contr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Virtual patients improve clinical skills more than traditional education on average (pooled SMD 0.90), but results vary widely and some trials find no difference](vp-traditional-skills-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [No statistically significant difference between VR and control groups in offline image interpretation or patient inquiry scores](no-difference-offline-image-reading-patient-inquiry.md) — related
 - [VR-trained students outperformed control students in all three assessed competency modules in both assessment modes](vr-cataract-three-module-subscore-advantage.md) — a broader claim this one bears on
 - [Undergraduates trained on a VR cataract simulation platform scored significantly higher total scores than traditionally trained peers in both traditional and VR assessments](vr-cataract-simulation-higher-total-scores.md) — related

@@ -46,7 +46,7 @@ ANOVA across the three conditions on PCK application in the randomized experimen
 
 ## Related Claims
 - [Integrated presentation does not improve application of PCK aspects relative to separated presentation](integration-no-pck-application-effect.md) — possibly the same claim (merge candidate)
-- [Integrating pedagogical/psychological knowledge with PCK in instruction showed positive effects on teacher training outcomes](integrated-ppk-pck-instruction-positive-effects.md) — a broader claim this one bears on
+- [A review reports one experiment with 60 mathematics students in which teaching pedagogical and psychological knowledge together with pedagogical content knowledge led to wider use of the former than teaching them separately](integrated-ppk-pck-instruction-positive-effects.md) — a broader claim this one bears on
 - [Learning PPK and PCK with provided or prompted integration enhances mathematics student teachers' application of general PPK compared with separated presentation](integration-fosters-ppk-application-student-teachers.md) — related
 - [Efficiency of learning depends on knowledge type: integrated conditions are less efficient for PCK application, but as efficient as separated for PPK and combined application](integration-efficiency-varies-by-knowledge-type.md) — related
 - [Integrated conditions produce greater simultaneous application of PPK and PCK to teaching problems than separated presentation](integrated-presentation-increases-simultaneous-application.md) — related

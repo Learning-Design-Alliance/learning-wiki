@@ -64,4 +64,6 @@ Within both feedback groups, paired comparison of timepoints found "no differenc
 Problems in the article itself, found on checking this page against it: Two printed figures cannot be right: the repeated-measures F(2,144) does not fit 58 students, and Table 4's time-to-feedback row (6.0 ± 0.9 versus 5.1 ± 0.9, 29 per group) would give p below 0.001, not 0.554.
 
 ## Related Claims
+
+- [Trained skills show substantial loss over periods of nonuse, with decay growing from near zero immediately after training to over one standard deviation after more than a year](substantial-skill-loss-with-nonuse.md) — the general claim this finding bears on, with the studies behind it
 - [After small-group teaching, suturing scores rose further in both the face-to-face and the video-feedback groups during six weeks of practice](feedback-improves-suturing-skill-after-small-group-learning.md) — related

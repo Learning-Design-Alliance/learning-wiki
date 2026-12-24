@@ -138,7 +138,7 @@ The central disadvantage of extended-response items is unreliable scoring: diffe
 ## The evidence by question
 - *Which practice format: short answer, multiple choice, or matching the final test?* [Evidence on whether initial short-answer questions produce more learning than initial multiple-choice questions is mixed, with recent studies finding little or no difference](../claims/short-answer-versus-multiple-choice-retrieval-practice-evidence-is-mixed.md) [~M]
 - *Do markers scoring the same responses agree, and do written criteria bring their judgements closer?* [Raters differed significantly in severity/leniency in the MFRM analysis](../claims/raters-differed-severity-mfrm.md) [+M]
-- *Can a language model score learners' written constructed responses as a trained human marker would, and on which tasks?* [LLM grading performance relative to human graders is mixed: comparable in 12 reviewed cases, worse in 11, with the strongest alignment on short, straightforward tasks](../claims/llm-grading-mixed-against-human-raters.md) [~M]
+- *Can a language model score learners' written constructed responses as a trained human marker would, and on which tasks?* [In a review of 42 studies, generative AI graded comparably to humans in 12 comparisons and worse in 11](../claims/llm-grading-mixed-against-human-raters.md) [~M]
 
 ## Related Elements
 

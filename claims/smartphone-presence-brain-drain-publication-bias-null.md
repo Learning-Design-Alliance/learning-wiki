@@ -41,6 +41,18 @@ The review reports, citing Parry (2024), that recent meta-analyses find the pass
 
 > "though recent meta-analyses indicate that the passive "brain drain" effect of mere smartphone presence is highly susceptible to publication bias and often statistically indistinguishable from zero (Parry, 2024)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does having a phone nearby, or its notifications showing, hurt learning when the learner is not using it?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 review), `q2`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Žnidarič et al. 2026 | q2 · review · r2 | i? | this claim |
+| [Patricia M. Greenfield 2026](https://doi.org/10.3390/bs16081263) | q2 · causal · r2 | i? | [Presence of a child's phone next to the test did not significantly affect elementary child](phone-presence-no-reading-comprehension-effect.md) (supports); [Bringing a phone to school was not associated with any difference in elementary students' ](phone-at-school-no-comprehension-difference.md) (supports) |
+| [Liao 2026](https://doi.org/10.1007/s11251-026-09794-3) | q3 · causal · r2 | i? | [Hiding phone notifications made no significant difference to quiz performance or to how lo](no-performance-difference-notification-settings.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

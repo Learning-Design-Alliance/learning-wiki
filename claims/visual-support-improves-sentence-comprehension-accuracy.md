@@ -62,7 +62,8 @@ Wilcoxon paired comparisons of the Frequency × Picture interaction on accuracy;
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](multimedia-principle-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Visual support reduces global sentence reading times and regressions in adult readers](visual-support-reduces-global-sentence-reading-times.md) — related
 - [Lexical simplification (high-frequency target words) substantially reduces word-level processing times in adult sentence reading](lexical-simplification-reduces-target-word-processing.md) — related

@@ -45,8 +45,9 @@ Parallel multiple mediation with 5,000 cluster-bootstrap resamples in the field 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Higher extraneous cognitive load predicted lower post-test scores after controlling for prior knowledge](extraneous-load-predicts-lower-post-test.md) — the general claim this finding bears on, with the studies behind it
 - [Knowledge-graph-driven adaptive training improves training self-efficacy, knowledge, and transfer intention relative to uniform training in a workplace field experiment](adaptive-training-improves-workplace-outcomes.md) — related
 - [Cognitive load mediates the effect of personalized paths on learning outcomes, with motivation and self-efficacy as complementary mediators](cognitive-load-mediation-pathway.md) — related
 - [A sequential indirect association runs from usability through extraneous load and flow to engagement](sequential-indirect-association-usability-load-flow-engagement.md) — related

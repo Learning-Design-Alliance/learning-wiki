@@ -43,8 +43,9 @@ Within-school randomized controlled trial with 4,350 students taught by 64 teach
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL has a high positive effect on science academic achievement compared to traditional instruction (random-effects g = 1.009)](pbl-high-effect-science-achievement-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
 - [PBE impact estimates are robust across alternative model specifications, with TEL effect sizes ranging from 0.17 to 0.42](pbe-impact-robustness-sensitivity.md) — related
 - [Problem Based Economics improves students' economics problem-solving skills on open-ended performance tasks (effect size 0.27)](pbe-improves-performance-task-skills.md) — related
 - [PBE shows no statistically significant effect on teachers' self-reported pedagogical practices, and the survey measure may lack sensitivity](pbe-no-pedagogical-practice-effect.md) — related

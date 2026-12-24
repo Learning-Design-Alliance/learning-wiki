@@ -43,8 +43,9 @@ Quasi-experimental comparison among 75 consenting Phase I MBBS students (jigsaw 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The jigsaw classroom overall leads to positive effects, but findings vary depending on the academic subjects and psychosocial variables measured](jigsaw-overall-positive-effects-vary-by-subject-and-variable.md) — the general claim this finding bears on, with the studies behind it
 - [Student-generated flip flashcards were valued as a self-paced revision aid despite lower post-test scores, and learners saw the two methods as complementary](flashcards-valued-revision-aid-complementary.md) — related
 - [Students rated jigsaw learning more favourably than flip flashcard learning and preferred it for participation, peer teaching and conceptual understanding](jigsaw-preferred-perceptions-likert.md) — related
 - [The jigsaw post-test advantage held for fill-in-the-blank and short-answer items but not for multiple-choice items](jigsaw-advantage-constructed-response-not-mcqs.md) — a narrower finding that bears on this claim

@@ -43,8 +43,9 @@ Randomized controlled trial of 40 incoming nursing students randomized to experi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In surgical training, video-based coaching produces significantly larger improvement in technical skill from baseline to final assessment than control conditions](vbc-larger-change-scores-baseline.md) — the general claim this finding bears on, with the studies behind it
 - [BCLS knowledge and skills scores rise over time in both groups after lecture and simulation training](bcls-scores-ascending-trend-both-groups.md) — related
 - [No significant difference in BCLS skills scores exists between groups immediately after training, before personalized video feedback is provided](no-immediate-skills-difference-before-pvf.md) — related
 - [Personalized video feedback does not produce a significant difference in BCLS knowledge scores compared with in-person feedback alone](pvf-no-significant-bcls-knowledge-difference.md) — related

@@ -44,8 +44,9 @@ Subgroup analysis by starting score of the gain on one drawing task, among pairs
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Advance organizers aided learning in a 1980 meta-analysis, but activating prior topic knowledge did not improve primary pupils' text comprehension in one experiment](activation-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [One 10- to 20-minute class opener reviewing student work made no reliable difference to 8th graders' scores on the test after a week-long online chemistry unit](opener-no-prepost-test-difference.md) — related
 - [8th graders were about twice as likely to revise their chemistry drawings when class opened with a review of student work (66% of pairs) as when it did not (33%)](openers-increase-revision-of-embedded-assessment-work.md) — related
 - [8th graders revised their work more often after a 20-minute opener in which they judged and discussed peers' drawings than after a 10-minute teacher-led review, with no reliable difference in learning gains](researcher-designed-opener-higher-revision-rate.md) — related

@@ -82,8 +82,11 @@ The authors' General Discussion summary of the two experiments states the contig
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Presenting related material contiguously in space and time yields large learning benefits](contiguity-spatial-temporal-large-learning-benefits.md) — the general claim this finding bears on, with the studies behind it
+
+- [Split Attention Effect Degrades Learning](split-attention-effect-degrades-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Successive small-bites presentation did not differ significantly from concurrent presentation, and beat successive large bites, on most learning measures](small-bites-equivalent-to-concurrent-multimedia.md) — related
 - [On the Experiment 2 matching test only the concurrent group was significantly higher; small bites did not significantly exceed large bites](exp2-matching-concurrent-only-higher.md) — related
 - [Component-model pre-training improved problem-solving transfer from narrated animations in Experiments 1 and 2](pretraining-transfer-benefit-brakes-experiments-1-2.md) — related

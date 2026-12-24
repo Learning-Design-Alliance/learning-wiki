@@ -44,8 +44,9 @@ Butler and Roediger's simulated-classroom experiment: students viewed three 30-m
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback Enhances Retrieval Practice](feedback-enhances-retrieval-practice.md) — the general claim this finding bears on, with the studies behind it
 - [With immediate feedback, an initial short-answer test yields the best retention of educationally relevant text regardless of final test format](exp2-feedback-sa-test-best-final-retention.md) — related
 - [Evidence on whether initial short-answer questions produce more learning than initial multiple-choice questions is mixed, with recent studies finding little or no difference](short-answer-versus-multiple-choice-retrieval-practice-evidence-is-mixed.md) — related
 - [Retrieval practice (testing) often appears no better than restudying in the short term but produces better long-term retention, even without feedback](testing-effect-learning-performance-dissociation.md) — a broader claim this one bears on

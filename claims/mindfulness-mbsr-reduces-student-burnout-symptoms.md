@@ -43,8 +43,9 @@ The review's narrative synthesis of six mindfulness-based stress reduction inter
 
 ## Discussion
 
-
 ## Related Claims
+
+- [An 8 week mindfulness course for university students (MSS) reduced psychological distress during the examination period compared with support as usual, with a moderate effect size](mss-reduces-exam-period-distress.md) — the general claim this finding bears on, with the studies behind it
 - [Mindfulness and meditation interventions supported teacher well-being in 10 of 12 studies, with two studies showing non-significant changes](mindfulness-interventions-support-teacher-wellbeing.md) — related
 - [Studies of emotional training of aspiring and practicing teachers report positive outcomes for dealing with emotions and reducing stress and burnout](teacher-emotional-training-studies-positive-outcomes.md) — related
 - [Professional development interventions showed mixed outcomes, with 14 of 20 studies supportive and 6 non-supportive](professional-development-interventions-mixed-outcomes.md) — related

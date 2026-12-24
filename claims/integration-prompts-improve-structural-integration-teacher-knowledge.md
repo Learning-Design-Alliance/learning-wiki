@@ -44,8 +44,9 @@ Laboratory experiment with 92 pre-service primary mathematics teachers in a 2x2 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Integrated presentation increases simultaneous application of PPK and PCK to classroom teaching problems](integrated-presentation-increases-simultaneous-application.md) — the general claim this finding bears on, with the studies behind it
 - [Argument writing tasks show no effect on structural or semantic integration of knowledge across professional domains](argument-writing-tasks-no-effect-integration.md) — related
 - [Integration prompts do not affect semantic similarity of pre-service teachers' mental models to a reference model](integration-prompts-no-effect-semantic-similarity.md) — related
 - [Relevance instructions and guiding questions both improve pre-service teachers' first-order knowledge integration in a reading- and writing-based learning setting with three domain-specific texts](prompts-improve-first-order-knowledge-integration.md) — related

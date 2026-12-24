@@ -43,7 +43,8 @@ Meta-analysis of 32 studies with 47 effect sizes meeting inclusion criteria (tru
 
 ## Discussion
 
-
 ## Related Claims
-- [Flipped learning has a medium positive effect on students' academic achievement in Turkish experimental studies after publication-bias correction (Hedges's g = 0.713)](flipped-learning-medium-effect-turkey-meta-analysis.md) — related
+
+- [Assessment for learning improves achievement](assessment-for-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
+- [Flipped learning has a medium positive effect on students' academic achievement in Turkish experimental studies after publication-bias correction (Hedges's g = 0.713)](flipped-learning-publication-bias-turkey.md) — related
 - [Science effects differed by country of evaluation, with U.S. studies (g = 0.46) showing smaller effects than Turkish studies (g = 0.96)](country-moderates-5e-science-effects.md) — related

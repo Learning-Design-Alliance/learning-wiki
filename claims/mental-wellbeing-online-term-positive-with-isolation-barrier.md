@@ -63,15 +63,16 @@ Same theme: 'The students miss social contact with their fellow students, as the
 
 ## Discussion
 
-
 ## Learner Variables
 - [Social Supports](../learner-variables/social-supports.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Over half of surveyed students in summer 2020 remote introductory physics and astronomy courses report rarely or never feeling connected with classmates during lecture](remote-physics-reduced-social-connection.md) — the general claim this finding bears on, with the studies behind it
 - [Lack of interpersonal engagement, interaction and collaboration, plus reduced social contact and isolation (45%), negatively impacted many students' online learning experience](lost-interaction-community-lockdown.md) — related
 - [Students report mixed social perceptions of DPBL, with some feeling isolated and others valuing the focused learning environment](dpbl-mixed-social-perceptions-isolation-focus.md) — related
 - [Relying on the student-tutor relationship alone is judged sufficient but not advisable in online research supervision: students need contact with peers, which virtual communities make easier, to counter loneliness](virtual-communities-counter-supervision-isolation.md) — related
 - [Loss of routine/structure was the most frequently reported challenge among New Zealand university students studying online during the 2020 lockdown, named by 59% of respondents](loss-of-routine-biggest-lockdown-challenge.md) — related
-- [Student engagement in online courses is associated with satisfaction, motivation, reduced isolation, and improved performance](engagement-benefits-satisfaction-motivation-isolation-performance.md) — related
+- [An article on engagement strategies asserts, without giving data for it, that student engagement in online courses raises satisfaction, motivation and performance and reduces isolation](engagement-benefits-satisfaction-motivation-isolation-performance.md) — related
 - [Most responding postgraduates most liked interacting online with peers and faculty over individual passive homework](online-social-interaction-valued-over-passive-homework.md) — related
 - [When about half of class time in a first-year business course was replaced by online self-study, students' most frequent complaints were trouble regulating their own learning, missing contact with others, and judging how long the work would take](flex-negative-perceptions-self-regulation-interaction.md) — related

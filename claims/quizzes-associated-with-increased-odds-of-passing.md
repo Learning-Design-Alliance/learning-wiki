@@ -43,7 +43,8 @@ Pass/fail synthesis within the same meta-analysis, based on k = 5 samples with N
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom testing (quizzing) significantly boosts student academic achievement to a medium extent (g = 0.499).](classroom-quizzing-medium-effect-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Use of frequent low-stakes quizzes in real classes is moderately associated with students' academic performance in those classes (d = .42)](low-stakes-quizzes-associated-with-class-performance.md) — related
 - [Performance on quizzes is strongly correlated with later academic performance (r = .57)](quiz-performance-predicts-exam-performance.md) — related

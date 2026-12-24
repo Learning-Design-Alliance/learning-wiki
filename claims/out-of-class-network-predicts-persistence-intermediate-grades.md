@@ -43,8 +43,9 @@ Likelihood ratio tests on logistic regression models of persistence in the Model
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Higher degree, indegree and closeness centrality at the end of a first-semester mechanics Modeling Instruction course correlate with persistence in any second-semester physics](centrality-degree-closeness-persistence-physics.md) — the general claim this finding bears on, with the studies behind it
 - [An out-of-class closeness threshold of about 0.14 separates intermediate-grade students with about 63% versus about 92% chances of persisting](closeness-threshold-0-14-persistence-chance.md) — a narrower finding that bears on this claim
 - [Final grade positively predicts persistence overall, but grades in the middle of the pack show no statistically significant correlation with persistence](final-grade-predicts-persistence-except-intermediate.md) — related
 - [Betweenness centrality shows no statistically significant association with persistence in MI courses](betweenness-null-persistence.md) — related

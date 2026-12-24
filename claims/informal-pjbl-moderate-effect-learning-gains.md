@@ -43,8 +43,9 @@ Random-effects meta-analysis (CMA software, DerSimonian-Laird) of 26 peer-review
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Project-based learning raises achievement on average in a meta-analysis and slightly in one large US trial, but a large English trial found no reliable effect](project-based-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Exclusive informal PjBL is more effective than informal integrated PjBL for STEM learning gains](exclusive-pjbl-beats-integrated-pjbl.md) — a narrower finding that bears on this claim
 - [Informal PjBL has a significantly greater impact for general science subjects than for engineering, mathematics, or STEM](general-science-subjects-greater-pjbl-impact.md) — a narrower finding that bears on this claim
 - [Educational level and study location do not significantly moderate the effectiveness of informal PjBL](level-and-location-no-moderating-effect.md) — related

@@ -43,8 +43,9 @@ Fifty Class XI students in one school in Tamil Nadu, India, identified as learni
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Computer-based teaching has a large, positive, significant effect on students' academic success compared with traditional teaching methods in Turkish studies from 2006-2014](cbt-large-positive-effect-academic-success-turkey-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
 - [Effect of instructor intervention depends on pre-discussion activity: worksheet helped lecture groups but was associated with lower scores in self-study groups](intervention-effect-depends-on-pre-activity.md) — related
 - [Class IX students in two Indian city schools who learned a physics unit on work, power and energy through a computer-assisted package scored higher on the unit test than students taught it traditionally (means 69 and 58)](cai-package-improves-ix-physics-achievement.md) — a broader claim this one bears on
 - [Learning physics with the interactive Motion and Vector Analysis software produced higher conceptual understanding than traditional instruction in a quasi-experiment with XI-grade students](interactive-motion-vector-software-improves-conceptual-understanding.md) — a broader claim this one bears on

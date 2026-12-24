@@ -43,11 +43,12 @@ Same Dallas trial: vocabulary ITT .051 (.068) and TOT .071 (.093) SD; language I
 
 ## Discussion
 
-
 ## Learner Variables
 - [Reading and Language](../learner-variables/reading-and-language.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [No reliable difference in GCSE Maths, English or Science was detected when Year 11 pupils were paid for effort](financial-effort-incentives-no-gcse-attainment-impact.md) — the general claim this finding bears on, with the studies behind it
 - [Financial incentives for reading books produce negative achievement effects for Spanish-speaking students in Dallas, consistent with a crowd-out hypothesis](dallas-spanish-speakers-negative-effects.md) — reports the opposite
 - [Paying middle-school students for attendance, behavior, uniforms, and homework yields marginally significant reading gains and non-significant math gains in Washington, DC](dc-input-incentives-marginal-reading-gains.md) — related
 - [Paying ninth graders for course grades increases GPA but not achievement test scores in Chicago](grade-incentives-raise-gpa-not-test-scores.md) — related

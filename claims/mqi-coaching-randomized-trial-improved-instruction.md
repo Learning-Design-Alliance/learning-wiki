@@ -43,8 +43,11 @@ Randomized trial of the MQI Coaching model with 142 mathematics teachers (grades
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Automated post-session feedback on talk moves increased volunteer tutors' eliciting of learner ideas, uptake of learner contributions, and learner reasoning by 8–15% in small-group SAT tutoring](tutor-feedback-raises-eliciting-uptake-reasoning.md) — the general claim this finding bears on, with the studies behind it
+
+- [Teacher coaching programs improve teachers' instructional practice by a pooled 0.49 SD across 43 causal studies](coaching-pooled-instruction-effect-0-49-sd.md) — the general claim this finding bears on, with the studies behind it
 - [Mathematical sense-making received High ratings most frequently among the MQI dimensions, while linking representations and multiple solutions/procedures were most often rated Not Present](dimension-rating-distributions-vary.md) — related
 - [VBC advantage over controls is largest against no-specific-feedback controls and non-significant against controls receiving supplementary training material](vbc-advantage-varies-by-control-feedback-type.md) — related
 - [Multisource feedback with tailored coaching increased nurse ratings of paediatrics residents’ communication skills, timeliness, and responsibility while ratings decreased for the control group](multisource-feedback-rct-nurse-ratings-remediation.md) — related

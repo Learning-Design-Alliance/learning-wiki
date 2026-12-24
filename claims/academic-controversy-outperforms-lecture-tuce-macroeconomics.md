@@ -43,7 +43,8 @@ Quasi-experimental pretest-posttest study with 34 post-secondary students at a M
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](argumentation-improves-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [Undergraduates taught with tablets and mobile access to course materials scored higher on a course achievement test than those taught by lectures with computer access to the materials](mobile-learning-improves-achievement-quasi-experiment.md) — related
 - [Physicians learning via the model-based e-learning program scored significantly higher on the posttest than physicians receiving lecture-based teaching](ecme-posttest-higher-than-lecture.md) — a narrower finding that bears on this claim

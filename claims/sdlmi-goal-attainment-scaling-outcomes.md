@@ -43,6 +43,7 @@ Goal Attainment Scaling with five levels (−2 to +2) defined collaboratively by
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-determination skills instruction for students with disabilities increases self-determination on some measures but not others](self-determination-instruction-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [All four students achieved above the performance levels teachers expected on the Goal Attainment Scale, exceeding their personal goals by 10% to 20%](students-exceeded-teacher-gas-expectations.md) — related

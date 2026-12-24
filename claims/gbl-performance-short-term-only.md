@@ -43,8 +43,11 @@ Performance was assessed by blinded structured observation with the WHOBARS chec
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that simulation games support near transfer of knowledge but evidence for long-term or far transfer is less robust](simulation-near-transfer-robust-far-transfer-weak.md) — the general claim this finding bears on, with the studies behind it
+
+- [In ten randomised trials with nursing students, serious games have a very large average effect on clinical skill that varies widely between trials](gamified-learning-skill-performance-largest-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Game-based learning produced significantly higher reasoning skill scores than the flipped classroom at both two-week and two-month post-tests, with a large effect (partial η² = 0.146)](gbl-higher-reasoning-patient-safety.md) — related
 - [Performance deteriorated over time in both teaching approaches, with two-month scores significantly lower than two-week post-intervention results](performance-deterioration-both-approaches.md) — related
 - [Most ISBTT studies report improvement in collaborative behaviors immediately after training, but longer-term and clinical-setting outcomes are rarely measured](isbtt-behavior-improvements-mostly-immediate.md) — related

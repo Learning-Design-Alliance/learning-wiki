@@ -65,7 +65,7 @@ Secondary outcome of the feasibility RCT, NASA TLX completed after the video and
 - [Subjective cognitive load rose above reference values after video learning but did not differ between the 360° VR and 2D video groups](subjective-cognitive-load-comparable-between-modules.md) — related
 - [Using the iLearnTech AI chatbot significantly reduces junior secondary students' cognitive load compared with traditional instruction](chatbot-reduces-cognitive-load-jss.md) — related
 - [Cognitive workload (NASA-TLX) did not differ significantly between conventional and VR-based 3D modelling, though the VR mean was higher](nasa-tlx-no-significant-difference-vr-modelling.md) — related
-- [Immersive VR imposes slightly higher global cognitive load than desktop VR, though both remain low-to-moderate](immersive-vr-higher-cognitive-load-than-desktop.md) — related
+- [One study reports higher cognitive load in immersive than in desktop VR, but its printed means are almost equal (4.36 and 4.27 out of 10) and do not fit its test statistic](immersive-vr-higher-cognitive-load-than-desktop.md) — related
 - [Claims of overall cognitive-load reduction from VR in higher education should be treated with caution despite workload and learning benefits](vr-cognitive-load-reduction-caution.md) — related
 - [VR-based instruction lowered NASA-TLX frustration relative to traditional lecture](vr-lower-frustration-nasa-tlx.md) — related
 - [Overall NASA-TLX workload index did not differ significantly between VR and lecture groups](vr-overall-nasa-tlx-workload-null.md) — related

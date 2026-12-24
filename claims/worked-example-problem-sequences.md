@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Example-first conditions outperformed problem-first conditions on an immediate circuit test
+title: "Example-first practice beat problem-first practice on an immediate test in one experiment, while another found no overall difference between the orders"
 status: review
 generated:
   by: "process:article-ingest"
@@ -30,7 +30,7 @@ sources:
     rigour: 2
 ---
 
-# Example-first conditions outperformed problem-first conditions on an immediate circuit test
+# Example-first practice beat problem-first practice on an immediate test in one experiment, while another found no overall difference between the orders
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3`
@@ -100,15 +100,17 @@ The totals for example–problem and problem–example pairs were 11.39 (SD 1.33
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Should the example come before or after the practice problem?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 review), `q2`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Should the example come before or after the practice problem?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **7 distinct studies** (5 causal, 2 review), `q2`–`q3`, 1 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [van Gog et al. 2011](https://doi.org/10.1016/j.cedpsych.2010.10.004) | q3 · causal · r? | i? | this claim; [Identical example–problem pairs showed an early order advantage but no detected final-test](identical-example-problem-order-advantage-not-detected-at-final-test.md) (qualifies) |
 | [Reisslein et al. 2006](https://doi.org/10.1016/j.learninstruc.2006.02.008) | q3 · causal · r2 | i? | this claim |
-| [Ganaiem & Roll 2025](https://doi.org/10.1007/s11251-025-09750-7) | q3 · causal · r2 | i0 · negligible, partial η2 = 0.003 for experimental design (0.016 for graphing) | [Identical example–problem pairs showed an early order advantage but no detected final-test](identical-example-problem-order-advantage-not-detected-at-final-test.md) (qualifies) |
+| [Ganaiem & Roll 2025](https://doi.org/10.1007/s11251-025-09750-7) | q3 · causal · r2 | i0 · negligible, partial η2 = 0.003 for experimental design (0.016 for graphing); i? | [Identical example–problem pairs showed an early order advantage but no detected final-test](identical-example-problem-order-advantage-not-detected-at-final-test.md) (qualifies); [Order of worked examples and problem solving had no significant effect on application and ](we-ps-sequence-no-effect-inquiry-competencies.md) (counts against) |
 | [Große 2015](https://doi.org/10.30935/scimath/9444) | q3 · causal · r2 | i? | [Identical example–problem pairs showed an early order advantage but no detected final-test](identical-example-problem-order-advantage-not-detected-at-final-test.md) (qualifies) |
 | [Atkinson 2000](https://doi.org/10.3102/00346543070002181) | q2 · review · r3 | i? | [Alternating example-practice pairs produce faster and more accurate near-transfer solution](alternating-example-problem-pairs.md) (supports) |
+| [Tamara van Gog & Nikol Rummel 2010](https://doi.org/10.1007/s10648-010-9134-7) | q2 · review · r3 | i? | [Example–problem pairs and examples-only are more effective than problem–example pairs for ](example-problem-ordering-novices.md) (supports) |
+| [Coppens 2019](https://doi.org/10.1007/s11251-019-09484-3) | q2 · causal · r2 | i? | [Example–problem pairs led to similar test performance with less self-rated learning effort](example-problem-pairs-more-efficient-both-gifted-nongifted.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -125,7 +127,7 @@ Do not conflate example→problem pairs with completion problems: the latter omi
 
 **Sequencing questions.** In van Gog 2011, the two example-first conditions outperformed both problem-first conditions on the immediate test. The study did not detect a difference between examples only and example–problem pairs, or between problems only and problem–example pairs. The best ratio, spacing, and delayed effect remain open design questions.
 
-**Relation to fading and completion problems.** Sequencing is closely related to fading strategies in which worked steps are progressively replaced by problem-solving steps — see [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](worked-examples-with-practice-improve-transfer.md). Alternating full examples with full problems is the coarsest form of this; faded examples are a finer-grained variant.
+**Relation to fading and completion problems.** Sequencing is closely related to fading strategies in which worked steps are progressively replaced by problem-solving steps — see [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](worked-examples-with-practice-improve-transfer.md). Alternating full examples with full problems is the coarsest form of this; faded examples are a finer-grained variant.
 
 **Single-study limitation.** Both subclaims currently rest on one experiment with 96 analyzed participants in electrical-circuits troubleshooting. Replication in other domains and with larger samples would strengthen confidence; do not generalize this ordering contrast to delayed or far-transfer outcomes without further evidence.
 
@@ -137,9 +139,9 @@ Do not conflate example→problem pairs with completion problems: the latter omi
 
 - [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) — the general claim this finding bears on, with the studies behind it
 
-- [Fading support promotes the transfer of responsibility from instructor to learner.](fading-support-promotes-transfer-of-responsibility.md) — the general claim this finding bears on, with the studies behind it
+- [Fading worked steps improves near transfer over fixed example-problem pairs, while the idea that fading hands responsibility to the learner is a concept that studies have not isolated](fading-support-promotes-transfer-of-responsibility.md) — the general claim this finding bears on, with the studies behind it
 
-- [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](worked-examples-with-practice-improve-transfer.md) — the general claim this finding bears on, with the studies behind it
+- [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](worked-examples-with-practice-improve-transfer.md) — the general claim this finding bears on, with the studies behind it
 
 - [Identical pairs qualify an example-first final-test advantage](identical-example-problem-order-advantage-not-detected-at-final-test.md)
 - [Fading and principle prompts in probability learning](fading-and-principle-prompts-improve-probability-transfer.md)

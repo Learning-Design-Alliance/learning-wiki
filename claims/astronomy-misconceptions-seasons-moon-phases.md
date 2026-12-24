@@ -63,13 +63,14 @@ Moon-phase cause question answered by students; the correct proposal (Moon orbit
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Astronomy misconceptions are numerous and persistent, yet student preconceptions can serve as resources for cognitive growth](astronomy-misconceptions-persistent-yet-productive.md) — the general claim this finding bears on, with the studies behind it
 - [Belgian respondents know more basic astronomy than they think: average true/false scores near 7/10 despite a median self-rated level of 3/10](astronomy-knowledge-exceeds-self-assessment.md) — related
 - [Most preservice teachers believe the Moon does not rotate on its axis, and none correctly explained the Moon's same-face motion or a lunar eclipse](moon-motion-misconceptions-preservice-teachers.md) — related
 - [Many preservice teachers explain the seasons with the proximity theory](proximity-theory-seasons-preservice-teachers.md) — related
 - [Preservice elementary teachers hold robust non-scientific conceptions of basic astronomical notions](preservice-teachers-astronomy-misconceptions.md) — a broader claim this one bears on
-- [Students remain confused when changes of referential are needed to understand astronomical phenomena such as moon phases, seasons, eclipses and orbital motion around a common centre of mass](referential-change-difficulty-astronomy-students.md) — related
+- [One article, citing earlier literature, names frames of reference as a main cause of students' difficulty interpreting motions in astronomy](referential-change-difficulty-astronomy-students.md) — related
 - [Among about 40 viewers who joined a live astronomy quiz, 23% thought summer comes from the Sun being closer and 25% put the polar day and night down to Earth's rotation](general-public-astronomy-misconceptions-kahoot-2020.md) — related
 - [Pre-service primary teachers largely relate seasons to the Sun's height, but about a third misplace the zenith Sun in Rome](pre-service-teachers-misconceptions-seasons-zenith.md) — related
 - [Roughly a third of school students in synchronous online sessions show misconceptions about seasons, polar day/night, and the zenith position of the Sun](school-students-astronomy-misconceptions-online-sessions.md) — related

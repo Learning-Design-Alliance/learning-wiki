@@ -46,7 +46,7 @@ Prospective single-group evaluation of the peer-guided tutorial: paired t-test c
 
 
 ## Related Claims
-- [Flipping an undergraduate epidemiology course produced no significant difference between pre-test and final exam scores](flipped-epidemiology-no-score-difference.md) — related
+- [In one flipped undergraduate epidemiology course, students' final exam scores did not differ significantly from their pre-test scores; the study did not compare flipped with lecture teaching on scores](flipped-epidemiology-no-score-difference.md) — related
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — a broader claim this one bears on
 - [Anaesthetists' scores on a ten-question multiple-choice test of neuromuscular monitoring knowledge rose from pre-course to post-course after completing the e-learning module, in one uncontrolled pre-post study](elearning-improved-nmba-knowledge-test-scores.md) — related
 - [Medical students scored significantly higher on the post-course multiple-choice test than on the pre-test (P<0.001)](abcs3-posttest-higher-than-pretest.md) — related

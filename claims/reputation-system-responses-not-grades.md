@@ -43,11 +43,12 @@ The survey reports study [62], which added a Stack Overflow-style reputation sys
 
 ## Discussion
 
-
 ## Learner Variables
 - [Belonging](../learner-variables/belonging.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [In asynchronous online courses, students who interacted more often had higher posttest scores or grades, though not in every case](interaction-quantity-correlates-posttest-online-groups.md) — the general claim this finding bears on, with the studies behind it
 - [Forum involvement declines sharply as a MOOC progresses, and instructor participation does not reduce the decline rate](forum-posts-decline-as-course-progresses.md) — related
 - [Course-level factors increasing MOOC effectiveness include discussion forums, multiple resources and delivery systems, interactivity, and teacher communication and support](mooc-course-level-effectiveness-factors.md) — related
 - [Adding the online community was associated with improved retention in the walking program, with a 21% versus 34% dropout rate, while both arms increased walking with no difference between arms](community-arm-improved-retention-suh.md) — related

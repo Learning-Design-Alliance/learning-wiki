@@ -1,0 +1,128 @@
+{
+  "principle": "patterns/integrated-discipline-project-curriculum",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "stem-practices-moderate-academic-achievement-effect",
+      "question": "Does teaching science, technology, engineering and maths together raise achievement over the usual teaching?",
+      "members": [
+        [
+          "stem-education-positive-effect-academic-achievement-meta-analysis",
+          "+"
+        ],
+        [
+          "integrated-stem-preschool-math-competence-gains",
+          "+"
+        ],
+        [
+          "integrated-intervention-higher-achievement-interest-research-skills",
+          "+"
+        ],
+        [
+          "stem-pjbl-optics-higher-posttest-achievement",
+          "+"
+        ],
+        [
+          "stem-pbl-higher-mathematical-literacy-grade-11",
+          "+"
+        ],
+        [
+          "stem-workshops-improve-trainee-teacher-knowledge",
+          "+"
+        ],
+        [
+          "pbl-steam-udl-greater-physics-learning-gains",
+          "+"
+        ],
+        [
+          "seitla-nonsignificant-approaches",
+          "~"
+        ],
+        [
+          "integrated-stem-aat-posttest-no-significant-difference",
+          "-"
+        ],
+        [
+          "integrated-stem-aat-permanence-no-significant-difference",
+          "-"
+        ],
+        [
+          "stem-simulations-no-short-term-knowledge-difference-optics",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "interdisciplinary-humanities-units-improve-interdisciplinary-competences",
+      "question": "Do designs that have groups integrate disciplinary perspectives together (themed units, simulations, guided deliberation) develop interdisciplinary competences and practices?",
+      "members": [
+        [
+          "organization-simulation-knowledge-practices-support-interdisciplinary-learning",
+          "+"
+        ],
+        [
+          "mixed-disciplinary-teacher-making-supports-transdisciplinary-epistemic-liberation",
+          "+"
+        ],
+        [
+          "interdisciplinary-collab-deepens-disciplinary-and-cross-disciplinary-skills",
+          "+"
+        ],
+        [
+          "subtle-teacher-guidance-not-imposition-enables-interdisciplinary-integration",
+          "~"
+        ],
+        [
+          "interdisciplinary-collab-challenges-workload-vocabulary-feedback",
+          "~"
+        ],
+        [
+          "collaboration-fundamentally-relational",
+          "~"
+        ],
+        [
+          "modeling-task-elicits-four-interdisciplinary-processes",
+          "+"
+        ],
+        [
+          "course-based-research-experience-boundary-objects-support-disciplinary-integration-and-authentic-research-networks",
+          "+"
+        ],
+        [
+          "three-interdisciplinary-discourse-patterns",
+          "~"
+        ],
+        [
+          "no-self-assessed-gain-differences",
+          "-"
+        ],
+        [
+          "half-students-met-expectations-atp-essay-rubric",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "no-universal-winner-integrated-versus-subject-based-curricula-engineering-review",
+      "question": "Do students learn more from an integrated curriculum than from separate subject courses?",
+      "members": [
+        [
+          "integrated-vs-dedicated-nutrition-knowledge-null",
+          "+"
+        ],
+        [
+          "integrated-curriculum-greater-aps-development-pooled",
+          "~"
+        ],
+        [
+          "multidisciplinary-integration-pharmacology-understanding",
+          "-"
+        ],
+        [
+          "integrated-module-higher-osce-scores",
+          "~"
+        ]
+      ]
+    }
+  ]
+}

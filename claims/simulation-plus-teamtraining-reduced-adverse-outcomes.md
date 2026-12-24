@@ -43,8 +43,9 @@ The review reports the only identified study measuring transfer from a simulatio
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Simulation-based CRM training may translate to improved patient outcomes, including decreased mortality, based on a small number of studies](simulation-crm-training-patient-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Team training programs in hospitals produce sustained improvements in teamwork knowledge, skills, attitudes, and behaviors on the job, up to 12 months after training](team-training-sustained-ksa-transfer-hospitals.md) — related
 - [Concentrated high-duration virtual reality training (>30 h over several weeks) was associated with reduced complication rates, while spaced-out simulator sessions were not](concentrated-vrs-training-reduces-complications.md) — related
 - [Use of a surgical safety checklist alongside team training was associated with the lowest adverse event rate compared with a historical control and team training without a checklist](surgical-checklist-lowest-adverse-events.md) — related

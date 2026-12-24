@@ -46,6 +46,6 @@ Within-group pre-to-post change in the randomised trial: both the computer-based
 
 ## Related Claims
 - [Both e-learning and lecture-based EBM courses improve basic EBM knowledge from pre- to post-course](both-formats-improve-ebm-knowledge-post-course.md) — related
-- [Computer-based EBM teaching produces knowledge gains equivalent to lecture-based teaching in postgraduate doctors](computer-based-ebm-teaching-equivalent-knowledge-gains.md) — related
+- [A small trial found no significant difference in knowledge gains between computer-based and lecture-based teaching of evidence-based medicine for foundation year one doctors](computer-based-ebm-teaching-equivalent-knowledge-gains.md) — related
 - [Both game-based blended learning and interactive lecture produce significant pre-to-post EBM competency gains](both-groups-significant-ebm-gains.md) — related
 - [Blended learning produced higher knowledge gain than traditional lecture in an evidence-based medicine course for medical postgraduates](blended-learning-higher-knowledge-gain-ebm-course.md) — related

@@ -41,6 +41,19 @@ Meta-regression of instructional focus by writing skill status for writing quali
 
 > "the only statistically significant effect was for writing quality outcome—SRSD had a larger effect size than transcription instruction (β = 1.32, p < .001) and the effect of writing instruction was larger for students with weak writing skills (β = 0.92, p < .001)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do weaker writers gain more from this teaching than stronger writers?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 quant-synthesis), `q2`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Young-Suk Grace Kim 2021](https://doi.org/10.1016/j.edurev.2021.100408) | q3 · quant-synthesis · r3 | i? | this claim |
+| [Bouwer 2018](https://doi.org/10.1037/edu0000206) | q3 · causal · r2 | i? | [The effect of Tekster does not depend on students' initial writing proficiency](tekster-effect-independent-of-writing-proficiency.md) (counts against) |
+| [Mason et al. 2017](https://doi.org/10.1177/8756870517723617) | q3 · causal · r2 | i? | [SRSD intervention effects on total elements vary by writing ability, favoring nonstrugglin](srsd-effects-vary-by-writing-ability.md) (counts against) |
+| [Winnie-Karen Giera 2025](https://doi.org/10.3390/educsci15111471) | q2 · causal · r2 | i? | [Lower-track students are reported to benefit more than higher-track students from debating](lower-track-students-reported-to-gain-more-from-debate-and-srsd.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

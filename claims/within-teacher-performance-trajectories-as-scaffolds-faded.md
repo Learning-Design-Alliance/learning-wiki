@@ -66,6 +66,8 @@ Problems in the article itself, found on checking this page against it: Minor pr
 
 ## Related Claims
 
+- [Fading worked steps improves near transfer over fixed example-problem pairs, while the idea that fading hands responsibility to the learner is a concept that studies have not isolated](fading-support-promotes-transfer-of-responsibility.md) — the general claim this finding bears on, with the studies behind it
+
 - [On the physics conceptual test, both teachers' students improved significantly, with a significant teacher-by-time interaction in which Mrs. Lewis's students overcame a lower pre-test disadvantage by post-test](physics-test-teacher-time-interaction-lewis-overcame-pretest-gap.md)
 - [Both classes improved significantly on the science practices test, with no significant teacher main effect or teacher-by-time interaction](science-practices-test-improvement-no-teacher-interaction.md)
 - [The two teachers' scaffolding moves differed significantly: Mrs. Lewis monitored more, prompted peer idea-sharing, extended materials, and handed over independence more, while Mr. Green provided more static support](teacher-scaffolding-moves-main-effect-differences.md) — related

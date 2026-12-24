@@ -44,8 +44,9 @@ Single moderator analyses (not meta-regression, due to insufficient eligible stu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Literacy screener benchmarks predict which grade 3 students will not meet MCAS ELA expectations, but not necessarily who will meet them](screeners-predict-mcas-failure-not-success.md) — the general claim this finding bears on, with the studies behind it
 - [DIBELS is the most frequently used screening tool for tier assignment, and literacy is the most assessed domain](dibels-most-frequent-literacy-dominant-screening.md) — related
 - [Screening tools in the Three Tier model show a moderate pooled correlation with academic achievement outcomes (r = .51), with very high heterogeneity](screening-pooled-correlation-r51-three-tier.md) — related
 - [Very few studies (18 of 127) provide validity data for screening tools used in tier assignment, and none test whether screening itself improves achievement](few-studies-assess-screening-validity.md) — related

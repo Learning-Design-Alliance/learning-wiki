@@ -123,11 +123,33 @@ Survey analysis of 48 IE courses (N = 4458): "Eighty-five percent (41 courses, N
 
 > "Eighty-five percent (41 courses, N = 3741) of the 48 IE courses fall in the Medium-g region and 15% (7 courses, N = 717) in the Low-g region. Overall, the datal7a yield «g»48rE = 0.48 ± 0.14sd."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*In physics, do interactive-engagement courses raise conceptual understanding more than traditional lecture courses?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **13 distinct studies** (6 causal, 3 design, 2 associational, 1 theoretical, 1 quant-synthesis), `q1`–`q2`, 0 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Richard R. Hake 2002](https://doi.org/10.5751/es-00286-050228) | q2 · associational · r2 | i? | this claim |
+| [William J. Gerace & Ian D. Beatty 2005](https://doi.org/10.48550/arxiv.physics/0508131) | q2 · theoretical · r2 | i? | this claim |
+| Hake 1998 | q2 · associational · r1 | i? | this claim |
+| [Von Korff 2016](https://doi.org/10.48550/arxiv.1603.00516) | q2 · quant-synthesis · r2 | i? | [Interactive engagement instruction yields significantly higher normalized learning gains t](ie-higher-gains-than-lecture-physics-50k.md) (supports) |
+| [D. J. Webb 2012](https://doi.org/10.48550/arxiv.1210.3385) | q2 · causal · r2 | i? | [Interactive-engagement sections showed significantly higher FCI posttest averages than the](interactive-engagement-fci-gains-exceed-lecture.md) (supports) |
+| [Krišťák 2014](https://doi.org/10.15388/infedu.2014.03) | q2 · causal · r1 | i? | [Traditionally taught physics groups had normalized gains of 7–14% each year, against 45% f](traditional-low-gain-versus-pe-45-percent.md) (supports) |
+| [S. P. Formica 2010](https://doi.org/10.1103/physrevstper.6.020106) | q2 · causal · r? | i? | [On Newton's Third Law questions specifically, Just-in-Time Teaching students gained 50.8%±](jitt-newtons-third-law-question-gains.md) (supports) |
+| [Paul W. Irving 2016](https://doi.org/10.1088/1361-6404/aa7529) | q2 · design · r2 | i? | [P3 students earn FMCE normalized gains of 0.60, above the 0.10-0.35 range of traditional l](p3-fmce-normalized-gain-060.md) (supports) |
+| [Potter 2012](https://doi.org/10.48550/arxiv.1205.6970) | q1 · design · r2 | i? | [CLASP students achieved an average normalized FCI gain of 0.39, above the traditional-cour](clasp-fci-normalized-gain.md) (supports) |
+| [Beth Thacker 2013](https://doi.org/10.48550/arxiv.1312.6000) | q2 · causal · r1 | i? | [Large algebra-based physics lecture sections reached the interactive-engagement range on t](combined-rt-labs-perl-lecture-ie-region-fci.md) (qualifies) |
+| [Moore 2018](https://doi.org/10.3390/educsci8010023) | q2 · causal · r1 | i? | [Physics classes that prepared for in-class tutorials with textbook reading and lecture gai](non-mlm-group-below-national-average-gain.md) (qualifies) |
+| [Allan L. Alinea and Wade Naylor 2014](https://doi.org/10.1088/0031-9120/50/2/210) | q2 · causal · r? | i? | [An interactive-engagement mechanics course using MasteringPhysics yields a normalised FCI ](cbcmp-fci-normalised-gain-018.md) (counts against) |
+| [Rui Gomes Neves 2010](https://doi.org/10.1007/978-94-007-0910-2_33) | q2 · design · r2 | i? | [The general physics course with the computational modelling component achieved an average ](fci-gain-22-percent-traditional-instruction.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
-
 ## Related Claims
+
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 
 - [Hake's survey found interactive-engagement courses achieved average normalized gains about two standard deviations greater than traditional courses, with overall gain–pretest correlation of +0.02](hake-ie-gains-two-sd-greater.md) — possibly the same claim (merge candidate)
 - [The normalized gain gender gap on concept inventories averages 0.06, much smaller than the 0.25 gain difference between traditional and interactive engagement teaching](normalized-gain-gap-smaller-than-teaching-method-effect.md) — related

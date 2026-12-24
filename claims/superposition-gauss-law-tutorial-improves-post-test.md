@@ -64,8 +64,9 @@ Pre/post-test percentage scores reported in the supplementary results section fo
 
 ## Discussion
 
-
 ## Related Claims
+
+- [All semesters using research-based Tutorials in recitation produced higher learning gains than any semester with traditional recitations](tutorials-beat-traditional-recitations.md) — the general claim this finding bears on, with the studies behind it
 - [Scores rose from pre-test to post-test after research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law in calculus-based introductory physics courses (no comparison group for these gains)](electrostatics-tutorials-pre-post-gains.md) — a broader claim this one bears on
 - [Students who used the tutorials significantly outperformed Honors students and upper-level undergraduates, but not first-year graduate students, on a cumulative test](tutorial-group-outperforms-honors-upperlevel-not-grads.md) — related
 - [Students who scored 0-33% before research-based electrostatics tutorials scored far higher on the post-test (no untreated comparison)](tutorials-help-low-pretest-scorers.md) — related

@@ -13,6 +13,18 @@
         [
           "prompted-self-monitoring-most-frequent-configuration",
           "~"
+        ],
+        [
+          "sm-interventions-improve-classroom-behaviors-scd-meta",
+          "+"
+        ],
+        [
+          "self-management-strong-mean-effects-with-heterogeneity",
+          "~"
+        ],
+        [
+          "qualitative-views-self-monitoring-strategies",
+          "-"
         ]
       ]
     },
@@ -39,6 +51,46 @@
         [
           "no-learning-effect-for-metacognitive-monitoring-prompts",
           "~"
+        ],
+        [
+          "monitoring-tools-achievement-d042",
+          "+"
+        ],
+        [
+          "sa-intervention-improves-academic-performance",
+          "+"
+        ],
+        [
+          "self-monitoring-strategies-improve-achievement",
+          "+"
+        ],
+        [
+          "video-modeling-srl-training-improves-posttest-performance",
+          "+"
+        ],
+        [
+          "self-assessment-checklist-improves-efl-writing-posttest",
+          "~"
+        ],
+        [
+          "web-based-srl-training-with-diary-raises-srl-knowledge-and-self-efficacy-not-math",
+          "-"
+        ],
+        [
+          "monitoring-exercise-reduced-overconfidence-only",
+          "-"
+        ],
+        [
+          "metacognitive-supports-no-effect-istart",
+          "-"
+        ],
+        [
+          "prompts-no-effect-strategy-use-outcomes-hypermedia",
+          "-"
+        ],
+        [
+          "prompting-no-recall-performance-effect",
+          "-"
         ]
       ]
     },
@@ -144,6 +196,18 @@
         ],
         [
           "exp2-signed-metacognitive-bias-not-replicated",
+          "~"
+        ],
+        [
+          "overconfidence-evaluating-self-generated-examples",
+          "+"
+        ],
+        [
+          "poor-correlation-self-perceived-objective-ebm-searching",
+          "+"
+        ],
+        [
+          "students-rate-empathy-higher-than-sps",
           "~"
         ]
       ]

@@ -45,8 +45,9 @@ Matched pre/post diagnostic test data from Fall-1997 (N=92) in a second-semester
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A theoretical review of earlier behavioural and brain-imaging work argues that learning science suppresses earlier intuitions rather than replacing them](alternative-conceptions-persist-coexist.md) — the general claim this finding bears on, with the studies behind it
 - [University physics students incorrectly explain wavepulse speed as determined by the hand motion that created the wave, both before and after modified instruction](hand-motion-determines-wavepulse-speed-misconception.md) — possibly the same claim (merge candidate)
 - [MCMR answer options trigger additional explanations that students do not produce spontaneously on free-response wave questions](mcmr-options-trigger-additional-explanations.md) — related
 - [Few students talk about flicking the wrist harder when predicting how to increase the speed of sinusoidal waves](few-students-flick-harder-sinusoidal-waves.md) — related

@@ -43,8 +43,9 @@ Random-effects meta-analysis in Review Manager 5.4 of the ten eligible RCTs (Tab
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one college biology class, students scored higher on exam questions about topics taught with case studies than about topics taught with lectures and reading](case-based-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [CBL benefits are larger for nursing interns than for on-campus nursing students](cbl-larger-effect-nursing-interns.md) — related
 - [Case-based learning yields significantly higher psychology exam scores than lecture-based teaching, with a pooled Hedges' g of 0.68 under a random effects model](cbl-psychology-exam-scores-pooled-effect.md) — related
 - [AI-powered PBL/CBL shows favourable but heterogeneous effects on clinical reasoning capability that could not be statistically pooled](ai-pbl-cbl-clinical-reasoning.md) — related

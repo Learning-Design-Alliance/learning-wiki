@@ -66,6 +66,8 @@ ANOVA of gain scores on four informal target-word assessments in the same trial;
 - [Decoding](../learner-variables/decoding.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Ninth graders taught English vocabulary through prefixes, roots and suffixes scored higher on a post-test than matched classmates taught definitions](smtv-outperforms-dmtv-posttest.md) — the general claim this finding bears on, with the studies behind it
 - [Morpho-phonemic and whole word instruction groups did not differ significantly on standardized vocabulary, spelling, or comprehension measures](no-group-differences-vocab-spelling-comprehension.md) — related
 - [Adult struggling readers taught morpho-phonemic analysis make greater gains on standardized word attack and word recognition than those taught whole word study](mpa-greater-word-reading-gains-adults.md) — reports the opposite
 - [The morpho-phonemic group achieved its word reading gains with significantly less teaching time than the whole word group](mpa-less-teaching-time.md) — related

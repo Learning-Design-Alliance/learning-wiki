@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Guided hints achieve the largest learning gains over baseline in problem solving, with a frustration reversal as engagement increases
-description: Guided hints achieve the largest learning gains over baseline in problem solving, with a frustration reversal as engagement increases
+title: "In one experiment, AI help limited to guided hints gave higher graded understanding than a standard AI baseline in the second task (d = 1.14), and more prompting went with less frustration"
+description: "In one experiment, AI help limited to guided hints gave higher graded understanding than a standard AI baseline in the second task (d = 1.14), and more prompting went with less frustration"
 id: guided-hints-largest-learning-gains
 status: review
 generated:
@@ -25,7 +25,7 @@ sources:
     rigour: "?"
 ---
 
-# Guided hints achieve the largest learning gains over baseline in problem solving, with a frustration reversal as engagement increases
+# In one experiment, AI help limited to guided hints gave higher graded understanding than a standard AI baseline in the second task (d = 1.14), and more prompting went with less frustration
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i2`–`i3`
@@ -59,8 +59,9 @@ Correlational analysis of logs and NASA-TLX in Task 2: a "frustration reversal" 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learners receiving ChatGPT-generated hints showed statistically significant learning gains compared to a no-hint control in an online mathematics tutoring experiment](chatgpt-hints-significant-gains-versus-control.md) — the general claim this finding bears on, with the studies behind it
 - [In math problem solving, unassisted post-task test accuracy was highest after a tutor-plus-peers LLM arrangement, significantly above no agents and peers alone but not significantly above a tutor alone](tutor-plus-peers-strongest-unassisted-math-accuracy.md) — related
 - [K-12 learners preferred incremental hints and multiple attempts over immediately revealed solutions](learners-prefer-incremental-hints-over-solutions.md) — related
 - [Most students (87.6%) prefer attempting to solve problems independently before seeking support, managing uncertainty privately before engaging formal support](students-prefer-independent-problem-solving-first.md) — related

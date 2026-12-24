@@ -43,12 +43,15 @@ Independent t-tests on the 30-item Science Attitude Scale's three subfactors, ea
 
 ## Discussion
 
-
 ## Related Claims
+
+- [IBSE has a demonstrably positive impact on the affective dimensions of learning (systematic review of studies published 2015–2025)](review-ibse-positive-impact-affective-dimensions.md) — the general claim this finding bears on, with the studies behind it
+
+- [The 5E and related models significantly improve student motivation outcomes (g = 0.24)](5e-model-improves-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [5E inquiry learning activities did not change cognitive attitude toward chemistry relative to lecture-based teaching](5e-inquiry-no-cognitive-attitude-gain-difference.md) — related
 - [Neither the VR application nor the traditional lesson produced a significant positive change in pro-environmental attitudes](no-attitude-change-either-condition.md) — related
 - [In a quasi-experiment with 40 fifth-grade girls in Kermanshah, Iran, those taught science through inquiry-based instruction supported by the 5E learning cycle achieved significantly higher post-test scores than those taught by traditional methods](5e-inquiry-higher-achievement-than-traditional.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — related
 - [5E-model teaching of lamp brightness produced higher posttest achievement than traditional teaching in a quasi-experiment with 62 11th-grade students](5e-model-lamp-brightness-posttest-achievement.md) — related
 - [Seventh graders' attitudes toward Turkish lessons changed significantly over a unit taught with animation-supported 5E lessons but not over a unit taught with the usual programme](animation-5e-attitude-change-experimental-only.md) — related
 - [Learning cycle approach-based teaching did not significantly change attitudes towards science course compared with teacher-centered teaching](learning-cycle-no-attitude-difference.md) — related

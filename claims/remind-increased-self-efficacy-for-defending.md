@@ -46,6 +46,8 @@ Pre/post paired-samples t-test in the play-testing study with 18 children aged 9
 
 ## Related Claims
 
+- [Junior high students given brief bystander bullying training gained no reliably more in self-rated knowledge and confidence to intervene than wait-list students at the same school, as both groups rose](stac-knowledge-confidence-increase-both-groups-carryover.md) — the general claim this finding bears on, with the studies behind it
+
 - [Proximal goals and ability attributional feedback for early learning raise self-efficacy more than distant goals and effort feedback, by a review's report of earlier studies](proximal-goals-feedback-peer-models-build-learning-efficacy.md) — the general claim this finding bears on, with the studies behind it
 - [REMind did not significantly change children's expectations that defending would help the victim feel better](remind-victim-outcome-expectations-not-significant.md) — related
 - [During REMind, nearly all children reported feeling sad for the victim and attributed bystander inaction mainly to low confidence or fear of retaliation](remind-qualitative-perspective-taking-themes.md) — related

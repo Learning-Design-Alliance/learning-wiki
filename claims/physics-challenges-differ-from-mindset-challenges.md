@@ -48,4 +48,4 @@ Qualitative coding development across three interview sets (5, 3, and 13 student
 ## Related Claims
 - [A single student's interview dialogue can contain both fixed-mindset-aligned and growth-mindset-aligned descriptions of physics challenge, so student talk does not neatly fit one mindset category](mixed-mindset-dialogue-within-interviews.md) — related
 - [In the landscape of college physics challenges, mindset beliefs cannot always be considered the dominant factor in how students respond to challenge](mindset-beliefs-not-always-dominant.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — related

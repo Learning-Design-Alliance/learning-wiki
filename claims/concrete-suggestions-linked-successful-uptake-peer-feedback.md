@@ -40,8 +40,9 @@ Summary of two separate studies conducted across different educational contexts 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Coded feedback quality was the only significant predictor of feedback uptake, while perceived source, recognition accuracy and perceptions were unrelated to uptake](feedback-quality-only-predictor-of-uptake.md) — the general claim this finding bears on, with the studies behind it
 - [Coached peer review improves the specificity of reviewer comments and receivers' uptake of feedback](coached-peer-review-improves-comment-quality-and-uptake.md) — related
 - [Pairs of programmers made more code changes in response to proactive AI feedback than in a no-feedback control condition](propact-feedback-increases-feedback-uptake.md) — related
 - [Elements of both the nature and the reception of feedback are significantly related to receivers' use of that feedback](feedback-nature-and-reception-related-to-use.md) — a broader claim this one bears on

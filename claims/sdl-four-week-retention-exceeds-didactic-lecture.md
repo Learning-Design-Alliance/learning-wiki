@@ -65,6 +65,8 @@ Second retention comparison in the same 4-week follow-up: "Didactic lecture 6.31
 Problems in the article itself, found on checking this page against it: Printed statistics are unreliable: P = 0.0009 for 7.13±1.23 vs 7.43±0.75 (n = 62 each) should be about .10; paired t-tests are named for comparisons of different batches; the demographic table lists groups of 30, not 62, with implausible weight SDs (1.6-1.9 kg).
 
 ## Related Claims
+
+- [In a meta-analysis of 14 studies, medical students taught with self-directed learning had slightly higher mean exam scores than those taught didactically, with results varying widely between studies](sdl-outperforms-tdl-exam-scores-medical-education.md) — the general claim this finding bears on, with the studies behind it
 - [First-year medical students scored higher on an immediate MCQ after self-directed learning than after a lecture on radial nerve injury, with a much smaller difference on median nerve injury](sdl-posttest-scores-exceed-didactic-lecture-clinical-anatomy.md) — related
 - [High school students taught with self-study followed by discussion achieved higher immediate retention and near-transfer scores than those taught with lecture followed by discussion](self-study-discussion-immediate-retention-transfer-high-school.md) — related
 - [Students taught with the Learning Together technique retained significantly more psychology knowledge on a delayed test than lecture-taught students](learning-together-greater-knowledge-retention.md) — related

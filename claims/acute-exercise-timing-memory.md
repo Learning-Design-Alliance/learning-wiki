@@ -61,6 +61,21 @@ van Dongen, E. V., Kersten, I. H. P., Wagner, I. C., Morris, R. G. M., & Fernán
 
 Participants were randomly assigned to one of three groups, and all of them learned a set of picture-location pairs. One group exercised immediately afterwards, one exercised 4 hours later, and one did not exercise. The procedures were otherwise the same. Memory was tested 48 hours later, with cued recall in an MRI scanner. Only the group that exercised 4 hours later remembered better than the no-exercise group. That group also showed more hippocampal pattern similarity when recalling correctly. The finding runs against the idea that exercise immediately after learning is the best time and that delayed exercise does little.
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does a bout of exercise near a study session help memory, and does it matter when?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (3 causal, 1 quant-synthesis, 1 associational, 1 review), `q2`–`q3`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Loprinzi et al. 2019](https://doi.org/10.3390/brainsci9040087) | q3 · quant-synthesis · r? | i2 · medium effect, d=0.47 during early consolidation; i1 | this claim; [Acute moderate-intensity exercise prior to encoding produced a significant but small main ](acute-moderate-exercise-small-memory-effect-exp3.md) (qualifies) |
+| [van Dongen et al. 2016](https://doi.org/10.1016/j.cub.2016.04.071) | q3 · causal · r? | i? | this claim |
+| [Eleanor M. Taylor 2024](https://doi.org/10.1038/s41539-024-00220-2) | q3 · causal · r2 | i? | [Exercise eliminated the offline skill decline seen after rest: the rest group lost skill o](hiit-preserves-skill-over-six-hour-retention.md) (qualifies) |
+| [Pontifex 2016](https://doi.org/10.1038/srep38148) | q3 · associational · r2 | i? | [Spending more time sedentary 1 to 2 hours after encoding is associated with better long-te](post-encoding-activity-detrimental-to-memory.md) (qualifies) |
+| [Emily Brooks 2024](https://doi.org/10.1038/s41539-024-00238-6) | q3 · causal · r2 | i? | [A preceding bout of HIIT exercise produced no detectable difference in micro-consolidation](hiit-does-not-modify-micro-consolidation.md) (qualifies) |
+| [Basso Julia C. 2017](https://doi.org/10.3233/bpl-160040) | q2 · review · r3 | i? | [Exercise performed four hours, but not immediately, after encoding enhances 48-hour retent](delayed-post-learning-exercise-enhances-retention.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 **Timing windows.** The literature on acute exercise and memory distinguishes several timing protocols: exercise before encoding (which may raise arousal and catecholamine levels during learning), exercise immediately after encoding (during the early consolidation window, when exercise-induced noradrenaline and BDNF are hypothesized to strengthen newly formed memory traces), and exercise delayed by hours. The evidence below reverses the usual expectation for the last of these: in Loprinzi et al. (2019), exercise four or more hours after learning had the largest effect (d = 1.05, though from only two studies, 95% CI 0.32–1.78), and van Dongen et al. (2016) found a benefit only for exercise four hours after learning, not immediately after. The post-encoding window is the most theoretically interesting because it isolates effects on consolidation rather than on encoding itself, but results across studies are mixed, with effect sizes varying by exercise intensity, duration, and memory type (e.g., motor vs. verbal vs. spatial memory). Exercise during learning slightly impaired memory (d = −0.12) and exercise before learning had a small, non-significant effect (d = 0.11).
@@ -81,7 +96,7 @@ Participants were randomly assigned to one of three groups, and all of them lear
 - [Cognitive overload degrades learning.](cognitive-overload-degrades-learning.md) — any exercise benefit must be weighed against added load or fatigue competing with encoding
 - [Chunking reduces working memory load.](chunking-reduces-working-memory-load.md) — encoding quality sets the ceiling on what consolidation can strengthen, so exercise timing interacts with how material is structured
 - [Aerobic exercise helps older adults keep hippocampal volume compared with controls, but a meta-analysis finds no significant effect on total hippocampal volume](exercise-increases-hippocampal-volume.md) — related
-- [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) — related
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](physical-experience-enhances-science-learning.md) — related
 - [Whether timing, intensity, and duration of class size reduction moderate its effect remains an open question in the literature the review synthesises](timing-intensity-duration-moderators-open-question.md) — related
 - [Physical well-being — exercise, sleep, and nutrition — impacts learning](physical-wellbeing-impacts-learning.md) — a broader claim this one bears on
 - [A combined model of demographics, aerobic fitness, and the two critical activity windows accounts for over 30% of variance in long-term memory retention](combined-model-memory-retention-variance.md) — related

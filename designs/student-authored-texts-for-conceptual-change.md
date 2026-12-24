@@ -42,7 +42,7 @@ A literacy-instruction pattern in which students research a concept in voluntary
 
 - Student Written Texts Foster Conceptual Change [+M]
 - Peer Interaction Reconstructs Shared Knowledge [+M]
-- [Peer Discussion Improves Conceptual Understanding](../claims/peer-discussion-improves-conceptual-understanding.md) [+M]
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](../claims/peer-discussion-improves-conceptual-understanding.md) [+M]
 - [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](../claims/misconceptions-interfere-with-new-learning.md) [+M]
 
 ## Related Patterns

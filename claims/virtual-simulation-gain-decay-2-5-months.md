@@ -43,8 +43,11 @@ Within the same randomized controlled trial, repeated-measures ANOVA of RAPIDS t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Procedural skill performance declines significantly from immediately after simulation to 6 months after training](skill-decay-6-months-after-simulation.md) — the general claim this finding bears on, with the studies behind it
+
+- [Virtual patients improve clinical skills more than traditional education on average (pooled SMD 0.90), but results vary widely and some trials find no difference](vp-traditional-skills-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Both virtual patient simulation and mannequin-based simulation significantly improve nursing students' clinical performance in assessing and managing deterioration, with no significant between-group difference over time](vp-mannequin-simulation-both-improve-deterioration.md) — reports the opposite
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
 - [Midwives' knowledge gains from e-learning decay: one-month retention knowledge is significantly lower than immediately post-intervention but still significantly above pre-intervention](knowledge-decays-one-month-after-e-learning-but-stays-above-baseline.md) — related

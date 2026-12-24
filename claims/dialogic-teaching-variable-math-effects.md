@@ -62,6 +62,7 @@ The review reports, citing Jay et al., an efficacy trial of dialogic teaching in
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Dialogic Teaching showed a small gain in Year 5 science, and no reliable difference in English or maths](dialogic-teaching-two-months-english-science-one-month-maths.md) — the general claim this finding bears on, with the studies behind it
 - [Dialogic Reading Improves Language Outcomes](dialogic-reading-improves-language-outcomes.md) — related

@@ -61,6 +61,27 @@ Meta-regression of the choice contrast on triggered situational interest (from t
 
 > "The choice manipulation increased triggered situational interest by .24 standard deviations relative to control, p < .001, and this effect size was significantly stronger than that of the directly-communicated utility value manipulation, p = .043."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does giving learners a choice of activities raise their interest and motivation?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **12 distinct studies** (5 causal, 3 review, 2 qualitative, 1 theoretical, 1 design), `q1`–`q3`, 2 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Asher 2025](https://doi.org/10.1037/edu0000921) | q3 · causal · r2 | i3; i? | this claim |
+| [Koc Akran 2018](https://doi.org/10.12973/ijem.4.3.141) | q1 · causal · r1 | i? | [Students exposed to the layered curriculum chose activities they believed would reinforce ](layered-curriculum-student-activity-choice-motivation.md) (supports) |
+| [Meyer 2013](https://doi.org/10.12973/eu-jer.2.4.185) | q2 · causal · r1 | i? | [Students given topic choice via majority vote report higher intrinsic motivation than stud](majority-vote-choice-raises-intrinsic-motivation-biology.md) (supports) |
+| [Clément 2024](https://doi.org/10.48550/arxiv.2402.01669) | q3 · causal · r2 | i2 | [Having choice over exercise objects raises the emotional valence of children's learning ex](choice-raises-emotional-valence-learning-experience.md) (supports) |
+| [Linnenbrink-Garcia et al. 2016](https://doi.org/10.1177/2372732216644450) | q3 · review · r3 | i? | [Students given a choice of homework were more motivated to do it and scored better on unit](autonomy-support-choice-engagement-motivation.md) (supports) |
+| [Angeline S. Lillard 2019](https://doi.org/10.1007/s10648-019-09483-3) | q2 · review · r2 | i? | [Free choice of activities increases performance, task interest, and persistence across age](montessori-free-choice-benefits-learning.md) (supports) |
+| [Belland Brian R. 2013](https://doi.org/10.1080/00461520.2013.838920) | q2 · theoretical · r3 | i? | [Meaningful choice about learning tasks can increase interest, though the effect may be lim](meaningful-choice-increases-interest-limited.md) (qualifies) |
+| [Fenzi Giulio 2024](https://doi.org/10.1155/jonm/9470402) | q2 · qualitative · r3 | i? | [Letting students choose their simulation scenario topic from real-world sources increases ](student-chosen-scenario-increases-motivation-responsibility.md) (supports) |
+| [Cordova 1996](https://doi.org/10.1037/0022-0663.88.4.715) | q3 · causal · r2 | i? | [Offering choice over instructionally incidental features increased children's liking of th](cordova-lepper-1996-choice-liking.md) (supports); [Offering incidental choice increased children's willingness to give up free time to keep p](cordova-lepper-1996-choice-willingness-free-time.md) (supports) |
+| [Glawe 2025](https://doi.org/10.48550/arxiv.2509.22271) | q2 · review · r3 | i? | [Robot adaptiveness effects on human autonomy are mixed: autonomy-supportive behaviours and](robot-adaptiveness-mixed-autonomy-effects.md) (qualifies) |
+| [Charumanee 2014](https://doi.org/10.58837/chula.pasaa.47.1.7) | q1 · design · r2 | i? | [Students said that choosing their own book motivated them to read more and enjoy it more](rsa-free-book-choice-motivates.md) (supports) |
+| [Wahyuni 2022](https://doi.org/10.29333/iji.2022.15458a) | q2 · qualitative · r1 | i? | [Students attributed their enjoyment of the reading programme chiefly to interesting storyb](storybook-enjoyment-interest-and-choice.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

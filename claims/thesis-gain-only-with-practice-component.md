@@ -43,7 +43,8 @@ LSD post-hoc comparisons in the cluster randomised trial on graduation thesis ac
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [Nursing students who received narrative medicine education combining theory with clinical practice showed higher empathic ability than students receiving regular courses](narrative-medicine-theory-practice-higher-empathy.md) — related
 - [The three intervention groups differed significantly in internship scores but not in graduation thesis achievement or empathic ability on omnibus ANOVA](omnibus-anova-internship-significant-thesis-not.md) — related

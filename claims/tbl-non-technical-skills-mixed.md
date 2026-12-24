@@ -68,7 +68,7 @@ Umbrella review synthesis: three reviews reported improved communication skills;
 - [Emotional Intelligence](../learner-variables/emotional-intelligence.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Effects of TBL on clinical decision-making and clinical reasoning are mixed across studies and seminar topics](tbl-clinical-decision-making-mixed-effects.md) — related
+- [In one study, team-based learning improves neurological clinical reasoning more than interactive lectures in one seminar but not in another](tbl-clinical-decision-making-mixed-effects.md) — related
 - [TBL is associated with improved teamwork measures, including higher team emotional intelligence after clerkship and improved perceived value of team work](tbl-clinical-teamwork-emotional-intelligence-gains.md) — related
 - [Faculty experience an initial workload increase with TBL but generally hold positive attitudes, while faculty development is limited](tbl-faculty-workload-development-limited.md) — related
 - [In Chinese neurology education, TBL alone or combined with other methods is associated with improved self-study ability, communication skills, and teamwork ability versus LBL](tbl-improves-self-study-communication-teamwork.md) — related

@@ -46,6 +46,12 @@ Random-effects pooling of the 3 included studies that reported comprehensive que
 Problems in the article itself, found on checking this page against it: Table 1 prints identical means and spreads for Li 2007 and Yu 2006 (78.24, 8.36 against 69.42, 7.95) and the same lecture-group values for Tang 2014 and Lan 2018 (80.32, 4.14), so the pooled SMDs may rest on duplicated or miscopied data; the column headed SEM also holds values the size of SDs.
 
 ## Related Claims
+
+- [Four meta-analyses, all carried out in China, found PBL more effective than lecture-based learning for knowledge and other skills](chinese-meta-analyses-favor-pbl.md) — the general claim this finding bears on, with the studies behind it
+
+- [Problem-based learning tends to help students apply and explain knowledge more than lectures do, while its effect on basic knowledge ranges from none or negative to positive across studies](pbl-null-basic-knowledge-positive-transfer.md) — the general claim this finding bears on, with the studies behind it
+
+- [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](pbl-overall-effect-modest-large-heterogeneity.md) — the general claim this finding bears on, with the studies behind it
 - [PBL produces higher examination scores than LBL in undergraduate pharmacology education (SMD = 2.03)](pbl-higher-examination-scores-pharmacology.md) — related
 - [PBL improves total cell biology examination scores compared with LBL in Chinese medical education (pooled SMD 0.89)](pbl-beats-lbl-total-exam-scores-cell-biology.md) — related
 - [PBL-CBL produces significantly higher theoretical knowledge scores than LBL in orthopedic education](pbl-cbl-higher-theoretical-scores-orthopedics.md) — related

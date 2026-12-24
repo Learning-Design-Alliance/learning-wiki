@@ -43,8 +43,9 @@ WWC recalculation of the randomized controlled trial's behavior-domain outcome, 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Positive Action has positive effects on elementary school students' behavior, with a WWC domain average effect size of 0.51 and an improvement index of +19 percentile points](positive-action-positive-effects-behavior.md) — the general claim this finding bears on, with the studies behind it
 - [Lessons in Character shows no discernible effects on knowledge, attitudes, and values](lessons-in-character-no-discernible-kav-effects.md) — related
 - [Lessons in Character has potentially positive effects on academic achievement, with statistically significant effects on mathematics grades and attendance in one randomized controlled trial](lessons-in-character-potentially-positive-academic-achievement.md) — related
 - [Improvement indices favor Lessons in Character across all three outcome domains, largest for academic achievement](lessons-in-character-improvement-index-all-domains.md) — related

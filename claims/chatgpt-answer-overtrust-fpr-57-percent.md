@@ -44,6 +44,7 @@ Expert physicists rated all ChatGPT answers for correctness and these ratings we
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Expert annotation found nearly 20% of AI interactions contained a definitively incorrect statement, yet 86% of students accepted the AI explanation](ai-peer-interaction-quality-annotations.md) — the general claim this finding bears on, with the studies behind it
 - [A relatively high percentage of correct-choice-incorrect-explanation (CI) answers appeared across many problems, revealing false positives invisible to answer-only scoring](high-percentage-ci-answers-free-response.md) — related

@@ -80,6 +80,25 @@ This analysis used PISA 2015 data on 15-year-olds in Australia, Canada, Ireland,
 
 > "students who reported experiencing high frequencies of inquiry strategies in their classrooms consistently evidenced lower levels of scientific literacy across the six countries"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do guided inquiry and other student-centred methods raise achievement more than teacher-led instruction?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **10 distinct studies** (4 causal, 3 review, 2 quant-synthesis, 1 associational), `q1`–`q4`, 2 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Hassan and Ibrahim 2018 | q2 · review · r2 | i? | this claim |
+| [Bernard et al. 2019](https://doi.org/10.1002/cl2.1017) | q4 · quant-synthesis · r3 | i2 · medium effect, g = 0.44 | this claim |
+| [Oliver et al. 2019](https://doi.org/10.1007/s11165-019-09901-0) | q2 · associational · r2 | i? | this claim; [A review of PISA 2015 analyses reports that science scores rise with inquiry activities on](pisa-curvilinear-inquiry-achievement.md) (qualifies) |
+| [de Jong 2023](https://doi.org/10.1016/j.edurev.2023.100536) | q2 · review · r2 | i? | [Instructional approaches that include inquiry learning are more effective than direct inst](inquiry-more-effective-than-direct-conceptual-knowledge.md) (supports); [A review of PISA 2015 analyses reports that science scores rise with inquiry activities on](pisa-curvilinear-inquiry-achievement.md) (qualifies) |
+| Akinbobola 2015 | q2 · causal · r2 | i? | [Secondary physics students taught heat energy by guided discovery scored higher on a trans](guided-discovery-most-effective-physics-transfer.md) (supports) |
+| [Ekomaye 2019](https://doi.org/10.20448/journal.509.2019.62.82.87) | q1 / q2 · causal · r2 | i? | [Students taught light and sound waves with guided inquiry teaching method scored significa](gitm-beats-conventional-light-sound-waves.md) (supports); [Prior Nigerian studies on guided inquiry versus conventional teaching report mixed results](guided-inquiry-prior-evidence-mixed.md) (qualifies) |
+| Salim 2015 | q2 · causal · r1 | i? | [A class taught geometry with structured inquiry scored significantly higher on a concept t](structured-inquiry-higher-geometry-concept-understanding.md) (supports) |
+| [Samaresh Adak 2017](https://doi.org/10.5897/err2017.3298) | q2 · causal · r1 | i? | [Class IX physical science students taught with the constructivist 7E model achieved signif](7e-model-higher-science-achievement-secondary.md) (supports) |
+| [Skene et al. 2022](https://doi.org/10.1111/cdev.13730) | q3 · quant-synthesis · r2 | i1 · small to large effects, g=0.24–0.93 across outcomes | [Guided play outperforms direct instruction or free play on a few early-childhood outcomes,](play-based-learning-improves-outcomes.md) (qualifies) |
+| [Lin Zhang 2022](https://doi.org/10.1007/s10648-021-09646-1) | q2 · review · r1 | i? | [Correlational studies using large international datasets find negative associations betwee](correlational-studies-negative-inquiry-achievement-association.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: Titled a meta-analysis, but it is a descriptive count and summary of 20 articles; no effects are extracted or pooled.
 

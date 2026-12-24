@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Peer instruction produces larger normalized learning gains on concept inventories than traditional lecture across STEM disciplines
-description: Peer instruction produces larger normalized learning gains on concept inventories than traditional lecture across STEM disciplines
+title: "In introductory physics, courses using peer instruction show larger normalized gains on the Force Concept Inventory than traditional lecture courses"
+description: "In introductory physics, courses using peer instruction show larger normalized gains on the Force Concept Inventory than traditional lecture courses"
 id: pi-larger-normalized-learning-gains-than-lecture
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# Peer instruction produces larger normalized learning gains on concept inventories than traditional lecture across STEM disciplines
+# In introductory physics, courses using peer instruction show larger normalized gains on the Force Concept Inventory than traditional lecture courses
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · review `r2` · `q2` · `i2` medium
@@ -79,6 +79,19 @@ Quasi-experimental comparison of first PI implementation in physics at Harvard v
 
 > "Their quasi-experimental study demonstrated that students in these two settings achieved similar normalized learning gains (g = 0.50 at Harvard University and g = 0.49 at the 2-yr college)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do students taught with peer instruction learn more than students taught the same content by lecture or teacher explanation?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 review), `q2`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Vickrey T. 2015](https://doi.org/10.1187/cbe.14-11-0198) | q2 · review · r2 | i?; i2 | this claim |
+| [Crouch 2007](https://doi.org/10.1119/revperv1.1.3) | q2 · causal · r1 | i? | [In Harvard's introductory physics course, average FCI posttest scores and normalized gain ](fci-gain-increased-peer-instruction-harvard.md) (supports) |
+| [Al-Hebaishi 2017](https://doi.org/10.5539/jel.v6n3p70) | q2 · causal · r2 | i?; i3 | [Pre-service teachers taught a methodology course with peer instruction scored higher on a ](peer-instruction-higher-posttest-conceptual-comprehension.md) (supports) |
+| [Boon Leong Lan 2022](https://doi.org/10.48550/arxiv.2201.10804) | q2 · causal · r1 | i? | [Teacher's instruction yields about twice the normalized gain of peer instruction for a hig](ti-higher-normalized-gain-than-pi-similar-lenz-questions.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
@@ -89,4 +102,4 @@ Quasi-experimental comparison of first PI implementation in physics at Harvard v
 - [In Harvard's introductory physics course, average FCI posttest scores and normalized gain rose sharply in the year it switched from traditional lectures to Peer Instruction](fci-gain-increased-peer-instruction-harvard.md) — a narrower finding that bears on this claim
 - [CLASP students achieved an average normalized FCI gain of 0.39, above the traditional-course range and in the middle of the interactive-engagement range, despite only about a third of one quarter on mechanics](clasp-fci-normalized-gain.md) — related
 - [Traditionally taught physics groups had normalized gains of 7–14% each year, against 45% for the 2012 group taught with the interactive P&E method and new study materials](traditional-low-gain-versus-pe-45-percent.md) — related
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — a broader claim this one bears on
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — a broader claim this one bears on

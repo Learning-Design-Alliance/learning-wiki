@@ -42,6 +42,30 @@ In the theoretical-score NMA (72 studies, 4874 trainees), eight interventions ea
 
 > "PBL + CBL method (SMD = 1.61, 95% CI [1.12, 2.1]) PBL + CP method (SMD = 2.07, 95% CI [0.81, 3.34]), CBL + Wechat method (SMD = 1.74, 95% CI [0.5, 2.99]), PBL + Wechat method (SMD = 2.3, 95% CI [1.19, 3.42]), TBL method (SMD = 1.57, 95% CI [0.28, 2.85]), PBL method (SMD = 1.35, 95% CI [0.78, 1.92]), PBL + EBM method (SMD = 1.28, 95% CI [0.3, 2.25]) and CBL method (SMD = 0.98, 95% CI [0.21, 1.75]) have significant advantages"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*In health professions education, do problem-, case- and team-based classes raise knowledge scores over lectures?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **15 distinct studies** (8 quant-synthesis, 3 causal, 2 review, 1 associational, 1 theoretical), `q2`–`q4`, 4 of 15 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Guan Cheng Ye 2025](https://doi.org/10.1186/s12909-025-07020-1) | q3 · quant-synthesis · r3 | i3 | this claim |
+| [Li Xiangyu 2024](https://doi.org/10.1186/s12909-024-06397-9) | q3 · quant-synthesis · r2 | i? | [In Chinese neurology training, CBL, PBL, TBL, FCM and EBM each significantly improve theor](nma-modern-methods-beat-lbl-theoretical-neurology.md) (supports) |
+| [Alizadeh Maryam 2024](https://doi.org/10.1186/s12909-024-06147-x) | q2 · quant-synthesis · r2 | i? | [TBL outperforms lecture-based learning on short-term cognitive outcomes such as theoretica](tbl-superior-lecture-short-term-cognitive.md) (supports) |
+| [Pang Xuefei 2024](https://doi.org/10.1016/j.identj.2024.05.016) | q4 · quant-synthesis · r3 | i1 | [Problem-based learning shows a small but significant pooled advantage over lecture-based l](pbl-small-significant-advantage-dental.md) (supports) |
+| [Perez Arnaldo 2023](https://doi.org/10.1371/journal.pone.0293206) | q3 · review · r2 | i? | [Most reviewed studies found active learning improved satisfaction and knowledge acquisitio](active-learning-superior-lectures-dental-classroom.md) (supports) |
+| [Yu B 2026](https://doi.org/10.1186/s12909-026-09602-z) | q2 · causal · r1 | i? | [Students taught with integrated Rain Classroom and CBL scored significantly higher on subj](rain-classroom-cbl-higher-subjective-scores.md) (supports) |
+| [Chen Tu 2024](https://doi.org/10.1371/journal.pone.0314017) | q3 · quant-synthesis · r2 | i? | [In one 2024 article on pharmacy students, the problem-based learning group scored higher o](pbl-final-exam-rct-vs-meta-analysis-discrepancy.md) (qualifies) |
+| [Galvao et al. 2014](https://doi.org/10.1155/2014/578382) | q3 · quant-synthesis · r1 | i? | [In one 2024 article on pharmacy students, the problem-based learning group scored higher o](pbl-final-exam-rct-vs-meta-analysis-discrepancy.md) (qualifies) |
+| [Zhou et al. 2016](https://doi.org/10.1186/s12909-016-0546-z) | q3 · quant-synthesis · r3 | i3 · large effect, SMD = 1.17 | [In one 2024 article on pharmacy students, the problem-based learning group scored higher o](pbl-final-exam-rct-vs-meta-analysis-discrepancy.md) (qualifies) |
+| [Nation & Rutter 2015](https://doi.org/10.1016/j.cptl.2015.08.019) | q2 · associational · r1 | i? | [In one 2024 article on pharmacy students, the problem-based learning group scored higher o](pbl-final-exam-rct-vs-meta-analysis-discrepancy.md) (qualifies) |
+| [Manu Kapur 2016](https://doi.org/10.1080/00461520.2016.1155457) | q3 · theoretical · r3 | i? | [Problem-based learning tends to help students apply and explain knowledge more than lectur](pbl-null-basic-knowledge-positive-transfer.md) (qualifies) |
+| [Smits et al. 2003](https://doi.org/10.5271/sjweh.732) | q3 · causal · r2 | i? | [Problem-based learning tends to help students apply and explain knowledge more than lectur](pbl-null-basic-knowledge-positive-transfer.md) (qualifies) |
+| [Zahid et al. 2016](https://doi.org/10.5116/ijme.5749.80f5) | q2 · causal · r1 | i? | [Problem-based learning tends to help students apply and explain knowledge more than lectur](pbl-null-basic-knowledge-positive-transfer.md) (qualifies) |
+| [Sayyah et al. 2017](https://doi.org/10.2147/amep.s143694) | q3 · quant-synthesis · r3 | i3 · large effect, SMD=0.80 | [Problem-based learning tends to help students apply and explain knowledge more than lectur](pbl-null-basic-knowledge-positive-transfer.md) (qualifies) |
+| [Clemens Megan 2026](https://doi.org/10.36834/cmej.81284) | q2 · review · r3 | i? | [Objective knowledge assessments show no significant improvement after PBL in family medici](pbl-no-significant-objective-knowledge-gains-pgme.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -43,8 +43,9 @@ The review reports a case study by Wang et al. of the CRISPE framework with Chat
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Higher-quality prompt engineering skills predict the quality of LLM output in goal-directed use of generative AI tools](prompt-engineering-skill-predicts-llm-output-quality.md) — the general claim this finding bears on, with the studies behind it
 - [Prompt-writing ability is a new feedback-eliciting capacity that shapes GenAI feedback engagement](prompt-writing-new-feedback-literacy-capacity.md) — a broader claim this one bears on
 - [How a user engages with AI matters more than whether: structured, deliberate engagement can mitigate or reverse offloading effects](engagement-style-matters-more-than-whether.md) — related
 - [Struggling lab groups asked ChatGPT only simple questions with little follow-up, while successful groups probed deeply and double-checked answers](lab-group-chatgpt-interaction-depth-varies-by-success.md) — related

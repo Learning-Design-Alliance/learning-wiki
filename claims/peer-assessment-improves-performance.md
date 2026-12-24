@@ -176,6 +176,8 @@ Two meta-analyses by separate teams agree that peer assessment has a positive av
 
 ## Related Claims
 
+- [Peer assessment of writing yields outcomes at least as good as teacher assessment and sometimes better](peer-writing-assessment-as-good-as-teacher.md) — the general claim this finding bears on, with the studies behind it
+
 - [Assessment for learning improves achievement.](assessment-for-learning-improves-achievement.md) — peer assessment is a formative-assessment practice; this claim supplies the broader evidence base
 - [Feedback improves learning outcomes.](feedback-improves-learning.md) — peer feedback is one delivery channel for the feedback effect
 - [Collaborative learning improves outcomes.](collaborative-learning-improves-outcomes.md) — peer assessment structures peer interaction around evaluative criteria
@@ -191,8 +193,8 @@ Two meta-analyses by separate teams agree that peer assessment has a positive av
 - [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) — a narrower finding that bears on this claim
 - [Training in text structure improves college students' summaries, but summarizing has not been shown here to improve recall or writing more than rereading or other active reading](summarization-improves-learning.md) — related
 - [Authentic audiences improve student work.](authentic-audiences-improve-student-work.md) — a real peer audience raises the stakes and quality of work
-- [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — related
-- [Effective implementation of formative assessment is hindered by its complexity, summative-assessment pressure, and teachers' negative early experiences](formative-assessment-implementation-barriers.md) — related
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — related
+- [Formative assessment is demanding to carry out, and adjusting later teaching from its information is very difficult, one article on secondary mathematics reports](formative-assessment-implementation-barriers.md) — related
 - [Peer and self-assessment both show significant effects on academic performance with no significant difference between their impacts](peer-self-assessment-improve-performance-equally.md) — a broader claim this one bears on
 - [Students given AI assistance in peer feedback tended to rely on the AI-generated feedback and struggled to perform the task when the assistance was removed](ai-assistance-peer-feedback-overreliance.md) — related
 - [Student assessors led the pilot assessment of the Centering Students' Diverse Lived Experiences badge, shifting evaluation power toward student voice](student-assessors-led-csdle-pilot-assessment.md) — related

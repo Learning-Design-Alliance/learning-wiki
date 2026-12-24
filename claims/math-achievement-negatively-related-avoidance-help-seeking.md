@@ -41,6 +41,21 @@ Bivariate correlation analysis among motivational constructs, attitudes, behavio
 
 > "Math achievement was also negatively related to avoidance of help seeking, suggesting that the students who need help the most are the least likely to ask for it."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Are the learners who need help most the least likely to ask for it?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (4 associational, 1 design, 1 causal), `q2`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Ryan 1997 | q3 · associational · r2 | i? | this claim |
+| [Ryan and Shin 2011](https://doi.org/10.1016/j.learninstruc.2010.07.003) | q2 · associational · r2 | i? | [Prior achievement predicts teacher-rated help-seeking: higher Time 1 G.P.A. predicts more ](prior-gpa-predicts-help-seeking-tendencies.md) (supports) |
+| [Wood 1999](<https://doi.org/10.1016/s0360-1315(99)00030-5>) | q2 · design · r2 | i? | [Higher-knowledge learners are more likely to seek help after an error, despite objectively](high-knowledge-learners-seek-help-after-error.md) (supports) |
+| Puustinen 1998 | q2 · associational · r2 | i? | [Some low-achieving 2nd-graders overestimated their abilities and did not always seek help ](low-achievers-illusory-confidence-no-help-seeking.md) (supports) |
+| [Rohani 2024](https://doi.org/10.48550/arxiv.2403.14664) | q2 · associational · r2 | i? | [Successful students showed significantly higher engagement action counts in in-unit assign](struggling-students-request-more-hints-answers-explanations.md) (counts against) |
+| Mehak Maniktala 2020 | q3 · causal · r2 | i? | [Students rarely request on-demand hints in this tutor, with no significant differences bet](on-demand-hint-requests-rare-and-equivalent.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

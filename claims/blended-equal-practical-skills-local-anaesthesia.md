@@ -43,8 +43,9 @@ One week after the theory phase, students performed a block anaesthesia on a pee
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Across trials of community nurse training, hybrid programmes show a larger effect on nurses' skills than onsite programmes, each compared with its own control group](hybrid-training-larger-skill-effects-than-onsite.md) — the general claim this finding bears on, with the studies behind it
 - [Blended learning produces significantly better theoretical knowledge gains than face-to-face lecture or e-learning alone in teaching local anaesthesia](blended-beats-lecture-elearning-theory-local-anaesthesia.md) — related
 - [Students view e-learning as a useful supplement to, not a replacement for, practical seminars and lectures in local anaesthesia teaching](elearning-supplement-not-replacement-practical-seminars.md) — related
 - [Students report high satisfaction with all three course formats, particularly the blended learning approach](high-satisfaction-blended-local-anaesthesia-course.md) — related

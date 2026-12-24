@@ -43,14 +43,15 @@ In this trial of 97 K-2 teachers in 11 rural schools, randomized by grade level 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Only three reviewed SEL studies measured classroom-level outcomes, and effects on CLASS-measured classroom environments ranged from moderate to large](sel-classroom-level-class-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Classroom climate significantly improved for treatment classrooms and decreased in control classrooms according to both teachers and students.](rd-program-improved-classroom-climate.md) — related
-- [No reliable difference was detected in teacher-rated disruptive behavior or concentration problems when K-3 teachers were trained and coached in Incredible Years classroom management](iytcm-no-effect-disruptive-concentration.md) — related
+- [No reliable difference was detected in teacher-rated disruptive behavior or concentration problems when K-3 teachers were trained and coached in Incredible Years classroom management](iy-tcm-no-effect-disruptive-concentration.md) — related
 - [Training teachers in Incredible Years classroom management improved teacher-rated emotion regulation for kindergarteners receiving free or reduced-price lunch, with no main effect across K-2 students](iyt-emotion-regulation-kindergarten-frl-benefit.md) — related
 - [Incredible Years teacher training improved teacher-rated prosocial behavior for first graders and for kindergarteners receiving free or reduced-price lunch, with no main effect across K-2 students](iyt-prosocial-behavior-moderated-benefit.md) — related
-- [Training and coaching K-3 teachers in Incredible Years classroom management slightly improved teacher-rated student social competence and prosocial behavior compared with a wait-list](iytcm-improves-social-competence.md) — related
+- [Training and coaching K-3 teachers in Incredible Years classroom management slightly improved teacher-rated student social competence and prosocial behavior compared with a wait-list](iy-tcm-increased-prosocial-and-social-competence.md) — related
 - [No reliable effect of Incredible Years teacher training was detected on kindergartners' early literacy, K-2 students', teacher-rated academic competence or inattention, and maths results were not favourable](iyt-null-math-and-attention-outcomes.md) — related
 - [Training and coaching K-3 teachers in Incredible Years classroom management slightly improved teacher-rated student emotional regulation compared with a wait-list](iytcm-improves-emotional-regulation.md) — related
-- [Teachers' universal classroom management practices significantly reduce problem classroom behavior (mean classroom ES = 0.80, ICC=.05)](universal-classroom-management-reduces-problem-behavior.md) — a broader claim this one bears on
+- [Classroom management programmes reduce disruptive behaviour on average, but the size ranges from large in one review to small in randomised trials, and one large trial finds no reliable effect](universal-classroom-management-reduces-problem-behavior.md) — a broader claim this one bears on
 - [Incredible Years teacher training improved first graders' growth on the STAR Reading test, with no reliable difference detected in second grade](iyt-improved-first-grade-reading-growth.md) — related

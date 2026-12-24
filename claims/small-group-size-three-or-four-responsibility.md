@@ -43,7 +43,10 @@ Focus group result: in seven of nine interviews students linked group size to re
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In engineering and technology courses, small-group learning showed larger average gains over lecture in studies with self-selected or random groups than in those with ability groups, and with groups of three to five than with pairs](group-formation-and-size-moderate-small-group-effects.md) — the general claim this finding bears on, with the studies behind it
+
+- [Mixed courses show the largest effect among teaching types (ES = 1.34), and effects decline as group size increases beyond 2–3 members](mixed-courses-and-small-groups-strongest-cps-effects.md) — the general claim this finding bears on, with the studies behind it
 - [All nine groups experienced positive interdependence as needing one another, six discussed responsibility, and uneven contribution was not perceived as free riding](positive-interdependence-responsibility-no-free-riding.md) — related
 - [Optimal clustering of five-channel CPS sequences detected three types of collaborative patterns among graduate student groups](three-collaborative-pattern-types-cps.md) — related

@@ -83,7 +83,7 @@ School-level archival disciplinary data collected from a year or more before to 
 
 
 ## Related Claims
-- [School test scores rose more with Positive Action than in control schools on Hawai'i's state tests, but no reliable overall difference was detected in Chicago](positive-action-effects-replicated-across-contexts.md) — a broader claim this one bears on
+- [School test scores rose more with Positive Action than in control schools on Hawai'i's state tests, but no reliable overall difference was detected in Chicago](positive-action-improves-academic-outcomes.md) — a broader claim this one bears on
 - [In the Chicago trial, Positive Action improved a range of social-emotional, mental health and health-related outcomes](positive-action-improves-social-emotional-health-outcomes.md) — related
 - [School-level absenteeism was lower in schools randomly assigned to the Positive Action program than in control schools in both Hawai'i and Chicago](positive-action-reduces-absenteeism.md) — related
 - [SWPBIS produces a very small reduction in teacher-rated aggressive and disruptive behavior among elementary school children over 4 years (ES = 0.12)](swpbis-reduces-disruptive-behavior.md) — related

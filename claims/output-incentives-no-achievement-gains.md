@@ -43,8 +43,9 @@ School-level randomized trials in NYC (fourth and seventh graders paid for inter
 
 ## Discussion
 
-
 ## Related Claims
+
+- [No reliable difference in GCSE Maths, English or Science was detected when Year 11 pupils were paid for effort](financial-effort-incentives-no-gcse-attainment-impact.md) — the general claim this finding bears on, with the studies behind it
 - [Paying ninth graders for course grades increases GPA but not achievement test scores in Chicago](grade-incentives-raise-gpa-not-test-scores.md) — a narrower finding that bears on this claim
 - [Paying second-grade students to read books increases reading comprehension by roughly 0.18–0.25 standard deviations in Dallas](dallas-reading-incentive-comprehension-gains.md) — related
 - [After three years of Teacher Incentive Fund implementation, pay-for-performance bonuses had small positive impacts on student math and reading achievement in ten evaluation districts](tif-pay-for-performance-small-positive-achievement-impacts.md) — related

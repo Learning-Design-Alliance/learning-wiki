@@ -63,8 +63,9 @@ Descriptive mean difference from the same CA-2006 item analysis: self-assessors 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Peer marks and grades show acceptably high reliability with teachers' marks in most comparison studies, but a substantial minority report low reliability](peer-assessment-adequate-reliability-most-studies.md) — the general claim this finding bears on, with the studies behind it
 - [Combining peer assessment with self-assessment brings marks closer to the teacher's marks](peer-plus-self-assessment-closer-to-teacher.md) — related
 - [Peer assessment is equivalent to teacher assessment for exact-science exams with clear marking schemes](peer-assessment-valid-exact-science-exams.md) — reports the opposite
 - [EL status had either a null effect or led to slight under-identification in SPED placement](el-status-null-or-underidentification-sped.md) — related

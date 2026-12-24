@@ -45,8 +45,9 @@ Retrospective comparison of 4th-year exam marks between tournament participants 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one trial, Grade 11 students taught with Teams-Games-Tournament score higher in mathematics understanding after five weeks than a conventionally taught group](tgt-improves-mathematics-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [Tournament participants and non-participants showed similar pharmacology levels in the year before the tournament](pharmacotrophy-baseline-equivalence.md) — related
 - [Tournament participants who reached the quarter-finals or later scored higher on pharmacology questions than non-participants, but not significantly higher than participants eliminated in the group stage](pharmacotrophy-progression-pharmacology-marks.md) — a narrower finding that bears on this claim
 - [Full engagement with weekly Smartwork active-learning quizzes is associated with significantly higher marks on class test, exam, coursework and overall module performance](full-engagement-smartwork-higher-performance-all-assessments.md) — a broader claim this one bears on

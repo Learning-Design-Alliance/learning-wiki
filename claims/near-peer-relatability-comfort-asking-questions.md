@@ -63,6 +63,20 @@ Qualitative focus-group study (4 student FGs, n = 26, years 3–6; 4 near-peer F
 
 > "Near-peers and students described the learning climate in NPT as less formal and safer, which encouraged students to request clarification and ask questions."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners find student tutors easier to learn from and ask questions of than staff?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **5 distinct studies** (3 qualitative, 1 design, 1 causal), `q1`–`q2`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Cardoso Pinto Alexandra M. 2026](https://doi.org/10.1186/s12909-026-08642-9) | q2 · qualitative · r3 | i? | this claim |
+| [Hari Roman MD 2025](https://doi.org/10.1097/acm.0000000000006003) | q2 · qualitative · r3 | i? | this claim |
+| [Bohrer Maxwell B. MD 2025](https://doi.org/10.15766/mep_2374-8265.11542) | q1 · design · r2 | i? | [Learners reported the peer-led session created a question-friendly, low-intimidation envir](peer-led-low-intimidation-environment.md) (supports) |
+| [Catherine De Rijdt 2012](https://doi.org/10.1007/s11251-011-9173-6) | q1 · causal · r2 | i? | [In a focus group, students said student tutors show more cognitive congruency than staff t](student-tutors-cognitive-congruency-focus-group.md) (qualifies) |
+| [Huhn D 2015](https://doi.org/10.1186/s12909-015-0391-5) | q2 · qualitative · r3 | i? | [International first-year medical students report technical and didactic benefits from a pe](peer-exam-prep-technical-didactic-benefits.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
@@ -72,7 +86,7 @@ Qualitative focus-group study (4 student FGs, n = 26, years 3–6; 4 near-peer F
 - [The near-peer structure of the track was perceived to create a psychologically safe learning environment that facilitated peer teaching.](pedagogical-internship-track-near-peer-safety.md) — possibly the same claim (merge candidate)
 - [Peer-assisted ultrasound instruction is comparably effective to faculty-led instruction in most comparative studies](peer-teaching-ultrasound-comparable-to-faculty.md) — related
 - [The near-peer bootcamp was feasible to coordinate as an alternative to faculty-led teaching](near-peer-bootcamp-feasibility.md) — related
-- [Near-peer-led and instructor-led documentation workshops produced equivalent H&P and OSCE HPI scores](near-peer-vs-instructor-workshop-equivalent-outcomes.md) — related
+- [In one randomised trial reported in a review, students in documentation workshops led by residents and by faculty did not differ in written H&P or OSCE HPI scores](near-peer-vs-instructor-workshop-equivalent-outcomes.md) — related
 - [Peer-assisted ECE produced higher post-test knowledge and OSPE scores than faculty-assisted ECE in one randomized trial](peer-assisted-ece-higher-post-test-ospe.md) — related
 - [Perceived collaboration among peers positively predicts academic engagement, but competitive climates can undercut collaboration](peer-collaboration-predicts-engagement.md) — related
 - [Learners reported the peer-led session created a question-friendly, low-intimidation environment compared to faculty-led training](peer-led-low-intimidation-environment.md) — possibly the same claim (merge candidate)

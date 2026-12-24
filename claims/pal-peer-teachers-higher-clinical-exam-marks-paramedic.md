@@ -43,7 +43,8 @@ Cross-sectional comparison of final clinical examination grades between 41 peer 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning By Teaching Improves Tutor Learning](learning-by-teaching-improves-tutor-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Paramedic students said peer teaching helped them consolidate their own clinical skills and knowledge, and wanted more PAL sessions](qualitative-consolidation-of-own-skills-knowledge.md) — related
 - [Peer teachers reported mixed initial apprehension about the teaching requirement and mixed comfort with assessing junior students, while feeling comfortable teaching them](mixed-apprehension-assessment-discomfort-peer-teachers.md) — related

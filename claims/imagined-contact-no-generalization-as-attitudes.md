@@ -44,8 +44,9 @@ ANOVA on the self-generated ASQ in the 416-participant experiment found no signi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Korean elementary students' perceptions, attitudes and behavior toward people with disabilities improved after disability simulation programs, with a pooled d of .80 drawn mostly from pre-post comparisons without a control group](disability-simulation-elementary-korea-overall-effect-d-080.md) — the general claim this finding bears on, with the studies behind it
 - [Combined (descriptive plus explanatory) information yields only a small effect on social intentions and no effect on general attitudes towards people with Asperger syndrome](combined-information-small-effect-social-intentions-only.md) — related
 - [Girls report higher academic intentions towards the target and more positive general attitudes towards people with Asperger syndrome than boys](gender-differences-academic-intentions-as-attitudes.md) — related
 - [Imagined contact improves academic behavioural intentions towards a hypothetical peer with Asperger syndrome, especially when combined with combined information](imagined-contact-improves-academic-intentions-as-peer.md) — related

@@ -44,7 +44,8 @@ Four semistructured focus groups with 23 medical students, analysed by thematic 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [75% of student-authored physics questions met combined high-quality criteria (clear, correct, plausible distractors, above recall, adequate explanation)](peerwise-student-questions-75-percent-high-quality.md) — the general claim this finding bears on, with the studies behind it
 - [Students engaged most highly with answering PeerWise questions and perceived answering as the most beneficial element for learning](peerwise-answering-most-engaged-and-perceived-benefit.md) — related
 - [Qualitative analysis of interviews (n=24) and a focus group (n=5) yielded six themes, with educational benefit as the central concept, valued features of self-review and peer learning, and concerns about misinformation and technical limitations](medifeeding-qualitative-six-themes.md) — related

@@ -62,11 +62,12 @@ Exploratory omnibus Wald χ2 tests in the same GLMMs found a significant target-
 
 ## Discussion
 
-
 ## Learner Variables
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Retrieval practice boosts learning, and the testing effect generalizes to the acquisition of entirely new material (forward testing effect)](testing-effect-backward-and-forward.md) — the general claim this finding bears on, with the studies behind it
 - [Experiment 2 replicated the forward effect of cue-only JOLs over restudy with rock categories, and item-by-item feedback did not change the effect](cue-only-jol-forward-effect-feedback-null-replication.md) — a narrower finding that bears on this claim
 - [In Experiment 1, cue-only JOLs produced significantly better Phase B memory and transfer than restudy, while overt retrieval's memory advantage over restudy was only marginal](cue-only-jols-beat-restudy-forward.md) — a narrower finding that bears on this claim
 - [Cue-only JOLs performed similarly to overt retrieval, and cue–target JOLs similarly to restudy, on Phase B memory and transfer (Experiment 1)](cue-only-jols-match-overt-retrieval.md) — a narrower finding that bears on this claim

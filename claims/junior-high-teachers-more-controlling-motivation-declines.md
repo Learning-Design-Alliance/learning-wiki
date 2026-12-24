@@ -43,8 +43,9 @@ Classroom-level analyses from the transition longitudinal study reported via Mid
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Intrinsic motivation shows a significant linear decrease from third through eighth grade when measured independently of extrinsic motivation](intrinsic-motivation-linear-decline-grades-3-8.md) — the general claim this finding bears on, with the studies behind it
 - [Students' self-esteem and ability beliefs decline most sharply across the elementary-to-junior-high-school transition](motivational-beliefs-decline-junior-high-transition.md) — a broader claim this one bears on
 - [Elementary classrooms score significantly higher on the PERTS academic mindset scale than middle school classrooms](elementary-classrooms-higher-perts-than-middle.md) — related
 - [Intrinsic academic motivation scores are lower in 7th- and 8th-grade junior high students than in 4th-grade elementary students](motivation-scores-lower-junior-high-than-4th-grade.md) — related

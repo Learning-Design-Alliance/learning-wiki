@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Authentic, challenging projects in the Learning Studio developed students' self-efficacy for future careers"
-description: "Authentic, challenging projects in the Learning Studio developed students' self-efficacy for future careers"
+title: "Authors of a project report say that one student's podcasting project in the Learning Studio helped develop her self-efficacy and her belief that she could succeed as a podcaster"
+description: "Authors of a project report say that one student's podcasting project in the Learning Studio helped develop her self-efficacy and her belief that she could succeed as a podcaster"
 id: authentic-projects-build-career-self-efficacy
 status: review
 generated:
@@ -24,7 +24,7 @@ sources:
     rigour: "?"
 ---
 
-# Authentic, challenging projects in the Learning Studio developed students' self-efficacy for future careers
+# Authors of a project report say that one student's podcasting project in the Learning Studio helped develop her self-efficacy and her belief that she could succeed as a podcaster
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 qualitative `r?` · `q2`
@@ -64,10 +64,10 @@ The authors describe Mr. Duarte's planned final project, in which students "will
 ## Related Claims
 
 - [Proximal goals and ability attributional feedback for early learning raise self-efficacy more than distant goals and effort feedback, by a review's report of earlier studies](proximal-goals-feedback-peer-models-build-learning-efficacy.md) — the general claim this finding bears on, with the studies behind it
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [Students believed interdisciplinary studio experiences would ease their transition into the workforce](studio-experience-prepares-students-for-workforce.md) — related
 - [Educators moved from awareness to interest in integrating the studio's technology into their coursework](educators-awareness-to-interest-technology-integration.md) — related
-- [Students in interdisciplinary design studio courses reported high authentic motivation stemming from the problems rather than grades](studio-authentic-motivation-beyond-grades.md) — related
+- [Students in design studio courses report high personal motivation and attribute it to world impact, authentic career-relevant work, autonomy and outside collaboration](studio-authentic-motivation-beyond-grades.md) — related
 - [Early exposure to career pathways in high school is reported to enhance students' self-efficacy and occupational awareness](early-career-pathway-exposure-enhances-self-efficacy.md) — a broader claim this one bears on
 - [Exposure to the HP Learning Studio raised student awareness that spread peer-to-peer and broadened students' sense of future possibilities](learning-studio-exposure-builds-student-awareness.md) — related
 - [Students saw technology and STEM careers as creating concrete possibilities for their own agency](stem-careers-possibilities-agency.md) — related

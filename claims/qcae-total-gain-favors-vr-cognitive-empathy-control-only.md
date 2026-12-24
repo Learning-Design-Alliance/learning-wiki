@@ -58,8 +58,9 @@ Within-group pre/post analysis of QCAE cognitive empathy subscales in the quasi-
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Simulation and immersive technology interventions show a moderate, statistically significant positive effect on self-reported empathy in healthcare learners (pooled SMD = 0.43)](simulation-immersive-tech-moderate-empathy-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Both VR and 2D video increased empathic feelings toward people with schizophrenia, but the increase was statistically significant only in the 2D video control group](empathic-feelings-significant-only-control-group.md) — related
 - [2D video also significantly increased positive attitudes toward people with schizophrenia, with a smaller effect than VR](2d-video-increases-attitudes-toward-schizophrenia.md) — related
 - [VR simulation of psychotic symptoms significantly increased positive attitudes toward people with schizophrenia in health students (Cohen's D = 0.478)](vr-simulation-increases-attitudes-toward-schizophrenia.md) — related

@@ -47,7 +47,7 @@ In the third experiment, university students (n=227) completed a priming phase w
 ## Related Claims
 - [Primary knowledge content favored learners' involvement and persistence in the training phase regardless of their personal characteristics, unlike secondary knowledge](primary-knowledge-involvement-persistence.md) — related
 - [Framing formal logical problems in primary knowledge contexts makes learners more efficient, more motivated, more confident and lowers cognitive load compared with secondary knowledge framing](primary-knowledge-framing-efficiency-motivation.md) — possibly the same claim (merge candidate)
-- [Example-first conditions outperformed problem-first conditions on an immediate circuit test](worked-example-problem-sequences.md) — related
-- [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](worked-examples-with-practice-improve-transfer.md) — related
+- [Example-first practice beat problem-first practice on an immediate test in one experiment, while another found no overall difference between the orders](worked-example-problem-sequences.md) — related
+- [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](worked-examples-with-practice-improve-transfer.md) — related
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — reports the opposite
 - [Invention Tasks Prepare Future Learning](invention-tasks-prepare-future-learning.md) — reports the opposite

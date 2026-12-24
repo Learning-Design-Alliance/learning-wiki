@@ -94,6 +94,8 @@ Eleventh-grade students in five San Francisco high schools took part in a six-mo
 
 ## Related Claims
 
+- [Integrated literacy and content-area instruction significantly improves comprehension, including on standardized measures (g = 0.40 overall; g = 0.25 standardized)](integrated-instruction-comprehension-g-040.md) — the general claim this finding bears on, with the studies behind it
+
 - [Civic online reasoning instruction improves evaluation.](civic-online-reasoning-instruction-improves-evaluation.md) — discipline-specific (civic) evaluation strategies as a case of disciplinary literacy in action
 - [Automatic word recognition frees resources for comprehension.](automatic-word-recognition-frees-resources-for-comprehension.md) — lower-level fluency constrains how much disciplinary strategy instruction can help
 - [Analogical reasoning improves transfer.](comparing-contrasting-cases-improves-learning.md) — comparing cases within a discipline supports transfer of disciplinary reading practices

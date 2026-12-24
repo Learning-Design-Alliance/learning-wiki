@@ -64,13 +64,15 @@ Comparing introductory physics courses with varying levels of active-engagement 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*For whom: does it narrow gaps for underrepresented and low-income students?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 quant-synthesis), `q2`–`q4`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*For whom: does it narrow gaps for underrepresented and low-income students?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 quant-synthesis), `q2`–`q4`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Haak et al 2011](https://doi.org/10.1126/science.1204820) | q3 · causal · r? | i? | this claim |
 | [Lorenzo, Crouch, and Mazur 2006](https://doi.org/10.1119/1.2162549) | q3 · causal · r? | i? | this claim |
 | [Theobald Elli J. et al 2020](https://doi.org/10.1073/pnas.1916903117) | q2 / q3 / q4 · quant-synthesis · r3 | i? | [Active learning reduces the examination-score achievement gap between minoritized-group an](active-learning-reduces-exam-achievement-gaps-33-percent.md) (supports); [Active learning narrows the passing-rate gap between minoritized-group and non-minoritized](active-learning-narrows-passing-rate-gap-45-percent.md) (supports); [Effects of active learning on achievement gaps vary widely across studies, with a minority](active-learning-gap-effects-vary-across-studies.md) (qualifies); [Class size, course level, and discipline did not explain significant variation in how achi](class-size-level-discipline-not-significant-moderators.md) (qualifies); [High-intensity active learning narrows achievement gaps far more than low-intensity active](high-intensity-active-learning-narrows-gaps.md) (qualifies) |
+| [Ballen C. J. 2017](https://doi.org/10.1187/cbe.16-12-0344) | q2 · causal · r2 | i? | [The gap between URM and non-URM students in course grades and knowledge gains, present in ](active-learning-closes-urm-performance-gap.md) (supports) |
+| [Benson Adesina Adegoke 2012](https://doi.org/10.1088/0031-9120/47/4/462) | q2 · causal · r1 | i? | [Interactive engagement narrowed the gender gap in quantum physics learning outcomes among ](interactive-engagement-narrows-gender-gap.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -82,8 +84,8 @@ Both studies share a structure worth noting for design purposes: the achievement
 
 ## Related Claims
 - [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](discussion-promotes-more-active-thought-than-lecture.md) — a related body of evidence on why moving away from pure lecture format changes learning outcomes
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — a broader claim this one bears on
-- [Belonging Interventions Improve Outcomes](belonging-interventions-improve-outcomes.md) — related
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — a broader claim this one bears on
+- [Brief belonging interventions raise grades or first-year completion among college students from groups that have historically progressed at lower rates, where the college gives them opportunities to belong](belonging-interventions-improve-outcomes.md) — related
 - [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there](self-affirmation-improves-outcomes.md) — related
 - [Effects were larger in intervention schools with a higher percentage of economically disadvantaged students or a lower percentage of White students](assistments-school-composition-moderators.md) — related
 - [Effects of active learning on achievement gaps vary widely across studies, with a minority of studies showing larger benefits for non-minoritized students](active-learning-gap-effects-vary-across-studies.md) — related

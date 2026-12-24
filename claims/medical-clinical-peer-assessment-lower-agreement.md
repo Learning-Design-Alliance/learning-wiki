@@ -43,8 +43,9 @@ Level-2 conditional model of the meta-analysis with other predictors controlled.
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Peer marks and grades show acceptably high reliability with teachers' marks in most comparison studies, but a substantial minority report low reliability](peer-assessment-adequate-reliability-most-studies.md) — the general claim this finding bears on, with the studies behind it
 - [In one synthesis, mastery learning effects were smaller in science than in mathematics, social studies and language arts, contrary to theory, which the authors think may be due mainly to the higher grade levels of the science studies](mastery-science-smaller-effects.md) — related
 - [The relative importance of NST dimensions differs by knowledge area: involvement matters in Humanities, Social Sciences and Architecture/Engineering, autonomy support only in Humanities, and support materials only in Architecture/Engineering](nst-needs-differ-by-knowledge-area.md) — related
 - [Science-related subject areas (mathematics, science, medical science) show larger effects than programming technology and other fields](subject-area-moderates-cps-critical-thinking-effects.md) — related

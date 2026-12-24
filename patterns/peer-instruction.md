@@ -20,7 +20,7 @@ grain_size: lesson
 # Peer Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 41 claims (25 for, 16 mixed) · 49 studies (25 causal, 6 associational, 6 theoretical, 5 quant-synthesis, 5 review, 2 qualitative), `q1`–`q4` · 13 of 49 report an effect size · 32 claims rest on one study
+> **Evidence** · 43 claims (26 for, 17 mixed) · 52 studies (25 causal, 7 associational, 6 quant-synthesis, 6 review, 6 theoretical, 2 qualitative), `q1`–`q4` · 15 of 52 report an effect size · 34 claims rest on one study
 
 ## Description and scope
 
@@ -85,9 +85,12 @@ Ask for three facts when the brief omits them: **whether a bank of conceptual qu
 
 ## The evidence by question
 
-- *Does discussing a committed answer with peers improve a later individual answer on a new question?* [Peer Discussion Improves Conceptual Understanding](../claims/peer-discussion-improves-conceptual-understanding.md) [+M]
+- *Does discussing a committed answer with peers improve a later individual answer on a new question?* [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](../claims/peer-discussion-improves-conceptual-understanding.md) [+M]
 - *How much comes from answering the question at all, before any discussion?* [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](../claims/classroom-quizzing-improves-exam-performance-across-grades-and-content.md) [+W]
 - *Which questions to discuss: recall-level or higher-order?* [HOCS clicker questions during learning improve performance on LOCS exam questions more than LOCS clicker questions do](../claims/hocs-clickers-improve-locs-exam-performance.md) [+M]
+- *Do students taught with peer instruction learn more than students taught the same content by lecture or teacher explanation?* [In introductory physics, courses using peer instruction show larger normalized gains on the Force Concept Inventory than traditional lecture courses](../claims/pi-larger-normalized-learning-gains-than-lecture.md) [+M]
+- *Do clickers or polling devices themselves raise test scores?* [Students taught with audience response systems (ARS) score slightly higher on examinations than control groups (pooled g = 0.29)](../claims/ars-positive-moderate-small-pooled-effect-exam-scores.md) [+M]
+- *When partners disagree, do students change their answer because of who is confident or because of the argument?* [When peers disagree, students are more likely to keep their answer when it is correct, when they are more confident and when their partner is less confident](../claims/confidence-predicts-answer-switching.md) [~M]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -103,7 +106,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [+S] — not settled: the text available could not confirm the entries (abstract)
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [~M] — not settled: the text available could not confirm the entries (abstract)
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M] — not settled: the text available could not confirm the entries (abstract)
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M] — not settled: the text available could not confirm the entries (abstract)
 - [Specific, difficult goals lead to higher performance than easy or vague "do your best" goals.](../claims/specific-difficult-goals-lead-to-higher-performance.md) [~M] — not yet checked against its sources
 - [Pre-service teachers taught a methodology course with peer instruction scored higher on a conceptual comprehension post-test than those taught by traditional lecture](../claims/peer-instruction-higher-posttest-conceptual-comprehension.md) [+W] — attached 2026-11-03 from Safaa Mohammad Al-Hebaishi (2017), which proposed "Peer instruction lecture sequence: mini-lecture, individual concept-question response, peer discussion, and optional answer revision"; tests this page's relationship.
 - [Performance scores rose significantly from pre-test to post-test after peer instruction, in one uncontrolled pre-post study of first-year osteopathic medical students in a preclinical microbiology session.](../claims/pi-improves-short-term-performance-osteopathic-microbiology.md) [+M] — attached 2026-11-04 from Nepal Hari Prasad et al. (2026), which proposed "Structured peer instruction sequence combining individual polling, peer discussion, re-polling, student explanation, and faculty review."; tests this page's relationship.
@@ -141,10 +144,10 @@ This pattern is scoped to conceptual questions with a defensible answer. Open-en
 - [For revealing_answer, pedagogically undesired feedback achieves higher SuccScore in both semesters, suggesting success via copying revealed answers](../claims/revealing-answer-undesired-feedback-higher-succscore.md) [+W]
 - [Clicker vote patterns show no significant effect on homework explanation quality, though correct-correct students tended to explain best](../claims/clicker-vote-patterns-null-on-homework-explanations.md) [~W]
 - [In an online collective-intelligence task on hate speech, mean answer scores in a large group rose across the interaction phases, mostly in the later phases, with only a slight rise on question 3](../claims/large-group-mean-scores-rose-phases.md) [~W]
-- [Learners with lower own confidence are more inclined to change their assumption in the face of disagreement](../claims/low-own-confidence-drives-assumption-change.md) [~W]
+- [When others disagreed, learners were more likely to change the answers they were less confident in](../claims/low-own-confidence-drives-assumption-change.md) [~W]
 - [High prior knowledge students learned most conceptual understanding from questions plus arguments; answering questions alone was least effective](../claims/high-prior-knowledge-arguments-best-conceptual-understanding.md) [+W]
 - [Partner confidence does not significantly affect whether learners change their assumption in the face of disagreement](../claims/partner-confidence-no-effect-on-change.md) [~W]
-- [Peer instruction students scored higher than lecture students on post-test comprehension after adjusting for pre-test scores](../claims/ancova-group-effect-peer-instruction-posttest.md) [+W]
+- [Peer instruction students scored higher than lecture students on post-test comprehension after adjusting for pre-test scores](../claims/peer-instruction-higher-posttest-conceptual-comprehension.md) [+W]
 - [Item-level analysis found statistically significant score rises on 9 of 10 peer instruction questions from pre-test to post-test in one group with no comparison group, after Holm–Bonferroni correction.](../claims/pi-item-level-improvement-nine-of-ten.md) [+W]
 
 ## Related Patterns
@@ -217,7 +220,7 @@ In practice, students typically answer individually via clickers or a handheld r
 #### Supporting
 - [Self-explanation improves conceptual understanding and problem-solving performance.](../claims/self-explanation-improves-conceptual-understanding.md) [+S]
 - [Self-monitoring improves self-regulation and supports better learning decisions.](../claims/self-monitoring-improves-self-regulation.md) [~M]
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M]
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M]
 #### Contradicting
 - [Specific, difficult goals lead to higher performance than easy or vague "do your best" goals.](../claims/specific-difficult-goals-lead-to-higher-performance.md) [~M]
 

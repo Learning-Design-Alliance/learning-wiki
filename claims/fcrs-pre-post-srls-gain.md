@@ -43,8 +43,9 @@ Within-group pre/post comparison of the SRLSs scale, a self-report questionnaire
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped classroom teaching raises nursing students' self-rated self-directed learning compared with traditional teaching](fc-improves-self-directed-learning.md) — the general claim this finding bears on, with the studies behind it
 - [From before to after a flipped classroom course, achievement scores rose by d = 3 and self-rated self-regulated learning skills by d = 0.8](fcrs-effect-sizes-achievement-srls.md) — related
 - [SRL support modules (progress dashboard and reflection prompts) in a flipped unit produced higher SRL skills, engagement, and learning performance than control](yoon-2021-srl-modules-fc-benefits.md) — related
 - [The self-awareness metacognition subscale improved more in the traditionally taught control group than in the flipped classroom group](self-awareness-gain-greater-in-control-group.md) — related

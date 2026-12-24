@@ -46,6 +46,8 @@ Non-randomized controlled trial comparing 28 SPOC+BOPPPS nurses to 16 lecture-tr
 Problems in the article itself, found on checking this page against it: The baseline age test is misprinted: 25.00 ± 1.18 (n = 16) vs 25.89 ± 1.23 (n = 28) gives t of about 2.4 and p of about 0.02, not t = 0.118, P = 0.907, so the groups probably differed in age.
 
 ## Related Claims
+
+- [BOPPPS teaching significantly improves final knowledge examination scores compared with LBL with a large effect (SMD 1.56)](boppps-improves-knowledge-examination-scores-vs-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [NICU nurses trained in stoma care with SPOC + BOPPPS scored higher on a blinded practical skills test than nurses taught by traditional lectures (F = 17.257, P < 0.001)](spoc-boppps-higher-practical-skills-nicu-stoma.md) — related
 - [NICU nurses trained in stoma care with SPOC + BOPPPS reported higher stoma-care self-efficacy than nurses taught by traditional lectures (F = 21.706, P < 0.001)](spoc-boppps-higher-stoma-care-self-efficacy-total.md) — related
 - [The PBL-CBL group achieved significantly higher total post-course test scores than the traditional LBL group in fundamental nursing](pbl-cbl-higher-total-test-scores-anaphylactic-shock.md) — related

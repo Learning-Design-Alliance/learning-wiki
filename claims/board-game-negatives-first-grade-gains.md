@@ -43,8 +43,9 @@ Experiment with 47 first graders in one low-income US school (22 game, 25 contro
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mathematics video games yield a small, marginally significant achievement advantage over traditional classroom instruction in PreK-12](gbl-math-small-positive-overall-effect.md) — the general claim this finding bears on, with the studies behind it
 - [First graders in the game group nearly all learned to identify negative integers after playing the board game, far exceeding control gains](negative-integer-identification-gains.md) — related
 - [Kindergarteners who played a number board game running from -10 to 10 showed no reliable advantage over a control group in placing positive or negative integers on number lines](kindergarten-positives-zero-placement-hypothesis.md) — related
 - [On number lines with zero in the middle, kindergarteners often placed integers on the wrong side of zero, and less successful students either spread numbers over the whole line or clustered them](wrong-side-of-zero-error-patterns.md) — related

@@ -47,6 +47,6 @@ The review reports, in its discussion and without naming the study, that "a stud
 ## Related Claims
 - [Blended And Elearning Formats Pharmacist Cpd](blended-and-elearning-formats-pharmacist-cpd.md)
 - [Students who report more teaching, social, and cognitive presence in blended learning also rate their own learning performance higher](three-presences-predict-performance-blended.md) — related
-- [Blended Learning Improves Outcomes](blended-learning-improves-outcomes.md) — related
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](blended-learning-improves-outcomes.md) — related
 - [In open-ended evaluations, 73% of blended-semester students named a blended learning component as effective, while 15% raised problems with the balance of online and in-class components](open-ended-feedback-favors-blended-elements.md) — related
 - [Live broadcast teaching and online blended flipped case-study teaching each achieved significantly higher academic performance scores than face-to-face teaching in psychiatric nursing](live-broadcast-and-online-blended-higher-psychiatric-nursing-scores.md) — reports the opposite

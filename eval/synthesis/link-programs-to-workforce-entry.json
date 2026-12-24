@@ -29,6 +29,82 @@
         [
           "tcsg-manufacturing-microcredentials-led-to-hiring",
           "+"
+        ],
+        [
+          "stacking-microcredentials-increases-employment-wages",
+          "+"
+        ],
+        [
+          "internships-boost-university-student-employability",
+          "+"
+        ],
+        [
+          "rural-microcredential-learners-report-skill-and-employment-gains",
+          "+"
+        ],
+        [
+          "community-based-work-programs-mixed-employment-effects",
+          "~"
+        ],
+        [
+          "ibest-mixed-short-term-earnings",
+          "~"
+        ],
+        [
+          "broward-gains-not-attributable-to-lincs",
+          "-"
+        ],
+        [
+          "project-quest-no-employment-effects",
+          "-"
+        ],
+        [
+          "project-quest-no-earnings-effects",
+          "-"
+        ],
+        [
+          "year-up-no-effect-medium-term-earnings",
+          "-"
+        ],
+        [
+          "way2work-no-employment-expectation-effects",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "ibest-positive-effects-credential-completion",
+      "question": "Do job-training programmes with built-in support get more adults to an industry-recognized credential?",
+      "members": [
+        [
+          "project-quest-positive-credential-completion",
+          "+"
+        ],
+        [
+          "career-pathways-design-moderate-evidence",
+          "+"
+        ],
+        [
+          "year-up-no-effect-credential-completion",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "summer-bridge-potentially-positive-degree-attainment",
+      "question": "Do bridge programmes before college help underprepared students stay and finish?",
+      "members": [
+        [
+          "nvcc-bridge-program-full-retention",
+          "+"
+        ],
+        [
+          "summer-bridge-fall-to-fall-retention-cohort-2015",
+          "+"
+        ],
+        [
+          "summer-bridge-evidence-base-small-one-study",
+          "~"
         ]
       ]
     }

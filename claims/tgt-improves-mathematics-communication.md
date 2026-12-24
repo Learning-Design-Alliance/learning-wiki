@@ -88,6 +88,6 @@ Descriptive means from Table 6 for post-test 1 mathematics communication: experi
 
 ## Related Claims
 - [Five weeks after cooperative Teams-Games-Tournament lessons stopped, Grade 11 students' lead over a conventionally taught group in mathematics understanding and communication had gone](tgt-gains-not-sustained-after-withdrawal.md) — related
-- [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics understanding than a conventionally taught group, but not five weeks after it stopped](tgt-improves-mathematics-understanding.md) — related
+- [In one trial, Grade 11 students taught with Teams-Games-Tournament score higher in mathematics understanding after five weeks than a conventionally taught group](tgt-improves-mathematics-understanding.md) — related
 - [Cooperative learning students significantly outperformed conventional-approach students in financial accounting achievement after a four-week treatment](cooperative-learning-improves-financial-accounting-achievement.md) — related
 - [Knowledge gains over time are group dependent: significant time × group interaction favoring the virtual simulation group](cvs-time-group-interaction-knowledge.md) — related

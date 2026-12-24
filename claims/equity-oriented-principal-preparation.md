@@ -44,8 +44,9 @@ The report's review of recent literature on equity-oriented principal preparatio
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Following school-wide Double Check professional development, all teachers reported improved culturally responsive teaching self-efficacy, multicultural efficacy, behavior management self-efficacy, and lower stress](double-check-pd-improves-teacher-efficacy-prepost.md) — the general claim this finding bears on, with the studies behind it
 - [Empathy interviews are among the most commonly discussed continuous improvement practices for advancing equity](empathy-interviews-central-equity-practice.md) — related
 - [Principals often report coaching and mentoring as their most valuable learning opportunity but the one they are least likely to experience in many states](principal-internships-expert-coaching-value.md) — related
 - [State policy differences shape principals' access to high-quality learning: California principals report more access than national peers, North Carolina principals less](state-policy-shapes-principal-learning-access.md) — related

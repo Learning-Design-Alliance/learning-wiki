@@ -43,9 +43,10 @@ The commentary's reanalysis of PISA 2018 correlations between school belonging a
 
 ## Discussion
 
-
 ## Learner Variables
 - [Belonging](../learner-variables/belonging.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Belongingness is among the factors that most strongly and reliably affect learners' academic motivation and achievement](belongingness-strongly-affects-motivation-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Countries vary significantly in mean levels of school belonging, with some (e.g., Spain, Austria) high and others (e.g., Russia, Brunei Darussalam) alarmingly low](pisa2018-country-levels-school-belonging.md) — related

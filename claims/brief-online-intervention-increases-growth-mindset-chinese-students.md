@@ -41,10 +41,11 @@ Manipulation check in the randomized trial: 2 (group) × 2 (time) repeated measu
 
 ## Discussion
 
-
 ## Learner Variables
 - [Mindset](../learner-variables/mindset.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [A two-session growth mindset intervention reduced students' self-reported fixed-mindset beliefs in a national randomized experiment (0.33 SD)](growth-mindset-reduces-fixed-mindset-beliefs.md) — the general claim this finding bears on, with the studies behind it
 - [The growth mindset intervention reduced the magnitude of cheating on the subsequent test](growth-mindset-intervention-reduces-cheating-magnitude.md) — related
 - [A single-session growth mindset intervention reduced the occurrence of cheating on a subsequent test among Chinese university students](growth-mindset-intervention-reduces-cheating-occurrence-rct.md) — related

@@ -45,6 +45,8 @@ Practical skills were assessed individually on a silicone training arm using an 
 Problems in the article itself, found on checking this page against it: Practical skills d = 0.90 [0.36, 1.43] is identical to the knowledge-test d, but means 32.52 (2.28) vs 28.62 (2.77) and t(58) = 5.947 with n = 30 per group imply d of about 1.54; likely a copying error in the article.
 
 ## Related Claims
+
+- [VR-based training significantly improves procedural/technical performance compared with traditional teaching methods in health professions education (SMD = 0.90), with considerable heterogeneity](vr-procedural-outcomes-meta-analysis-smd-090.md) — the general claim this finding bears on, with the studies behind it
 - [VR-based acupuncture training was associated with higher theoretical knowledge posttest scores than conventional instruction](vr-acupuncture-higher-theoretical-knowledge.md) — related
 - [The advantage of VR acupuncture training over instructor-led teaching cannot be credited to VR alone, because self-direction, feedback and instructor involvement also differed](vr-acupuncture-confounded-comparison.md) — related
 - [In two dental education trials, students trained with virtual simulation scored higher on pulpotomy or periodontal scaling than students trained without it](ir-improves-dental-knowledge-skill-scores.md) — a broader claim this one bears on

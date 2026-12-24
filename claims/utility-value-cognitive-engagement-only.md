@@ -43,9 +43,10 @@ Path analyses in undergraduate introductory math and science courses (N = 247) f
 
 ## Discussion
 
-
 ## Learner Variables
 - [Motivation](../learner-variables/motivation.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — the general claim this finding bears on, with the studies behind it
 - [Intrinsic value shows the most consistent associations with self-reported engagement: behavioral, emotional, agentic and, less reliably, social, but not cognitive engagement](intrinsic-value-predicts-four-engagement-dimensions.md) — related

@@ -81,8 +81,9 @@ Same follow-up, passage comprehension: "t(60) = 0.79, p = 0.22, Cohen’s d = 0.
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Long-term effects of systematic phonics are short-lived, reducing from d = 0.29 immediately after training to d = 0.07 after about a year](suggate-phonics-long-term-effects-short-lived.md) — the general claim this finding bears on, with the studies behind it
 - [One To One Phonics Speeded Word Reading Advantage Lasts One Year](one-to-one-phonics-speeded-word-reading-advantage-lasts-one-year.md)
 - [Numeracy Tutoring Calculation Problem Solving Advantage Fades One Year](numeracy-tutoring-calculation-problem-solving-advantage-fades-one-year.md)
 - [The MSDS curriculum showed no statistically significant effects on word recognition, spelling, fluency, or comprehension outcomes](msds-no-effects-other-reading-measures.md) — related

@@ -301,6 +301,27 @@ def build() -> str:
          "files, embargoed research, and any claim citing a DOI recorded as retracted. Nothing merges while it fails.",
          "Anything about content.",
          "Every change to the wiki.")
+    import page_standard as ps
+    stand = ps.standing()
+    met = sorted(p for p, lacks in stand.items() if not lacks)
+    w("## Which design pages meet the checking standard")
+    w("")
+    w("A principle or pattern page meets it when all of this holds today: its evidence is gathered in study tables; every general "
+      "claim heading a table was *read back* (a reader shown only the evidence wrote down what it shows, and the claim's title said the "
+      "same) and has not changed since; every study entry on those claims was compared with its source; and none cites a retracted "
+      "paper. It is worked out from the records by `scripts/page_standard.py`, never declared. It means the page's evidence was "
+      "checked by machines in these ways, not that the page is right.")
+    w("")
+    w(f"**{n(len(met))} of {n(len(stand))} pages meet it.** What the others lack:")
+    w("")
+    w("| Lacking | Pages |")
+    w("|---|---|")
+    for k, c in collections.Counter(x for v in stand.values() for x in v).most_common():
+        w(f"| {ps.LACKS[k][0].upper() + ps.LACKS[k][1:]} | {n(c)} |")
+    w("")
+    if met:
+        w("Pages that meet it: " + ", ".join(f"[{p.split('/')[1].replace('-', ' ')}]({p}.md)" for p in met) + ".")
+        w("")
     w("## Removed by a check")
     w("")
     w("Removals are logged with their reason in `eval/removed/pages.ndjson`; git history keeps every removed page.")

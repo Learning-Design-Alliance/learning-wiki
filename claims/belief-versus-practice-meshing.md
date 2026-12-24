@@ -46,7 +46,7 @@ Survey of 114 higher education instructors by Newton and Miah: "only 33% of the 
 
 ## Related Claims
 - [Abundant non-peer-reviewed literature appears to endorse the meshing hypothesis without testing it](eric-literature-appears-to-endorse-meshing.md) — related
-- [Learning Styles Matching Does Not Improve Learning](learning-styles-matching-does-not-improve-learning.md) — related
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](learning-styles-matching-does-not-improve-learning.md) — related
 - [Meta-analyses testing the matching hypothesis show a negligible overall effect of matching teaching to students' learning styles (d = 0.04)](matching-learning-styles-negligible-effect.md) — related
 - [Belief in learning styles remains near-universal among educators, with pre-service teachers believing more than qualified teachers](educator-belief-learning-styles-persists.md) — related
 - [Learning-styles models (particularly VAK) continue to be believed in by most teachers and persist in teacher training despite evidence of no positive impact on educational outcomes](learning-styles-vak-persist-teacher-training.md) — related

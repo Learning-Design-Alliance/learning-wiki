@@ -43,11 +43,12 @@ Hypothesis testing in the PLS-SEM survey analysis found teachers' emotional supp
 
 ## Discussion
 
-
 ## Learner Variables
 - [Social Supports](../learner-variables/social-supports.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Positive teacher–student relationships are associated with greater student engagement and, more weakly, with achievement](teacher-student-relationships-improve-engagement.md) — the general claim this finding bears on, with the studies behind it
 - [Parents' support significantly raises well-being, achievement, and interest but does not significantly reduce students' stress](parent-support-no-significant-stress-reduction.md) — related
 - [Higher stress significantly lowers students' well-being, interest in learning, and mathematics achievement](stress-negative-effects-wellbeing-interest-achievement.md) — related
 - [Teachers' academic support significantly increases well-being, mathematics achievement, and interest, and significantly reduces students' stress](teacher-academic-support-path-effects.md) — related

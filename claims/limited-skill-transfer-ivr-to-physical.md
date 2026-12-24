@@ -44,8 +44,9 @@ Paired t-tests on the physical buzz wire transfer task (N = 130). The article re
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a review of image-guided procedure training, simulator or phantom practice carried over to procedures on real patients in the studies described, but most transfer studies were not randomised](ir-simulation-clinical-transfer-limited.md) — the general claim this finding bears on, with the studies behind it
 - [Receiving more accuracy-focused training was associated with lower training success and lower self-efficacy, but not with performance improvements](accuracy-focused-training-harder-lower-confidence.md) — related
 - [Adaptive IVR training produced no better performance or self-efficacy outcomes than fixed IVR training in a preregistered experiment](adaptive-ivr-training-no-better-than-fixed.md) — related
 - [Contact time (accuracy) and completion time (speed) on a virtual fine motor task fell from pre-test to post-test after IVR-based training, in one single-group pre-post study](ivr-training-improves-virtual-performance.md) — related

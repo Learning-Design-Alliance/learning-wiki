@@ -44,8 +44,9 @@ Network meta-analysis of self-directed learning ability from 8 studies, covering
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A scoping review reports that PBL and active learning support self-directed learning while lectures and tests do not, though evidence is inconsistent](pbl-promotes-sdl-lectures-deter.md) — the general claim this finding bears on, with the studies behind it
 - [3D-supported problem-based learning improved communication skills more than lectures in two meta-analyses of orthopaedic teaching, with the evidence rated high quality in one and very low in the other](3d-pbl-greatest-communication-skills-gains.md) — related
 - [PBL alone most improves self-directed learning ability of internal medicine residents versus LBL](pbl-improves-self-directed-learning-residents.md) — related
 - [3D-PBL outperformed lecture-based learning on all six measured outcomes in Chinese orthopedic education with high-quality evidence, but ranked first on only two of them](3d-pbl-most-effective-orthopedic-teaching-china.md) — a broader claim this one bears on

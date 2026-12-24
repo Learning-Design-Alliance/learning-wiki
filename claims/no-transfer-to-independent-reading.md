@@ -64,6 +64,8 @@ Transfer-task definition recall ANCOVA; the article notes definitions were not p
 Problems in the article itself, found on checking this page against it: Table 4 prints a partial eta squared of 1.69 for strategy use, which is impossible; F(1, 18) = 3.66 gives about .169.
 
 ## Related Claims
+
+- [Vocabulary instruction increases knowledge of taught words but shows limited transfer to untaught words or general reading comprehension](vocabulary-instruction-limited-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [All three interventions significantly improved cloze performance on treatment passages, with a significant treatment-by-passage interaction driven by variable control-group means](cloze-treatment-effect-with-passage-interaction.md) — related
 - [Training seventh graders to elaborate produced better long-term recall than questions stimulating elaboration, and the training transferred to new passages](trained-elaboration-beats-question-stimulated-elaboration.md) — related
 - [Repeated peer reading did not produce transferable fluency gains on the AIMSweb posttest for most struggling adolescent readers](repeated-reading-no-fluency-transfer-adolescents.md) — related

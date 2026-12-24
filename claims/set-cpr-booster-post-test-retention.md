@@ -43,8 +43,11 @@ Between-group Mann-Whitney comparison at the 11th-month post-test in the same qu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Frequent clinical practice, refresher sessions and structured longitudinal training are associated with better ultrasound skill retention](reinforcement-associated-with-retention.md) — the general claim this finding bears on, with the studies behind it
+
+- [Task exposure during the retention interval mitigates procedural skill loss](intervening-performance-opportunities-mitigate-decay.md) — the general claim this finding bears on, with the studies behind it
 - [Both groups improved significantly from pre-test to post-test in overall learning trend, except for patient safety attitude](both-groups-overall-progress-except-attitude.md) — related
 - [Residents receiving the SET-CPR booster workshop scored significantly higher than the regular low-dose group on medical task performance, teamwork behavior, patient safety attitude, and time to chest compression initiation at mid-test](set-cpr-booster-mid-test-advantage.md) — related
 - [The SET-CPR group showed a statistically significant decline in medical task performance, team behavior performance, patient safety attitude, and time to deliver defibrillation between mid-test and post-test](set-cpr-skill-decline-mid-to-post.md) — related

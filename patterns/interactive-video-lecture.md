@@ -85,6 +85,14 @@ Ask for three facts when the brief omits them: **what the video must teach** (a 
 | Time is short, or stakes are high (`workplace` certification, graded course) | Keep fewer prompts, but keep the individual follow-up task and score it alone; prompts alone do not certify understanding | untested proposal |
 | `advanced` learners with strong prior knowledge | Use fewer, harder prompts and let learners skip ahead; avoid forced feedback on answers they got right | untested proposal |
 
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do questions or prompts built into a video lesson improve learning over only watching it?* [Questions interpolated between video lecture segments improve subsequent test performance and reduce mind wandering](../claims/interpolated-questions-improve-video-learning.md) [+M]
+- *Does a video lose its advantage when the alternative lets learners do more?* [Video benefits learning only when its interactivity matches or exceeds the comparison condition](../claims/video-benefit-depends-on-relative-interactivity.md) [~M]
+- *Do learners score as well after a recorded lecture as after the same lecture live?* [Live and video lectures produce statistically indistinguishable exam performance across the complete clinical medical-exam content](../claims/video-live-lectures-equal-exam-performance.md) [~M]
+
 ## Elements and limits
 
 [Lectures](../elements/lectures.md), [Retrieval Practice](../elements/retrieval-practice.md), [Immediate Feedback](../elements/immediate-feedback.md) and [Guided Practice](../elements/guided-practice.md) are the phase elements. Related elements: [pre-class video/lecture](../elements/pre-class-videolecture.md), [video prompts](../elements/video-prompts.md), [discussion prompt](../elements/discussion-prompt.md), [application of knowledge](../elements/application-of-knowledge.md), [provide guidance](../elements/provide-guidance.md) and [practice](../elements/practice.md). Principles it draws on: [Segmenting](../principles/segmenting.md), [Chunking](../principles/chunking.md), [Active Learning](../principles/active-learning.md), [Flipped Learning](../principles/flipped-learning.md) and [Prompted Self-Explanation](../principles/prompted-self-explanation.md).

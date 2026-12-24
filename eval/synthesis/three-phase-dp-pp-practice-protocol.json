@@ -47,6 +47,14 @@
         [
           "automatization-requires-practice-consistent-environment",
           "+"
+        ],
+        [
+          "traditional-instruction-gains-production-only",
+          "+"
+        ],
+        [
+          "processing-instruction-gains-comprehension-and-production",
+          "-"
         ]
       ]
     }

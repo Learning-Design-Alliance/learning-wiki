@@ -43,8 +43,9 @@ Parallel-group RCT with 138 evaluable predoctoral dental students randomly assig
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Meta-analysis finds resident performance from tiered and pass/fail clerkship systems not statistically significantly different across overall performance, learning ability, work habits, personal evaluations and educational evaluation](meta-analysis-no-resident-performance-difference-tiered-pf.md) — the general claim this finding bears on, with the studies behind it
 - [In course 3 (Fränkel functional regulator type 3), the 15-point grading group produced significantly better appliances than the pass/fail group (p = 0.0222)](course3-15-point-grading-significant-better-appliance-quality.md) — reports the opposite
 - [No statistically significant difference between grading systems in courses 1 and 2](no-significant-grading-difference-courses-1-and-2.md) — a narrower finding that bears on this claim
 - [Female participants outperformed males in appliance quality across all three courses (p = 0.0207)](female-students-better-orthodontic-appliance-quality.md) — related

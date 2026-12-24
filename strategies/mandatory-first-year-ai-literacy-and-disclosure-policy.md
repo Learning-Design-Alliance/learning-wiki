@@ -39,7 +39,7 @@ The review's roadmap for university administrators rests on four recommendations
 ## Claims
 
 - [Higher AI-literacy is associated with lower propensity for academic dishonesty among undergraduates](../claims/ai-literacy-negatively-correlated-with-academic-dishonesty.md) [+W]
-- [Covert AI use is widespread: most students use AI for brainstorming but very few disclose it to teachers, leaving skill growth unobserved](../claims/covert-ai-use-disclosure-gap-undergraduates.md) [+W]
+- [Survey figures cited in one review say 70% of students use AI for brainstorming but only 12% of them tell their teachers](../claims/covert-ai-use-disclosure-gap-undergraduates.md) [+W]
 - [A majority of undergraduate students use GenAI tools with little or no formal institutional guidance on ethical and effective AI use](../claims/undergraduates-use-genai-without-institutional-guidance.md) [+W]
 - [AI-detection tools produce false positives, particularly for non-native English speakers, and detection-only governance erodes student-teacher trust](../claims/ai-detection-tools-false-positives-erode-trust.md) [+W]
 

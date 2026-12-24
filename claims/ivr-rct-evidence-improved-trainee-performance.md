@@ -48,7 +48,7 @@ The article's own narrative summary of prior iVR trials in orthopaedic education
 - [Time to complete the operating room set-up tasks did not differ between IVR and e-learning groups](no-time-difference-ivr-e-learning-setup.md) — related
 - [IVR headset training produces better (lower) overall set-up scores than e-learning for robot-naive learners in operating room configuration of the CMR Versius](ivr-beats-e-learning-robot-setup-overall-score.md) — related
 - [IVR-trained participants self-assessed their performance more accurately than e-learning participants](ivr-accurate-self-assessment-confidence.md) — related
-- [Simulation-based training translates laparoscopic surgical skills to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — related
+- [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — related
 - [iVR training immediately preceded successful real-operative SCFE revision by a PGY-5 trainee, the first reported direct patient care after iVR](ivr-to-or-immediate-skill-transfer-case.md) — a narrower finding that bears on this claim
 - [Simulation-based training with the McGill Laparoscopic Inguinal Hernia Simulator improved operating-room GOALS-GH scores by a mean of 3.4 points in a randomised trial](mcgill-lihs-simulation-improves-goals-gh-scores.md) — related
 - [IVR-trained participants performed tasks independently more frequently and required less physical assistance than e-learning participants](ivr-independent-performance-physical-assistance.md) — related

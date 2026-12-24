@@ -43,8 +43,9 @@ Post-test comparison in a semester experiment in which students were randomly di
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Project-based learning raises achievement on average in a meta-analysis and slightly in one large US trial, but a large English trial found no reliable effect](project-based-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [PBL students gained more from pre- to post-test in conceptual understanding and problem-solving than lecture-taught controls (19.9 versus 6.6 points)](pbl-physics-large-gains-conceptual-problem-solving.md) — a broader claim this one bears on
 - [Integrating the Medical Cloud Dictionary with PBL yielded significantly higher overall module scores than traditional PBL](mcd-pbl-higher-overall-scores.md) — related
 - [In a randomized trial of physiotherapy students, AI-supported PBL produced greater two-week knowledge retention than traditional PBL, with a very large within-group effect from post-test to follow-up (Cohen's d = 3.14)](ai-pbl-greater-knowledge-retention-two-weeks.md) — related

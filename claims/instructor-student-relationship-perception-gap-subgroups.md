@@ -50,5 +50,5 @@ Exploratory analyses with classroom fixed effects controlling for prior achievem
 ## Related Claims
 - [Student and instructor perceptions of the ISR both predict college course grades, with instructor perceptions more robustly predictive](isr-perceptions-predict-college-course-grades.md) — related
 - [ISR perceptions predict objectively graded final exam performance, and instructor ISR perceptions predict subsequent-semester reenrollment](isr-perceptions-predict-final-exams-and-persistence.md) — related
-- [White teachers' deficit thinking about Black students produces a negative campus racial climate and unfriendly teacher-student relationships](deficit-thinking-negative-climate-relationships.md) — related
+- [One review argues that White teachers' deficit thinking about Black students leads to a negative campus racial climate and unfriendly teacher-student relationships](deficit-thinking-negative-climate-relationships.md) — related
 - [The similarity intervention produced no detectable effects on college instructor-student relationships, course grades, objectively graded final exams, or persistence](similarity-intervention-null-on-isr-grades-exams-persistence.md) — related

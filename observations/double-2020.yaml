@@ -1,0 +1,1294 @@
+# Double, McGrane & Hopfenbeck (2020): meta-analysis of control-group studies of
+# peer assessment and academic performance (54 studies, 141 effect sizes).
+#
+# Sub-group estimates contrast a peer-assessment stratum with every comparison
+# condition pooled; the meta-regression b values are separate observations.
+# Where the prose rounds or prints a figure differently from Table 3 (teacher
+# assessment .28 vs 0.27, single occasion .19 vs 0.2, far transfer .21 vs 0.2),
+# the prose figure is recorded and the note says so. SE, k and I2 for sub-groups
+# come from Table 3. The article says 55 articles met the criteria and the
+# abstract 54 studies; the search text gives 37 ancestry records, Figure 2 gives 7.
+
+schema_version: 2
+study:
+  key: double-2020
+  citation: 'Double, K. S., McGrane, J. A., & Hopfenbeck, T. N. (2020). The impact of peer assessment
+    on academic performance: A meta-analysis of control group studies. Educational Psychology Review,
+    32(2), 481–509.'
+  doi: 10.1007/s10648-019-09510-3
+  design:
+    family: meta-analysis
+    design_detail: Meta-analysis of experimental and quasi-experimental studies with a control group.
+      Meta-regressions run separately for each moderator, reported beside sub-group analyses, with and
+      without education level as a covariate.
+  synthesis:
+    model: Random effects, multi-level meta-analysis with robust variance estimation (robumeta), correlated
+      effects, rho = .8
+    heterogeneity_statistic: I2
+    search:
+      databases:
+      - PsycInfo
+      - Google Scholar
+      - ERIC
+      date_range: Searched 8 June 2018; no publication-date filter
+      records_screened: 3736
+      records_included: 55
+    inclusion:
+    - Examines the effect of peer assessment, distinguishable from peer coaching or tutoring
+    - Has a comparison group, passive or active
+    - Non-self-reported measure of academic performance
+    - Educational context, any level
+    - Sufficient data for an effect size
+    - Written in English
+    exclusion:
+    - Pre-post designs without a control or comparison group
+    data_handling:
+    - Hedges' g, adjusted for pre-intervention differences where data allowed
+    - Two effect sizes (g = 2.06 and 1.91) removed as outliers by the outlier labelling rule
+    - Summative measures preferred over individual trait measures
+    attempted_but_precluded:
+    - analysis: Sub-group analysis by assessment role (assessor, assessee, both)
+      reason: Extremely small number of studies where participants did not act as both
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: peer-assessment-improves-performance
+  bearing: supports
+  anchor: double-et-al-2020
+- claim: peer-assessment-structured-criteria-improve-learning
+  bearing: supports
+  anchor: double-et-al-2020
+evidence_base:
+  unit: studies
+  size:
+    value: 54
+    unit: studies
+  additional_sizes:
+  - value: 141
+    unit: effect-sizes
+    note: effect sizes analysed, after two outliers were removed
+  - value: 143
+    unit: effect-sizes
+    note: effect sizes found before outlier removal
+  - value: 55
+    unit: reports
+    note: articles meeting the inclusion criteria; the abstract gives 54 studies
+  population:
+    description: Primary, secondary and tertiary students in the included studies. The article prints
+      no total number of participants; only 18.5% of studies recorded mean age.
+    age_or_stage: Primary school to graduate school
+    age: unreported
+  context:
+    setting: Educational settings, any subject; writing is the most common subject (40.74% of studies
+      in Table 1)
+  variation:
+  - dimension: Education level
+    distribution: 29 tertiary, 13 secondary, 11 primary studies
+  - dimension: Allocation
+    distribution: 41 studies by classroom, 11 by individual, 2 by year or semester
+  - dimension: Publication type
+    distribution: 43 journal, 8 dissertation, 2 report, 1 conference
+  - dimension: Role
+    distribution: 49 studies both assessor and assessee, 4 reviewer only, 2 reviewee only
+  arms:
+  - id: peer-assessment
+    description: 'Any peer-assessment intervention: students assess peers, are assessed by them, or both,
+      with task-relevant feedback communicated in writing, verbally or online.'
+    elements:
+    - term: peer assessment
+      anchors:
+      - elements/peer-assessment
+  - id: no-assessment
+    description: Comparison groups with no additional assessment, often typical instruction; includes
+      two reader-control studies, revision-only controls, and studies where both groups received teacher
+      assessment.
+    size:
+      value: 23
+      unit: studies
+  - id: teacher-assessment
+    description: Comparison groups for which the study specifically refers to teacher feedback.
+    size:
+      value: 31
+      unit: studies
+  - id: self-assessment
+    description: Comparison groups with an explicit self-assessment activity such as self-grading.
+    size:
+      value: 10
+      unit: studies
+  - id: pa-primary
+    description: Peer-assessment stratum. Primary school students.
+    size:
+      value: 11
+      unit: studies
+  - id: pa-secondary
+    description: Peer-assessment stratum. Secondary school students.
+    size:
+      value: 13
+      unit: studies
+  - id: pa-tertiary
+    description: Peer-assessment stratum. Tertiary students (undergraduate and graduate).
+    size:
+      value: 29
+      unit: studies
+  - id: pa-structured
+    description: Peer-assessment stratum. A specific rubric, assessment script or scoring system was given
+      to the assessors.
+    size:
+      value: 45
+      unit: studies
+  - id: pa-freeform
+    description: Peer-assessment stratum. Only basic instructions given; no specific script or rubric.
+    size:
+      value: 9
+      unit: studies
+  - id: pa-multiple
+    description: Peer-assessment stratum. Peer assessment on more than one occasion.
+    size:
+      value: 34
+      unit: studies
+  - id: pa-single
+    description: Peer-assessment stratum. Peer assessment on a single occasion.
+    size:
+      value: 21
+      unit: studies
+  - id: pa-online
+    description: Peer-assessment stratum. Peer assessment carried out online.
+    size:
+      value: 22
+      unit: studies
+  - id: pa-offline
+    description: Peer-assessment stratum. Peer assessment carried out offline.
+    size:
+      value: 33
+      unit: studies
+  - id: pa-individual
+    description: Peer-assessment stratum. Participants allocated to condition at the student level.
+    size:
+      value: 11
+      unit: studies
+  - id: pa-tertiary-grading
+    description: Peer-assessment stratum. Tertiary students, peer feedback including a grade.
+  - id: pa-near
+    description: Peer-assessment stratum. The peer-assessed task had the same or a very similar format
+      to the performance measure.
+    size:
+      value: 23
+      unit: studies
+  - id: pa-far
+    description: Peer-assessment stratum. The peer-assessed task had a different form from the performance
+      measure.
+    size:
+      value: 18
+      unit: studies
+comparisons:
+- id: pa-vs-all
+  kind: between-groups
+  index_arm: peer-assessment
+  reference_arm:
+  - no-assessment
+  - teacher-assessment
+  - self-assessment
+  description: Peer assessment against every comparison condition pooled.
+- id: pa-vs-none
+  kind: between-groups
+  index_arm: peer-assessment
+  reference_arm: no-assessment
+  description: Peer assessment against no assessment.
+- id: pa-vs-teacher
+  kind: between-groups
+  index_arm: peer-assessment
+  reference_arm: teacher-assessment
+  description: Peer assessment against teacher assessment.
+- id: pa-vs-self
+  kind: between-groups
+  index_arm: peer-assessment
+  reference_arm: self-assessment
+  description: Peer assessment against self-assessment.
+- id: pa-primary-vs-all
+  kind: between-groups
+  index_arm: pa-primary
+  reference_arm:
+  - no-assessment
+  - teacher-assessment
+  - self-assessment
+  description: Sub-group analysis. Primary school students. Peer assessment against every comparison condition
+    pooled.
+- id: pa-secondary-vs-all
+  kind: between-groups
+  index_arm: pa-secondary
+  reference_arm:
+  - no-assessment
+  - teacher-assessment
+  - self-assessment
+  description: Sub-group analysis. Secondary school students. Peer assessment against every comparison
+    condition pooled.
+- id: pa-tertiary-vs-all
+  kind: between-groups
+  index_arm: pa-tertiary
+  reference_arm:
+  - no-assessment
+  - teacher-assessment
+  - self-assessment
+  description: Sub-group analysis. Tertiary students (undergraduate and graduate). Peer assessment against
+    every comparison condition pooled.
+- id: pa-structured-vs-all
+  kind: between-groups
+  index_arm: pa-structured
+  reference_arm:
+  - no-assessment
+  - teacher-assessment
+  - self-assessment
+  description: Sub-group analysis. A specific rubric, assessment script or scoring system was given to
+    the assessors. Peer assessment against every comparison condition pooled.
+- id: pa-freeform-vs-all
+  kind: between-groups
+  index_arm: pa-freeform
+  reference_arm:
+  - no-assessment
+  - teacher-assessment
+  - self-assessment
+  description: Sub-group analysis. Only basic instructions given; no specific script or rubric. Peer assessment
+    against every comparison condition pooled.
+- id: pa-multiple-vs-all
+  kind: between-groups
+  index_arm: pa-multiple
+  reference_arm:
+  - no-assessment
+  - teacher-assessment
+  - self-assessment
+  description: Sub-group analysis. Peer assessment on more than one occasion. Peer assessment against
+    every comparison condition pooled.
+- id: pa-single-vs-all
+  kind: between-groups
+  index_arm: pa-single
+  reference_arm:
+  - no-assessment
+  - teacher-assessment
+  - self-assessment
+  description: Sub-group analysis. Peer assessment on a single occasion. Peer assessment against every
+    comparison condition pooled.
+- id: pa-online-vs-all
+  kind: between-groups
+  index_arm: pa-online
+  reference_arm:
+  - no-assessment
+  - teacher-assessment
+  - self-assessment
+  description: Sub-group analysis. Peer assessment carried out online. Peer assessment against every comparison
+    condition pooled.
+- id: pa-offline-vs-all
+  kind: between-groups
+  index_arm: pa-offline
+  reference_arm:
+  - no-assessment
+  - teacher-assessment
+  - self-assessment
+  description: Sub-group analysis. Peer assessment carried out offline. Peer assessment against every
+    comparison condition pooled.
+- id: pa-individual-vs-all
+  kind: between-groups
+  index_arm: pa-individual
+  reference_arm:
+  - no-assessment
+  - teacher-assessment
+  - self-assessment
+  description: Sub-group analysis. Participants allocated to condition at the student level. Peer assessment
+    against every comparison condition pooled.
+- id: pa-tertiary-grading-vs-all
+  kind: between-groups
+  index_arm: pa-tertiary-grading
+  reference_arm:
+  - no-assessment
+  - teacher-assessment
+  - self-assessment
+  description: Sub-group analysis. Tertiary students, peer feedback including a grade. Peer assessment
+    against every comparison condition pooled.
+- id: pa-near-vs-all
+  kind: between-groups
+  index_arm: pa-near
+  reference_arm:
+  - no-assessment
+  - teacher-assessment
+  - self-assessment
+  description: Sub-group analysis. The peer-assessed task had the same or a very similar format to the
+    performance measure. Peer assessment against every comparison condition pooled.
+- id: pa-far-vs-all
+  kind: between-groups
+  index_arm: pa-far
+  reference_arm:
+  - no-assessment
+  - teacher-assessment
+  - self-assessment
+  description: Sub-group analysis. The peer-assessed task had a different form from the performance measure.
+    Peer assessment against every comparison condition pooled.
+- id: structured-vs-freeform
+  kind: other
+  index_arm: pa-structured
+  reference_arm: pa-freeform
+  description: Meta-regression contrast between studies with structured and with freeform peer assessment.
+- id: single-vs-multiple
+  kind: other
+  index_arm: pa-single
+  reference_arm: pa-multiple
+  description: Meta-regression contrast between studies with one and with several peer-assessment occasions.
+- id: online-vs-offline
+  kind: other
+  index_arm: pa-online
+  reference_arm: pa-offline
+  description: Meta-regression contrast between studies with online and offline peer assessment.
+- id: near-vs-far
+  kind: other
+  index_arm: pa-near
+  reference_arm: pa-far
+  description: Meta-regression contrast between studies with near and far transfer from the assessed task
+    to the performance measure.
+- id: teacher-vs-none-control
+  kind: other
+  index_arm: teacher-assessment
+  reference_arm: no-assessment
+  description: 'Meta-regression contrast: how the peer-assessment effect differs when the control is teacher
+    assessment and not no assessment.'
+- id: coding
+  kind: none
+  description: Agreement between the two coders on study features; no contrast.
+observations:
+- id: overall
+  sample:
+    value: 54
+    unit: studies
+  comparison_ref: pa-vs-all
+  outcome:
+    construct: Academic performance
+    source_language: academic performance
+    measure: Non-self-reported academic performance in the primary studies (e.g. test performance, essay
+      writing, practical skills)
+    scale: Hedges' g, positive values favour peer assessment
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-intervention performance measure; timing not analysed
+  result:
+    measure_type: hedges_g
+    estimate: 0.31
+    standard_error: 0.06
+    ci_lower: 0.18
+    ci_upper: 0.44
+    interval_type: confidence
+    p_value: < .001
+    k:
+      value: 141
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 81.08
+      unit: percent
+    model: Random-effects multilevel model with robust variance estimation (rho = .8)
+    publication_bias:
+      method: Funnel plots and Egger-type test (standard error as predictor in a meta-regression)
+      p_value: '.226'
+      finding: Not significant (b = .886); the authors judged the risk of publication bias to be low.
+    note: Two outlying effect sizes (g = 2.06 and 1.91) were removed first.
+  moderators:
+    reported:
+    - variable: education level
+      relationship: No significant difference between primary, secondary and tertiary students.
+      source_quote: there was no significant difference in effect size as a function of education level
+    - variable: grading by education level
+      relationship: Including a grade mattered more for tertiary students than for primary and secondary
+        students (b = .395, 95% CI .06 to .73).
+      source_quote: significant interaction effect between grading in tertiary students and the average
+        effect of grading in primary and secondary students (b = .395, 95% CI .06 to .73, p = .022)
+    - variable: subject area
+      relationship: Writing did not differ from other subjects.
+      source_quote: the effect of peer assessment did not differ between writing (g= .30,p= .001) and
+        other subject areas (g=.31,p= .002)
+    - variable: anonymity
+      relationship: Anonymous and identified peer assessment did not differ.
+      source_quote: There was no significant difference in terms of effect size between studies where
+        peer assessment was anonymised
+    - variable: allocation
+      relationship: Studies allocating individual students did not differ from those allocating classes.
+      source_quote: Studies that allocated participants to experimental condition at the student level
+        (g =.21,p = .14) did not differ from those that allocated condition at the classroom/semester
+        level
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: there was a significant positive effect of peer assessment on academic performance (g
+    = 0.31, SE = .06, 95% CI = .18 to .44, p < .001).
+  source_location: Results, Overall Meta-analysis; I2 in the same paragraph
+- id: vs-no-assessment
+  sample:
+    value: 23
+    unit: studies
+  comparison_ref: pa-vs-none
+  outcome:
+    construct: Academic performance
+    source_language: academic performance
+    measure: Non-self-reported academic performance in the primary studies (e.g. test performance, essay
+      writing, practical skills)
+    scale: Hedges' g, positive values favour peer assessment
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-intervention performance measure; timing not analysed
+  result:
+    measure_type: hedges_g
+    estimate: 0.31
+    standard_error: 0.1
+    p_value: '.004'
+    k:
+      value: 59
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 78.02
+      unit: percent
+    model: Random-effects multilevel model with robust variance estimation (rho = .8)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: peer assessment had a moderate positive effect compared to no assessment controls (g=.31,
+    p = .004)
+  source_location: Results, Comparison Group; SE, k and I2 from Table 3 (sub-groups analysis)
+- id: vs-teacher-assessment
+  sample:
+    value: 31
+    unit: studies
+  comparison_ref: pa-vs-teacher
+  outcome:
+    construct: Academic performance
+    source_language: academic performance
+    measure: Non-self-reported academic performance in the primary studies (e.g. test performance, essay
+      writing, practical skills)
+    scale: Hedges' g, positive values favour peer assessment
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-intervention performance measure; timing not analysed
+  result:
+    measure_type: hedges_g
+    estimate: 0.28
+    standard_error: 0.09
+    p_value: '.007'
+    k:
+      value: 65
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 83.82
+      unit: percent
+    model: Random-effects multilevel model with robust variance estimation (rho = .8)
+    note: The abstract and the prose print g = .28; Table 3 prints 0.27 for the same sub-group.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: and teacher assessment (g=.28, p = .007) and was not significantly different compared
+    with self-assessment (g=.23, p = .209)
+  source_location: Results, Comparison Group; SE, k and I2 from Table 3 (sub-groups analysis)
+- id: vs-self-assessment
+  sample:
+    value: 10
+    unit: studies
+  comparison_ref: pa-vs-self
+  outcome:
+    construct: Academic performance
+    source_language: academic performance
+    measure: Non-self-reported academic performance in the primary studies (e.g. test performance, essay
+      writing, practical skills)
+    scale: Hedges' g, positive values favour peer assessment
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-intervention performance measure; timing not analysed
+  result:
+    measure_type: hedges_g
+    estimate: 0.23
+    standard_error: 0.17
+    p_value: '.209'
+    k:
+      value: 16
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 74.57
+      unit: percent
+    model: Random-effects multilevel model with robust variance estimation (rho = .8)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: was not significantly different compared with self-assessment (g=.23, p = .209)
+  source_location: Results, Comparison Group; SE, k and I2 from Table 3 (sub-groups analysis)
+- id: control-teacher-vs-none
+  comparison_ref: teacher-vs-none-control
+  outcome:
+    construct: Academic performance
+    source_language: academic performance
+    measure: Non-self-reported academic performance in the primary studies (e.g. test performance, essay
+      writing, practical skills)
+    scale: Hedges' g, positive values favour peer assessment
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-intervention performance measure; timing not analysed
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.02
+    standard_error: 0.14
+    ci_lower: -0.26
+    ci_upper: 0.31
+    interval_type: confidence
+    p_value: '.865'
+    model: Meta-regression, one moderator at a time, robust variance estimation; b in g units
+    note: Table 4 prints p = .864.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: unreported
+  source_quote: the effect size was not significantly different when comparing peer assessment with teacher
+    assessment, than when comparing peer assessment with no assessment
+  source_location: Results, Comparison Group; Table 4, row Teacher
+- id: g-primary
+  sample:
+    value: 11
+    unit: studies
+  comparison_ref: pa-primary-vs-all
+  outcome:
+    construct: Academic performance
+    source_language: academic performance
+    measure: Non-self-reported academic performance in the primary studies (e.g. test performance, essay
+      writing, practical skills)
+    scale: Hedges' g, positive values favour peer assessment
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-intervention performance measure; timing not analysed
+  result:
+    measure_type: hedges_g
+    estimate: 0.41
+    standard_error: 0.12
+    p_value: '.006'
+    k:
+      value: 35
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 68.36
+      unit: percent
+    model: Random-effects multilevel model with robust variance estimation (rho = .8)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: secondary students (g=.44, p < .001) and primary school students (g=.41, p = .006) and
+    smaller for tertiary students (g = .21, p =.043).
+  source_location: Results; SE, k and I2 from Table 3 (sub-groups analysis)
+- id: g-secondary
+  sample:
+    value: 13
+    unit: studies
+  comparison_ref: pa-secondary-vs-all
+  outcome:
+    construct: Academic performance
+    source_language: academic performance
+    measure: Non-self-reported academic performance in the primary studies (e.g. test performance, essay
+      writing, practical skills)
+    scale: Hedges' g, positive values favour peer assessment
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-intervention performance measure; timing not analysed
+  result:
+    measure_type: hedges_g
+    estimate: 0.44
+    standard_error: 0.1
+    p_value: < .001
+    k:
+      value: 22
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 69.7
+      unit: percent
+    model: Random-effects multilevel model with robust variance estimation (rho = .8)
+    note: Table 3 prints p = 0.001.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: secondary students (g=.44, p < .001) and primary school students (g=.41, p = .006) and
+    smaller for tertiary students (g = .21, p =.043).
+  source_location: Results; SE, k and I2 from Table 3 (sub-groups analysis)
+- id: g-tertiary
+  sample:
+    value: 29
+    unit: studies
+  comparison_ref: pa-tertiary-vs-all
+  outcome:
+    construct: Academic performance
+    source_language: academic performance
+    measure: Non-self-reported academic performance in the primary studies (e.g. test performance, essay
+      writing, practical skills)
+    scale: Hedges' g, positive values favour peer assessment
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-intervention performance measure; timing not analysed
+  result:
+    measure_type: hedges_g
+    estimate: 0.21
+    standard_error: 0.1
+    p_value: '.043'
+    k:
+      value: 83
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 85.17
+      unit: percent
+    model: Random-effects multilevel model with robust variance estimation (rho = .8)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: secondary students (g=.44, p < .001) and primary school students (g=.41, p = .006) and
+    smaller for tertiary students (g = .21, p =.043).
+  source_location: Results; SE, k and I2 from Table 3 (sub-groups analysis)
+- id: g-tertiary-grading
+  comparison_ref: pa-tertiary-grading-vs-all
+  outcome:
+    construct: Academic performance
+    source_language: academic performance
+    measure: Non-self-reported academic performance in the primary studies (e.g. test performance, essay
+      writing, practical skills)
+    scale: Hedges' g, positive values favour peer assessment
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-intervention performance measure; timing not analysed
+  result:
+    measure_type: hedges_g
+    estimate: 0.55
+    p_value: '.009'
+    model: Random-effects multilevel model with robust variance estimation (rho = .8)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: unreported
+  source_quote: grading was beneficial for academic performance in tertiary students (g=.55,p= .009),
+    but not secondary ... school students (g=.002, p = .991) or primary school students (g = − .08, p
+    = .762).
+  source_location: Results, Peer Assessment Type (follow-up sub-groups analysis)
+- id: g-structured
+  sample:
+    value: 45
+    unit: studies
+  comparison_ref: pa-structured-vs-all
+  outcome:
+    construct: Academic performance
+    source_language: academic performance
+    measure: Non-self-reported academic performance in the primary studies (e.g. test performance, essay
+      writing, practical skills)
+    scale: Hedges' g, positive values favour peer assessment
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-intervention performance measure; timing not analysed
+  result:
+    measure_type: hedges_g
+    estimate: 0.29
+    standard_error: 0.07
+    p_value: < .001
+    k:
+      value: 112
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 82.28
+      unit: percent
+    model: Random-effects multilevel model with robust variance estimation (rho = .8)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: where no specific script or rubric was given (g =.42,p = .030) compared to those where
+    a specific script or rubric was provided (g =.29,p < .001); b = − .13, 95% CI − .51 to .25, p = .455.
+  source_location: Results; SE, k and I2 from Table 3 (sub-groups analysis)
+- id: g-freeform
+  sample:
+    value: 9
+    unit: studies
+  comparison_ref: pa-freeform-vs-all
+  outcome:
+    construct: Academic performance
+    source_language: academic performance
+    measure: Non-self-reported academic performance in the primary studies (e.g. test performance, essay
+      writing, practical skills)
+    scale: Hedges' g, positive values favour peer assessment
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-intervention performance measure; timing not analysed
+  result:
+    measure_type: hedges_g
+    estimate: 0.42
+    standard_error: 0.16
+    p_value: '.030'
+    k:
+      value: 29
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 68.68
+      unit: percent
+    model: Random-effects multilevel model with robust variance estimation (rho = .8)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: where no specific script or rubric was given (g =.42,p = .030) compared to those where
+    a specific script or rubric was provided (g =.29,p < .001); b = − .13, 95% CI − .51 to .25, p = .455.
+  source_location: Results; SE, k and I2 from Table 3 (sub-groups analysis)
+- id: structured-vs-freeform-b
+  comparison_ref: structured-vs-freeform
+  outcome:
+    construct: Academic performance
+    source_language: academic performance
+    measure: Non-self-reported academic performance in the primary studies (e.g. test performance, essay
+      writing, practical skills)
+    scale: Hedges' g, positive values favour peer assessment
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-intervention performance measure; timing not analysed
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.13
+    standard_error: 0.17
+    ci_lower: -0.51
+    ci_upper: 0.25
+    interval_type: confidence
+    p_value: '.455'
+    model: Meta-regression, one moderator at a time, robust variance estimation; b in g units
+    note: The authors note there were few freeform studies (n = 9, k = 29); unchanged with education level
+      controlled.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: unreported
+  source_quote: where no specific script or rubric was given (g =.42,p = .030) compared to those where
+    a specific script or rubric was provided (g =.29,p < .001); b = − .13, 95% CI − .51 to .25, p = .455.
+  source_location: Results, Freeform; SE from Table 4 (meta-regressions)
+- id: g-multiple
+  sample:
+    value: 34
+    unit: studies
+  comparison_ref: pa-multiple-vs-all
+  outcome:
+    construct: Academic performance
+    source_language: academic performance
+    measure: Non-self-reported academic performance in the primary studies (e.g. test performance, essay
+      writing, practical skills)
+    scale: Hedges' g, positive values favour peer assessment
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-intervention performance measure; timing not analysed
+  result:
+    measure_type: hedges_g
+    estimate: 0.37
+    standard_error: 0.07
+    p_value: < .001
+    k:
+      value: 98
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 81.28
+      unit: percent
+    model: Random-effects multilevel model with robust variance estimation (rho = .8)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: performed just a single time (g = .19, p = .103) did not differ significantly from those
+    where it was performed multiple times (g = .37, p < .001); b = -.17, 95% CI − .45 to .11, p = .223.
+  source_location: Results; SE, k and I2 from Table 3 (sub-groups analysis)
+- id: g-single
+  sample:
+    value: 21
+    unit: studies
+  comparison_ref: pa-single-vs-all
+  outcome:
+    construct: Academic performance
+    source_language: academic performance
+    measure: Non-self-reported academic performance in the primary studies (e.g. test performance, essay
+      writing, practical skills)
+    scale: Hedges' g, positive values favour peer assessment
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-intervention performance measure; timing not analysed
+  result:
+    measure_type: hedges_g
+    estimate: 0.19
+    standard_error: 0.11
+    p_value: '.103'
+    k:
+      value: 43
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 80.69
+      unit: percent
+    model: Random-effects multilevel model with robust variance estimation (rho = .8)
+    note: Table 3 prints g = 0.2.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: performed just a single time (g = .19, p = .103) did not differ significantly from those
+    where it was performed multiple times (g = .37, p < .001); b = -.17, 95% CI − .45 to .11, p = .223.
+  source_location: Results; SE, k and I2 from Table 3 (sub-groups analysis)
+- id: single-vs-multiple-b
+  comparison_ref: single-vs-multiple
+  outcome:
+    construct: Academic performance
+    source_language: academic performance
+    measure: Non-self-reported academic performance in the primary studies (e.g. test performance, essay
+      writing, practical skills)
+    scale: Hedges' g, positive values favour peer assessment
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-intervention performance measure; timing not analysed
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.17
+    standard_error: 0.14
+    ci_lower: -0.45
+    ci_upper: 0.11
+    interval_type: confidence
+    p_value: '.223'
+    model: Meta-regression, one moderator at a time, robust variance estimation; b in g units
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: unreported
+  source_quote: performed just a single time (g = .19, p = .103) did not differ significantly from those
+    where it was performed multiple times (g = .37, p < .001); b = -.17, 95% CI − .45 to .11, p = .223.
+  source_location: Results, Frequency; SE from Table 4 (meta-regressions)
+- id: g-online
+  sample:
+    value: 22
+    unit: studies
+  comparison_ref: pa-online-vs-all
+  outcome:
+    construct: Academic performance
+    source_language: academic performance
+    measure: Non-self-reported academic performance in the primary studies (e.g. test performance, essay
+      writing, practical skills)
+    scale: Hedges' g, positive values favour peer assessment
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-intervention performance measure; timing not analysed
+  result:
+    measure_type: hedges_g
+    estimate: 0.38
+    standard_error: 0.12
+    p_value: '.003'
+    k:
+      value: 39
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 83.46
+      unit: percent
+    model: Random-effects multilevel model with robust variance estimation (rho = .8)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: Studies where peer assessment was online (g =.38,p = .003) did not differ from studies
+    where assessment was offline (g =.24,p = .004); b = .16, 95% CI − .10to.42,p = .215.
+  source_location: Results; SE, k and I2 from Table 3 (sub-groups analysis)
+- id: g-offline
+  sample:
+    value: 33
+    unit: studies
+  comparison_ref: pa-offline-vs-all
+  outcome:
+    construct: Academic performance
+    source_language: academic performance
+    measure: Non-self-reported academic performance in the primary studies (e.g. test performance, essay
+      writing, practical skills)
+    scale: Hedges' g, positive values favour peer assessment
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-intervention performance measure; timing not analysed
+  result:
+    measure_type: hedges_g
+    estimate: 0.24
+    standard_error: 0.08
+    p_value: '.004'
+    k:
+      value: 102
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 80.18
+      unit: percent
+    model: Random-effects multilevel model with robust variance estimation (rho = .8)
+    note: Table 1 counts 32 offline studies, Table 3 counts 33.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: Studies where peer assessment was online (g =.38,p = .003) did not differ from studies
+    where assessment was offline (g =.24,p = .004); b = .16, 95% CI − .10to.42,p = .215.
+  source_location: Results; SE, k and I2 from Table 3 (sub-groups analysis)
+- id: online-vs-offline-b
+  comparison_ref: online-vs-offline
+  outcome:
+    construct: Academic performance
+    source_language: academic performance
+    measure: Non-self-reported academic performance in the primary studies (e.g. test performance, essay
+      writing, practical skills)
+    scale: Hedges' g, positive values favour peer assessment
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-intervention performance measure; timing not analysed
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.16
+    standard_error: 0.13
+    ci_lower: -0.1
+    ci_upper: 0.42
+    interval_type: confidence
+    p_value: '.215'
+    model: Meta-regression, one moderator at a time, robust variance estimation; b in g units
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: unreported
+  source_quote: Studies where peer assessment was online (g =.38,p = .003) did not differ from studies
+    where assessment was offline (g =.24,p = .004); b = .16, 95% CI − .10to.42,p = .215.
+  source_location: Results, Online; SE from Table 4 (meta-regressions)
+- id: g-near
+  sample:
+    value: 23
+    unit: studies
+  comparison_ref: pa-near-vs-all
+  outcome:
+    construct: Academic performance
+    source_language: academic performance
+    measure: Non-self-reported academic performance in the primary studies (e.g. test performance, essay
+      writing, practical skills)
+    scale: Hedges' g, positive values favour peer assessment
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-intervention performance measure; timing not analysed
+  result:
+    measure_type: hedges_g
+    estimate: 0.42
+    standard_error: 0.08
+    p_value: < .001
+    k:
+      value: 64
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 72.93
+      unit: percent
+    model: Random-effects multilevel model with robust variance estimation (rho = .8)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: There was no significant difference in effect size between studies utilising far transfer
+    (g = .21, p = .124) than those with near (g = .42, p < .001) or no transfer (g = .29, p = .017).
+  source_location: Results; SE, k and I2 from Table 3 (sub-groups analysis)
+- id: g-far
+  sample:
+    value: 18
+    unit: studies
+  comparison_ref: pa-far-vs-all
+  outcome:
+    construct: Academic performance
+    source_language: academic performance
+    measure: Non-self-reported academic performance in the primary studies (e.g. test performance, essay
+      writing, practical skills)
+    scale: Hedges' g, positive values favour peer assessment
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-intervention performance measure; timing not analysed
+  result:
+    measure_type: hedges_g
+    estimate: 0.21
+    standard_error: 0.13
+    p_value: '.124'
+    k:
+      value: 26
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 89.45
+      unit: percent
+    model: Random-effects multilevel model with robust variance estimation (rho = .8)
+    note: Table 3 prints g = 0.2.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: There was no significant difference in effect size between studies utilising far transfer
+    (g = .21, p = .124) than those with near (g = .42, p < .001) or no transfer (g = .29, p = .017).
+  source_location: Results; SE, k and I2 from Table 3 (sub-groups analysis)
+- id: near-vs-far-b
+  comparison_ref: near-vs-far
+  outcome:
+    construct: Academic performance
+    source_language: academic performance
+    measure: Non-self-reported academic performance in the primary studies (e.g. test performance, essay
+      writing, practical skills)
+    scale: Hedges' g, positive values favour peer assessment
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-intervention performance measure; timing not analysed
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.27
+    standard_error: 0.13
+    ci_lower: 0.01
+    ci_upper: 0.52
+    interval_type: confidence
+    p_value: '.042'
+    model: Meta-regression, one moderator at a time, robust variance estimation; b in g units
+    note: The prose says there was no significant difference by transfer; the table row for near against
+      far transfer has an interval that excludes zero. Both are left as printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: unreported
+  source_quote: Near 0.27 0.13 0.01 0.52 0.042
+  source_location: 'Table 4 (meta-regressions), row Transfer: Near (reference: far)'
+- id: g-individual-allocation
+  sample:
+    value: 11
+    unit: studies
+  comparison_ref: pa-individual-vs-all
+  outcome:
+    construct: Academic performance
+    source_language: academic performance
+    measure: Non-self-reported academic performance in the primary studies (e.g. test performance, essay
+      writing, practical skills)
+    scale: Hedges' g, positive values favour peer assessment
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-intervention performance measure; timing not analysed
+  result:
+    measure_type: hedges_g
+    estimate: 0.21
+    standard_error: 0.13
+    p_value: '.14'
+    k:
+      value: 31
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 68.59
+      unit: percent
+    model: Random-effects multilevel model with robust variance estimation (rho = .8)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: Studies that allocated participants to experimental condition at the student level (g
+    =.21,p = .14)
+  source_location: Results, Allocation; SE, k and I2 from Table 3 (sub-groups analysis)
+- id: kappa-freeform
+  comparison_ref: coding
+  outcome:
+    construct: Agreement between coders on whether peer assessment was freeform or structured
+    source_language: inter-rater reliability for the extracted data
+    measure: Two coders, freeform/structured classification of the included studies
+    scale: kappa
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: data extraction
+  result:
+    measure_type: reliability
+    estimate: 0.22
+    reliability:
+      statistic: other
+      over: raters
+      form: kappa between two coders; the article does not name the variant
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: All extracted variable showed at least moderate agreement except for whether the peer
+    assessment was freeform or structured, which showed fair agreement ... Freeform (kappa = .22)
+  source_location: Method, Data Extraction; Table 1
+not_yet_extracted:
+- Sub-groups and meta-regressions by publication type, written comments, dialog, grading, anonymity, subject
+  area and role (Tables 3 and 4).
+- Coder agreement for the other extracted variables (Table 1) and for screening (kappa .78).
+- Moderator results with education level as a covariate, reported mostly as unchanged.

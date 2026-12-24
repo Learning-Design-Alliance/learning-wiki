@@ -82,7 +82,8 @@ Classroom observation study in senior secondary schools coded for traditional, a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teachers typically provide only little explicit support for SRL in their classrooms](teachers-provide-little-explicit-srl-support.md) — the general claim this finding bears on, with the studies behind it
 - [Teachers' direct instructional support is associated with students' use of self-regulation strategies, while autonomy as indirect activation was negatively associated with reading performance](direct-support-strategy-use-autonomy-negative-reading.md) — related
 - [Direct SRL promotion in observed classrooms was dominated by implicit strategy instruction, metacognitive support, and metacognitive reflection, with explicit strategy instruction rare](implicit-strategy-instruction-dominates-direct-srl-promotion.md) — related

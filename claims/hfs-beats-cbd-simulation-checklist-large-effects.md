@@ -44,8 +44,9 @@ Quasi-experimental study of 33 medical interns (HFS n=18, CBD n=15) in a Brazili
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learners taught by simulation outscored problem-based or case-discussion groups on application or simulated-performance tests in three studies, and on a knowledge test in a fourth](simulation-larger-application-gains.md) — the general claim this finding bears on, with the studies behind it
 - [The HFS advantage over CBD did not extend to correct diagnosis and anamnesis checklist items, which the authors attribute to reliance on theoretical knowledge](hfs-advantage-limited-diagnosis-anamnesis-items.md) — possibly the same claim (merge candidate)
 - [The review reports that high-fidelity simulation outperformed case-based discussion for clinical reasoning and leadership in paediatric emergencies](hfs-superior-case-based-discussion-reasoning.md) — a broader claim this one bears on
 - [Both high-fidelity simulation and case-based discussion increased medical students' self-confidence, with no significant difference between groups](hfs-cbd-equal-self-confidence-gains.md) — related

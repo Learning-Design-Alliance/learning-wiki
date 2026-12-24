@@ -43,8 +43,9 @@ Retention test in the same cross-over study of 93 students, analysed per the pre
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Two weeks after the course, live and video CCD formats no longer differ but both outperform printed cases on clinical reasoning](delayed-post-test-live-video-beat-paper.md) — the general claim this finding bears on, with the studies behind it
 - [Repeated video-based key feature testing yields higher short-term clinical reasoning performance than text-based testing in medical students](video-key-feature-testing-superior-short-term.md) — related
 - [A marginal exam advantage for deep-processing over shallow-processing prompts was gone at a 5-month follow-up](deep-prompt-advantage-fades-at-follow-up.md) — related
 - [Video-assisted reflection after simulation produces similar airway skill gains to recall-assisted reflection but better retention at 1 month](var-better-retention-than-rar.md) — related

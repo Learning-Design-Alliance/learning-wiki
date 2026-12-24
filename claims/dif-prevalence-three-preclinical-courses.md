@@ -45,8 +45,9 @@ IRT-based DIF analysis (Wald test, 2PL model in IRTPRO) of midterm exam items fr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Only eight of 2773 questions (0.29%) in a high-stakes postgraduate medical examination showed notable DIF after multiple-comparison correction, seven with medium and one with large effects](eight-of-2773-questions-notable-dif-mrcpuk.md) — the general claim this finding bears on, with the studies behind it
 - [Sex-related DIF favoring male students was found in all three courses, most frequently in anatomy (14% of items)](sex-dif-favoring-males-preclinical.md) — a narrower finding that bears on this claim
 - [Race-related DIF favoring white students was found in all three courses, most frequently in histology (approximately 13% of items)](race-dif-favoring-white-students.md) — a narrower finding that bears on this claim
 - [The two-parameter logistic model showed acceptable to excellent fit for all three course assessments](2pl-model-fit-preclinical-exams.md) — related

@@ -41,6 +41,24 @@ Systematic review of 22 studies (20 RCTs, 2 prospective observational; 797 total
 
 > "14/22 (63.6%) papers scored an LOE of 2 suggesting a statistically significant improvement in surgical skill as quantified by a form of examination, either practical or knowledge based."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does giving learners an instructional video improve how well they perform a hands-on procedure?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **9 distinct studies** (8 causal, 1 review), `q3`, 3 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Samy Cheikh Y 2022](https://doi.org/10.1177/15533506221120146) | q3 · review · r3 | i? | this claim |
+| [Koç Gamze 2026](https://doi.org/10.1186/s12909-026-09532-w) | q3 · causal · r2 | i3 | [Video-assisted instruction improved CVC psychomotor skill performance one week after train](video-assisted-instruction-cvc-psychomotor-skills.md) (supports) |
+| [Melikoğlu Seçil Erden 2025](https://doi.org/10.1186/s12909-025-07714-6) | q3 · causal · r2 | i3 | [Video-assisted teaching added to traditional instruction produces higher ROM exercise prac](video-assisted-teaching-higher-rom-practice-skill-scores.md) (supports) |
+| [Ott Thomas 2024](https://doi.org/10.1186/s12909-024-05714-6) | q3 · causal · r2 | i? | [An instructional video as a stand-alone first exposure yields higher practical skill score](instructional-video-standalone-beats-self-study-first-exposure.md) (supports) |
+| [Salina 2012](https://doi.org/10.1007/s40037-012-0013-4) | q3 · causal · r2 | i? | [Nursing students who watched a refresher video performed better on a technique assessment ](video-refresher-beats-written-refresher-nursing-technique.md) (supports) |
+| [Archana Prabu Kumar 2026](https://doi.org/10.2196/84339) | q3 · causal · r2 | i1 | [E-modules improved first-year medical students' psychomotor (OSCE manipulation) performanc](e-modules-improve-psychomotor-osce-performance.md) (supports) |
+| [Hibbert Emily J 2013](https://doi.org/10.1186/1472-6920-13-135) | q3 · causal · r1 | i? | [Medical students randomized to access a lower limb examination video were more often rated](lle-video-access-improves-global-competence-osce.md) (supports) |
+| [Lee Nam-Ju 2016](https://doi.org/10.1097/cin.0000000000000183) | q3 · causal · r2 | i? | [Mobile video access did not significantly improve urinary catheterization knowledge or ski](mobile-video-no-significant-knowledge-skill-gains.md) (counts against) |
+| [Todsen T 2013](https://doi.org/10.1186/1472-6920-13-29) | q3 · causal · r2 | i? | [Watching a five-minute instructional video immediately before the first clinical UC perfor](pre-performance-video-no-significant-gain-uc.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

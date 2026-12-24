@@ -61,6 +61,21 @@ Descriptive reliance measures from the same Results section: overreliance M = 86
 
 > "students frequently followed misleading recommendations on the subset of misleading trials (overreliance: M= 86.03%,SD= 25.52),whilerejectingcorrectrecommendationswasuncommon (underreliance:M= 2.37%,SD= 8.27)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Left to themselves, do students notice when an AI answer is wrong?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (2 associational, 2 causal, 1 qualitative, 1 design), `q1`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Griffin Pitts 2026](https://doi.org/10.48550/arxiv.2604.01114) | q3 · associational · r2 | i? | this claim |
+| [Gökhan Akçapınar 2024](https://doi.org/10.1007/s44163-024-00203-7) | q3 · causal · r1 | i? | [When the AI assistant generated an incorrect answer, 92% of affected students accepted it,](students-accept-incorrect-ai-answers-92-percent.md) (supports) |
+| [Puppart 2025](https://doi.org/10.48550/arxiv.2503.10556) | q2 · causal · r2 | i? | [High school students show widespread over-reliance on ChatGPT recommendations, adopting in](widespread-over-reliance-chatgpt-math-puzzles.md) (qualifies) |
+| [Taylor A. W. R. 2026](https://doi.org/10.1111/tct.70360) | q2 · qualitative · r3 | i? | [Students rarely cross-check ChatGPT outputs, and use it most on topics where they have lea](students-rarely-cross-check-chatgpt-errors.md) (supports) |
+| [Jason Zagami 2026](https://doi.org/10.1186/s41239-026-00625-6) | q1 · associational · r1 | i? | [High-achieving students describe selective AI use for clarification, summarisation, and wo](qualitative-selective-verification-intensive-use.md) (qualifies) |
+| [Benali Taouis 2026](https://doi.org/10.53761/28y4hw95) | q1 · design · r? | i? | [Student groups in an academic writing course reported treating AI output as material to ve](ai-support-tool-nuanced-understanding-academic-writing.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

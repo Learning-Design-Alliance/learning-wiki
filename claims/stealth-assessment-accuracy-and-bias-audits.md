@@ -63,8 +63,9 @@ The review's abstract-level summary of stealth assessment performance across inc
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Large language models scoring ten NAEP maths items showed no meaningful demographic bias relative to human scores](no-meaningful-demographic-bias-naep-scoring-models.md) — the general claim this finding bears on, with the studies behind it
 
 - [LLMs show a systematic optimism bias in knowledge tracing, predicting far more accurately for students who answer correctly than for those who answer incorrectly](llm-optimism-bias-knowledge-tracing.md) — related
 - [AI-detection tools produce inequitable outcomes, disadvantaging non-native English speakers through false positives](ai-detection-tools-inequitable-false-positives.md) — related

@@ -63,11 +63,12 @@ Within the regression models, self-explaining concepts of classroom management i
 
 ## Discussion
 
-
 ## Learner Variables
 - [Communication Skills](../learner-variables/communication-skills.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Learning gains from worked-out examples are substantially predicted by qualitative differences in self-explanation characteristics even when time-on-task is controlled](self-explanation-quality-predicts-learning-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Student-teacher cohorts that studied double-content examples before video-based analyses gained less in noticing and reasoning than an earlier cohort that did not](double-content-examples-hindered-noticing-reasoning.md) — related
 - [Double-content examples had no significant effect on generating alternatives of action, drawing inferences, or taking multiple perspectives](double-content-examples-no-effect-other-measures.md) — related
 - [Complete and faded double-content examples did not differentially affect student teachers' professional vision](fading-no-differential-effect-pvcm.md) — related

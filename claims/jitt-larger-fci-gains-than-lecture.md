@@ -45,9 +45,8 @@ Quasi-experimental comparison of 222 students in introductory physics courses ta
 
 ## Related Claims
 
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
-- [The authors conclude that students in Just-in-Time Teaching courses better understand Newton's Third Law after instruction than students in traditional lecture courses](jitt-better-newtons-third-law-understanding.md) — related
-- [On Newton's Third Law questions specifically, Just-in-Time Teaching students gained 50.8%±4.1% while traditional lecture students gained only 6.6%±5.2%](jitt-newtons-third-law-question-gains.md) — related
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
+- [The authors conclude that students in Just-in-Time Teaching courses better understand Newton's Third Law after instruction than students in traditional lecture courses](jitt-newtons-third-law-question-gains.md) — related
 - [In Harvard's introductory physics course, average FCI posttest scores and normalized gain rose sharply in the year it switched from traditional lectures to Peer Instruction](fci-gain-increased-peer-instruction-harvard.md) — related
 - [CLASP students achieved an average normalized FCI gain of 0.39, above the traditional-course range and in the middle of the interactive-engagement range, despite only about a third of one quarter on mechanics](clasp-fci-normalized-gain.md) — a broader claim this one bears on
 - [Active learning gains are larger on concept inventories than on instructor-written course examinations](active-learning-gains-larger-concept-inventories.md) — related
@@ -92,4 +91,4 @@ Quasi-experimental comparison of 222 students in introductory physics courses ta
 - [TTU students in the inquiry-based algebra-based course showed FCI gains of about 30% absolute and normalized gain about 0.4, significantly better than traditionally taught TTU classes](fci-gains-inquiry-algebra-based-ttu.md) — related
 - [PBL produced significantly higher FCI mechanics achievement than traditional instruction in Group Two and Overall, but not in Group One after Bonferroni correction](pbl-fci-achievement-gain-high-school-physics.md) — related
 - [Metacognitive instruction improved far transfer on a delayed conceptual physics test](metacognitive-instruction-far-transfer-fci.md) — related
-- [Peer instruction produces larger normalized learning gains on concept inventories than traditional lecture across STEM disciplines](pi-larger-normalized-learning-gains-than-lecture.md) — related
+- [In introductory physics, courses using peer instruction show larger normalized gains on the Force Concept Inventory than traditional lecture courses](pi-larger-normalized-learning-gains-than-lecture.md) — related

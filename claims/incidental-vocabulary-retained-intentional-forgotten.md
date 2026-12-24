@@ -43,8 +43,9 @@ Re-analysis (Mason & Krashen 2010) of File and Adams' data reported in the revie
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Intentional vocabulary learning can give higher early scores than incidental learning through reading, but findings on whether the words are better retained are mixed](intentional-beats-incidental-vocabulary-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Adult ESL students who read a short story gained in using its words in sentences, while students who studied dictionary meanings of the words did not gain significantly](incidental-reading-enables-productive-word-use.md) — related
 - [One narrative review argues that vocabulary picked up from comprehensible input is learned more efficiently and lasts better than words studied intentionally, although studies it cites found larger gains from intentional study](incidental-vocabulary-acquisition-more-powerful-than-intentional.md) — a broader claim this one bears on
 - [Generation effects are larger in incidental than intentional learning studies, though the direct intentional-vs-incidental contrast was not significant](intentionality-moderator-generation-effect.md) — related

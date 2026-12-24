@@ -49,5 +49,5 @@ Conditional effects were analyzed with the EffecLiteR approach, testing interact
 - [An autonomy-supportive intervention in secondary physics classrooms had a positive average impact on all measured motivational and behavioral outcomes](autonomy-support-intervention-positive-average-effects-physics.md) — a broader claim this one bears on
 - [Most considered student characteristics (gender, effort, interest, extrinsic motivation, self-efficacy, perceived autonomy) showed no reported moderation of intervention effects](student-characteristics-mostly-no-moderation-autonomy-support.md) — possibly the same claim (merge candidate)
 - [Changes in mathematics self-concept and interest are independent of prior achievement and do not predict later achievement](motivation-changes-independent-of-achievement.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — related
 - [Choice condition did not significantly affect college students' real-time joy or anxiety during online tasks](choice-no-effect-online-emotions-joy-anxiety.md) — related

@@ -81,8 +81,11 @@ Same Stage II analysis: the video-only cohort showed a "statistically non-signif
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adding modeling videos and prompts during video analysis does not improve posttest or follow-up professional vision outcomes beyond the basic VLE](modeling-videos-prompts-no-additional-vision-gains.md) — the general claim this finding bears on, with the studies behind it
+
+- [Preservice teachers who used a video-based virtual learning environment gained more in multiperspective professional vision of classroom management and instructional support than a non-randomised, untreated control group](vle-improves-multiperspective-professional-vision.md) — the general claim this finding bears on, with the studies behind it
 - [Process competence grew significantly in both video conditions but not in the control group, with a trend-level interaction](stage3-process-video-gains-control-null-trend-interaction.md) — related
 - [Stage I analytic competence showed no significant change in any condition](stage1-noticing-ceiling-no-gains.md) — related
 - [Structured video annotation did not produce a significantly larger gain in analysis competence than text-only reflection, though the estimate favoured it by about 2½ points](lmm-corroborates-annotation-trend-advantage.md) — related

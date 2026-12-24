@@ -1,0 +1,276 @@
+{
+  "principle": "patterns/physically-active-lessons",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "active-lessons-small-effect-academic-achievement",
+      "question": "Do lessons that build movement into the content raise test scores more than the same lessons taught sitting down?",
+      "members": [
+        [
+          "active-classrooms-small-academic-gain",
+          "+"
+        ],
+        [
+          "active-math-improves-math-achievement-rct",
+          "+"
+        ],
+        [
+          "paac-improves-academic-achievement",
+          "+"
+        ],
+        [
+          "scim-pa-intervention-improved-numeracy-adolescents",
+          "+"
+        ],
+        [
+          "whole-body-movement-improves-letter-sound-naming",
+          "+"
+        ],
+        [
+          "movement-phonemes-improve-letter-sound-knowledge-grade-1",
+          "+"
+        ],
+        [
+          "quasi-experimental-active-lessons-positive",
+          "~"
+        ],
+        [
+          "apaac-no-academic-achievement-effect-3-year-trial",
+          "-"
+        ],
+        [
+          "pal-pilot-no-attainment-differences",
+          "-"
+        ],
+        [
+          "pal-no-academic-difference",
+          "-"
+        ],
+        [
+          "juggling-math-no-multiplication-effect",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "icpab-no-effect-mathematics",
+      "question": "Do movement breaks in class, without lesson content, raise academic test scores?",
+      "members": [
+        [
+          "active-breaks-null-effect-mathematical-fluency",
+          "+"
+        ],
+        [
+          "active-break-dose-response-academic-outcomes",
+          "~"
+        ],
+        [
+          "acute-pa-timing-dose-math-performance",
+          "~"
+        ],
+        [
+          "cognitively-engaging-pa-breaks-improve-math",
+          "~"
+        ],
+        [
+          "pa-breaks-academic-performance-mixed",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "classroom-physical-activity-improves-attention",
+      "question": "Does physical activity during the school day (movement breaks, active lessons, organised active recess) improve children's on-task behavior and readiness for class?",
+      "members": [
+        [
+          "energizers-improved-on-task-behavior",
+          "+"
+        ],
+        [
+          "energizers-least-on-task-students-largest-gain",
+          "+"
+        ],
+        [
+          "playworks-students-reported-better-behavior-attention-after-play",
+          "+"
+        ],
+        [
+          "playworks-better-recess-behavior-and-class-readiness",
+          "+"
+        ],
+        [
+          "playworks-easier-recess-to-classroom-transitions",
+          "+"
+        ],
+        [
+          "active-lessons-large-effect-time-on-task",
+          "+"
+        ],
+        [
+          "active-academic-lessons-increase-time-on-task",
+          "+"
+        ],
+        [
+          "pal-raises-time-on-task",
+          "+"
+        ],
+        [
+          "cbpa-improves-attention-on-task-schoolchildren",
+          "+"
+        ],
+        [
+          "recess-improves-attention-on-task-behavior",
+          "+"
+        ],
+        [
+          "energizers-on-task-behaviour-effect",
+          "~"
+        ],
+        [
+          "behaviour-gains-dissipate-chronic-follow-up",
+          "~"
+        ],
+        [
+          "pa-interventions-increase-on-task-behavior",
+          "+"
+        ],
+        [
+          "pa-interventions-improve-on-task-behaviour-childhood",
+          "+"
+        ],
+        [
+          "active-classrooms-increase-time-on-task",
+          "+"
+        ],
+        [
+          "fv-lessons-increase-time-on-task",
+          "+"
+        ],
+        [
+          "mvpa-negatively-associated-off-task-carlson",
+          "+"
+        ],
+        [
+          "school-setting-acute-pa-attention-subgroups",
+          "~"
+        ],
+        [
+          "pa-breaks-selective-attention-inconclusive",
+          "~"
+        ],
+        [
+          "acute-physical-activity-children-attention-weak-evidence",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "icpab-no-effect-cognition",
+      "question": "Do classroom activity breaks or active lessons improve children's attention and thinking skills on tests?",
+      "members": [
+        [
+          "classroom-physical-activity-no-effect-cognitive-function",
+          "+"
+        ],
+        [
+          "daily-10-min-exercise-breaks-no-cognitive-improvement",
+          "+"
+        ],
+        [
+          "active-math-no-effect-secondary-outcomes",
+          "+"
+        ],
+        [
+          "combo-pa-breaks-improve-shifting",
+          "~"
+        ],
+        [
+          "active-breaks-selective-attention-significant",
+          "-"
+        ],
+        [
+          "two-bouts-better-than-one-selective-attention",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "active-lessons-large-increase-lesson-time-pa",
+      "question": "Do pupils move more during an active lesson than during an ordinary one?",
+      "members": [
+        [
+          "apaac-sofit-and-intensity-higher-intervention",
+          "+"
+        ],
+        [
+          "pal-moderate-vigorous-heart-rate",
+          "+"
+        ],
+        [
+          "fv-lessons-60-percent-mvpa",
+          "+"
+        ],
+        [
+          "pa-during-math-lessons-nonsignificant-increase",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "classroom-physical-activity-no-effect-overall-pa",
+      "question": "Does movement in class raise how active children are over the whole school day or week?",
+      "members": [
+        [
+          "active-breaks-improve-daily-behavior-domain",
+          "~"
+        ],
+        [
+          "exercise-breaks-increase-school-mvpa-2-9-min",
+          "-"
+        ],
+        [
+          "energizers-increased-in-school-steps",
+          "-"
+        ],
+        [
+          "paac-increases-daily-physical-activity",
+          "-"
+        ],
+        [
+          "pal-increases-weekly-steps",
+          "-"
+        ],
+        [
+          "active-breaks-improve-motivation-knowledge-not-daily-activity",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "movement-meaning-congruency-moderates-vocabulary-learning",
+      "question": "Must the movement match the meaning of what is being learned?",
+      "members": [
+        [
+          "task-integration-improves-embodied-learning-outcomes",
+          "+"
+        ],
+        [
+          "high-integration-relevance-motor-activity-memory-effects",
+          "+"
+        ],
+        [
+          "functional-alignment-boundary-condition-embodied",
+          "+"
+        ],
+        [
+          "action-helps-when-concept-relevant-relations-easier",
+          "+"
+        ],
+        [
+          "iconic-congruent-gestures-improve-retention",
+          "+"
+        ]
+      ]
+    }
+  ]
+}

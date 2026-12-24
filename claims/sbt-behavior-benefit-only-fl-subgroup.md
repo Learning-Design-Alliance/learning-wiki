@@ -43,8 +43,9 @@ Pre-specified subgroup analysis by airway management technique, restricted to FL
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — the general claim this finding bears on, with the studies behind it
 - [Simulation-based training produces a small improvement in behavior performance compared with non-simulation based training for airway management](sbt-small-behavior-performance-benefit-airway.md) — a broader claim this one bears on
 - [Flexible bronchoscopy simulation-based training improves novice trainees' skills when evaluated in a simulation setting](fb-sbt-effective-simulation-setting.md) — related
 - [Simulation-based training shows no significant benefit over non-simulation based training for knowledge acquisition in airway management](sbt-no-knowledge-benefit-airway.md) — related

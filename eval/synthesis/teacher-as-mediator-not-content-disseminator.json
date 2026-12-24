@@ -33,6 +33,30 @@
         [
           "teacher-support-benefits-conditional-on-autonomy-balance",
           "~"
+        ],
+        [
+          "guided-inquiry-outperforms-open-inquiry-review",
+          "+"
+        ],
+        [
+          "edt-benefits-low-prior-knowledge-learners",
+          "~"
+        ],
+        [
+          "subtle-teacher-guidance-not-imposition-enables-interdisciplinary-integration",
+          "~"
+        ],
+        [
+          "twelve-unanswered-conceptual-questions",
+          "+"
+        ],
+        [
+          "dialogic-teacher-support-cultivates-statistical-modeling-practice",
+          "+"
+        ],
+        [
+          "martial-arts-instruction-case-practice-discovery",
+          "+"
         ]
       ]
     },
@@ -147,6 +171,200 @@
         [
           "chatgpt-hint-error-rate-self-consistency",
           "~"
+        ],
+        [
+          "contingency-by-working-time-interaction-achievement",
+          "~"
+        ],
+        [
+          "knowledge-assignment-null-contingency-effects",
+          "-"
+        ],
+        [
+          "adaptive-icap-scaffolding-improves-posttest-logic-tutor",
+          "+"
+        ],
+        [
+          "dynamic-scaffolding-stronger-writing-effects",
+          "+"
+        ],
+        [
+          "adaptive-vs-nonadaptive-scaffolding-no-differences-gbl",
+          "-"
+        ],
+        [
+          "system-control-not-superior-transfer",
+          "-"
+        ],
+        [
+          "contingent-instruction-no-outcome-advantage-replication",
+          "-"
+        ],
+        [
+          "tutor-accuracy-no-posttest-association",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "teacher-scaffolds-and-longer-duration-stronger-cps-effects",
+      "question": "When learners work in groups, does support from the teacher or a trained leader improve what they learn?",
+      "members": [
+        [
+          "teacher-intervention-classes-higher-collaborative-math-task-scores",
+          "+"
+        ],
+        [
+          "pbl-facilitation-moderates-pll-effect",
+          "+"
+        ],
+        [
+          "teacher-guidance-mediation-cscl",
+          "+"
+        ],
+        [
+          "subtle-teacher-guidance-not-imposition-enables-interdisciplinary-integration",
+          "~"
+        ],
+        [
+          "teacher-control-inverse-ssrl-physics",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "gda-outperformed-control-writing-posttest",
+      "question": "Do second-language learners improve more when the teacher gives graduated hints on their errors (dynamic assessment) than with usual teaching?",
+      "members": [
+        [
+          "dynamic-assessment-outperforms-non-dynamic-reading-posttest",
+          "+"
+        ],
+        [
+          "da-outperformed-nda-reading-comprehension-posttest",
+          "+"
+        ],
+        [
+          "dynamic-assessment-outperforms-static-syntactic-development",
+          "+"
+        ],
+        [
+          "dynamic-task-type-better-vocabulary-gains",
+          "+"
+        ],
+        [
+          "da-improves-esp-incidental-vocabulary",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "mediation-cda-improves-seriation-kindergarten-grade1",
+      "question": "Do children learn thinking and mathematics skills better when an adult mediates the task than when they practise unaided?",
+      "members": [
+        [
+          "dynamic-assessment-improves-elementary-math-achievement",
+          "+"
+        ],
+        [
+          "da-mediation-improves-epoc-creative-potential",
+          "+"
+        ],
+        [
+          "nins-predicts-math-low-sr-gains",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "teacher-role-shift-facilitator-ethical-supervisor",
+      "question": "When AI or other technology enters a course, do teachers move from presenting content to guiding learners?",
+      "members": [
+        [
+          "ai-integration-shifted-staff-roles-facilitation",
+          "+"
+        ],
+        [
+          "instructor-role-shift-orchestrating-genai",
+          "+"
+        ],
+        [
+          "instructor-adaptation-themes-genai",
+          "+"
+        ],
+        [
+          "e-teachers-widen-object-toward-independent-learning",
+          "+"
+        ],
+        [
+          "blended-teaching-shifts-identity-to-co-facilitator",
+          "+"
+        ],
+        [
+          "transformation-associated-with-role-shifts-active-methodologies",
+          "+"
+        ],
+        [
+          "mobile-use-shifts-lecturer-to-facilitator",
+          "~"
+        ],
+        [
+          "its-applications-augment-not-transform",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "comprehensible-input-insufficient-grammar-acquisition",
+      "question": "Is exposure to meaningful input enough for learners to acquire L2 grammar, or do some forms need explicit instruction and practice?",
+      "members": [
+        [
+          "low-salience-elements-need-extensive-practice",
+          "+"
+        ],
+        [
+          "mere-exposure-insufficient-advanced-l2-communicative-competence",
+          "+"
+        ],
+        [
+          "processing-instruction-gains-comprehension-and-production",
+          "+"
+        ],
+        [
+          "cl-core-sense-preposition-instruction-improves-use",
+          "+"
+        ],
+        [
+          "explicit-l2-grammar-instruction-superior-to-implicit",
+          "+"
+        ],
+        [
+          "drill-and-grammar-focus-ineffective-for-l2-acquisition",
+          "-"
+        ],
+        [
+          "form-focused-input-manipulation-illusory-for-competence",
+          "-"
+        ],
+        [
+          "monitoring-improves-learnable-rule-accuracy",
+          "~"
+        ],
+        [
+          "monitoring-lowers-preposition-accuracy",
+          "~"
+        ],
+        [
+          "input-processing-insufficient-for-adult-competence-terrell",
+          "+"
+        ],
+        [
+          "structured-input-alone-sufficient-for-acquisition",
+          "~"
+        ],
+        [
+          "instruction-little-effect-on-route-of-acquisition",
+          "-"
         ]
       ]
     }

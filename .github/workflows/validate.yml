@@ -58,6 +58,7 @@ jobs:
           python3 scripts/build_evidence_report.py --check
           python3 scripts/build_check_report.py --check
           python3 scripts/build_pooled_estimates.py --check
+          python3 scripts/build_disagreements.py --check
           python3 scripts/build_situation_index.py --check
           python3 scripts/build_claim_index.py --check
           python3 scripts/build_indexes.py --check

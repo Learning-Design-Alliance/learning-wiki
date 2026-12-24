@@ -43,8 +43,11 @@ Year-long trial in three Florida districts, with 31 schools assigned at random t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher coaching raises student achievement on standardized tests by a pooled 0.18 SD across 31 causal studies](coaching-pooled-achievement-effect-0-18-sd.md) — the general claim this finding bears on, with the studies behind it
+
+- [Assessment for learning improves achievement](assessment-for-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Kindergartners in schools given formative assessment tasks, rubrics and weekly teacher team meetings scored 0.20 standard deviations higher in mathematics than kindergartners in control schools](mfas-kindergarten-student-effect-020.md) — related
 - [Kindergarten and first-grade teachers given a formative assessment system with online modules and weekly team meetings scored 0.26 standard deviations higher on mathematics knowledge for teaching than control teachers](mfas-teacher-mkt-effect-026.md) — related
 - [No reliable difference in observed classroom formative assessment practice was detected between teachers given a formative assessment system with weekly team meetings and control teachers](mfas-no-opfam-observation-effect.md) — related

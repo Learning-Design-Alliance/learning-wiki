@@ -43,8 +43,9 @@ Perceptions questionnaire (Cronbach's α = 0.80) completed by the 164 experiment
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The combined escape room significantly improved learning motivation overall and in the affect and executive volition dimensions, but not in value and expectation](escape-room-improves-learning-motivation-affect-volition.md) — the general claim this finding bears on, with the studies behind it
 - [Students reviewing software modeling through an educational escape room outperform students given a traditional review lecture on a knowledge test (ANCOVA-adjusted post-test, r = 0.25)](escape-room-outperforms-lecture-software-modeling.md) — related
 - [2019 participants expressed a clear preference for hands-on coding activities over astronomy lectures, suggesting rebalancing or interleaving the two.](thaipass-hands-on-preferred-over-lectures.md) — related
 - [Statistically significant pre-to-post knowledge score gains were observed in both the escape room and traditional lecture groups](both-interventions-significant-learning-gains.md) — related

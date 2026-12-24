@@ -43,8 +43,9 @@ Cohort comparison of a large introductory biology course across two semesters (t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Active learning narrows achievement gaps for disadvantaged and underrepresented students](active-learning-narrows-achievement-gaps.md) — the general claim this finding bears on, with the studies behind it
 - [In the spring semester only, maximally heterogeneous group assignment eliminated a racial disparity in lab report grades present under random assignment, but this result was not robust](spring-heterogeneous-groups-eliminated-urm-report-grade-gap.md) — related
 - [For URM students, the self-efficacy increase fully mediates the effect of active learning on grades and KAI gains; no mediation occurs for non-URM students](self-efficacy-mediation-urm-only.md) — related
 - [Students with minoritized identities earned lower overall lab grades regardless of group formation: women lower than men, URM students lower than non-URM, and first-generation students lower than continuing-generation](demographic-disparities-overall-lab-grades.md) — related

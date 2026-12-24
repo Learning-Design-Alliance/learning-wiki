@@ -62,11 +62,12 @@ ANCOVA of English expressive conceptual scores with SES covariate; significant g
 
 ## Discussion
 
-
 ## Learner Variables
 - [Reading and Language](../learner-variables/reading-and-language.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Bilingual children on average have lower skill in each language than monolinguals, but equal or exceed monolinguals in total language knowledge across both languages](bilingual-per-language-lag-total-knowledge-equal.md) — the general claim this finding bears on, with the studies behind it
 - [Sequential bilinguals score significantly below monolinguals on English vocabulary even with conceptual scoring and SES controlled](sequential-bilinguals-gap-persists-conceptual-scoring.md) — related
 - [Controlling for SES, monolingual children outperform both simultaneous and sequential bilinguals on single-language English receptive and expressive vocabulary measures](monolinguals-outperform-bilinguals-single-language-english-vocabulary.md) — related
 - [Conceptual scoring increases the proportion of typically-developing bilingual children classified within the average range on every vocabulary measure](conceptual-scoring-improves-average-range-classification.md) — related

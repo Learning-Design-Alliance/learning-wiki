@@ -60,6 +60,19 @@ Review synthesis noting a dissociation between subjective and physiological outc
 
 > "However, the effect of mental training was not always reflected in physiological stress measurements in participants [71, 92]."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does training in coping skills beforehand make people feel less stressed when they perform a pressured task?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 review), `q2`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Tjønnås Maria Suong 2022](https://doi.org/10.1186/s12909-022-03841-6) | q3 · review · r3 | i? | this claim |
+| [Hunziker S 2013](https://doi.org/10.1186/1471-227x-13-8) | q3 · causal · r2 | i? | [A brief task-focusing stress-coping instruction slightly lowered overall self-reported str](task-focusing-instruction-reduces-cpr-stress.md) (qualifies) |
+| [Aronson Matthew 2022](https://doi.org/10.5811/westjem.2021.10.53892) | q3 · causal · r2 | i? | [No significant difference in EM residents' STAI-6 anxiety change during a simulated resusc](stai6-change-no-difference-btsf-em-residents.md) (counts against) |
+| [Levy Manon 2025](https://doi.org/10.1186/s12909-025-07782-8) | q2 · causal · r1 | i? | [Self-reported stress before the final simulation was lower in the mental imagery group but](mental-imagery-lower-stress-vas-not-significant.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

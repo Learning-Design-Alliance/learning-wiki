@@ -43,7 +43,8 @@ Descriptive within-study comparison of 50 studies containing at least one resear
 
 ## Discussion
 
-
 ## Related Claims
+
+- [ITS evaluation results depend strongly on test type: effects are large on locally developed tests (ES = 0.73) and small on standardized tests (ES = 0.13)](test-type-moderates-its-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Bright Beginnings shows a substantively important positive effect on the TERA-3 print knowledge measure (effect size 0.32) but no discernible effect on the print knowledge domain overall](bright-beginnings-print-knowledge-tera3-mixed.md) — a narrower finding that bears on this claim
 - [In What Works Clearinghouse studies, researcher and developer measures show larger average effect sizes than broad and narrow measures, while narrow measures exceed broad ones significantly (+0.07) only when differences across studies are included](researcher-developer-measures-larger-effect-sizes-full-sample.md) — related

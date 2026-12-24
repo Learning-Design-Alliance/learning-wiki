@@ -49,6 +49,34 @@
         [
           "feedback-determines-whether-short-answer-retrieval-outperforms-multiple-choice",
           "~"
+        ],
+        [
+          "no-format-effect-experiments-1-2",
+          "+"
+        ],
+        [
+          "no-practice-format-effect-on-retention-vsaq-mcq",
+          "+"
+        ],
+        [
+          "vsaq-practice-effects-mixed-inconclusive",
+          "+"
+        ],
+        [
+          "no-posttest-differences-between-practice-conditions",
+          "+"
+        ],
+        [
+          "short-answer-quizzing-beats-multiple-choice-in-course",
+          "~"
+        ],
+        [
+          "exp1-mc-test-beats-sa-test-without-feedback",
+          "~"
+        ],
+        [
+          "exp2-feedback-sa-test-best-final-retention",
+          "~"
         ]
       ]
     },
@@ -66,6 +94,30 @@
         ],
         [
           "feedback-after-multiple-choice-tests-halves-lure-intrusions",
+          "~"
+        ],
+        [
+          "mc-testing-increases-lure-production",
+          "+"
+        ],
+        [
+          "negative-suggestion-effect-feedback-dependent",
+          "+"
+        ],
+        [
+          "mc-lures-propagate-false-answers-feedback-diminishes",
+          "+"
+        ],
+        [
+          "lures-transfer-erroneous-reasoning",
+          "+"
+        ],
+        [
+          "multiple-choice-lures-negative-suggestion-effect",
+          "~"
+        ],
+        [
+          "practice-test-specificity-negative-without-feedback",
           "~"
         ]
       ]
@@ -140,6 +192,34 @@
         ],
         [
           "candidate-selection-loss-oracle-ranker",
+          "~"
+        ],
+        [
+          "chatgpt-mcq-generation-speed-rejection-tradeoff",
+          "+"
+        ],
+        [
+          "ai-generated-questions-86-percent-expert-acceptance",
+          "~"
+        ],
+        [
+          "llm-isomorphic-mcq-89-percent-directly-usable",
+          "~"
+        ],
+        [
+          "genai-mcq-lower-reliability",
+          "+"
+        ],
+        [
+          "humans-outperform-chatgpt-mcq-quality",
+          "+"
+        ],
+        [
+          "ai-ethics-mcqs-out-of-domain-7-15-percent",
+          "+"
+        ],
+        [
+          "student-gen-exam-higher-kr20",
           "~"
         ]
       ]

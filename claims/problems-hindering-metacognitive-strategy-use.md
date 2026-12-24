@@ -55,4 +55,4 @@ Qualitative thematic analysis of interviews with eight purposively selected part
 - [Vietnamese EFL grade-11 learners report above-average overall metacognitive strategy use in reading](efl-learners-above-average-metacognitive-strategy-use.md) — related
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — a broader claim this one bears on
 - [Self Regulated Learning Predicts Achievement](self-regulated-learning-predicts-achievement.md) — a broader claim this one bears on
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — related

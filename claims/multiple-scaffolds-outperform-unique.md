@@ -41,6 +41,20 @@ Moderator analysis under a random effects model comparing 18 studies coded as mu
 
 > "The higher effect size was associated with the multiple kinds of scaffolds (ES = 0.577), in contrast to the unique scaffold (ES = 0.211). There was a statistically signiﬁcant difference between the multiple and unique scaffolds ( Q = 4.424, df = 1, p = 0.035)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does combining several kinds of support teach more than one kind alone?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (3 quant-synthesis, 1 theoretical, 1 causal), `q2`–`q3`, 3 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Lanqin Zheng 2016](https://doi.org/10.1007/s12564-016-9426-9) | q3 · quant-synthesis · r2 | i1 | this claim |
+| [Olga Chernikova 2020](https://doi.org/10.3102/0034654320933544) | q3 · quant-synthesis · r3 | i?; i3 | [Presence versus absence of individual scaffolding types did not support the added-value hy](scaffolding-added-value-partly-supported.md) (qualifies) |
+| [Hou H-T 2026](https://doi.org/10.3389/fpsyg.2026.1950695) | q2 · theoretical · r2 | i? | [Synergistic cognitive, peer and metacognitive scaffolds shift collaborative GBL behavior t](kuo-hou-2025-lsa-synergistic-scaffolds-higher-order-behaviors.md) (supports) |
+| [Omarchevska 2022](https://doi.org/10.1007/s10648-021-09652-3) | q3 · causal · r3 | i0 | [Adding metacognitive prompts to video modeling examples yields no added benefit for inquir](metacognitive-prompts-no-added-benefit-video-modeling.md) (counts against) |
+| [Freydis Vogel & Christof Wecker & Ingo Kollar & Frank Fischer 2016](https://doi.org/10.1007/s10648-016-9361-7) | q3 · quant-synthesis · r? | i? | [The degree of additional content-related support does not significantly moderate CSCL scri](content-support-moderator-not-significant.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

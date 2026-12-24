@@ -66,4 +66,4 @@ The authors' report of the outcome after the 2018 PPR-guided intervention, in wh
 
 ## Related Claims
 - [PPR-based risk grouping at admission identifies students at risk of NMLE failure, with high-risk membership shrinking and pass rates diverging by 6th grade](ppr-risk-grouping-identifies-at-risk-students.md) — a broader claim this one bears on
-- [AI-powered predictive analytics improves academic performance by enabling early identification of at-risk students and timely intervention](ai-predictive-analytics-improves-academic-performance.md) — a broader claim this one bears on
+- [AI models can flag at-risk students early, according to a narrative review that does not show whether acting on the flags improves performance](ai-predictive-analytics-improves-academic-performance.md) — a broader claim this one bears on

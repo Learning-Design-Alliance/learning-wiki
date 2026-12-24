@@ -38,7 +38,7 @@ The authors' concluding recommendations call for broadening the outcome variable
 
 ## Claims
 
-- [The flipped learning model has a medium positive effect on students' academic achievement in Turkish experimental studies (Hedges' g = 0.713 after publication-bias correction)](../claims/flipped-learning-medium-effect-turkey-meta-analysis.md) [+W]
+- [The flipped learning model has a medium positive effect on students' academic achievement in Turkish experimental studies (Hedges' g = 0.713 after publication-bias correction)](../claims/flipped-learning-publication-bias-turkey.md) [+W]
 - [All 28 datasets show a positive relationship between flipped learning and success, statistically significant in 20 of them](../claims/flipped-learning-positive-in-all-28-datasets.md) [+W]
 - [Newer studies of flipped learning show larger effect sizes, and primary-secondary and high school studies show larger effect size averages](../claims/newer-flipped-learning-studies-larger-effects.md) [~W]
 - [Publication bias was detected in the Turkish flipped learning studies and correcting for it reduced the effect size from 1.068 to 0.713](../claims/publication-bias-turkish-flipped-learning-studies.md) [+W]

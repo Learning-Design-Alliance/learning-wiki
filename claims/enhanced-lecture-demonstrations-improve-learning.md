@@ -43,8 +43,9 @@ The article reports, citing its Refs. 3 and 4 (classroom demonstration studies),
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students who passively observe a demonstration learn no more than students who have not seen it, so demonstrations need to engage students actively, for instance by having them predict the outcome](passive-observation-demonstrations-no-learning-gain.md) — the general claim this finding bears on, with the studies behind it
 - [Verification labs do not add to students' learning of physics content in a measurable way despite explicit goals to do so](verification-labs-no-measurable-content-learning.md) — related
 - [Verification labs impose high cognitive load while enhanced lecture demonstrations impose much lower cognitive load](verification-labs-high-cognitive-load.md) — related
 - [Verification-lab predictions derive from authoritative sources rather than students' own ideas, so students may never confront their misconceptions](verification-lab-predictions-authoritative-source.md) — related

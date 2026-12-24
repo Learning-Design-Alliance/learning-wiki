@@ -43,15 +43,16 @@ Planned contrast within the ANCOVA on inference-based questions in the high-diff
 
 ## Discussion
 
-
 ## Learner Variables
 - [Inferencing](../learner-variables/inferencing.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Retrieval practice's advantage over alternative learning strategies in classrooms is unresolved, with studies using stronger controls less conclusive](retrieval-practice-vs-alternative-strategies-unresolved.md) — the general claim this finding bears on, with the studies behind it
 - [Text difficulty moderates the effect of explaining modality: oral explaining outperforms written explaining on inference-based questions only for the high-difficult text](text-difficulty-moderates-explaining-modality-effect.md) — related
 - [After an easier text, oral explaining, written explaining and retrieval practice showed no significant differences in learning outcomes](low-difficult-text-no-modality-differences.md) — related
 - [Oral explaining yields more accurate meta-comprehension judgments than written explaining and retrieval practice](oral-explaining-improves-meta-comprehension-accuracy.md) — related
 - [Explaining was not more effective than oral retrieval practice overall in Experiment 1](explaining-no-better-than-oral-retrieval-practice-exp1.md) — related
 - [Explaining did not outperform retrieval on comprehension, failing to replicate prior explaining effects](explaining-did-not-outperform-retrieval-null-replication.md) — reports the opposite
 - [Explaining was more enjoyable and more interesting than retrieving the material](explaining-more-enjoyable-and-interesting-than-retrieval.md) — related
-- [Learning benefits of providing instructional explanations appear for oral but not written explanations, challenging the retrieval practice hypothesis](modality-challenge-oral-written-explanations.md) — related
+- [A review reports that giving instructional explanations benefits learning when they are oral but not when they are written, which it sees as a challenge to the retrieval practice hypothesis](modality-challenge-oral-written-explanations.md) — related

@@ -43,6 +43,7 @@ Moderator analysis in Comprehensive Meta-Analysis version 3 across the 11 pooled
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL effect sizes do not differ significantly by grade, intervention duration, session length, or weekly frequency.](pbl-moderators-no-significant-differences.md) — the general claim this finding bears on, with the studies behind it
 - [Scientific discipline does not significantly moderate PBL’s effect on secondary science achievement](pbl-discipline-moderator-no-significant-difference.md) — related

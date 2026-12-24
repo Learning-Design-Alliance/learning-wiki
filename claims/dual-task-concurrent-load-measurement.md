@@ -53,4 +53,4 @@ The review describes the secondary-task approach (e.g., reaction to color change
 - [CVE did not differentially affect dual-task costs, subjective task load, or non-learning secondary outcomes (motor symptoms, cognition, fitness, activity, sleep)](cve-specificity-no-effect-secondary-outcomes.md) — related
 - [Under dual-task load, discordant children recall words less well than concordant children while both fail the math task, suggesting extra cognitive effort from concurrent hypotheses](discordant-dual-task-word-recall-cost.md) — related
 - [Cognitive load, measured by secondary-task relative reaction time, is similar between varied-anatomy and single-case training groups and decreases with practice in both](av-no-cognitive-load-effect-decreases-with-practice.md) — a narrower finding that bears on this claim
-- [Gesturing during explanation reduces cognitive load, freeing resources for a concurrent memory task](gesturing-reduces-cognitive-load-dual-task.md) — related
+- [Gesturing during explanation reduces cognitive load, freeing resources for a concurrent memory task](gesturing-reduces-cognitive-load.md) — related

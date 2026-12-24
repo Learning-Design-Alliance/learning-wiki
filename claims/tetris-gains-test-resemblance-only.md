@@ -40,8 +40,9 @@ The review's synthesis of Tetris studies reports that Pilegard and Mayer [2018] 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that simulation games support near transfer of knowledge but evidence for long-term or far transfer is less robust](simulation-near-transfer-robust-far-transfer-weak.md) — the general claim this finding bears on, with the studies behind it
 - [Five hours of Tetris play improved some mental rotation measures but not most spatial skill measures](tetris-play-selective-mental-rotation-gains.md) — related
 - [Spatial Skills Improve Through Block Building](spatial-skills-improve-through-block-building.md) — related
 - [After playing Newton's Race, players scored lower on questions about different situations than on paired questions about game-like situations](newtons-race-transfer-limited-to-game-like-situations.md) — a narrower finding that bears on this claim

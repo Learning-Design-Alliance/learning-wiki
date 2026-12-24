@@ -43,8 +43,9 @@ WWC table shows ethnic identity ES -0.19 (improvement index -7), moral reasoning
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review cites a meta-analysis of 55 studies finding that dilemma discussion has a moderate effect on moral education](dilemma-discussion-meta-analysis-moderate-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Three of seven knowledge, attitudes, and values outcomes favor Facing History and Ourselves, including relationship maturity (best response) with effect size 0.45, but none remain statistically significant after WWC corrections](fhao-three-of-seven-outcomes-favor-program.md) — related
 - [Lessons in Character shows no discernible effects on knowledge, attitudes, and values](lessons-in-character-no-discernible-kav-effects.md) — related
 - [Improvement indices favor Lessons in Character across all three outcome domains, largest for academic achievement](lessons-in-character-improvement-index-all-domains.md) — related

@@ -75,7 +75,7 @@ Adaptive mastery systems ensure that foundational gaps are closed before higher-
 - [Difficulty adaptation significantly changed task correctness according to the strength and direction of adaptation (manipulation check)](../claims/difficulty-adaptation-manipulation-check-task-correctness.md) [~W]
 - [Knowledge-tracing mastery decisions are more equitable than fixed practice but can still under-serve some students when the learner model is fit to the aggregate population or makes wrong assumptions](../claims/knowledge-tracing-equity-depends-on-model-accuracy.md) [~W] — attached 2026-11-05 from Doroudi & Brunskill (2019), a simulation study: check that the mastery model's parameters suit each group of students, not only the population average.
 - [In a simulated-student test, a tutor using Deep Knowledge Tracing to decide mastery kept treating skills in multi-step problems as unmastered and assigned nearly every problem of one type](../claims/dkt-limitation-multi-step-mastery-learning.md) [-W]
-- [Running simulated students through a fraction tutor exposed an error in a Bayesian Knowledge Tracing implementation and showed that mastery rules differed widely in how much practice they assigned](../claims/simulated-students-evaluate-online-knowledge-tracing.md) [~W]
+- [With simulated learners in a fraction tutor, Bayesian Knowledge Tracing assigns the fewest problems but sometimes stops too early, while three correct in a row assigns somewhat more than needed](../claims/simulated-students-evaluate-online-knowledge-tracing.md) [~W]
 
 ## The evidence by question
 

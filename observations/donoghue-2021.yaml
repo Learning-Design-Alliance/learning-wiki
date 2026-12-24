@@ -1,0 +1,1265 @@
+# Donoghue & Hattie (2021): a meta-analysis of the studies behind Dunlosky et
+# al.'s (2013) review of ten learning techniques. 242 studies, 1,619 effects.
+#
+# Recorded as printed, with these oddities kept in the notes: the near- and
+# far-transfer counts (197 and 1,385) look exchanged; the far-transfer standard
+# error is printed as -0.002 and left out; the longest delay band is printed
+# "< 1 month and less than 6 months"; the kappa reads "0 89" in the text layer.
+# No confidence intervals are printed, only standard errors.
+#
+# The PDF text writes "=" as "/equals"; the quotes keep it.
+#
+# Every subgroup result pools all ten techniques, so each names the same overall
+# comparison; the subgroup is in the observation's id, note or time label.
+
+schema_version: 2
+study:
+  key: donoghue-2021
+  citation: Donoghue, G. M., & Hattie, J. A. C. (2021). A Meta-Analysis of Ten Learning Techniques. Frontiers
+    in Education, 6, 581216.
+  doi: 10.3389/feduc.2021.581216
+  design:
+    family: meta-analysis
+    design_detail: Meta-analysis of the empirical studies cited in Dunlosky et al.'s (2013a) narrative
+      review of ten learning techniques; no new literature search. Several effects per study, analysed
+      at the level of effects.
+    preregistration:
+      status: unreported
+  synthesis:
+    model: Inverse-variance weighted means under fixed and random effects; random model used for later
+      analyses; subgroup analyses by a mixed-effects model (Comprehensive Meta-Analysis software)
+    heterogeneity_statistic: Q and I2
+    search:
+      date_range: Included articles published 1929 to 2014; the 399 studies referenced in Dunlosky et
+        al. (2013a)
+      records_screened: 399
+      records_included: 242
+    exclusion:
+    - Non-empirical studies
+    - Studies without sufficient data to calculate a Cohen's d
+    data_handling:
+    - Standardized mean differences (1,203 effects) or conversion from two-group F statistics
+    - Small-sample correction after Hedges and Olkin (1985)
+    - Outliers by Grubbs' test set to the value of the next nearest neighbour
+    - Articles coded by the two authors; about 10% re-coded by colleagues
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: learning-technique-effects-stable-over-test-delays-up-to-six-months
+  bearing: supports
+  anchor: donoghue-hattie-2021
+- claim: learning-techniques-benefit-low-ability-not-high-ability-students
+  bearing: supports
+  anchor: donoghue-hattie-2021
+- claim: learning-techniques-smaller-effects-on-deep-learning-and-far-transfer
+  bearing: supports
+  anchor: donoghue-hattie-2021
+- claim: ten-learning-techniques-ranked-distributed-practice-and-practice-testing-highest
+  bearing: supports
+  anchor: donoghue-hattie-2021
+evidence_base:
+  unit: effect-sizes
+  size:
+    value: 1619
+    unit: effect-sizes
+  additional_sizes:
+  - value: 242
+    unit: studies
+    note: studies included, of 399 referenced in Dunlosky et al. (2013a)
+  - value: 169179
+    unit: participants
+    note: unique participants as printed; 152,952 of them are listed under distributed practice
+  population:
+    description: Mostly undergraduates (65%), with secondary (11%), primary (13%), adults (2%) and early
+      childhood (9%); 86% average ability, 7% low and 7% high; mainly North American (86%).
+    age_or_stage: Early childhood to adult, mostly undergraduate; no age figures printed
+    age: unreported
+  context:
+    setting: Primary studies of learning techniques, 94.3% of effects on academic achievement; English
+      or reading 33.7% and science 20.8% of effects.
+  variation:
+  - dimension: Study design
+    distribution: Experimental against control group 91%, longitudinal 6.5%, within-subject 2.4%
+  - dimension: Depth of outcome
+    distribution: Surface 93%, deep 7%
+  - dimension: Time of post-test
+    distribution: 74% in 1 day or less, 17% from 2 to 7 days, 3.3% from 8 days to a month, 0.4% from 1
+      to 3 months, 0.2% from 4 months to 7 years (Method); the Results give 68% within a day
+  arms:
+  - id: distributed-practice
+    description: 'Distributed practice: implementing a schedule of practice that spreads out study activities
+      over time.'
+    size:
+      value: 152952
+      unit: participants
+    elements:
+    - term: distributed practice
+      anchors:
+      - elements/spaced-learning
+  - id: practice-testing
+    description: 'Practice testing: self-testing or taking practice tests on to-be-learned material.'
+    size:
+      value: 6033
+      unit: participants
+    elements:
+    - term: practice testing
+      anchors:
+      - elements/practice-testing
+  - id: elaborative-interrogation
+    description: 'Elaborative interrogation: generating an explanation of a fact or concept.'
+    size:
+      value: 2138
+      unit: participants
+    elements:
+    - term: elaborative interrogation
+  - id: imagery
+    description: 'Imagery: forming mental images of text materials while reading or listening.'
+    size:
+      value: 1052
+      unit: participants
+    elements:
+    - term: imagery
+      anchors:
+      - elements/visual-imagery
+  - id: self-explanation
+    description: 'Self explanation: the student explains how new information is related to already-known
+      information.'
+    size:
+      value: 804
+      unit: participants
+    elements:
+    - term: self explanation
+      anchors:
+      - elements/self-explanation
+  - id: mnemonics
+    description: 'Mnemonics: keyword mnemonic: keywords and mental imagery to associate verbal materials.'
+    size:
+      value: 580
+      unit: participants
+    elements:
+    - term: mnemonics
+      anchors:
+      - principles/mnemonic-device
+  - id: re-reading
+    description: 'Re-reading: restudying text material after an initial reading.'
+    size:
+      value: 1529
+      unit: participants
+    elements:
+    - term: re-reading
+  - id: interleaved-practice
+    description: 'Interleaved practice: mixing different kinds of problems within a single study session.'
+    size:
+      value: 972
+      unit: participants
+    elements:
+    - term: interleaved practice
+      anchors:
+      - principles/interleaving
+  - id: underlining
+    description: 'Underlining: marking potentially important portions of to-be-learned materials while
+      reading.'
+    size:
+      value: 1129
+      unit: participants
+    elements:
+    - term: underlining
+      anchors:
+      - elements/text-underlining-and-annotating
+  - id: summarization
+    description: 'Summarization: writing summaries of to-be-learned texts.'
+    size:
+      value: 1990
+      unit: participants
+    elements:
+    - term: summarization
+      anchors:
+      - elements/summarization-and-synthesis
+  - id: control-conditions
+    description: Comparison conditions of the primary studies (control groups, or the learners' own earlier
+      or other-condition scores). The article does not describe them by technique.
+comparisons:
+- id: any-technique-vs-control
+  kind: other
+  index_arm:
+  - distributed-practice
+  - practice-testing
+  - elaborative-interrogation
+  - imagery
+  - self-explanation
+  - mnemonics
+  - re-reading
+  - interleaved-practice
+  - underlining
+  - summarization
+  reference_arm: control-conditions
+  description: 'All ten techniques pooled against whatever comparison each primary study used: 91% of
+    designs experimental against control group, 6.5% longitudinal and 2.4% within-subject.'
+- id: distributed-practice-vs-control
+  kind: other
+  index_arm: distributed-practice
+  reference_arm: control-conditions
+  description: Distributed practice against the comparison conditions of the primary studies.
+- id: practice-testing-vs-control
+  kind: other
+  index_arm: practice-testing
+  reference_arm: control-conditions
+  description: Practice testing against the comparison conditions of the primary studies.
+- id: elaborative-interrogation-vs-control
+  kind: other
+  index_arm: elaborative-interrogation
+  reference_arm: control-conditions
+  description: Elaborative interrogation against the comparison conditions of the primary studies.
+- id: imagery-vs-control
+  kind: other
+  index_arm: imagery
+  reference_arm: control-conditions
+  description: Imagery against the comparison conditions of the primary studies.
+- id: self-explanation-vs-control
+  kind: other
+  index_arm: self-explanation
+  reference_arm: control-conditions
+  description: Self explanation against the comparison conditions of the primary studies.
+- id: mnemonics-vs-control
+  kind: other
+  index_arm: mnemonics
+  reference_arm: control-conditions
+  description: Mnemonics against the comparison conditions of the primary studies.
+- id: re-reading-vs-control
+  kind: other
+  index_arm: re-reading
+  reference_arm: control-conditions
+  description: Re-reading against the comparison conditions of the primary studies.
+- id: interleaved-practice-vs-control
+  kind: other
+  index_arm: interleaved-practice
+  reference_arm: control-conditions
+  description: Interleaved practice against the comparison conditions of the primary studies.
+- id: underlining-vs-control
+  kind: other
+  index_arm: underlining
+  reference_arm: control-conditions
+  description: Underlining against the comparison conditions of the primary studies.
+- id: summarization-vs-control
+  kind: other
+  index_arm: summarization
+  reference_arm: control-conditions
+  description: Summarization against the comparison conditions of the primary studies.
+- id: coding-agreement
+  kind: none
+  description: Agreement between coders; no contrast between configurations.
+observations:
+- id: overall-effect
+  sample:
+    value: 1619
+    unit: effect-sizes
+  comparison_ref: any-technique-vs-control
+  outcome:
+    construct: Learning outcome
+    source_language: learning outcomes
+    measure: Post-test or other outcome reported by each primary study; 93% classed as surface learning
+    scale: Cohen's d, positive when the technique helped learning
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies, mostly within a day of study
+  result:
+    measure_type: cohens_d
+    estimate: 0.56
+    standard_error: 0.016
+    k:
+      value: 1619
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 84.87
+      unit: '%'
+      interpretation: Q = 10,688.2; most variability is heterogeneity rather than chance
+    model: Inverse-variance weighted; the authors proceed with the random-effects model
+    note: Fixed-effect mean also 0.56 (SD 0.81, SEM 0.072). The mean at the study level was 0.77 (SE 0.049).
+  moderators:
+    reported:
+    - variable: Depth of learning
+      relationship: Larger for surface than for deep outcomes
+      source_quote: The effects were higher for Surface (d /equals 0.60, SE /equals 0.021, N /equals 1,473)
+        than for Deep processing (d /equals 0.26, SE /equals 0.064, N /equals 109).
+    - variable: Transfer distance
+      relationship: Larger for near than for far transfer
+      source_quote: the effects on Near (d /equals 0.61, SE /equals 0.052, N /equals 197) are much greater
+        than the effects on Far
+    - variable: Test delay
+      relationship: No overall differences
+      source_quote: There were no overall differences relating to the effects less than a day
+    - variable: Journal impact factor
+      relationship: Moderate positive correlation with effect size, r(235) = 0.24
+      source_quote: there was a moderate positive correlation between effect size and Journal Impact Factor,
+        r (235) /equals 0.24, < 0.001.
+    - variable: Year of publication
+      relationship: No relation, r = 0.08, p = 0.25
+      source_quote: There was no relation between the magnitude of the effects and the year of the study
+        (r /equals 0.08, df /equals 236, p /equals 0.25)
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  observability_notes: 242 studies. The Method section gives 1,620 cases, the abstract and results 1,619.
+    No publication-bias test is reported.
+  source_quote: the overall mean assuming a random model was 0.56 (SE /equals 0.016).
+  source_location: Results, first paragraph
+- id: effect-distributed-practice
+  sample:
+    value: 150
+    unit: effect-sizes
+  comparison_ref: distributed-practice-vs-control
+  outcome:
+    construct: Learning outcome
+    source_language: learning outcomes
+    measure: Post-test or other outcome reported by each primary study; 93% classed as surface learning
+    scale: Cohen's d, positive when the technique helped learning
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies, mostly within a day of study
+  result:
+    measure_type: cohens_d
+    estimate: 0.85
+    standard_error: 0.053
+    k:
+      value: 150
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 83
+      unit: '%'
+      interpretation: Q = 887.0
+    model: Inverse-variance weighted; the authors proceed with the random-effects model
+    note: Table 1 lists the Dunlosky et al. (2013) rating as High. Unique participants 152,952. The standard
+      error is headed SEM.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Distributed practice High 150 152,952 0.85 0.053 887.0 83
+  source_location: Table 1
+- id: effect-practice-testing
+  sample:
+    value: 374
+    unit: effect-sizes
+  comparison_ref: practice-testing-vs-control
+  outcome:
+    construct: Learning outcome
+    source_language: learning outcomes
+    measure: Post-test or other outcome reported by each primary study; 93% classed as surface learning
+    scale: Cohen's d, positive when the technique helped learning
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies, mostly within a day of study
+  result:
+    measure_type: cohens_d
+    estimate: 0.74
+    standard_error: 0.04
+    k:
+      value: 374
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 86
+      unit: '%'
+      interpretation: Q = 2,613.3
+    model: Inverse-variance weighted; the authors proceed with the random-effects model
+    note: Table 1 lists the Dunlosky et al. (2013) rating as High. Unique participants 6,033. The standard
+      error is headed SEM.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Practice testing High 374 6,033 0.74 0.04 2,613.3 86
+  source_location: Table 1
+- id: effect-elaborative-interrogation
+  sample:
+    value: 254
+    unit: effect-sizes
+  comparison_ref: elaborative-interrogation-vs-control
+  outcome:
+    construct: Learning outcome
+    source_language: learning outcomes
+    measure: Post-test or other outcome reported by each primary study; 93% classed as surface learning
+    scale: Cohen's d, positive when the technique helped learning
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies, mostly within a day of study
+  result:
+    measure_type: cohens_d
+    estimate: 0.56
+    standard_error: 0.048
+    k:
+      value: 254
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 78
+      unit: '%'
+      interpretation: Q = 1,172.4
+    model: Inverse-variance weighted; the authors proceed with the random-effects model
+    note: Table 1 lists the Dunlosky et al. (2013) rating as Moderate. Unique participants 2,138. The
+      standard error is headed SEM.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Elaborative interrogation Moderate 254 2,138 0.56 0.048 1,172.4 78
+  source_location: Table 1
+- id: effect-imagery
+  sample:
+    value: 135
+    unit: effect-sizes
+  comparison_ref: imagery-vs-control
+  outcome:
+    construct: Learning outcome
+    source_language: learning outcomes
+    measure: Post-test or other outcome reported by each primary study; 93% classed as surface learning
+    scale: Cohen's d, positive when the technique helped learning
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies, mostly within a day of study
+  result:
+    measure_type: cohens_d
+    estimate: 0.56
+    standard_error: 0.061
+    k:
+      value: 135
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 68
+      unit: '%'
+      interpretation: Q = 415.9
+    model: Inverse-variance weighted; the authors proceed with the random-effects model
+    note: Table 1 lists the Dunlosky et al. (2013) rating as Moderate. The article's introduction gives
+      it as low. Unique participants 1,052. The standard error is headed SEM.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Imagery Moderate 135 1,052 0.56 0.061 415.9 68
+  source_location: Table 1
+- id: effect-self-explanation
+  sample:
+    value: 93
+    unit: effect-sizes
+  comparison_ref: self-explanation-vs-control
+  outcome:
+    construct: Learning outcome
+    source_language: learning outcomes
+    measure: Post-test or other outcome reported by each primary study; 93% classed as surface learning
+    scale: Cohen's d, positive when the technique helped learning
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies, mostly within a day of study
+  result:
+    measure_type: cohens_d
+    estimate: 0.54
+    standard_error: 0.092
+    k:
+      value: 93
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 77
+      unit: '%'
+      interpretation: Q = 394.0
+    model: Inverse-variance weighted; the authors proceed with the random-effects model
+    note: Table 1 lists the Dunlosky et al. (2013) rating as Moderate. Unique participants 804. The standard
+      error is headed SEM.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Self explanation Moderate 93 804 0.54 0.092 394.0 77
+  source_location: Table 1
+- id: effect-mnemonics
+  sample:
+    value: 107
+    unit: effect-sizes
+  comparison_ref: mnemonics-vs-control
+  outcome:
+    construct: Learning outcome
+    source_language: learning outcomes
+    measure: Post-test or other outcome reported by each primary study; 93% classed as surface learning
+    scale: Cohen's d, positive when the technique helped learning
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies, mostly within a day of study
+  result:
+    measure_type: cohens_d
+    estimate: 0.5
+    standard_error: 0.104
+    k:
+      value: 107
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 89
+      unit: '%'
+      interpretation: Q = 933.9
+    model: Inverse-variance weighted; the authors proceed with the random-effects model
+    note: Table 1 lists the Dunlosky et al. (2013) rating as Low. Unique participants 580. The standard
+      error is headed SEM.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Mnemonics Low 107 580 0.50 0.104 933.9 89
+  source_location: Table 1
+- id: effect-re-reading
+  sample:
+    value: 113
+    unit: effect-sizes
+  comparison_ref: re-reading-vs-control
+  outcome:
+    construct: Learning outcome
+    source_language: learning outcomes
+    measure: Post-test or other outcome reported by each primary study; 93% classed as surface learning
+    scale: Cohen's d, positive when the technique helped learning
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies, mostly within a day of study
+  result:
+    measure_type: cohens_d
+    estimate: 0.47
+    standard_error: 0.06
+    k:
+      value: 113
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 86
+      unit: '%'
+      interpretation: Q = 792.3
+    model: Inverse-variance weighted; the authors proceed with the random-effects model
+    note: Table 1 lists the Dunlosky et al. (2013) rating as Low. Unique participants 1,529. The standard
+      error is headed SEM.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Re-reading Low 113 1,529 0.47 0.06 792.3 86
+  source_location: Table 1
+- id: effect-interleaved-practice
+  sample:
+    value: 104
+    unit: effect-sizes
+  comparison_ref: interleaved-practice-vs-control
+  outcome:
+    construct: Learning outcome
+    source_language: learning outcomes
+    measure: Post-test or other outcome reported by each primary study; 93% classed as surface learning
+    scale: Cohen's d, positive when the technique helped learning
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies, mostly within a day of study
+  result:
+    measure_type: cohens_d
+    estimate: 0.47
+    standard_error: 0.089
+    k:
+      value: 104
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 88
+      unit: '%'
+      interpretation: Q = 864.3
+    model: Inverse-variance weighted; the authors proceed with the random-effects model
+    note: Table 1 lists the Dunlosky et al. (2013) rating as Low. The article's introduction gives it
+      as moderate. Unique participants 972. The standard error is headed SEM.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Interleaved practice Low 104 972 0.47 0.089 864.3 88
+  source_location: Table 1
+- id: effect-underlining
+  sample:
+    value: 56
+    unit: effect-sizes
+  comparison_ref: underlining-vs-control
+  outcome:
+    construct: Learning outcome
+    source_language: learning outcomes
+    measure: Post-test or other outcome reported by each primary study; 93% classed as surface learning
+    scale: Cohen's d, positive when the technique helped learning
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies, mostly within a day of study
+  result:
+    measure_type: cohens_d
+    estimate: 0.44
+    standard_error: 0.115
+    k:
+      value: 56
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 77
+      unit: '%'
+      interpretation: Q = 242.0
+    model: Inverse-variance weighted; the authors proceed with the random-effects model
+    note: Table 1 lists the Dunlosky et al. (2013) rating as Low. Unique participants 1,129. The standard
+      error is headed SEM.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Underlining Low 56 1,129 0.44 0.115 242.0 77
+  source_location: Table 1
+- id: effect-summarization
+  sample:
+    value: 234
+    unit: effect-sizes
+  comparison_ref: summarization-vs-control
+  outcome:
+    construct: Learning outcome
+    source_language: learning outcomes
+    measure: Post-test or other outcome reported by each primary study; 93% classed as surface learning
+    scale: Cohen's d, positive when the technique helped learning
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies, mostly within a day of study
+  result:
+    measure_type: cohens_d
+    estimate: 0.44
+    standard_error: 0.055
+    k:
+      value: 234
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 89
+      unit: '%'
+      interpretation: Q = 2063.4
+    model: Inverse-variance weighted; the authors proceed with the random-effects model
+    note: Table 1 lists the Dunlosky et al. (2013) rating as Low. Unique participants 1,990. The standard
+      error is headed SEM.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Summarization Low 234 1,990 0.44 0.055 2063.4 89
+  source_location: Table 1
+- id: effect-surface-outcomes
+  sample:
+    value: 1473
+    unit: effect-sizes
+  comparison_ref: any-technique-vs-control
+  outcome:
+    construct: Learning outcome
+    source_language: learning outcomes
+    measure: Post-test or other outcome reported by each primary study; 93% classed as surface learning
+    scale: Cohen's d, positive when the technique helped learning
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies, mostly within a day of study
+  result:
+    measure_type: cohens_d
+    estimate: 0.6
+    standard_error: 0.021
+    k:
+      value: 1473
+      unit: effect-sizes
+    model: Subgroup analysis, mixed-effects model
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: The effects were higher for Surface (d /equals 0.60, SE /equals 0.021, N /equals 1,473)
+    than for Deep processing (d /equals 0.26, SE /equals 0.064, N /equals 109).
+  source_location: Results, Depth of Learning
+- id: effect-deep-outcomes
+  sample:
+    value: 109
+    unit: effect-sizes
+  comparison_ref: any-technique-vs-control
+  outcome:
+    construct: Learning outcome
+    source_language: learning outcomes
+    measure: Post-test or other outcome reported by each primary study; 93% classed as surface learning
+    scale: Cohen's d, positive when the technique helped learning
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies, mostly within a day of study
+  result:
+    measure_type: cohens_d
+    estimate: 0.26
+    standard_error: 0.064
+    k:
+      value: 109
+      unit: effect-sizes
+    model: Subgroup analysis, mixed-effects model
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: The effects were higher for Surface (d /equals 0.60, SE /equals 0.021, N /equals 1,473)
+    than for Deep processing (d /equals 0.26, SE /equals 0.064, N /equals 109).
+  source_location: Results, Depth of Learning
+- id: effect-near-transfer
+  sample:
+    value: 197
+    unit: effect-sizes
+  comparison_ref: any-technique-vs-control
+  outcome:
+    construct: Learning outcome
+    source_language: learning outcomes
+    measure: Post-test or other outcome reported by each primary study; 93% classed as surface learning
+    scale: Cohen's d, positive when the technique helped learning
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies, mostly within a day of study
+  result:
+    measure_type: cohens_d
+    estimate: 0.61
+    standard_error: 0.052
+    k:
+      value: 197
+      unit: effect-sizes
+    model: Subgroup analysis, mixed-effects model
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  observability_notes: 'The counts of near and far effects look exchanged: the article says there were
+    too few far-transfer effects to break down by technique, yet prints N = 197 for near and 1,385 for
+    far. Recorded as printed.'
+  source_quote: Overall, the effects on Near (d /equals 0.61, SE /equals 0.052, N /equals 197) are much
+    greater than the effects on Far (d /equals 0.39, SE /equals -0.002, N /equals 1,385).
+  source_location: Results, Near vs. Far Transfer
+- id: effect-far-transfer
+  sample:
+    value: 1385
+    unit: effect-sizes
+  comparison_ref: any-technique-vs-control
+  outcome:
+    construct: Learning outcome
+    source_language: learning outcomes
+    measure: Post-test or other outcome reported by each primary study; 93% classed as surface learning
+    scale: Cohen's d, positive when the technique helped learning
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies, mostly within a day of study
+  result:
+    measure_type: cohens_d
+    estimate: 0.39
+    k:
+      value: 1385
+      unit: effect-sizes
+    model: Subgroup analysis, mixed-effects model
+    note: The standard error is printed as -0.002, which is impossible, so it is left out.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  observability_notes: 'The counts of near and far effects look exchanged: the article says there were
+    too few far-transfer effects to break down by technique, yet prints N = 197 for near and 1,385 for
+    far. Recorded as printed.'
+  source_quote: Overall, the effects on Near (d /equals 0.61, SE /equals 0.052, N /equals 197) are much
+    greater than the effects on Far (d /equals 0.39, SE /equals -0.002, N /equals 1,385).
+  source_location: Results, Near vs. Far Transfer
+- id: effect-low-ability
+  sample:
+    value: 58
+    unit: effect-sizes
+  comparison_ref: any-technique-vs-control
+  outcome:
+    construct: Learning outcome
+    source_language: learning outcomes
+    measure: Post-test or other outcome reported by each primary study; 93% classed as surface learning
+    scale: Cohen's d, positive when the technique helped learning
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies, mostly within a day of study
+  result:
+    measure_type: cohens_d
+    estimate: 0.47
+    standard_error: 0.15
+    k:
+      value: 58
+      unit: effect-sizes
+    model: Subgroup analysis, mixed-effects model
+    note: From 13 studies of low-ability students.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Across all techniques, the mean effect on High ability students was -0.11 (SE /equals
+    0.10, N /equals 28) for Low ability students was 0.47, SE /equals 0.15, N /equals 58.
+  source_location: Results, Ability Level
+- id: effect-high-ability
+  sample:
+    value: 28
+    unit: effect-sizes
+  comparison_ref: any-technique-vs-control
+  outcome:
+    construct: Learning outcome
+    source_language: learning outcomes
+    measure: Post-test or other outcome reported by each primary study; 93% classed as surface learning
+    scale: Cohen's d, positive when the technique helped learning
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies, mostly within a day of study
+  result:
+    measure_type: cohens_d
+    estimate: -0.11
+    standard_error: 0.1
+    k:
+      value: 28
+      unit: effect-sizes
+    model: Subgroup analysis, mixed-effects model
+    note: From six studies of high-ability students; effects were negative for interleaved practice and
+      summarization.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Across all techniques, the mean effect on High ability students was -0.11 (SE /equals
+    0.10, N /equals 28) for Low ability students was 0.47, SE /equals 0.15, N /equals 58.
+  source_location: Results, Ability Level
+- id: effect-delay-under-1-day
+  sample:
+    value: 1073
+    unit: effect-sizes
+  comparison_ref: any-technique-vs-control
+  outcome:
+    construct: Learning outcome
+    source_language: learning outcomes
+    measure: Post-test or other outcome reported by each primary study; 93% classed as surface learning
+    scale: Cohen's d, positive when the technique helped learning
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: tested less than a day after study
+  result:
+    measure_type: cohens_d
+    estimate: 0.58
+    standard_error: 0.025
+    k:
+      value: 1073
+      unit: effect-sizes
+    model: Subgroup analysis, mixed-effects model
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: There were no overall differences relating to the effects less than a day (d /equals 0.58,
+    SE /equals 0.025, N /equals 1,073), > 1 day and < 1 week (d /equals 0.59, SE /equals 0.057, N /equals
+    204), > 1 week and < 1 month (d /equals 0.56, SE /equals 0.058, N /equals 228), < 1 month and less
+    than 6 months (d /equals 0.51, SE /equals 0.082, N /equals 64).
+  source_location: Results, Delay
+- id: effect-delay-1-day-to-1-week
+  sample:
+    value: 204
+    unit: effect-sizes
+  comparison_ref: any-technique-vs-control
+  outcome:
+    construct: Learning outcome
+    source_language: learning outcomes
+    measure: Post-test or other outcome reported by each primary study; 93% classed as surface learning
+    scale: Cohen's d, positive when the technique helped learning
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: tested more than 1 day and less than 1 week after study
+  result:
+    measure_type: cohens_d
+    estimate: 0.59
+    standard_error: 0.057
+    k:
+      value: 204
+      unit: effect-sizes
+    model: Subgroup analysis, mixed-effects model
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: There were no overall differences relating to the effects less than a day (d /equals 0.58,
+    SE /equals 0.025, N /equals 1,073), > 1 day and < 1 week (d /equals 0.59, SE /equals 0.057, N /equals
+    204), > 1 week and < 1 month (d /equals 0.56, SE /equals 0.058, N /equals 228), < 1 month and less
+    than 6 months (d /equals 0.51, SE /equals 0.082, N /equals 64).
+  source_location: Results, Delay
+- id: effect-delay-1-week-to-1-month
+  sample:
+    value: 228
+    unit: effect-sizes
+  comparison_ref: any-technique-vs-control
+  outcome:
+    construct: Learning outcome
+    source_language: learning outcomes
+    measure: Post-test or other outcome reported by each primary study; 93% classed as surface learning
+    scale: Cohen's d, positive when the technique helped learning
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: tested more than 1 week and less than 1 month after study
+  result:
+    measure_type: cohens_d
+    estimate: 0.56
+    standard_error: 0.058
+    k:
+      value: 228
+      unit: effect-sizes
+    model: Subgroup analysis, mixed-effects model
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: There were no overall differences relating to the effects less than a day (d /equals 0.58,
+    SE /equals 0.025, N /equals 1,073), > 1 day and < 1 week (d /equals 0.59, SE /equals 0.057, N /equals
+    204), > 1 week and < 1 month (d /equals 0.56, SE /equals 0.058, N /equals 228), < 1 month and less
+    than 6 months (d /equals 0.51, SE /equals 0.082, N /equals 64).
+  source_location: Results, Delay
+- id: effect-delay-1-to-6-months
+  sample:
+    value: 64
+    unit: effect-sizes
+  comparison_ref: any-technique-vs-control
+  outcome:
+    construct: Learning outcome
+    source_language: learning outcomes
+    measure: Post-test or other outcome reported by each primary study; 93% classed as surface learning
+    scale: Cohen's d, positive when the technique helped learning
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: tested up to 6 months after study, the longest band
+  result:
+    measure_type: cohens_d
+    estimate: 0.51
+    standard_error: 0.082
+    k:
+      value: 64
+      unit: effect-sizes
+    model: Subgroup analysis, mixed-effects model
+    note: The band is printed "< 1 month and less than 6 months"; read as more than 1 month, since it
+      follows the "< 1 month" band.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: There were no overall differences relating to the effects less than a day (d /equals 0.58,
+    SE /equals 0.025, N /equals 1,073), > 1 day and < 1 week (d /equals 0.59, SE /equals 0.057, N /equals
+    204), > 1 week and < 1 month (d /equals 0.56, SE /equals 0.058, N /equals 228), < 1 month and less
+    than 6 months (d /equals 0.51, SE /equals 0.082, N /equals 64).
+  source_location: Results, Delay
+- id: effect-primary
+  sample:
+    value: 225
+    unit: effect-sizes
+  comparison_ref: any-technique-vs-control
+  outcome:
+    construct: Learning outcome
+    source_language: learning outcomes
+    measure: Post-test or other outcome reported by each primary study; 93% classed as surface learning
+    scale: Cohen's d, positive when the technique helped learning
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies, mostly within a day of study
+  result:
+    measure_type: cohens_d
+    estimate: 0.42
+    standard_error: 0.05
+    k:
+      value: 225
+      unit: effect-sizes
+    model: Subgroup analysis, mixed-effects model
+    note: Primary students
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Total 0.42 0.05 225 0.69 0.05 255 0.59 0.03 1,023
+  source_location: Table 3 (effect sizes moderated by grade level), Total row
+- id: effect-secondary
+  sample:
+    value: 255
+    unit: effect-sizes
+  comparison_ref: any-technique-vs-control
+  outcome:
+    construct: Learning outcome
+    source_language: learning outcomes
+    measure: Post-test or other outcome reported by each primary study; 93% classed as surface learning
+    scale: Cohen's d, positive when the technique helped learning
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies, mostly within a day of study
+  result:
+    measure_type: cohens_d
+    estimate: 0.69
+    standard_error: 0.05
+    k:
+      value: 255
+      unit: effect-sizes
+    model: Subgroup analysis, mixed-effects model
+    note: Secondary students
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Total 0.42 0.05 225 0.69 0.05 255 0.59 0.03 1,023
+  source_location: Table 3 (effect sizes moderated by grade level), Total row
+- id: effect-university
+  sample:
+    value: 1023
+    unit: effect-sizes
+  comparison_ref: any-technique-vs-control
+  outcome:
+    construct: Learning outcome
+    source_language: learning outcomes
+    measure: Post-test or other outcome reported by each primary study; 93% classed as surface learning
+    scale: Cohen's d, positive when the technique helped learning
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies, mostly within a day of study
+  result:
+    measure_type: cohens_d
+    estimate: 0.59
+    standard_error: 0.03
+    k:
+      value: 1023
+      unit: effect-sizes
+    model: Subgroup analysis, mixed-effects model
+    note: University students
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Total 0.42 0.05 225 0.69 0.05 255 0.59 0.03 1,023
+  source_location: Table 3 (effect sizes moderated by grade level), Total row
+- id: coding-agreement-kappa
+  sample:
+    value: 30
+    unit: studies
+  comparison_ref: coding-agreement
+  outcome:
+    construct: Interrater agreement on coding
+    source_language: inter-rater reliability
+    measure: Independent colleagues re-coded a sample of 30 articles
+    scale: kappa
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during coding
+  result:
+    measure_type: reliability
+    estimate: 0.89
+    reliability:
+      statistic: cohens_kappa
+      over: raters
+      form: printed only as 'a kappa value'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The text layer drops the decimal point ("0 89").
+  source_quote: This resulted in a kappa value of 0 89, which gives much conﬁdence in the dependability
+    of the coding.
+  source_location: Method
+not_yet_extracted:
+- 'Table 2: effects by technique and learning domain; Table 3: effects by technique and grade level; Table
+  4: effects by technique and country'
+- 'Practice testing with and without feedback: named as a moderator in the abstract, with no figures in
+  the results'
+- Overall means per learning domain (Table 2, Average row)

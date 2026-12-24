@@ -43,8 +43,9 @@ Quasi-experiment with 30 intermediate Iranian EFL learners (15 per group) at Par
 
 ## Discussion
 
-
 ## Related Claims
+
+- [English learners taught pragmatic routines explicitly scored higher at post-test than learners taught them implicitly, though they had also started ahead](explicit-teaching-beats-implicit-for-pragmatic-routines.md) — the general claim this finding bears on, with the studies behind it
 - [Experimental-group females significantly outperformed both control-group subgroups in post-hoc comparisons](experimental-females-outperformed-control-subgroups.md) — a narrower finding that bears on this claim
 - [Explicit metapragmatic instruction on requests raises request speech act awareness of intermediate EFL learners relative to regular institute instruction](explicit-metapragmatic-instruction-improves-request-awareness.md) — related
 - [No significant gender difference in mastering thanking under explicit instruction: the second null hypothesis was retained](no-gender-difference-explicit-thanking-instruction.md) — related

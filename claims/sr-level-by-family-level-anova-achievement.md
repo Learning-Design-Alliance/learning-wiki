@@ -43,11 +43,12 @@ ANOVA/MANOVA 3 × 3 (SR level × socio-educational context level, n = 430) found
 
 ## Discussion
 
-
 ## Learner Variables
 - [Affect Regulation](../learner-variables/affect-regulation.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Self Regulated Learning Predicts Achievement](self-regulated-learning-predicts-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Self-regulation is negatively associated with academic procrastination in adolescents](self-regulation-negatively-associated-adolescent-procrastination.md) — a narrower finding that bears on this claim
 - [Among French early adolescents, academic self-efficacy differed more by later academic achievement than by socioeconomic status, with weaker and less consistent differences in intrinsic motivation](socio-emotional-differentiation-aligns-with-achievement-not-ses.md) — related
 - [Academically resilient students (low SES, high achievement) reported higher intrinsic motivation than disadvantaged low achievers, with levels comparable to socioeconomically advantaged high achievers](resilient-students-intrinsic-motivation-comparable-to-advantaged-high-achievers.md) — related

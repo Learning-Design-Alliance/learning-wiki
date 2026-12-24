@@ -43,8 +43,11 @@ Intention-to-treat OLS models with school fixed effects, second-term baseline ad
 
 ## Discussion
 
-
 ## Related Claims
+
+- [ITS augmentation: meta-analyses find medium to large learning benefits of ITS over unsupported learning and small to medium gains over less adaptive computer-assisted learning](its-augmentation-benefits-over-unsupported-learning.md) — the general claim this finding bears on, with the studies behind it
+
+- [Across 133 studies, mostly in higher education and with ChatGPT, learners who use a language model score higher on knowledge and skill outcomes than those who do not (g = 0.75), with widely varying results](qualification-moderators-role-duration.md) — the general claim this finding bears on, with the studies behind it
 - [The tutoring package produced positive effects on English (0.238 SD), AI knowledge (0.309 SD), and the independent third-term school exam (0.206 SD), but the digital-skills estimate was imprecise](generative-tutoring-domain-effects-english-ai-school-exam.md) — related
 - [Adaptive LLM-guided problem sequencing improves unassisted final exam performance by 0.156 SD relative to a fixed easy-to-hard sequence](adaptive-problem-sequencing-exam-gain-0-15sd.md) — related
 - [Access to a generative-AI assistant raises task performance for both lower- and higher-education adults, with significantly larger gains for lower-education participants](ai-assistance-raises-task-performance-larger-gains-lower-education.md) — related

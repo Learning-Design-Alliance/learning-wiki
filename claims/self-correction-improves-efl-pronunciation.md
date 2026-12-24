@@ -46,7 +46,6 @@ Problems in the article itself, found on checking this page against it: The arti
 
 ## Related Claims
 - [EFL learners who corrected each other's pronunciation in pairs improved over a semester of narrative tasks and ended ahead of teacher-corrected learners](peer-correction-improves-efl-pronunciation.md) — related
-- [Peer correction group outperformed teacher correction (control) group in posttest pronunciation](peer-correction-outperforms-teacher-correction.md) — related
 - [Instructional software alone significantly improved general pronunciation quality over two weeks for young Chinese EFL learners](software-alone-improves-pronunciation-young-efl.md) — related
 - [Indonesian EFL learners' knowledge of the target English phonemes rose significantly from pretest to posttest after QDPR, in one uncontrolled pretest-posttest study](qdpr-improved-phoneme-knowledge.md) — related
 - [Self-correction group outperformed peer-correction and teacher-correction groups in posttest pronunciation](self-correction-outperforms-peer-and-teacher-correction.md) — related

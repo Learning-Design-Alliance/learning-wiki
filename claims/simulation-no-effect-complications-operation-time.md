@@ -62,8 +62,9 @@ Operation time recorded by a research assistant during the 3 sequential surgerie
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — the general claim this finding bears on, with the studies behind it
 - [Across separate studies, complication rates were lower after virtual reality simulation training than in supervised cataract surgery training on patients](vrs-safer-than-supervised-cataract-training.md) — reports the opposite
 - [Novice trainees who received additional proficiency-based virtual reality simulator training achieved higher operating theater phacoemulsification competency scores than trainees with wet laboratory training alone or basic wet laboratory training only](vr-plus-wetlab-higher-ico-oscar-phaco-scores.md) — related
 - [Simulation-trained and usual-training residents show similar intraoperative parameters (OR time, estimated blood loss, complications)](simulation-intraoperative-parameters-similar.md) — related

@@ -23,7 +23,7 @@ sources:
 # Deliberate Practice
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 24 claims (15 for, 9 mixed) · 49 studies (17 quant-synthesis, 13 causal, 10 review, 6 theoretical, 2 associational, 1 design), `q1`–`q4` · 14 of 49 report an effect size · 13 claims rest on one study
+> **Evidence** · 25 claims (15 for, 10 mixed) · 50 studies (17 quant-synthesis, 14 causal, 10 review, 6 theoretical, 2 associational, 1 design), `q1`–`q4` · 14 of 50 report an effect size · 14 claims rest on one study
 
 ## Conditional relationship
 
@@ -110,6 +110,7 @@ Learners, tasks and outcomes differ across these claims (health professionals on
 
 - *Does training built around deliberate practice (mastery standards, feedback on each attempt, repetition) beat ordinary training?* [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](../claims/simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) [+M]
 - *How much of performance does accumulated deliberate practice account for, and in which domains?* [Accumulated deliberate practice is associated with performance, explaining a domain-dependent share of its variance: about a quarter in games, 4% in education and under 1% in professions](../claims/deliberate-practice-improves-performance.md) [~M]
+- *Does rapid-cycle deliberate practice (stop, correct, repeat) beat traditional training or debriefing after the scenario?* [Neither RCDP nor TRD is meaningfully better than the other for improving teamwork knowledge or team performance in interprofessional pediatric emergency department simulation training](../claims/rcdp-vs-trd-no-meaningful-difference.md) [~W]
 
 ## Further evidence, not yet read against this model
 <!-- Added 2026-10-05: claims this page cited before the rewrite and are not used above, and other deliberate-practice claims found when it was rewritten. Each marker is capped by the claim's recorded evidence (strength_cap). Re-read 2026-10-15: the claims that bear on the model were worked in above; the two left here do not. -->

@@ -43,8 +43,9 @@ Mann-Whitney U test on motivation questionnaire posttest scores of the same 65-s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Compared with non-ePortfolio peers, students in courses requiring ePortfolios were generally more engaged, earned higher grades, and were more likely to complete and persist, per the 26-institution project evidence](epportfolio-courses-engagement-grades-persistence.md) — the general claim this finding bears on, with the studies behind it
 - [Portfolio-based instruction improves EFL learners' reading comprehension scores relative to non-portfolio instruction](portfolio-assessment-improves-efl-reading-comprehension.md) — related
 - [Students' self-reports corroborate the questionnaire finding that portfolio implementation enhanced their motivation](self-report-corroborates-portfolio-motivation-gain.md) — possibly the same claim (merge candidate)
 - [EFL students whose writing was assessed by portfolio, with feedback and revision, scored higher on a final writing test than students graded essay by essay](portfolio-assessment-higher-efl-writing-exam-scores.md) — related

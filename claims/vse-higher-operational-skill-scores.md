@@ -44,8 +44,11 @@ Randomized controlled experiment with 90 medical students assigned to VSE follow
 
 ## Discussion
 
-
 ## Related Claims
+
+- [VR-based training significantly improves procedural/technical performance compared with traditional teaching methods in health professions education (SMD = 0.90), with considerable heterogeneity](vr-procedural-outcomes-meta-analysis-smd-090.md) — the general claim this finding bears on, with the studies behind it
+
+- [A narrative review reports that combining real and virtual experiments beats real experiments alone, with one study of 202 secondary students as its quoted example](combined-real-virtual-labs-outperform-single-modes.md) — the general claim this finding bears on, with the studies behind it
 - [Within the VSE group, female students outperformed male students on several skill dimensions, though the cause cannot be attributed to VSE](vse-gender-skill-differences.md) — related
 - [VSE students reported higher experimental interest, confidence, and willingness to participate than traditionally taught students](vse-higher-motivation-engagement.md) — related
 - [VSE students retained more theoretical knowledge than traditionally taught students, both immediately and two weeks after the course](vse-knowledge-retention-advantage.md) — related

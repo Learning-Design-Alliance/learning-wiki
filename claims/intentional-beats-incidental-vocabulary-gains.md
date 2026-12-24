@@ -102,6 +102,24 @@ Thirty adult learners of English in New York each learned 30 words, ten in each 
 
 > "There were no significant differences between the IT and IC conditions."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*In a second language, does teaching words directly give more words than leaving learners to pick them up in context?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **9 distinct studies** (7 causal, 2 review), `q2`–`q3`, 2 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Zou 2019](https://doi.org/10.5539/elt.v12n12p39) | q2 · review · r? | i? | this claim |
+| [Snoder 2017](https://doi.org/10.18806/tesl.v34i3.1277) | q2 / q3 · causal · r2 | i2 · moderate effect at three weeks, 0.7; i2; i? | this claim; [Collocations studied for an announced test were recalled better three weeks later than col](intentional-learning-retention-collocations.md) (supports); [Students learned more of the collocations they had missed at first when they studied them ](intentional-learning-new-collocations.md) (supports) |
+| [Zandieh & Jafarigohar 2012](https://doi.org/10.5539/elt.v5n6p60) | q2 / q3 · causal · r2 | i? | this claim; [Intentional condition outperformed incidental condition on immediate vocabulary retention ](intentional-immediate-retention-advantage-hypertext-gloss.md) (supports); [Delayed vocabulary retention did not differ significantly between incidental and intention](delayed-retention-no-significant-difference-incidental-ahead.md) (qualifies) |
+| [Sok & Han 2020](https://doi.org/10.35869/vial.v0i17.1467) | q3 · causal · r2 | i? | this claim |
+| [Ponniah 2011](https://doi.org/10.26634/jelt.1.2.1452) | q2 · review · r1 | i? | [Words gained from reading alone held up at a delayed test while much of the gain from dire](incidental-vocabulary-retained-intentional-forgotten.md) (qualifies); [Adult ESL students who read a short story gained in using its words in sentences, while st](incidental-reading-enables-productive-word-use.md) (counts against); [One narrative review argues that vocabulary picked up from comprehensible input is learned](incidental-vocabulary-acquisition-more-powerful-than-intentional.md) (qualifies) |
+| [Le-Thi 2017](https://doi.org/10.18806/tesl.v34i3.1276) | q2 · causal · r2 | i3 | [Low-proficiency EFL students explicitly taught formulaic sequences on top of a coursebook ](explicit-fs-teaching-beats-coursebook-only.md) (supports) |
+| [Vincy 2018](https://doi.org/10.26634/jelt.8.2.14155) | q3 · causal · r2 | i? | [Explicit instruction combined with an intentional learning environment produced higher sel](explicit-instruction-intentional-learning-improve-vocabulary-reception.md) (supports) |
+| Malik Behlol & Mohammad Munir Kaini 2011 | q3 · causal · r1 | i? | [Average and low achievers scored higher on a vocabulary posttest with the structural metho](structural-method-outperforms-contextual-posttest-vocabulary.md) (qualifies) |
+| [Saeidi et al. 2012](https://doi.org/10.5539/elt.v5n10p72) | q2 · causal · r1 | i? | [Focus on Meaning instruction produced significantly higher productive vocabulary posttest ](fom-outperforms-fofs-vocabulary-posttest.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 The studies do not agree. Deliberate study of a list kept its advantage for three weeks in one experiment, but it was measured only as a third meeting after two incidental ones. Telling readers that a test would follow helped at once and not after four weeks. A word list and a graded reader gave similar gains in a third, very small study. “Intentional” means different things here, a study list or only a warning about a test, and that may explain part of the difference.
@@ -121,7 +139,7 @@ The studies do not agree. Deliberate study of a list kept its advantage for thre
 - [Highly informative contexts produce higher retention of word meaning, with context affecting knowledge of meaning rather than form](informative-contexts-produce-higher-word-meaning-retention.md) — related
 - [In one 30-student study of high-school English learners (Lu 2008, reported in a review), vocabulary learned by mobile phone showed greater gains than vocabulary learned from print](sms-vocabulary-learning-beats-paper-materials.md) — related
 - [Explicit spelling instruction improves spelling skills more than incidental instruction (Hedges' g = 0.43) and more than no instruction (g = 0.54)](explicit-spelling-instruction-beats-incidental.md) — related
-- [The intentional group lost more of its immediate vocabulary gain over four weeks than the incidental group, so the two groups scored about the same at the delayed test](intentional-group-greater-loss-delayed-retention.md) — reports the opposite
+- [Intentional and incidental vocabulary groups scored about the same after four weeks, and the intentional group's larger loss of its initial gain (32.57% against 23.66%) was not statistically significant](intentional-group-greater-loss-delayed-retention.md) — reports the opposite
 - [Collocations studied for an announced test were recalled better three weeks later than collocations met a third time incidentally (effect size 0.7)](intentional-learning-retention-collocations.md) — a narrower finding that bears on this claim
 - [Students kept more of the collocations they already knew when they studied them for an announced test than when they met them a third time incidentally](intentional-learning-durability-collocations.md) — a narrower finding that bears on this claim
 - [Students learned more of the collocations they had missed at first when they studied them for an announced test than when they met them a third time incidentally](intentional-learning-new-collocations.md) — a narrower finding that bears on this claim

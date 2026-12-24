@@ -62,8 +62,9 @@ Interview theme on set-up time: "6 months after the training session, very few h
 
 ## Discussion
 
-
 ## Related Claims
+
+- [People trained to pass on MECC training feel readier to deliver it when it fits their role and strategic goals, and are less motivated by goals imposed on them](preparedness-role-goals-mecc-cascade.md) — the general claim this finding bears on, with the studies behind it
 - [Admiral nurses, who do not usually supervise other staff, were unable to cascade START and found it fitted their service model less well](admiral-nurses-unable-to-cascade-start.md) — related
 - [After train-the-trainer workshops in START for 173 clinicians, 40 answered the one-year follow-up survey and 16 of them had trained colleagues](start-train-the-trainer-cascade-reach.md) — related
 - [The major implementation barriers were located in collective action: high caseloads, competing priorities and financial incentives pushed carer support below measurable service-user targets](collective-action-barriers-caseloads-priorities.md) — related

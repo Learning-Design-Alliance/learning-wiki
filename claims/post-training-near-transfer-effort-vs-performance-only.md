@@ -43,8 +43,9 @@ Registered across-block near-transfer analysis on the unrewarded post-training i
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Expected tangible rewards reduce later free-choice engagement with a rewarded task, while verbal praise does not](rewards-undermine-intrinsic-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Participants rewarded for choosing hard tasks learn the reward contingencies and choose the hard task more than performance- and neutral-rewarded participants on rewarded trials](effort-reward-increases-hard-task-choice-rewarded-trials.md) — related
 - [Rewarding effort increased hard-task choices without reducing task accuracy relative to the other conditions](effort-reward-no-accuracy-cost.md) — related
 - [Rewarding effort produced weaker, mixed far-transfer: increased hard-task choice on an unrewarded updating task versus performance rewards, with only anecdotal evidence versus neutral](far-transfer-updating-task-mixed.md) — related

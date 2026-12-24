@@ -44,14 +44,15 @@ Quasi-experimental single-blind study with control group; students in the interv
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Portfolio-based instruction improves EFL learners' reading comprehension scores relative to non-portfolio instruction](portfolio-assessment-improves-efl-reading-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Self-reported clinical competency scores increased significantly within both the Mini-CEX and portfolio groups over the course](within-group-competency-increase-both-groups.md) — related
 - [Clinical competency improved with a greater slope under Mini-CEX evaluation than under portfolio evaluation](mini-cex-steeper-competency-slope-than-portfolio.md) — related
 - [SBAR combined with mini-CEX improves mini-CEX-rated comprehensive clinical ability across all seven core competencies](sbar-minicex-comprehensive-ability-minicex.md) — related
 - [Medical students given a serious burn-management game on top of standard training were rated higher than controls in all seven Mini-CEX skill domains (partial η² 0.71–0.90)](serious-game-all-seven-mini-cex-domains.md) — related
 - [Adding a serious game to standard burn training produces a large improvement in Mini-CEX total clinical competence scores relative to standard training alone](serious-game-burn-mini-cex-total-score.md) — related
 - [SBAR combined with mini-CEX assessment yields significantly higher theoretical and operational assessment scores than traditional clinical nursing teaching in nursing interns](sbar-minicex-higher-theoretical-operational-scores.md) — related
-- [Portfolio evaluation did not affect the clinical competency of nursing students in this study, unlike in prior studies against conventional evaluation](portfolio-no-effect-this-study.md) — related
+- [The authors of one quasi-experiment conclude that portfolio evaluation did not affect nursing students' clinical competency, although self-reported scores in the portfolio group rose significantly over the course](portfolio-no-effect-this-study.md) — related
 - [Clinical competence measured by Mini-CEX did not differ significantly between AI-PBL and traditional PBL groups despite numerically higher scores in the AI-PBL group](mini-cex-no-significant-group-difference.md) — related
 - [Repeated mini-CEX formative assessment improved nurse anesthesia students' clinical skills more than conventional evaluation](mini-cex-improves-nurse-anesthesia-clinical-skills.md) — related

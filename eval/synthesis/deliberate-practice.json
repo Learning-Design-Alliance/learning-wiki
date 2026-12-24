@@ -25,6 +25,74 @@
         [
           "no-dose-response-asr-practice-time",
           "~"
+        ],
+        [
+          "guildford-mattu-mastery-learning-improves-tep-outcomes",
+          "+"
+        ],
+        [
+          "cognitive-enrichment-pocus-formats-superior",
+          "+"
+        ],
+        [
+          "simulation-competency-based-strong-evidence",
+          "+"
+        ],
+        [
+          "competency-simulation-large-skill-small-clinical-effects",
+          "~"
+        ],
+        [
+          "deliberate-practice-higher-osce-trauma-training",
+          "+"
+        ],
+        [
+          "dp-informed-sbst-improves-laparoscopic-psychomotor-skills",
+          "+"
+        ],
+        [
+          "dp-adherence-variability-influences-outcomes",
+          "~"
+        ],
+        [
+          "deliberate-practice-phylogenetics-exam-odds",
+          "+"
+        ],
+        [
+          "deliberate-practice-simulation-teacher-prep",
+          "+"
+        ],
+        [
+          "pbp-critical-error-reduction-not-noncritical",
+          "+"
+        ],
+        [
+          "pbp-simulation-reduces-critical-errors-33-percent",
+          "+"
+        ],
+        [
+          "wise-intervention-improves-math-lower-achievers-study2",
+          "~"
+        ],
+        [
+          "self-guided-practice-equals-coached-practice",
+          "-"
+        ],
+        [
+          "rcdp-improves-neonatal-resuscitation-performance",
+          "+"
+        ],
+        [
+          "deliberate-practice-better-overall-grades-trauma",
+          "+"
+        ],
+        [
+          "rcdp-greater-skill-decay-than-ttm",
+          "~"
+        ],
+        [
+          "no-rcdp-psd-difference-primary-outcome",
+          "-"
         ]
       ]
     },
@@ -43,6 +111,40 @@
         [
           "deliberate-practice-raises-licensing-pass-rate",
           "+"
+        ]
+      ]
+    },
+    {
+      "hub": "rcdp-vs-trd-no-meaningful-difference",
+      "question": "Does rapid-cycle deliberate practice (stop, correct, repeat) beat traditional training or debriefing after the scenario?",
+      "members": [
+        [
+          "no-rcdp-psd-difference-primary-outcome",
+          "+"
+        ],
+        [
+          "swsp-rcdp-equal-knowledge-gains-stroke",
+          "+"
+        ],
+        [
+          "rcdp-other-timed-acls-metrics-null",
+          "~"
+        ],
+        [
+          "rcdp-higher-immediate-forceps-scores",
+          "-"
+        ],
+        [
+          "rcdp-no-one-year-retention-advantage",
+          "+"
+        ],
+        [
+          "rcdp-shorter-time-lower-pressure",
+          "-"
+        ],
+        [
+          "rcdp-improves-neonatal-resuscitation-performance",
+          "-"
         ]
       ]
     }

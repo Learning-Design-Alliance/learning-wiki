@@ -46,7 +46,7 @@ The page's own description of the accompanying NWEA research brief states it "ex
 
 
 ## Related Claims
-- [Few students who enter kindergarten in the bottom fifth in reading or math reach proficiency by third grade (about 14% in reading and 10% in math), and the odds fall further by the end of first grade](kindergarten-scores-predict-third-grade-trajectories.md) — possibly the same claim (merge candidate)
+- [Nearly half of US children who start kindergarten in the bottom fifth in reading or maths are still there in third grade, and more than half of those who start in the top fifth stay there](kindergarten-scores-predict-third-grade-trajectories.md) — possibly the same claim (merge candidate)
 - [Chronically absent preschoolers are much more likely to stay chronically absent, and each successive year of chronic absenteeism compounds risk of low second-grade reading](preschool-absence-predicts-later-chronic-absence-and-reading-risk.md) — related
 - [Attendance in pre-kindergarten and kindergarten is important, and early-grade chronic absenteeism has identifiable risk factors](early-grades-chronic-absenteeism-risk-factors.md) — related
 - [After the pandemic, more students are off-track and further behind grade-level proficiency, deepening challenges for educators](post-covid-more-students-off-track-behind-grade-level.md) — related

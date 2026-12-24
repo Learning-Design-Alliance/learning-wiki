@@ -22,7 +22,7 @@ A Hawaiʻi summer internship programme that places local and Native Hawaiian col
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Summer research internships and mentoring experiences inspired Native Hawaiian students to persist toward PhDs in astronomy](../claims/internships-inspire-native-hawaiian-astronomy-persistence.md) [+W]
+- [In a first-person account, a Native Hawaiian author says a summer research internship inspired pursuing a PhD in astronomy](../claims/internships-inspire-native-hawaiian-astronomy-persistence.md) [+W]
 
 ## Related Products and Programmes
 -

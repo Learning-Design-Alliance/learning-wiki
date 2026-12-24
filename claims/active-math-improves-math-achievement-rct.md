@@ -43,8 +43,11 @@ Cluster-randomized controlled trial in 12 Danish schools with 505 children (mean
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Physically active lessons produce a small, significant improvement in overall educational outcomes (academic achievement)](active-lessons-small-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [A significant overall improvement in academic achievement was detected after physical activity programs compared with controls](pa-interventions-improve-overall-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Five weeks of integrated juggling-math lessons did not significantly improve multiplication memorization performance in 10- to 11-year-olds compared with sedentary practice of the same multiplication tables](juggling-math-no-multiplication-effect.md) — related
 - [A 9-month classroom-based physical activity intervention did not affect executive functions, aerobic fitness, or body mass index in 7-year-olds](active-math-no-effect-secondary-outcomes.md) — related
 - [An 8-week basketball mathematics intervention improves fraction performance more than control conditions in 11–13-year-olds](basketball-mathematics-improves-fraction-performance.md) — related

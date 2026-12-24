@@ -44,8 +44,9 @@ Randomized observer-blinded trial of 49 pre-clerkship students practicing four s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Group size (one to four trainees) did not significantly affect transfer test performance on OSAUS or GRS scores after simulation-based ultrasound training](group-size-no-effect-skills-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Dyad practice prompts higher confidence in managing future patient encounters than single practice](dyad-training-higher-confidence-patient-management.md) — related
 - [Dyad practice is non-inferior to individual practice in transferring simulation-based ultrasound skills to clinical performance with patients](dyad-practice-non-inferior-skills-transfer-ultrasound.md) — related
 - [More dyad than single-practice trainees achieved OSAUS scores above the pass/fail standard on the clinical transfer test](dyad-higher-transfer-pass-rate.md) — related

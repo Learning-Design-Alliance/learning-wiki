@@ -88,13 +88,13 @@ A systematic review of 41 comparisons from split-attention studies that also mea
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Schroeder and Cenkci 2018](https://doi.org/10.1007/s10648-018-9435-9) | q4 · quant-synthesis · r? | i2 · medium effect, g=0.63; i2 · medium-to-large effect, g=0.63 | this claim; [Split Attention Effect Degrades Learning](split-attention-effect-degrades-learning.md) (supports) |
-| [Ginns 2006](https://doi.org/10.1016/j.learninstruc.2006.10.001) | q3 / q4 · quant-synthesis · r? | i3 · large effect, d=0.85; i?; i3; i2 | this claim; [Spatial and temporal contiguity effects do not differ significantly in mean magnitude](spatial-temporal-contiguity-equivalent-magnitudes.md) (qualifies); [Integrating spatially or temporally separated but related elements of instructional inform](integration-of-related-elements-large-mean-effect.md) (supports); [The learning benefit of increasing integration is substantially larger for high element in](element-interactivity-moderates-contiguity-effect.md) (qualifies) |
+| [Ginns 2006](https://doi.org/10.1016/j.learninstruc.2006.10.001) | q3 / q4 · quant-synthesis · r? | i3 · large effect, d=0.85; i?; i3; i2 | this claim; [Spatial and temporal contiguity effects do not differ significantly in mean magnitude](spatial-temporal-contiguity-equivalent-magnitudes.md) (qualifies); [Integrating spatially or temporally separated but related elements of instructional inform](integration-of-related-elements-large-mean-effect.md) (supports); [A meta-analysis finds integration helps more with high than low element interactivity mate](element-interactivity-moderates-contiguity-effect.md) (qualifies) |
 | [Schroeder and Cenkci 2020](https://doi.org/10.1037/edu0000372) | q3 · review · r? | i? | this claim |
 | [Paridon H 2026](https://doi.org/10.3205/zma001805) | q2 · theoretical · r2 | i2 | [Split Attention Effect Degrades Learning](split-attention-effect-degrades-learning.md) (supports) |
 | [Paas 2020](https://doi.org/10.1177/0963721420922183) | q2 · review · r2 | i? | [Split Attention Effect Degrades Learning](split-attention-effect-degrades-learning.md) (supports) |
 | [Noetel 2022](https://doi.org/10.3102/00346543211052329) | q3 · quant-synthesis · r3 | i2 | [Presenting related material contiguously in space and time yields large learning benefits](contiguity-spatial-temporal-large-learning-benefits.md) (supports) |
 | Ceballos & Nutta 2022 | q2 · review · r2 | i? | [A narrative review cites one study in which simultaneous notes, worked example and explana](temporal-contiguity-lower-cognitive-load.md) (supports) |
-| [Guzmán & Zambrano 2024](https://doi.org/10.3390/educsci14091035) | q3 · causal · r2 | i1 · small effect of integration with low interactivity tasks at the delayed test, partial eta squared = 0.05 | [The learning benefit of increasing integration is substantially larger for high element in](element-interactivity-moderates-contiguity-effect.md) (qualifies) |
+| [Guzmán & Zambrano 2024](https://doi.org/10.3390/educsci14091035) | q3 · causal · r2 | i1 · small effect of integration with low interactivity tasks at the delayed test, partial eta squared = 0.05 | [A meta-analysis finds integration helps more with high than low element interactivity mate](element-interactivity-moderates-contiguity-effect.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -124,7 +124,7 @@ Concrete load-reduction levers documented elsewhere in this wiki include [chunki
 - [Split Attention Effect Degrades Learning](split-attention-effect-degrades-learning.md) — possibly the same claim (merge candidate)
 - [Redundancy Effect Impairs Learning](redundancy-principle.md) — related
 - [The authors report that an earlier study suggests heavier cognitive demands in concept-mapping tasks can be counterproductive](heavy-cognitive-demands-of-mapping-can-be-counterproductive.md) — related
-- [Multimedia Principle Improves Learning](multimedia-principle-improves-learning.md) — related
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](multimedia-principle-improves-learning.md) — related
 - [Despite ignorance of CLT, surveyed teachers report using some of its principles when designing instructions](teachers-use-clt-principles-despite-ignorance.md) — related
 - [A narrative review cites one study in which simultaneous notes, worked example and explanation aided understanding, and another in which temporally contiguous instruction lowered perceived cognitive load](temporal-contiguity-lower-cognitive-load.md) — related
 - [Reported limitations of AR enhanced analytics include cognitive overload from immersive environments, technological constraints, usability challenges, and inconsistent measurement approaches](ar-analytics-limitations-cognitive-overload-inconsistency.md) — related
@@ -132,7 +132,7 @@ Concrete load-reduction levers documented elsewhere in this wiki include [chunki
 - [Students using a geometry AI tutor valued diagrams that draw auxiliary lines step by step with the text, and one said this spared scrolling back and forth to the figure](step-linked-visualization-externalizes-reasoning.md) — a narrower finding that bears on this claim
 - [Presenting related material contiguously in space and time yields large learning benefits](contiguity-spatial-temporal-large-learning-benefits.md) — a broader claim this one bears on
 - [Split-attention worked examples lose their advantage over conventional practice, while integrated formats restore it](split-attention-effect-in-worked-examples.md) — a narrower finding that bears on this claim
-- [The learning benefit of increasing integration is substantially larger for high element interactivity (complex) materials than for low element interactivity materials](element-interactivity-moderates-contiguity-effect.md) — related
+- [A meta-analysis finds integration helps more with high than low element interactivity materials, but one classroom experiment found a benefit only for low interactivity tasks](element-interactivity-moderates-contiguity-effect.md) — related
 - [Integrating spatially or temporally separated but related elements of instructional information produces a large average learning benefit for novices](integration-of-related-elements-large-mean-effect.md) — related
 - [Spatial and temporal contiguity effects do not differ significantly in mean magnitude](spatial-temporal-contiguity-equivalent-magnitudes.md) — related
 - [Contiguity effects show no statistically reliable difference between static and dynamic presentation of visual information](static-dynamic-presentation-no-moderation.md) — related

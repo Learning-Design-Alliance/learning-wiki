@@ -45,6 +45,8 @@ Secondary outcome analyses of the randomized trial on 20-point overall satisfact
 Problems in the article itself, found on checking this page against it: The abstract and the results differ slightly on knowledge self-assessment: P = .02 and d = 0.39 in the abstract, P = .01 and d = 0.38 in Table 3.
 
 ## Related Claims
+
+- [Learners hold significantly more positive attitudes toward blended learning than traditional learning with a medium pooled effect size (d = 0.63)](attitudes-more-positive-toward-blended-meta.md) — the general claim this finding bears on, with the studies behind it
 - [Among family medicine residents, a blended socioconstructivist course did not differ from a traditional face-to-face course on self-assessed knowledge and skills (Cohen d=0.21; P=.19)](blended-traditional-no-difference-self-assessed-knowledge-skills.md) — related
 - [Interns in the ChatGPT-supported arm reported higher self-reported mastery and teaching satisfaction than control-arm interns](chatgpt-arm-higher-mastery-and-satisfaction.md) — related
 - [In the same RCT, PBL combined with virtual simulation received significantly higher student evaluations of teaching effectiveness (17.72 ± 1.24 vs. 12.72 ± 1.02, p < 0.01) and teaching satisfaction (86.96 ± 6.46 vs. 70.24 ± 8.71, p < 0.05)](pbl-virtual-simulation-higher-satisfaction-trauma-orthopedics.md) — related

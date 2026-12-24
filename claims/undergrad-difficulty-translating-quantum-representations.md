@@ -43,8 +43,9 @@ Pretest administered to 85 upper-level undergraduates after traditional lecture-
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students answered questions requiring coordination of two or more representations less accurately than questions answerable from a single representation](coordination-of-two-representations-correctless.md) — the general claim this finding bears on, with the studies behind it
 - [Upper-level students recognize and recall translations of a generic state vector between Dirac notation and position/momentum representations far better than they can generate them](recognize-recall-easier-than-generate-generic-state.md) — related
 - [Students commonly confuse a state with an operator when translating between Dirac notation and position or momentum representations](confusing-state-with-operator-dirac-translation.md) — related
 - [Upper-level students struggle to write position and momentum eigenstate inner products without Dirac notation, often confusing the Kronecker delta with the Dirac delta function](eigenstate-inner-product-delta-confusion.md) — related

@@ -62,8 +62,9 @@ Post-hoc contrast within the day-15 simulation assessment of tracheostomy tube s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Maternity staff whose hands-on vacuum-delivery practice was instructed one-to-one kept their skills 4-8 weeks later, while those who practised on their own after the same presentation deteriorated significantly](practice-based-vad-training-superior-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Interns' knowledge and confidence questionnaire scores rose from pre-test to post-test in all three ENT scenarios regardless of training method, in one uncontrolled pre-post study](ent-post-test-improvement-all-groups.md) — related
 - [Between-group post-test knowledge differences favour the simulation-trained group for epistaxis and tracheostomy care but not nasogastric tube care](post-test-group-comparisons-ent-scenarios.md) — related
 - [Simulation assessment improvements in nasal packing and tracheostomy care were confined to the hands-on-trained groups](simulation-gain-limited-to-trained-scenario.md) — possibly the same claim (merge candidate)

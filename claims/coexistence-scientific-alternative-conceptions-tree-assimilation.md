@@ -47,7 +47,7 @@ Questionnaire study of 885 students at four educational levels using two open qu
 
 ## Related Claims
 - [Cluster analyses reveal mixed clusters of scientific and alternative conceptions, indicating fragmented rather than coherent knowledge structures](cluster-analysis-fragmented-knowledge-profiles.md) — a narrower finding that bears on this claim
-- [Alternative conceptions persist alongside scientific conceptions and resist change even after instruction](alternative-conceptions-persist-coexist.md) — a broader claim this one bears on
+- [A theoretical review of earlier behavioural and brain-imaging work argues that learning science suppresses earlier intuitions rather than replacing them](alternative-conceptions-persist-coexist.md) — a broader claim this one bears on
 - [Significantly more scientific conceptions are expressed for the basic enumeration question than for the complex wood-synthesis question, independent of educational background](question-complexity-reduces-scientific-conceptions.md) — related
 - [Educational background is the major determinant of expression of scientific conceptions, with freshmen expressing more scientific conceptions than school students](educational-background-determinant-scientific-conceptions.md) — related
 - [A magnet-in-tube NOS activity led high school students to assimilate consensual epistemic aspects of the nature of science, including that there is no universal scientific method and that observation is theory-laden.](nos-magnet-tube-activity-epistemic-assimilation.md) — related

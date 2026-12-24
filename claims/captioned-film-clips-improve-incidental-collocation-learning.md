@@ -43,8 +43,9 @@ Two-group pretest-posttest study (how students were assigned is not stated) of 8
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Captions improve second-language learners' comprehension and vocabulary from video, by a large amount on average but with wide variation between studies](captioning-second-language-videos-large-benefits.md) — the general claim this finding bears on, with the studies behind it
 - [Intermediate EFL learners who watched BBC World clips with bimodal English subtitles significantly outperformed the no-subtitle and control groups on a vocabulary posttest](bimodal-subtitles-outperform-vocabulary-posttest.md) — related
 - [Exposure to TV-series video clips did not produce a statistically significant advantage in immediate learning of formulaic sequences](tv-clips-no-significant-fs-learning-difference.md) — related
 - [Saudi female EFL students perceived captioned films as practical vocabulary-learning tools providing authentic language exposure and motivation](students-perceive-films-practical-authentic-motivating.md) — related

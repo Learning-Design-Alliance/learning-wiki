@@ -41,6 +41,18 @@ Meta-analysis of 128 effect sizes from 36 studies (39 samples) using inverse-var
 
 > "The pooled correlation between FSR and the combined academic outcome was r =.18, 95% CI [0.14, 0.23], t(127) = 8.26, p <.001, indicating a small but statistically significant positive association."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do college and adult learners who have better relationships with their instructors do better in their studies?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (1 quant-synthesis, 1 causal, 1 review), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Fathi 2026](https://doi.org/10.1007/s10648-025-10100-9) | q3 · quant-synthesis · r3 | i1 | this claim |
+| [Robinson et al. 2019](https://doi.org/10.1177/2332858419839707) | q2 · causal · r3 | i? | [ISR perceptions predict objectively graded final exam performance, and instructor ISR perc](isr-perceptions-predict-final-exams-and-persistence.md) (supports) |
+| [Chen 2025](https://doi.org/10.3390/higheredu4010006) | q2 · review · r1 | i? | [Human connections with instructors and peers were the factors most tied to student satisfa](human-connection-tied-to-online-satisfaction.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

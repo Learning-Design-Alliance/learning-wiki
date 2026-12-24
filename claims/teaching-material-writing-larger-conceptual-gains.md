@@ -45,6 +45,8 @@ Quasi-experimental pretest-posttest non-equivalent control group study of 82 fou
 Problems in the article itself, found on checking this page against it: Table 1 prints a control gain of 0.19 for wave-particle properties, but its own means (26.24 to 50.28) give about 0.33; the other three gains match their means.
 
 ## Related Claims
+
+- [Non-traditional letter writing improved 9th graders' conceptual understanding of a chemistry mixture unit more than traditional writing, with a small effect](non-traditional-writing-beats-traditional-writing-mixture-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [Experimental class significantly outperformed control class in ability to write physics teaching materials on both topics](kruskal-wallis-significant-writing-difference.md) — related
 - [Multiple representation ability scores rose from pre-test to post-test in one group, with mixed gains: medium for waves and optics (d = 0.97) and low for electromagnetism (d = 0.80)](multiple-representation-mixed-gains-by-topic.md) — related
 - [Scaffolding between planning and translating stages produced high-effectiveness improvement in pre-service physics teachers' ability to write teaching materials](scaffolding-high-effect-writing-teaching-materials.md) — related

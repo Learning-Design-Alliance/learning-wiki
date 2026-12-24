@@ -63,8 +63,9 @@ Early-warning utility was tested by restricting iRAT to Themes 1–4 and repeati
 
 ## Discussion
 
-
 ## Related Claims
+
+- [IRAT performance shows a stronger association with final exam performance than TRAT performance does](irat-stronger-final-exam-association-than-trat.md) — the general claim this finding bears on, with the studies behind it
 - [Analytics-informed bespoke interventions among the bottom 50 students increased semester performance by 20%, improved summative exam marks by 5%, and reduced exam failure rate by 41% without inflating whole-cohort attainment.](tbl-analytics-bespoke-intervention-improves-performance.md) — related
 - [iRAT scores vary significantly between curriculum themes, indicating that readiness data can function as a real-time curriculum signal for content difficulty and alignment.](tbl-irat-theme-variation-curriculum-signal.md) — related
 - [Criterion-referenced peer review identifies the same struggling students as the iRAT, with students in the lowest iRAT decile receiving significantly lower peer ratings during themes 1–4.](tbl-peer-review-identifies-struggling-students.md) — related

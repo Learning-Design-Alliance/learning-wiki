@@ -45,6 +45,8 @@ Multilevel (three-level) meta-analysis; the review included 36 studies of health
 Problems in the article itself, found on checking this page against it: The article is inconsistent: the abstract gives pre-retention gains of 24.56 ± 4.4% (high CI) and 21.9 ± 9.8% (low CI), the discussion 24.40 ± 93.91% and 23.09 ± 60.46%; pre-post means also differ slightly (28.9/27.9 against 28.32/28.08). The pooled effect sizes and p values agree.
 
 ## Related Claims
+
+- [Interleaved practice produced lower practice-phase performance than blocked practice, replicating prior findings](interleaved-practice-lower-practice-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Age moderates both CI effects and female proportion moderates the acute CI effect, while other tested variables do not](ci-moderators-age-and-female-proportion.md) — related
 - [High and low contextual interference (CI) practice do not differ significantly in overall relatively permanent gains (Δ pre-retention) in PE and sports skills](ci-no-long-term-gain-difference.md) — related
 - [Only 20% of pooled performance outcomes agree with the paradoxical contextual interference effects](ci-paradox-supported-in-20-percent-outcomes.md) — related

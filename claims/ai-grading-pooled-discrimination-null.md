@@ -49,4 +49,4 @@ In the randomized trial, separate regression models for AI- and human-graded ans
 - [AI assistance enabled grading of 88% of 3,080 short-answer answers across 271 students in four courses](ai-assisted-grading-scale-3080-saq-answers.md) — related
 - [AI grading significantly decreases discrimination in two classes and significantly increases it in one](ai-grading-discrimination-class-heterogeneity.md) — related
 - [Human-graded short-answer questions draw more student regrade requests than AI-graded ones](ai-graded-saqs-fewer-regrade-requests.md) — related
-- [LLM grading performance relative to human graders is mixed: comparable in 12 reviewed cases, worse in 11, with the strongest alignment on short, straightforward tasks](llm-grading-mixed-against-human-raters.md) — related
+- [In a review of 42 studies, generative AI graded comparably to humans in 12 comparisons and worse in 11](llm-grading-mixed-against-human-raters.md) — related

@@ -43,8 +43,9 @@ From the review's Table 7 summary of personalization strategies and inclusivity 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Gamification shows mixed results for learning performance, especially when based on scores and leaderboards](gamification-mixed-learning-results-leaderboards.md) — related
 - [Gamification shows a double-edged dynamic: controlling rewards can undermine intrinsic interest, and leaderboards cause anxiety more pronounced in undergraduates than graduate students](gamification-leaderboard-anxiety-intrinsic-motivation-tradeoff.md) — related
 - [Leaderboards increased student motivation but demotivated some students who could not reach high ranks](leaderboards-mixed-motivation-effects.md) — possibly the same claim (merge candidate)

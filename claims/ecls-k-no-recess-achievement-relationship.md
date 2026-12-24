@@ -62,6 +62,7 @@ Longitudinal ECLS-K analysis (Dills, 2011) from kindergarten through 5th grade, 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A significant overall improvement in academic achievement was detected after physical activity programs compared with controls](pa-interventions-improve-overall-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Doubling recess to two 15-minute periods was followed by increased discipline referrals but improved math achievement](doubled-recess-discipline-referrals-math-achievement.md) — reports the opposite

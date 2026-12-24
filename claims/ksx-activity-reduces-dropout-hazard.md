@@ -46,5 +46,5 @@ Discrete-time survival analysis (logit) on 103,781 person-period observations cl
 
 ## Related Claims
 - [MOOC∩KSX students interact far more in forums than MOOC-only students on both platforms](ksx-students-more-forum-interaction.md) — related
-- [KSX participation is associated with substantially higher MOOC completion rates (64.9% vs 6.4%), persisting after propensity score matching](ksx-participation-higher-mooc-completion.md) — related
+- [In one management MOOC, students who chose to join the KSX completed far more often than others (64.9% against 6.4%), a gap that may reflect who joined](ksx-participation-higher-mooc-completion.md) — related
 - [KSX participants score higher on the MOOC final exam (M = 25.33 vs 24.26), an effect persisting after matching](ksx-participation-higher-exam-grades.md) — related

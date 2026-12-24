@@ -43,8 +43,9 @@ QED using propensity score matching (caliper of 0.4 standard deviations) blocked
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Comprehensive, integrated advising interventions improve progression, academic achievement, and postsecondary degree attainment for postsecondary students](comprehensive-integrated-advising-improves-persistence-and-degree-attainment.md) — the general claim this finding bears on, with the studies behind it
 - [FLIGHT may increase college enrollment among disadvantaged students, with 97% of the FLIGHT group versus 83% of the comparison group enrolling in college](flight-potentially-positive-college-enrollment.md) — related
 - [In the Linkow et al. (2017) QED, coaching produced a statistically significant positive effect on second-year college enrollment](linkow-2017-significant-persistence-effect.md) — related
 - [The What Works Clearinghouse rates Success Boston Coaching as having potentially positive effects on progressing in college, based on two quasi-experimental studies meeting its standards with reservations](success-boston-coaching-potentially-positive-progressing-in-college.md) — a broader claim this one bears on

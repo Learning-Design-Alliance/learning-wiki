@@ -44,8 +44,9 @@ Teacher report on the digital game during in-school implementation, where most t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Hardware and software problems including small screens and system crashes hinder mLearning](hardware-software-problems-hinder-mlearning.md) — the general claim this finding bears on, with the studies behind it
 - [Teachers reported that students were highly engaged with Hero Elementary playlists in school and that engagement increased over the implementation period](hero-elementary-in-school-student-engagement-increased.md) — related
 - [Technical issues (login scanning, internet connectivity, projector setup, and glitches) frustrated students and created a significant barrier to playlist implementation](technical-issues-barrier-playlist-implementation.md) — a broader claim this one bears on
 - [During three of four observed playlist sessions, students were mostly on task and concentrating; off-task behavior was far more frequent in the session where the digital notebook was used for a second day in a row](bromp-observation-mostly-on-task-concentrating.md) — related

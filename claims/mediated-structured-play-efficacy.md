@@ -47,5 +47,5 @@ Synthesis of 16 mediated structured play studies (average sample 99.25; average 
 ## Related Claims
 - [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — related
 - [Two 20-min MVPA bouts in a school morning yielded better selective attention than one bout or remaining seated (B = −0.26; 95% CI (−0.52, −0.00))](two-bouts-better-than-one-selective-attention.md) — related
-- [Mindfulness interventions show comparatively robust efficacy for preschool SR/EF, especially for outcomes requiring integrated mobilisation of EFs and SR](mindfulness-preschool-sr-ef-efficacy.md) — related
+- [Most studies of mindfulness activities with preschool children report some gain in self-regulation or executive function, though about a third of the outcomes tested show none](mindfulness-preschool-sr-ef-efficacy.md) — related
 - [Most preschool SR/EF interventions report at least one significant outcome, but only about half of evaluated effects are significant](preschool-sr-ef-intervention-efficacy-overview.md) — a broader claim this one bears on

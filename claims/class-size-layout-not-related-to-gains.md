@@ -44,7 +44,8 @@ with smaller enrollment that took place in classrooms with small tables set up f
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In English primary schools, pupils' yearly progress is associated with the physical features of their classrooms](classroom-design-affects-learning-progress.md) — the general claim this finding bears on, with the studies behind it
 - [Fraction of class time spent on non-interactive lecturing shows no clear relationship to conceptual learning gains in Peer Instruction classrooms](lecturing-time-not-related-to-gains.md) — related
 - [Students taught with identical flipped active-learning instruction show no performance difference between a SCALE-UP–type classroom and a traditional lecture hall](scale-up-classroom-no-performance-advantage.md) — related

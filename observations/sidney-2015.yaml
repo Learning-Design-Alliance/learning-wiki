@@ -1,0 +1,907 @@
+# Sidney, Hattikudur & Alibali (2015): contrasting cases and self-explanation
+# prompts in learning fraction division. One laboratory experiment, 2 x 2 between
+# subjects, 81 undergraduates.
+#
+# Read from the publisher's PDF. Its text layer writes "=" as "¼", a minus sign
+# as "/C0", partial eta squared as "h2 p" and its decimal point as ":", so
+# "h2 p ¼ :08" is a partial eta squared of .08. The source_quotes keep the glyphs.
+#
+# The article prints no number of participants per condition, so arm sizes and
+# arm-mean samples are left out. Means are adjusted for pretest and printed with
+# standard errors, not SDs.
+#
+# The knowledge generation interaction is printed as t(73) = 1.59 with p < .01,
+# which do not fit together; both are kept as printed.
+#
+# `family` is the schema's nearest term: random assignment to conditions in an
+# experiment the article never calls a controlled trial.
+
+schema_version: 2
+
+study:
+  key: sidney-2015
+  citation: Sidney, P. G., Hattikudur, S., & Alibali, M. W. (2015). How do contrasting cases and
+    self-explanation promote learning? Evidence from fraction division. Learning and Instruction,
+    40, 29–38.
+  doi: 10.1016/j.learninstruc.2015.07.006
+  design:
+    family: randomized-controlled-trial
+    design_detail: Laboratory experiment, 2 (self-explanation prompt or none) x 2 (contrasting or
+      sequential cases) between-subjects design; participants were randomly assigned to one of four
+      conditions. One individual session of 30 to 45 minutes with pretest and immediate posttest.
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: contrasting-cases-alone-no-fraction-division-benefit
+    bearing: supports
+    anchor: sidney-et-al-2015
+  - claim: self-explanation-improves-comparison-noticing
+    bearing: supports
+    anchor: sidney-et-al-2015
+  - claim: self-explanation-increases-monitoring-not-knowledge-access
+    bearing: supports
+    anchor: sidney-et-al-2015
+  - claim: self-explanation-increases-monitoring-not-knowledge-access
+    bearing: supports
+    anchor: sidney-et-al-2015-2
+  - claim: self-explanation-prompts-improve-conceptual-fraction-division-learning
+    bearing: supports
+    anchor: sidney-et-al-2015
+  - claim: self-explanation-structure-encoding-mental-model-revision
+    bearing: supports
+    anchor: sidney-et-al-2015
+  - claim: self-explanation-structure-encoding-mental-model-revision
+    bearing: supports
+    anchor: sidney-et-al-2015-2
+  - claim: unguided-contrasting-cases-no-learning-effect
+    bearing: supports
+    anchor: sidney-et-al-2015
+
+evidence_base:
+  unit: participants
+  size:
+    value: 81
+    unit: participants
+  additional_sizes:
+    - value: 78
+      unit: participants
+      note: with talk-aloud data; three videos were lost to equipment failure
+  population:
+    description: Undergraduates (51 women, 30 men) from an introductory psychology course at a public
+      university in the Midwestern USA; by self-report 71% White, 20% Asian, 5% Hispanic, 3% Black,
+      1% Native American.
+    prior_knowledge: Familiar with fraction division; pretest scores did not differ significantly
+      across conditions
+    age: unreported
+  context:
+    setting: Individual laboratory session; all participants talked aloud while studying
+    materials: Four worked examples with diagrams (two whole number division, two fraction division)
+      for 6 minutes in every condition, then a written invert-and-multiply procedure
+  arms:
+    - id: control
+      description: Studied the examples one per page while copying the equation and picture; no self-explanation
+        prompt.
+      elements:
+        - term: worked examples, sequential
+          anchors:
+            - elements/worked-examples
+      dose:
+        amount: 6
+        unit: minutes
+        detail: four worked examples
+    - id: self-explanation-only
+      description: Studied the examples one per page, asked to explain each to themselves out loud
+        and try to make sense of it.
+      elements:
+        - term: self-explanation prompt
+          anchors:
+            - elements/self-explanation
+      dose:
+        amount: 6
+        unit: minutes
+        detail: four worked examples
+    - id: contrasting-cases-only
+      description: Studied the examples in sets on one page (two pairs of a whole number and a fraction
+        problem, then all four) and circled whether there were similarities and differences; no self-explanation
+        prompt.
+      elements:
+        - term: contrasting cases
+          anchors:
+            - strategies/contrasting-cases
+      dose:
+        amount: 6
+        unit: minutes
+        detail: four worked examples
+      implementation_notes:
+        - Participants were not asked to identify or describe the similarities or differences
+    - id: combined
+      description: Contrasting sets with the yes or no comparison questions, plus the self-explanation
+        prompt.
+      elements:
+        - term: contrasting cases
+          anchors:
+            - strategies/contrasting-cases
+        - term: self-explanation prompt
+          anchors:
+            - elements/self-explanation
+      dose:
+        amount: 6
+        unit: minutes
+        detail: four worked examples
+
+comparisons:
+  - id: self-explanation-vs-none
+    kind: between-groups
+    index_arm:
+      - self-explanation-only
+      - combined
+    reference_arm:
+      - control
+      - contrasting-cases-only
+    description: Main effect of the self-explanation prompt.
+  - id: contrasting-vs-sequential
+    kind: between-groups
+    index_arm:
+      - contrasting-cases-only
+      - combined
+    reference_arm:
+      - control
+      - self-explanation-only
+    description: Main effect of contrasting cases.
+  - id: self-explanation-by-contrasting
+    kind: other
+    index_arm:
+      - combined
+      - control
+    reference_arm:
+      - self-explanation-only
+      - contrasting-cases-only
+    description: Interaction of the two factors.
+  - id: self-explanation-within-contrasting
+    kind: between-groups
+    index_arm: combined
+    reference_arm: contrasting-cases-only
+    description: Self-explanation prompt against none among participants who received contrasting
+      cases.
+
+observations:
+  - id: self-explanation-conceptual
+    sample:
+      value: 81
+      unit: participants
+    comparison_ref: self-explanation-vs-none
+    outcome:
+      construct: Conceptual knowledge of fraction division
+      source_language: conceptual knowledge
+      measure: 'Posttest: one story generation item and one picture generation item for fraction
+        division expressions'
+      scale: 0 to 4 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the same session, after a 1-minute filler and study of the division procedure
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.08
+      statistic: F(1,76) = 6.30
+      p_value: '.01'
+      model: 2 x 2 between-subjects ANCOVA controlling for total pretest score
+      descriptives: Adjusted means 3.00 (SE .20) prompted vs 2.29 (SE .20) not prompted
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: There was a signiﬁcant main effect of self-explanation on conceptual posttest scores,
+      F(1,76) ¼ 6.30, p ¼ .01, h2 p ¼ :08
+    source_location: Section 3.1.2
+  - id: contrasting-cases-conceptual
+    sample:
+      value: 81
+      unit: participants
+    comparison_ref: contrasting-vs-sequential
+    outcome:
+      construct: Conceptual knowledge of fraction division
+      source_language: conceptual knowledge
+      measure: 'Posttest: one story generation item and one picture generation item for fraction
+        division expressions'
+      scale: 0 to 4 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the same session, after a 1-minute filler and study of the division procedure
+    result:
+      measure_type: other
+      statistic: F(1,76) = .26
+      p_value: '.61'
+      model: 2 x 2 between-subjects ANCOVA controlling for total pretest score
+      interpretation: Not significant; no effect size is printed.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: There was no main effect of contrasting cases, F(1,76) ¼ .26, p ¼ .61
+    source_location: Section 3.1.2
+  - id: interaction-conceptual
+    sample:
+      value: 81
+      unit: participants
+    comparison_ref: self-explanation-by-contrasting
+    outcome:
+      construct: Conceptual knowledge of fraction division
+      source_language: conceptual knowledge
+      measure: 'Posttest: one story generation item and one picture generation item for fraction
+        division expressions'
+      scale: 0 to 4 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the same session, after a 1-minute filler and study of the division procedure
+    result:
+      measure_type: other
+      statistic: F(1,76) = .13
+      p_value: '.72'
+      model: 2 x 2 between-subjects ANCOVA controlling for total pretest score
+      interpretation: Not significant; no effect size is printed.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: no interaction, F(1,76) ¼ .13, p ¼ .72
+    source_location: Section 3.1.2
+  - id: self-explanation-procedural
+    sample:
+      value: 81
+      unit: participants
+    comparison_ref: self-explanation-vs-none
+    outcome:
+      construct: Procedural knowledge of fraction division
+      source_language: procedural knowledge
+      measure: 'Posttest: five equations to solve and two items recalling the taught invert-and-multiply
+        procedure'
+      scale: summed score, observed range 1 to 7
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the same session, after a 1-minute filler and study of the division procedure
+    result:
+      measure_type: other
+      statistic: F(1,76) = .06
+      p_value: '.81'
+      model: 2 x 2 between-subjects ANCOVA controlling for total pretest score
+      interpretation: Not significant; no effect size is printed.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: No effects were signiﬁcant in the ANCOVA analysis; there was no main ... effect
+      of self-explanation, F(1,76) ¼ .06, p ¼ .81
+    source_location: Section 3.1.1
+  - id: contrasting-cases-procedural
+    sample:
+      value: 81
+      unit: participants
+    comparison_ref: contrasting-vs-sequential
+    outcome:
+      construct: Procedural knowledge of fraction division
+      source_language: procedural knowledge
+      measure: 'Posttest: five equations to solve and two items recalling the taught invert-and-multiply
+        procedure'
+      scale: summed score, observed range 1 to 7
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the same session, after a 1-minute filler and study of the division procedure
+    result:
+      measure_type: other
+      statistic: F(1,76) = .04
+      p_value: '.85'
+      model: 2 x 2 between-subjects ANCOVA controlling for total pretest score
+      interpretation: Not significant; no effect size is printed.
+      note: 'Interaction with self-explanation in the same model: F(1,76) = .10, p = .75.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: no main effect of contrasting cases, F(1,76) ¼ .04, p ¼ .85, no interaction, F(1,76)
+      ¼ .10, p ¼ .75
+    source_location: Section 3.1.1
+  - id: mean-conceptual-self-explanation
+    arm_ref:
+      - self-explanation-only
+      - combined
+    outcome:
+      construct: Conceptual knowledge of fraction division
+      source_language: conceptual knowledge
+      measure: 'Posttest: one story generation item and one picture generation item for fraction
+        division expressions'
+      scale: 0 to 4 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the same session, after a 1-minute filler and study of the division procedure
+    result:
+      measure_type: mean
+      estimate: 3.0
+      standard_error: 0.2
+      unit: points of 4, adjusted for pretest
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The number of participants per condition is not printed.
+    source_quote: Participants who were prompted to self-explain demonstrated greater conceptual
+      knowledge at posttest (MSE ¼ 3.00, SESE ¼ .20) than those not prompted to self-explain (MNoSE
+      ¼ 2.29, SENoSE ¼ .20
+    source_location: Section 3.1.2
+  - id: mean-conceptual-no-self-explanation
+    arm_ref:
+      - control
+      - contrasting-cases-only
+    outcome:
+      construct: Conceptual knowledge of fraction division
+      source_language: conceptual knowledge
+      measure: 'Posttest: one story generation item and one picture generation item for fraction
+        division expressions'
+      scale: 0 to 4 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the same session, after a 1-minute filler and study of the division procedure
+    result:
+      measure_type: mean
+      estimate: 2.29
+      standard_error: 0.2
+      unit: points of 4, adjusted for pretest
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The number of participants per condition is not printed.
+    source_quote: than those not prompted to self-explain (MNoSE ¼ 2.29, SENoSE ¼ .20
+    source_location: Section 3.1.2
+  - id: mean-conceptual-control-arm
+    arm_ref: control
+    outcome:
+      construct: Conceptual knowledge of fraction division
+      source_language: conceptual knowledge
+      measure: 'Posttest: one story generation item and one picture generation item for fraction
+        division expressions'
+      scale: 0 to 4 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the same session, after a 1-minute filler and study of the division procedure
+    result:
+      measure_type: mean
+      estimate: 2.27
+      standard_error: 0.28
+      unit: points of 4, adjusted for pretest
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The number of participants per condition is not printed.
+    source_quote: Control 2.90 (1.89) 4.86 (.36) 2.27 (.28)
+    source_location: Table 1, Control row, conceptual posttest column
+  - id: mean-conceptual-contrasting-cases-only-arm
+    arm_ref: contrasting-cases-only
+    outcome:
+      construct: Conceptual knowledge of fraction division
+      source_language: conceptual knowledge
+      measure: 'Posttest: one story generation item and one picture generation item for fraction
+        division expressions'
+      scale: 0 to 4 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the same session, after a 1-minute filler and study of the division procedure
+    result:
+      measure_type: mean
+      estimate: 2.31
+      standard_error: 0.28
+      unit: points of 4, adjusted for pretest
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The number of participants per condition is not printed.
+    source_quote: CC Only 3.52 (1.54) 4.68 (.36) 2.31 (.28)
+    source_location: Table 1, CC Only row, conceptual posttest column
+  - id: mean-conceptual-self-explanation-only-arm
+    arm_ref: self-explanation-only
+    outcome:
+      construct: Conceptual knowledge of fraction division
+      source_language: conceptual knowledge
+      measure: 'Posttest: one story generation item and one picture generation item for fraction
+        division expressions'
+      scale: 0 to 4 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the same session, after a 1-minute filler and study of the division procedure
+    result:
+      measure_type: mean
+      estimate: 2.88
+      standard_error: 0.28
+      unit: points of 4, adjusted for pretest
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The number of participants per condition is not printed.
+    source_quote: SE Only 1.95 (1.75) 4.66 (.36) 2.88 (.28)
+    source_location: Table 1, SE Only row, conceptual posttest column
+  - id: mean-conceptual-combined-arm
+    arm_ref: combined
+    outcome:
+      construct: Conceptual knowledge of fraction division
+      source_language: conceptual knowledge
+      measure: 'Posttest: one story generation item and one picture generation item for fraction
+        division expressions'
+      scale: 0 to 4 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the same session, after a 1-minute filler and study of the division procedure
+    result:
+      measure_type: mean
+      estimate: 3.13
+      standard_error: 0.29
+      unit: points of 4, adjusted for pretest
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The number of participants per condition is not printed.
+    source_quote: Combined 2.89 (1.85) 4.70 (.37) 3.13 (.29)
+    source_location: Table 1, Combined row, conceptual posttest column
+  - id: self-explanation-noticing
+    comparison_ref: self-explanation-within-contrasting
+    outcome:
+      construct: Noticing similarities and differences between examples
+      source_language: noticed more similarities and differences
+      measure: Number of yes responses to whether there were similarities and differences on three
+        comparison worksheets
+      scale: count of yes responses
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the 6-minute study of the worked examples
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.26
+      statistic: F(1,37) = 12.96
+      p_value: <.001
+      model: 2 (self-explanation, between) x 2 (similarities or differences, within) mixed ANCOVA
+        controlling for pretest
+      note: Question type, F(1,37) = .04, p = .85, and its interaction with self-explanation, F(1,37)
+        = .01, p = .92, were not significant.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: Contrasting-cases conditions only; the number of participants analysed is
+      not printed. Participants circled yes or no and were not asked what the similarities or differences
+      were.
+    source_quote: participants who were prompted to self-explain noticed more similarities and differences
+      than those not prompted to self-explain, F(1,37) ¼ 12.96, p < .001, h2 p ¼ :26
+    source_location: Section 3.2; means only in Fig. 4
+  - id: self-explanation-knowledge-generation
+    sample:
+      value: 78
+      unit: participants
+    comparison_ref: self-explanation-vs-none
+    outcome:
+      construct: Knowledge generated while studying worked examples
+      source_language: knowledge generation
+      measure: Talk-aloud protocols coded for six forms of knowledge generation on each of four worked
+        examples
+      scale: 0 to 6 per problem, summed over four problems
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the 6-minute study of the worked examples
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.28
+      statistic: b = 4.27, t(73) = 5.29
+      p_value: <.01
+      model: Regression on self-explanation (.5/-.5), contrasting cases (.5/-.5) and their interaction,
+        controlling for mean-centred pretest
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: '78 of 81 participants: three videos were lost to equipment failure.'
+    source_quote: Both self-explanation, b ¼ 4.27, t(73) ¼ 5.29, p < .01, h2 p ¼ :28
+    source_location: Section 3.3.1
+  - id: contrasting-cases-knowledge-generation
+    sample:
+      value: 78
+      unit: participants
+    comparison_ref: contrasting-vs-sequential
+    outcome:
+      construct: Knowledge generated while studying worked examples
+      source_language: knowledge generation
+      measure: Talk-aloud protocols coded for six forms of knowledge generation on each of four worked
+        examples
+      scale: 0 to 6 per problem, summed over four problems
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the 6-minute study of the worked examples
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.14
+      statistic: b = -2.77, t(73) = 3.41 (t printed without a sign)
+      p_value: <.01
+      model: Regression on self-explanation (.5/-.5), contrasting cases (.5/-.5) and their interaction,
+        controlling for mean-centred pretest
+      interpretation: Contrasting cases lowered knowledge generation; the interaction shows this
+        among participants not prompted to self-explain.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: '78 of 81 participants: three videos were lost to equipment failure.'
+    source_quote: contrasting cases, b ¼/C02.77, t(73) ¼ 3.41, p < .01, h2 p ¼ :14
+    source_location: Section 3.3.1
+  - id: interaction-knowledge-generation
+    sample:
+      value: 78
+      unit: participants
+    comparison_ref: self-explanation-by-contrasting
+    outcome:
+      construct: Knowledge generated while studying worked examples
+      source_language: knowledge generation
+      measure: Talk-aloud protocols coded for six forms of knowledge generation on each of four worked
+        examples
+      scale: 0 to 6 per problem, summed over four problems
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the 6-minute study of the worked examples
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.15
+      statistic: b = 5.75, t(73) = 1.59
+      p_value: <.01
+      model: Regression on self-explanation (.5/-.5), contrasting cases (.5/-.5) and their interaction,
+        controlling for mean-centred pretest
+      descriptives: 'Adjusted means (SE): control 9.01 (1.03), contrasting cases only 3.36 (1.12),
+        self-explanation only 10.41 (.89), combined 10.51 (1.04)'
+      note: The printed t(73) = 1.59 does not fit the printed p < .01; both are given as printed.
+      interpretation: Contrasting cases lowered scores without the self-explanation prompt, t(73)
+        = -4.94, p < .01, and not with it, t(73) = .10, p = .93.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: '78 of 81 participants: three videos were lost to equipment failure.'
+    source_quote: there was a signiﬁcant interaction, b ¼ 5.75, t(73) ¼ 1.59, p < .01
+    source_location: Section 3.3.1; Table 1
+  - id: self-explanation-monitoring
+    sample:
+      value: 78
+      unit: participants
+    comparison_ref: self-explanation-vs-none
+    outcome:
+      construct: Monitoring of own understanding while studying
+      source_language: monitoring
+      measure: Talk-aloud protocols coded for statements reflecting on understanding
+      scale: number of the four problems with a monitoring statement
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the 6-minute study of the worked examples
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.5
+      statistic: t(73) = 2.21
+      p_value: '.03'
+      model: Regression on self-explanation (.5/-.5), contrasting cases (.5/-.5) and their interaction,
+        controlling for mean-centred pretest
+      descriptives: 1.17 (SE .22) prompted vs .66 (SE .26) not prompted
+      note: 'Interaction with contrasting cases: b = .03, t(73) = .06, p = .95.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: '78 of 81 participants: three videos were lost to equipment failure.'
+    source_quote: Participants prompted to self-explain expressed monitoring statements on more problems
+      (M ¼ 1.17, SE ¼ .22) than those not prompted to self-explain (M ¼ .66, SE ¼ .26), regardless
+      of contrasting cases condition, and controlling for pretest scores, b ¼ .50, t(73) ¼ 2.21,
+      p ¼ .03
+    source_location: Section 3.3.3
+  - id: contrasting-cases-monitoring
+    sample:
+      value: 78
+      unit: participants
+    comparison_ref: contrasting-vs-sequential
+    outcome:
+      construct: Monitoring of own understanding while studying
+      source_language: monitoring
+      measure: Talk-aloud protocols coded for statements reflecting on understanding
+      scale: number of the four problems with a monitoring statement
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the 6-minute study of the worked examples
+    result:
+      measure_type: regression_coefficient
+      estimate: -0.13
+      statistic: t(73) = -0.58
+      p_value: '.56'
+      model: Regression on self-explanation (.5/-.5), contrasting cases (.5/-.5) and their interaction,
+        controlling for mean-centred pretest
+      interpretation: Not significant.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: '78 of 81 participants: three videos were lost to equipment failure.'
+    source_quote: Contrasting cases did not affect monitoring, b ¼/C0.13, t(73) ¼/C0.58, p ¼ .56
+    source_location: Section 3.3.3
+  - id: self-explanation-knowledge-access
+    sample:
+      value: 78
+      unit: participants
+    comparison_ref: self-explanation-vs-none
+    outcome:
+      construct: Use of prior knowledge while studying
+      source_language: knowledge access
+      measure: Talk-aloud protocols coded for stating a known fact or applying a previously learned
+        procedure
+      scale: number of the four problems with such a statement
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the 6-minute study of the worked examples
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.21
+      statistic: t(73) = .91
+      p_value: '.37'
+      model: Regression on self-explanation (.5/-.5), contrasting cases (.5/-.5) and their interaction,
+        controlling for mean-centred pretest
+      interpretation: Not significant.
+      note: Contrasting cases, b = .01, t(73) = .03, p = .98, and the interaction, b = -0.25, t(73)
+        = -0.55, p = .59, were not significant either.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: '78 of 81 participants: three videos were lost to equipment failure.'
+    source_quote: neither self-explanation, b ¼ .21, t(73) ¼ .91, p ¼ .37, nor contrasting cases,
+      b ¼ .01, t(73) ¼ .03, p ¼ .98, affected the number of problems on which participants produced
+      statements indicating that they accessed prior knowledge
+    source_location: Section 3.3.2
+  - id: self-explanation-structure-first-problem
+    sample:
+      value: 78
+      unit: participants
+    comparison_ref: self-explanation-vs-none
+    outcome:
+      construct: Encoding of the problem structure
+      source_language: accurately encoding problem structure
+      measure: Structure score (dividend, divisor and quotient identified) on the first fraction
+        division example; below the overall median or not
+      scale: count of participants below the median
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: first fraction division example, during study
+    result:
+      measure_type: other
+      p_value: <.001
+      statistic: Fisher's Exact test
+      descriptives: 6 of 40 prompted vs 26 of 38 not prompted were below the median
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: '78 of 81 participants: three videos were lost to equipment failure.'
+    source_quote: Participants who were prompted to self-explain were substantially less likely to
+      be below the median on the ﬁrst problem (6 of 40) than those not prompted to self-explain (26
+      of 38; p < .001, Fisher's Exact)
+    source_location: Section 3.3.4
+  - id: self-explanation-mental-model-revision
+    sample:
+      value: 32
+      unit: participants
+    comparison_ref: self-explanation-vs-none
+    outcome:
+      construct: Mental model revision
+      source_language: mental model revision
+      measure: Moving from below the median structure score on the first fraction division example
+        to above it on the second
+      scale: share of participants who moved above the median
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: first to second fraction division example, during study
+    result:
+      measure_type: other
+      descriptives: 50% (3/6) prompted vs 27% (7/26) not prompted
+      interpretation: Descriptive; no test is reported. The authors say the data are compatible with
+        self-explanation encouraging mental model revision and should be interpreted with caution.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Among participants whose structure scores were below the median on the ﬁrst problem,
+      50% (3/6) of those prompted to explain were above the median on the second problem, thus demonstrating
+      mental model revision during the study period. In contrast, only 27% (7/26) of those not prompted
+      to explain were above the median on the second problem. ... In contrast, only 27% (7/26) of
+      those not prompted
+    source_location: Section 3.3.4
+  - id: mediation-knowledge-generation
+    comparison_ref: self-explanation-vs-none
+    outcome:
+      construct: Conceptual knowledge of fraction division
+      source_language: conceptual knowledge
+      measure: 'Posttest: one story generation item and one picture generation item for fraction
+        division expressions'
+      scale: 0 to 4 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the same session, after a 1-minute filler and study of the division procedure
+    result:
+      measure_type: other
+      estimate: -0.14
+      ci_lower: -0.49
+      ci_upper: 0.14
+      interval_type: confidence
+      model: Average causal mediated effect (ACME) of self-explanation on conceptual posttest through
+        knowledge generation, 1000 bootstrap resamples
+      interpretation: 'The interval includes zero: no evidence of mediation.'
+      note: 'Through monitoring: ACME .01 [-0.16, .18]. Through mental model revision, among the
+        32 participants with low structure scores on the first problem: ACME .05 [-0.23, .47].'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: The 95% CIs of the ACMEs included zero in both models (knowledge generation as
+      mediator, ACME ¼/C0.14[/C0.49, .14]; monitoring as mediator, ACME ¼ .01 [/C0.16, .18])
+    source_location: Section 3.4
+
+not_yet_extracted:
+  - 'Table 1: adjusted cell means for the procedural posttest, knowledge access and monitoring, and
+    pretest means'
+  - 'Table 2: correlations among the talk-aloud measures and the conceptual posttest (n = 78)'
+  - 'Coder agreement on 25% of records: 90% knowledge generation, 83% knowledge access, 90% monitoring'

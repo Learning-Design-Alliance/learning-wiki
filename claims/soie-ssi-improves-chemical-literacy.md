@@ -42,10 +42,24 @@ Quasi-experiment with pretest-posttest control group design; two classes of firs
 
 > "From the same SPSS output, the sig. for changes in learning strategies is 0.039 <0.05. It indicates that there is an effect of implementing the SOIE learning strategy with SSI context on students' chemical literacy."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching science through socio-scientific issues improve science learning and decision-making over usual teaching?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (4 causal), `q2`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Fadly 2022](https://doi.org/10.29333/iji.2022.15114a) | q3 · causal · r2 | i? | this claim |
+| [Sally B. Gutierez 2015](https://doi.org/10.5539/ies.v8n1p142) | q2 · causal · r2 | i? | [A Grade 8 class taught biology through socio-scientific issues scored higher on a bioethic](ssi-integration-improves-bioethical-decision-making.md) (supports) |
+| [Lubis 2022](https://doi.org/10.29333/iji.2022.15225a) | q2 · causal · r1 | i? | [Problem-based learning with local wisdom oriented to socio-scientific issues significantly](manova-pbl-local-wisdom-ssi-significant-multivariate-effect.md) (supports) |
+| [Wiyarsi A 2021](https://doi.org/10.3389/feduc.2021.660495) | q2 · causal · r2 | i3; i0 | [The between-group advantage of SSI-inquiry learning held for chemical literacy (p = 0.000,](ssi-inquiry-between-subjects-literacy-yes-shom-no.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [In controlled studies from Turkish theses, students taught through context-based learning achieve more than control groups (g = 0.97)](cbl-positive-overall-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [The SOIE strategy shows large effects on content and epistemic knowledge aspects of chemical literacy](soie-large-effect-content-epistemic.md) — a narrower finding that bears on this claim
 - [The SOIE strategy has a large effect on procedural knowledge, the largest of the three chemical literacy aspects](soie-large-effect-procedural-knowledge.md) — a narrower finding that bears on this claim
 - [Students taught by inquiry with socio-scientific issues differed significantly from a scientific-approach class on habits of mind and chemical literacy taken together (MANOVA p = 0.000, 32.3% effective contribution)](ssi-inquiry-manova-omnibus-significant.md) — related

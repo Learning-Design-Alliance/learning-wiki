@@ -65,5 +65,5 @@ Review synthesis of critical thinking outcomes: 'significant improvements in cri
 
 ## Related Claims
 - [Reviewed studies yield divergent results on TBL effects for problem solving and critical thinking skills](tbl-problem-solving-critical-thinking-divergent.md) — related
-- [TBL improves some nursing core competencies (clinical competence, self-leadership, communication, self-directed learning) but effects on problem-solving and critical thinking are mixed across trials](tbl-competency-effects-mixed.md) — related
+- [In a review of six studies, TBL was favoured over lectures on some competencies in one trial, while results for problem-solving were mixed](tbl-competency-effects-mixed.md) — related
 - [In Chinese neurology education, TBL alone or combined with other methods is associated with improved self-study ability, communication skills, and teamwork ability versus LBL](tbl-improves-self-study-communication-teamwork.md) — related

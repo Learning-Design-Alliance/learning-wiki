@@ -43,6 +43,8 @@ Abductive thematic analysis of four placement students' Gibbs-cycle reflective r
 
 ## Related Claims
 
+- [Staff and students in three California schools describe collaboration among leaders, teachers and students as improving buy-in and creating student leadership opportunities](collaboration-buy-in-student-leadership.md) — the general claim this finding bears on, with the studies behind it
+
 - [AI severs the correlation between artefact quality and cognitive engagement, breaking the artefact-as-proxy for learning](ai-breaks-artefact-as-proxy.md) — the general claim this finding bears on, with the studies behind it
 - [Deeper co-leadership emerges when staff support lets partners progressively take on responsibility, but recedes when staff carry the process](calibrated-support-co-leadership.md) — related
 - [Students' evaluative judgment of cGPT responses shifted from strict principle compliance toward contextual appropriateness](evolving-evaluative-judgment-cgpt-responses.md) — related

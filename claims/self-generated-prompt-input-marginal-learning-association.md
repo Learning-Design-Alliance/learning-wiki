@@ -62,11 +62,12 @@ T-test comparing conditions on annotated proportions of personally written promp
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Prompting patterns were unrelated to task performance but understanding-driven prompters with high-quality prompts showed significantly greater learning gains](understanding-driven-prompting-predicts-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Understanding-focused prompts predict higher learning gains, and clarity amplifies the benefits of development and understanding prompts](understanding-clarity-prompts-predict-learning-gains.md) — related
 - [The structured interface increased clear development prompts while in use, but the behavior did not transfer to free ChatGPT use](structured-interface-clear-development-prompts-no-transfer.md) — related
-- [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — a broader claim this one bears on
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](metacognitive-prompts-improve-learning.md) — a broader claim this one bears on
 - [A guardrailed GPT-4 tutor with teacher-designed hints improves assisted practice performance more than a standard GPT-4 interface](gpt-tutor-improves-practice-more-than-gpt-base.md) — related
 - [A structured prompting interface produced no significant differences in learning or performance compared with free ChatGPT use in graduate robotics labs](structured-prompting-interface-no-learning-performance-difference.md) — related
 - [Interactive learning students performed only marginally better than traditional students on assignments](interactive-assignment-difference-marginal.md) — related

@@ -46,6 +46,6 @@ Quasi-experimental design without a control group with 20 university students fr
 
 ## Related Claims
 - [In a simulated classroom with art history lectures, prior short-answer tests produced the best performance on a criterial test 30 days later, and feedback had no effect](lecture-testing-effect-30-day-retention.md) — related
-- [Learner characteristics — prior knowledge, self-regulatory skills, cognitive styles, and attitudes towards learning — moderate hypermedia learning effectiveness](learner-characteristics-moderate-hypermedia-effectiveness.md) — a broader claim this one bears on
+- [Prior knowledge moderates learning from hypermedia: structured maps and built-in prompts help learners with little of it and make no reliable difference to those with more](learner-characteristics-moderate-hypermedia-effectiveness.md) — a broader claim this one bears on
 - [University students who watched a self-regulated learning modeling video gained more SRL strategy knowledge than those who watched a control video](modeling-video-increases-strategy-knowledge.md) — related
 - [Training activity scores in cognitive, metacognitive, and behavioral/environmental regulation each significantly related to subsequent exam performance after controlling for prior knowledge](training-scores-partial-correlations-exams.md) — related

@@ -44,7 +44,8 @@ Comparisons across a Boice Teachers Rating Card (over 100 teachers, central tend
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Factor, correlation, and ANOVA analyses of six-trait writing ratings supported a unifactor interpretation with strong rater halo error](writing-traits-unifactor-halo-interpretation.md) — the general claim this finding bears on, with the studies behind it
 
 - [Two locus of control scales, one for academic achievement (IAR) and one for career development (CDR), correlate weakly factor by factor, so they may not measure the same construct, although they share two broader dimensions](iar-cdr-factor-scores-low-intercorrelations.md) — related

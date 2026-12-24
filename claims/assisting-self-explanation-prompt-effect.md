@@ -44,7 +44,7 @@ The authors' concluding interpretation of the three-condition experiment (open p
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Which kinds of self-explanation prompt produce the best explanations and learning?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 review), `q2`–`q3`, 2 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Which kinds of self-explanation prompt produce the best explanations and learning?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (6 causal, 1 review), `q2`–`q3`, 3 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -53,6 +53,8 @@ The authors' concluding interpretation of the three-condition experiment (open p
 | [Rexhäuser et al. 2026](https://doi.org/10.1007/s11412-026-09468-9) | q3 · causal · r2 | i0 · negligible for most learning outcomes, partial eta squared from below .001 to .030, none significant | [Assisting self-explanation prompts particularly foster conceptual knowledge, an effect med](assisting-prompts-foster-conceptual-knowledge.md) (supports) |
 | [Bethany Rittle-Johnson & Abbey M. Loehr 2017](https://doi.org/10.3758/s13423-016-1079-5) | q2 · review · r2 | i? | [Explanation prompts direct attention to targeted information and can reduce attention to o](explanation-prompts-redirect-attention-with-hidden-costs.md) (qualifies) |
 | [Renkl 2004](https://doi.org/10.1023/b:truc.0000021815.74806.f6) | q2 · causal · r? | i? | [No effect of fading on productive learning events including self-explanations was found in](fading-no-effect-productive-learning-events.md) (qualifies) |
+| [Liu et al. 2026](https://doi.org/10.1186/s41239-026-00645-2) | q3 · causal · r2 | i? | [In Study 2, scaffolded prompts before error-based self-explanation improved explanation qu](scaffolded-prompts-error-based-self-explanation-study2.md) (qualifies) |
+| [Eason Chen 2026](https://doi.org/10.1007/978-3-032-29763-1_42) | q3 · causal · r2 | i2 | [Open-ended self-explanation with LLM feedback produces significantly higher-quality explan](llm-open-ended-self-explanation-nei-transfer-explanation-quality.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -63,7 +65,7 @@ Problems in the article itself, found on checking this page against it: abstract
 - [Students who self-explain worked examples learn more effectively than those who do not, and the quality of self-explanations relates to explaining deep structure](self-explanation-effect-worked-examples.md) — related
 - [Explanation prompts direct attention to targeted information and can reduce attention to other important information](explanation-prompts-redirect-attention-with-hidden-costs.md) — related
 - [Self-explanation prompting is potentially effective across a range of instructional conditions](self-explanation-effective-across-instructional-conditions.md) — a broader claim this one bears on
-- [Self-explanation beats unguided studying for equal time, but instructional explanations, problem solving and retrieval practice can be equally or more effective](instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) — related
+- [Self-explanation prompts beat unguided studying for equal time, but show no overall advantage over instructional explanations and can be weaker than repeated testing](instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) — related
 - [Both open and assisting self-explanation prompts foster procedural knowledge when learning with multiple representations, an effect mediated by self-explanations directed to domain principles](self-explanation-prompts-foster-procedural-knowledge.md) — related
 - [Assisting self-explanation prompts particularly foster conceptual knowledge, an effect mediated by self-explanations on the rationale of a principle](assisting-prompts-foster-conceptual-knowledge.md) — a narrower finding that bears on this claim
 - [Children rarely gave conceptual rationales in their self-explanations, which the author offers as a reason self-explanation did not improve conceptual knowledge](self-explanations-rarely-conceptual.md) — related

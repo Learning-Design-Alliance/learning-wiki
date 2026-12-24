@@ -62,11 +62,12 @@ In the same Experiment 3 recall analysis of average ratings, an interaction emer
 
 ## Discussion
 
-
 ## Learner Variables
 - [Oral Language](../learner-variables/oral-language.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Interleaved practice yields lasting learning effects at delayed posttests in spelling and second-language grammar](interleaving-lasting-learning-delayed-posttests.md) — the general claim this finding bears on, with the studies behind it
 - [Telling participants that pronunciation rules exist does not reverse the blocking advantage](rule-awareness-does-not-reverse-blocking-advantage.md) — related
 - [Blocking benefits French pronunciation learning more than interleaving on a multiple-choice test when participants are not told rules exist](blocking-beats-interleaving-pronunciation-mc-uninformed.md) — related
 - [Interleaving produces more rule-correct errors than blocking, suggesting partial rule knowledge without whole-word learning](interleaving-rule-correct-errors-partial-rule-knowledge.md) — related

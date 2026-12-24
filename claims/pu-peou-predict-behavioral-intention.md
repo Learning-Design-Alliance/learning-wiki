@@ -43,8 +43,9 @@ SEM path analysis of the 639 valid responses supports H2 (PU→BI) and H3 (PEOU�
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reviews of teachers' technology acceptance name attitude towards technology most often, and perceived usefulness and ease of use less often](tam-predicts-teacher-technology-integration.md) — the general claim this finding bears on, with the studies behind it
 - [Content design quality and interactivity show no significant influence on perceived usefulness or perceived ease of use of out-of-classroom m-learning apps](cdq-interactivity-null-effects.md) — related
 - [Perceived compatibility of an m-learning app positively influences both perceived usefulness and perceived ease of use in out-of-classroom settings](compatibility-predicts-pu-peou-out-of-classroom.md) — related
 - [Perceived mobility of an m-learning app positively influences both perceived usefulness and perceived ease of use in out-of-classroom settings](mobility-predicts-pu-peou-out-of-classroom.md) — related

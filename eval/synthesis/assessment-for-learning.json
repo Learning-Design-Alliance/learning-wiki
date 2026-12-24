@@ -81,6 +81,58 @@
         [
           "probing-feedback-revise-resubmit-evidence",
           "~"
+        ],
+        [
+          "formative-assessment-positive-effect-turkey-meta-analysis",
+          "+"
+        ],
+        [
+          "formative-assessment-increased-achievement-fifth-grade-social-studies",
+          "+"
+        ],
+        [
+          "formative-evaluation-raises-adult-esl-achievement",
+          "+"
+        ],
+        [
+          "formative-assessment-effect-estimates-vary-across-reviews",
+          "~"
+        ],
+        [
+          "fa-intervention-no-achievement-effect",
+          "-"
+        ],
+        [
+          "using-data-no-year1-math-achievement-effect",
+          "-"
+        ],
+        [
+          "teacher-feedback-polling-improves-learning-gains",
+          "+"
+        ],
+        [
+          "mfas-grade1-student-effect-024",
+          "+"
+        ],
+        [
+          "parlo-0-33-sd-algebra-geometry-achievement",
+          "+"
+        ],
+        [
+          "acuity-grades-3-8-significant-math-effects-uniform",
+          "+"
+        ],
+        [
+          "efa-raises-third-grade-science-understanding",
+          "+"
+        ],
+        [
+          "mfas-kindergarten-student-effect-020",
+          "+"
+        ],
+        [
+          "facts-improve-inquiry-skills-teacher-centred",
+          "+"
         ]
       ]
     },
@@ -131,6 +183,10 @@
         [
           "workflow-condition-self-assessment-confidence-effect",
           "~"
+        ],
+        [
+          "self-assessment-feedback-reduced-learning-phase-task-selection",
+          "~"
         ]
       ]
     },
@@ -161,6 +217,190 @@
         [
           "stakeholder-feedback-llm-formative-assessment",
           "~"
+        ]
+      ]
+    },
+    {
+      "hub": "rubrics-improve-student-work",
+      "question": "Does giving learners the criteria, and having them apply them to their own or peers' work, improve the work?",
+      "members": [
+        [
+          "rubrics-improve-peer-feedback-quality",
+          "+"
+        ],
+        [
+          "peer-assessment-structured-criteria-improve-learning",
+          "~"
+        ],
+        [
+          "aa-students-passive-users-of-rubrics",
+          "~"
+        ],
+        [
+          "rubrics-moderate-positive-effect-academic-performance",
+          "+"
+        ],
+        [
+          "rubrics-boost-student-performance-skill-acquisition",
+          "+"
+        ],
+        [
+          "self-diagnosis-no-presentation-score-effect",
+          "-"
+        ],
+        [
+          "rubric-instruction-improves-efl-writing-performance",
+          "+"
+        ],
+        [
+          "rubric-assessment-higher-crown-preparation-total-scores",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "peer-assessment-improves-performance",
+      "question": "Should learners assess each other's work, and does it need a rubric or script?",
+      "members": [
+        [
+          "peer-assessment-structured-criteria-improve-learning",
+          "~"
+        ],
+        [
+          "peer-self-assessment-improve-performance-equally",
+          "+"
+        ],
+        [
+          "rubrics-improve-peer-feedback-quality",
+          "~"
+        ],
+        [
+          "peer-feedback-accuracy-depends-on-expertise",
+          "~"
+        ],
+        [
+          "peer-assessment-benefits-assessor",
+          "+"
+        ],
+        [
+          "peer-feedback-improves-writing",
+          "+"
+        ],
+        [
+          "fas-improves-peer-feedback-generation",
+          "+"
+        ],
+        [
+          "feedback-direction-moderator-student-student-highest",
+          "+"
+        ],
+        [
+          "peer-assessment-improves-unit-quiz-achievement",
+          "+"
+        ],
+        [
+          "peer-assessment-gains-persist-to-final-exam",
+          "+"
+        ],
+        [
+          "perception-of-peer-assessment-benefit-uncorrelated-with-actual-benefit",
+          "~"
+        ],
+        [
+          "peers-better-problem-identification-feedback",
+          "~"
+        ],
+        [
+          "coached-peer-review-improves-comment-quality-and-uptake",
+          "~"
+        ],
+        [
+          "peer-assessment-game-development-improves-achievement-motivation-problem-solving",
+          "+"
+        ],
+        [
+          "peer-response-groups-writing-idea-units",
+          "~"
+        ],
+        [
+          "peer-assessment-effect-size-versus-achievement-gaps",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "formative-assessment-self-efficacy-low-achievers",
+      "question": "Does formative assessment raise learners' motivation and belief that they can succeed?",
+      "members": [
+        [
+          "fa-autonomy-competence-gains-non-significant",
+          "~"
+        ],
+        [
+          "fa-intervention-raises-self-efficacy",
+          "+"
+        ],
+        [
+          "formative-assessment-intrinsic-motivation-gains-persist-transition",
+          "+"
+        ],
+        [
+          "formative-assessment-no-self-efficacy-condition-time-effect",
+          "-"
+        ],
+        [
+          "formative-assessment-improved-attitudes-toward-lesson",
+          "+"
+        ],
+        [
+          "parlo-no-main-effects-motivation-subcales",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "ai-feedback-equivalent-to-teacher-on-performance",
+      "question": "Does feedback from an AI improve learners' work as much as feedback from a teacher or tutor?",
+      "members": [
+        [
+          "feedback-source-no-effect-on-revision-outcomes",
+          "+"
+        ],
+        [
+          "feedback-source-no-posttest-effect-enl",
+          "+"
+        ],
+        [
+          "ai-multimodal-feedback-equivalent-learning-gains",
+          "+"
+        ],
+        [
+          "ai-teacher-feedback-equal-project-performance-gains",
+          "+"
+        ],
+        [
+          "automated-marking-16-point-mock-gain-a-level-stem",
+          "~"
+        ],
+        [
+          "instructor-feedback-greater-lab-score-improvements-than-ai-feedback",
+          "~"
+        ],
+        [
+          "chatgpt-feedback-greater-writing-gains-than-teacher-feedback",
+          "-"
+        ],
+        [
+          "ai-feedback-comparable-short-term-accessibility-assignment",
+          "+"
+        ],
+        [
+          "chatgpt-greater-essay-score-improvement",
+          "-"
+        ],
+        [
+          "essay-scores-rise-more-in-ai-feedback-section-than-delayed-teacher-feedback-section",
+          "-"
         ]
       ]
     }

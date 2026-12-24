@@ -20,7 +20,7 @@ A prediction asks learners to commit to an answer, outcome, or explanation *befo
 
 ## Design Implications
 
-Predictions leverage the pretesting effect: attempting to answer before instruction improves retention of the correct answer relative to studying without a prior attempt, even when the initial guess is wrong [Pretesting enhances learning](../claims/pretesting-enhances-learning.md) [+S]. Predictions work by activating relevant prior knowledge and creating a state of curiosity or disequilibrium that makes the eventual answer more memorable [Advance organizers aided learning in a 1980 meta-analysis, but activating prior topic knowledge did not improve primary pupils' text comprehension in one experiment](../claims/activation-improves-learning.md) [~M]. They are most effective when followed promptly by feedback or instruction that resolves the uncertainty — a prediction left unresolved yields little benefit [Pre-instruction testing enhances memory for directly tested video content, with benefits shown for videos from 5 to 30 minutes](../claims/pretesting-enhances-memory-tested-video.md) [+M].
+Predictions leverage the pretesting effect: attempting to answer before instruction improves retention of the correct answer relative to studying without a prior attempt, even when the initial guess is wrong [Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong](../claims/pretesting-enhances-learning.md) [+S]. Predictions work by activating relevant prior knowledge and creating a state of curiosity or disequilibrium that makes the eventual answer more memorable [Advance organizers aided learning in a 1980 meta-analysis, but activating prior topic knowledge did not improve primary pupils' text comprehension in one experiment](../claims/activation-improves-learning.md) [~M]. They are most effective when followed promptly by feedback or instruction that resolves the uncertainty — a prediction left unresolved yields little benefit [Pre-instruction testing enhances memory for directly tested video content, with benefits shown for videos from 5 to 30 minutes](../claims/pretesting-enhances-memory-tested-video.md) [+M].
 
 ### Context
 #### Requirements
@@ -36,7 +36,7 @@ Predictions leverage the pretesting effect: attempting to answer before instruct
 - Overly difficult predictions that produce frustration rather than curiosity can disengage learners [~W]
 
 ### Target Learners
-- Novices with some, but incomplete, prior knowledge — enough to generate a plausible guess [Pretesting enhances learning](../claims/pretesting-enhances-learning.md) [+S]
+- Novices with some, but incomplete, prior knowledge — enough to generate a plausible guess [Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong](../claims/pretesting-enhances-learning.md) [+S]
 - Learners prone to illusions of knowing; a failed prediction exposes gaps that passive reading conceals
 - Less effective for complete novices with no relevant schema to activate, or for advanced learners who already know the answer and gain no new uncertainty
 
@@ -57,10 +57,10 @@ Predictions leverage the pretesting effect: attempting to answer before instruct
 - [In classroom studies, questions asked before teaching raised later scores on the same content: by 8–9% on the final exam of one course, and from 68.8% to 73.7% on graded tests across 30 classes](../claims/classroom-pretesting-exam-gains.md) [+W]
 - [Positive information prediction errors are associated with better memory for low-curiosity answers, more strongly at older ages](../claims/positive-ipe-memory-low-curiosity-answers-increase-with-age.md) [~W]
 - [Partial resolution of curiosity through immediate feedback increases subsequent curiosity](../claims/immediate-feedback-partial-resolution-increases-curiosity.md) [+W]
-- [Both groups improved significantly on harder-to-guess questions, and the experimental group outperformed the control group on them at post-test](../claims/se-prompts-harder-to-guess-questions.md) [+W]
+- [Both groups using a Python tutor improved on harder-to-guess questions; the group given self-explanation prompts scored higher at post-test, but the printed effect on normalized gains was slightly negative (d = -0.263)](../claims/se-prompts-harder-to-guess-questions.md) [+W]
 
 ## The evidence by question
-- *Does attempting questions on material before studying it improve later memory of the questioned content, and under what conditions on the answer and the material?* [Pretesting enhances learning](../claims/pretesting-enhances-learning.md) [+S]
+- *Does attempting questions on material before studying it improve later memory of the questioned content, and under what conditions on the answer and the material?* [Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong](../claims/pretesting-enhances-learning.md) [+S]
 - *What does failing first cost the learner: persistence, belief in the method, the effect of confusion?* [Questions asked before instruction reduced adult learners' persistence in a MOOC and made students in regular classes less likely to start a video, though later test scores were higher among MOOC completers and in the classes](../claims/pretesting-can-harm-motivation.md) [~M]
 
 ## Related Elements

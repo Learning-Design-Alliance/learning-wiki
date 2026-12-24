@@ -44,7 +44,8 @@ Quasi-experiment with two intact groups, ANCOVA controlling pre-test: "the exper
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In controlled studies from Turkish theses, students taught through context-based learning achieve more than control groups (g = 0.97)](cbl-positive-overall-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Students in a cooperative soccer-based STEM unit most often named fulfilling team roles and understanding the activities as their difficulties](cooperative-stem-unit-difficulties-team-roles-understanding-activities.md) — related
 - [Eighth-standard students taught mathematics through cooperative learning achieved higher gain scores than control-group students taught by lecture method](cooperative-learning-higher-math-gain-scores-eighth-standard.md) — related

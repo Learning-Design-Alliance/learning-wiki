@@ -104,6 +104,8 @@ For the Group Investigation group, the article reports that Psychology students 
 Problems in the article itself, found on checking this page against it: The Jigsaw versus Group Investigation test is printed as t(110), but the two groups hold 71 students (df 69).
 
 ## Related Claims
+
+- [Cooperative learning with Think-Pair-Share and RoundTable was followed by larger critical thinking gains than traditional teaching in 4th graders, in a two-class quasi-experiment](tps-roundtable-cooperative-learning-critical-thinking-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Critical and creative thinking scores rose from pre-test to post-test in Portuguese undergraduate classes taught with Jigsaw or Group Investigation, but not in a lecture class](cooperative-methods-raise-cct-skills-over-lecture.md) — related
 - [Critical thinking subscales open-mindedness, analyticity, self-confidence, maturity and truth-seeking improved with CBL combined with the STEM education concept versus control, while systematicity and inquisitiveness did not develop significantly](cbl-stem-critical-thinking-subscale-gains-mixed.md) — related
 - [HOTS-oriented teaching improves disposition towards critical thinking subscales including truth-seeking, open-mindedness, self-confidence, and maturity](hots-teaching-improves-ct-dispositions.md) — related

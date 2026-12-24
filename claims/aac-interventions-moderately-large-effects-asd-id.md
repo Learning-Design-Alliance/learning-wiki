@@ -60,6 +60,18 @@ LRR analysis of 93 studies across 239 participants using 516 effects, after excl
 
 > "The overall average LRR was 1.857, 95% CI (1.581, 2.133), with substantial heterogeneity at the study level"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do signs, picture systems or speech devices improve communication for learners who speak little?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **3 distinct studies** (2 quant-synthesis, 1 causal), `q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Ganz 2022](https://doi.org/10.1007/s40489-022-00326-6) | q3 · quant-synthesis · r3 | i? | this claim |
+| [Ganz 2012](https://doi.org/10.1007/s10803-011-1212-2) | q3 · quant-synthesis · r2 | i? | [Aided AAC interventions had large effects on targeted behavioral outcomes in individuals w](aided-aac-large-effects-asd-single-case-meta-analysis.md) (supports); [AAC interventions showed positive effects on all targeted behavioral outcomes, with greate](aac-positive-all-outcomes-communication-skills-greater.md) (supports) |
+| [Kasari C 2014](https://doi.org/10.1016/j.jaac.2014.01.019) | q3 · causal · r2 | i2; i0 | [The week-24 advantage in spontaneous communicative utterances from beginning blended JASP+](sgd-first-greater-tscu-week-24.md) (supports); [Adding an SGD only after slow response to JASP+EMT did not significantly outperform intens](late-sgd-augmentation-not-superior-intensification.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

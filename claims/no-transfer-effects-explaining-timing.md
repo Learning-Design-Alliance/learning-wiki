@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Neither timing nor learning activity produced significant transfer effects in either experiment
-description: Neither timing nor learning activity produced significant transfer effects in either experiment
+title: "In two experiments, no planned contrast of when students did a learning activity (between or after study phases) and which one (explaining or retrieval practice) was significant for transfer"
+description: "In two experiments, no planned contrast of when students did a learning activity (between or after study phases) and which one (explaining or retrieval practice) was significant for transfer"
 id: no-transfer-effects-explaining-timing
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Neither timing nor learning activity produced significant transfer effects in either experiment
+# In two experiments, no planned contrast of when students did a learning activity (between or after study phases) and which one (explaining or retrieval practice) was significant for transfer
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In Experiment 2 the contrast on the transfer test was not significant. [→ Lachner 2020](#lachner-2020)
+`q3 i?` In Experiment 2 the single planned contrast on the transfer test, over the predicted order of all four conditions, was not significant; timing and activity were not tested separately. [→ Lachner 2020](#lachner-2020)
 `q3 i?` In Experiment 1 none of the contrasts on the transfer test were significant. [→ Lachner 2020 (2)](#lachner-2020-2)
 
 ## Evidence

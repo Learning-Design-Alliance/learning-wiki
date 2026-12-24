@@ -43,8 +43,9 @@ Self-report from one group: first-year business information technology students 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Not all students in connectivist courses could autonomously direct their own learning, and some felt disconnected and demotivated](connectivist-courses-student-agency-problems.md) — the general claim this finding bears on, with the studies behind it
 - [Staying motivated was the most pervasive challenge of learning remotely, and students missed instructor feedback, peer collaboration, and hands-on experiences](motivation-and-lost-interaction-challenges-remote.md) — related
 - [First-year business students who had 57% less class time, replaced by online self-study with videos, showed no reliable difference in final exam scores from students taught conventionally](flex-no-significant-exam-difference-reduced-contact-time.md) — related
 - [Participants reported mostly positive mental wellbeing online, with social isolation and lost peer contact as key barriers](mental-wellbeing-online-term-positive-with-isolation-barrier.md) — related

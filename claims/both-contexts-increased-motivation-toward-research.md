@@ -46,6 +46,6 @@ Authors' overall assessment in the final reflections section of the two experien
 
 ## Related Claims
 - [The data-science seedbed produced student contributions accepted at an international conference and a detector algorithm adopted into LAGO's official analysis protocol](semillero-student-contributions-silafae-lago-algorithm.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
-- [Authentic, challenging projects in the Learning Studio developed students' self-efficacy for future careers](authentic-projects-build-career-self-efficacy.md) — related
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
+- [Authors of a project report say that one student's podcasting project in the Learning Studio helped develop her self-efficacy and her belief that she could succeed as a podcaster](authentic-projects-build-career-self-efficacy.md) — related
 - [AI exploration assignments helped students connect physics content to their personal lives and interests](ai-exploration-personal-connections.md) — related

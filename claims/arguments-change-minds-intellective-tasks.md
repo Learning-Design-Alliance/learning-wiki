@@ -62,8 +62,9 @@ Experiment 2a: 215 online participants (Amazon Mechanical Turk) solved a disjunc
 
 ## Discussion
 
-
 ## Related Claims
+
+- [When peers disagree, students are more likely to keep their answer when it is correct, when they are more confident and when their partner is less confident](confidence-predicts-answer-switching.md) — the general claim this finding bears on, with the studies behind it
 - [Being right is a better predictor than being confident of convincing peers in group discussion of intellective tasks](right-beats-confident-convincing-peers.md) — related
 - [Confidence and correctness correlate weakly or not at all on deceptive intellective tasks](weak-confidence-accuracy-correlation-intellective.md) — related
 - [In one single-group pre-post study with no comparison group, performance on intellective tasks rose from before to after group discussion under a truth-wins scheme](truth-wins-group-discussion-intellective.md) — related

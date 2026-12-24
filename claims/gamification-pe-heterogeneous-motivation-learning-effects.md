@@ -62,11 +62,12 @@ The review reports, citing Sotos-Martínez et al. (2023), a primary-education pi
 
 ## Discussion
 
-
 ## Learner Variables
 - [Motivation](../learner-variables/motivation.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [In a review's highest-rated studies, all seven that addressed it found that gamification improves intrinsic motivation](gamification-improves-intrinsic-motivation-review.md) — the general claim this finding bears on, with the studies behind it
 - [Gamified exergaming shows no intrinsic-motivation harm: intrinsic motivation and amotivation changed adversely only in the control group, and external regulation fell only in the experimental group](gamified-exergaming-motivation-sdt-outcomes.md) — related
 - [Teachers rated primary pupils' commitment to learning dance higher in grade levels taught with gamified exergaming than in those taught the traditional way](gamified-exergaming-better-commitment-behaviour-learning.md) — related
 - [The hybrid TPSR–gamification program did not significantly improve intrinsic motivation or reduce amotivation, and among extrinsic-motivation subscales only identified regulation showed a significant time × group interaction](no-motivation-change-hybrid-tpsr-gamification.md) — related

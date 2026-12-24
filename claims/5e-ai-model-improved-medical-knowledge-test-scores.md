@@ -43,8 +43,9 @@ Between-group comparison in the same quasi-experiment using a 10-question knowle
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The 5E and related instructional models significantly improve pre-K–12 science achievement (g = 0.82)](5e-model-improves-science-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Medical students taught with the 5E+AI model had significantly higher classroom participation scores than the previous semester's lecture-taught cohort](5e-ai-model-improved-participation-scores-medical-students.md) — related
 - [Medical students taught with the 5E+AI model scored significantly higher on science communication projects than the previous semester's lecture-taught cohort](5e-ai-model-improved-science-communication-project-scores.md) — related
 - [Students taught with the 5E+AI model reported significantly higher learning interest, self-perceived communication competence, and course satisfaction](5e-ai-model-improved-self-report-questionnaire-dimensions.md) — related

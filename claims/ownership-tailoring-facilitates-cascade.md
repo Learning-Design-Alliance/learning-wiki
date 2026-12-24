@@ -44,9 +44,10 @@ Qualitative interview and survey-comment analysis of the NENC MECC TtT programme
 
 ## Discussion
 
-
 ## Related Claims
-- [Trainees feel more ready to cascade MECC training when delivery fulfils their role and goals they helped set, and many attendees are not prepared to become trainers](preparedness-role-goals-mecc-cascade.md) — related
+
+- [Staff and students in three California schools describe collaboration among leaders, teachers and students as improving buy-in and creating student leadership opportunities](collaboration-buy-in-student-leadership.md) — the general claim this finding bears on, with the studies behind it
+- [People trained to pass on MECC training feel readier to deliver it when it fits their role and strategic goals, and are less motivated by goals imposed on them](preparedness-role-goals-mecc-cascade.md) — related
 - [Deeper co-leadership emerges when staff support lets partners progressively take on responsibility, but recedes when staff carry the process](calibrated-support-co-leadership.md) — a broader claim this one bears on
 - [Quantity-based monitoring of TtT success (numbers trained and sessions delivered) can encourage undue focus on numbers rather than quality of cascaded MECC training](quantity-monitoring-overlooks-cascade-quality.md) — related
 - [Participants saw unique value in the TtT model for MECC: trainers who know the organizations and individuals they train were felt to deliver better-quality MECC training](ttt-local-knowledge-increases-training-quality.md) — related

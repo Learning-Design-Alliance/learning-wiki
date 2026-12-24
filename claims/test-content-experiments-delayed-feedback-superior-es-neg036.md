@@ -43,8 +43,9 @@ Meta-analytic pooling of 14 experiments in which the responses to be learned wer
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review reports that in three cued-recall studies pretesting helps paired-associate learning only when correct-answer feedback is immediate, but helps trivia-fact learning even when feedback is delayed up to 24 hours](feedback-timing-moderates-pretesting.md) — the general claim this finding bears on, with the studies behind it
 - [Test Content Followup Retention Delayed Advantage Neg044](test-content-followup-retention-delayed-advantage-neg044.md)
 - [In applied classroom studies, immediate feedback on quizzes outperformed delayed feedback by 0.28 standard deviations on criterion examinations](applied-studies-immediate-feedback-es-028.md) — related
 - [Feedback-timing effect sizes differ across the three study types: applied studies, test-content experiments, and list-learning experiments](feedback-timing-effects-differ-across-study-types.md) — related

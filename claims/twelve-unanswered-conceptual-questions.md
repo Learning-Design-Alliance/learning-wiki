@@ -43,8 +43,9 @@ Report from the design experiment's video data on the second main problem (build
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher Guided Inquiry Outperforms Student Led](teacher-guided-inquiry-outperforms-student-led.md) — the general claim this finding bears on, with the studies behind it
 - [Teacher and peer explanations of the scientific concepts during problem solving were at times scientifically misleading or wrong](teacher-scientific-concepts-misleading.md) — related
 - [In one group's work in a CSCL environment, procedural-only website texts and the 3D model's storyline partly explained a focus on procedural problem solving, though the authors give the school's task focus as the main reason](website-inscriptions-procedural-only.md) — a broader claim this one bears on
 - [Students' collective understanding during a physics tutorial alternates repeatedly between two distinct interpretations of tickertape distance rather than changing once](student-understanding-alternates-between-local-coherences-tickertape.md) — related

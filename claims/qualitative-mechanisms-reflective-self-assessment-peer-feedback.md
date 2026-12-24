@@ -46,6 +46,6 @@ Problems in the article itself, found on checking this page against it: Table 2 
 - [Reflection interventions in higher education have a medium positive average effect on learning that varies with duration, peer interaction and the reflective activity used](reflective-practice-evidence-mixed-in-professional-education.md) — a broader claim this one bears on
 - [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
 - [Trainees perceive the mini-CEX as a cyclical process of goal setting, task translation and perceived outcome that maps onto the three SRL phases and is influenced throughout by supervisor co-regulation](mini-cex-srl-cyclical-four-themes.md) — related
-- [Self Assessment Improves Self Regulated Learning](self-assessment-improves-self-regulated-learning.md) — a broader claim this one bears on
+- [Self-assessment has a small and inconsistent effect on self-regulated learning, and a larger one on self-efficacy](self-assessment-improves-self-regulated-learning.md) — a broader claim this one bears on
 - [Reviewed studies associated NbS-based learning with behavioral and action-oriented sustainability competencies](nbs-behavioral-action-competencies.md) — related
 - [Trainees with a learning goal orientation selected more challenging tasks, planned more strategically, and reported more positive assessment outcomes when feedback targeted their goals](learning-goal-orientation-strategic-planning-positive-outcomes.md) — related

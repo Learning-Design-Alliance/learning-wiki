@@ -49,6 +49,74 @@
         [
           "scaffolding-little-incremental-exam-prediction",
           "~"
+        ],
+        [
+          "cbs-pbl-stem-overall-effect-g-0-385",
+          "+"
+        ],
+        [
+          "srl-scaffolds-positive-effect-academic-performance",
+          "+"
+        ],
+        [
+          "value-added-augmented-designs-benefit-learning",
+          "+"
+        ],
+        [
+          "analogical-scaffolding-raises-quiz-scores-most-groups",
+          "~"
+        ],
+        [
+          "graduated-prompts-training-transformations",
+          "+"
+        ],
+        [
+          "gda-pretest-posttest-gain-experimental",
+          "+"
+        ],
+        [
+          "argument-scaffolds-proximal-success-no-knowledge-mediation",
+          "~"
+        ],
+        [
+          "graduated-prompts-analogical-reasoning-gain-not-kept-posttest-autistic-children",
+          "-"
+        ],
+        [
+          "no-significant-difference-ms-rs-postlab-quiz",
+          "-"
+        ],
+        [
+          "scaffolds-improve-irrelevant-evidence-reasoning-third-graders",
+          "+"
+        ],
+        [
+          "media-scaffolding-effective-geometry-concepts",
+          "+"
+        ],
+        [
+          "scaffolding-higher-achievement-emergency-language",
+          "+"
+        ],
+        [
+          "scaffolding-vs-no-scaffolding-itbs-es-09",
+          "+"
+        ],
+        [
+          "scaffolding-improves-recall-not-comprehension-transfer",
+          "~"
+        ],
+        [
+          "interventions-course-dependent-effects",
+          "~"
+        ],
+        [
+          "no-main-effects-of-scaffolds",
+          "-"
+        ],
+        [
+          "worksheet-scaffold-no-significant-learning-effect-pbl",
+          "-"
         ]
       ]
     },
@@ -163,6 +231,38 @@
         [
           "chatgpt-hint-error-rate-self-consistency",
           "~"
+        ],
+        [
+          "contingency-by-working-time-interaction-achievement",
+          "~"
+        ],
+        [
+          "knowledge-assignment-null-contingency-effects",
+          "-"
+        ],
+        [
+          "adaptive-icap-scaffolding-improves-posttest-logic-tutor",
+          "+"
+        ],
+        [
+          "dynamic-scaffolding-stronger-writing-effects",
+          "+"
+        ],
+        [
+          "adaptive-vs-nonadaptive-scaffolding-no-differences-gbl",
+          "-"
+        ],
+        [
+          "system-control-not-superior-transfer",
+          "-"
+        ],
+        [
+          "contingent-instruction-no-outcome-advantage-replication",
+          "-"
+        ],
+        [
+          "tutor-accuracy-no-posttest-association",
+          "-"
         ]
       ]
     },
@@ -225,6 +325,34 @@
         [
           "expertise-reversal-writing-journal-prompts-fading",
           "+"
+        ],
+        [
+          "scaffolding-customization-fading-adding-highest",
+          "+"
+        ],
+        [
+          "adaptive-fading-lab-delayed-transfer-advantage",
+          "+"
+        ],
+        [
+          "fading-out-prompts-beat-permanent-prompts",
+          "+"
+        ],
+        [
+          "within-teacher-performance-trajectories-as-scaffolds-faded",
+          "~"
+        ],
+        [
+          "fading-pace-effect-depends-on-prior-knowledge",
+          "~"
+        ],
+        [
+          "fading-collaborative-argumentation-mixed-results",
+          "~"
+        ],
+        [
+          "fading-external-scripts-mixed-effects",
+          "~"
         ]
       ]
     },
@@ -311,6 +439,62 @@
         [
           "hint-avoidance-related-greater-wheel-spinning",
           "~"
+        ],
+        [
+          "gpt-tutor-exam-effect-null",
+          "+"
+        ],
+        [
+          "genai-design-patterns-outcome-valence",
+          "+"
+        ],
+        [
+          "proactive-critical-ai-engagement-higher-exam-scores",
+          "+"
+        ],
+        [
+          "offloading-mediation-lower-independent-hot",
+          "+"
+        ],
+        [
+          "bounded-beats-open-week8-independent-outcomes",
+          "+"
+        ],
+        [
+          "guided-llm-no-help-quiz-advantage-exploratory",
+          "~"
+        ],
+        [
+          "delayed-final-exam-directional-nonconfirmatory",
+          "-"
+        ],
+        [
+          "gpt-base-harms-unassisted-exam-performance",
+          "~"
+        ],
+        [
+          "gpt-base-crutch-mechanism",
+          "+"
+        ],
+        [
+          "chatgpt-unrestricted-lower-delayed-retention-rct",
+          "+"
+        ],
+        [
+          "unrestricted-chatbot-higher-learning-delta-than-socratic-and-adaptive",
+          "-"
+        ],
+        [
+          "ai-assisted-performance-no-unassisted-transfer",
+          "+"
+        ],
+        [
+          "ai-writing-reliance-reduces-comprehension-accuracy",
+          "+"
+        ],
+        [
+          "prior-genai-use-poorer-unaided-reasoning",
+          "~"
         ]
       ]
     },
@@ -336,6 +520,272 @@
         ],
         [
           "far-transfer-floor-effect-and-equal-time",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "scaffolding-guidance-self-regulation-moderated-by-knowledge-base",
+      "question": "Do learners who know less need more guidance than learners who know more?",
+      "members": [
+        [
+          "scaffolds-mitigate-prior-knowledge-limit",
+          "+"
+        ],
+        [
+          "conceptual-map-scaffolding-reduces-novice-variance",
+          "+"
+        ],
+        [
+          "scaffolding-gains-level-dependent-not-gender",
+          "~"
+        ],
+        [
+          "ecolab-ii-less-able-greatest-gains",
+          "~"
+        ],
+        [
+          "direct-scaffolding-outperforms-indirect-inquiry",
+          "-"
+        ],
+        [
+          "empty-pc-better-domain-models",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "problematizing-scaffolds-better-group-performance",
+      "question": "Should support ask learners questions that make them think, or give them the structure directly?",
+      "members": [
+        [
+          "problematizing-scaffolds-transfer-effect",
+          "~"
+        ],
+        [
+          "problematizing-scaffolds-metacognitive-knowledge",
+          "+"
+        ],
+        [
+          "scaffolds-outperform-tell-hints-assistment",
+          "+"
+        ],
+        [
+          "structuring-problematizing-llm-scaffolding-strategy-tendencies",
+          "~"
+        ],
+        [
+          "direct-scaffolding-outperforms-indirect-inquiry",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "scaffolding-intervention-type-moderator-bma",
+      "question": "Does support for planning and checking one's work teach more than support about the concepts?",
+      "members": [
+        [
+          "metacognitive-scaffolding-outperforms-conceptual",
+          "+"
+        ],
+        [
+          "scaffolding-no-domain-knowledge-effect",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "multiple-scaffolds-outperform-unique",
+      "question": "Does combining several kinds of support teach more than one kind alone?",
+      "members": [
+        [
+          "scaffolding-added-value-partly-supported",
+          "~"
+        ],
+        [
+          "kuo-hou-2025-lsa-synergistic-scaffolds-higher-order-behaviors",
+          "+"
+        ],
+        [
+          "metacognitive-prompts-no-added-benefit-video-modeling",
+          "-"
+        ],
+        [
+          "content-support-moderator-not-significant",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "metacognitive-prompts-improve-learning",
+      "question": "Do planning, monitoring and evaluation prompts help, and which ones?",
+      "members": [
+        [
+          "review-notes-compliance-predicts-learning-gains",
+          "+"
+        ],
+        [
+          "revise-summary-compliance-predicts-learning-gains",
+          "+"
+        ],
+        [
+          "suggest-subgoal-compliance-predicts-learning-gains",
+          "+"
+        ],
+        [
+          "no-learning-effect-for-four-explicit-srl-prompts",
+          "~"
+        ],
+        [
+          "no-learning-effect-for-metacognitive-monitoring-prompts",
+          "~"
+        ],
+        [
+          "metacognitive-alone-not-effective-regulation",
+          "~"
+        ],
+        [
+          "srl-change-no-posttest-association",
+          "~"
+        ],
+        [
+          "reflective-scaffolding-habituation-deskilling",
+          "~"
+        ],
+        [
+          "combine-cognitive-metacognitive-prompts",
+          "~"
+        ],
+        [
+          "metacognitive-first-prompt-sequence",
+          "+"
+        ],
+        [
+          "strategy-prompts-increase-strategy-use-mediated-outcomes",
+          "+"
+        ],
+        [
+          "add-subgoal-prompt-compliance-may-not-help-learning",
+          "~"
+        ],
+        [
+          "deep-prompts-marginal-immediate-exam-advantage",
+          "~"
+        ],
+        [
+          "deep-prompt-advantage-fades-at-follow-up",
+          "~"
+        ],
+        [
+          "prompts-metacognitive-feedback-beat-tools-alone-generative-learning",
+          "+"
+        ],
+        [
+          "metacognitive-prompts-transfer-effects",
+          "+"
+        ],
+        [
+          "prompts-no-effect-strategy-use-outcomes-hypermedia",
+          "-"
+        ],
+        [
+          "prompting-no-recall-performance-effect",
+          "-"
+        ],
+        [
+          "scaffolding-no-domain-knowledge-effect",
+          "-"
+        ],
+        [
+          "scaffolds-increase-metacognitive-activities-equally",
+          "~"
+        ],
+        [
+          "metacognitive-prompts-increase-metacognitive-learning-events",
+          "+"
+        ],
+        [
+          "metacognitive-prompts-no-added-benefit-video-modeling",
+          "-"
+        ],
+        [
+          "strategy-mediation-of-prompt-self-efficacy-not-confirmed",
+          "-"
+        ],
+        [
+          "prior-knowledge-moderates-prompt-direction-self-efficacy",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "cscl-scripts-small-positive-domain-learning-effect",
+      "question": "When learners work together online, does scripting who does what raise what they learn about the subject?",
+      "members": [
+        [
+          "external-scripts-improve-cscl-discourse",
+          "~"
+        ],
+        [
+          "conversational-agent-prompts-improve-individual-and-dyad-outcomes",
+          "+"
+        ],
+        [
+          "optimal-external-scripting-level-overscripting",
+          "~"
+        ],
+        [
+          "script-no-effect-objective-crm-skills-test",
+          "-"
+        ],
+        [
+          "cscl-scripts-improve-learning-outcomes",
+          "+"
+        ],
+        [
+          "interdependence-type-no-achievement-effect-asynchronous",
+          "-"
+        ],
+        [
+          "script-no-direct-effect-learning-gains",
+          "-"
+        ],
+        [
+          "prestudy-ddr-perspective-integration",
+          "+"
+        ],
+        [
+          "specific-activity-combinations-domain-learning-moderator",
+          "~"
+        ],
+        [
+          "combined-transactivity-scripts-interfere",
+          "~"
+        ],
+        [
+          "maximal-cscl-script-outperformed-minimal-domain-specific-mas",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "scaffold-compliance-metacognitive-processes",
+      "question": "Do learners follow the prompts they are given, and do those who follow them study and learn better?",
+      "members": [
+        [
+          "review-notes-compliance-predicts-learning-gains",
+          "+"
+        ],
+        [
+          "personalized-scaffolds-compliance-essay-scores",
+          "+"
+        ],
+        [
+          "compliance-suggested-actions-essay-scores-mixed",
+          "~"
+        ],
+        [
+          "students-ignore-adaptive-prompts-collaborating",
           "~"
         ]
       ]

@@ -43,8 +43,11 @@ Dichotomised unadjusted mixed model analysis of geometric mean DNT by simulation
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Four longitudinal studies give no clear answer on whether less experienced users gain more from XR training](novices-benefit-more-from-xr-training.md) — the general claim this finding bears on, with the studies behind it
+
+- [Simulation-based CRM training may translate to improved patient outcomes, including decreased mortality, based on a small number of studies](simulation-crm-training-patient-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Patients treated by inexperienced registrars had longer door-to-needle times than patients treated by experienced registrars](inexperienced-registrars-longer-dnt.md) — related
 - [The association between team simulation training and shorter door-to-needle time did not differ significantly by registrars' clinical experience](no-experience-simulation-interaction-on-dnt.md) — related
 - [Simulation attendance is associated with a significant reduction in door-to-needle time across experience levels](simulation-attendance-reduces-dnt-21-8-percent.md) — a broader claim this one bears on

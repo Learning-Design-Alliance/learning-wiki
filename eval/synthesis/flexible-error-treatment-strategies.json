@@ -85,6 +85,84 @@
         [
           "task-complexity-negatively-related-child-written-production",
           "~"
+        ],
+        [
+          "meaning-focused-only-no-accuracy-gain",
+          "+"
+        ],
+        [
+          "metalinguistic-feedback-improves-implicit-knowledge-esl",
+          "+"
+        ],
+        [
+          "feedback-groups-outperform-control-grammar-young-efl",
+          "+"
+        ],
+        [
+          "explicit-correction-improves-feedback-session-responses",
+          "~"
+        ],
+        [
+          "corrective-feedback-nonsignificant-trend-dcall",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "focused-feedback-large-beneficial-long-term-effect",
+      "question": "Does written correction improve the accuracy of later writing, and does it matter whether it targets one kind of error or all of them?",
+      "members": [
+        [
+          "written-cf-facilitates-explicit-and-implicit-knowledge-articles",
+          "+"
+        ],
+        [
+          "cf-type-implicit-long-term-benefits",
+          "+"
+        ],
+        [
+          "wcf-gains-retained-delayed-posttest",
+          "+"
+        ],
+        [
+          "focused-feedback-positive-comprehensive-negative",
+          "~"
+        ],
+        [
+          "wcf-retention-grammar-lexical-split",
+          "~"
+        ],
+        [
+          "unfocused-wcf-gains-do-not-extend-to-delayed-posttest",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "em-not-detrimental-to-performance",
+      "question": "Do learners perform better after training when they are told that errors are welcome, or when they are told to avoid them?",
+      "members": [
+        [
+          "encouraged-mistakes-better-simulation-transfer",
+          "+"
+        ],
+        [
+          "difficult-emt-improves-adaptive-expertise-head-ct",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "positive-error-handling-increases-trustful-climate-perception",
+      "question": "Does a teacher who treats errors as a normal part of learning make pupils feel safer and better supported when they make mistakes?",
+      "members": [
+        [
+          "error-tolerant-culture-reduces-fear-of-errors",
+          "+"
+        ],
+        [
+          "pd-training-improved-perceived-teacher-error-support",
+          "+"
         ]
       ]
     }

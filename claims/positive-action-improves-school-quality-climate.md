@@ -64,8 +64,7 @@ Matched-pair cluster-randomized trial in 14 high-poverty Chicago schools, with s
 
 
 ## Related Claims
-- [School test scores rose more with Positive Action than in control schools on Hawai'i's state tests, but no reliable overall difference was detected in Chicago](positive-action-effects-replicated-across-contexts.md) — a broader claim this one bears on
-- [Positive Action improved academic outcomes in Hawai'i and selected academic outcomes in Chicago, with very large effects for African American boys](positive-action-improves-academic-outcomes.md) — related
+- [School test scores rose more with Positive Action than in control schools on Hawai'i's state tests, but no reliable overall difference was detected in Chicago](positive-action-improves-academic-outcomes.md) — a broader claim this one bears on
 - [In the Chicago trial, Positive Action improved a range of social-emotional, mental health and health-related outcomes](positive-action-improves-social-emotional-health-outcomes.md) — related
 - [School-level absenteeism was lower in schools randomly assigned to the Positive Action program than in control schools in both Hawai'i and Chicago](positive-action-reduces-absenteeism.md) — related
 - [Students in schools randomly assigned to Positive Action reported less substance use and serious violence than control students in both Hawai'i and Chicago](positive-action-reduces-negative-behaviors.md) — related

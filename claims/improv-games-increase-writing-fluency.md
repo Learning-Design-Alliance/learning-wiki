@@ -63,8 +63,9 @@ Interrupted time series study in a 9th grade World History class (n=15) at a sub
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Across 63 experimental studies, students taught with creative drama scored much higher on skill measures than students taught by other methods, with very uneven results between studies](creative-drama-large-effect-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Approximately 90% of improv instructional time was collaborative, yet students transferred gains to individual writing](collaborative-to-individual-transfer.md) — related
 - [Students with special needs and lower-performing students showed the largest gains in writing fluency after the improv sequence](improv-gains-special-needs-students.md) — a narrower finding that bears on this claim
 - [After improv exposure, growth in sentence usage exceeded growth in word usage, suggesting 'Yes, and...' was internalized as a writing prompt](sentence-over-word-growth-yes-and.md) — a narrower finding that bears on this claim

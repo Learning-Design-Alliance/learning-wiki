@@ -1,0 +1,582 @@
+# Udani, Macario, Nandagopal, Tanaka & Tanaka (2014): simulation-based deliberate practice
+# added to a base curriculum for spinal anesthesia. 21 residents at one hospital, two arms.
+#
+# The advantage of deliberate practice is on the task trainer straight after training; with real
+# patients a few days later there was no difference. Despite the title ("improves clinical
+# performance"), the operating-room results are null, and both are recorded.
+# The two groups differed at baseline (experience and checklist score), as the article says.
+# The article prints no effect size and no test statistic: the P values are as printed ("NS" for
+# the operating-room results).
+
+schema_version: 2
+study:
+  key: udani-2014
+  citation: Udani, A. D., Macario, A., Nandagopal, K., Tanaka, M. A., & Tanaka, P. P. (2014). Simulation-based
+    mastery learning with deliberate practice improves clinical performance in spinal anesthesia. Anesthesiology
+    Research and Practice, 2014, 659160.
+  doi: 10.1155/2014/659160
+  design:
+    family: randomized-controlled-trial
+    design_detail: Residents were randomized via a random number generator so that, in addition to a base
+      curriculum given to all, half received simulation-based deliberate practice. Baseline and same-day
+      posttest on a task trainer, then their next patients in the operating room (three each were planned; not all residents had a full set). The
+      article says "randomized" and does not itself use the label randomized controlled trial. One of
+      the two raters was blinded to group.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: simulation-based-education-with-deliberate-practice-improves-clinical-outcomes
+  bearing: qualifies
+  anchor: udani-et-al-2014
+evidence_base:
+  unit: participants
+  size:
+    value: 21
+    unit: participants
+  additional_sizes:
+  - value: 28
+    unit: other
+    note: patients treated by the intervention group's residents in the operating room
+  - value: 21
+    unit: other
+    note: patients treated by the control group's residents in the operating room
+  population:
+    description: 'Second-year postgraduate (PGY2) anesthesiology residents at Stanford; 21 of the 24 in
+      the class. Intervention vs control: months of residency completed 5.2 vs 8.5 (P = 0.05); spinals
+      done before 6.1 vs 20.0 (P = 0.02); epidurals 9.8 vs 34.5 (P = 0.002); had practised on a spinal
+      simulator before 55% vs 0% (P = 0.01); comfort with spinal anesthesia 2.8 vs 3.7 of 5 (P = 0.04);
+      45% vs 20% female.'
+    age_or_stage: Mean age 28.5 years (SD 1.4) in the intervention group and 30.8 (SD 3.8) in the control
+      group; no overall figure is printed.
+  context:
+    setting: 'One US academic anesthesiology department: task trainer (Lumbar Puncture Simulator II) and
+      operating room, patients having joint replacement surgery.'
+  arms:
+  - id: base-plus-deliberate-practice
+    description: 'Base curriculum plus simulation-based deliberate practice: specific steps as objectives,
+      steps repeated until performed satisfactorily, one-on-one coaching and real-time feedback from one
+      faculty anesthesiologist.'
+    size:
+      value: 11
+      unit: participants
+    elements:
+    - term: simulation-based deliberate practice
+      anchors:
+      - principles/deliberate-practice
+    - term: mastery learning
+      anchors:
+      - elements/mastery-learning
+    delivery:
+      grouping: individual
+      role: add-on
+      basis: stated
+    implementation_notes:
+    - The length of the deliberate-practice session is not reported.
+  - id: base-curriculum-only
+    description: 'Base curriculum only: written materials (checklist, FAQs, technique description) and
+      a 15-minute step-by-step video; no further training.'
+    size:
+      value: 10
+      unit: participants
+comparisons:
+- id: dp-vs-base
+  kind: between-groups
+  index_arm: base-plus-deliberate-practice
+  reference_arm: base-curriculum-only
+  description: Base curriculum plus deliberate practice against the base curriculum alone, randomized.
+- id: scoring
+  kind: none
+  description: Agreement of the two raters over the scored videos; no contrast.
+observations:
+- id: checklist-gain-between-groups
+  sample:
+    value: 21
+    unit: participants
+  comparison_ref: dp-vs-base
+  outcome:
+    construct: Subarachnoid block technique on a task trainer
+    source_language: percentage of checklist tasks properly completed on the task-trainer
+    measure: 16-item procedural checklist for subarachnoid block (developed by a modified Delphi method),
+      each item satisfactory or unsatisfactory, scored from video by two faculty raters, one of whom was
+      blinded to group
+    scale: percent of 16 checklist tasks properly completed
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after training, same day
+  result:
+    measure_type: other
+    p_value: < 0.03
+    model: Analysis of covariance on baseline and posttest checklist scores
+    descriptives: intervention 73% to 98%; control 81% to 91%
+    interpretation: Significantly greater increase in the deliberate-practice group.
+    note: No test statistic, effect size or interval is printed.
+  moderators:
+    reported: []
+    candidate:
+    - 'Prior experience: the control group had done more spinals and epidurals and was further into residency;
+      the authors expect the effect to be greatest for beginner residents (not tested).'
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The article says the lower baseline of the intervention group may overstate the
+    change attributed to deliberate practice, and that testing right after training may have enhanced
+    recall.
+  source_quote: from 73% (SD = 15%, median 75%, and range 31–88%) to 98% (SD = 4%, median 100%, and range
+    88–100%), which was a significantly greater increase than observed in the control group (P < 0.03)
+  source_location: Section 3 (Results)
+- id: trainer-baseline-dp
+  sample:
+    value: 11
+    unit: participants
+  arm_ref: base-plus-deliberate-practice
+  outcome:
+    construct: Subarachnoid block technique on a task trainer
+    source_language: percentage of checklist tasks properly completed on the task-trainer
+    measure: 16-item procedural checklist for subarachnoid block (developed by a modified Delphi method),
+      each item satisfactory or unsatisfactory, scored from video by two faculty raters, one of whom was
+      blinded to group
+    scale: percent of 16 checklist tasks properly completed
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: before the base curriculum
+  result:
+    measure_type: mean
+    estimate: 73
+    sd: 15
+    unit: percent of 16 checklist tasks
+    descriptives: median 75%, range 31–88%
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: from 73% (SD = 15%, median 75%, and range 31–88%) to 98% (SD = 4%, median 100%, and range
+    88–100%), which was a significantly greater increase than observed in the control group (P < 0.03)
+  source_location: Section 3 (Results)
+- id: trainer-post-dp
+  sample:
+    value: 11
+    unit: participants
+  arm_ref: base-plus-deliberate-practice
+  outcome:
+    construct: Subarachnoid block technique on a task trainer
+    source_language: percentage of checklist tasks properly completed on the task-trainer
+    measure: 16-item procedural checklist for subarachnoid block (developed by a modified Delphi method),
+      each item satisfactory or unsatisfactory, scored from video by two faculty raters, one of whom was
+      blinded to group
+    scale: percent of 16 checklist tasks properly completed
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after training, same day
+  result:
+    measure_type: mean
+    estimate: 98
+    sd: 4
+    unit: percent of 16 checklist tasks
+    descriptives: median 100%, range 88–100%
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: from 73% (SD = 15%, median 75%, and range 31–88%) to 98% (SD = 4%, median 100%, and range
+    88–100%), which was a significantly greater increase than observed in the control group (P < 0.03)
+  source_location: Section 3 (Results)
+- id: trainer-baseline-base
+  sample:
+    value: 10
+    unit: participants
+  arm_ref: base-curriculum-only
+  outcome:
+    construct: Subarachnoid block technique on a task trainer
+    source_language: percentage of checklist tasks properly completed on the task-trainer
+    measure: 16-item procedural checklist for subarachnoid block (developed by a modified Delphi method),
+      each item satisfactory or unsatisfactory, scored from video by two faculty raters, one of whom was
+      blinded to group
+    scale: percent of 16 checklist tasks properly completed
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: before the base curriculum
+  result:
+    measure_type: mean
+    estimate: 81
+    sd: 7
+    unit: percent of 16 checklist tasks
+    descriptives: median 81%, range 69–94%
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the control group properly completed 81% (SD = 7%, median 81%, and range 69–94%) of the
+    16 checklist tasks on the task-trainer simulator and this significantly increased to 91% (SD = 7%,
+    median 94%, and range 81–100%) after finishing the base curriculum (P < 0.02)
+  source_location: Section 3 (Results)
+- id: trainer-post-base
+  sample:
+    value: 10
+    unit: participants
+  arm_ref: base-curriculum-only
+  outcome:
+    construct: Subarachnoid block technique on a task trainer
+    source_language: percentage of checklist tasks properly completed on the task-trainer
+    measure: 16-item procedural checklist for subarachnoid block (developed by a modified Delphi method),
+      each item satisfactory or unsatisfactory, scored from video by two faculty raters, one of whom was
+      blinded to group
+    scale: percent of 16 checklist tasks properly completed
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after training, same day
+  result:
+    measure_type: mean
+    estimate: 91
+    sd: 7
+    unit: percent of 16 checklist tasks
+    descriptives: median 94%, range 81–100%
+    note: The rise from baseline within this group is reported as P < 0.02.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the control group properly completed 81% (SD = 7%, median 81%, and range 69–94%) of the
+    16 checklist tasks on the task-trainer simulator and this significantly increased to 91% (SD = 7%,
+    median 94%, and range 81–100%) after finishing the base curriculum (P < 0.02)
+  source_location: Section 3 (Results)
+- id: or-checklist-between-groups
+  sample:
+    value: 21
+    unit: participants
+  comparison_ref: dp-vs-base
+  outcome:
+    construct: Subarachnoid block technique with patients in the operating room
+    source_language: checklist tasks properly performed
+    measure: 16-item procedural checklist for subarachnoid block (developed by a modified Delphi method),
+      each item satisfactory or unsatisfactory, scored from video by two faculty raters, one of whom was
+      blinded to group
+    scale: percent of 16 checklist tasks properly completed
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first patients after training, 1 to 5 days later
+  result:
+    measure_type: other
+    p_value: NS (as printed)
+    descriptives: intervention 81% (SD 14%) vs control 84% (SD 7%)
+    interpretation: No significant difference between groups with real patients.
+  moderators:
+    reported: []
+    candidate:
+    - Learning climate of the operating room, including attending physicians taking over after a short
+      time (authors' suggestion).
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The mean delay (3.22 days, range 2-5) is printed for the control group only. OR
+    scores rest on 21 patients (control) and 28 (intervention), several per resident; the article does
+    not say whether the analysis allowed for that.
+  source_quote: The control group properly performed 84% (SD = 7%, median 88%, and range 69–94%) of checklist
+    tasks versus 81% (SD = 14%, median 81%, and range 50–100%) of the intervention group (P = NS).
+  source_location: Section 3 (Results)
+- id: or-checklist-dp
+  sample:
+    value: 11
+    unit: participants
+  arm_ref: base-plus-deliberate-practice
+  outcome:
+    construct: Subarachnoid block technique with patients in the operating room
+    source_language: checklist tasks properly performed
+    measure: 16-item procedural checklist for subarachnoid block (developed by a modified Delphi method),
+      each item satisfactory or unsatisfactory, scored from video by two faculty raters, one of whom was
+      blinded to group
+    scale: percent of 16 checklist tasks properly completed
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first patients after training, 1 to 5 days later
+  result:
+    measure_type: mean
+    estimate: 81
+    sd: 14
+    unit: percent of 16 checklist tasks
+    descriptives: median 81%, range 50–100%; 28 patients
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The mean delay (3.22 days, range 2-5) is printed for the control group only. OR
+    scores rest on 21 patients (control) and 28 (intervention), several per resident; the article does
+    not say whether the analysis allowed for that.
+  source_quote: The control group properly performed 84% (SD = 7%, median 88%, and range 69–94%) of checklist
+    tasks versus 81% (SD = 14%, median 81%, and range 50–100%) of the intervention group (P = NS).
+  source_location: Section 3 (Results)
+- id: or-checklist-base
+  sample:
+    value: 10
+    unit: participants
+  arm_ref: base-curriculum-only
+  outcome:
+    construct: Subarachnoid block technique with patients in the operating room
+    source_language: checklist tasks properly performed
+    measure: 16-item procedural checklist for subarachnoid block (developed by a modified Delphi method),
+      each item satisfactory or unsatisfactory, scored from video by two faculty raters, one of whom was
+      blinded to group
+    scale: percent of 16 checklist tasks properly completed
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first patients after training, 1 to 5 days later
+    offset:
+      value: 3.22
+      unit: days
+      from: finishing the curriculum (mean for the control group)
+  result:
+    measure_type: mean
+    estimate: 84
+    sd: 7
+    unit: percent of 16 checklist tasks
+    descriptives: median 88%, range 69–94%; 21 patients
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The mean delay (3.22 days, range 2-5) is printed for the control group only. OR
+    scores rest on 21 patients (control) and 28 (intervention), several per resident; the article does
+    not say whether the analysis allowed for that.
+  source_quote: The control group properly performed 84% (SD = 7%, median 88%, and range 69–94%) of checklist
+    tasks versus 81% (SD = 14%, median 81%, and range 50–100%) of the intervention group (P = NS).
+  source_location: Section 3 (Results)
+- id: or-success-dp
+  sample:
+    value: 11
+    unit: participants
+  arm_ref: base-plus-deliberate-practice
+  outcome:
+    construct: Completion of the spinal block by the resident without attending takeover
+    source_language: successfully performed spinals
+    measure: Spinals completed by the resident; the rest were placed by the attending physician after
+      prolonged difficulty
+    scale: number of patients
+    direction: higher-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first patients after training, 1 to 5 days later
+  result:
+    measure_type: count
+    estimate: 21
+    unit: patients, of 28
+    note: 7 were placed by the attending. No test of the difference between groups is reported.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The intervention group (n = 11) successfully performed spinals on 21 of 28 patients ...
+    as 7 were placed by the attending after the resident had prolonged difficulty.
+  source_location: Section 3 (Results)
+- id: or-success-base
+  sample:
+    value: 10
+    unit: participants
+  arm_ref: base-curriculum-only
+  outcome:
+    construct: Completion of the spinal block by the resident without attending takeover
+    source_language: successfully performed spinals
+    measure: Spinals completed by the resident; the rest were placed by the attending physician after
+      prolonged difficulty
+    scale: number of patients
+    direction: higher-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first patients after training, 1 to 5 days later
+    offset:
+      value: 3.22
+      unit: days
+      from: finishing the curriculum (mean for the control group)
+  result:
+    measure_type: count
+    estimate: 20
+    unit: patients, of 21
+    note: 1 was done by the attending. No test of the difference between groups is reported.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the control group (n = 10 residents) successfully performed spinals on 20 of 21 patients
+  source_location: Section 3 (Results)
+- id: or-injection-time-dp
+  sample:
+    value: 11
+    unit: participants
+  arm_ref: base-plus-deliberate-practice
+  outcome:
+    construct: Time to perform the subarachnoid injection with patients
+    source_language: time from injection of local anesthetic wheel to finish of subarachnoid injection
+    measure: Stopwatch time, excluding cases the attending finished
+    scale: seconds
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first patients after training, 1 to 5 days later
+  result:
+    measure_type: mean
+    estimate: 232
+    sd: 158
+    unit: seconds
+    descriptives: median 142, range 86–527
+    note: Difference between groups not significant (P = NS). Cases finished by the attending (7 vs 1)
+      are excluded.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: This time equaled 253 seconds (SD = 156, median 201, and range 88–627) for the control
+    group and 232 seconds (SD = 158, median 142, and range 86–527) for the intervention group (P = NS).
+  source_location: Section 3 (Results)
+- id: or-injection-time-base
+  sample:
+    value: 10
+    unit: participants
+  arm_ref: base-curriculum-only
+  outcome:
+    construct: Time to perform the subarachnoid injection with patients
+    source_language: time from injection of local anesthetic wheel to finish of subarachnoid injection
+    measure: Stopwatch time, excluding cases the attending finished
+    scale: seconds
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first patients after training, 1 to 5 days later
+    offset:
+      value: 3.22
+      unit: days
+      from: finishing the curriculum (mean for the control group)
+  result:
+    measure_type: mean
+    estimate: 253
+    sd: 156
+    unit: seconds
+    descriptives: median 201, range 88–627
+    note: Difference between groups not significant (P = NS). Cases finished by the attending (7 vs 1)
+      are excluded.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: This time equaled 253 seconds (SD = 156, median 201, and range 88–627) for the control
+    group and 232 seconds (SD = 158, median 142, and range 86–527) for the intervention group (P = NS).
+  source_location: Section 3 (Results)
+- id: checklist-interrater-kappa
+  sample:
+    value: 21
+    unit: participants
+  comparison_ref: scoring
+  outcome:
+    construct: Agreement between raters on the checklist
+    source_language: very good agreement between examiners
+    measure: Two faculty raters scoring the videos with the 16-item checklist
+    scale: Cohen kappa
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: scoring of all videos
+  result:
+    measure_type: reliability
+    estimate: 0.938
+    standard_error: 0.044
+    ci_lower: 0.852
+    ci_upper: 1.0
+    interval_type: confidence
+    reliability:
+      statistic: cohens_kappa
+      over: raters
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: 'very good agreement (kappa = 0.938 SE = 0.044, 95% confidence interval: 0.852 to 1.0)
+    between examiners'
+  source_location: Section 3 (Results)
+not_yet_extracted:
+- 'Operating-room times for the two earlier intervals: positioning 253 s (SD 91) vs 296 s (SD 104); setup
+  338 s (SD 91) vs 252 s (SD 118), intervention vs control, both P = NS.'

@@ -50,6 +50,8 @@ The article’s stated central finding, presented in the abstract as evidence on
 
 ## Related Claims
 
+- [Redshirted students' early-grade academic advantage over on-time peers fades as students move through school](redshirting-academic-advantage-short-lived.md) — the general claim this finding bears on, with the studies behind it
+
 - [Being a year older at kindergarten entry leads to higher initial achievement](older-entry-higher-initial-achievement.md) — the general claim this finding bears on, with the studies behind it
 
 - [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md) — the general claim this finding bears on, with the studies behind it

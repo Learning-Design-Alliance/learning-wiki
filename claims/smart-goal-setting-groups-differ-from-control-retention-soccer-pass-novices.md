@@ -62,8 +62,9 @@ Post hoc comparison in the same study: "multiple and control (p = .001, Cohen’
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Goal setting improves performance](goal-setting-improves-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Smart Goal Setting Groups Differ From Control Transfer Soccer Pass Novices](smart-goal-setting-groups-differ-from-control-transfer-soccer-pass-novices.md)
 - [Process Goals Alone No Significant Retention Advantage Soccer Pass Novices](process-goals-alone-no-significant-retention-advantage-soccer-pass-novices.md)
 - [Combining process and outcome goals did not significantly outperform any single goal type when novices learned a soccer pass](multiple-goals-not-significantly-better-than-single-goal-types-soccer-pass-novices.md) — related

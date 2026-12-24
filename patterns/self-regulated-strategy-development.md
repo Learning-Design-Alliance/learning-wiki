@@ -14,7 +14,7 @@ grain_size: unit
 # Self-Regulated Strategy Development (SRSD)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 35 claims (20 for, 14 mixed, 1 against) · 27 studies (15 causal, 5 quant-synthesis, 3 associational, 2 review, 2 theoretical), `q1`–`q4` · 11 of 27 report an effect size · 29 claims rest on one study
+> **Evidence** · 37 claims (21 for, 15 mixed, 1 against) · 27 studies (15 causal, 5 quant-synthesis, 3 associational, 2 review, 2 theoretical), `q1`–`q4` · 11 of 27 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -86,6 +86,16 @@ Ask for three facts when the brief omits them: **what the learners can do unaide
 | `online-self-paced`, no live teacher | Record a think-aloud model, use short recall quizzes for the steps, fade prompts by branching on unaided success, and have a person check the self-assessment against a rubric | untested proposal |
 | A large, mixed-ability `classroom` | Use pairs or small groups for guided practice, with the teacher sampling unaided attempts each session | untested proposal |
 
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does teaching pupils strategies for planning, revising and managing their own writing improve the quality of what they write, compared with usual writing lessons?* [Strategy Instruction Improves Writing Quality](../claims/strategy-instruction-improves-writing-quality.md) [+M]
+- *Do weaker writers gain more from this teaching than stronger writers?* [For writing quality, SRSD outperformed transcription instruction (β = 1.32) and effects were larger for weak writers (β = 0.92), both significant](../claims/srsd-vs-transcription-moderation-writing-quality.md) [~M]
+- *Do the writing gains last for weeks after the lessons stop?* [SRSD intervention effects on elements and words decrease from posttest to maintenance but remain statistically significant](../claims/srsd-effects-decay-but-maintain.md) [+M]
+- *Do teachers already teach self-regulation strategies explicitly in ordinary lessons?* [Explicit instruction of SRL strategies is rare among primary teachers in both an iSELF-trained group and an untrained control group](../claims/explicit-srl-instruction-rare-primary-teachers-both-conditions.md) [~M]
+- *Does explicitly teaching learners cognitive and self-regulatory strategies improve their achievement?* [Training school students in self-regulated learning has a medium average effect across performance, strategy use and motivation combined](../claims/strategy-instruction-improves-academic-performance.md) [+S]
+
 ## Elements and limits
 
 Phase elements: [Conceptual Overviews](../elements/conceptual-overviews.md), [Goal Setting](../elements/goal-setting.md), [Modeling](../elements/modeling.md), [Retrieval](../elements/retrieval.md), [Guided Practice](../elements/guided-practice.md) and [Self-Assessment](../elements/self-assessment.md). Related elements: [Cognitive Strategies](../elements/cognitive-strategies.md), [Metacognition](../elements/metacognition.md) and [Gradual Release](../elements/gradual-release.md). Principles drawn on: [Self-Regulated Learning](../principles/self-regulated-learning.md), [Scaffolding and Fading](../principles/scaffolding-and-fading.md), [Direct Instruction](../principles/direct-instruction.md) and [Process-based Writing](../principles/process-based-writing.md).
@@ -103,8 +113,8 @@ This pattern is scoped to teaching one strategy for one domain task over a unit.
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [Strategy Instruction Improves Academic Performance](../claims/strategy-instruction-improves-academic-performance.md) [+S]
-- [Metacognitive Strategies Improve Learning](../claims/metacognitive-strategies-improve-learning.md) [~S]
+- [Training school students in self-regulated learning has a medium average effect across performance, strategy use and motivation combined](../claims/strategy-instruction-improves-academic-performance.md) [+S]
+- [Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement](../claims/metacognitive-strategies-improve-learning.md) [~S]
 - [Secondary students' essay-writing trace data reveal three SRL strategies, with Read first, write next the most common](../claims/secondary-essay-three-srl-strategies.md) [~M]
 - [Self-regulation based reading education significantly increases 5th graders' self-reported awareness and use of reading strategies relative to the current program](../claims/srl-reading-education-improves-reading-strategies.md) [+M]
 - [Self-regulation based strategic reading education produces significantly higher reading comprehension post-test scores than the current program in 5th grade students](../claims/srl-reading-education-improves-comprehension.md) [+M]

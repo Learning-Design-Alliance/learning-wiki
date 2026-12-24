@@ -62,8 +62,9 @@ Follow-up multilevel SEM of the same trial, covering the whole training includin
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Universal self-regulation interventions improve self-regulation in children and adolescents, with a pooled effect size of d = 0.42 (95% CI, 0.32-0.53) on task performance scores.](universal-sr-interventions-improve-sr-pooled-d-042.md) — the general claim this finding bears on, with the studies behind it
 - [The intervention did not improve reading comprehension relative to control at post-test or follow-up](teacher-led-srl-reading-intervention-no-reading-comprehension-gain.md) — related
 - [Treatment integrity effects were limited to post-test SRL: none at follow-up and none for reading comprehension](treatment-integrity-effects-limited-to-posttest-srl.md) — related
 - [Teacher-perceived student motivation (child responsiveness) significantly predicted post-test reported SRL activities](teacher-perceived-student-motivation-predicts-posttest-srl.md) — related

@@ -49,6 +49,26 @@
         [
           "problem-based-principal-preparation-self-efficacy",
           "+"
+        ],
+        [
+          "wechat-pbl-exam-cognitive-levels-ophthalmology",
+          "+"
+        ],
+        [
+          "pbl-outperforms-lecture-higher-order-thinking",
+          "+"
+        ],
+        [
+          "pbl-higher-overall-higher-order-performance-posttest",
+          "+"
+        ],
+        [
+          "pbl-beats-traditional-method-rdt-further-mathematics",
+          "+"
+        ],
+        [
+          "pbl-comprehensive-question-scores-smd-053",
+          "+"
         ]
       ]
     },
@@ -191,6 +211,10 @@
         [
           "agent-enacted-conflict-shifts-design-thinking",
           "-"
+        ],
+        [
+          "diy-digital-learning-hits-wall",
+          "+"
         ]
       ]
     }

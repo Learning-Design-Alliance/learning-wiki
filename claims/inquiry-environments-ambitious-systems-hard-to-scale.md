@@ -46,7 +46,7 @@ Theoretical argument in the chapter's Section 3, offered as a conjecture buildin
 
 ## Related Claims
 - [Inquiry activities can be especially beneficial for students in low-income schools, yet resource demands can impede equitable scaling](inquiry-benefits-low-income-equity-tension.md) — a narrower finding that bears on this claim
-- [Learning Space Redesign Alone Insufficient](learning-space-redesign-alone-insufficient.md) — related
+- [In one Australian secondary school, two of three mathematics classes taught in redesigned rooms outperformed matched classes and the third did not, a difference the authors link to how far teachers changed their teaching](learning-space-redesign-alone-insufficient.md) — related
 - [An innovation foreign to the rest of its system may be rejected; lasting change needs a coordinated bundle of innovations.](isolated-innovations-are-rejected-by-the-system-they-enter.md) — a broader claim this one bears on
 - [Leader Teachers’ practice changed dramatically over three years of intensive professional development, but spread of the reform to colleagues was uneven](leader-teacher-diffusion-uneven.md) — related
 - [Compact collaboration activities did not yield systemic change within the grant period but were perceived to have produced small-scale improvements in instructional quality and human capital practices and increased availability of school effectiveness information](compact-activities-small-scale-improvements-not-systemic-change.md) — related

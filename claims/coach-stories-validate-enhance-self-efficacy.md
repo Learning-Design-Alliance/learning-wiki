@@ -46,6 +46,6 @@ Follow-up interview extract from a participant whose URM coach shared her own ca
 
 ## Related Claims
 - [Coaching provided appraisal support to URM PhD students through constructive feedback, validation, and social comparison that normalized stressful experiences](coaching-appraisal-support-urm-phd-students.md) — a broader claim this one bears on
-- [Authentic, challenging projects in the Learning Studio developed students' self-efficacy for future careers](authentic-projects-build-career-self-efficacy.md) — related
+- [Authors of a project report say that one student's podcasting project in the Learning Studio helped develop her self-efficacy and her belief that she could succeed as a podcaster](authentic-projects-build-career-self-efficacy.md) — related
 - [Five of six interviewed women no longer plan to pursue physics or astronomy research careers or doubt attending graduate school after their undergraduate physics experiences](five-of-six-women-doubt-physics-research-careers.md) — related
 - [Non-URM coaches with training were perceived as just as useful sources of vicarious learning as URM coaches](non-urm-coaches-equally-useful.md) — related

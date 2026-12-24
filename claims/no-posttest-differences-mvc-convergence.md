@@ -63,8 +63,9 @@ Repeated-measures ANOVA on virus-spread pretest versus Task 2 reasoning scores s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Exploration-first students show more advanced MVC reasoning on the transfer task than Instruction-first students](exploration-first-transfer-mvc-reasoning.md) — related
 - [Exploration-first students transfer MVC-strategy Efficiency better, with condition-by-Task-2 interactions for Efficiency and Quality](exploration-first-transfers-mvc-efficiency.md) — reports the opposite
 - [Instruction before exploration shortened time spent in the first exploration task, but did not significantly improve the quantity, quality or efficiency of students' multivariable causality strategy](instruction-first-immediate-mvc-strategy-task1.md) — related

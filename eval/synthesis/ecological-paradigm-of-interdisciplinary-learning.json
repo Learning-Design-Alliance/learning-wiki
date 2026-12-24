@@ -29,6 +29,26 @@
         [
           "collaboration-fundamentally-relational",
           "~"
+        ],
+        [
+          "modeling-task-elicits-four-interdisciplinary-processes",
+          "+"
+        ],
+        [
+          "course-based-research-experience-boundary-objects-support-disciplinary-integration-and-authentic-research-networks",
+          "+"
+        ],
+        [
+          "three-interdisciplinary-discourse-patterns",
+          "~"
+        ],
+        [
+          "no-self-assessed-gain-differences",
+          "-"
+        ],
+        [
+          "half-students-met-expectations-atp-essay-rubric",
+          "~"
         ]
       ]
     }

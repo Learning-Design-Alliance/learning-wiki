@@ -62,8 +62,11 @@ The 2 (format) x 2 (self-explanation) analyses in Experiment 3 showed the format
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-explanation prompts improve undergraduates' conceptual learning of fraction division from worked examples](self-explanation-prompts-improve-conceptual-fraction-division-learning.md) — the general claim this finding bears on, with the studies behind it
+
+- [Prompted self-explanation improves children's procedural transfer on mathematical equivalence problems regardless of instructional condition, and the benefit persists over a 2-week delay](self-explanation-promotes-transfer-regardless-of-condition.md) — the general claim this finding bears on, with the studies behind it
 - [Children studying integrated worked examples outperformed those studying split-source examples on acquisition and delayed similar-problem tests](integrated-beats-split-source-compare-problems.md) — related
 - [Year 3 children studying worked examples made significantly fewer incorrect attempts than children solving equivalent conventional problems](worked-examples-fewer-incorrect-attempts-young-children.md) — related
 - [Explaining one's own potentially incorrect ideas can reduce learning, while explaining known-correct content supports it](explaining-own-incorrect-ideas-reduces-learning.md) — related

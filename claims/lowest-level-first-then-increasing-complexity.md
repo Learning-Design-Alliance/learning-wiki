@@ -43,8 +43,9 @@ Chi-Squared Test on task order for complexity level among the same 147 participa
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Perceived control and choice benefit motivation and simple-fact learning, but most students do not manage their learning effectively when given choice](choice-benefits-motivation-but-learners-manage-poorly.md) — the general claim this finding bears on, with the studies behind it
 - [Novice students selecting their own tasks choose more examples than practice problems, with example selection decreasing as the learning phase progresses](self-regulated-learners-select-more-examples-than-problems.md) — related
 - [Students start with video modeling examples but shift toward worked examples and practice problems as the learning phase progresses](video-examples-first-shift-to-worked-examples.md) — related
 - [Most students' self-regulated task selections match instructional design principles, with the simple-to-complex principle least often fully applied](task-selections-match-instructional-design-principles.md) — related

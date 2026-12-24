@@ -45,7 +45,7 @@ Narrative literature review attributing this finding to Kulatunga, Moog, and Lew
 
 
 ## Related Claims
-- [Positioning students as sources increases productive participation in science discourse](positioning-students-as-sources-increases-productive-participation-in-science-discourse.md) — related
+- [In one lower-secondary genetics class, most of the everyday resources that students brought into talk came up in exchanges among several participants](positioning-students-as-sources-increases-productive-participation-in-science-discourse.md) — related
 - [Collaboration scripts combined with worked examples may help students with high prior knowledge more than the low-prior-knowledge students they are meant for, an editorial suggests](script-worked-example-fading-matthew-effect.md) — related
 - [Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them](structured-discussion-methods-improve-comprehension.md) — related
 - [Teacher guidance integrating argumentative scripts produces deeper whole-class collaborative argumentation than minimal teacher guidance in middle level science classrooms](argumentative-scripts-teacher-guidance-deepen-collaborative-argumentation.md) — related

@@ -43,8 +43,9 @@ Trial that randomised 286 Year 5 pupils within six Portsmouth schools to six wee
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](growth-mindset-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [No reliable difference in Year 5 pupils' beliefs about intelligence was detected ten months after Changing Mindsets workshops for pupils or training for teachers](mindset-scores-higher-low-security.md) — related
 - [No reliable difference in maths or English was detected between Year 5 pupils whose teachers had two half-days of Changing Mindsets training and pupils in schools without it](teacher-mindset-training-no-maths-gain-less-english.md) — related
 - [No reliable effect on Year 5 maths was detected for the ReflectED metacognition programme (g = 0.30, with an interval that includes zero)](reflected-four-months-maths-progress-not-significant.md) — related

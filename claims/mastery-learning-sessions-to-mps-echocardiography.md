@@ -44,8 +44,9 @@ Training-outcome data from the mastery learning intervention, in which fellows p
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Proficiency-based training, including mastery learning, is effective for achieving competence in neuraxial access](proficiency-based-training-effective-neuraxial-competence.md) — the general claim this finding bears on, with the studies behind it
 - [Fellow VTI error showed an unexpected weak positive correlation with the number of previous exams performed (r = 0.37, P = 0.042)](fellow-error-increases-with-sequential-exams.md) — related
 - [After a brief mastery learning intervention, critical care fellows' LVOT VTI measurements correlate strongly with cardiologist-reported values (r = 0.73)](fellow-lvot-vti-strong-correlation-cardiologist.md) — related
 - [Novices reach the minimum passing LISA-AT score of 39/40 in a median of 6 attempts (range 4–9) within one 90-minute simulation session with per-attempt feedback](lisa-at-mastery-six-attempts.md) — related

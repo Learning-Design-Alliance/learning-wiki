@@ -43,8 +43,9 @@ Quasi-experiment with 61 vocational high school learners in two intact classes (
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Replacing existing teaching with video produces small improvements in student learning in higher education (g = 0.28)](video-replacement-small-learning-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [Creativity level (high vs low) showed no significant effect on writing skill among learners taught with process writing combined with video-based mobile learning](creativity-level-no-effect-video-mobile-writing.md) — related
 - [EFL student teachers taught a course with YouTube videos, discussion and slides scored higher on a content test than a group taught by lecture](youtube-integration-higher-efl-posttest-scores.md) — related
 - [Undergraduates taught with tablets and mobile access to course materials scored higher on a course achievement test than those taught by lectures with computer access to the materials](mobile-learning-improves-achievement-quasi-experiment.md) — a broader claim this one bears on

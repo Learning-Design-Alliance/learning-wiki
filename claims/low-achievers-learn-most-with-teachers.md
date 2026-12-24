@@ -45,4 +45,4 @@ The review reports findings from Nitkin et al.'s study of a personalized learnin
 
 
 ## Related Claims
-- [Learning Space Redesign Alone Insufficient](learning-space-redesign-alone-insufficient.md) — related
+- [In one Australian secondary school, two of three mathematics classes taught in redesigned rooms outperformed matched classes and the third did not, a difference the authors link to how far teachers changed their teaching](learning-space-redesign-alone-insufficient.md) — related

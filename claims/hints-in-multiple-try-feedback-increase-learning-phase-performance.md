@@ -44,8 +44,9 @@ Random-effects panel regression of 87 students' weekly session outcomes across t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learners receiving ChatGPT-generated hints showed statistically significant learning gains compared to a no-hint control in an online mathematics tutoring experiment](chatgpt-hints-significant-gains-versus-control.md) — the general claim this finding bears on, with the studies behind it
 - [Hints in multiple-try feedback improve performance on a delayed test one week later](hints-improve-delayed-testing-one-week-later.md) — related
 - [Hints in multiple-try feedback do not significantly improve performance on the immediate test taken directly after the learning phase](hints-no-significant-immediate-testing-effect.md) — related
 - [Hints in multiple-try feedback reduce the likelihood of making errors during the learning phase](hints-in-multiple-try-feedback-reduce-learning-phase-errors.md) — possibly the same claim (merge candidate)

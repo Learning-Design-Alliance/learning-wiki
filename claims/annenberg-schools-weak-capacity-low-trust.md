@@ -46,5 +46,5 @@ Findings from 1997 Consortium citywide teacher survey data reported in Table 7 o
 
 ## Related Claims
 - [Annenberg external partners accumulated substantial experience working with schools but were not particularly successful in promoting improvement across the large number of schools they served](annenberg-partners-experienced-but-not-particularly-successful.md) — related
-- [Schools with high relational trust showed marked gains in student learning while schools with weak trust relations saw virtually no improvement in reading or mathematics scores](relational-trust-predicts-learning-gains-chicago-elementary.md) — related
+- [In a study of 12 Chicago elementary schools, those with high relational trust are more likely to show marked gains in student learning than those with weak trust](relational-trust-predicts-learning-gains-chicago-elementary.md) — related
 - [Relational trust varies substantially between schools, supporting its treatment as an organizational property](relational-trust-varies-between-schools-organizational-property.md) — related

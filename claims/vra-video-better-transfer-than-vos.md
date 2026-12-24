@@ -41,8 +41,11 @@ Online one-way ANOVA experiment (N = 121; 62 VRA vs 59 VOS), random assignment t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Realism effects on learning depend on knowledge type: advantages for surface learning, disadvantages for abstract content](knowledge-type-moderates-realism-effects.md) — the general claim this finding bears on, with the studies behind it
+
+- [Schematic visual games show larger learning effects than realistic games, which show no significant benefit over nongame conditions](schematic-visuals-outperform-realistic.md) — the general claim this finding bears on, with the studies behind it
 - [Learners rated a VR-based avatar video higher on attention, relevance and satisfaction than a schematic voice-over-slides video](vra-video-higher-attention-relevance-satisfaction.md) — related
 - [A VR-based avatar video does not produce significantly better retention scores than a schematic voice-over-slides video](vra-video-retention-no-difference.md) — related
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — a broader claim this one bears on

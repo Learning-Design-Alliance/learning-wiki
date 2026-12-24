@@ -45,8 +45,7 @@ Analysis of GCT performance as a function of group members' ICT performance acro
 
 
 ## Related Claims
-- [Peer collaboration can produce co-construction of knowledge: pairs answered correctly questions neither member could answer individually, with 29% of responses moving from both-incorrect individually to correct as a pair](peer-interaction-co-construction-of-knowledge.md) — related
-- [Peer pairs co-constructed correct responses in 29% of eligible cases, at a frequency roughly ten times higher than predicted by random guessing.](peer-co-construction-correct-group-response.md) — related
+- [Peer collaboration can produce co-construction of knowledge: pairs answered correctly questions neither member could answer individually, with 29% of responses moving from both-incorrect individually to correct as a pair](peer-co-construction-correct-group-response.md) — related
 - [Effective small-group work in physics produces co-construction of knowledge: students can figure out answers together that they would not figure out alone](peer-co-construction-of-knowledge-physics.md) — a broader claim this one bears on
 - [In one upper-level quantum mechanics class, students answered more clicker questions correctly after discussing them with peers (85%) than on their own beforehand (69%)](qm-clicker-gct-improvement-over-ict.md) — related
 - [Clicker non-response rates started at or above 15% in the first two weeks, declined thereafter, and were cumulatively higher on the GCT than the ICT](qm-clicker-non-response-declined-after-two-weeks.md) — related

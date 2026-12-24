@@ -42,7 +42,7 @@ The article identifies specific application areas for dual coding theory within 
 
 ## Claims
 
-- [Multimedia Principle Improves Learning](../claims/multimedia-principle-improves-learning.md) [+M]
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](../claims/multimedia-principle-improves-learning.md) [+M]
 - [Adding relevant pictures or graphics to text improves learning from it, with a small pooled effect on reading comprehension, though whether dual coding explains the benefit is disputed](../claims/dual-coding-improves-learning.md) [+M]
 
 ## Related Strategies

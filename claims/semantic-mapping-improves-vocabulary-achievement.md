@@ -42,6 +42,20 @@ A randomized two-group experiment with 30 experimental and 30 control participan
 
 > "the results of the Mann-Whitney test indicated that at the 0.05 level of significance, there was a significant difference between the mean rank of the control group (23.97) and that of experimental group (37.03) on the vocabulary posttest (U=254, N1=30, N2=30, р=0.004<0.05)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do word maps and other organizers help language learners learn vocabulary better than usual vocabulary teaching?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **5 distinct studies** (5 causal), `q1`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Nilforoushan 2012](https://doi.org/10.5539/elt.v5n10p164) | q3 · causal · r2 | i? | this claim |
+| [Al-Hinnawi 2012](https://doi.org/10.5539/elt.v5n12p62) | q1 / q2 · causal · r2 | i? | [A class of Jordanian university EFL students taught vocabulary with graphic organizers sco](go-strategy-improved-efl-vocabulary-building.md) (supports); [Prior research on graphic organizers shows generally positive but not unanimous effects on](go-prior-research-mixed-positive.md) (qualifies) |
+| Altay 2017 | q2 · causal · r1 | i? | [Turkish undergraduate EFL learners who practised semantic mapping for a semester had a lar](semantic-mapping-treatment-larger-vocabulary-size-posttest.md) (supports) |
+| [İlter 2016](https://doi.org/10.14221/ajte.2016v41n1.3) | q2 · causal · r2 | i2 | [Graphic-organizer instruction produces higher productive word knowledge (VKS Stage 4) than](gos-instruction-higher-vks-stage-4-word-knowledge.md) (supports) |
+| [Haytham M. Badr & Emad A. S. Abu-Ayyash 2019](https://doi.org/10.5539/jel.v8n3p158) | q2 · causal · r1 | i? | [Semantic mapping produced significantly greater vocabulary gains than rote memorisation in](semantic-mapping-outperforms-rote-memorisation-l2-vocabulary.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

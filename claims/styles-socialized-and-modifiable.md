@@ -45,11 +45,12 @@ Theoretical argument in the development section of Sternberg's chapter, which li
 
 ## Discussion
 
-
 ## Learner Variables
 - [Learning-Style Preferences](../learner-variables/learning-style-preferences.md) — outcome: instruction changes reported style
 
 ## Related Claims
+
+- [Learning styles measured by Kolb's inventory showed no significant change over one year of varied instruction](kolb-learning-style-stable-over-one-year.md) — the general claim this finding bears on, with the studies behind it
 - [Sternberg argues that schools mostly reward executive styles and confuse style with level of intellect](schools-reward-executive-styles.md) — related
 - [Intellectual style is a way of directing intelligence, not a level of it](style-distinct-from-intelligence-level.md) — related
 - [Feuerstein argues learning through direct, unmediated experience cannot yield meaningful learning or full modifiability](direct-experience-insufficient-for-meaningful-learning.md) — related

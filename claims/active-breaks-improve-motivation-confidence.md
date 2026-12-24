@@ -58,8 +58,9 @@ Within-group analysis of the intrinsic motivation subdomain in the experimental 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom physical activity breaks show strong evidence of improving positive academic emotions in university students](pa-breaks-positive-emotions-strong-evidence.md) — the general claim this finding bears on, with the studies behind it
 - [Daily physical activity scores rose in children given active breaks, mainly in recorded steps, but did not differ significantly from control classes at post-test](active-breaks-improve-daily-behavior-domain.md) — related
 - [The active-break program improved motivation and confidence and knowledge and understanding domains, but not daily activity behaviour](active-breaks-improve-motivation-knowledge-not-daily-activity.md) — reports the opposite
 - [The experimental group improved significantly on all five motivation subdomains while the control group showed no significant change](fsmpa-within-group-all-domains.md) — reports the opposite

@@ -41,6 +41,20 @@ Qualitative transcript analysis (RQ4). Illustrative cases include student D poin
 
 > "In contrast, many students in the experimental group identified deficiencies in GenAI's outputs and derived the correct results by applying appropriate strategies"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching learners to check AI output make them better at catching its mistakes?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (2 causal, 2 design, 1 review), `q1`–`q3`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Huang 2026](https://doi.org/10.1186/s40594-026-00652-9) | q2 · causal · r2 | i? | this claim |
+| [Alshehri OAO 2026](https://doi.org/10.3389/fpsyg.2026.1830103) | q1 · causal · r2 | i? | [Experimental-group students reported detecting AI errors, checking AI claims against other](verification-routines-ethical-self-regulation.md) (supports) |
+| [Deliang Wang and Cunling Bian 2026](https://doi.org/10.48550/arxiv.2607.28630) | q2 · design · r2 | i? | [Students perceived the teacher’s modeling with contrasting cases as a turning point that r](contrasting-cases-gatekeeper-repositioning.md) (qualifies) |
+| [Kenzhebayeva Z 2026](https://doi.org/10.3389/feduc.2026.1905781) | q2 · design · r2 | i? | [Students' critical examination of AI-generated outputs increased across learning cycles, t](critical-evaluation-of-ai-outputs-increased-unevenly.md) (qualifies) |
+| [Gusdorf J 2026](https://doi.org/10.1016/j.clinme.2026.100675) | q3 · review · r3 | i? | [AI-literacy training does not fully protect physicians from automation bias when given err](automation-bias-persists-despite-ai-literacy-training.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

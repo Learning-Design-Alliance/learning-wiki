@@ -43,8 +43,9 @@ Notebook coding of the electromagnet activity, where a complete cycle required p
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students in a transformed electronics lab course (which made the prompt to compare model and measurement explicit, among many other changes) refined their measurement models far more often than students in the traditional course](explicit-prompting-increases-model-refinement.md) — the general claim this finding bears on, with the studies behind it
 - [In two of three lab activities the comparison step was the least documented component of the modeling process, and students used unsophisticated criteria that did not distinguish good from poor agreement](comparison-step-least-documented-unsophisticated-criteria.md) — related
 - [Documented completion of a modeling cycle varied across three lab activities with differing scaffolding (74%, 53% and 68%), and in the least scaffolded one no student iterated on their model](scaffolding-levels-affect-documented-modeling-completeness.md) — related
 - [Expansive learning actions in the meeting followed by and large the theory-predicted order, forming a mini-cycle of two main parts with iterations](learning-actions-follow-predicted-order-two-parts.md) — related

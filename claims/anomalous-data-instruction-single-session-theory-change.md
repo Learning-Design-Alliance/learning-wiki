@@ -62,8 +62,11 @@ The review reports, citing Rowell and Dawson (1983), that "3 of 12 subjects" hol
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students frequently reject anomalous data on methodological grounds even when the data are correct](students-reject-anomalous-data-methodological-error.md) — the general claim this finding bears on, with the studies behind it
+
+- [Conflict-based instruction improves science conceptual learning, though staged contradictions helped only learners who reported being confused, and no study isolates disequilibrium as the mechanism](cognitive-disequilibrium-motivates-conceptual-change.md) — the general claim this finding bears on, with the studies behind it
 - [Only one of the seven responses to anomalous data changes the theory; the other six are theory-preserving responses that shield current beliefs](six-theory-preserving-responses-anomalous-data.md) — related
 - [Faulty ontological beliefs lead students to make theory-preserving responses to anomalous data](ontological-beliefs-theory-preserving-responses.md) — related
 - [The more entrenched a prior theory, the less likely an individual is to abandon it in response to anomalous data](entrenchment-reduces-theory-change.md) — related

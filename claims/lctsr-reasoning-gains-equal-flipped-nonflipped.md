@@ -45,11 +45,11 @@ Pre/post comparison of the 24-point LCTSR in both sections found equal gains bet
 
 
 ## Related Claims
-- [Flipped and nonflipped active classrooms perform equally on a comprehensive final exam, on both low-level and high-level items](flipped-vs-nonflipped-final-exam-equivalent.md) — related
-- [Active flipped and active nonflipped classrooms produce equivalent unit exam scores when the instructor's role is the only varied factor](flipped-vs-nonflipped-unit-exams-equivalent.md) — related
+- [Flipped and nonflipped sections of a biology course that both used active learning did not differ significantly on a comprehensive final exam, on either low-level or high-level items](flipped-vs-nonflipped-final-exam-equivalent.md) — related
+- [Flipped and nonflipped sections of a biology course that both used active learning did not differ significantly on any of three unit exams](flipped-vs-nonflipped-unit-exams-equivalent.md) — related
 - [In physics-based courses for non-science majors taught with active-engagement pedagogy, normalized gains were 0.38–0.42 on content tests but 0.06 on a scientific-reasoning test](reformed-pedagogy-content-gains-but-no-reasoning-gains.md) — related
 - [Both groups improved significantly from pretest to posttest, but improvement was significantly greater in the flipped classroom condition](flipped-rct-greater-within-group-gain.md) — related
-- [In one class of 14 non-science majors, preliminary explicit instruction in scientific reasoning patterns (e.g., IAT statement construction) was followed by a larger average normalized LCTSR gain (68%) than in earlier courses without it (11%, n=42)](explicit-reasoning-instruction-preliminary-large-gains.md) — related
+- [In one class of about 15 students with no comparison group, inquiry physics with explicit reasoning activities was followed by a normalised gain of 0.68 on a scientific reasoning test](explicit-reasoning-instruction-preliminary-large-gains.md) — related
 - [Explicit instruction in scientific reasoning appears to produce larger reasoning gains, though observations are preliminary](explicit-reasoning-instruction-larger-gains-preliminary.md) — related
 - [Non-science majors average an abysmal 38% on LCTSR questions testing hypothetico-deductive reasoning](non-majors-hypothetico-deductive-lctsr-38.md) — related
 - [Classroom-only instruction showed no significant learning gains from pre-test to post-test or delayed test](classroom-condition-no-significant-gains.md) — related

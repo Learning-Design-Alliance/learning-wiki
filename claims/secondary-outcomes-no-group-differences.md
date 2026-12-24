@@ -64,15 +64,14 @@ Chest compression quality measures extracted from the SimPad SkillReporter in th
 
 
 ## Related Claims
-- [Simulated pediatric CPR performance deteriorated after a 5-6-week washout in both groups](cpr-performance-decay-after-5-week-washout.md) — related
+- [After a 5-6-week washout, residents took significantly longer to start chest compressions in simulated pediatric CPR in the rapid cycle deliberate practice group, but not significantly longer in the postsimulation debriefing group](cpr-performance-decay-after-5-week-washout.md) — related
 - [No significant differences between RCDP and PSD on time to chest compressions: no interaction or group effects](no-rcdp-psd-difference-primary-outcome.md) — related
 - [Time to initiation of chest compressions decreased significantly from baseline to post-training in both RCDP and PSD groups](rcdp-psd-both-improve-time-to-chest-compressions.md) — related
 - [Computer, mannequin, and combined simulation all significantly improve ACLS technical skills (megacode scores, CPR initiation time, defibrillation time) with no significant between-group differences](three-simulation-modes-equal-technical-acls-gains.md) — related
 - [Time to first defibrillation is numerically shorter in the app group but not statistically significant](app-numerical-earlier-defibrillation-trend.md) — related
-- [RCDP-trained resident teams complete shorter pauses between chest compression cycles than IS-trained teams (6.20 vs 14.20 seconds)](rcdp-shortens-cpr-pause-duration-vs-is.md) — related
+- [RCDP-trained resident teams complete shorter pauses between chest compression cycles than IS-trained teams (6.20 vs 14.20 seconds)](rcdp-other-timed-acls-metrics-null.md) — related
 - [Providers exposed to blended learning do not deliver electrical therapies faster than those exposed to face-to-face learning, and completion times deteriorate in both groups at 2 months](blended-learning-no-faster-electrical-therapies.md) — related
 - [Facilitators observed improved communication, teamwork, role delegation, and defibrillator use among residents after RCDP-based ACLS simulation](rcdp-acls-facilitator-observations.md) — related
 - [Intervention teams initiated cardiac compressions 41 seconds faster than Control teams at the end of the first simulation week](cleims-resuscitation-compressions-year3.md) — related
 - [Access to the online ACLS simulator did not significantly reduce time to initiate chest compressions in the Mega Code](online-acls-simulator-no-compression-time-effect.md) — related
 - [Chest compression rate adequacy and compression fraction improved from the first to the second scenario independent of iMuVi use](inter-scenario-gains-compression-rate-fraction-independent-of-imuvi.md) — related
-- [Teams of residents trained by rapid cycle deliberate practice paused compressions for less time than teams trained by immersive simulation, with no reliable difference detected in eight other timed resuscitation actions](rcdp-other-timed-acls-metrics-null.md) — related

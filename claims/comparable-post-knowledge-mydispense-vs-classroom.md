@@ -44,8 +44,9 @@ Between-group comparison of knowledge scores reported in Table 2 of the randomiz
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Offline digital education produces postintervention knowledge scores similar to traditional learning in medical students (pooled SMD 0.11, low-quality evidence)](offline-digital-education-knowledge-equivalent-traditional.md) — the general claim this finding bears on, with the studies behind it
 - [Satisfaction and self-confidence scores do not differ significantly between MyDispense and traditional classroom groups](satisfaction-selfconfidence-no-between-group-difference.md) — related
 - [Both MyDispense online simulation and traditional classroom learning produce significant within-group knowledge gains](significant-within-group-knowledge-gains-both-groups.md) — related
 - [Overall student success in drug information exercises was comparable between MyDispense virtual simulation and in-person simulation in both exercises](overall-student-success-comparable-md-inperson.md) — related

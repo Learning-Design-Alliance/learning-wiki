@@ -44,8 +44,9 @@ Same 19-participant cross-sectional feasibility study; blinded raters applied a 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [HFPS assessment scores showed moderate-to-strong concurrent criteria validity distinguishing early trainees from faculty, but predictive validity was low and discrimination between training levels was inconsistent](hfps-concurrent-validity-predictive-low.md) — the general claim this finding bears on, with the studies behind it
 - [Alarm activation counts do not differ significantly across PTED experience groups on the simulator](simulator-alarm-counts-no-group-difference.md) — related
 - [Simulator checklist scores discriminate PTED experience levels, with novice scores significantly lower than intermediate and experienced groups](simulator-checklist-discriminates-experience.md) — related
 - [Procedural duration and fluoroscopy count differ significantly across PTED experience groups on the simulator](simulator-duration-fluoroscopy-discriminate-experience.md) — related

@@ -43,8 +43,9 @@ Measured with a seven-dimension critical thinking ability scale (Cronbach's α =
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL intervention has a moderate overall positive effect on critical thinking in higher education (SMD = 0.640, p < 0.001)](pbl-overall-positive-effect-critical-thinking.md) — the general claim this finding bears on, with the studies behind it
 - [PBL-CBL teaching was associated with higher critical thinking disposition scores than LBL across CCTDI-adapted questionnaire traits](pbl-cbl-higher-critical-thinking-dispositions.md) — related
 - [In the same RCT, PBL combined with virtual simulation produced significantly higher total critical thinking scores than lecture-based teaching (314.12 ± 10.68 vs. 270.28 ± 19.76, p < 0.05)](pbl-virtual-simulation-higher-critical-thinking-trauma-orthopedics.md) — related
 - [Nursing interns randomised to PBL combined with comparative nursing rounds scored higher on a health education ability questionnaire than traditionally taught interns (P = 0.003)](pbl-higher-health-education-ability-nursing-interns.md) — related

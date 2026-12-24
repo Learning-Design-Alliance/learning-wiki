@@ -29,6 +29,50 @@
         [
           "proximal-goals-feedback-peer-models-build-learning-efficacy",
           "~"
+        ],
+        [
+          "learning-plans-effects-limited-goal-setting",
+          "~"
+        ],
+        [
+          "reflective-goal-setting-increases-course-credits",
+          "+"
+        ],
+        [
+          "goal-setting-increases-elementary-math-fact-fluency",
+          "+"
+        ],
+        [
+          "goal-specificity-difficulty-performance-d-0-4441",
+          "+"
+        ],
+        [
+          "goal-setting-moderate-effect-size",
+          "+"
+        ],
+        [
+          "goal-setting-intervention-boosts-ects-credits",
+          "+"
+        ],
+        [
+          "goal-setting-training-improves-english-performance-enugu",
+          "+"
+        ],
+        [
+          "word-targets-increase-treatment-reading-amount",
+          "+"
+        ],
+        [
+          "smart-goal-setting-groups-differ-from-control-retention-soccer-pass-novices",
+          "+"
+        ],
+        [
+          "smart-goal-setting-no-group-by-phase-effect-acquisition-soccer-pass-novices",
+          "-"
+        ],
+        [
+          "goal-condition-null-on-performance-and-other-outcomes",
+          "-"
         ]
       ]
     },
@@ -43,6 +87,62 @@
         [
           "goal-orientations-predict-engagement-ai-efl",
           "~"
+        ],
+        [
+          "pre-post-with-robot-negative-control-outcome",
+          "+"
+        ],
+        [
+          "process-transitional-goals-outperform-outcome-goals-dart-throwing",
+          "+"
+        ],
+        [
+          "process-goals-alone-no-significant-retention-advantage-soccer-pass-novices",
+          "~"
+        ],
+        [
+          "goal-condition-null-on-performance-and-other-outcomes",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "mastery-approach-beats-performance-approach-no-feedback-no-pressure",
+      "question": "Do learners perform better when the goal is to master the task than when it is to do better than others?",
+      "members": [
+        [
+          "performance-goal-instructions-effort-performance-gbl",
+          "+"
+        ],
+        [
+          "mastery-goal-instructions-no-effect-secondary-gbl",
+          "-"
+        ],
+        [
+          "task-climate-better-academic-performance-adolescents",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "sm-interventions-improve-academic-outcomes-scd",
+      "question": "Does having learners track their own work and progress improve their academic results?",
+      "members": [
+        [
+          "self-management-ebd-overall-es-1-80",
+          "+"
+        ],
+        [
+          "goal-setting-increases-elementary-math-fact-fluency",
+          "+"
+        ],
+        [
+          "no-academic-performance-effect",
+          "-"
+        ],
+        [
+          "learning-diary-alone-no-significant-srl-gains-online-math-prep-course",
+          "-"
         ]
       ]
     }

@@ -75,13 +75,13 @@ Undergraduates read educational texts (textbook chapters or a Scientific America
 
 ## Related Claims
 
-- [Learners underuse effective learning strategies such as spacing and retrieval practice](learners-underuse-effective-learning-strategies.md) — the general claim this finding bears on, with the studies behind it
+- [Most surveyed undergraduates say they test themselves, but many also reread and cram, about half do not space their study, and few quiz themselves in order to learn](learners-underuse-effective-learning-strategies.md) — the general claim this finding bears on, with the studies behind it
 
 - [Annotating improves learning.](annotating-improves-learning.md) — active annotation during reading is a higher-utility alternative to passive restudy
 - [Active learning improves exam performance.](active-learning-improves-exam-performance.md) — active engagement during study generally outperforms passive exposure
 - [Retrieval practice improves retention.](retrieval-practice-improves-retention.md) — self-testing is the best-documented high-utility replacement for rereading
 - [Chunking reduces working memory load.](chunking-reduces-working-memory-load.md) — organizing material into chunks during a first reading can make subsequent study more efficient
-- [Elaborative Interrogation Improves Learning](elaborative-interrogation-improves-learning.md) — related
+- [Asking learners why a stated fact is true helps memory in some studies but not others, and evidence from classrooms is limited](elaborative-interrogation-improves-learning.md) — related
 - [Elaborative interrogation instructions produce better recall and recognition of science facts than reading-for-understanding instructions](elaborative-interrogation-improves-science-fact-learning.md) — related
 - [Elaborative interrogation increased perceived difficulty and time spent with the lesson](elaborative-interrogation-increases-difficulty-and-time-on-lesson.md) — related
 - [Learners misjudge which learning strategies are effective](learners-misjudge-effective-learning-strategies.md) — related

@@ -81,8 +81,9 @@ Single full mixed effects model with all demographics, GPAO, ACT, and interactio
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Test format moderates the gender difference: multiple-choice items predict relatively better male performance, short-answer and open-ended items relatively better female performance](problem-type-moderates-gender-difference.md) — the general claim this finding bears on, with the studies behind it
 - [The CMC performance gap is not explained by CMC questions being conceptual rather than numerical](cmc-gap-not-explained-by-conceptual-content.md) — related
 - [CMC questions offer no practical differentiation benefit over non-CMC questions for identifying top-performing students](cmc-no-differentiation-benefit-top-performers.md) — related
 - [Students perform about 8 percentage points worse on complex multiple-choice questions than on non-CMC questions in introductory physics](cmc-questions-8-points-harder-than-non-cmc.md) — related

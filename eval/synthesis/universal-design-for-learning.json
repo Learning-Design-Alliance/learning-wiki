@@ -37,6 +37,34 @@
         [
           "diverse-explanations-no-perceived-information-overload",
           "+"
+        ],
+        [
+          "multiple-representations-improve-conceptual-understanding",
+          "+"
+        ],
+        [
+          "mgr-condition-delayed-posttest-association",
+          "+"
+        ],
+        [
+          "competence-moderates-diverse-representation-benefit",
+          "~"
+        ],
+        [
+          "redundant-mer-no-posttest-accuracy-gain",
+          "-"
+        ],
+        [
+          "mer-benefits-depend-on-instructional-support",
+          "~"
+        ],
+        [
+          "more-than-two-representations-negative-effects-low-prior-knowledge",
+          "-"
+        ],
+        [
+          "cost-of-multiple-concrete-representations",
+          "-"
         ]
       ]
     },
@@ -71,6 +99,104 @@
         [
           "learner-profiles-no-moderation-adaptive-its",
           "+"
+        ],
+        [
+          "matching-learning-styles-negligible-effect",
+          "+"
+        ],
+        [
+          "learning-style-matching-no-procedural-benefit",
+          "+"
+        ],
+        [
+          "style-instruction-match-no-comprehension-benefit",
+          "+"
+        ],
+        [
+          "massa-mayer-no-meshing-support",
+          "+"
+        ],
+        [
+          "learning-styles-studies-lack-style-method-interaction-test",
+          "~"
+        ],
+        [
+          "preference-congruent-supplements-raise-scores",
+          "-"
+        ],
+        [
+          "learning-styles-crossover-evidence-missing",
+          "+"
+        ],
+        [
+          "cook-medical-education-no-style-interaction",
+          "+"
+        ],
+        [
+          "learning-styles-tutoring-no-achievement-gain-efl",
+          "+"
+        ],
+        [
+          "learning-styles-no-effect-scores-or-pleasure",
+          "+"
+        ],
+        [
+          "no-learning-style-form-interaction-on-achievement",
+          "+"
+        ],
+        [
+          "vark-does-not-moderate-modality-effect",
+          "+"
+        ],
+        [
+          "learning-styles-instruction-large-pooled-achievement-effect",
+          "-"
+        ],
+        [
+          "learning-style-activities-improve-efl-reading-comprehension",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "tts-read-aloud-positive-average-effect-reading-disabilities",
+      "question": "Does hearing a text read aloud help learners who struggle to read it?",
+      "members": [
+        [
+          "dyslexia-text-comprehension-read-aloud-equivalent",
+          "+"
+        ],
+        [
+          "weston-oral-naep-differential-gains",
+          "+"
+        ],
+        [
+          "kosciolek-readaloud-swld-larger-gain",
+          "~"
+        ],
+        [
+          "oral-accommodation-mixed-interaction-support",
+          "~"
+        ],
+        [
+          "decoding-negatively-correlates-tts-gain",
+          "+"
+        ],
+        [
+          "tts-gain-varies-reading-profile-subgroups",
+          "+"
+        ],
+        [
+          "tts-larger-gain-asd-dyslexia-than-asd-only",
+          "+"
+        ],
+        [
+          "tts-gain-question-type-pattern",
+          "~"
+        ],
+        [
+          "study-design-moderator-between-within-subject",
+          "~"
         ]
       ]
     }

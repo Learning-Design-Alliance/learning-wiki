@@ -41,6 +41,22 @@ Meta-analysis of eight peer-reviewed Korean studies of disability simulation wit
 
 > "For the first research question, effectiveness of disability simulation, a total of 22 effect sizes are computed from the eight studies, with a median effect size of .73. The weighted d for aggregated studies is .80."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do disability simulation, information or contact programmes improve school pupils' attitudes towards people with disabilities?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **7 distinct studies** (5 causal, 1 quant-synthesis, 1 review), `q2`–`q3`, 4 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Mookyung Jeon 2018 | q2 · quant-synthesis · r1 | i3 | this claim |
+| Papaioannou 2014 | q2 · causal · r1 | i? | [Campers who took a three-week disability awareness programme became more positive about in](dcp-improved-general-attitudes-toward-inclusion-camp.md) (supports) |
+| [Ginevra 2021](https://doi.org/10.1037/edu0000661) | q3 · causal · r2 | i? | [A combined intervention of positive information about peers with disabilities plus imagine](combined-information-imagined-contact-improves-attitudes-toward-peers-with-disabilities.md) (supports) |
+| [Pablo Delgado-Sastre 2026](https://doi.org/10.3390/educsci16091488) | q3 · causal · r1 | i2; i? | [At post-test, both the direct contact and multicomponent intervention groups held more fav](contact-and-multicomponent-beat-control-post-test.md) (supports) |
+| [Stephen Hay and Wendi Beamish 2026](https://doi.org/10.3390/educsci16050794) | q3 · review · r3 | i? | [Structured peer-mediated interventions substantially enhance social participation of stude](peer-mediated-interventions-improve-social-participation.md) (qualifies) |
+| [Uria-Olaizola N 2026](https://doi.org/10.3389/feduc.2026.1765627) | q2 · causal · r1 | i1 | [Primary pupils' overall self-rated disability awareness was slightly but significantly hig](awareness-intervention-small-overall-gain.md) (qualifies) |
+| [Eleni Fleva 2014](https://doi.org/10.5430/wje.v5n1p1) | q3 · causal · r2 | i1; i? | [Combined (descriptive plus explanatory) information yields only a small effect on social i](combined-information-small-effect-social-intentions-only.md) (qualifies); [Imagined contact does not generalize to improved attitudes towards young people with Asper](imagined-contact-no-generalization-as-attitudes.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

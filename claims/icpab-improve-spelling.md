@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In-classroom physical activity breaks significantly improve primary school children's spelling performance"
-description: "In-classroom physical activity breaks significantly improve primary school children's spelling performance"
+title: "In a review that found one spelling study, with two intervention arms and 188 primary school children, in-classroom physical activity breaks improved spelling (SMD = 2.13, 95% CI 0.21 to 4.05)"
+description: "In a review that found one spelling study, with two intervention arms and 188 primary school children, in-classroom physical activity breaks improved spelling (SMD = 2.13, 95% CI 0.21 to 4.05)"
 id: icpab-improve-spelling
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# In-classroom physical activity breaks significantly improve primary school children's spelling performance
+# In a review that found one spelling study, with two intervention arms and 188 primary school children, in-classroom physical activity breaks improved spelling (SMD = 2.13, 95% CI 0.21 to 4.05)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r1` · `q3` · `i3` large

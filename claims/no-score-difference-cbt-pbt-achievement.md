@@ -43,7 +43,10 @@ Posttest-only experimental study: 97 pre-service English language teachers at on
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students perform equally well on computer-based and paper-based multiple-choice exams in a high-stakes higher-education field experiment](no-performance-difference-cbe-pbe-high-stakes.md) — the general claim this finding bears on, with the studies behind it
+
+- [In a study of 186 students, scores on two hands-on science tasks varied with the assessment method, and notebooks tracked direct observation most closely](methods-do-not-converge-science.md) — the general claim this finding bears on, with the studies behind it
 - [Item-level score differences between MC and FR CUE versions are significant for 4 of 16 items, with the MC version easier on only two](mc-cue-item-difficulty-four-of-sixteen.md) — related
 - [The same 60-item course test had a split-half reliability of .76 on paper and .90 on computer, and item results in the two versions were strongly correlated](high-reliability-both-test-modes.md) — related

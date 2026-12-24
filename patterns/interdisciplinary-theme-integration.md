@@ -14,7 +14,7 @@ grain_size: course
 # Interdisciplinary Theme Integration
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 27 claims (16 for, 11 mixed) · 24 studies (9 qualitative, 6 causal, 4 design, 2 review, 2 associational, 1 theoretical), `q1`–`q3` · 2 of 24 report an effect size · 27 claims rest on one study
+> **Evidence** · 28 claims (17 for, 11 mixed) · 25 studies (9 qualitative, 6 causal, 4 design, 3 review, 2 associational, 1 theoretical), `q1`–`q3` · 2 of 25 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -92,6 +92,13 @@ Ask for three facts when the brief omits them: **what the objective is** (discip
 | Graded high-stakes product | Grade integration criteria and include an individual synthesis component. Group artifacts vary in depth | [Synthesis artifacts varied in format and depth](../claims/synthesis-artifacts-varied-in-format-and-depth.md) [~W] |
 | `online-instructor-led` or `online-self-paced` | Hold lens sessions live or recorded and run the synthesis in breakout groups or a shared document. Self-paced courses need instructor or peer response on synthesis writing | untested proposal |
 | `workplace` learning around a real organizational problem | Use the live problem as the anchor, treat colleagues from each function as the lens models, and make the deliverable the product | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does teaching subjects together raise achievement compared with teaching them separately?* [An article on STEAM teaching cites, through another paper, a meta-analysis of 30 studies (Hartzler, 2000) as evidence that integrated instruction raises student achievement, and gives no effect size](../claims/hartzler-2000-meta-analysis-integrated-instruction-achievement.md) [+W]
+- *Do designs that have students integrate disciplinary perspectives together develop interdisciplinary competences?* [Interdisciplinary humanities units improve students' interdisciplinary competences](../claims/interdisciplinary-humanities-units-improve-interdisciplinary-competences.md) [+M]
 
 ## Elements and limits
 

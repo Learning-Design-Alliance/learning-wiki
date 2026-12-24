@@ -66,9 +66,9 @@ In the present experiment's descriptive results, even learners provided with exp
 
 ## Discussion
 
-
-
 ## Related Claims
+
+- [Students' self-assessments vary widely in accuracy, and studying modeled examples of self-assessment makes them more accurate](self-assessment-accuracy-is-low-without-training.md) — the general claim this finding bears on, with the studies behind it
 
 - [Providing expert example standards reduces bias in learners' evaluations of self-generated examples](expert-example-standards-reduce-bias.md) — related
 - [Learners tend to rate their longer self-generated examples higher, so they may partly use length as a cue to quality](length-cue-example-evaluation.md) — related

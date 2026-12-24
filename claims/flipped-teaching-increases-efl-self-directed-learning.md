@@ -41,8 +41,9 @@ ANCOVA of the Fisher et al. SDL questionnaire in the same quasi-experimental stu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped classroom teaching raises nursing students' self-rated self-directed learning compared with traditional teaching](fc-improves-self-directed-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Flipped teaching significantly increases academic resilience of eleventh-grade female EFL students relative to traditional instruction](flipped-teaching-increases-efl-academic-resilience.md) — related
 - [Flipped teaching significantly increases learner autonomy of female high school EFL students](flipped-teaching-increases-efl-learner-autonomy.md) — related
 - [Flipped classroom produced significantly higher adjusted post-test knowledge scores than lecture-based learning in a fluids and electrolytes course (partial η² = 0.65)](flipped-classroom-higher-posttest-knowledge-nursing-rct.md) — related

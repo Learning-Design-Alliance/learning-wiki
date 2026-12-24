@@ -63,8 +63,9 @@ Pre-to-post change in two conventionally trained groups in the same quasi-experi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adding practice-based coaching to SEED-EI workshops yields significantly higher rates of correct embedded instruction trials and child response rates than workshops alone](coaching-outperforms-workshops-only-ei.md) — the general claim this finding bears on, with the studies behind it
 - [Expert-rated project-based lesson quality rose significantly among coached rural teachers and not among those given conventional training](coached-cpd-expert-rated-project-based-lessons-vs-conventional-training.md) — related
 - [School clubs and projects led by coached teachers were rated higher after a professional development course, while projects in conventionally trained schools changed little](coached-cpd-school-non-formal-project-quality-vs-conventional.md) — related
 - [Kazakhstani master's students' self-reported digital competence rose across all dimensions (η2 = 0.46) after a 14-week technology-enhanced educational model, most in content creation and problem-solving](quasi-experimental-dc-gains-eta2-046.md) — related

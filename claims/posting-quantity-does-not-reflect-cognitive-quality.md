@@ -47,6 +47,6 @@ Authors' interpretation of their quasi-experiment findings, presented in the Res
 ## Related Claims
 - [Cognitive engagement levels of replying postings were consistently higher in the feedback group than the control group](feedback-higher-cognitive-engagement-replying-postings.md) — a narrower finding that bears on this claim
 - [Facilitating feedback did not significantly change the quantity of discussion postings](feedback-no-significant-difference-posting-quantity.md) — related
-- [Students communicate more frequently but with lower-quality content in the synchronous chat room than in the asynchronous discussion forum](synchronous-vs-asynchronous-communication-quality.md) — related
+- [In one cohort of 164 students, chat messages differ slightly from forum posts in their share of social and cognitive process words, but not in affective words](synchronous-vs-asynchronous-communication-quality.md) — related
 - [In one online unit, participation in an assessed student-led small-group discussion was generally sustained across the semester, and its interaction maps were denser than that of a teacher-led whole-class board](student-led-discussion-task-sustains-online-participation.md) — related
 - [In asynchronous online courses, students who interacted more often had higher posttest scores or grades, though not in every case](interaction-quantity-correlates-posttest-online-groups.md) — reports the opposite

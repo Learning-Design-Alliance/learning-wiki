@@ -49,4 +49,4 @@ Within-group Wilcoxon results for the 30-learner control group, which received o
 ## Related Claims
 - [Experimental-group EFL learners had significantly higher reading-comprehension scores in the post-test and delayed post-test than in the pre-test](chatbot-group-significant-within-group-gains.md) — related
 - [University EFL students given five dynamic assessment sessions scored higher in reading comprehension than students in their usual classes on an immediate post-test, in a study without random assignment](dynamic-assessment-outperforms-non-dynamic-reading-posttest.md) — related
-- [Dynamic assessment had a statistically significant immediate effect on EFL reading comprehension, with a large eta squared of 0.215](dynamic-assessment-immediate-effect-large-eta-squared.md) — related
+- [EFL students' reading comprehension scores rose significantly from before to immediately after dynamic assessment (eta squared 0.215), a gain within one group rather than a comparison with a control group](dynamic-assessment-immediate-effect-large-eta-squared.md) — related

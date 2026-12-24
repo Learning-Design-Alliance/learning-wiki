@@ -44,11 +44,12 @@ CSAS scores in the 16-week RCT (n = 120, 40 per group), with repeated-measures A
 
 ## Discussion
 
-
 ## Learner Variables
 - [Collaboration](../learner-variables/collaboration.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Cooperative learning techniques in university classrooms improve teamwork social skills overall, while students in traditionally organised group work significantly decline in total score, self-assertion and imparting information](cooperative-learning-improves-teamwork-social-skills-university.md) — the general claim this finding bears on, with the studies behind it
 - [Cooperative learning swimming teaching produced the largest improvements in adolescent emotion regulation, significantly exceeding understanding and traditional teaching models](cooperative-learning-swimming-emotion-regulation.md) — related
 - [Self-reported emotion regulation and social adaptability scores rose significantly within all three swimming teaching groups over 16 weeks, with significant time × group interaction effects](swimming-intervention-omnibus-time-group-interaction.md) — related
 - [Emotion regulation and social adaptability were strongly positively correlated after intervention, with the steepest regression slope in the cooperative learning group](emotion-regulation-social-adaptability-correlation.md) — related

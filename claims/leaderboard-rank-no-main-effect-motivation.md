@@ -43,8 +43,9 @@ ANCOVA of motivation to improve PA in the randomized experiment after removing 2
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Leaderboards increased student motivation but demotivated some students who could not reach high ranks](leaderboards-mixed-motivation-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Leaderboard ranking affects positive self-evaluation: higher assigned ranks produce greater perceived performance versus others on the leaderboard](leaderboard-rank-raises-positive-self-evaluation.md) — related
 - [Leaderboard ranking affects negative self-evaluation: lower assigned ranks produce greater perceived poor performance versus others](leaderboard-rank-raises-negative-self-evaluation.md) — related
 - [When modeled together, positive and negative self-evaluations both positively predict motivation and jointly mediate ranking effects, likely canceling in aggregate](dual-self-evaluation-mediation-motivation.md) — related

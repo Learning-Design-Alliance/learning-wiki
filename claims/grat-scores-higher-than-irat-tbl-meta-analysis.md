@@ -43,8 +43,9 @@ Meta-analysis pooling GRAT–IRAT differences from 11 studies of healthcare-prof
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students perform significantly higher on the team portion of the Readiness Assessment Test than on the individual portion in a TBL laboratory module](team-rat-scores-higher-than-individual-rat.md) — the general claim this finding bears on, with the studies behind it
 - [The gain from individual to group readiness test scores in TBL did not differ significantly between nursing-only and other health-professions students (SMD 2.37 vs 1.92, p = 0.1)](nursing-only-subgroup-larger-grat-irat-difference.md) — a narrower finding that bears on this claim
 - [In TBL ethics courses, teams scored higher on group readiness assurance tests than individuals did on individual readiness assurance tests](tbl-grat-outperforms-irat.md) — possibly the same claim (merge candidate)
 - [In both TBL formats, tRAT and iSAT scores significantly improve over preceding iRAT scores](tbl-trat-isat-improve-over-irat.md) — related

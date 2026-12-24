@@ -25,6 +25,26 @@
         [
           "label-condition-moderates-empathy-predictors",
           "~"
+        ],
+        [
+          "canvassing-perspective-taking-durably-reduces-transphobia",
+          "+"
+        ],
+        [
+          "reconciliation-radio-did-not-change-personal-beliefs",
+          "-"
+        ],
+        [
+          "dlg-overcome-stereotypes-cultural-barriers",
+          "+"
+        ],
+        [
+          "reconciliation-radio-increased-empathy-for-real-life-rwandans",
+          "+"
+        ],
+        [
+          "item-level-shifts-prejudice-and-discomfort-items",
+          "+"
         ]
       ]
     },
@@ -79,6 +99,240 @@
         [
           "pretend-play-facilitates-perspective-taking-abstract-thought",
           "+"
+        ],
+        [
+          "japanese-sel-five-outcome-category-effects",
+          "+"
+        ],
+        [
+          "sel-meta-analyses-significant-positive-effects",
+          "+"
+        ],
+        [
+          "paths-preschool-improves-emotion-knowledge-social-competence",
+          "+"
+        ],
+        [
+          "paths-primary-effect-teacher-rated-secchi",
+          "+"
+        ],
+        [
+          "paths-no-primary-effects-child-rated-sec",
+          "-"
+        ],
+        [
+          "sacd-consortium-null-effects",
+          "-"
+        ],
+        [
+          "ssis-cip-teacher-rated-social-skills-effects",
+          "~"
+        ],
+        [
+          "ssis-cip-no-observed-behavior-effects",
+          "-"
+        ],
+        [
+          "see-plus-improves-socio-emotional-task-performance",
+          "~"
+        ],
+        [
+          "s4l-no-overall-effects-low-achieving",
+          "-"
+        ],
+        [
+          "happy-12-16-regulation-social-null-results",
+          "-"
+        ],
+        [
+          "rd-program-improved-prosocial-behavior-and-social-responsibility",
+          "+"
+        ],
+        [
+          "positive-action-improves-social-emotional-health-outcomes",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "empathy-interventions-physicians-moderate-effect",
+      "question": "Does training designed to build empathy raise empathy scores compared with no such training?",
+      "members": [
+        [
+          "empathy-training-moderate-overall-effect",
+          "+"
+        ],
+        [
+          "two-thirds-empathy-interventions-significant-improvement",
+          "+"
+        ],
+        [
+          "empathy-compassion-training-curricula-effective-75-percent",
+          "+"
+        ],
+        [
+          "role-playing-empathy-training-raises-or-nursing-student-empathy",
+          "+"
+        ],
+        [
+          "role-play-benefits-and-artificiality-cst",
+          "~"
+        ],
+        [
+          "bidirectional-empathy-influences",
+          "~"
+        ],
+        [
+          "soft-skills-intervention-gains-not-sustained",
+          "~"
+        ],
+        [
+          "pbl-empathy-course-no-overall-change",
+          "-"
+        ],
+        [
+          "crystals-no-group-difference-empathic-accuracy-change",
+          "-"
+        ],
+        [
+          "magic-no-empathy-change-jse",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "simulation-immersive-tech-moderate-empathy-effect",
+      "question": "Does living through another person's situation in a simulation or virtual reality raise empathy?",
+      "members": [
+        [
+          "simulation-small-significant-empathy-gain",
+          "+"
+        ],
+        [
+          "vr-psychosis-empathy-stigma",
+          "+"
+        ],
+        [
+          "aging-suit-improves-jspe-total-empathy",
+          "+"
+        ],
+        [
+          "aging-suit-no-iri-change",
+          "-"
+        ],
+        [
+          "qcae-total-gain-favors-vr-cognitive-empathy-control-only",
+          "~"
+        ],
+        [
+          "immersive-vr-stronger-long-term-empathy-effect",
+          "~"
+        ],
+        [
+          "vr-enhances-student-empathy",
+          "+"
+        ],
+        [
+          "tdl-virtual-reality-improved-empathy-confidence",
+          "+"
+        ],
+        [
+          "ivr-perspective-taking-between-group-experienced-pilot",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "narrative-medicine-improves-empathy",
+      "question": "Does reading and writing patients' stories raise health students' empathy?",
+      "members": [
+        [
+          "narrative-medicine-theory-practice-higher-empathy",
+          "+"
+        ],
+        [
+          "post-intervention-between-group-differences-empathy-communication",
+          "+"
+        ],
+        [
+          "nm-significant-gains-empathy-perspective-taking",
+          "~"
+        ],
+        [
+          "reflective-writing-empathy-change",
+          "+"
+        ],
+        [
+          "soft-skills-intervention-gains-not-sustained",
+          "~"
+        ],
+        [
+          "gibbs-narrative-writing-empathy-increase",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "reading-literary-fiction-improves-theory-of-mind",
+      "question": "Does reading fiction make readers better at understanding or sharing other people's feelings?",
+      "members": [
+        [
+          "no-immediate-fiction-transportation-empathy-effect",
+          "~"
+        ],
+        [
+          "transported-fiction-readers-empathy-increase-one-week",
+          "~"
+        ],
+        [
+          "fiction-exposure-correlates-tom-empathy",
+          "~"
+        ],
+        [
+          "expressive-literary-programs-improve-tom-empathy",
+          "~"
+        ],
+        [
+          "drama-literature-empathy-subdimension-effects",
+          "~"
+        ],
+        [
+          "quignard-fiction-with-reflection-self-reported-emotional-intelligence",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "disability-simulation-elementary-korea-overall-effect-d-080",
+      "question": "Do disability simulation, information or contact programmes improve school pupils' attitudes towards people with disabilities?",
+      "members": [
+        [
+          "dcp-improved-general-attitudes-toward-inclusion-camp",
+          "+"
+        ],
+        [
+          "combined-information-imagined-contact-improves-attitudes-toward-peers-with-disabilities",
+          "+"
+        ],
+        [
+          "contact-and-multicomponent-beat-control-post-test",
+          "+"
+        ],
+        [
+          "peer-mediated-interventions-improve-social-participation",
+          "~"
+        ],
+        [
+          "awareness-intervention-small-overall-gain",
+          "~"
+        ],
+        [
+          "combined-information-small-effect-social-intentions-only",
+          "~"
+        ],
+        [
+          "imagined-contact-no-generalization-as-attitudes",
+          "-"
         ]
       ]
     }

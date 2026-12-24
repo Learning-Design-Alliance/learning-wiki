@@ -82,8 +82,9 @@ Case observations from the same study: "the reliability of the output of their V
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Lesson-plan quality grows steadily across three iterative design rounds, but no product reaches the excellent grade](iterative-design-steady-growth-no-excellent.md) — the general claim this finding bears on, with the studies behind it
 - [Machines controlling translational and vertical displacement via sensor readings supported learning of the Cartesian coordinate system](claim-cartesian-coordinate-designs.md) — related
 - [Wheeled-car drawing machines led students without prior instruction to develop rough measures of rate and speed for user instructions](claim-rate-kinematics-drawing-machines.md) — related
 - [Drawing machines that multiplied sensor readings via program parameters supported multiplicative and proportionality-based reasoning](claim-multiplicative-proportionality-designs.md) — related

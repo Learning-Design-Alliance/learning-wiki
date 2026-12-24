@@ -48,7 +48,7 @@ Problems in the article itself, found on checking this page against it: The prin
 
 ## Related Claims
 
-- [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — the general claim this finding bears on, with the studies behind it
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](metacognitive-prompts-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Higher compliance with MetaTutor's suggest-subgoal prompt is associated with larger proportional learning gains](suggest-subgoal-compliance-predicts-learning-gains.md) — reports the opposite
 - [Compliance with MetaTutor's summarize, stay-on-subgoal, move-to-next-subgoal, and open-diagram prompts shows no significant effect on learning gains](no-learning-effect-for-four-explicit-srl-prompts.md) — related
 - [In a 16-student dataset, behavioral measures of compliance with MetaTutor's stay-on-page and move-to-next-page prompts were not significantly related to learning gains](no-learning-effect-for-metacognitive-monitoring-prompts.md) — related

@@ -44,8 +44,9 @@ Systematic review of 31 experimental, quasi-experimental and RCT studies publish
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Randomized controlled trials show automated real-time and AI-based feedback improves surgical skill acquisition, particularly for under-performers](automated-feedback-rct-improves-surgical-skills.md) — the general claim this finding bears on, with the studies behind it
 - [An augmented-reality CPR training application did not improve CPR quality compared with a standard audio-visual feedback manikin](ar-cpr-training-no-improvement-over-manikin.md) — a narrower finding that bears on this claim
 - [A team-focused, video-reviewed ED CPR bundle combining mechanical compression device training, in situ simulation, and multidisciplinary video review was followed by higher ROSC](ed-cpr-bundle-higher-rosc.md) — related
 - [Secondary students taught CPR through gamification scored higher on CPR quality than students taught with two other methods in one quasi-experimental study](gamification-effective-cpr-younger-learners.md) — related

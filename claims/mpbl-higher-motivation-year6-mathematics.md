@@ -43,8 +43,9 @@ Post-test independent t-test comparison of two intact Year 6 classes (32 student
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student-centered, problem-driven learning has a small, positive, heterogeneous effect on students' motivation compared to teacher-centered instruction (d = 0.498)](problem-driven-learning-small-positive-effect-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Year 6 students taught with the M-PBL method achieved significantly higher post-test academic performance in mathematical problem-solving than students taught conventionally](mpbl-higher-problem-solving-performance-year6.md) — related
 - [Senior secondary students taught Further Mathematics with problem-based learning scored significantly higher on a post-test teacher-made test than students taught with the traditional method](pbl-beats-traditional-method-tmt-further-mathematics.md) — related
 - [Both Edu-Board Game-Assisted STAD and ice-cream-stick-assisted PBL produced substantial pretest-to-posttest improvement in Grade IV mathematical problem solving](both-active-conditions-substantial-lcm-gcf-gains.md) — related

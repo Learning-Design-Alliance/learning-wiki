@@ -60,6 +60,18 @@ LRR analysis of the same moderator: exclusively aided AAC had larger average est
 
 > "Similarly, differences in average LRR effects were not statistically distinguishable in any of the models"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does it matter whether a learner is taught manual signs, picture exchange or a speech device?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (2 quant-synthesis, 1 review), `q2`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Ganz 2022](https://doi.org/10.1007/s40489-022-00326-6) | q3 · quant-synthesis · r3 | i? | this claim |
+| Nam 2018 | q2 · review · r2 | i? | [Aided AAC systems show advantages over manual signs for acquiring requests, and motor imit](aided-systems-advantage-over-manual-signs.md) (qualifies); [Reviews of single-subject studies found no consistent difference between picture exchange ](no-consistent-pe-vs-sgd-effectiveness-differences.md) (supports) |
+| [Ganz 2012](https://doi.org/10.1007/s10803-011-1212-2) | q3 · quant-synthesis · r? | i? | [PECS and speech-generating devices produced larger effects than other picture-based AAC sy](pecs-sgd-larger-than-other-picture-based-systems.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

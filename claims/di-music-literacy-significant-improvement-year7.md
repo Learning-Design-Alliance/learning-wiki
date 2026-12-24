@@ -43,8 +43,9 @@ Quasi-experimental control-group study with 74 Year 7 students in four intact cl
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Engelmann's Direct Instruction curricula improve academic outcomes across reading, mathematics, language and spelling](direct-instruction-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Milwaukee schools with fully supported Direct Instruction programs (training and coaching) showed rising ratings, while other Direct Instruction schools showed no improvement](direct-instruction-gains-depend-on-implementation-support.md) — related
 - [In village-located primary schools, PBL yielded a significantly greater mathematical literacy increase than DI](pbl-beats-di-village-schools.md) — related
 - [In city-located primary schools, PBL yielded a significantly greater mathematical literacy increase than DI](pbl-beats-di-city-schools.md) — related

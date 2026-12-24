@@ -46,7 +46,7 @@ The article argues that apparent differences in the rate of automatization acros
 - [Reaction time means and standard deviations decreased from pre-test to post-test as power functions of practice with the same exponent in one uncontrolled pre-post study](../claims/power-function-speedup-and-sd-reduction.md) [+M]
 - [The repetition effect is specific to individual stimuli: repeated items speed up relative to new-item controls](../claims/repetition-effect-item-specific.md) [+M]
 - [Simulated races between algorithm and memory preserve the power law, with memory dominating after about 16 presentations](../claims/simulation-race-memory-dominates.md) [+W]
-- [Vocabulary Knowledge Grows Incrementally With Repeated Encounters In Varied Contexts](../claims/vocabulary-knowledge-grows-incrementally-with-repeated-encounters-in-varied-contexts.md) [+M]
+- [Learners pick up a small share of unknown words from reading, and words met more often tend to be learned more often](../claims/vocabulary-knowledge-grows-incrementally-with-repeated-encounters-in-varied-contexts.md) [+M]
 
 ## Related Strategies
 - 

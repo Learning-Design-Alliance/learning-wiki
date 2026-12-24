@@ -64,7 +64,7 @@ ITT results on the repetition and talk-time outcomes (Panel A of Table 4) show n
 
 
 ## Related Claims
-- [Checking automated feedback improves instructors’ uptake of student contributions by about 13% (TOT) with a 7% intent-to-treat effect](automated-feedback-improves-teacher-uptake.md) — related
+- [Automated feedback emails raise instructors' uptake of student contributions slightly, by about 7% of the control mean](automated-feedback-improves-teacher-uptake.md) — related
 - [Response to automated feedback is heterogeneous: returning and non-U.S. instructors increase uptake roughly three to four times more than their counterparts](heterogeneous-response-automated-teacher-feedback.md) — related
 - [Instructional changes from automated feedback emerge with delay, peaking in week 3 of the five-week course](feedback-effects-emerge-by-week-three.md) — related
 - [Dialogic discourse moves (uptake, focusing questions, student reasoning) correlate positively with teachers' value-added scores](dialogic-moves-correlate-value-added.md) — related

@@ -44,12 +44,13 @@ Descriptive correlation analysis (Pearson and Spearman) between Grade 6 math and
 
 ## Discussion
 
-
 ## Learner Variables
 - [Alphabet Knowledge and Print Awareness](../learner-variables/alphabet-knowledge-and-print-awareness.md) — predictor: learners who differ on it differ in outcomes
 - [Number Sense](../learner-variables/number-sense.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Nearly half of US children who start kindergarten in the bottom fifth in reading or maths are still there in third grade, and more than half of those who start in the top fifth stay there](kindergarten-scores-predict-third-grade-trajectories.md) — the general claim this finding bears on, with the studies behind it
 - [ANS acuity correlates with later number sets fluency but does not emerge as a unique predictor once symbolic knowledge is controlled](ans-acuity-not-unique-predictor-of-number-sets.md) — related
 - [The most important kindergarten predictors of Grade 6 MD are RAN, spatial relations, arithmetic skills, number concepts, attention-orientation, and counting](top-predictors-md-ran-spatial-attention.md) — related
 - [A multilayer perceptron trained on 49 kindergarten-age measures predicts Grade 6 math difficulties with an AUC of .818](mlp-kindergarten-predictors-md-grade6-auc-818.md) — related

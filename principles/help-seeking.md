@@ -22,7 +22,7 @@ sources:
 # Help Seeking
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 42 claims (10 for, 30 mixed, 2 against) · 31 studies (13 causal, 10 associational, 4 review, 2 design, 1 quant-synthesis, 1 qualitative), `q1`–`q3` · 9 of 31 report an effect size · 40 claims rest on one study
+> **Evidence** · 44 claims (10 for, 32 mixed, 2 against) · 33 studies (14 causal, 10 associational, 5 review, 2 design, 1 quant-synthesis, 1 qualitative), `q1`–`q3` · 9 of 33 report an effect size · 42 claims rest on one study
 
 ## Conditional relationship
 
@@ -36,7 +36,7 @@ Ask for three facts when the brief omits them: **what help will be available, an
 
 | If the brief says… | Then change… | Basis |
 |---|---|---|
-| Practice runs in a tutor with graded hints that end in the answer | Expect many students to click through to the answer; log hint levels and time per hint, and treat a fast run to the bottom-out hint as a help-seeking error rather than as use of help | [Most student actions did not follow the help-seeking model; clicking through hints was the most common error](../claims/73-percent-help-seeking-errors-log-analysis.md) [~M]; [Help-seeking errors were stable across units](../claims/help-seeking-errors-stable-across-units.md) [~M] |
+| Practice runs in a tutor with graded hints that end in the answer | Expect many students to click through to the answer; log hint levels and time per hint, and treat a fast run to the bottom-out hint as a help-seeking error rather than as use of help | [Most student actions did not follow the help-seeking model; clicking through hints was the most common error](../claims/help-seeking-error-rate-73-percent.md) [~M]; [Help-seeking errors were stable across units](../claims/help-seeking-errors-stable-across-units.md) [~M] |
 | The goal includes better help seeking itself | Give feedback on help-seeking errors (asking too fast, skipping hint text, avoiding help when stuck) during practice; expect fewer errors, longer hint reading and fewer bottom-out requests while it runs, with some of it lasting after it stops | [Metacognitive feedback reduced help-seeking errors](../claims/metacognitive-feedback-improves-help-seeking-behavior.md) [+M]; [Comprehensive support reduced hint errors](../claims/study2-comprehensive-support-reduces-hint-errors.md) [+M]; [Help-seeking gains partly transferred after support ended](../claims/help-seeking-transfer-after-extended-support.md) [+M]; [Help Tutor feedback gave lasting help-seeking improvement](../claims/help-tutor-feedback-lasting-help-seeking-improvement.md) [+M] |
 | The goal is the domain skill, and the plan relies on help-seeking feedback to raise it | Do not expect a domain gain from the feedback alone; in the classroom studies domain learning did not differ from control | [The Help Tutor had no effect on domain learning gains](../claims/help-seeking-feedback-no-domain-gain.md) [-M]; [No domain learning differences](../claims/help-tutor-no-domain-learning-gains.md) [-M]; [No effect on avoidance or paper measures](../claims/help-tutor-no-effect-avoidance-paper-measures.md) [~M] |
 | Learners have little prior knowledge of the task | Make help easy to reach and expect it to matter most for them; for high-prior-knowledge learners the association was absent | [For low-knowledge learners, help seeking went with better outcomes](../claims/aptitude-process-interactions-help-seeking.md) [~M] |
@@ -49,6 +49,17 @@ Ask for three facts when the brief omits them: **what help will be available, an
 | Learners can choose between asking for help and answering "don't know" | Expect them to ask less than they withhold, and expect withholding, not help, to raise the accuracy of what they submit | [Help seeking was used less often than withholding](../claims/help-seeking-less-frequent-than-withholding.md) [~M]; [Withholding, not help seeking, raised output accuracy](../claims/withholding-improves-output-bound-accuracy-help-seeking-not.md) [~M] |
 | A short session with an AI coach that guides how to ask | Use a coach that structures the request; in one small randomised study, the 30 of 40 participants who returned a week later had kept more of their knowledge gain with it, though gains right after the session did not differ significantly | [HelpCoach raised one-week retention](../claims/helpcoach-greater-knowledge-retention-one-week.md) [+M] |
 | Learners study the final, bottom-out hint | Give time to read it; time on bottom-out hints correlated positively with learning, read as self-explaining the worked step | [Bottom-out hint time related to learning](../claims/bottom-out-hint-time-positive-learning-relation.md) [~M] |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do learners who ask for more help, or use it more carefully, learn more?* [AHS is frequently positively associated with academic performance among preservice teachers, but one study found a negative association explained by help-abuse](../claims/ahs-academic-performance-mixed-pst.md) [~M]
+- *Does feedback on how learners ask for help raise what they learn of the subject?* [Metacognitive help-seeking feedback did not improve domain-level learning gains in either study](../claims/help-seeking-feedback-no-domain-gain.md) [-M]
+- *Are the learners who need help most the least likely to ask for it?* [Math achievement is negatively related to avoidance of help seeking, suggesting students who need help most are least likely to ask for it](../claims/math-achievement-negatively-related-avoidance-help-seeking.md) [~M]
+- *Do learners ask for more and better help when the goal is to learn than when it is to look able?* [Children under salient task goals requested help for more unsolved puzzles than children under salient ego goals](../claims/task-goal-prompts-more-help-requests-than-ego-goal.md) [~W]
+- *Do learners ask for on-demand help well when they need it, and can that be taught?* [Preliminary evidence suggests effective AI help-seeking is itself a skill whose benefits may be unevenly distributed among students, so access to an assistant is not equivalent to effective help-seeking](../claims/ai-help-seeking-is-a-skill.md) [~M]
+- *Do hints given on demand at the step where the learner is stuck improve learning over working without them?* [Learners receiving ChatGPT-generated hints showed statistically significant learning gains compared to a no-hint control in an online mathematics tutoring experiment](../claims/chatgpt-hints-significant-gains-versus-control.md) [~M]
 
 ## Default design, while the dose is untested
 

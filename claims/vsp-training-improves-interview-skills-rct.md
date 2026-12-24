@@ -62,8 +62,9 @@ Simple effects analysis within the same trial's repeated-measures ANOVA: at post
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Virtual patients improve clinical skills more than traditional education on average (pooled SMD 0.90), but results vary widely and some trials find no difference](vp-traditional-skills-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Repeated-measures ANOVA showed a significant main effect of time and a marginally significant main effect of group on clinical interview skills](anova-main-effects-interview-skills.md) — related
 - [Clinical interview skills improved significantly from baseline to post-intervention only in the VSP group, not in the control group](vsp-group-within-group-interview-skill-gain.md) — related
 - [AI-VSP and traditional SP training show no significant difference in SEGUE Process scores or individual dimension scores](no-group-difference-process-segue-scores.md) — reports the opposite

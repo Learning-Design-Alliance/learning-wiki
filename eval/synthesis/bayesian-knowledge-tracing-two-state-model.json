@@ -37,6 +37,14 @@
         [
           "problem-counts-by-knowledge-tracing-condition",
           "~"
+        ],
+        [
+          "bkt-adaptivity-log-practice-allocation",
+          "+"
+        ],
+        [
+          "bkt-adaptivity-tower-building-nonsignificant-trend",
+          "~"
         ]
       ]
     },

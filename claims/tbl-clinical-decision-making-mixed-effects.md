@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Effects of TBL on clinical decision-making and clinical reasoning are mixed across studies and seminar topics
-description: Effects of TBL on clinical decision-making and clinical reasoning are mixed across studies and seminar topics
+title: "In one study, team-based learning improves neurological clinical reasoning more than interactive lectures in one seminar but not in another"
+description: "In one study, team-based learning improves neurological clinical reasoning more than interactive lectures in one seminar but not in another"
 id: tbl-clinical-decision-making-mixed-effects
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Effects of TBL on clinical decision-making and clinical reasoning are mixed across studies and seminar topics
+# In one study, team-based learning improves neurological clinical reasoning more than interactive lectures in one seminar but not in another
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
@@ -40,6 +40,20 @@ Sterpu Irene, Herling Lotta, Nordquist Jonas, Rotgans Jerome, Acharya Ganesh. (2
 The review reports Ong et al.'s use of a validated Script Concordance Test for neurological clinical reasoning: TBL participants scored significantly higher than interactive-lecture participants in one seminar but scored similarly in another, a within-study non-replication. No effect sizes are printed.
 
 > "In a neuroanatomical localization seminar, the SCT scores of TBL participants were significantly higher than those who participated in interactive lectures. In neurological emergencies seminar, the SCT scores of TBL participants were similar to those of participants who attended interactive lectures."
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does team-based learning improve clinical reasoning more than lectures?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 review), `q2`–`q3`, 3 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Sterpu Irene 2024](https://doi.org/10.1186/s12909-023-04975-x) | q2 · review · r3 | i? | this claim |
+| [Ulfa Yunefit 2021](https://doi.org/10.1186/s12909-021-02881-8) | q3 · causal · r1 | i3; i? | [Midwifery students taught postpartum hemorrhage via team-based learning show significantly](tbl-higher-clinical-reasoning-than-lbl-midwifery.md) (qualifies) |
+| [Zhang Q 2023](https://doi.org/10.3389/fpubh.2022.1044014) | q3 · causal · r1 | i3 | [Midwifery students taught postpartum hemorrhage via team-based learning show significantly](tbl-higher-clinical-reasoning-than-lbl-midwifery.md) (qualifies) |
+| [Imran M 2022](https://doi.org/10.1186/s12909-022-03411-w) | q3 · causal · r2 | i? | [TBL groups outperformed IL groups on clinical reasoning questions in most module-by-quiz c](tbl-better-clinical-reasoning-questions-difficulty-index.md) (supports) |
+| [Meike Jost 2017](https://doi.org/10.1186/s13104-017-2614-9) | q2 · causal · r1 | i3 | [A supplementary team-based learning class improved fourth- and fifth-year medical students](supplementary-tbl-improves-key-feature-examination-neurology.md) (qualifies) |
+<!-- synthesis:end -->
 
 ## Discussion
 Problems in the article itself, found on checking this page against it: The article contradicts itself on the 34 satisfaction studies: the results say 21 had a comparator and 13 had none, the discussion says more than half had no comparator.

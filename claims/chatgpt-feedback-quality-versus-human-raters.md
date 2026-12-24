@@ -65,6 +65,18 @@ The review reports, from Steiss et al. (2024), a study comparing the quality of 
 
 > "Human raters were better at providing high-quality feedback to students in all categories other than criteria-based. AI and humans showed differences in feedback quality based on essay quality."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Are answers and feedback from a knowledgeable person rated better than an AI's?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 review), `q2`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Steiss 2023](https://doi.org/10.35542/osf.io/ty3em) | q3 · causal · r2 | i? | this claim; [Differences between human and ChatGPT feedback quality were small, with means within one p](small-effect-sizes-human-ai-feedback-differences.md) (qualifies) |
+| [Mark Feng Teng 2024](https://doi.org/10.58304/ijts.20240304) | q2 · review · r2 | i? | this claim |
+| [M. Said Doğru & Emily K. Faulconer 2026](https://doi.org/10.1007/s11165-025-10271-z) | q2 · causal · r1 | i? | [SMEs and students rated human TA responses higher than ChatGPT's on instructor voice, unde](human-tas-stronger-teaching-effectiveness-than-chatgpt.md) (supports); [Students rated human TA responses more favorably overall but preferred ChatGPT responses 4](students-prefer-human-ta-responses-but-40-percent-prefer-chatgpt.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

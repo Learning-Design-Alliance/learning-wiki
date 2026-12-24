@@ -88,7 +88,7 @@ Secondary-school students were randomly assigned to conditions and, before expli
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does an activity that surfaces prior knowledge before instruction improve learning compared with starting directly?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **7 distinct studies** (5 causal, 1 quant-synthesis, 1 qualitative), `q2`–`q3`, 2 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does an activity that surfaces prior knowledge before instruction improve learning compared with starting directly?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **15 distinct studies** (11 causal, 1 quant-synthesis, 1 qualitative, 1 review, 1 associational), `q2`–`q3`, 2 of 15 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -99,6 +99,14 @@ Secondary-school students were randomly assigned to conditions and, before expli
 | [Storck et al. 2026](https://doi.org/10.1016/j.jsurg.2026.103915) | q3 · causal · r2 | i1 · small, partial eta squared .04 for the interaction of review and spoken explanation | [Activating prior knowledge before study does not reliably improve learning: it helped in s](prior-knowledge-activation-little-effect-on-retention.md) (counts against) |
 | Schmidt & Patel 1987 | q3 · causal · r2 | i? | [Activating prior knowledge before study does not reliably improve learning: it helped in s](prior-knowledge-activation-little-effect-on-retention.md) (counts against) |
 | [Jinhee Kim 2026](https://doi.org/10.1007/s11423-026-10655-6) | q2 · qualitative · r? | i? | [Adult learners perceive AI-generated warm-up activities as activating prior knowledge for ](ai-warmups-activate-prior-knowledge-solution-generation.md) (qualifies) |
+| [Hanna Onyi Yusuf & Sadiq Mohammed 2013](https://doi.org/10.7575/aiac.alls.v.4n.1p.134) | q2 · causal · r1 | i? | [Primary pupils taught reading comprehension with prior knowledge questions scored higher o](prior-knowledge-questions-improve-reading-comprehension.md) (supports) |
+| [Olu Oyinloye 2013](https://doi.org/10.7575/aiac.ijels.v.1n.2p.1) | q2 · causal · r1 | i? | [Activating prior knowledge with Preview-and-Predict and K-W-L strategies raises English co](prior-knowledge-activation-raises-english-achievement.md) (supports) |
+| [Courtney Hattan 2023](https://doi.org/10.31219/osf.io/q5cjy) | q2 / q3 · review · r3 | i? | [A review citing one study reports that open-ended mobilization lets students activate loos](knowledge-relevance-and-level-moderate-activation-effects.md) (qualifies); [Across 88 investigated techniques, prior knowledge activation showed positive comprehensio](activation-techniques-outcome-distribution-88-instances.md) (qualifies) |
+| W.S. de Grave 2001 | q3 · causal · r2 | i? | [Problem-based tutorial discussion of a relevant problem before studying an expository text](pbl-discussion-prior-to-text-increases-free-recall.md) (supports) |
+| Rouhi 2014 | q3 · causal · r2 | i? | [Topic preparation gave higher listening comprehension scores than previewing questions alo](topic-preparation-highest-listening-scores.md) (qualifies) |
+| Zertuche 2012 | q2 · causal · r2 | i? | [Among 8th graders who revised a chemistry drawing, those starting with partial understandi](openers-benefit-partial-understanding-students.md) (qualifies) |
+| [Schmidt 1989](https://doi.org/10.1037/0022-0663.81.4.610) | q3 · causal · r2 | i? | [Analyzing a problem before reading facilitates subsequent recall of a relevant text for bo](problem-analysis-facilitates-text-recall.md) (supports) |
+| Hanley Chiang 2017 | q2 · associational · r? | i? | [Helping students make connections between prior knowledge and the texts they read is among](prior-knowledge-text-connections-related-to-growth.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -124,7 +132,7 @@ Open questions include how much guidance activation prompts need (open recall vs
 - [Advance organizers improve learning](advance-organizers-improve-learning.md) — structured previews are a canonical activation technique.
 - [Analogical reasoning improves transfer](comparing-contrasting-cases-improves-learning.md) — analogies activate source knowledge to support new learning.
 - [Conflict-based instruction improves science conceptual learning, though staged contradictions helped only learners who reported being confused, and no study isolates disequilibrium as the mechanism](cognitive-disequilibrium-motivates-conceptual-change.md) — activation can surface misconceptions, creating the disequilibrium needed to revise them.
-- [Pretesting enhances learning](pretesting-enhances-learning.md) — pre-questions and pretests are a well-studied activation format with errorful-generation benefits.
+- [Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong](pretesting-enhances-learning.md) — pre-questions and pretests are a well-studied activation format with errorful-generation benefits.
 - [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md) — the schema-theoretic foundation for why activation matters.
 - [Chunking reduces working memory load](chunking-reduces-working-memory-load.md) — activated schemas free working-memory capacity for new learning
 - [A teacher educator reports from experience that asking about students' existing ideas on language first stimulates interest, sharpens reading, and helps organize course work](inquiry-first-stimulates-interest-and-organizes-course.md) — related
@@ -136,6 +144,6 @@ Open questions include how much guidance activation prompts need (open recall vs
 - [Previous domain knowledge did not affect e-learning text comprehension, directly or as a moderator](previous-knowledge-null-elearning-comprehension.md) — related
 - [Students' prior knowledge about a topic impacts their understanding of text as they read](prior-knowledge-impacts-text-understanding.md) — related
 - [Across 88 investigated techniques, prior knowledge activation showed positive comprehension outcomes in 51 instances, negative in 15, neutral in 8, and mixed in 8](activation-techniques-outcome-distribution-88-instances.md) — related
-- [The relevance and level of students' knowledge moderates activation effectiveness: mobilizing irrelevant information impaired comprehension, while open-ended mobilization benefited students with lower topic knowledge more](knowledge-relevance-and-level-moderate-activation-effects.md) — related
+- [A review citing one study reports that open-ended mobilization lets students activate loosely connected concepts freely, while perspective taking activates one particular schema](knowledge-relevance-and-level-moderate-activation-effects.md) — related
 - [Available prior knowledge affects learning only when it is activated before the task](activation-required-prior-knowledge-effects.md) — related
 - [Primary pupils taught reading comprehension with prior knowledge questions scored higher on a comprehension post-test than pupils at another school given their usual lessons](prior-knowledge-questions-improve-reading-comprehension.md) — related

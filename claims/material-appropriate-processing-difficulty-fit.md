@@ -43,8 +43,9 @@ The commentary reports, citing McDaniel and Einstein (2005), the material-approp
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Retrieval practice and spaced retrieval improve achievement and retention by medium amounts, while interleaving helps category learning only for some materials and blocking beats it for words](desirable-difficulties-enhance-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [Any positive effects of responding to disfluency are most likely to appear on later perceptual tasks, not content recall](disfluency-transfer-to-perceptual-tasks.md) — a narrower finding that bears on this claim
 - [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](seductive-details-effect.md) — related

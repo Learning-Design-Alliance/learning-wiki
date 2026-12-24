@@ -43,11 +43,12 @@ On-treatment analysis of Year 7 pupils using tutor-log counts of sessions experi
 
 ## Discussion
 
-
 ## Learner Variables
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Tier 2 dosage and scheduling findings are mixed: more frequent kindergarten sessions helped, but first-grade studies found no outcome differences across 16-hour and 32-hour schedules](tier2-dosage-scheduling-mixed-findings.md) — the general claim this finding bears on, with the studies behind it
 - [Number of treatment sessions received was not associated with end-of-treatment performance](dosage-not-associated-with-outcomes.md) — related
 - [No reliable difference in reading ability was detected between Chatterbooks Plus, which adds 15 minutes of dialogic reading, and usual lessons](chatterbooks-plus-no-impact-reading-ability.md) — related
 - [No reliable association was detected between hours of the Vocabulary Enrichment Full Programme received and Year 7 reading scores](vefp-dosage-null-on-treatment.md) — related

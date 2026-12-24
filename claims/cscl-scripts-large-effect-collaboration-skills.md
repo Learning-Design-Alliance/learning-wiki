@@ -61,12 +61,25 @@ Sensitivity analysis of the collaboration-skills synthesis excluding two outlier
 
 > "The sample included two outliers with respect to effects on collaboration skills. When the two outliers were excluded, the synthesis still yielded a statistically significant positive effect of medium size (see Table 2)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does practising with a collaboration script make learners better at collaborating?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (2 quant-synthesis, 1 theoretical, 1 causal), `q2`–`q3`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Freydis Vogel 2016](https://doi.org/10.1007/s10648-016-9361-7) | q3 · quant-synthesis · r? | i3; i2 | this claim |
+| [Radkowitsch 2020](https://doi.org/10.1007/s11412-020-09316-4) | q3 · quant-synthesis · r? | i2 | [CSCL scripts have a medium significant positive effect on collaboration skills compared to](cscl-scripts-medium-positive-collaboration-skills-effect.md) (supports) |
+| [Kirschner 2018](https://doi.org/10.1007/s11412-018-9277-y) | q2 · theoretical · r3 | i? | [A theoretical article reports, citing one meta-analysis, that CSCL collaboration scripts i](cscl-scripts-improve-learning-outcomes.md) (supports) |
+| [Sebastian Strauß 2025](https://doi.org/10.1007/s11412-024-09430-7) | q3 · causal · r2 | i? | [Learners who reflected collaboratively on their prior collaboration gained more knowledge ](reflection-scaffold-beats-script-collaboration-knowledge.md) (qualifies); [Neither the external collaboration script nor the reflection scaffold increased the qualit](no-script-or-reflection-effect-on-interaction-quality.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
 ## Related Claims
 - [CSCL scripts have a medium significant positive effect on collaboration skills compared to unstructured collaborative learning](cscl-scripts-medium-positive-collaboration-skills-effect.md) — related
-- [CSCL collaboration scripts substantially improve domain-specific and collaborative-skill outcomes compared with unstructured CSCL](cscl-scripts-improve-learning-outcomes.md) — a broader claim this one bears on
+- [A theoretical article reports, citing one meta-analysis, that CSCL collaboration scripts improve domain-specific and collaborative-skill outcomes compared with unstructured CSCL](cscl-scripts-improve-learning-outcomes.md) — a broader claim this one bears on
 - [CSCL scripts have a small significant positive effect on domain learning compared to unstructured collaborative learning](cscl-scripts-small-positive-domain-learning-effect.md) — related
 - [CSCL scripts have a non-significant positive effect on learners' motivation compared to unstructured collaborative learning](cscl-scripts-motivation-non-significant-meta-analysis.md) — related
 - [Whether a CSCL script prompts transactive activities does not significantly moderate its effects on domain-specific knowledge, and for collaboration skills the difference runs opposite to the expected direction](transactivity-moderator-not-significant.md) — related

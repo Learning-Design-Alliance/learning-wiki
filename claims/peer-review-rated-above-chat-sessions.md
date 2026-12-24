@@ -65,6 +65,6 @@ Same questionnaire ratings: subjects 'were less positive about the chat session 
 Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
-- [Scheduled design cycles and peer review most successfully evoked iteration; the resources message and chat sessions were less successful](scheduled-cycles-and-peer-review-evoked-iteration-most.md) — related
+- [In one simulated design task, scheduled design phases prompted more iteration than later e-mails and chat sessions](scheduled-cycles-and-peer-review-evoked-iteration-most.md) — related
 - [Student-written experiment reports scored an average of 4.2 out of 5, which the authors took as positive evidence of experimental competence](lidyef2018-experiment-reports-4-2.md) — related
 - [Dialogic inquiry course showed very low to null drop rates and student appreciation of group discussion](low-drop-rates-student-appreciation-inquiry-course.md) — related

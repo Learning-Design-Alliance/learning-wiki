@@ -63,8 +63,9 @@ Half of participants (N = 74) received the visual feedback prompt before the fin
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A refutation-plus-metacognitive-prompt intervention significantly increases students' use of interleaved practice in self-organized study tasks, including after a delay](refutation-prompt-intervention-increases-self-organized-interleaving.md) — the general claim this finding bears on, with the studies behind it
 - [Strategy efficacy beliefs shift toward the strategy a student chooses: choosers of blocked practice raised blocked beliefs and lowered interleaved beliefs, and vice versa](strategy-beliefs-shift-toward-chosen-strategy.md) — related
 - [Temporal increase in perceived learning fully mediates the effect of temporal decrease in perceived effort on choosing interleaved practice](perceived-learning-mediates-effort-strategy-choice.md) — related
 - [Qualitative findings: students initially held inaccurate beliefs about strategy efficacy, and high effort from interleaved practice was misinterpreted as a sign of poor learning](effort-misinterpreted-as-poor-learning.md) — related

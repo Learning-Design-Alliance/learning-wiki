@@ -43,8 +43,9 @@ Questionnaire feedback from emergency module students (n = 37) and endocrinology
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reviews mostly report positive attitudes to team-based learning compared with lectures, but preferences are mixed and some students object to the workload](tbl-feeling-of-learning-satisfaction-mixed.md) — the general claim this finding bears on, with the studies behind it
 - [TBL groups outperformed IL groups on clinical reasoning questions in most module-by-quiz comparisons, with the endocrinology quiz2 difference not significant](tbl-better-clinical-reasoning-questions-difficulty-index.md) — related
 - [FC-TBL students reported greater perceived gains in independent learning, teamwork, thinking, communication and problem-solving than LBL students](fc-tbl-perceived-competency-gains.md) — related
 - [In Chinese neurology education, TBL alone or combined with other methods is associated with improved self-study ability, communication skills, and teamwork ability versus LBL](tbl-improves-self-study-communication-teamwork.md) — related

@@ -62,8 +62,9 @@ Null finding from the same skills comparison: ability of experimental design sho
 
 ## Discussion
 
-
 ## Related Claims
+
+- [CUREs develop students' critical thinking, experimental design, and quantitative analysis skills and provide a more inclusive research environment](cures-develop-skills-inclusive-environment.md) — the general claim this finding bears on, with the studies behind it
 - [CDBRC students self-assessed higher understanding of basic dental research knowledge than elective-course students, except for management and analysis of research results](cdbrc-higher-research-knowledge-understanding.md) — related
 - [Students completing the flexible compulsory dental basic research course had higher second-year GPA than elective-course students](cdbrc-higher-gpa-than-elective.md) — related
 - [The flexible compulsory course did not add significant academic burden, psychological stress, or examination stress compared with the elective course](cdbrc-no-added-course-pressure.md) — related

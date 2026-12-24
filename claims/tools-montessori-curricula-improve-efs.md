@@ -63,15 +63,16 @@ The review reports a lottery-based comparison of children entering an AMI-approv
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Tools of the Mind effects are mixed across randomised evaluations: none in a larger prekindergarten trial, substantial in high-poverty kindergarten schools](tools-of-the-mind-mixed-evaluation-results.md) — the general claim this finding bears on, with the studies behind it
 - [Largest EF-training benefits emerge on the most demanding EF tasks and task conditions, so outcome measures must test the limits of children's EF abilities](demanding-tasks-reveal-ef-training-benefits.md) — a broader claim this one bears on
 - [Curriculum add-ons PATHS and CSRP improve children's EFs and related outcomes in regular classrooms, with CSRP's academic gains mediated largely via EF improvement](paths-csrp-addon-ef-improvement.md) — a narrower finding that bears on this claim
 - [Low-income children in high-fidelity Montessori significantly closed the achievement gap with higher-income children by the end of a longitudinal lottery study](montessori-closed-income-achievement-gap.md) — related
 - [Implementation fidelity matters: classrooms using only Montessori materials produced greater gains than classrooms mixing in other materials](montessori-fidelity-materials-only-gains.md) — related
 - [Children admitted by random lottery to high-fidelity Montessori schools performed better or the same as waitlisted controls on academic, executive function, and social measures, never worse](montessori-lottery-studies-better-or-same-outcomes.md) — related
 - [Isolated EF interventions show robust near-term EF gains but poor transfer, including to early mathematics](isolated-ef-interventions-poor-transfer.md) — related
-- [Mindfulness interventions show comparatively robust efficacy for preschool SR/EF, especially for outcomes requiring integrated mobilisation of EFs and SR](mindfulness-preschool-sr-ef-efficacy.md) — related
+- [Most studies of mindfulness activities with preschool children report some gain in self-regulation or executive function, though about a third of the outcomes tested show none](mindfulness-preschool-sr-ef-efficacy.md) — related
 - [Children attending alternative schools (Montessori, Steiner) outperform mainstream-school children on figural divergent and convergent thinking measures](alternative-school-children-outperform-mainstream-figural-creativity.md) — related
 - [An after-school EF/VS intervention improves directly assessed executive function in kindergarten and first-grade children (intent-to-treat)](after-school-intervention-improves-executive-function.md) — related
 - [Curricular interventions including Tools of the Mind and Promoting Alternative Thinking Strategies can improve preschoolers' EF skills](curricular-interventions-improve-preschool-ef.md) — related

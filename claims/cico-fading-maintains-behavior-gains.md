@@ -66,7 +66,7 @@ Fading-phase observation data for James, who was returned to an earlier fading p
 ## Related Claims
 - [In one group with no comparison group, parent DRC use rose from 13% to 92% after a five-item accountability tracking sheet, and one initial non-responder showed better behavior](accountability-tracking-increases-parent-drc-use.md) — related
 - [Problem behavior fell from pre-test to post-test after Check-In/Check-Out, in one uncontrolled pre-post study, with Tau-U effects ranging from small to large across students](cico-reduces-problem-behavior-tau-u.md) — related
-- [Fading support promotes the transfer of responsibility from instructor to learner.](fading-support-promotes-transfer-of-responsibility.md) — a broader claim this one bears on
+- [Fading worked steps improves near transfer over fixed example-problem pairs, while the idea that fading hands responsibility to the learner is a concept that studies have not isolated](fading-support-promotes-transfer-of-responsibility.md) — a broader claim this one bears on
 - [CICO was implemented with 100% fidelity by coordinators and teachers, with parent DRC use averaging 80% of sessions](cico-implementation-fidelity-100-percent.md) — related
 - [Check-In/Check-Out increased academic engagement with medium-to-large Tau-U effects in three at-risk first-grade students](cico-increases-academic-engagement-tau-u.md) — related
 - [A Daily Report Card intervention with teacher consultation improves classroom behavior and academic productivity in special education settings](drc-consultation-improves-classroom-behavior.md) — related

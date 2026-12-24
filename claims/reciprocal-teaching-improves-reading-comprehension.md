@@ -135,6 +135,8 @@ The newer studies repeat the pattern in the 1994 review: the outcome test matter
 
 ## Related Claims
 
+- [Reading Strategy Instruction Improves Comprehension](reading-strategy-instruction-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
+
 - [Automatic word recognition frees resources for comprehension.](automatic-word-recognition-frees-resources-for-comprehension.md) — decoding fluency is a prerequisite for strategy-based comprehension gains
 - [Annotating improves learning.](annotating-improves-learning.md) — another active text-processing strategy that supports comprehension
 - [Collaborative learning improves outcomes.](collaborative-learning-improves-outcomes.md) — the dialogue structure of reciprocal teaching is a form of structured collaboration

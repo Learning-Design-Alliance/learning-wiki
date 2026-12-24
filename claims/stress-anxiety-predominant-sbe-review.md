@@ -43,11 +43,12 @@ Integrative review synthesis (Whittemore & Knafl method) of 16 studies on emotio
 
 ## Discussion
 
-
 ## Learner Variables
 - [Academic Anxiety](../learner-variables/academic-anxiety.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [In a systematic review of 20 healthcare simulation studies, 11 found poorer performance under stress, eight found no significant difference and one found better performance](high-stress-simulation-impairs-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Students' emotions vary before, during and after simulation, unfolding in a rollercoaster from negatively to positively loaded across the session](emotional-rollercoaster-during-simulation.md) — related
 - [Reviewed studies link moderate stress and anxiety in simulation with better preparation and performance among health professional students, but findings are mixed](moderate-stress-anxiety-facilitates-simulation-learning.md) — reports the opposite
 - [Negative emotions, most commonly stress, were inversely correlated with clinical performance in some simulated or educational acute care settings](negative-emotions-inversely-correlated-performance-simulated-acute-care.md) — a narrower finding that bears on this claim

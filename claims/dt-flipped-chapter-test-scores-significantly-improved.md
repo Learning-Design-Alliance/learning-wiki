@@ -43,8 +43,9 @@ Comparison of chapter test accuracy between the 2020 and 2021 stomatology cohort
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning-by-design shows medium- to large-sized positive effects on student achievement in K-12 STEM education, per meta-analysis cited by the review](learning-by-design-medium-large-effects-stem.md) — the general claim this finding bears on, with the studies behind it
 - [Overall course grades showed no significant difference between the flipped-design 2021 cohort and the 2020 cohort, despite a slight improvement](dt-flipped-overall-course-grades-no-significant-difference.md) — related
 - [Cohorts taught with the flipped classroom earned significantly higher average grades than earlier cohorts taught traditionally, in a non-equivalent-groups comparison](flipped-classroom-higher-grades-than-traditional.md) — related
 - [After a flipped session was redesigned from questionnaire feedback, students described a more supportive teacher role and more involvement in informal discussion](dt-iteration-between-sessions-improved-student-feedback.md) — related

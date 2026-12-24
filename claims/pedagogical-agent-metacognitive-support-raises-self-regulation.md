@@ -50,5 +50,7 @@ Problems in the article itself, found on checking this page against it: abstract
 - [Self-Regulation](../learner-variables/self-regulation.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Self-regulated learning (SRL) interventions have medium-sized positive effects on both SRL activity and achievement in higher education](srl-interventions-improve-activity-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Pedagogical agent communication enhances learning through intrapersonal processes of motivation, self-regulation, self-efficacy, and metacognition](pa-communication-intrapersonal-processes.md) — a broader claim this one bears on
 - [Rule-triggered pedagogical agents increased SRL activities and learning outcomes relative to untriggered agents](rule-triggered-pedagogical-agents-srl.md) — related

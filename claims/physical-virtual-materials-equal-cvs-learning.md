@@ -80,6 +80,25 @@ This meta-analysis pooled 21 studies, from primary school to university, that co
 
 > "Numerically, the formulating testable hypotheses dimension had the largest effect size (Hedges’ g = 0.497), while the designing controlled experiments dimension had the smallest (Hedges’ g = 0.052)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners learn as much from virtual materials and labs as from physical ones?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **10 distinct studies** (5 causal, 3 review, 2 quant-synthesis), `q2`–`q3`, 3 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Triona 2003](https://doi.org/10.1207/s1532690xci2102_02) | q3 · causal · r2 | i? | this claim |
+| [Wu & Zhang 2026](https://doi.org/10.1186/s40359-026-05568-1) | q3 · quant-synthesis · r2 | i0 · negligible and very imprecise for designing controlled experiments, g = 0.052 | this claim |
+| Amy B. Holmes 2013 | q3 · quant-synthesis · r2 | i1 | [No reliable difference in mathematics achievement was detected between virtual and physica](virtual-vs-physical-manipulatives-non-significant.md) (supports) |
+| [Marta R. Stoeckel 2020](https://doi.org/10.48550/arxiv.2007.07745) | q2 · review · r2 | i? | [Empirical studies show online labs produce equal or greater content-knowledge gains than h](online-labs-equal-or-greater-gains-brinson.md) (supports) |
+| [Yahya Fahmi 2026](https://doi.org/10.12688/f1000research.191181.1) | q3 · review · r2 | i? | [Physical and virtual laboratory modalities produce different learning processes and transf](modality-differences-in-process-and-transfer.md) (qualifies) |
+| [Malikova Z 2026](https://doi.org/10.3389/feduc.2026.1964629) | q2 · review · r3 | i? | [Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptua](simulation-advantage-immediate-not-sustained.md) (qualifies) |
+| [Yossi Ben-Zion 2026](https://doi.org/10.1103/s8dy-kqy5) | q2 · causal · r1 | i? | [Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptua](simulation-advantage-immediate-not-sustained.md) (qualifies) |
+| [Kontra et al. 2015](https://doi.org/10.1177/0956797615569355) | q3 · causal · r? | i? | [Brief physical experience improves physics quiz scores in one set of experiments, while ph](physical-experience-enhances-science-learning.md) (qualifies) |
+| [Zacharia & Olympiou 2011](https://doi.org/10.1016/j.learninstruc.2010.03.001) | q2 · causal · r? | i? | [Brief physical experience improves physics quiz scores in one set of experiments, while ph](physical-experience-enhances-science-learning.md) (qualifies) |
+| [Krüger 2022](https://doi.org/10.1007/s11251-021-09566-1) | q3 · causal · r2 | i0; i3 | [Secondary students scored higher on marine ecology knowledge after computer simulations th](simulations-beat-experiments-complex-content-knowledge.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 The original experiment and the four pooled studies on experiment design agree in finding no reliable difference between physical and virtual materials. Neither establishes that the two are equal: the pooled interval runs from a large advantage for physical experiments to a large advantage for virtual ones. For inquiry skills in general the same meta-analysis favours virtual experiments, with results that vary widely between studies and an estimate that includes the original experiment.

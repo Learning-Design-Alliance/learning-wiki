@@ -60,6 +60,18 @@ Phase 2 two-way ANCOVA with the sharing mechanism active for VPEN classes; the V
 
 > "by employing a sharing annotation mechanism, the result indicates that a main effect of the annotation tool is F (1,120) =40.467, p<.01"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners do better when they annotate together or can see each other's annotations than when they annotate alone?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 associational), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Wu-Yuin Hwang & Guo-Liang Hsu 2011 | q2 · causal · r2 | i? | this claim |
+| [Sahota Michael 2016](https://doi.org/10.1186/s12909-016-0831-x) | q2 / q3 · causal · r1 | i3; i? | [Twelve senior medical students scored higher on quiz items about slides they had annotated](collaborative-wsi-annotation-superior-senior-students.md) (qualifies); [Collaborative annotation is equivalent to individual annotation for junior medical science](collaborative-wsi-annotation-equivalent-junior-students.md) (counts against) |
+| [Wakefield 2018](https://doi.org/10.1016/j.compedu.2018.03.013) | q2 · associational · r2 | i? | [Tablet-supported annotation and sharing is associated with higher performance on procedura](tablet-annotation-higher-procedural-performance.md) (supports); [Tablet-supported annotation and sharing is associated with lower performance on theoretica](tablet-annotation-lower-theoretical-performance.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

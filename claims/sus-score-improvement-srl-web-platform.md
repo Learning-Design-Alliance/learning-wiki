@@ -44,7 +44,8 @@ Usability evaluation of a prototype of the Regulo app in two rounds, each with a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students rated a user-centred redesign prototype of a university information system about 6 points more usable than the current system, though still below the acceptable level](ucd-redesign-significant-sus-improvement-ais.md) — the general claim this finding bears on, with the studies behind it
 - [An English learning app prototype's mean SUS score was 71.8 before a user-centred redesign and 78.6 after it, rated by five users each time](sus-scores-71-8-to-78-6-good.md) — related
 - [A self-regulated learning app prototype's overall UEQ-Short rating barely moved after redesign (2.55 to 2.575), being in the 'excellent' range at the end](ueq-short-excellent-overall-score-srl-platform.md) — related

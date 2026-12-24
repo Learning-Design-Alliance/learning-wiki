@@ -44,7 +44,8 @@ Independent Samples t-Test on post-test scores of 20 treatment and 20 control L2
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching vocabulary through semantic mapping significantly improves EFL learners' overall vocabulary achievement compared with usual vocabulary instruction](semantic-mapping-improves-vocabulary-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Teaching vocabulary through semantic mapping significantly improves EFL learners' awareness of the evaluative and potency dimensions of deep vocabulary knowledge](semantic-mapping-improves-affective-dimension-awareness.md) — related
 - [After three weeks of vocabulary learning strategy training, the Grade 11 experimental group significantly outperformed the control group on vocabulary knowledge achievement at posttest](vls-training-posttest-achievement-advantage-grade11.md) — related

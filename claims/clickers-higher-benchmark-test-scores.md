@@ -43,8 +43,9 @@ A 40-question summative assessment built in Exam View covered recall, applicatio
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students taught with audience response systems (ARS) score slightly higher on examinations than control groups (pooled g = 0.29)](ars-positive-moderate-small-pooled-effect-exam-scores.md) — the general claim this finding bears on, with the studies behind it
 - [Special Education and ELL students in the clicker group earned better objective and benchmark test scores](clickers-benefit-special-education-ell-students.md) — a broader claim this one bears on
 - [Clicker-group students scored consistently higher on all three chapter objective tests in Geometry](clickers-higher-objective-test-scores.md) — related
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — a broader claim this one bears on

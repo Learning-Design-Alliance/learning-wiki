@@ -31,7 +31,7 @@ sources:
 # Chunking
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 20 claims (14 for, 6 mixed) · 24 studies (13 causal, 5 review, 3 quant-synthesis, 1 qualitative, 1 design, 1 theoretical), `q1`–`q3` · 6 of 24 report an effect size · 13 claims rest on one study
+> **Evidence** · 22 claims (15 for, 6 mixed, 1 against) · 26 studies (13 causal, 5 review, 4 quant-synthesis, 2 theoretical, 1 qualitative, 1 design), `q1`–`q3` · 7 of 26 report an effect size · 15 claims rest on one study
 
 ## Conditional relationship
 
@@ -89,6 +89,9 @@ Each question below links a general claim that gathers the studies behind it int
 - For whom: does the benefit depend on prior knowledge or learner characteristics? [Segmentation Benefits Shrink With Expertise](../claims/segmentation-benefits-shrink-with-expertise.md) [~M]: 3 distinct studies.
 - Who should control the pace: the system or the learner? [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](../claims/learner-paced-beats-system-paced-complex-material.md) [~S]: 5 distinct studies.
 - How large should a unit be, and does grouping static material help? [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](../claims/chunking-reduces-working-memory-load.md) [+S]: 4 distinct studies.
+- *Does practising a skill in parts prepare learners for the whole task as well as practising the whole task from the start?* [Part-task training produced an overall transfer cost relative to whole-task training](../claims/ptt-overall-transfer-cost.md) [-M]
+- *How many separate new items can a learner hold in mind at once?* [Normal adults typically can keep in mind only about 3 or 4 items, a limit replicated across many methods](../claims/adult-working-memory-limit-3-4-chunks.md) [+W]
+- *Does what a learner already knows decide how much material fits in one chunk?* [Experts' superior memory for domain materials disappears when the materials are randomly rearranged](../claims/expert-memory-advantage-disappears-random-arrangement.md) [+W]
 
 ## Further evidence, not yet read against this model
 <!-- Kept 2026-10-02 (maintainer's decision of 2026-10-01): claims this page cited before the 2026-10-02 rewrite, which kept only claims whose sources it had re-read. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->

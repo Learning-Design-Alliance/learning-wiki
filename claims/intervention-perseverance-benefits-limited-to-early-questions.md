@@ -49,7 +49,7 @@ The review reports Bettinger et al.'s field experiment with 354 Norwegian high s
 
 ## Related Claims
 - [A CCSR research review concludes that four academic mindsets (belonging, growth beliefs, self-efficacy and value) increase perseverance and improve academic behaviors](four-academic-mindsets-increase-perseverance-and-behaviors.md) — a broader claim this one bears on
-- [Short growth mindset interventions improved grades, challenge-seeking, and advanced math course-taking for U.S. and Norwegian high school students](growth-mindset-interventions-improve-grades-and-challenge-seeking.md) — related
+- [Short growth mindset interventions raised core grades of lower-achieving U.S. ninth graders and raised challenge-seeking among U.S. and Norwegian students](growth-mindset-interventions-improve-grades-and-challenge-seeking.md) — related
 - [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](growth-mindset-improves-achievement.md) — related
 - [A short growth mindset intervention raised growth mindset belief but produced no significant difference from control in recall performance, interest, enjoyment or perceived difficulty and effort, for either knowledge type](growth-mindset-no-effect-vocabulary-learning.md) — related
 - [When growth mindset teaching is isolated as the only difference between treatment and active control, achievement does not significantly differ, suggesting effort encouragement and other co-occurring factors may drive apparent effects](isolated-mindset-ingredient-null.md) — related

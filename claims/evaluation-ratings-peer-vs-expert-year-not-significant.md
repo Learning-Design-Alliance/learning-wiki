@@ -47,5 +47,5 @@ Observational comparison of anonymised evaluation forms (one-to-five scale) betw
 ## Related Claims
 - [Peer-led advanced resuscitation training achieves first-time OSCE Pass rates non-inferior to expert-led training among medical students](peer-led-resuscitation-osce-pass-non-inferior.md) — related
 - [Peer-led advanced resuscitation training with modified low-energy defibrillators produced no unsafe defibrillation incidents](peer-led-defibrillation-training-no-safety-incidents.md) — related
-- [Near-peer-led and instructor-led documentation workshops produced equivalent H&P and OSCE HPI scores](near-peer-vs-instructor-workshop-equivalent-outcomes.md) — related
+- [In one randomised trial reported in a review, students in documentation workshops led by residents and by faculty did not differ in written H&P or OSCE HPI scores](near-peer-vs-instructor-workshop-equivalent-outcomes.md) — related
 - [Prior comparative studies find peer tutors achieve outcomes comparable to expert or faculty tutors, though evidence is limited](prior-studies-peer-tutors-comparable-to-experts.md) — related

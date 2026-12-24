@@ -14,7 +14,7 @@ grain_size: lesson
 # Structured High-Dosage Tutoring Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 26 claims (9 for, 16 mixed, 1 against) · 21 studies (9 causal, 4 review, 3 quant-synthesis, 2 associational, 2 design, 1 qualitative), `q1`–`q3` · 4 of 21 report an effect size · 26 claims rest on one study
+> **Evidence** · 30 claims (12 for, 17 mixed, 1 against) · 25 studies (9 causal, 7 quant-synthesis, 4 review, 2 associational, 2 design, 1 qualitative), `q1`–`q4` · 6 of 25 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 
@@ -84,6 +84,16 @@ Ask for three facts when the brief omits them: **what skill is being targeted an
 | Tutors are volunteers or minimally trained, or turnover is likely | Provide a script and a short observation checklist, and keep a handoff log of targets and data | [Minimally trained tutors reached high fidelity](../claims/minimally-trained-tutors-high-fidelity.md) [+W]; [tutor turnover was the main challenge](../claims/tutor-retention-biggest-implementation-challenge.md) [-M] |
 | The brief proposes peer tutors | Run the same five-phase routine from a written script and show the tutors how to log and use the monitoring data (untested proposal). See [Peer Teaching](../patterns/peer-teaching.md) for the wider pattern. | untested proposal. As context only, [one peer tutoring study](../claims/peer-tutoring-final-grade-advantage.md) [~W] reported higher final exam grades after 11 weeks for low-scoring high school English students who accepted tutoring than for those who declined it; its text does not show the tutors' standing, a script, this routine or any tutor training in monitoring. |
 | Stakes are tied to a state or summative test | Agree on the outcome measure up front, and report benchmark and summative results separately | [24-hour dosage: no significant difference on state tests, more growth on district benchmarks](../claims/air-tutors-24-hour-dosage-benchmark-gains.md) [~W] |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do learners who get tutoring do better than similar learners who do not?* [Randomized trials of tutoring programs yield a pooled effect of 0.42 SD on student achievement across the full meta-analytic sample](../claims/tutoring-pooled-effect-042sd-full-sample.md) [+M]
+- *Do learners gain more when they get more tutoring sessions or hours?* [Tier 2 dosage and scheduling findings are mixed: more frequent kindergarten sessions helped, but first-grade studies found no outcome differences across 16-hour and 32-hour schedules](../claims/tier2-dosage-scheduling-mixed-findings.md) [~M]
+- *Does tutoring keep its effect when it is run for thousands of learners?* [Pooled tutoring effects are smaller in larger programs, from 0.55 SD for programs under 100 students to 0.25 SD at 400-999 and a non-significant 0.14 SD at 1,000 or more](../claims/tutoring-effects-decline-with-program-scale.md) [~M]
+- *Does tutoring held in the school day work better than tutoring after school?* [Tutoring programs conducted during school tend to have larger impacts than after-school programs](../claims/during-school-tutoring-larger-impacts.md) [+M]
+- *Does peer tutoring raise the achievement of the learners who are tutored, compared with usual teaching?* [Peer Tutoring Improves Achievement](../claims/peer-tutoring-improves-achievement.md) [+M]
 
 ## Elements and limits
 

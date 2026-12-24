@@ -50,7 +50,7 @@ Zaichkowsky reports his own 1974 study on memory development in a serial motor t
 
 ## Related Claims
 - [In one observed session, six five-year-olds composing text with their teacher as scribe exercised autonomy of composition and judgement and stayed on task for 240 turns](co-construction-scribe-teacher-fosters-composition-autonomy.md) — related
-- [Self Talk Improves Learning And Performance](self-talk-improves-learning-and-performance.md) — related
+- [Self-talk interventions improve performance on tasks, mostly in sport, by a medium amount on average](self-talk-improves-learning-and-performance.md) — related
 - [Short-term memory task profiles differ by age: 7–8-year-olds show no verbal–spatial difference, while 9–10-year-olds show a verbal > visuo-spatial > motor gradient.](stm-task-profiles-differ-by-age.md) — related
 - [Five-year-olds recall more words in a Brown-Peterson task when they finger-track a transparent goal cue during the retention interval](finger-tracking-transparent-goal-cue-improves-5yo-recall.md) — related
 - [Task complexity moderates whether users experience the constructive information search process](task-complexity-moderates-information-search-process.md) — related

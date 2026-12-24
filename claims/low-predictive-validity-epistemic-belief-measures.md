@@ -44,7 +44,8 @@ Narrative review of multidimensional epistemic-belief research. The article repo
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students who see scientific knowledge as evolving score higher on science knowledge tests in grades 5, 8 and 11](development-epistemic-beliefs-predict-science-knowledge.md) — the general claim this finding bears on, with the studies behind it
 - [Frequently used epistemic-belief questionnaires show substantial psychometric problems](psychometric-problems-epistemic-belief-instruments.md) — possibly the same claim (merge candidate)
 - [Most existing online SRL questionnaires have at least one scale outside the ideal Cronbach's alpha range of 0.70 to 0.90](existing-online-srl-scales-reliability-issues.md) — related

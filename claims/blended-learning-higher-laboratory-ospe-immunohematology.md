@@ -43,8 +43,11 @@ Parallel-group randomized controlled study over five fall semesters (2020–2024
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80 across four studies), with very wide variation between studies](flipped-classroom-procedural-skills-medical-education.md) — the general claim this finding bears on, with the studies behind it
+
+- [Across trials of community nurse training, hybrid programmes show a larger effect on nurses' skills than onsite programmes, each compared with its own control group](hybrid-training-larger-skill-effects-than-onsite.md) — the general claim this finding bears on, with the studies behind it
 - [Blended learning achieves higher hospital OSPE scores than traditional lectures in practical immunohematology training](blended-learning-higher-hospital-ospe-immunohematology.md) — related
 - [Blended learning achieves higher self-perceived laboratory competence than traditional lectures in practical immunohematology training](blended-learning-higher-self-perceived-competence-immunohematology.md) — related
 - [Blended learning achieves higher student satisfaction than traditional lectures in practical immunohematology training](blended-learning-higher-satisfaction-immunohematology.md) — related

@@ -1,0 +1,256 @@
+{
+  "principle": "principles/video-replay-analysis",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "vbc-larger-change-scores-baseline",
+      "question": "Do trainees who review video of their own performance with feedback improve more than trainees taught without it?",
+      "members": [
+        [
+          "vbc-higher-final-performance-scores",
+          "+"
+        ],
+        [
+          "vbc-advantage-varies-by-control-feedback-type",
+          "~"
+        ],
+        [
+          "video-review-positive-learning-effect-pgme",
+          "+"
+        ],
+        [
+          "vfb-outperforms-gd-patient-education-osler",
+          "+"
+        ],
+        [
+          "video-review-guided-feedback-increases-clinical-teacher-feedback",
+          "+"
+        ],
+        [
+          "video-feedback-improves-fluorescein-evaluation",
+          "+"
+        ],
+        [
+          "simulation-ward-rounds-video-feedback-improve-ward-round-performance",
+          "+"
+        ],
+        [
+          "structured-feedback-video-debriefing-higher-osats-goals",
+          "+"
+        ],
+        [
+          "pvf-higher-bcls-skills-one-week-one-month",
+          "+"
+        ],
+        [
+          "video-review-feedback-resident-leadership-pilot",
+          "+"
+        ],
+        [
+          "videotape-feedback-superior-verbal-alone",
+          "+"
+        ],
+        [
+          "vf-spikes-scores-increase-over-time-not-between-groups",
+          "-"
+        ],
+        [
+          "vf-real-consultations-no-difference-most-quantitative-outcomes",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "video-plus-verbal-feedback-enhances-retention",
+      "question": "After a simulation, does adding video to the debriefing beat talking it through?",
+      "members": [
+        [
+          "oral-versus-video-debriefing-no-superiority-neonatal-resuscitation",
+          "+"
+        ],
+        [
+          "videolab-debriefing-nts-between-group-change-not-significant",
+          "+"
+        ],
+        [
+          "video-debriefing-improved-hbb-competence-retention-6-months",
+          "~"
+        ],
+        [
+          "var-better-retention-than-rar",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "mentored-vsm-training-greatest-improvement",
+      "question": "Does reviewing your own video need feedback from someone else to pay off?",
+      "members": [
+        [
+          "personalised-video-feedback-raises-satisfaction-self-confidence",
+          "~"
+        ],
+        [
+          "personalised-video-feedback-knowledge-not-significant",
+          "-"
+        ],
+        [
+          "feedback-modality-no-significant-difference",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "vle-improves-multiperspective-professional-vision",
+      "question": "Do teachers learn to notice and interpret classroom events better by analysing video?",
+      "members": [
+        [
+          "analysis-leap-plateau-trajectory",
+          "~"
+        ],
+        [
+          "blair2024-noticing-time-subject-focus-interaction",
+          "~"
+        ],
+        [
+          "support-growth-observation-stable-longitudinal",
+          "~"
+        ],
+        [
+          "stage3-process-video-gains-control-null-trend-interaction",
+          "~"
+        ],
+        [
+          "stage2-synthesis-annotation-and-writing-gains-video-only-null",
+          "-"
+        ],
+        [
+          "video-cases-increase-design-pattern-dealing-with-disorder",
+          "~"
+        ],
+        [
+          "video-cases-meaningful-difference-oral-observation-report",
+          "~"
+        ],
+        [
+          "ceble-structured-reflection-more-specific-solutions",
+          "+"
+        ],
+        [
+          "abc-vr-mentoring-supports-teacher-noticing-self-efficacy",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "expert-teachers-interpret-classroom-phenomena-better",
+      "question": "Do experienced teachers see more in a classroom than beginners do?",
+      "members": [
+        [
+          "experts-monitor-interaction-areas-novices-salient-areas",
+          "+"
+        ],
+        [
+          "expertise-associated-event-cognition-word-usage",
+          "+"
+        ],
+        [
+          "seidel-experienced-teachers-diagnose-student-profiles",
+          "~"
+        ],
+        [
+          "expert-gaze-attends-to-support-needed-profiles",
+          "~"
+        ],
+        [
+          "experts-notice-monitoring-student-thinking",
+          "+"
+        ],
+        [
+          "prospective-teachers-lower-professional-vision-pretest",
+          "+"
+        ],
+        [
+          "knowledge-driven-vs-image-driven-classroom-perception",
+          "+"
+        ],
+        [
+          "expert-novice-no-difference-noticed-events-met",
+          "-"
+        ],
+        [
+          "pouta-scaffolding-reasoning-dissociation",
+          "~"
+        ],
+        [
+          "expert-novice-noticing-mixed-findings",
+          "~"
+        ],
+        [
+          "experts-notice-topic-specific-difficulties",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "video-self-reflection-reveals-unnoticed-mistakes",
+      "question": "Does watching a recording show people things about their own performance that they had missed?",
+      "members": [
+        [
+          "equip-data-surfaces-unseen-participation-inequities",
+          "~"
+        ],
+        [
+          "video-self-observation-powerful-coaching-component",
+          "+"
+        ],
+        [
+          "gaze-overlay-debriefing-reveals-sa-failures",
+          "+"
+        ],
+        [
+          "vf-real-consultations-perceived-benefits-themes",
+          "+"
+        ],
+        [
+          "video-tagging-detecting-repeated-activities-100-percent",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "resident-perceptions-video-recording-positive",
+      "question": "Do learners accept being recorded and reviewing the video, or does it make them uneasy?",
+      "members": [
+        [
+          "vbc-perceived-usefulness-positive",
+          "+"
+        ],
+        [
+          "participants-prefer-high-tech-vad-debriefing",
+          "+"
+        ],
+        [
+          "students-favour-vbf-perceptions",
+          "+"
+        ],
+        [
+          "peer-video-annotation-acceptable",
+          "+"
+        ],
+        [
+          "social-validity-delayed-video-feedback",
+          "+"
+        ],
+        [
+          "vf-real-consultations-challenges-discomfort-theory-linkage",
+          "~"
+        ],
+        [
+          "vad-stress-psychological-safety-threat",
+          "-"
+        ]
+      ]
+    }
+  ]
+}

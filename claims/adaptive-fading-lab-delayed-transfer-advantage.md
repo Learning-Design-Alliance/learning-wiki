@@ -43,13 +43,14 @@ Delayed posttest analysis in the Freiburg lab experiment, administered one week 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Worked examples benefit learning even compared to tutored problem solving with on-demand guidance, indicating the effect is not an artefact of weak control conditions](worked-examples-beat-tutored-problem-solving.md) — the general claim this finding bears on, with the studies behind it
 - [In the classroom study, adaptive fading beat pure problem solving on the delayed posttest, but its advantage over fixed fading was not significant](adaptive-fading-classroom-delayed-transfer-mixed.md) — related
 - [Adaptively fading worked-out examples yields higher immediate transfer than fixed fading or pure tutored problem solving in a lab study](adaptive-fading-lab-immediate-transfer-advantage.md) — related
-- [Adaptive fading of worked examples based on current skill level produced better learning outcomes than fixed fading or tutored problem solving](adaptive-fading-worked-examples-benefits.md) — a broader claim this one bears on
+- [In two experiments with high school geometry students, adaptively faded worked examples lead to better delayed test scores than fixed fading or tutored problem solving, though not on the classroom study's immediate test](adaptive-fading-worked-examples-benefits.md) — a broader claim this one bears on
 - [Adaptive fading of worked examples did not increase time on posttests or tutor time](adaptive-fading-no-extra-time-cost.md) — related
 - [Fading out worked solution steps is reported to ease the move from worked examples to problem solving better than example-problem pairs, but a later experiment detected no advantage on transfer](fading-worked-steps-facilitates-example-to-problem-transition.md) — related
-- [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md) — related
-- [Fading support promotes the transfer of responsibility from instructor to learner.](fading-support-promotes-transfer-of-responsibility.md) — related
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](contingent-scaffolding-improves-learning.md) — related
+- [Fading worked steps improves near transfer over fixed example-problem pairs, while the idea that fading hands responsibility to the learner is a concept that studies have not isolated](fading-support-promotes-transfer-of-responsibility.md) — related
 - Lab 16 departs from the lab grammar as a scaffold-fading Pygame Hallmark assignment aligned to the AAC&U Problem Solving VALUE Rubric — related

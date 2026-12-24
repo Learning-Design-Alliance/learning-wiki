@@ -25,6 +25,14 @@
         [
           "transfer-greatest-test-formats-application-inference-medical-mediator-cues",
           "~"
+        ],
+        [
+          "variation-theory-transfer-novel-issues",
+          "+"
+        ],
+        [
+          "practice-effects-specific-to-conditions",
+          "+"
         ]
       ]
     },
@@ -66,6 +74,34 @@
         ],
         [
           "environmental-context-variability-improves-recall",
+          "+"
+        ],
+        [
+          "variable-practice-higher-transfer-procedural-task",
+          "+"
+        ],
+        [
+          "variable-practice-learning-performance-dissociation",
+          "+"
+        ],
+        [
+          "high-variability-germane-load-post-hoc",
+          "+"
+        ],
+        [
+          "learning-conditions-that-promote-transfer",
+          "+"
+        ],
+        [
+          "variability-no-main-effect-on-generalization",
+          "-"
+        ],
+        [
+          "unique-questions-better-generalization-than-repeated",
+          "+"
+        ],
+        [
+          "structure-emphasizing-cover-stories-categorization",
           "+"
         ]
       ]
@@ -181,6 +217,26 @@
         [
           "retrieval-practice-effects-more-robust-when-initial-retrieval-success-exceeds-75-percent",
           "~"
+        ],
+        [
+          "testing-with-feedback-enhances-recall-over-restudy",
+          "+"
+        ],
+        [
+          "no-testing-advantage-24h-all-trials",
+          "-"
+        ],
+        [
+          "post-testing-effect-dna-course-latimier",
+          "+"
+        ],
+        [
+          "restudy-beat-retrieval-with-memory-ratings-spaced-practice",
+          "-"
+        ],
+        [
+          "recall-no-superiority-vocabulary-learning-thorndike",
+          "~"
         ]
       ]
     },
@@ -231,6 +287,34 @@
         [
           "moderators-congruency-elaborated-retrieval-initial-test-performance",
           "~"
+        ],
+        [
+          "testing-effect-transfer-final-test-experiment-1",
+          "+"
+        ],
+        [
+          "testing-effect-transfer-final-test-experiment-2",
+          "+"
+        ],
+        [
+          "testing-promotes-transfer-across-domains",
+          "+"
+        ],
+        [
+          "practice-tests-probably-more-effective-than-restudying",
+          "+"
+        ],
+        [
+          "transfer-across-term-definition-formats-mixed",
+          "~"
+        ],
+        [
+          "retrieval-practice-premise-recall-not-inference-transfer",
+          "-"
+        ],
+        [
+          "math-practice-no-effect-domain-general-problem-solving",
+          "-"
         ]
       ]
     }

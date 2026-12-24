@@ -66,7 +66,7 @@ Thematic analysis of 215 reflective responses using van Manen's levels, extended
 
 ## Related Claims
 - [Teachers' overall SRL level is significantly associated with their externally assessed reflection level](teacher-srl-level-correlates-reflection-level.md) — related
-- [Self Assessment Improves Self Regulated Learning](self-assessment-improves-self-regulated-learning.md) — related
+- [Self-assessment has a small and inconsistent effect on self-regulated learning, and a larger one on self-efficacy](self-assessment-improves-self-regulated-learning.md) — related
 - [Reflection improves correspondence between perceived and behavioral reliance on ChatGPT](reflection-improves-awareness-calibration.md) — related
 - [Teachers' and students' SRL profiles differ more than they are alike, sharing only insufficient reflection practice](teacher-student-srl-profiles-differ-except-reflection.md) — related
 - [Overestimation of performance correlates positively with external regulation (r = 0.36)](overestimation-external-regulation-correlation.md) — related

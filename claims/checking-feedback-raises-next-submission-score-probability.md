@@ -43,8 +43,9 @@ Analysis of consecutive submissions by the same student where the first did not 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students' argumentative essay quality improves substantially from initial to revised drafts regardless of feedback source](essay-quality-improves-from-initial-to-revised.md) — the general claim this finding bears on, with the studies behind it
 - [Critical constructive feedback is neglected at multiple, independently measurable processing stages](critical-constructive-feedback-is-neglected-at-multiple-stages.md) — related
 - [Reviewing the automated nonverbal behavior feedback component did not statistically distinguish reviewers from non-reviewers within either group's face-to-face assessments](nvbf-review-versus-non-review-null-within-groups.md) — related
 - [Checking auto-grader feedback was not shown to be associated with increased time efficiency](no-evidence-feedback-checking-improves-efficiency.md) — related

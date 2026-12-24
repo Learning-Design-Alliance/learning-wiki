@@ -44,11 +44,12 @@ Indirect-effect estimates from the path analysis; the article prints "indirect n
 
 ## Discussion
 
-
 ## Learner Variables
 - [Safety](../learner-variables/safety.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Poorer school climate is associated with greater self-reported bullying behaviour, independently of child- and school-level demographics](school-climate-predicts-bullying.md) — the general claim this finding bears on, with the studies behind it
 - [Bullying perpetration and victimization correlate positively, and teaching styles correlate with bullying, in descriptive statistics](correlations-teaching-styles-bullying-table1.md) — related
 - [Victimization positively predicts bullying perpetration among PE students](victimization-predicts-perpetration-pe.md) — related
 - [Students' self-determined motivation in PE negatively predicts bullying perpetration and victimization](sdi-negative-predicts-bullying-pe.md) — related

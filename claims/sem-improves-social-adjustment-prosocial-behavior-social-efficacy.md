@@ -39,6 +39,21 @@ Posttest ANCOVA in a randomized pretest–posttest trial comparing a SEM-based i
 
 > "the results conﬁrmed, in favor of the EG, signiﬁcant improvements in: social adjustment, with a low-eﬀect size (µ2 = 0.064); prosocial behavior, with a low-eﬀect size (µ2 = 0.078); perceived social eﬃcacy, with a low-eﬀect size (µ2 = 0.072)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does a Sport Education season improve how students get on with and treat one another?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (5 causal, 1 review), `q2`–`q3`, 3 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Luna P 2020](https://doi.org/10.3389/fpsyg.2020.01305) | q3 · causal · r2 | i? | this claim |
+| [Liao 2023](https://doi.org/10.3390/ijerph20032174) | q2 · causal · r2 | i2 | [The sport education model produced higher adjusted interpersonal interaction scores than d](cl-sport-education-interpersonal-interaction-gain.md) (supports) |
+| [Tang J 2026](https://doi.org/10.3389/fpsyg.2026.1756123) | q2 · causal · r2 | i? | [The Sport Education Model group obtained significantly higher total social adaptation scor](sem-social-adaptation-total-score-advantage.md) (supports) |
+| [Rafael Burgueño; Jesús Medina-Casaubón 2020](https://doi.org/10.3390/ijerph17030837) | q3 · causal · r2 | i3 | [High school PE students taught a Sport Education season had higher post-test levels than t](se-season-higher-posttest-sportsmanship-than-tt.md) (supports) |
+| [Bessa et al 2021](https://doi.org/10.52082/jssm.2021.110) | q3 · review · r3 | i? | [A review finds motivation and autonomy higher in Sport Education seasons than in tradition](se-higher-motivation-autonomy-no-discipline-differences.md) (counts against) |
+| [Pan Y-H 2023](https://doi.org/10.3389/fpsyg.2023.1165064) | q2 · causal · r2 | i2; i? | [Junior high classes taught with TGfU-SE reported more effort, self-direction, helping othe](tgfu-se-responsibility-mixed-components.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

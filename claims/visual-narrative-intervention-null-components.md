@@ -63,7 +63,8 @@ Distributional screening found emotion remained highly skewed at posttest (skewn
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In two small studies, third- and fourth-graders answered comprehension questions or identified story elements more accurately after story-map instruction](story-mapping-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [The emote-aloud procedure is limited by non-reporting and floor effects: 2 of 7 participants did not verbalise affective states and four states were removed from analysis](emote-aloud-floor-effects-limitation.md) — related
 - [Preschoolers receiving picture-book read-alouds with visual design and story grammar instruction scored significantly higher on the Story Grammar Composite than BAU peers](visual-narrative-intervention-sgc-gains.md) — related

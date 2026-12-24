@@ -1,0 +1,56 @@
+{
+  "principle": "patterns/content-pedagogy-practice-integration",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "integrated-presentation-increases-simultaneous-application",
+      "question": "Do learners use related kinds of knowledge together more when the material presents or prompts the connections?",
+      "members": [
+        [
+          "integration-prompts-improve-structural-integration-teacher-knowledge",
+          "+"
+        ],
+        [
+          "integrated-ppk-pck-instruction-positive-effects",
+          "+"
+        ],
+        [
+          "prompts-improve-first-order-knowledge-integration",
+          "+"
+        ],
+        [
+          "integration-prompts-no-effect-semantic-similarity",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "teach-component-strengthens-ppck-effect",
+      "question": "Does adding real teaching to a teacher-education course build more teaching knowledge than coursework alone?",
+      "members": [
+        [
+          "insitu-hours-no-achievement-gain",
+          "-"
+        ],
+        [
+          "training-format-equivalence-celebi",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "interdisciplinary-course-significant-ck-gains",
+      "question": "Do future teachers gain subject knowledge from a course that joins the subject with how to teach it?",
+      "members": [
+        [
+          "tlp-course-conceptual-gains-em",
+          "+"
+        ],
+        [
+          "pbedm-significant-effect-mathematical-knowledge",
+          "~"
+        ]
+      ]
+    }
+  ]
+}

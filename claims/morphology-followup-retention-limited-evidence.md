@@ -43,8 +43,9 @@ Follow-up RVE analyses based on few studies (reading: 8 effect sizes, 3 studies;
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](morphological-instruction-improves-literacy.md) — the general claim this finding bears on, with the studies behind it
 - [Morphology instruction produces small-to-moderate improvements in children's reading outcomes at immediate post-test](morphology-instruction-improves-reading-posttest.md) — related
 - [Morphology instruction produces small-to-moderate improvements in children's spelling outcomes at immediate post-test](morphology-instruction-improves-spelling-posttest.md) — related
 - [Morphology instruction shows a significant effect on spelling untrained words, but the effect on reading untrained words is not statistically reliable](morphology-transfer-untrained-words-spelling-not-reading.md) — related

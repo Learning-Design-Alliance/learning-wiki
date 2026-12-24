@@ -62,8 +62,9 @@ Same gender-split chi-square analyses in the 176-child sample reporting that 'bo
 
 ## Discussion
 
-
 ## Related Claims
+
+- [IBSE has a demonstrably positive impact on the affective dimensions of learning (systematic review of studies published 2015–2025)](review-ibse-positive-impact-affective-dimensions.md) — the general claim this finding bears on, with the studies behind it
 - [First graders who complete an inquiry-based final robotics project report significantly higher problem-solving self-efficacy than controls](inquiry-final-project-problem-solving-self-efficacy.md) — related
 - [A significant time-by-condition-by-gender interaction in self-efficacy during training: girls rose in experimental conditions and fell in control, boys the opposite](time-condition-gender-interaction-self-efficacy.md) — related
 - [Boys hold significantly higher self-efficacy than girls in science inquiry at every measurement point, though the gap narrows during training](boys-higher-self-efficacy-science-inquiry.md) — related

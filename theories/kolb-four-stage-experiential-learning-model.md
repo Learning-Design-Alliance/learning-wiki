@@ -38,7 +38,7 @@ The review describes Kolb's experiential learning model, in which "learning theo
 
 ### Claims
 
-- [Kolb's inventory showed no association with medical career choices, and its personality-type predictions were contradicted](../claims/kolb-inventory-limited-validity-career-and-personality.md) [-W]
+- [In one study reported by a review, personality scores of students with different Kolb styles contradicted what the theory predicts](../claims/kolb-inventory-limited-validity-career-and-personality.md) [-W]
 - [Learning styles measured by Kolb's inventory showed no significant change over one year of varied instruction](../claims/kolb-learning-style-stable-over-one-year.md) [-W]
 
 ## Related Theories

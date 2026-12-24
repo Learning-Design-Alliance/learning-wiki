@@ -81,8 +81,9 @@ Third follow-up t-test showed "no significant difference in learning outcomes be
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](pbl-overall-effect-modest-large-heterogeneity.md) — the general claim this finding bears on, with the studies behind it
 - [Pbl Highest Ibl Traditional Lowest Python Outcomes](pbl-highest-ibl-traditional-lowest-python-outcomes.md)
 - [No significant interaction between learning method and student involvement on python programming learning outcomes](no-method-involvement-interaction-outcomes.md) — related
 - [High-involvement students reached their highest outcomes under IBL while low-involvement students reached theirs under PBL](ibl-best-for-high-involvement-pbl-for-low.md) — related

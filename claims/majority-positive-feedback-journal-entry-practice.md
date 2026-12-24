@@ -45,6 +45,6 @@ Qualitative assessment via compositions assigned to Group B after 14 sessions; t
 
 
 ## Related Claims
-- [AI and peer feedback differed in complementary ways: AI gave general, rubric-driven, actionable feedback while peers gave more specific, contextual feedback](ai-and-peer-feedback-complementary.md) — related
+- [In one study, students often described AI feedback as generic and peer feedback as more specific, contextual and supportive](ai-and-peer-feedback-complementary.md) — related
 - [100% of ChatGPT's coding comments are positive while experts mix positive and negative comments](chatgpt-overly-positive-comments.md) — related
 - [Among RFETM-group students, 95.85% gave positive open-ended feedback, 3.63% neutral or uncertain, and 0.52% negative](rfetm-open-ended-comments-mostly-positive.md) — related

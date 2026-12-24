@@ -43,8 +43,9 @@ In the transfer test, proficiency-based training on a salpingectomy with bleedin
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Encoding variability across varied example contexts produces decontextualization supporting transfer (review reports DiVesta and Peverly)](encoding-variability-decontextualization-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Variable practice group reaches proficiency on basic laparoscopic skills faster than the self-directed group during the intervention phase](variable-practice-faster-basic-skills-acquisition.md) — related
 - [Variable practice improves retention: faster return to proficiency after 3-5 weeks than self-directed training](variable-practice-improved-retention-laparoscopy.md) — related
 - [The proficiency-based training program is resistant to skills decay over 3-5 weeks for both training approaches](proficiency-based-training-resistant-skills-decay.md) — related

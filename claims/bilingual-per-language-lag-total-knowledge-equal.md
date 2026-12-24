@@ -60,6 +60,18 @@ The review states children learning two languages do not learn language in total
 
 > "Measures of bilingual children's total language knowledge, combined across both their languages, show that bilingual children equal or exceed monolingual children in their rates of vocabulary development"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Are bilingual children behind in vocabulary, or does testing one language hide what they know?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (2 review, 1 associational), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Hoff 2013](https://doi.org/10.1037/a0027238) | q2 · review · r3 | i? | this claim |
+| [Gross Megan 2014](https://doi.org/10.1044/2014_ajslp-13-0026) | q3 · associational · r2 | i3 | [Controlling for SES, monolingual children outperform both simultaneous and sequential bili](monolinguals-outperform-bilinguals-single-language-english-vocabulary.md) (supports); [Conceptual scoring removes the monolingual-simultaneous-bilingual gap in English receptive](conceptual-scoring-closes-receptive-gap-simultaneous-bilinguals.md) (qualifies) |
+| [Hammer 2014](https://doi.org/10.1016/j.ecresq.2014.05.008) | q2 · review · r2 | i? | [DLL children can catch up to monolingual norms in English vocabulary, but need substantial](dll-catch-up-over-time.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

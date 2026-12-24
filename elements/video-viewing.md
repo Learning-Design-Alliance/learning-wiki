@@ -13,7 +13,7 @@ generated:
 # Guided Video Viewing
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 25 claims (17 for, 7 mixed, 1 against) · 19 studies (13 causal, 3 associational, 2 review, 1 qualitative), `q1`–`q3` · 4 of 19 report an effect size · 25 claims rest on one study
+> **Evidence** · 24 claims (16 for, 7 mixed, 1 against) · 19 studies (13 causal, 3 associational, 2 review, 1 qualitative), `q1`–`q3` · 4 of 19 report an effect size · 24 claims rest on one study
 
 ## Description
 
@@ -69,8 +69,7 @@ In practice, learners watch together in class or individually on their own devic
 - [Captioned viewing improves EFL language proficiency](../claims/captions-improve-language-proficiency-efl.md) [+M]: the same study found better overall post-test performance for the captioned group.
 - [Viewing improves proficiency with or without captions](../claims/video-viewing-improves-proficiency-regardless-captions.md) [+M]: both groups improved, though the captioned group improved more.
 - [Captions seen as a vocabulary aid, not a distraction](../claims/captions-perceived-as-vocabulary-aid-not-distraction.md) [+W]: in the questionnaire, all experimental participants agreed captions increased vocabulary, and most disagreed that captions made them miss the storyline.
-- [Guiding questions raise later test scores](../claims/guiding-questions-video-test-scores.md) [+M]: in a classroom study reported in a review essay, students who answered guiding questions while watching scored significantly higher later.
-- [Guiding questions and learner control improve learning](../claims/guiding-questions-and-video-control-improve-learning.md) [+M]: the same essay reports better outcomes and greater satisfaction for students who controlled movement through the video.
+- [Guiding questions raise later test scores](../claims/guiding-questions-and-video-control-improve-learning.md) [+M]: in a classroom study reported in a review essay, students who answered guiding questions while watching scored significantly higher later.; the same essay reports better outcomes and greater satisfaction for students who controlled movement through the video.
 - [Strategy guidance increases pauses and scrollbacks](../claims/strategy-guidance-increases-pauses-and-scrollbacks.md) [+M]: learners given strategy guidance used pause and timeline controls more than learners given control without guidance. The text prints no counts and does not show a learning effect.
 - [Named aspects scaffold viewing](../claims/aspects-scaffold-video-commenting-thinking.md) [+W]: comments on example videos spread almost evenly over the specified aspects, which the authors read as evidence that learners watched with those aspects in mind. No statistical test is reported.
 - [Distractor analysis shows hidden conceptual learning](../claims/distractor-analysis-hidden-conceptual-learning.md) [+M]: in a 21-student study, errors fell significantly from Predict to Observe and again after augmented-video instruction.

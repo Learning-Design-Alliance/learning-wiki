@@ -43,8 +43,9 @@ Across interviews, participants described developing components expected to redu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students rate cold calling and volunteering to answer as more anxiety-provoking than clickers, group work or worksheets](cold-calling-volunteering-highest-anxiety.md) — the general claim this finding bears on, with the studies behind it
 - [Selecting groups rather than individuals is a hypothesized critical component of random call, used mainly to reduce student anxiety](random-call-group-selection-component.md) — a narrower finding that bears on this claim
 - [Explaining to students why random call is being used is a hypothesized critical component intended to reduce student anxiety](random-call-explain-rationale-component.md) — a narrower finding that bears on this claim
 - [Random call users are motivated primarily by improving equity and diversity of voices heard in class, a benefit they weigh above anxiety costs](random-call-diversity-of-voices-motivation.md) — related

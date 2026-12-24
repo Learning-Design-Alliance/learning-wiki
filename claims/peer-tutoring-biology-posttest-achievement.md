@@ -43,8 +43,9 @@ Posttest-Only Equivalent Group experiment with 40 male 10th-grade students at AN
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Peer Tutoring Improves Achievement](peer-tutoring-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Peer tutoring significantly improved achievement at the application level of the cognitive domain](peer-tutoring-application-level-achievement.md) — a narrower finding that bears on this claim
 - [Peer tutoring significantly improved achievement at the knowledge level of the cognitive domain](peer-tutoring-knowledge-level-achievement.md) — a narrower finding that bears on this claim
 - [Peer tutoring significantly improved achievement at the comprehension level of the cognitive domain](peer-tutoring-comprehension-level-achievement.md) — a narrower finding that bears on this claim

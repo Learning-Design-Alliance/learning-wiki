@@ -21,6 +21,22 @@
         [
           "funds-of-knowledge-tasks-reveal-computational-thinking",
           "+"
+        ],
+        [
+          "familiar-contexts-boost-engagement",
+          "+"
+        ],
+        [
+          "cultural-familiarity-predicts-engagement-anxiety-relevance",
+          "+"
+        ],
+        [
+          "crp-k12-physics-interest-attitude",
+          "+"
+        ],
+        [
+          "sport-c-relevancy-quicker-connections",
+          "+"
         ]
       ]
     },
@@ -43,6 +59,54 @@
         [
           "localized-names-personalization-subgroup-performance",
           "~"
+        ],
+        [
+          "home-related-science-activities-improve-basic-science-performance",
+          "+"
+        ],
+        [
+          "cultural-resources-improve-chemistry-achievement",
+          "+"
+        ],
+        [
+          "culture-based-7e-higher-critical-thinking-overall",
+          "+"
+        ],
+        [
+          "culturally-familiar-word-problems-higher-math-performance",
+          "+"
+        ],
+        [
+          "contextually-relevant-social-studies-literacy-unit-predicts-vocabulary-recognition-first-grade",
+          "+"
+        ],
+        [
+          "anova-significant-difference-multicultural-textbook-scientific-writing",
+          "+"
+        ],
+        [
+          "tee-materials-simultaneous-manova-effect",
+          "+"
+        ],
+        [
+          "android-local-culture-media-improves-representation-competence",
+          "~"
+        ],
+        [
+          "local-wisdom-materials-higher-knowledge-ttest",
+          "+"
+        ],
+        [
+          "medium-level-personalization-superficial-null",
+          "~"
+        ],
+        [
+          "ethnic-studies-pilot-gains-attendance-grades",
+          "+"
+        ],
+        [
+          "culturally-relevant-approaches-science-gains-escolar",
+          "+"
         ]
       ]
     },
@@ -60,6 +124,94 @@
         ],
         [
           "community-projects-need-conceptual-framing-to-avoid-narrowing-the-learning-object",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "primary-knowledge-framing-efficiency-motivation",
+      "question": "Do learners reason better, or with less effort, when a problem is set in a familiar context than in an unfamiliar or abstract one?",
+      "members": [
+        [
+          "anchoring-helps-working-hurts-school-children",
+          "~"
+        ],
+        [
+          "no-association-familiarity-required-operation",
+          "-"
+        ],
+        [
+          "familiar-context-better-performance",
+          "+"
+        ],
+        [
+          "culturally-familiar-word-problems-higher-math-performance",
+          "+"
+        ],
+        [
+          "familiarity-gradient-market-problems",
+          "+"
+        ],
+        [
+          "sport-c-relevancy-quicker-connections",
+          "+"
+        ],
+        [
+          "isomorphic-problems-equal-astronomy-context-interesting",
+          "~"
+        ],
+        [
+          "problem-type-difficulty-proportional-test",
+          "-"
+        ],
+        [
+          "context-dependence-physics-responses",
+          "-"
+        ],
+        [
+          "hidden-talents-prediction-contradicted-by-item-content-findings",
+          "-"
+        ],
+        [
+          "familiar-contexts-lower-cognitive-load-higher-clarity",
+          "+"
+        ],
+        [
+          "quantification-context-abstraction-paint-doorknob",
+          "+"
+        ],
+        [
+          "lave-grocery-shoppers-situated-vs-paper-math",
+          "+"
+        ],
+        [
+          "physics-context-marginally-stronger-than-everyday-context",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "positioning-students-as-sources-increases-productive-participation-in-science-discourse",
+      "question": "Does treating learners' everyday words and experiences as a resource in class talk widen or deepen the discussion?",
+      "members": [
+        [
+          "personal-experiences-as-classroom-learning-resources",
+          "+"
+        ],
+        [
+          "ells-recruit-everyday-language-sound-discussion",
+          "+"
+        ],
+        [
+          "everyday-language-formalized-classroom-protocol",
+          "+"
+        ],
+        [
+          "familiar-media-topics-drive-enthusiastic-discussion",
+          "+"
+        ],
+        [
+          "translanguaging-afforded-participation-not-enduring",
           "~"
         ]
       ]

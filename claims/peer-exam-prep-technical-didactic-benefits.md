@@ -43,8 +43,9 @@ Qualitative content analysis of 10 semi-structured end-of-semester interviews wi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Near-peer teaching is experienced as relatable and lowers the barrier to asking questions compared with faculty-led sessions](near-peer-relatability-comfort-asking-questions.md) — the general claim this finding bears on, with the studies behind it
 - [Participating international medical students reported benefiting from technical and didactic as well as social learning experiences in the peer-guided course](peerguided-course-qualitative-benefits-international-students.md) — a broader claim this one bears on
 - [Peer contact and tutor role-model experiences constitute the dominant social learning benefits reported by international tutees](peer-exam-prep-social-learning-benefits.md) — related
 - [Seminar-like session structure, an anxiety-free atmosphere and tutors' personal commitment were the frame conditions tutees perceived as making the course beneficial](peer-exam-prep-frame-conditions.md) — related

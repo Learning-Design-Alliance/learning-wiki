@@ -41,7 +41,7 @@ The report recommends eight areas of research conceptualization, design, and ana
 
 ## Claims
 
-- [Program and delivery characteristics moderate SEL effects: implementation quality, duration, skill practice, and delivery agent](../claims/sel-effects-moderators-implementation-delivery.md) [+M]
+- [In a meta-analysis of secondary-school SEL programmes, duration, insight building, practice and whole-staff involvement are associated with larger effects](../claims/sel-effects-moderators-implementation-delivery.md) [+M]
 
 ## Related Strategies
 

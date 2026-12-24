@@ -44,8 +44,11 @@ This systematic review summarises one included study (Morley et al., 2012), a pr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [An analytical strategy training program embedded in a digital literacy course improved university students' performance on online search and evaluation tasks, though to varying extent.](analytical-strategy-training-improves-online-reading-performance.md) — the general claim this finding bears on, with the studies behind it
+
+- [In a randomised experiment with 90 undergraduates, post-test scores on library searching differed among a tutorial, a screencast and a no-instruction control group](online-tutorials-outperform-control-database-searching.md) — the general claim this finding bears on, with the studies behind it
 - [A multifaceted EBM course for medical students produced a mean pre-post Fresno test difference of 92.8 points (P<0.001)](barghouti-fresno-mean-difference-92-8.md) — related
 - [Medical students who received multifaceted EBM training and searched PubMed or Medline more than three times per week increased from 9.7% to 31.7% (P<0.001)](search-frequency-increased-after-ebm-training.md) — related
 - [Participants in the Essential Searching Skills course showed increased pre-test to post-test confidence and knowledge on skills covered in the course](srss-course-pre-post-knowledge-gains.md) — related

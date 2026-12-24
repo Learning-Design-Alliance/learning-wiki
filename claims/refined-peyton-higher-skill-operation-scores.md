@@ -43,8 +43,9 @@ Cohort comparison of 57 RP residents (2022 intake) with 59 TTM residents (2021 i
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Peyton’s 4-step teaching approach produces small-to-moderately better procedural skill performance than standard teaching at post-acquisition testing](peyton-four-step-post-acquisition-skill-acquisition.md) — the general claim this finding bears on, with the studies behind it
 - [One year after training, residents taught with the refined Peyton method scored higher on direct observation of procedural skills than traditionally taught residents](refined-peyton-higher-dops-one-year.md) — related
 - [The refined Peyton group achieved a higher first-time pass rate on the practical skills component of the National Medical Licensing Examination than the traditional teaching group](refined-peyton-higher-nmle-first-time-pass-rate.md) — related
 - [Residents taught with the refined Peyton method reported higher teaching satisfaction across surveyed items than traditionally taught residents](refined-peyton-higher-teaching-satisfaction.md) — related

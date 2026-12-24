@@ -43,8 +43,9 @@ Knowledge-level subscale of the 32-item posttest in the same equivalent-group ex
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Peer Tutoring Improves Achievement](peer-tutoring-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Peer tutoring significantly improved achievement at the application level of the cognitive domain](peer-tutoring-application-level-achievement.md) — related
 - [Peer tutoring produced significantly higher overall biology posttest achievement than lecture demonstration at secondary level](peer-tutoring-biology-posttest-achievement.md) — a broader claim this one bears on
 - [Peer tutoring significantly improved achievement at the comprehension level of the cognitive domain](peer-tutoring-comprehension-level-achievement.md) — related

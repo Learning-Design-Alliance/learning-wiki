@@ -29,7 +29,7 @@ sources:
 # Text-to-Speech
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 16 claims (4 for, 12 mixed) · 27 studies (10 causal, 8 review, 6 quant-synthesis, 3 theoretical), `q1`–`q4` · 8 of 27 report an effect size · 8 claims rest on one study
+> **Evidence** · 19 claims (6 for, 13 mixed) · 30 studies (11 causal, 8 quant-synthesis, 8 review, 3 theoretical), `q1`–`q4` · 9 of 30 report an effect size · 11 claims rest on one study
 
 ## Conditional relationship
 
@@ -128,6 +128,9 @@ Learners, materials and outcomes differ across these claims (college students wi
 
 - *Without a competing picture, do the same words spoken and written help or hurt, and for whom?* [On-screen text that duplicates the narration of a diagram can hurt learning, but spoken–written redundancy is not harmful on average and helps over spoken-only presentation in some conditions](../claims/redundancy-hurts-learning.md) [~S]
 - *Does a learner who listens to a text, or reads while listening, lose anything against reading it?* [Reading and listening yield similar proportions of incidental vocabulary learning, with reading ahead only on some immediate posttests](../claims/reading-versus-listening-incidental-vocabulary-gains.md) [~S]
+- *Does hearing a text read aloud help learners who struggle to read it?* [Text-to-speech and read-aloud tools have a significant positive average effect on reading comprehension for students with reading disabilities (d̄ = .35)](../claims/tts-read-aloud-positive-average-effect-reading-disabilities.md) [+M]
+- *Do learners take to a computer-made voice as well as to a human one?* [Student satisfaction is similarly high for AI voice cloning and traditional audio recording](../claims/ai-voice-cloning-similar-satisfaction.md) [~W]
+- *Does listening to a recording of the passage make struggling readers read more fluently themselves?* [Interventions that include listening passage previewing are followed by improved fluency in secondary struggling readers (grades 6-12)](../claims/fluency-outcomes-improved-listening-passage-previewing.md) [+M]
 
 ## Further evidence, not yet read against this model
 

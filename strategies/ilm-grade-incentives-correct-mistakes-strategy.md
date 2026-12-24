@@ -17,7 +17,7 @@ sources:
 # Incentives for learning from mistakes (ILM): grade incentives for correcting exam mistakes before seeing solutions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 9 claims (7 for, 2 mixed) · 4 studies (2 causal, 1 review, 1 design), `q2`–`q3` · 1 of 4 report an effect size · 8 claims rest on one study
+> **Evidence** · 8 claims (6 for, 2 mixed) · 4 studies (2 causal, 1 review, 1 design), `q2`–`q3` · 1 of 4 report an effect size · 6 claims rest on one study
 
 ## Description
 The ILM pedagogy gives students grade incentives to correct their own mistakes on graded assessments before receiving correct solutions. "The ILM pedagogy is based on the tenet that instructors can explicitly incentivize students to learn from their mistakes by rewarding them for correcting their mistakes." In this study the instructor returned posttests with incorrect parts marked but no explanations and asked students to correct their mistakes as homework for up to half of the lost quiz points, creating productive struggle outside class without extra class time.
@@ -39,9 +39,8 @@ The ILM pedagogy gives students grade incentives to correct their own mistakes o
 
 ## Claims
 
-- [Students who corrected their mistakes under grade incentives outperformed non-correctors on a related final exam problem](../claims/ilm-correctors-outperform-non-correctors-final-exam.md) [+W]
-- [The incentive to correct mistakes had the greatest impact on students who performed poorly on the midterm exam, shrinking the low-high performance gap](../claims/mistake-correction-incentive-greatest-benefit-low-performers.md) [+W]
-- [The incentive to correct mistakes had greater impact on final exam performance of students who had not performed well on the midterm exam](../claims/mistake-correction-incentives-benefit-low-performers-most.md) [+W]
+- [In one class of 19, students who chose to correct their posttest mistakes for grade credit averaged higher on a related exam problem than those who did not (85% against 71%), with no significance test](../claims/ilm-correctors-outperform-non-correctors-final-exam.md) [+W]
+- [The incentive to correct mistakes had the greatest impact on students who performed poorly on the midterm exam, shrinking the low-high performance gap](../claims/mistake-correction-incentives-benefit-low-performers-most.md) [+W]
 - [Quantum mechanics classes given grade incentives to correct midterm exam mistakes scored higher than classes without the incentive on the same problems repeated on the final exam](../claims/grade-incentives-to-correct-mistakes-improve-final-exam-performance.md) [+W]
 - [Without explicit incentives, many advanced students do not automatically learn from their midterm mistakes even when provided correct solutions and graded exams](../claims/advanced-students-do-not-automatically-learn-from-mistakes.md) [+W]
 - [Initially high-performing students performed very well on the repeated final exam problems regardless of the intervention](../claims/high-performers-unaffected-by-correction-incentive.md) [~W]

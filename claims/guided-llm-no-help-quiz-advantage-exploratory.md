@@ -45,11 +45,12 @@ In a four-week summer statistics programme at the University of Tehran, 50 under
 
 ## Discussion
 
-
 ## Learner Variables
 - [Statistical Reasoning](../learner-variables/statistical-reasoning.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Persistence and performance costs concentrate among participants who used the AI to obtain direct solutions, while hint-users resemble controls](persistence-costs-concentrated-among-direct-solution-users.md) — the general claim this finding bears on, with the studies behind it
 - [No reliable difference was detected in statistics practice scores between undergraduates practising without an LLM, with unrestricted LLM use, or with guided LLM use](assisted-practice-scores-no-guided-advantage.md) — related
 - [No reliable difference was detected on a statistics exam two weeks after the course between undergraduates who had practised with guided LLM use, unrestricted LLM use or no LLM](delayed-final-exam-directional-nonconfirmatory.md) — related
 - [After the last of four statistics topics, undergraduates who practised without an LLM overrated their understanding, unrestricted LLM users underrated it, and guided LLM users were close to their quiz scores on average](guided-llm-self-assessment-calibration-alignment.md) — related

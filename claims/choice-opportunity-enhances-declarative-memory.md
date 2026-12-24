@@ -67,6 +67,8 @@ Problems in the article itself, found on checking this page against it: Two prin
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Perceived control and choice benefit motivation and simple-fact learning, but most students do not manage their learning effectively when given choice](choice-benefits-motivation-but-learners-manage-poorly.md) — the general claim this finding bears on, with the studies behind it
 - [Anticipatory activation in the left striatum is greater when participants are cued to an upcoming opportunity to choose than when cued to a fixed selection](anticipatory-striatal-activation-choice-cues.md) — related
 - [The choice-related memory benefit replicates in an eye-tracking cohort and is not explained by longer viewing of the memoranda](eye-tracking-replication-rules-out-viewing-time.md) — possibly the same claim (merge candidate)
 - [Subsequent memory effects during object viewing did not differ between the choice and fixed conditions, including in hippocampal ROIs](no-differential-subsequent-memory-effects-object-viewing.md) — related

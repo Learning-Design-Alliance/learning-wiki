@@ -43,7 +43,8 @@ Quasi-randomized controlled study of 67 4th-year dentistry students assigned to 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Preoperative mental practice and mental imagery enhance MIS surgical performance](mental-practice-enhances-mis-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Mental Training showed significantly better long-term retention of the structured facial examination skill at 5–10 weeks](mental-training-better-retention-five-ten-weeks.md) — related
 - [See One, Do One students scored higher 5–10 weeks after training than directly after it (significant for one of two raters), while the Mental Training group kept its already high level](sodo-improved-t1-t2-mental-training-maintained.md) — related

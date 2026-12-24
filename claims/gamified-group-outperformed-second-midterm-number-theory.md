@@ -45,8 +45,9 @@ Independent-samples t-test on the week-13 second midterm in the same quasi-exper
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [The gamified and control groups showed no significant difference on the first midterm exam in week 6](no-significant-difference-first-midterm-gamified-number-theory.md) — related
 - [No significant difference between groups on the second (final) exam, with the control group's median higher](srl-lms-no-final-exam-difference.md) — related
 - [Gamified learning produced significantly higher cardiovascular pharmacology scores than traditional instruction across all four disciplines, with effect sizes d = 0.59–0.78](pharmaquest-discipline-ancova-gains.md) — a broader claim this one bears on

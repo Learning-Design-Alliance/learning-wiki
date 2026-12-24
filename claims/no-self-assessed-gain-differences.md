@@ -43,7 +43,8 @@ End-of-semester self-report survey on five-point scales (Table 6): 23 ZEM and 79
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interdisciplinary humanities units improve students' interdisciplinary competences](interdisciplinary-humanities-units-improve-interdisciplinary-competences.md) — the general claim this finding bears on, with the studies behind it
 - [Self-selected student teams on a co-instructed multidisciplinary capstone project received higher project grades from their own instructors than single-discipline teams in four of five courses](co-instructed-capstone-outperformed-traditional-4-of-5.md) — related
 - [Students given five short cross-discipline lectures for a multidisciplinary capstone scored higher on a content quiz than classmates without them, but no reliable difference in gains was detected once prior grades and pre-test were controlled](disciplinary-lectures-limited-quiz-gains.md) — related

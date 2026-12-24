@@ -63,7 +63,8 @@ Summary of the trial's group comparisons on both transfer tests: "none of the ob
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-regulated versus instructor-guided feedback in competency-based simulation shows a negligible, non-significant pooled difference](self-regulated-vs-instructor-feedback-negligible.md) — the general claim this finding bears on, with the studies behind it
 - [Only the PFL assessment produced scores aligned with the hypothesized benefits of SRL-supports and supervision, while the Unsupervised, Supported group scored lowest on near transfer](pfl-assessment-sensitive-near-transfer-not.md) — related
 - [Training without supervision or SRL-supports was non-inferior on near transfer, but its PFL disadvantage versus both supported groups was inconclusive](unsupported-training-pfl-inconclusive.md) — related

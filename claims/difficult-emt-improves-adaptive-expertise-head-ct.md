@@ -62,8 +62,11 @@ Posttest-only randomized trial with Bonferroni-adjusted planned contrasts (presp
 
 ## Discussion
 
-
 ## Related Claims
+
+- [CPR trainees told that errors are part of learning performed chest compressions at least as well a week later as trainees told to avoid errors or told nothing about errors](em-not-detrimental-to-performance.md) — the general claim this finding bears on, with the studies behind it
+
+- [Both errorful learning methods (self- and other-generated invalid designs) improve near transfer of experimental design principles more than errorless practice, and self-generated deliberate errors yield the best near transfer](deliberate-erring-improves-near-transfer-experimental-design.md) — the general claim this finding bears on, with the studies behind it
 - [Learning strategy made no difference in routine expertise on familiar head CT cases](no-difference-routine-expertise-emt.md) — related
 - [The difficult EMT learning strategy is more effective for residents earlier in training, with a significant cohort-by-PGY interaction on adaptive expertise](pgy-moderates-emt-adaptive-expertise.md) — related
 - [The number of errors made during training mediates EMT's effect on adaptive expertise, explaining 87.2% of the difficult EMT strategy's effect](errors-mediate-emt-adaptive-expertise.md) — related

@@ -59,8 +59,9 @@ Within-group Wald tests of latent mean change for the same 251-student quasi-exp
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Positive error handling increased primary school pupils' perception of being in a trustful and supportive learning climate compared with neutral error handling](positive-error-handling-increases-trustful-climate-perception.md) — the general claim this finding bears on, with the studies behind it
 - [Students' anxiety in error situations was not reduced by the training, and experimental-group students reported higher anxiety at post-test](pd-training-anxiety-not-reduced.md) — related
 - [The training did not significantly affect students' learning orientation (use of errors for learning)](pd-training-no-effect-learning-orientation.md) — related
 - [Trained teachers appeared more error friendly and used more error handling strategies in plenary feedback discussions after the training](trained-teachers-more-error-friendly.md) — related

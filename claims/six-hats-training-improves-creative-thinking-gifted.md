@@ -43,11 +43,12 @@ Experiment with random assignment: 59 gifted 7th graders at one school were "div
 
 ## Discussion
 
-
 ## Learner Variables
 - [Creativity](../learner-variables/creativity.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [A 50-minute metacognitive strategy lesson raised secondary students' fluency, flexibility and originality of ideas more than a regular brainstorm lesson in both cohorts](strategy-instruction-improves-divergent-thinking.md) — the general claim this finding bears on, with the studies behind it
 - [A Six Hats Model training program significantly improves academic achievement in Arabic among gifted seventh-grade students](six-hats-training-improves-arabic-achievement-gifted.md) — related
 - [Female gifted students slightly outperformed males on creative thinking posttests in both groups, with no group-by-gender interaction](six-hats-gender-difference-females-creative-thinking.md) — related
 - [The achievement advantage of a six thinking hats program over usual teaching of Islamic concepts was larger for female than for male university students](six-hats-achievement-sex-interaction.md) — related

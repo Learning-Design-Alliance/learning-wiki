@@ -48,4 +48,4 @@ Two-way ANOVA interaction term (bxk) in the factorial quasi-experiment: "the val
 - [A class taught geometry with structured inquiry scored significantly higher on a concept test than a conventionally taught class](structured-inquiry-higher-geometry-concept-understanding.md) — related
 - [Engineering and technology students show no significant difference in motivation towards learning physics](no-significant-difference-motivation-physics-guido.md) — related
 - [Engineering and technology students show no significant difference in attitudes towards learning physics](no-significant-difference-attitudes-physics-guido.md) — related
-- [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics understanding than a conventionally taught group, but not five weeks after it stopped](tgt-improves-mathematics-understanding.md) — related
+- [In one trial, Grade 11 students taught with Teams-Games-Tournament score higher in mathematics understanding after five weeks than a conventionally taught group](tgt-improves-mathematics-understanding.md) — related

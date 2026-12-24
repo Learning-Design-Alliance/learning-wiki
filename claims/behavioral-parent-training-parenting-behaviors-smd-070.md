@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Behavioral parent training yields its strongest proximal effect on parenting behaviors (SMD = 0.70, parent rater) among ADHD psychosocial treatments
-description: Behavioral parent training yields its strongest proximal effect on parenting behaviors (SMD = 0.70, parent rater) among ADHD psychosocial treatments
+title: "Behavioral parent training improves parenting behaviors, by more in parents' own ratings (SMD 0.70) than in observations (0.41)"
+description: "Behavioral parent training improves parenting behaviors, by more in parents' own ratings (SMD 0.70) than in observations (0.41)"
 id: behavioral-parent-training-parenting-behaviors-smd-070
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Behavioral parent training yields its strongest proximal effect on parenting behaviors (SMD = 0.70, parent rater) among ADHD psychosocial treatments
+# Behavioral parent training improves parenting behaviors, by more in parents' own ratings (SMD 0.70) than in observations (0.41)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
@@ -40,6 +40,23 @@ Fabiano, G. A., Schatz, N. K., Aloe, A. M., Pelham, W. E., Jr., Smyth, A. C., Zh
 Subgroup analysis in Table 2 of between-group studies of behavioral parent training. Under the parent rater column the article reports k/s = 15/6, SMD = 0.70, SE = 0.13, I2 = 81.29; the effect for observed parenting behaviors is 0.41. The abstract likewise cites "a standardized mean difference of 0.70" for parenting behaviors.
 
 > "Parenting behaviors 15/6b 0.70 0.13 81.29 23/6b 0.41 0.11 76.21"
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does training parents change the parents' own skills, confidence and stress?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **8 distinct studies** (6 causal, 1 quant-synthesis, 1 design), `q2`–`q4`, 4 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Fabiano 2021](https://doi.org/10.3102/00346543211025092) | q3 · quant-synthesis · r2 | i2 | this claim |
+| [Pakulak 2013](https://doi.org/10.1073/pnas.1304437110) | q3 · causal · r2 | i? | [Parents in a family-based attention training program (PCMC-A) showed greater positive chan](pcmc-a-parent-outcome-changes.md) (supports) |
+| [Gardier 2026](https://doi.org/10.1007/s11409-026-09510-z) | q4 · causal · r2 | i? | [A seven-week parent training program durably increases parental metacognitive talk during ](rct-parent-training-increases-metacognitive-talk.md) (supports) |
+| [Pears 2015](https://doi.org/10.1007/s11121-014-0482-2) | q3 · causal · r3 | i1 | [The KITS intervention significantly reduces ineffective parenting (inconsistency and laxne](kits-reduces-ineffective-parenting-pre-entry.md) (supports) |
+| [Hampton et al. 2020](https://doi.org/10.1177/1362361320934558) | q3 · causal · r2 | i? | [Caregivers trained via workshops and coaching acquire language facilitation strategies and](caregivers-acquire-maintain-strategies.md) (qualifies) |
+| [Lane 2022](https://doi.org/10.1186/s12889-022-13048-5) | q3 · causal · r2 | i3 | [The PLAYshop intervention produced significantly greater improvements in parents' physical](playshop-improves-parent-knowledge-confidence.md) (supports) |
+| [van der Zanden Rianne AP 2010](https://doi.org/10.2196/jmir.1394) | q2 · design · r2 | i2 | [An 8-session online group course for parents with mental illness significantly improved pa](koppouders-improved-parenting-skills-pilot.md) (supports) |
+| [Kasari Connie 2015](https://doi.org/10.1037/a0039080) | q3 · causal · r3 | i? | [The PEI psychoeducational intervention reduces child-related parenting stress more than JA](pei-reduces-child-domain-parenting-stress.md) (qualifies) |
+<!-- synthesis:end -->
 
 ## Discussion
 

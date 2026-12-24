@@ -62,11 +62,12 @@ Review synthesis noting boundary conditions of social presence effects. The revi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Social presence correlates with satisfaction and perceived learning in online environments, but its relationship with learning performance is weaker and causally untested](social-presence-learning-correlates.md) — the general claim this finding bears on, with the studies behind it
 - [Minimal human-like cues suffice to trigger automatic social reactions to embodied agents, though the role of visual social cues remains contested](minimal-social-cues-trigger-automatic-social-reactions.md) — related
 - [High-tech VAD equipment made some participants feel under observation and stressed, and viewing recorded mistakes before teammates was seen as critical in both VAD forms, a potential threat to psychological safety](vad-stress-psychological-safety-threat.md) — related
-- [Student engagement in online courses is associated with satisfaction, motivation, reduced isolation, and improved performance](engagement-benefits-satisfaction-motivation-isolation-performance.md) — related
+- [An article on engagement strategies asserts, without giving data for it, that student engagement in online courses raises satisfaction, motivation and performance and reduces isolation](engagement-benefits-satisfaction-motivation-isolation-performance.md) — related
 - [Students attributed the parallel-teaching experiment's failure to distraction, noise, shyness, and unchanged co-teacher roles](student-reported-reasons-parallel-teaching-failure.md) — related
 - [Multi-user VR team training for laparoscopic surgery elicits high cooperative social presence among physician participants](vr-team-training-high-social-presence-physicians.md) — a narrower finding that bears on this claim
 - [External distractions from other trainees' IVR audio diminish spatial presence and add ECL in group training settings](external-audio-distractions-diminish-presence-group-ivr.md) — related

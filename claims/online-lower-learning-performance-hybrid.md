@@ -62,8 +62,9 @@ Descriptive learning scores per classroom in the field study's Table 4: "the mea
 
 ## Discussion
 
-
 ## Related Claims
+
+- [For college students who can choose between online and in-person sections, taking a course online lowers grades both in that course and in future courses](online-course-lower-grades-current-and-future.md) — the general claim this finding bears on, with the studies behind it
 - [Digital off-task activities mediate the negative association between joining a hybrid class online and learning performance](digital-offtask-mediation-online-learning.md) — related
 - [Non-digital off-task activities do not mediate the effect of teaching mode on learning scores](nondigital-offtask-no-mediation.md) — related
 - [Online students in hybrid classes spend more time on non-digital off-task activities than on-site students](online-students-more-nondigital-offtask-time.md) — related

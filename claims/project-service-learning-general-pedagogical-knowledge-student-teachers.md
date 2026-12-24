@@ -82,8 +82,9 @@ Same test and groups: the assessment dimension showed an effect "(F[1, 72] = 77.
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Undergraduates in service-learning courses had better learning outcomes than comparison students across 11 quasi-experimental studies (d = .332)](service-learning-positive-effect-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Project Service Learning No Difference Classroom Management Knowledge](project-service-learning-no-difference-classroom-management-knowledge.md)
 - [Project Service Learning Lower Self Efficacy Instruction Engagement](project-service-learning-lower-self-efficacy-instruction-engagement.md)
 - [Undergraduates in a service-learning peer-teaching program showed significant pre-to-post gains on content questions related to the genetics curriculum they taught, in two consecutive years](slp-peer-teaching-prepost-gains.md) — related

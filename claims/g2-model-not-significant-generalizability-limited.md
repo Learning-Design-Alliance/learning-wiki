@@ -44,8 +44,9 @@ Regression analysis of the 20 conference attendees playing game G2 (gaining acce
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Pre-experimental availability of prerequisite material improved routine and transfer problem solving, persisting despite repeated re-introduction of criterion material](prelearned-prerequisite-availability-improves-problem-solving.md) — the general claim this finding bears on, with the studies behind it
 - [A well-designed prerequisite test statistically significantly predicts game score and levels completed in cybersecurity game G1, and adding confidence assessment roughly doubles the model's R²](prerequisite-test-predicts-cybersecurity-game-performance.md) — related
 - [Self-assessment does not statistically significantly predict performance in cybersecurity games](self-assessment-not-reliable-cybersecurity-game-predictor.md) — related
 - [Designing pretests for cybersecurity games poses three challenges: calibrating questions to game-relevant skills, keeping the test short while informative, and embedding it in the game](three-challenges-prerequisite-testing-cybersecurity-games.md) — related

@@ -61,6 +61,19 @@ Systematic review (20 studies) of simulation-based training for nursing students
 
 > "However, the effects of a blended classroom plus clinical simulation versus clinical simulation alone on teamwork attitudes did not further improve teamwork attitudes, perceptions, and performance in medical and nursing students compared with clinical simulation alone"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does adding other teaching to simulation practice beat simulation alone?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 review), `q2`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [González-Sanz A 2026](https://doi.org/10.2196/87898) | q2 · review · r3 | i? | this claim |
+| [Antonia Blanie 2022](https://doi.org/10.1186/s12909-022-03437-0) | q3 · causal · r2 | i? | [Multimodal active learning (flipped classroom plus modified Peyton's 4-steps during simula](multimodal-active-learning-no-better-composite-cvc.md) (supports) |
+| [Paddock Michael T. DO 2015](https://doi.org/10.5811/westjem.2015.1.23720) | q3 · causal · r2 | i? | [Combined traditional plus simulator training did not improve FAST skills over either train](combined-training-no-benefit-simulator-alone-sufficient.md) (supports) |
+| [Sheng Jie 2022](https://doi.org/10.1186/s12909-022-03930-6) | q3 · causal · r2 | i? | [Combined virtual-simulation and jaw-model training yields higher second theoretical examin](combined-training-higher-second-theoretical-scores.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
@@ -71,7 +84,7 @@ Systematic review (20 studies) of simulation-based training for nursing students
 - [Simulation-based training is associated with improved patient safety-related skills and knowledge in undergraduate nursing students](simulation-improves-nursing-patient-safety-skills.md) — a broader claim this one bears on
 - [In an RCT reviewed here, adding AI-generated feedback to a GenAI virtual patient improved medical students' clinical decision-making relative to simulation alone](ai-feedback-improves-clinical-decision-making-rct.md) — related
 - [Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD 0.73 in Kononowicz et al. 2019, 0.62 in Vallée et al. 2020)](vp-blended-knowledge-advantage.md) — related
-- [Competency-based progression simulation combined with e-learning yields higher communication competence than e-learning alone or standard simulation](competency-based-progression-simulation-communication.md) — related
+- [Competency-based progression simulation combined with e-learning yields higher communication competence than e-learning alone or standard simulation](pbp-simulation-higher-isbar-proficiency-than-e-learning-or-standard-simulation.md) — related
 - [Manikin-simulation students scored higher than a traditional clinical group in communication and several other competency domains, with no significant difference in Patient Safety](manikin-simulation-competency-versus-clinical.md) — related
 - [Active methodologies show no definitive superiority over traditional teaching in undergraduate dentistry](no-definitive-superiority-active-methods-dentistry.md) — related
 - [Students taught with PBL plus virtual simulation scored higher in clinical biochemistry theory and practical skills than a non-randomised group taught by lectures and traditional labs](pbl-virtual-simulation-improves-theory-and-skills.md) — related

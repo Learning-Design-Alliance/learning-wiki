@@ -62,8 +62,9 @@ Same randomized experiment; transfer was measured with four probability-with-rep
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning with multimedia pedagogical agents is more effective than learning without these agents, with a small overall effect (g+ = 0.20)](pedagogical-agents-small-overall-learning-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [Embedding a non-interactive animated human-like pedagogical agent in an instructional video significantly increases primary school pupils' perceived social presence of the virtual instructor](pa-increases-social-presence-primary.md) — related
 - [Social presence does not mediate the effect of learning with a pedagogical agent on primary school pupils' retention or transfer performance](social-presence-no-mediation-pa-learning.md) — related
 - [Agent appearance (iconic vs realistic) shows no significant difference in retention, transfer, or interest](apa-appearance-null-effect.md) — related

@@ -55,7 +55,7 @@ Within the intervention phase, all participants studied 12 artists' painting sty
 - [Interleaving multiple graphical representations of fractions gave a qualified advantage over blocked practice, mainly on delayed conceptual transfer and for low-prior-knowledge students](interleaved-representations-better-learning.md) — a narrower finding that bears on this claim
 - [In SimStudent simulations across three math and science domains, interleaved-order curricula yielded as effective or more effective learning than blocked-order curricula](simstudent-interleaved-as-or-more-effective.md) — related
 - [A pilot study with 83 seventh graders found a large interleaving benefit (d = 0.97) preceding the main trial](interleaving-pilot-study-large-effect.md) — related
-- [Interleaved mathematics assignments nearly doubled final test performance compared with blocked assignments in seventh grade (72% vs. 38%, d = 1.05)](interleaved-math-practice-nearly-doubles-test-scores.md) — related
+- [Interleaved mathematics assignments nearly doubled final test performance compared with blocked assignments in seventh grade (72% vs. 38%, d = 1.05)](interleaved-practice-doubled-delayed-test-scores-grade7.md) — related
 - [Blocking yields better study-phase categorization performance than interleaving regardless of category structure](blocking-better-study-phase-performance.md) — related
 - [Nursing students taught with interleaved lung sounds identified new sounds more accurately than students taught with blocked sounds](interleaved-practice-better-auscultation-than-blocked.md) — related
 - [Blocked practice yields better performance than interleaved and increasing practice during training itself](blocking-better-during-training.md) — reports the opposite

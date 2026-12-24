@@ -43,11 +43,12 @@ One-group pre-post quasi-experiment (n=40); t-tests on decoding efficiency (t=12
 
 ## Discussion
 
-
 ## Learner Variables
 - [Decoding](../learner-variables/decoding.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Phonological-based instruction shows moderate median effects on non-word reading in primary-school EFL students, with all six comparisons significant](nonword-reading-moderate-effects-efl.md) — the general claim this finding bears on, with the studies behind it
 - [A multisensory phonics program significantly improved overall EFL phonemic awareness of kindergarten pre-service teachers from pre-test to post-test](multisensory-phonics-overall-phonemic-awareness-gain.md) — related
 - [A multisensory phonics program significantly improved overall EFL reading accuracy of kindergarten pre-service teachers from pre-test to post-test](multisensory-phonics-overall-reading-accuracy-gain.md) — a broader claim this one bears on
 - [Corrective Reading showed statistically significant positive effects on two of four alphabetics outcomes, but the alphabetics domain average effect was neither significant nor substantively important](corrective-reading-alphabetics-mixed-outcomes.md) — related

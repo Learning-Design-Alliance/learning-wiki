@@ -43,8 +43,9 @@ Think-aloud qualitative findings from the user study: participants made very few
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Computing students at one university report judging trustworthiness by cues such as professional look, https and platform reputation, which no longer guarantee it](persistent-incorrect-trust-cue-beliefs.md) — the general claim this finding bears on, with the studies behind it
 - [The mobile game was more effective than traditional online learning at teaching computer users to identify fraudulent websites](mobile-game-more-effective-than-website-learning.md) — related
 - [Scores for participants who played the mobile anti-phishing game rose from pre-test to post-test when identifying phishing and legitimate websites, while a randomly assigned website-reading group barely changed, in one small two-group study](mobile-game-significant-pre-post-phishing-improvement.md) — related
 - [Students' reliance on surface-level evaluation strategies declined after the modules, including trust in dot-org domains, links, appearance, and About pages](surface-strategies-declined-after-modules.md) — related

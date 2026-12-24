@@ -45,6 +45,6 @@ Background finding the abstract attributes to Domitrovich and Greenberg's (2000)
 Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
-- [Program and delivery characteristics moderate SEL effects: implementation quality, duration, skill practice, and delivery agent](sel-effects-moderators-implementation-delivery.md) — possibly the same claim (merge candidate)
+- [In a meta-analysis of secondary-school SEL programmes, duration, insight building, practice and whole-staff involvement are associated with larger effects](sel-effects-moderators-implementation-delivery.md) — possibly the same claim (merge candidate)
 - [Hypothesized chain linking implementation supports to teacher fidelity to student responsiveness to child outcomes in the MindUP trial](implementation-outcomes-hypothesized-chain.md) — a narrower finding that bears on this claim
 - [SEL programs implemented well show positive impacts on targeted skills and academic outcomes, including meta-analytic support](sel-programs-academic-outcomes.md) — related

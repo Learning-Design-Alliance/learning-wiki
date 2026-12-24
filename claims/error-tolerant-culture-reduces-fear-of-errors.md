@@ -43,8 +43,9 @@ ANCOVA on the no-fear-of-errors scale in the same quasi-experimental pre-post st
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Positive error handling increased primary school pupils' perception of being in a trustful and supportive learning climate compared with neutral error handling](positive-error-handling-increases-trustful-climate-perception.md) — the general claim this finding bears on, with the studies behind it
 - [Adding error-analysis strategy instruction to error-tolerant culture training yields no additional benefit over culture training alone](no-differential-benefit-strategy-instruction.md) — related
 - [Error-tolerant culture training with additional error-analysis strategy instruction does not change students' individual use of errors or perceived cognitive teacher support](no-effect-individual-use-of-errors-cognitive-support.md) — related
 - [Trained teachers appeared more error friendly and used more error handling strategies in plenary feedback discussions after the training](trained-teachers-more-error-friendly.md) — related

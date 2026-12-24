@@ -41,6 +41,19 @@ The review reports a mixed pattern of learning-outcome effects across format-com
 
 > "Some studies reported significant effects favoring the open-book format of generative tasks (e.g., Hiller et al., 2020; Roelle & Berthold, 2017; Sibley et al., 2022), whereas other studies, just like that by Agarwal et al., 2008"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Should learners explain or answer practice questions with the material closed or open?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (2 review, 2 causal), `q2`–`q3`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Julian Roelle 2023](https://doi.org/10.1007/s10648-023-09810-9) | q2 · review · r3 | i? | this claim |
+| [Sara Hiller · Stefan Rumann · Kirsten Berthold · Julian Roelle 2020](https://doi.org/10.1007/s11251-020-09523-4) | q3 · causal · r2 | i?; i2 | [Closed-book self-explanation prompts showed no reliable advantage over open-book prompts o](closed-book-no-delayed-posttest-added-value.md) (supports); [Closed-book prompts reduce immediate posttest performance only when learners were not prom](closed-book-prompts-lower-immediate-posttest-without-active-processing.md) (qualifies) |
+| [Rummer et al. 2019](https://doi.org/10.3389/fpsyg.2019.00463) | q3 · causal · r2 | i3 · large effect on the module exam, d = 0.86, favouring closed-book practice tests | [Closed-book self-explanation prompts showed no reliable advantage over open-book prompts o](closed-book-no-delayed-posttest-added-value.md) (supports) |
+| [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 · review · r3 | i? | [The same quizzing or concept-mapping activity produces more learning when done without vie](closed-book-versions-of-quizzes-and-concept-maps-outperform-open-book-versions.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

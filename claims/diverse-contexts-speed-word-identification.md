@@ -49,6 +49,8 @@ Response time measure of the same pseudolexical decision task: "Subjects were si
 
 ## Related Claims
 
+- [Learners pick up a small share of unknown words from reading, and words met more often tend to be learned more often](vocabulary-knowledge-grows-incrementally-with-repeated-encounters-in-varied-contexts.md) — the general claim this finding bears on, with the studies behind it
+
 - [Words higher in contextual diversity and semantic richness are processed more accurately and efficiently in lexical tasks](cd-semantic-richness-improves-lexical-processing.md) — the general claim this finding bears on, with the studies behind it
 - [Words encountered in diverse contexts are recognized more accurately in a pseudolexical decision task](diverse-contexts-improve-pseudoword-recognition-accuracy.md) — related
 - [Uniform (redundant) contexts yield higher semantic similarity ratings than diverse contexts](redundant-contexts-improve-semantic-representations.md) — related

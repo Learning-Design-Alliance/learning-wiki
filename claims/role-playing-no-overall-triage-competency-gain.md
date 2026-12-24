@@ -64,6 +64,8 @@ Sub-factor analysis of triage competency (Table 4) in the same study: two of fiv
 Problems in the article itself, found on checking this page against it: The triage record result is printed as t = 0.561 with p < .001 for a mean gain of 2.17 (SD 2.16, n = 39), which would give a t of about 6.3; the printed t cannot be right. No claim here rests on it.
 
 ## Related Claims
+
+- [The review reports that role-playing exercises significantly enhanced students' 21st-century skills including communication, collaboration, and critical thinking](role-play-enhances-21st-century-skills.md) — the general claim this finding bears on, with the studies behind it
 - [The performance advantage of role-playing KTAS education is significant only for KTAS Level 2 'emergency' classification, not other levels](role-playing-advantage-limited-to-ktas-level-2.md) — related
 - [Nursing students taught triage (KTAS) through role-playing gained more on a written case-based test of triage level decisions than a non-equivalent control group taught by lecture](role-playing-improves-triage-performance-ability.md) — related
 - [Nursing students taught triage (KTAS) through role-playing gained more on a triage knowledge test than a non-equivalent control group taught by lecture](role-playing-improves-triage-knowledge-over-lecture.md) — reports the opposite

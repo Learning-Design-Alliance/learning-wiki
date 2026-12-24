@@ -43,4 +43,6 @@ Single-group pre-test/post-test study, with no control group, of one intact clas
 Problems in the article itself, found on checking this page against it: The article contradicts itself on mechanics: Table 1 marks the pre-post gain significant at p < .01, the discussion says the improvement was not significant.
 
 ## Related Claims
+
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
 - [After eight weeks of writers' workshop, above-average L2 writers scored higher than below-average writers on all five writing components, with the widest component gap on content](writers-workshop-differential-ability-effect.md) — related

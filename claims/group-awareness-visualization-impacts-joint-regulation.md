@@ -42,6 +42,21 @@ Headline result of an experimental CSCL study in which "260 university students 
 
 > "We found that visualizing information strongly impacts joint regulation and that learners seem to integrate the information provided to steer their learning."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does showing a group what its members know, do or feel change how the group works together?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (3 causal, 3 review), `q2`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Schnaubert 2019](https://doi.org/10.1007/s11412-018-9293-y) | q3 · causal · r? | i? | this claim |
+| [Järvelä 2019](https://doi.org/10.1007/s11412-019-09313-2) | q2 · review · r2 | i? | [The S-Reg tool prompting groups' awareness of motivational, emotional, and cognitive condi](s-reg-tool-increased-co-regulation.md) (supports) |
+| [Ulrike Cress 2020](https://doi.org/10.1007/s11412-020-09335-1) | q2 · review · r2 | i? | [In a 2x2 experiment on jigsaw dyads, the implicit gaze awareness tool affected dialogue pr](gaze-awareness-tool-more-effective-than-explicit-agent-jigsaw-dyads.md) (supports) |
+| [Cress 2018](https://doi.org/10.1007/s11412-018-9284-z) | q2 · causal · r? | i? | [Awareness visualizations of shared task perception improved reported strategy success and ](awareness-visualization-shared-task-perception.md) (supports) |
+| [Sanna Järvelä · Carolyn Rosé 2021](https://doi.org/10.1007/s11412-021-09348-4) | q2 · review · r1 | i? | [Providing combined cognitive and behavioral group awareness information positively affects](combined-cognitive-behavioral-ga-positive-cognitive-behavioral.md) (qualifies) |
+| [Strauß 2021](https://doi.org/10.1007/s11412-021-09340-y) | q3 · causal · r2 | i? | [A group awareness tool, with or without adaptive prompts, did not significantly change how](tentative-support-equal-participation.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

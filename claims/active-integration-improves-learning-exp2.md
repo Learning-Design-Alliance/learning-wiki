@@ -43,8 +43,9 @@ Post-test results of Experiment 2, analysed by two-way ANOVA; the article report
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning with more than two representations raised performance over two representations when instructional support was given, but not without it](mer-benefits-depend-on-instructional-support.md) — the general claim this finding bears on, with the studies behind it
 - [Pre-integrated representations did not yield significantly more learning than split-source formats in Experiment 2](pre-integrated-no-advantage-over-split-source.md) — related
 - [Drawing improves STEM learning by a small-to-moderate amount over not drawing and over other active study strategies, in one meta-analysis](drawing-improves-learning.md) — a broader claim this one bears on
 - [Reviews report that the split-attention benefit for novices reverses into a redundancy effect for more experienced learners: Kalyuga et al. (2003) cite Kalyuga et al. (1998) and Yeung et al. (1998), and Ginns (2006) cites Kalyuga et al. (1998)](expertise-reversal-split-attention-redundancy-review.md) — related

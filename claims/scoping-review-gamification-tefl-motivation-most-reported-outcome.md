@@ -43,7 +43,8 @@ The review's own synthesis of the 33 included studies reports that "Increase in 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a review's highest-rated studies, all seven that addressed it found that gamification improves intrinsic motivation](gamification-improves-intrinsic-motivation-review.md) — the general claim this finding bears on, with the studies behind it
 - [Feedback was the most commonly employed gamification element in the reviewed TEFL studies, followed by challenges](scoping-review-feedback-most-common-gamification-element-tefl.md) — related
 - [Gamification strategies generally show a positive influence on students' motivation, but motivation can decline with long-term exposure](gamification-positive-motivation-declines-long-term.md) — related

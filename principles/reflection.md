@@ -39,7 +39,7 @@ sources:
 # Reflection
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 29 claims (17 for, 11 mixed, 1 against) · 42 studies (19 causal, 6 quant-synthesis, 6 review, 5 theoretical, 3 associational, 2 design, 1 qualitative), `q1`–`q4` · 10 of 42 report an effect size · 20 claims rest on one study
+> **Evidence** · 31 claims (17 for, 13 mixed, 1 against) · 44 studies (21 causal, 6 quant-synthesis, 6 review, 5 theoretical, 3 associational, 2 design, 1 qualitative), `q1`–`q4` · 10 of 44 report an effect size · 22 claims rest on one study
 
 ## Conditional relationship
 
@@ -126,6 +126,9 @@ Retain learners, setting, prompt type, whether feedback accompanied reflection, 
 - *How should practitioners (teachers) reflect together?* Descriptive and second-hand evidence only: [elaborated discussion of narrated emotions](../claims/elaborated-discussion-of-narrated-emotions-supports-teacher-learning.md) [+W], [reframing](../claims/course-emphasis-on-reframing-shifts-teachers-toward-designerly-stances.md) [+W], [peer reflective groups](../claims/peer-reflective-groups-challenge-student-teacher-views.md) [+W]
 
 No claim in the wiki tests reflection against the same time spent on further practice with feedback, or on a delayed or transfer outcome.
+- *Does learners' reflection get deeper with practice over weeks or months?* [In one nursing education study, students' written reflections gained depth over time as they came to merge observation with evaluation](../claims/reflection-deepens-over-time-schmidt-brown.md) [~W]
+- *After a simulation, does it matter whether an instructor or the learners themselves lead the debrief?* [Both self-debriefing and instructor debriefing significantly improved CRM performance, with similar effectiveness between the two formats](../claims/both-debriefing-types-effective-and-similar.md) [~M]
+- *Does adding video of the performance to a debrief improve what learners gain from it?* [Neonatal resuscitation scores rose across three simulated scenarios with either oral or video-assisted debriefing, and neither type was superior](../claims/oral-versus-video-debriefing-no-superiority-neonatal-resuscitation.md) [~M]
 
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-02 (maintainer's decision): claims this page cited before the 2026-10-02 rewrite, which kept only claims whose sources it had re-read. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->

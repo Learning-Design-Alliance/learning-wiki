@@ -45,6 +45,8 @@ ANCOVA on comprehension in the same VR modality experiment, controlling for prio
 Problems in the article itself, found on checking this page against it: The Bayes factors labelled BF0- compare the null hypothesis with one direction, yet the article reads them as evidence for the opposite direction; the posterior medians near zero (e.g. -0.059 for recall) do not show a reversed effect. The claim vr-reverse-modality-bayesian-evidence repeats the authors' reading.
 
 ## Related Claims
+
+- [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](modality-effect-narration-over-text.md) — the general claim this finding bears on, with the studies behind it
 - [No difference in extraneous cognitive load between modality conditions in VR, contrary to the modality principle](vr-modality-no-extraneous-load-difference.md) — related
 - [No difference in intrinsic cognitive load between visual-only and audio-visual text conditions in VR](vr-modality-no-intrinsic-load-difference.md) — related
 - [Bayesian analyses provide strong evidence that the modality effect reverses in VR for recall, comprehension and germane load](vr-reverse-modality-bayesian-evidence.md) — a broader claim this one bears on

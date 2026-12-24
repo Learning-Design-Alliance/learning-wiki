@@ -43,8 +43,9 @@ Randomised trial in all eleven middle schools of Madison, Wisconsin, 2011-2012: 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there](self-affirmation-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Girls outscored boys in reading among seventh graders in the comparison group but not among those assigned self-affirmation writing, a result that did not hold in every analysis](self-affirmation-erased-female-reading-advantage.md) — possibly the same claim (merge candidate)
 - [Controlling for school poverty greatly reduces but does not eliminate racial/ethnic gaps at kindergarten entry](school-poverty-controls-reduce-racial-entry-gaps.md) — related
 - [Pandemic achievement declines were uneven across racial/ethnic groups, with the largest declines still apparent for Hispanic, Black, and AIAN students in spring 2022](pandemic-declines-largest-hispanic-black-aian-students.md) — related

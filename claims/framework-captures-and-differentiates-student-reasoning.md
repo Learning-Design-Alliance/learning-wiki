@@ -65,7 +65,7 @@ Coding reliability for the three interviews analyzed in detail: two authors inde
 
 
 ## Related Claims
-- [Troubleshooting in the lab can become rapid model-based reasoning cycles of qualitative prediction and test](model-based-troubleshooting-episodes.md) — related
+- [In think-aloud interviews, some physics students' troubleshooting in the lab took the form of rapid cycles of qualitative prediction and measurement](model-based-troubleshooting-episodes.md) — related
 - [Students in an upper-division physics lab engage in meaningful modeling of measurement tools, not just knob-turning](students-meaningfully-model-measurement-tools.md) — a narrower finding that bears on this claim
 - [In an analysed excerpt, one pair of physics students used model-based reasoning throughout troubleshooting, moving between model construction, prediction, comparison and proposal](students-model-based-reasoning-throughout-troubleshooting.md) — a narrower finding that bears on this claim
 - [All eight student pairs repairing a faulty circuit used model-based reasoning, whether in isolating the faulty stage, evaluating the repair, or both](model-based-reasoning-during-troubleshooting.md) — a narrower finding that bears on this claim

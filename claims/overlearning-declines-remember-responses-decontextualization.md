@@ -66,6 +66,6 @@ Same modified remember/know procedure: consistency of remember ratings across te
 ## Related Claims
 - [Overlearning shifted retrieval-related activity from hippocampus toward ventrolateral prefrontal and semantic-network cortex](overlearning-shifts-retrieval-activity-hippocampus-to-vlpfc.md) — related
 - [Know responses are more frequent for item recognition than associative recognition and increase with retention interval](know-responses-item-recognition-increase-delay.md) — related
-- [Overlearning after mastery improves long-term retention, with retention increasing as a function of degree of overlearning](overlearning-improves-long-term-retention.md) — related
+- [In one 1929 experiment described in a review, learners given extra study trials after mastery recalled more after a delay, and more so with more extra trials](overlearning-improves-long-term-retention.md) — related
 - [Increasing single-session practice from 3 to 9 problems (overlearning) has virtually no effect on one- or four-week retention of a mathematics procedure](overlearning-null-effect-math-retention.md) — related
 - [Doubling the number of same-kind problems worked in one practice session did not raise one-week test scores on a newly learned mathematics procedure](extra-massed-math-practice-no-test-benefit.md) — related

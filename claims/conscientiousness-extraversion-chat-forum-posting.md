@@ -71,5 +71,5 @@ Regression result for after-class activity: Extraversion significantly predicts 
 - [Distinct communication-behavior features significantly predict each Big-Five trait, with exclamation marks and after-class activities the strongest Neuroticism predictors](significant-predictors-per-personality-trait.md) — possibly the same claim (merge candidate)
 - [Conscientiousness is positively related to the number of textual annotation acts](conscientiousness-positively-related-textual-annotations.md) — related
 - [Students' Big-Five personality significantly influences their usage of communication tools in a web-based learning system, with 32 of 120 behavioral features significantly affected](personality-influences-communication-tool-behavior.md) — a broader claim this one bears on
-- [Students communicate more frequently but with lower-quality content in the synchronous chat room than in the asynchronous discussion forum](synchronous-vs-asynchronous-communication-quality.md) — related
+- [In one cohort of 164 students, chat messages differ slightly from forum posts in their share of social and cognitive process words, but not in affective words](synchronous-vs-asynchronous-communication-quality.md) — related
 - [CFDE and TDE do not differ in the number of messages students post](cfde-tde-no-message-number-difference.md) — related

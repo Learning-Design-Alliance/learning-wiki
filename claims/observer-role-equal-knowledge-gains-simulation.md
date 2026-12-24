@@ -43,7 +43,8 @@ Within-trial subgroup comparison of the 66 SWSP students, redistributed into 33 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A systematic review of 15 healthcare simulation studies compares what active participants and observers learn](observer-vs-active-role-mostly-no-difference-kirkpatrick-1-2.md) — the general claim this finding bears on, with the studies behind it
 - [Both SWSP and RCDP significantly improve nursing students' knowledge of initial stroke care, with no difference between the two strategies](swsp-rcdp-equal-knowledge-gains-stroke.md) — related
 - [Knowledge gains in bowel preparation counselling did not differ significantly between directed observers and active participants in a small randomised interprofessional simulation trial](observer-role-knowledge-gains-equivalent-rct.md) — related

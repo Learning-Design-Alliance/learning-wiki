@@ -43,8 +43,9 @@ Experiment 1 supplementary control: sleep–single list and wake–single list g
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Sleep in the retention interval after learning reduces forgetting of declarative memories compared with wakefulness](sleep-after-learning-reduces-forgetting.md) — the general claim this finding bears on, with the studies behind it
 - [Sleep after learning provides recovery from retroactive interference, preferentially improving recall of the first (A-B) list compared with wakefulness in an A-B, A-C paradigm](sleep-recovery-retroactive-interference-ab-list.md) — related
 - [With weak encoding and no retroactive interference (A-B, C-D), sleep enhanced retention of both lists to a similar extent; with intense encoding, no sleep benefit appeared for either list](sleep-benefit-weak-encoding-ab-cd.md) — related
 - [A Sleep versus Wake × Learning Intensity interaction confirms sleep-associated retention improvement is confined to weakly encoded associations](sleep-by-encoding-intensity-interaction.md) — related

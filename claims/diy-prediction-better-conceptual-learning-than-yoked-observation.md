@@ -63,8 +63,9 @@ In the transfer test, where "performance in both groups was well below ceiling,"
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Generating predictions is effective from lower elementary grades onward, with children benefiting more from predicting than from generating examples](predicting-effective-young-children.md) — the general claim this finding bears on, with the studies behind it
 - [Children in the active condition report higher perceived autonomy than yoked children, and autonomy predicts posttest learning](diy-increases-perceived-autonomy-which-predicts-learning.md) — related
 - [Constructive learning beats active and passive learning](constructive-learning-beats-active-passive.md) — a broader claim this one bears on
 - [Observing the complete problem-solving-and-failing process (VF-process) was more effective for conceptual knowledge acquisition than generating one's own failed solutions (PF) prior to instruction](vf-process-outperforms-pf-conceptual-knowledge.md) — reports the opposite

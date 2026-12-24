@@ -125,6 +125,38 @@
         [
           "conscientiousness-moderates-difficulty-enjoyment-adaptive-its",
           "~"
+        ],
+        [
+          "adaptive-tutorial-dialogues-effect-size-069",
+          "+"
+        ],
+        [
+          "its-vs-non-intelligent-ts-mitigated",
+          "~"
+        ],
+        [
+          "learner-adapted-format-higher-gains",
+          "+"
+        ],
+        [
+          "arts-outperforms-standard-instruction-multiplication",
+          "+"
+        ],
+        [
+          "aee-knowledge-effect-not-significant",
+          "~"
+        ],
+        [
+          "adaptive-teaching-delayed-learning-benefit",
+          "~"
+        ],
+        [
+          "adaptive-system-small-nonsignificant-algebra-posttest-effect",
+          "-"
+        ],
+        [
+          "system-control-not-superior-transfer",
+          "~"
         ]
       ]
     },
@@ -239,6 +271,38 @@
         [
           "chatgpt-hint-error-rate-self-consistency",
           "~"
+        ],
+        [
+          "contingency-by-working-time-interaction-achievement",
+          "~"
+        ],
+        [
+          "knowledge-assignment-null-contingency-effects",
+          "-"
+        ],
+        [
+          "adaptive-icap-scaffolding-improves-posttest-logic-tutor",
+          "+"
+        ],
+        [
+          "dynamic-scaffolding-stronger-writing-effects",
+          "+"
+        ],
+        [
+          "adaptive-vs-nonadaptive-scaffolding-no-differences-gbl",
+          "-"
+        ],
+        [
+          "system-control-not-superior-transfer",
+          "-"
+        ],
+        [
+          "contingent-instruction-no-outcome-advantage-replication",
+          "-"
+        ],
+        [
+          "tutor-accuracy-no-posttest-association",
+          "-"
         ]
       ]
     },
@@ -393,6 +457,34 @@
         [
           "audience-prior-knowledge-determines-information-density",
           "+"
+        ],
+        [
+          "high-prior-knowledge-learners-benefit-from-low-assistance",
+          "+"
+        ],
+        [
+          "expertise-reversal-redundancy-retention",
+          "+"
+        ],
+        [
+          "year6-auditory-only-transfer-advantage-magnetism",
+          "+"
+        ],
+        [
+          "no-expertise-reversal-context",
+          "-"
+        ],
+        [
+          "ivr-signaling-prior-knowledge-cognitive-load-interaction",
+          "+"
+        ],
+        [
+          "full-width-spaces-stronger-facilitation-low-proficiency-readers",
+          "~"
+        ],
+        [
+          "ivr-signaling-interaction-null-motivation-performance",
+          "-"
         ]
       ]
     },
@@ -427,6 +519,62 @@
         [
           "learner-profiles-no-moderation-adaptive-its",
           "+"
+        ],
+        [
+          "matching-learning-styles-negligible-effect",
+          "+"
+        ],
+        [
+          "learning-style-matching-no-procedural-benefit",
+          "+"
+        ],
+        [
+          "style-instruction-match-no-comprehension-benefit",
+          "+"
+        ],
+        [
+          "massa-mayer-no-meshing-support",
+          "+"
+        ],
+        [
+          "learning-styles-studies-lack-style-method-interaction-test",
+          "~"
+        ],
+        [
+          "preference-congruent-supplements-raise-scores",
+          "-"
+        ],
+        [
+          "learning-styles-crossover-evidence-missing",
+          "+"
+        ],
+        [
+          "cook-medical-education-no-style-interaction",
+          "+"
+        ],
+        [
+          "learning-styles-tutoring-no-achievement-gain-efl",
+          "+"
+        ],
+        [
+          "learning-styles-no-effect-scores-or-pleasure",
+          "+"
+        ],
+        [
+          "no-learning-style-form-interaction-on-achievement",
+          "+"
+        ],
+        [
+          "vark-does-not-moderate-modality-effect",
+          "+"
+        ],
+        [
+          "learning-styles-instruction-large-pooled-achievement-effect",
+          "-"
+        ],
+        [
+          "learning-style-activities-improve-efl-reading-comprehension",
+          "-"
         ]
       ]
     },
@@ -470,6 +618,326 @@
         ],
         [
           "constraints-selectively-affect-inefficient-strategies",
+          "~"
+        ],
+        [
+          "degree-of-adaptivity-moderates-adaptive-teaching-effect",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "its-meta-analysis-overall-effect-0-41",
+      "question": "Do intelligent tutoring systems raise achievement over ordinary teaching or simpler software?",
+      "members": [
+        [
+          "its-meta-analysis-median-es-066-sd",
+          "+"
+        ],
+        [
+          "its-dynamic-modeling-effective",
+          "+"
+        ],
+        [
+          "its-effects-similar-low-achievers-general-population",
+          "+"
+        ],
+        [
+          "guru-evaluation-similar-gains-to-human-augmentation",
+          "+"
+        ],
+        [
+          "its-augmentation-benefits-over-unsupported-learning",
+          "~"
+        ],
+        [
+          "its-vs-non-intelligent-ts-mitigated",
+          "~"
+        ],
+        [
+          "pane-2014-cognitive-tutor-limited-effectiveness-scale",
+          "~"
+        ],
+        [
+          "genie2-previously-published-outcomes",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "adaptive-tutorial-dialogues-effect-size-069",
+      "question": "Does adapting a tutor's dialogue, hints or prompts to the learner beat giving everyone the same ones?",
+      "members": [
+        [
+          "deeptutor-macro-adaptivity-gains",
+          "+"
+        ],
+        [
+          "reinforcement-learning-micro-adaptation-gains",
+          "~"
+        ],
+        [
+          "deep-personalization-feedback-higher-learning-gains",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "adaptive-scaffolding-descriptively-higher-than-adaptable",
+      "question": "Should the system or the learner decide how support and difficulty are adjusted?",
+      "members": [
+        [
+          "difficulty-adjustment-methods-no-difference-open-ended-task",
+          "+"
+        ],
+        [
+          "difficulty-adjustment-methods-exergame-motivation-flow-no-difference",
+          "+"
+        ],
+        [
+          "shared-control-variability-transfer-interaction",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "knowledge-tracing-model-choice-depends-on-dataset",
+      "question": "Is one kind of learner model best at predicting a learner's next answers, or does it depend on the data?",
+      "members": [
+        [
+          "newer-deep-kt-models-rarely-beat-dkt-standard-protocol",
+          "~"
+        ],
+        [
+          "no-single-knowledge-tracing-model-is-always-best",
+          "+"
+        ],
+        [
+          "dkt-comparable-to-complex-kt-architectures",
+          "~"
+        ],
+        [
+          "dkt-lstm-auc-0-85-khan-math",
+          "+"
+        ],
+        [
+          "adaptive-g-ukt-competitive-performance-sparse-regimes",
+          "~"
+        ],
+        [
+          "bkt-extensions-close-to-state-of-art-auc",
+          "~"
+        ],
+        [
+          "bktransformer-rivals-deep-kt-auc",
+          "~"
+        ],
+        [
+          "dkvmn-outperforms-dkt-mann-bkt-auc",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "individualized-kt-parameters-change-practice-decisions",
+      "question": "Should a learner model be fitted to each learner rather than to the average learner?",
+      "members": [
+        [
+          "population-parameters-systematic-mastery-error",
+          "+"
+        ],
+        [
+          "multi-skill-prior-strategy-best-prediction-error",
+          "+"
+        ],
+        [
+          "kt-individualized-parameter-weights",
+          "+"
+        ],
+        [
+          "individualized-bkt-reduces-questions-needed-for-mastery",
+          "+"
+        ],
+        [
+          "propdec-colinear-with-student-intercept",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "sequencing-gains-larger-for-beginners-and-lower-tier-schools",
+      "question": "Do learners who start furthest behind gain most from personalized or adaptive instruction?",
+      "members": [
+        [
+          "adaptive-teaching-units-learning-gains-moderated",
+          "+"
+        ],
+        [
+          "its-effects-similar-low-achievers-general-population",
+          "-"
+        ],
+        [
+          "pl-lowest-baseline-students-greatest-growth",
+          "+"
+        ],
+        [
+          "bkt-benefits-low-prior-knowledge-students",
+          "+"
+        ],
+        [
+          "beginners-benefit-most-from-matched-question-variants",
+          "+"
+        ],
+        [
+          "adaptive-task-difficulty-benefits-unfavorable-profile",
+          "+"
+        ],
+        [
+          "adaptive-task-difficulty-benefits-nonacademic-track",
+          "+"
+        ],
+        [
+          "ati-baseline-ability-moderates-amtes-intensity-benefit",
+          "-"
+        ],
+        [
+          "steenbergen-hu-cooper-school-vs-university-its-effects",
+          "-"
+        ],
+        [
+          "drl-benefits-high-prior-knowledge-students",
+          "-"
+        ],
+        [
+          "learner-profiles-no-moderation-adaptive-its",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "adaptivity-emotional-tailoring-increases-engagement",
+      "question": "Does adapting to the learner raise engagement and motivation, and when does it backfire?",
+      "members": [
+        [
+          "ai-adaptive-pathways-support-engagement",
+          "+"
+        ],
+        [
+          "ai-adaptive-systems-enhance-adult-engagement",
+          "+"
+        ],
+        [
+          "ai-pbl-adaptive-personalized-engagement",
+          "+"
+        ],
+        [
+          "ai-personalization-benefits-performance-motivation",
+          "+"
+        ],
+        [
+          "ai-tutor-pace-adaptation-strengthened-engagement",
+          "+"
+        ],
+        [
+          "adaptive-mode-higher-eeg-engagement",
+          "+"
+        ],
+        [
+          "disengagement-factors-adaptive-platforms",
+          "~"
+        ],
+        [
+          "four-themes-engagement-adaptive-platforms",
+          "~"
+        ],
+        [
+          "gender-engagement-adaptive-platforms-mixed",
+          "~"
+        ],
+        [
+          "student-focus-group-perceptions-courseware",
+          "~"
+        ],
+        [
+          "adaptive-its-no-difference-cognitive-load-enjoyment",
+          "~"
+        ],
+        [
+          "simple-slopes-ai-literacy-low-high",
+          "~"
+        ],
+        [
+          "ai-adaptive-environment-negative-srl-longitudinal",
+          "-"
+        ],
+        [
+          "adaptive-gen-ai-increases-session-duration-vr",
+          "+"
+        ],
+        [
+          "moderate-adaptivity-increases-avatar-dwell-time",
+          "~"
+        ],
+        [
+          "difficulty-adjustment-methods-no-difference-open-ended-task",
+          "-"
+        ],
+        [
+          "difficulty-adjustment-methods-exergame-motivation-flow-no-difference",
+          "-"
+        ],
+        [
+          "adaptive-learning-increased-engagement-25-of-69-studies",
+          "~"
+        ],
+        [
+          "personalization-no-enjoyment-benefit",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "adaptive-icap-scaffolding-improves-posttest-logic-tutor",
+      "question": "Does choosing practice or scaffolding by BKT's mastery estimate improve learning or reduce the practice needed, compared with fixed or random sequencing, and for whom?",
+      "members": [
+        [
+          "bkt-benefits-low-prior-knowledge-students",
+          "+"
+        ],
+        [
+          "bkt-largest-achievement-gap-reduction",
+          "+"
+        ],
+        [
+          "bkt-faster-posttest-completion",
+          "+"
+        ],
+        [
+          "drl-benefits-high-prior-knowledge-students",
+          "~"
+        ],
+        [
+          "individualized-bkt-reduces-questions-needed-for-mastery",
+          "+"
+        ],
+        [
+          "bkt-sequence-recommendation-students-solved-harder-exercises",
+          "+"
+        ],
+        [
+          "bkt-most-efficient-online-mastery-learning",
+          "+"
+        ],
+        [
+          "problem-counts-by-knowledge-tracing-condition",
+          "~"
+        ],
+        [
+          "bkt-adaptivity-log-practice-allocation",
+          "+"
+        ],
+        [
+          "bkt-adaptivity-tower-building-nonsignificant-trend",
           "~"
         ]
       ]

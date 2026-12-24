@@ -45,5 +45,7 @@ Two intact classes with the same teacher both received cognitive vocabulary stra
 Problems in the article itself, found on checking this page against it: Printed statistics are partly inconsistent: pretest means 47.00 and 47.21 with SDs near 11 and 12 cannot give t = 0.889 (about 0.1), df should be 132 not 134, and an SD of 12.02 around a mean of 47.2 is not possible on a 50-item test scored one point per item. The post-test t is consistent with its table.
 
 ## Related Claims
+
+- [Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement](metacognitive-strategies-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Experimental-group EFL students taught with working memory strategies significantly outperformed control-group students on a vocabulary post-test](wm-strategies-improve-efl-vocabulary-retention.md) — related
 - [A 16-week personalized teaching intervention was associated with significantly higher posttest metacognitive strategy use across planning, monitoring, and evaluation among vocational college students.](personalized-teaching-higher-metacognitive-strategy-use.md) — related

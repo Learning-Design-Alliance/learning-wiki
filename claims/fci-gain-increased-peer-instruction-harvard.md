@@ -46,9 +46,9 @@ Course-level comparison of FCI results across years of the Harvard calculus-base
 
 ## Related Claims
 
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — the general claim this finding bears on, with the studies behind it
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — the general claim this finding bears on, with the studies behind it
 
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 
 - [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](misconceptions-interfere-with-new-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Hake's survey found interactive-engagement courses achieved average normalized gains about two standard deviations greater than traditional courses, with overall gain–pretest correlation of +0.02](hake-ie-gains-two-sd-greater.md) — a broader claim this one bears on
@@ -58,7 +58,7 @@ Course-level comparison of FCI results across years of the Harvard calculus-base
 - [Students in a technology-enhanced modeling physics class scored higher on the FCI than the previous year’s no-technology class](real-time-data-collection-increases-modeling-physics-learning.md) — related
 - [FCI change-score versus pretest-score data from three classes show linear relations at high pretest scores and curving-down at low scores, diagnosable as α- versus γ-process dominance](fci-change-score-curves-diagnose-processes.md) — related
 - [In physics-based courses for non-science majors taught with active-engagement pedagogy, normalized gains were 0.38–0.42 on content tests but 0.06 on a scientific-reasoning test](reformed-pedagogy-content-gains-but-no-reasoning-gains.md) — related
-- [The authors conclude that students in Just-in-Time Teaching courses better understand Newton's Third Law after instruction than students in traditional lecture courses](jitt-better-newtons-third-law-understanding.md) — related
+- [The authors conclude that students in Just-in-Time Teaching courses better understand Newton's Third Law after instruction than students in traditional lecture courses](jitt-newtons-third-law-question-gains.md) — related
 - [Prior flipped-classroom studies report mixed achievement results, with some finding gains and others no significant differences](flipped-classroom-literature-mixed-achievement-results.md) — a broader claim this one bears on
 - [First-year engineering students taught integration through group work did better on integration relative to the rest of the exam than a traditionally taught class, but the difference was not statistically reliable](group-work-higher-integration-performance-ratio.md) — related
 - [The interactive method C significantly improved first-year students' physics knowledge compared with traditional teaching in the 2010 experiment](interactive-method-c-significant-knowledge-gain.md) — related
@@ -123,6 +123,6 @@ Course-level comparison of FCI results across years of the Harvard calculus-base
 - [The integrated teaching methodology outperforms traditional academic lectures in large size classes, though the effect was negligible in the more difficult year](itm-beats-traditional-lectures-lsc.md) — related
 - [PBL produced significantly higher FCI mechanics achievement than traditional instruction in Group Two and Overall, but not in Group One after Bonferroni correction](pbl-fci-achievement-gain-high-school-physics.md) — related
 - [Combining peer discussion with instructor explanation yields larger learning gains than peer discussion alone](pi-instructor-explanation-adds-gains.md) — related
-- [Peer instruction produces larger normalized learning gains on concept inventories than traditional lecture across STEM disciplines](pi-larger-normalized-learning-gains-than-lecture.md) — a broader claim this one bears on
+- [In introductory physics, courses using peer instruction show larger normalized gains on the Force Concept Inventory than traditional lecture courses](pi-larger-normalized-learning-gains-than-lecture.md) — a broader claim this one bears on
 - [Peer teaching yields no significant additional gains in common content knowledge (demonstration and description scores) over conventional instruction](peer-teaching-no-cck-gains.md) — related
 - [Learners in a VR lecture where virtual peers asked pre-generated questions scored higher on an immediate quiz than learners in a passive VR lecture with the same instructor explanations](vr-peer-questioning-quiz-performance.md) — a narrower finding that bears on this claim

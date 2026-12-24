@@ -65,6 +65,8 @@ Same ANCOVA analysis for the sixth instructional unit: the inquiry-based group m
 Problems in the article itself, found on checking this page against it: The F tests print impossible degrees of freedom for n = 305, e.g. F(19,550) and F(41,219); Table 6 gives df = 2. Unit 3 subject matter mean is 60.39 in the tables and 63.39 in the text.
 
 ## Related Claims
+
+- [Inquiry Based Teaching Improves Science Achievement](inquiry-based-teaching-improves-science-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Inquiry-based instruction produces higher argumentation skills than the subject matter approach in secondary agriscience students](inquiry-based-instruction-higher-argumentation-skills-agriscience.md) — related
 - [No significant difference between inquiry-based and subject matter groups on the first unit posttest](no-first-unit-teaching-method-difference.md) — a narrower finding that bears on this claim
 - [Inquiry-based students' scores increased at a faster pace than subject matter students' scores over the twelve-week study](ibi-scores-increased-faster-pace-twelve-weeks.md) — related

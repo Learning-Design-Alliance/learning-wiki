@@ -68,6 +68,8 @@ Problems in the article itself, found on checking this page against it: The Meth
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Cooperative learning with Think-Pair-Share and RoundTable was followed by larger critical thinking gains than traditional teaching in 4th graders, in a two-class quasi-experiment](tps-roundtable-cooperative-learning-critical-thinking-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Nursing students in a class section taught with think-pair-share scored higher at posttest than a comparison section on four of five critical thinking subscales](tps-posttest-subscale-significant.md) — related
 - [Non-traditional teaching methods significantly improve critical thinking dispositions in nursing students compared to control groups](non-traditional-methods-improve-ct-dispositions.md) — a broader claim this one bears on
 - [ACBL participants increased critical thinking test scores significantly more than controls over five-year follow-up](acbl-critical-thinking-gains.md) — related

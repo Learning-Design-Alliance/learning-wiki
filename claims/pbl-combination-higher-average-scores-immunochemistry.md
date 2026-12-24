@@ -43,7 +43,8 @@ Kruskal-Wallis nonparametric analysis of final-exam average scores across Grades
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL+LBL significantly increases knowledge scores compared with LBL alone in Chinese medical education](pbl-lbl-increases-knowledge-scores-china.md) — the general claim this finding bears on, with the studies behind it
 - [Combining PBL with traditional teaching was associated with significantly higher excellent rates and pass rates on the Immunochemistry final exam than the traditional expository model alone](pbl-combination-higher-excellent-pass-rates-immunochemistry.md) — related
 - [Students in the PBL cohorts reported improved logical thinking, self-expression, independent problem-solving, enriched knowledge structure and enhanced teamwork in the teaching-evaluation questionnaire](pbl-questionnaire-ability-improvements-immunochemistry.md) — related

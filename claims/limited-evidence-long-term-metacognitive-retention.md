@@ -55,6 +55,6 @@ A commentary by the author on an earlier paper she co-authored, not a systematic
 - [During collaborative learning, low and high cognition have remarkably long lasting (6 lags) positive effects on themselves, planning induces low cognition which sparks high cognition, and scaffolding does not alter these sequences](statistical-discourse-analysis-regulation-cognition-sequences.md) — related
 - [Evidence on GenAI in chemistry education is concentrated in short-term outcomes, with durable transfer and retention rarely tested](genai-chemistry-evidence-short-term-outcomes.md) — related
 - [Isolated EF interventions show robust near-term EF gains but poor transfer, including to early mathematics](isolated-ef-interventions-poor-transfer.md) — related
-- [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — related
-- [Scaffolding improves learning](scaffolding-improves-learning.md) — related
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](metacognitive-prompts-improve-learning.md) — related
+- [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](scaffolding-improves-learning.md) — related
 - [Bayesian Evaluation and Assessment finds help promotes long-term learning and scaffolds the current problem](bea-help-promotes-learning-and-scaffolding.md) — reports the opposite

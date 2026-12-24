@@ -39,7 +39,7 @@ The review advises that depending on research aims, subgroup analyses or moderat
 ## Claims
 
 - [Most reviewed SEL studies did not test diversity characteristics as moderators, and those that did found inconsistent moderation effects](../claims/sel-moderation-tests-rare-inconsistent.md) [+W]
-- [Program and delivery characteristics moderate SEL effects: implementation quality, duration, skill practice, and delivery agent](../claims/sel-effects-moderators-implementation-delivery.md) [+W]
+- [In a meta-analysis of secondary-school SEL programmes, duration, insight building, practice and whole-staff involvement are associated with larger effects](../claims/sel-effects-moderators-implementation-delivery.md) [+W]
 
 ## Related Strategies
 - 

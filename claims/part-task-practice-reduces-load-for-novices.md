@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.
+title: "Learners new to a complex task tend to rate its load or complexity lower when they study its parts before the whole, with mixed results on tests"
 status: review
 generated:
   by: claude/unspecified
@@ -38,7 +38,7 @@ evidence_strength: moderate
 newest_evidence: 2018
 ---
 
-# Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.
+# Learners new to a complex task tend to rate its load or complexity lower when they study its parts before the whole, with mixed results on tests
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r2` · `q2`–`q3`
@@ -93,6 +93,8 @@ All three studies found some reduction in self-reported load when parts came bef
 - [Working Memory](../learner-variables/working-memory.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Whole practice versus part practice shows no statistically significant difference on procedural performance tests](whole-vs-part-practice-no-significant-difference.md) — the general claim this finding bears on, with the studies behind it
 
 - [Chicago classrooms with high-quality authentic intellectual assignments showed greater one-year ITBS gains than classrooms with low-quality assignments](authentic-assignments-greater-itbs-gains.md) — the general claim this finding bears on, with the studies behind it
 

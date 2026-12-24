@@ -62,8 +62,9 @@ Discussion-section report of the within-group pre/post effect for junior residen
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Four longitudinal studies give no clear answer on whether less experienced users gain more from XR training](novices-benefit-more-from-xr-training.md) — the general claim this finding bears on, with the studies behind it
 - [In a 17-resident pilot, knowledge scores for mechanical ventilation rose significantly after theory plus simulation but not after theory alone, though overall gains did not differ between groups](simulation-benefits-mechanical-ventilation-skills-most.md) — related
 - [After ten training sessions, junior and intermediate groups still scored significantly lower than the senior group](persistent-performance-gap-after-repeated-training.md) — related
 - [Senior trainees scored approximately 30–40% higher than juniors on technical performance measures in simulation studies](senior-junior-technical-performance-gap-simulation.md) — related

@@ -45,6 +45,8 @@ Pre-test/post-test evaluation of 60 11th-semester dental students in the Practic
 Problems in the article itself, found on checking this page against it: The article's text reads the tutor scores as shares of students (93.1%, 88.5%), but Table 5 shows they are mean checklist scores rescaled to 0–100 (11.18 and 10.63 of 12).
 
 ## Related Claims
+
+- [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](argumentation-improves-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [Dental students' knowledge and confidence scores rose significantly from pre-course to post-course for didactic lecture-based and PBL items over a Head and Neck Anatomy course, in one single-group pre-post study](pbl-didactic-short-term-knowledge-confidence-gains.md) — related
 - [Dental students' BLS knowledge scores rose from pre-test to post-test after BLS retraining following a 2-year interval since initial training, in a one-group pre-post study](bls-retraining-increases-knowledge-dental-students.md) — related
 - [Dental undergraduates' ergonomic knowledge scores rose from pre-test to post-test after a microscope-based experiential ergonomics course, in one single-group pre-post study (p < 0.001 for all three knowledge items)](dom-experiential-course-improved-ergonomic-knowledge.md) — related

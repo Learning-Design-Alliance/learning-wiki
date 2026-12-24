@@ -48,7 +48,7 @@ Authors' analysis of the interview transcript, describing valuable habits of min
 - [Mentored inquiry with staged mechanistic sensemaking supports the transition from intuitive to formal equation reasoning](mentored-inquiry-supports-transition-from-intuitive-to-formal-equation-reasoning.md) — related
 - [A single representation can be abstract along one dimension and concrete along another, and concrete for one learner but abstract for another](representation-abstract-one-dimension-concrete-another.md) — related
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — related
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — related
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — related
 - [Many students in a sophomore mechanics class incorrectly insert a minus sign in front of the ma term when setting up a scalar net-force equation.](students-incorrect-minus-sign-ma-term-scalar-equation.md) — related
 - [Pat's explanation of the velocity equation evidenced the Base + Change symbolic form, connecting the whole equation to an intuitive conceptual schema](pat-base-change-symbolic-form.md) — related
 - [SQILab students can recognize limitations of the small-angle model when their precise measurements conflict with class expectations](sqilab-students-recognize-model-limitations.md) — related

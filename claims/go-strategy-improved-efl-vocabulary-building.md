@@ -43,8 +43,9 @@ Quasi-experiment with two intact classes of 51 students each, one class per cond
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching vocabulary through semantic mapping significantly improves EFL learners' overall vocabulary achievement compared with usual vocabulary instruction](semantic-mapping-improves-vocabulary-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Prior research on graphic organizers shows generally positive but not unanimous effects on vocabulary learning](go-prior-research-mixed-positive.md) — a broader claim this one bears on
 - [Ninth-graders taught English reading texts with electronic mind maps (IMindMap) scored higher on a reading comprehension posttest than a class taught the traditional way](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
 - [More students in a class taught with graphic organizers made large vocabulary test gains over a semester than in a class taught traditionally](go-strategy-incremental-vocabulary-growth.md) — related

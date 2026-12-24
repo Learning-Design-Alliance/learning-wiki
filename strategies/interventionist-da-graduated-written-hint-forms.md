@@ -45,7 +45,7 @@ In this study's interventionist DA, the mediator gave every learner the same hin
 ## Claims
 
 - [DA mediation using structured hints raises mean vocabulary scores from 16.94 to 19.26 out of 20.](../claims/da-hints-raise-mean-vocabulary-scores.md) [+W]
-- [Dynamic assessment had a statistically significant immediate effect on EFL reading comprehension, with a large eta squared of 0.215](../claims/dynamic-assessment-immediate-effect-large-eta-squared.md) [+M]
+- [EFL students' reading comprehension scores rose significantly from before to immediately after dynamic assessment (eta squared 0.215), a gain within one group rather than a comparison with a control group](../claims/dynamic-assessment-immediate-effect-large-eta-squared.md) [+M]
 - [University EFL students given five dynamic assessment sessions scored higher in reading comprehension than students in their usual classes on an immediate post-test, in a study without random assignment](../claims/dynamic-assessment-outperforms-non-dynamic-reading-posttest.md) [+M]
 
 ## Related Strategies

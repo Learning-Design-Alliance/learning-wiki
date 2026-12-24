@@ -64,6 +64,8 @@ The comparison between four-member groups and triads was not significant (triads
 Problems in the article itself, found on checking this page against it: Printed Cohen d values cannot be right: girls in four-member groups (M = 1.66, SD = 0.93) vs girls alone (M = 0.13, SD = 0.59) is given d = 0.03, and girls (0.68, SD 0.91) vs boys (0.33, SD 0.45) d = 0.01; phi = 0.0605 also does not fit chi-square = 111.00 with N = 101.
 
 ## Related Claims
+
+- [In engineering and technology courses, small-group learning showed larger average gains over lecture in studies with self-selected or random groups than in those with ability groups, and with groups of three to five than with pairs](group-formation-and-size-moderate-small-group-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Learning gain in a tablet-based biology exercise differed significantly between classes using different discussion group sizes, with the largest gain in the class using four-member groups](four-member-group-size-effect-learning-gain.md) — related
 - [mCSCL effects do not differ significantly by group size, though tetrads show the largest subgroup effect and dyads alone are not significant](mcscl-group-size-moderator.md) — related
 - [Time spent on constructive and interactive learning activities was constant across dyads, triads and tetrads and far higher than for solo trainees](constructive-interactive-time-constant-collaborative-groups.md) — related

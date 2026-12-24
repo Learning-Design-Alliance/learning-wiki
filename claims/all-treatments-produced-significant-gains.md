@@ -47,7 +47,7 @@ Problems in the article itself, found on checking this page against it: Some pri
 
 ## Related Claims
 
-- [Multimedia Principle Improves Learning](multimedia-principle-improves-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](multimedia-principle-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Abstract and concrete animation representations do not differ significantly in middle school students' electricity achievement under any of the five text-representation conditions](abstract-concrete-representation-no-difference.md) — related
 - [A class that read with video, narration and on-screen text gained in macrostructure comprehension after five weeks, while text-only and narrated-text classes did not gain significantly](video-treatment-significant-macs-pre-post-gain.md) — related
 - [Both instructional conditions produced statistically significant pre-test to post-test gains in NOS and SK views, with larger effect sizes in the experimental group](both-conditions-significant-prepost-gains-larger-experimental-effect-sizes.md) — related

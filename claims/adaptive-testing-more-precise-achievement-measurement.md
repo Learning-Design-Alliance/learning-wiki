@@ -45,8 +45,9 @@ Information comparison study (Research Report 77-7) administering conventional a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Alpha of knowledge tests is substantially related to the number of items in the test](knowledge-test-alpha-test-length.md) — the general claim this finding bears on, with the studies behind it
 - [An adaptive mastery testing strategy reduces test length by 30% to 81% while reaching the same mastery decision as the conventional test for 96% of trainees](adaptive-mastery-testing-reduces-length-preserves-decisions.md) — related
 - [The ELA placement test was most precise for students whose scores would place them into developmental courses, with precision declining above the 40th percentile](cmi-ela-test-precision-declines-above-40th-percentile.md) — related
 - [Adaptive testing yields better measurement precision than a fixed-form test of the same length](adaptive-testing-beats-fixed-form-precision-same-length.md) — related

@@ -43,8 +43,9 @@ Replication of Experiment 1 with more experienced first year electrical and mech
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Pretraining learners on a system's key parts and terms before the main lesson improved knowledge and real-world transfer in one VR experiment, and is reported second-hand to improve learning in multimedia studies](pretraining-improves-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Exp1 High Element Interactivity Superiority](exp1-high-element-interactivity-superiority.md)
 - [No performance benefit of isolated-interacting elements instruction for expert learners with conceptual material (Experiment 4)](exp4-no-benefit-expert-learners.md) — possibly the same claim (merge candidate)
 - [A diagram-only format is processed faster than integrated or conventional formats when text is redundant, and integrated formats are processed faster than conventional split-source formats](diagram-only-fastest-redundant-text-exp4.md) — related

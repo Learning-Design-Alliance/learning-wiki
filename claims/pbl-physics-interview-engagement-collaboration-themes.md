@@ -64,6 +64,8 @@ Improved-collaboration theme from the same interview thematic analysis: 'Student
 Problems in the article itself, found on checking this page against it: Printed statistics do not agree with each other: mean gains of 19.9 (SD 9.2) and 6.6 (SD 8.3) with n = 75 give paired t of about 18.7 and 6.9, not 12.35 and 4.56, and the MANOVA F values (4.50 to 6.89) are far too small for the printed effect sizes (0.12 to 0.20) with 150 students.
 
 ## Related Claims
+
+- [IT students randomly assigned to project-based learning in role-balanced teams placed themselves at higher teamwork levels on a Q-sort than traditionally taught students (Cramér's V 0.385–0.430)](pjbl-teamwork-skills-significant-it-students.md) — the general claim this finding bears on, with the studies behind it
 - [The review finds flipped learning, PBL, gamification, and collaborative learning adapted to digital environments produced positive effects on motivation, participation, and transversal competences](flipped-pbl-gamification-collaborative-digital-effects.md) — a broader claim this one bears on
 - [Students cite research skill development, collaboration skills, active learning, and increased motivation as the most beneficial aspects of the PBL-based CRE](cre-open-ended-benefits.md) — related
 - [Over 90% of nursing students agreed that Photovoice combined with team-based learning enhanced motivation, active participation, teamwork, and overall learning experience](photovoice-tbl-high-agreement-motivation-teamwork.md) — related

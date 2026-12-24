@@ -49,6 +49,8 @@ Problems in the article itself, found on checking this page against it: Table 3 
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [PBL intervention has a moderate overall positive effect on critical thinking in higher education (SMD = 0.640, p < 0.001)](pbl-overall-positive-effect-critical-thinking.md) — the general claim this finding bears on, with the studies behind it
 - [English-major sophomores taught with PBL for 12 weeks rated themselves higher on the critical thinking dispositions of analysis, openness and justice than a conventionally taught class did](pbl-improves-analysis-openness-justice-temperament.md) — related
 - [Post-test comparison shows the PBL group significantly outperformed the control group on analysis, openness and justice temperaments and analysis and interpretation skills](pbl-posttest-group-differences.md) — related
 - [Cooperative learning gains were large for observation and interpretation but small for analysis in 4th graders](cooperative-learning-skill-specific-ct-gains.md) — related

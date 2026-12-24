@@ -63,8 +63,9 @@ WWC-calculated findings table for the Castleman et al. (2014) domain: adjusted m
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Comprehensive, integrated advising interventions improve progression, academic achievement, and postsecondary degree attainment for postsecondary students](comprehensive-integrated-advising-improves-persistence-and-degree-attainment.md) — the general claim this finding bears on, with the studies behind it
 - [ASAP likely increases credit accumulation and persistence rates](asap-increases-credit-accumulation-persistence.md) — related
 - [FLIGHT may increase college enrollment among disadvantaged students, with 97% of the FLIGHT group versus 83% of the comparison group enrolling in college](flight-potentially-positive-college-enrollment.md) — related
 - [First year experience courses show potentially positive effects on credit accumulation, with two of three qualifying studies showing statistically significant positive retention effects and one showing no significant effect](fye-courses-potentially-positive-credit-accumulation.md) — related

@@ -41,6 +41,20 @@ Simple blind randomized clinical trial in which 24 professionals (12 per arm) we
 
 > "The two debriefing strategies increased the technical and behavioral neonatal resuscitation skills of the participants, without one being superior to the other. The coefficient of the difference in the compliance percentage between the two types of debriefing was − 3.6% (95% CI − 13.77% to 6.47%)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does adding video of the performance to a debrief improve what learners gain over talking it through?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 review), `q2`–`q3`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Gamboa Oscar Andrés 2018](https://doi.org/10.1186/s13104-018-3831-6) | q3 · causal · r2 | i? | this claim |
+| [Gökduman Keleş Mine; Göçmez Sema 2026](https://doi.org/10.1111/nicc.70603) | q3 · causal · r2 | i? | [Personalised video-assisted feedback does not significantly improve theoretical knowledge ](personalised-video-feedback-knowledge-not-significant.md) (supports) |
+| [Sabery Mahdieh 2026](https://doi.org/10.1186/s12873-026-01553-4) | q2 · review · r2 | i? | [Adding video to verbal debriefing gave mixed results in resuscitation training: faster ski](video-plus-verbal-feedback-enhances-retention.md) (qualifies) |
+| [Odongkara B 2020](https://doi.org/10.1080/16549716.2020.1743496) | q3 · causal · r2 | i? | [Adding video-debriefing to standard HBB training improved competence retention over 6 mont](video-debriefing-improved-hbb-competence-retention-6-months.md) (counts against); [Adding video-debriefing to standard HBB training improved combined knowledge-and-skills (c](video-debriefing-improved-hbb-competence-attainment.md) (counts against) |
+| [León-Campos Álvaro 2025](https://doi.org/10.1155/jonm/5598639) | q2 · causal · r1 | i? | [Quantitative self-assessment scores of nursing students in simulated mental health scenari](vad-quantitative-self-assessment-no-difference.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

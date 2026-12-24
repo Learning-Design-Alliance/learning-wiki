@@ -43,8 +43,9 @@ Generalized linear mixed model (SAS Proc GLIMMIX) over all high-relatedness-grou
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The argument that retrieval practice effects do not occur with materials high in element interactivity is contested, and the chapter judges its research base not convincing](whether-element-interactivity-limits-retrieval-practice-effects-is-contested.md) — the general claim this finding bears on, with the studies behind it
 - [Retrieval practice with feedback improves 24-hour cued recall more than restudy, and high semantic relatedness raises overall accuracy, but the Training Task × Relatedness ANOVA interaction is non-significant](testing-effect-robust-relatedness-anova-interaction-null.md) — related
 - [Cumulative distribution analysis shows the dual-memory model systematically overpredicts test performance at all restudy levels for high-relatedness pairs, ruling out a participant-level ceiling effect](cumulative-distribution-overprediction-high-relatedness.md) — reports the opposite
 - [Model-based analysis shows the relative efficacy of testing is reduced for highly related word pairs, with the dual-memory model overpredicting test performance only in the high-relatedness group](retrieval-efficacy-reduced-high-relatedness-model-fit.md) — reports the opposite

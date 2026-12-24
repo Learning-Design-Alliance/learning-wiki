@@ -63,8 +63,9 @@ Wilcoxon signed-rank test on flow map correctness parameter (misconception rate)
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A theoretical review of earlier behavioural and brain-imaging work argues that learning science suppresses earlier intuitions rather than replacing them](alternative-conceptions-persist-coexist.md) — the general claim this finding bears on, with the studies behind it
 - [Experimental-group students taught with concept cartoons showed significant gains on all four flow map parameters, including correctness (misconception reduction)](concept-cartoons-improve-all-flowmap-parameters.md) — related
 - [Neither group showed a statistically significant pre-to-post change in Force and Motion misconceptions over the five-week unit](no-significant-prepost-fmct-change-either-group.md) — related
 - [Concept-association tests analyzed with multidimensional scaling reflect the respondent's cognitive structure and its changes after instruction](tanc-mds-reflects-cognitive-structure-changes.md) — related

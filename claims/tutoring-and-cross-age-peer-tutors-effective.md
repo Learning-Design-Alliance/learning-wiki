@@ -48,7 +48,7 @@ Design Principle 5 section, a narrative synthesis, states that "tutoring can be 
 ## Related Claims
 - [Tutoring benefits both tutors and tutees](peer-tutoring-improves-achievement.md) — a broader claim this one bears on
 - [Peer-assisted learning interventions improve achievement for elementary students](peer-assisted-learning-improves-achievement.md) — related
-- [Structured Peer Tutoring Outperforms Unstructured](structured-peer-tutoring-outperforms-unstructured.md) — related
+- [School tutoring programmes that are more structured tend to show larger achievement effects than less structured ones](structured-peer-tutoring-outperforms-unstructured.md) — related
 - [Human tutoring has a medium effect over no tutoring, and one small study found no reliable difference in learning when tutors only prompted students instead of explaining and giving feedback](tutoring-effectiveness-comes-from-scaffolding-and-feedback.md) — related
 - [The review reports that college tutors who espoused a malleable view of intelligence to their tutees improved their own academic performance, with benefits for tutees as well](tutor-espousing-malleable-intelligence-gains.md) — related
 - [Cross-age tutoring produces a small-to-moderate positive effect on academic outcomes for both tutors and tutees](cross-age-tutoring-positive-academic-effects-both-roles.md) — a narrower finding that bears on this claim

@@ -43,8 +43,9 @@ Quasi-experimental study of 37 Florida secondary agriculture students using inta
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](argumentation-improves-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [Students taught with argumentation-infused modules scored significantly lower on content knowledge achievement than controls](argumentation-infusion-lower-content-knowledge-achievement.md) — reports the opposite
 - [Argumentation-infused modules produced better team sales scenario performance but no advantage on individual sales call or overall team score](argumentation-infusion-team-sales-scenario-advantage-only.md) — related
 - [Inquiry-based instruction produces higher argumentation skills than the subject matter approach in secondary agriscience students](inquiry-based-instruction-higher-argumentation-skills-agriscience.md) — related

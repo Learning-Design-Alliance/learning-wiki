@@ -60,6 +60,21 @@ Effect-size estimation from the 10 controlled studies with sufficient data (n = 
 
 > "For all assessment in those studies, the mean effect size was 0.73 (median = 0.61, SD = 0.71). When we took the average effect size for each study first, in order to avoid pseudoreplication, the mean effect size decreased to 0.62 (median = 0.40, SD = 0.76)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do inquiry labs improve learning and views of experimenting over step-by-step traditional labs?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (4 causal, 1 quant-synthesis, 1 qualitative), `q2`–`q3`, 2 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Beck Christopher 2014](https://doi.org/10.1187/cbe.13-12-0245) | q3 · quant-synthesis · r1 | i?; i2 | this claim |
+| [Tuba Demircioglu 2015](https://doi.org/10.12738/estp.2015.1.2324) | q2 · causal · r2 | i3 | [ADI-based laboratory instruction improves academic achievement in geometrical optics more ](adi-lab-instruction-improves-optics-achievement.md) (supports) |
+| [Grissom 2015](https://doi.org/10.5408/14-050.1) | q3 · causal · r2 | i? | [Students in revised higher-inquiry rock and mineral laboratory sections scored significant](higher-inquiry-labs-improve-postlab-scores.md) (qualifies) |
+| [Cole Walsh 2019](https://doi.org/10.1119/perc.2018.pr.walsh) | q2 · causal · r1 | i? | [SQI-lab students improve on all but one PLIC question while traditional-lab students impro](sqi-gains-across-plic-questions.md) (supports) |
+| [Doucette 2019](https://doi.org/10.1119/perc.2018.pr.doucette) | q2 · qualitative · r2 | i? | [Post-course E-CLASS scores were indistinguishable from national norms, indicating the cook](mixed-inquiry-cookbook-labs-no-gain-over-national-norms.md) (counts against) |
+| [Danny Doucette 2022](https://doi.org/10.1139/cjp-2021-0121) | q2 · causal · r1 | i? | [RealTime Physics inquiry-based labs without reflection questions did not significantly cha](rtp-inquiry-lab-no-e-class-difference.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

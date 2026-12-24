@@ -45,6 +45,8 @@ Moderator analysis by education level (preschool, primary, secondary, high schoo
 Problems in the article itself, found on checking this page against it: Attitude result is inconsistent: abstract and discussion give d = 0.16 'significant', the findings print 'ES = 0.6' with a 95% CI of -0.20 to 0.52, which includes zero. The publication-status test (QB = 3.97, two groups) is printed with p = 0.70, but Q = 3.97 on 1 df gives p of about .046.
 
 ## Related Claims
+
+- [The effect of cooperative learning did not differ statistically by teaching style, outcome type, publication quality, bias status, or report type](cooperative-learning-nonsignificant-moderators.md) — the general claim this finding bears on, with the studies behind it
 - [The effect of computer-based teaching on academic success differs significantly by grade level, with the largest effect in secondary schools (ES = 1.31) and the smallest in primary schools (ES = .66)](cbt-effect-differs-by-grade-level-secondary-largest.md) — related
 - [The effect of digital technology-assisted STEM education on academic achievement differs significantly by education level, largest at high school and smallest at primary school](stem-digital-effect-varies-by-education-level.md) — related
 - [School level significantly moderates effects: AI-enabled personalized STEM education is more effective in junior and senior high school than in kindergarten](school-level-moderates-ai-stem-effects.md) — related

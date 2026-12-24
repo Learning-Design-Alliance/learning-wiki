@@ -43,11 +43,12 @@ Quasi-experimental evaluation with no randomisation. Pupils tutored in both Year
 
 ## Discussion
 
-
 ## Learner Variables
 - [Socioeconomic Status](../learner-variables/socioeconomic-status.md) — moderator: an instructional effect differs by group
 
 ## Related Claims
+
+- [Targeted school-based interventions have positive short-term effects on standardised reading and mathematics tests for K-6 students with or at risk of academic difficulties](targeted-k6-interventions-positive-short-term-effects.md) — the general claim this finding bears on, with the studies behind it
 - [School staff saw Tutor Trust tuition as most effective when tutors had strong teaching skills and subject knowledge, engaged pupils and pitched sessions appropriately](tutor-quality-perceived-driver-of-tuition-impact.md) — related
 - [One year after tutoring, full-sample Air Tutors participation shows no statistically significant impact on statewide math assessment scores](air-tutors-full-sample-no-long-term-impact.md) — related
 - [GCSE pupils tutored in English by the Tutor Trust scored lower in GCSE English than comparison pupils (−0.16), but the groups were not randomised and the report does not attribute the gap to the tuition](tutor-trust-english-gcse-lower-not-attributable.md) — related

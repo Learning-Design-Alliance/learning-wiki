@@ -50,4 +50,4 @@ Hierarchical linear modeling across the three lab courses found rotating role ti
 - [Splitting roles shows the strongest negative effect on attitudes, statistically significant for self-efficacy, perceived agency, and recognition](splitting-roles-negative-attitudes.md) — related
 - [Attitudinal outcomes did not differ significantly between roles across most studies, with isolated exceptions in self-efficacy and 3-month perceived learning transfer](attitudinal-outcomes-mostly-null-exceptions.md) — a broader claim this one bears on
 - [Student scores increase from pre- to post-survey on all outcome constructs, with ceiling effects on self-efficacy and perceived agency](pre-post-gains-all-constructs-ceiling.md) — related
-- [Across Kirkpatrick Levels 1 and 2, most studies found no statistically significant differences between observer and active participant roles in simulation-based education](observer-vs-active-role-mostly-no-difference-kirkpatrick-1-2.md) — related
+- [A systematic review of 15 healthcare simulation studies compares what active participants and observers learn](observer-vs-active-role-mostly-no-difference-kirkpatrick-1-2.md) — related

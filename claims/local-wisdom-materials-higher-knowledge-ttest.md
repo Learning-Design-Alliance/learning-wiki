@@ -43,8 +43,9 @@ One-semester implementation (August–December 2017) with experimental and contr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A 1993 case-study paper on culturally aware teachers asserts, without data of its own, that instruction incorporating students' life experiences, language and skills improves academic performance](incorporating-home-culture-improves-academic-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Experimental classes taught with local-wisdom-based social studies materials scored higher on social attitudes than control classes after one semester](local-wisdom-materials-higher-social-attitude-ttest.md) — related
 - [A local-wisdom-based social studies learning model is judged feasible by expert panels, with CVR > 0 on every assessed item](local-wisdom-model-expert-feasibility-cvr.md) — related
 - [PBSL based on the local wisdom of gugur gunung produced significantly higher environmental concern scores than conventional learning](pbsl-gugur-gunung-environmental-concern-effect.md) — related

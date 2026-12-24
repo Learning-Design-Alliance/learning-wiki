@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Prior research on the writers' workshop reports mixed writing progress from pre-test to post-test in one uncontrolled pre-post study, including progress among many students but not struggling writers"
-description: "Prior research on the writers' workshop reports mixed writing progress from pre-test to post-test in one uncontrolled pre-post study, including progress among many students but not struggling writers"
+title: "A literature review reports that the writers' workshop let many students progress in writing while struggling writers, unable to manage its independence, did not"
+description: "A literature review reports that the writers' workshop let many students progress in writing while struggling writers, unable to manage its independence, did not"
 id: writers-workshop-evidence-contradictory-struggling-writers
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: 1
 ---
 
-# Prior research on the writers' workshop reports mixed writing progress from pre-test to post-test in one uncontrolled pre-post study, including progress among many students but not struggling writers
+# A literature review reports that the writers' workshop let many students progress in writing while struggling writers, unable to manage its independence, did not
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The literature review reports that, in one uncontrolled pre-post study, many students progressed in writing from pre-test to post-test while struggling writers did not progress. [→ Anies Al-Hroub 2019](#anies-al-hroub-2019)
+`q1 i?` The literature review reports an earlier study in which many students progressed well with the writers' workshop while struggling writers did not progress. [→ Anies Al-Hroub 2019](#anies-al-hroub-2019)
 
 ## Evidence
 
@@ -43,4 +43,6 @@ Narrative review of L1 and L2 writers' workshop studies. The review attributes t
 Problems in the article itself, found on checking this page against it: The article contradicts itself on mechanics: Table 1 marks the pre-post gain significant at p < .01, the discussion says the improvement was not significant.
 
 ## Related Claims
+
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
 -

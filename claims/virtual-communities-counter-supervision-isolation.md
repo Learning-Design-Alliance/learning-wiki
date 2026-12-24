@@ -49,7 +49,7 @@ Conclusion drawn from the study's consultations and implementation case study; t
 
 ## Related Claims
 
-- [Online learning communities do not simply emerge; they must be designed for and scaffolded through teaching and assessment activities](online-communities-must-be-designed-and-scaffolded.md) — the general claim this finding bears on, with the studies behind it
+- [Authors of one case study argue that online learning communities need to be designed for and scaffolded through teaching and assessment activities](online-communities-must-be-designed-and-scaffolded.md) — the general claim this finding bears on, with the studies behind it
 
 - [An adult-education market report, citing a 2014 Department of Labor synthesis, states that cohort membership contributes to adult learners' skill development and persistence](cohort-support-improves-adult-persistence.md) — the general claim this finding bears on, with the studies behind it
 - [From a survey of 28 honours students' perceptions, one author concludes that active participation in a community matters more for learning than mere membership](active-participation-beats-mere-membership-for-learning.md) — related

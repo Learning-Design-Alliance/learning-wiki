@@ -43,8 +43,9 @@ Randomized controlled trial: 181 junior-year medical undergraduates were randomi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a low-certainty meta-analysis of 44 studies with very high heterogeneity (I² = 98%), undergraduate health professional students in flipped classes score higher than those in traditional classes (SMD = 0.57)](flipped-classroom-improves-academic-performance-hpe.md) — the general claim this finding bears on, with the studies behind it
 - [Students at a hospital using repeated 5-minute reversed-classroom ECG workshops gained more in ECG interpretation scores over 5 weeks than students at two hospitals giving a single 2-hour lecture course](reversed-classroom-workshops-beat-lecture-ecg.md) — related
 - [First-year nursing students taught with a flipped classroom scored significantly higher on knowledge post-test and persistence tests than students taught by traditional lecture](fcm-higher-knowledge-posttest-persistence-nursing.md) — a broader claim this one bears on
 - [Undergraduate medical students taught acute coronary syndrome with combined PBL, MDT, and flipped classroom methods scored higher on a theoretical exam than students taught by traditional didactic lectures](pbl-mdt-flipped-higher-theoretical-exam-scores-acs.md) — related

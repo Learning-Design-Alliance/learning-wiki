@@ -48,7 +48,7 @@ Friedman test comparison of repeated rope measurements across the three time poi
 - [Laparoscopic novices trained on a 3D setup complete basic box-trainer tasks significantly faster than novices trained on a 2D-4 K setup](3d-faster-than-2d4k-novice-laparoscopy-speed.md) — related
 - [A moulded rubber TEP box trainer programme produced higher composite operative scores (P = 0.01) and suggested transfer of skills to real operations](box-trainer-tep-transfer-operative-practice.md) — related
 - [Mixed-reality feedback condition did not significantly affect novices' visual attention or mental workload during laparoscopic training](mr-feedback-no-significant-effect-attention-workload.md) — related
-- [Simulation-based training translates laparoscopic surgical skills to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — related
+- [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — related
 - [Most studies in a review found that simulation-based training shortened laparoscopic performance time in the operating room or on a porcine model](simulation-training-improves-performance-time.md) — related
 - [Box-trainer training improved veterinary novices' scores on all box laparoscopic tasks from pretraining to post-training assessment](box-training-improved-all-box-task-scores.md) — reports the opposite
 - [In a small trial, box-trained students matched VR-trained students on three of four VR tasks, while VR-trained students scored lower on every box task, suggesting that skills transferred from box to VR but not back](box-skills-transferred-to-vr-not-vice-versa.md) — related

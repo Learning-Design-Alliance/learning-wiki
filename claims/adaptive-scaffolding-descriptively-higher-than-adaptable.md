@@ -41,6 +41,19 @@ Meta-analysis of N = 143 studies coded for scaffolding personalization; Table 1 
 
 > "While the differences in the effect sizes between strategies did not reach statistical significance (p > .05), descriptive values indicate that adaptable scaffolding seems to be in general slightly less beneficial than adaptive scaffolding"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Should the system or the learner decide how support and difficulty are adjusted?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (2 causal, 1 quant-synthesis, 1 review), `q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Chernikova 2025](https://doi.org/10.1016/j.edurev.2024.100662) | q2 · quant-synthesis · r? | i? | this claim |
+| [Anan Schütt 2024](https://doi.org/10.1145/3636555.3636876) | q2 · causal · r2 | i? | [No significant difference in learning gain, flow, or perceived difficulty between predefin](difficulty-adjustment-methods-no-difference-open-ended-task.md) (supports) |
+| [Ali Darzi 2021](https://doi.org/10.2196/25771) | q2 · causal · r1 | i? | [Five ways of adjusting an exercise game's difficulty, from player-controlled to physiology](difficulty-adjustment-methods-exergame-motivation-flow-no-difference.md) (supports) |
+| [Slava Kalyuga 2010](https://doi.org/10.1007/s10648-010-9132-9) | q2 · review · r2 | i? | [Shared control combined with high task variability improved transfer, while system control](shared-control-variability-transfer-interaction.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -43,8 +43,9 @@ The article's framing statement, offered without reported data in the available 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Type III students tend to do well in classrooms whose norms match their family and peer worlds, and are often less successful where they do not](hazardous-crossing-classroom-congruence.md) — the general claim this finding bears on, with the studies behind it
 
 - [Immersion and submersion programs differ socioculturally, communicating success versus failure to children](immersion-submersion-sociocultural-contrast.md) — related
 - [An essay extending sociocultural theory to gifted education, citing Ford (2003), attributes the underrepresentation of culturally and linguistically diverse students in gifted education to identification measures biased toward another cultural background](culturally-diverse-underrepresentation-biased-measures.md) — related

@@ -43,8 +43,9 @@ Thematic finding on dynamics of feedback relationships: candidates reported "str
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback valence affects post-task self-efficacy, challenge, and threat: negative feedback lowers self-efficacy and challenge and raises threat (Experiments 1 and 2)](feedback-valence-affects-self-efficacy-challenge-threat.md) — the general claim this finding bears on, with the studies behind it
 - [Feedback perceived as strongly negative can evoke emotional responses including anger and discouragement, and may have detrimental consequences such as decreased motivation and reduced performance](negative-feedback-emotional-responses-detrimental-consequences.md) — a broader claim this one bears on
 - [Fear of embarrassment and lack of psychological safety reduce nursing students' participation and retention in active learning activities](psychological-safety-barrier-active-learning-nursing.md) — related
 - [Supervisors, through their engagement or disengagement with feedback, controlled candidates' progress and access to standards in PhD supervision](supervisors-control-standards-access-through-feedback-engagement.md) — related

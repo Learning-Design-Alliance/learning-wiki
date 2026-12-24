@@ -15,7 +15,7 @@ grain_size: program, school
 # Positive Behavioral Interventions And Supports
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 53 claims (36 for, 14 mixed, 3 against) · 40 studies (22 causal, 7 quant-synthesis, 7 review, 2 theoretical, 1 associational, 1 design), `q1`–`q4` · 11 of 40 report an effect size · 46 claims rest on one study
+> **Evidence** · 53 claims (37 for, 13 mixed, 3 against) · 39 studies (21 causal, 7 quant-synthesis, 7 review, 2 theoretical, 1 associational, 1 design), `q1`–`q4` · 11 of 39 report an effect size · 46 claims rest on one study
 
 ## Description and scope
 
@@ -112,6 +112,10 @@ Do not read a fall in suspensions in one school after adoption as an effect of P
 
 - *Does school-wide PBIS reduce office discipline referrals and exclusions compared with schools not running it?* [SWPBIS reduces the odds of receiving an office discipline referral](../claims/swpbis-reduces-office-discipline-referrals.md) [+M]
 - *Does PBIS reduce students' problem behaviour and raise prosocial behaviour, as teachers rate it?* [SWPBIS produces a very small reduction in teacher-rated aggressive and disruptive behavior among elementary school children over 4 years (ES = 0.12)](../claims/swpbis-reduces-disruptive-behavior.md) [+M]
+- *Does a school-wide or class-wide behaviour programme raise reading and mathematics scores?* [SWPBIS training showed no significant effect on school-level third- and fifth-grade math and reading proficiency gains](../claims/swpbis-no-significant-achievement-effect.md) [~M]
+- *Do school programmes of any kind reduce suspension and exclusion?* [School-based interventions produce a small but statistically significant reduction in school exclusion](../claims/school-based-interventions-small-significant-reduction-exclusion.md) [+M]
+- *Does an intensive school-and-home programme for individual children with serious behaviour problems reduce those problems?* [Tertiary First Step reduces teacher- and parent-rated problem behavior relative to a comparison group](../claims/tertiary-first-step-reduces-problem-behavior.md) [+M]
+- *Once trained, do schools put PBIS into practice as designed?* [Schools trained in SWPBIS implement the model with high, sustained fidelity on the School-Wide Evaluation Tool](../claims/swpbis-training-high-fidelity-set.md) [+M]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -130,7 +134,7 @@ Do not read a fall in suspensions in one school after adoption as an effect of P
 Claims the earlier page cited that are not part of the model above, and claims found while converting it.
 
 - [Belonging interventions improve outcomes.](../claims/belonging-interventions-improve-outcomes.md) [+M] — brief belonging exercises at college entry; the earlier page used it for school climate. It bears on PBIS only by analogy.
-- [Implementation level was not significantly associated with most student and staff climate outcomes or any administrative outcomes](../claims/implementation-not-associated-most-outcomes.md) [-W] — about trauma-engaged practices in Alaska schools, not PBIS; associational. It bears on this page only as a caution that implementation level and outcomes may not move together.
+- [In Alaska schools, how fully trauma-engaged practices were implemented was not significantly associated with most student climate outcomes, or with any staff climate or administrative outcomes](../claims/implementation-not-associated-most-outcomes.md) [-W] — about trauma-engaged practices in Alaska schools, not PBIS; associational. It bears on this page only as a caution that implementation level and outcomes may not move together.
 - [A narrative review asserts that behaviourist reinforcement methods are very effective in creating positive behaviour](../claims/behaviorist-reinforcement-effective-positive-behavior.md) [+W] — a second-hand assertion; it does not bear as evidence.
 - [SW-PBIS implementation showed no statistically significant longitudinal effects on elementary and middle school academic achievement in Minnesota](../claims/swpbis-no-significant-academic-achievement-effects-minnesota.md) [~W] — attached 2026-11-03 from Ryoo et al. (2018), which proposed "SW-PBIS implementation should be integrated with other school reform initiatives to improve academic outcomes"; tests this page's relationship.
 
@@ -151,7 +155,6 @@ This pattern is scoped to a school-wide, tiered system of taught and acknowledge
 - [Studies of gamified virtual reality report positive changes in student attitude and behavior and in cognitive development, but few examined social-emotional or physical development](../claims/gamified-vr-positive-changes-attitude-behavior-development.md) [+W]
 - [TIPS-trained teams more often documented reductions in out-of-school suspensions at follow-up](../claims/tips-pd-oss-reduction.md) [+W]
 - [TIPS-trained teams more often documented reductions in office discipline referrals at follow-up than waitlist teams, a difference no longer present once the waitlist teams were also trained](../claims/tips-pd-odr-reduction.md) [+W]
-- [Challenge the Gap showed no overall attainment benefit in the 49 schools that paid for a second year, compared with matched schools](../claims/ctg-no-additional-benefit-second-year.md) [~W]
 - [No significant pre–post changes in office discipline referrals occurred in the full sample following school-wide professional development](../claims/no-prepost-odr-change-full-sample.md) [~W]
 - [SW-PBIS showed no significant effect on school-level suspension rates in Minnesota](../claims/swpbis-no-significant-suspension-rate-effects.md) [-W]
 - [Teachers preferred positive-reinforcement strategies over mild punishment and valued class-wide, time-saving interventions](../claims/teacher-preferences-positive-reinforcement-and-feasibility.md) [+W]
@@ -241,7 +244,7 @@ Program or whole school — PBIS is designed as a school-wide system, not a clas
 
 - None identified — though evidence for academic gains is weaker than for behavioral outcomes [~M]
 - [No significant differences in in-school suspensions or students with only one OSS emerged across the four PBIS fidelity conditions during 2020–21](../claims/pbis-tier1-fidelity-no-effect-pandemic-disciplinary-exclusions.md) [-W]
-- [Implementation level was not significantly associated with most student and staff climate outcomes or any administrative outcomes](../claims/implementation-not-associated-most-outcomes.md) [-W]
+- [In Alaska schools, how fully trauma-engaged practices were implemented was not significantly associated with most student climate outcomes, or with any staff climate or administrative outcomes](../claims/implementation-not-associated-most-outcomes.md) [-W]
 
 ## Design
 

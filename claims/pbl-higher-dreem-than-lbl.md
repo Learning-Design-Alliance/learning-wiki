@@ -88,6 +88,8 @@ The meta-analysis pooled Chinese courses taught one way or the other, while the 
 
 ## Related Claims
 
+- [PBL is superior to conventional instruction for skill development and for satisfaction of students and teachers](pbl-superior-skill-development-satisfaction.md) — the general claim this finding bears on, with the studies behind it
+
 - [PBL outperformed LBL on all five DREEM subscales, including perceptions of teachers and social self-perceptions](pbl-favors-all-dreem-subscales.md)
 - [Evidence for PBL's DREEM advantage comes from six small Chinese RCTs with randomization and blinding weaknesses](pbl-dreem-evidence-limited-chinese-rcts.md) — related
 - [PBL-based teaching yields higher practical-skills assessment scores than LBL in Chinese standardized residency training](pbl-higher-practical-skills-chinese-srt.md) — related

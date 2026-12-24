@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Metacognitive prompts improve learning
+title: "In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies"
 status: review
 generated:
   by: claude/unspecified
@@ -29,11 +29,11 @@ sources:
     rigour: 2
 ---
 
-# Metacognitive prompts improve learning
+# In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 quant-synthesis `r?`, 1 review `r2` · `q3`–`q4` · `i2` medium
-> **Currency** · newest study 2022 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 Prompts that direct learners' attention to planning, monitoring, and evaluating their own thinking can improve learning outcomes, particularly when embedded in structured learning tasks.
 
@@ -66,7 +66,7 @@ A systematic review of 35 studies of approaches to support self-regulated learni
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do planning, monitoring and evaluation prompts help, and which ones?* This table gathers the studies behind this claim and the 14 narrower claims that bear on it: **8 distinct studies** (2 review, 2 associational, 2 causal, 1 quant-synthesis, 1 theoretical), `q1`–`q4`, 3 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do planning, monitoring and evaluation prompts help, and which ones?* This table gathers the studies behind this claim and the 24 narrower claims that bear on it: **17 distinct studies** (10 causal, 3 review, 2 associational, 1 quant-synthesis, 1 theoretical), `q1`–`q4`, 6 of 17 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -78,6 +78,15 @@ A systematic review of 35 studies of approaches to support self-regulated learni
 | [Sander de Jong 2026](https://doi.org/10.48550/arxiv.2609.27726) | q1 · theoretical · r2 | i? | [Repeated reflective prompts may habituate, so scaffolding can replace rather than strength](reflective-scaffolding-habituation-deskilling.md) (qualifies) |
 | [Nückles 2020](https://doi.org/10.1007/s10648-020-09541-1) | q3 · review · r2 | i? | [Combining cognitive and metacognitive prompts optimizes germane processing; metacognitive ](combine-cognitive-metacognitive-prompts.md) (qualifies); [Prompting metacognitive strategies before cognitive strategies improves strategy quality a](metacognitive-first-prompt-sequence.md) (supports); [Strategy prompts strongly increase learners' use of the prompted strategies, and the effec](strategy-prompts-increase-strategy-use-mediated-outcomes.md) (supports) |
 | [Dana Opre 2023](https://doi.org/10.35923/jes.2023.2.16) | q2 · causal · r1 | i?; i0 | [Cognitive prompts activating deep learning strategies produce a marginally significant imm](deep-prompts-marginal-immediate-exam-advantage.md) (qualifies); [A marginal exam advantage for deep-processing over shallow-processing prompts was gone at ](deep-prompt-advantage-fades-at-follow-up.md) (qualifies) |
+| Lee 2008 | q3 · causal · r2 | i? | [Generative learning strategy prompts with metacognitive feedback yield higher self-regulat](prompts-metacognitive-feedback-beat-tools-alone-generative-learning.md) (supports) |
+| [Damien S. Fleur 2021](https://doi.org/10.1038/s41539-021-00089-5) | q2 · review · r3 | i? | [Metacognitive prompts foster metacognitive strategy use and improve transfer performance, ](metacognitive-prompts-transfer-effects.md) (supports) |
+| [Nadja Gentner & Tina Seufert 2020](https://doi.org/10.1007/s11409-020-09227-7) | q3 · causal · r2 | i? | [Cognitive and metacognitive prompts did not increase self-reported online strategy use, th](prompts-no-effect-strategy-use-outcomes-hypermedia.md) (counts against); [The hypothesised mediation of prompt effects on self-efficacy via strategy use was not con](strategy-mediation-of-prompt-self-efficacy-not-confirmed.md) (counts against) |
+| [Rebecca Pape 2026](https://doi.org/10.1016/j.learninstruc.2025.102294) | q2 · causal · r2 | i? | [Metacognitive prompting did not significantly support young learners’ recall learning perf](prompting-no-recall-performance-effect.md) (counts against) |
+| [Molenaar 2010](https://doi.org/10.1007/s11251-010-9154-1) | q3 · causal · r2 | i0 | [Metacognitive scaffolding had no significant effect on individual domain knowledge (recall](scaffolding-no-domain-knowledge-effect.md) (counts against) |
+| [Molenaar 2011](https://doi.org/10.1007/s11412-011-9130-z) | q3 · causal · r2 | i? | [Metacognitive avatar scaffolds increase students' proportion of metacognitive activities, ](scaffolds-increase-metacognitive-activities-equally.md) (qualifies) |
+| [Sonnenberg 2015](https://doi.org/10.18608/jla.2015.21.5) | q3 · causal · r? | i2 · medium effect, d = 0.44 | [Metacognitive prompts increase metacognitive learning events during a computer-based learn](metacognitive-prompts-increase-metacognitive-learning-events.md) (supports) |
+| [Omarchevska 2022](https://doi.org/10.1007/s10648-021-09652-3) | q3 · causal · r3 | i0 | [Adding metacognitive prompts to video modeling examples yields no added benefit for inquir](metacognitive-prompts-no-added-benefit-video-modeling.md) (counts against) |
+| [Meier 2024](https://doi.org/10.1007/s11251-023-09651-7) | q3 · causal · r2 | i? | [Lower-prior-knowledge apprentices gained more self-efficacy with retrospective prompts, wh](prior-knowledge-moderates-prompt-direction-self-efficacy.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -103,12 +112,12 @@ A systematic review of 35 studies of approaches to support self-regulated learni
 - [Chunking reduces working memory load](chunking-reduces-working-memory-load.md) — relevant to when prompts fit within available working-memory capacity
 - [Self-regulated learning](../theories/self-regulated-learning.md) — the theoretical framework in which metacognitive prompting sits
 - [Reflective Practice Improves Outcomes When Structured](reflective-practice-improves-outcomes-when-structured.md) — related
-- [Scaffolding improves learning](scaffolding-improves-learning.md) — related
+- [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](scaffolding-improves-learning.md) — related
 - [Metacognitive strategy instruction, which includes comprehension monitoring, improves academic performance by a medium amount, and in one non-randomised study comprehension-monitoring training raised low achievers' reading scores](self-monitoring-comprehension-improves-learning.md) — related
 - [Metacognitive activity alone does not equate to effective regulation; unaccompanied metacognitive processes may be counterproductive](metacognitive-alone-not-effective-regulation.md) — related
 - [AI feedback supports or undermines self-regulated practice depending on whether it supports or substitutes for internal monitoring](ai-feedback-support-or-dependence-self-regulation.md) — related
 - [Theory-guided five-step prompting of AI interaction improves open-ended explanation performance in construction education review, while unprompted AI access alone does not](structured-prompting-improves-open-ended-ai-learning.md) — a narrower finding that bears on this claim
-- [Scaffolding's effect did not vary by customization (fading/adding), change logic, or scope, and motivation scaffolds alone showed no significant effect](scaffolding-design-features-no-moderation.md) — related
+- [In a meta-analysis of scaffolding, motivation scaffolds were the only type whose effect on learning was not significantly greater than zero](scaffolding-design-features-no-moderation.md) — related
 - [Combining cognitive and metacognitive prompts optimizes germane processing; metacognitive prompts alone help only when remedial planning is prompted and remediation is possible](combine-cognitive-metacognitive-prompts.md) — related
 - [Cognitive and metacognitive prompts in learning journals helped early in a term but became detrimental by its end; adaptive fading-out mitigated this](expertise-reversal-writing-journal-prompts-fading.md) — related
 - [Instructionally supported (prompted) journal writing outperforms unsupported journal writing on learning outcomes (Hedges's g = 0.78)](prompted-journal-writing-medium-large-effect.md) — related
@@ -134,7 +143,7 @@ A systematic review of 35 studies of approaches to support self-regulated learni
 - [Learners often fail to regulate their own learning in computer-based learning environments](learners-fail-self-regulation-in-cbles.md) — related
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — a broader claim this one bears on
 - [Strategy Instruction Improves Learning](strategy-instruction-improves-learning.md) — a broader claim this one bears on
-- [Metacognitive Strategies Improve Learning](metacognitive-strategies-improve-learning.md) — a broader claim this one bears on
+- [Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement](metacognitive-strategies-improve-learning.md) — a broader claim this one bears on
 - [Cognitive and metacognitive prompts did not increase self-reported online strategy use, the quality of strategies in learners' notes, or learning outcomes in hypermedia learning](prompts-no-effect-strategy-use-outcomes-hypermedia.md) — reports the opposite
 - [Students' use of metacognitive actions to direct group work increased over time when using the Knowledge Catalyser tools](metacognitive-actions-increase-over-time-knowledge-catalyser.md) — a narrower finding that bears on this claim
 - [Personalized SRL scaffolds showed higher compliance than no and non-personalized scaffolds, linked to better essay scores](personalized-scaffolds-compliance-essay-scores.md) — a narrower finding that bears on this claim
@@ -163,6 +172,6 @@ A systematic review of 35 studies of approaches to support self-regulated learni
 - [Secondary students showed limited metacognitive monitoring across all three SRL strategies](limited-metacognitive-monitoring-secondary-essay.md) — related
 - [Metacognitive prompts increase metacognitive learning events during a computer-based learning task](metacognitive-prompts-increase-metacognitive-learning-events.md) — a narrower finding that bears on this claim
 - [In Study 2, scaffolded prompts before error-based self-explanation improved explanation quality over standard and no prompts, and monitoring accuracy over no prompts only, with no comprehension differences](scaffolded-prompts-error-based-self-explanation-study2.md) — a narrower finding that bears on this claim
-- [Adaptive scaffolding did not significantly predict gameplay learning performance, cognitive load, or self-regulation compared with nonadaptive scaffolding in a medical emergency game](adaptive-scaffolding-no-gameplay-differences-yoked-rct.md) — related
+- [Adaptive scaffolding did not significantly predict gameplay learning performance, cognitive load, or self-regulation compared with nonadaptive scaffolding in a medical emergency game](adaptive-vs-nonadaptive-scaffolding-no-differences-gbl.md) — related
 - [AI benefits higher-order learning only within metacognitively scaffolded pedagogy; without scaffolds students use AI passively](ai-benefits-require-metacognitive-scaffolding.md) — a narrower finding that bears on this claim
 - [The effectiveness of planning prompts depended on plan quality: the higher the plan quality, the more likely children were to study the next day](plan-quality-moderates-prompt-effectiveness.md) — a narrower finding that bears on this claim

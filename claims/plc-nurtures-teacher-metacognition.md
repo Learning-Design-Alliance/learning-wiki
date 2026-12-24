@@ -49,7 +49,7 @@ Phenomenological study of three female PLC leaders (Tracey, Lisa, Jacki) using s
 
 ## Related Claims
 
-- [Studies of mathematics PLC describe participating teachers as changing their collaboration norms, their understanding of mathematics and its teaching, and their ability to design and carry out teaching](plc-participation-changes-teacher-norms-understanding-practice.md) — the general claim this finding bears on, with the studies behind it
+- [Reviewed studies describe teachers in mathematics learning communities giving students more of the talk and gaining insight into students' mathematical thinking](plc-participation-changes-teacher-norms-understanding-practice.md) — the general claim this finding bears on, with the studies behind it
 - [One of three interviewed PLC leaders believed that disagreements in the group catalyze teacher learning, while another adjourned unproductive discussions](plc-disagreements-catalyze-learning.md) — related
 - [PLC leaders' recognition of their own metacognition impacted the type of work they led in the PLC](plc-leader-metacognition-shapes-led-work.md) — related
 - [Teacher metacognition in PLCs appears at both a lower level (reflecting on what one does) and a higher level (reflecting on how one reflects)](plc-metacognition-lower-and-higher-levels.md) — related

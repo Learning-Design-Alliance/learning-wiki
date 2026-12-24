@@ -31,6 +31,112 @@
           "~"
         ]
       ]
+    },
+    {
+      "hub": "name-activates-ethnic-stereotyping-judgments",
+      "question": "Do teachers judge the same student or the same work differently when the name or background signals an ethnic minority?",
+      "members": [
+        [
+          "ethnic-minority-student-judged-more-negatively-study1",
+          "+"
+        ],
+        [
+          "achievement-level-predicts-material-choice-study2",
+          "~"
+        ],
+        [
+          "grading-biases-halo-ethnicity",
+          "+"
+        ],
+        [
+          "no-ethnicity-bias-or-error-perception-effect",
+          "-"
+        ],
+        [
+          "no-ethnic-bias-blind-grading-quasi-experiment",
+          "-"
+        ],
+        [
+          "no-gender-race-perception-bias-preschool",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "teacher-attitudes-perspective-taking-linked-crt",
+      "question": "Do teachers' beliefs about culture and equity show in how they teach and in what they notice about students?",
+      "members": [
+        [
+          "multiculturalism-beliefs-predict-interdependent-practices",
+          "+"
+        ],
+        [
+          "critical-reflection-predicts-microaggression-noticing",
+          "+"
+        ],
+        [
+          "empathy-not-related-to-microaggression-noticing",
+          "-"
+        ],
+        [
+          "roster-justice-topics-track-avoidant-aware-mindsets",
+          "+"
+        ],
+        [
+          "layers-topics-track-context-centered-mindsets",
+          "+"
+        ],
+        [
+          "jeremy-journal-topics-track-equality-equity-mindsets",
+          "+"
+        ],
+        [
+          "coach-wright-topics-track-asset-deficit-mindsets",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "double-check-pd-improves-teacher-efficacy-prepost",
+      "question": "Does training change how educators see cultural difference and how confident they feel teaching across it?",
+      "members": [
+        [
+          "elt-training-decreased-school-wide-colorblindness",
+          "+"
+        ],
+        [
+          "elt-training-increased-multiculturalism-diverse-schools",
+          "~"
+        ],
+        [
+          "equity-oriented-principal-preparation",
+          "+"
+        ],
+        [
+          "sl-shifts-psts-away-from-deficit-thinking",
+          "~"
+        ],
+        [
+          "first-storybook-iteration-reified-academic-language-goals",
+          "~"
+        ],
+        [
+          "clr-mi-module-significant-crtse-gains-both-waves",
+          "~"
+        ],
+        [
+          "crtse-between-group-not-significant",
+          "~"
+        ],
+        [
+          "no-coaching-effect-on-teacher-self-reports",
+          "~"
+        ],
+        [
+          "peer-mentoring-improved-secondary-cross-cultural-outcomes",
+          "~"
+        ]
+      ]
     }
   ]
 }

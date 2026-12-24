@@ -66,6 +66,5 @@ Problems in the article itself, found on checking this page against it: The arti
 
 ## Related Claims
 - [Decision-tree and LLM chatbot cohorts did not differ significantly in post-test scores, though a medium effect size on improvement suggests a possibly meaningful difference](chatbot-architecture-cohort-comparison-non-significant.md) — possibly the same claim (merge candidate)
-- [In the LLM-chatbot cohort, both experimental and control groups improved significantly over time, but post-test outcomes did not differ between groups](llm-chatbot-no-posttest-difference-both-groups-improved.md) — related
-- [In the 2024 LLM-chatbot phase, both groups improved significantly over time but showed no statistically significant post-test difference (Cohen's d = 0)](llm-chatbot-no-significant-posttest-difference-2024.md) — related
+- [In the LLM-chatbot cohort, both experimental and control groups improved significantly over time, but post-test outcomes did not differ between groups](llm-chatbot-no-significant-posttest-difference-2024.md) — related
 - [Access to a decision-tree chatbot produced no statistically significant difference in pre-test or post-test scores versus control in a first-year Excel course (2019–2022 cohorts)](decision-tree-chatbot-no-significant-achievement-difference.md) — related

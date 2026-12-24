@@ -59,8 +59,9 @@ Simple-effect comparison at post-test in the same ANOVA: accuracy on Trained mat
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Vocabulary instruction increases knowledge of taught words but shows limited transfer to untaught words or general reading comprehension](vocabulary-instruction-limited-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Semantic Radical Teaching Trained Inference Gain](semantic-radical-teaching-trained-inference-gain.md)
 - [Semantic Radical Strategy Transfer Untaught Radicals](semantic-radical-strategy-transfer-untaught-radicals.md)
 - [Control group showed no significant pre-to-post gain, ruling out cloze practice effects](control-group-no-cloze-practice-effect.md) — related

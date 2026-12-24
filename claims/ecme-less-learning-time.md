@@ -43,8 +43,9 @@ Sixty general physicians and assistants in Iran were split into two groups of 30
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a meta-analysis of 14 studies, medical students taught with self-directed learning had slightly higher mean exam scores than those taught didactically, with results varying widely between studies](sdl-outperforms-tdl-exam-scores-medical-education.md) — the general claim this finding bears on, with the studies behind it
 - [Human scoring and feedback for HDR takes about 11 minutes 30 seconds per learner, while GPT-based scoring and feedback is nearly instant](hdr-human-scoring-time-burden.md) — related
 - [A page-by-page, rubric-guided multimodal LLM workflow graded an authentic handwritten exam in about three hours at roughly $100 in token costs, versus about $3,500 in TA time](ai-grading-workflow-feasibility-cost.md) — related
 - [In the reviewed RCT, students averaged 21.8 hours of DreamBox usage, below the developer's recommended 90 minutes per week](dreambox-usage-21-8-hours-below-recommended-dose.md) — related

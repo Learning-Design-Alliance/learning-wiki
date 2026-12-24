@@ -45,11 +45,12 @@ In the four path models (N = 247), intrinsic value predicted emotional engagemen
 
 ## Discussion
 
-
 ## Learner Variables
 - [Motivation](../learner-variables/motivation.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — the general claim this finding bears on, with the studies behind it
 - [Competence-related beliefs prospectively predict cognitive and emotional engagement, but not behavioral, social, or agentic engagement, in undergraduate introductory math and science courses](competence-beliefs-cognitive-emotional-engagement-stem.md) — related
 - [Emotional engagement is the strongest predictor of motivation, especially need-based motivations](emotional-engagement-strongest-predictor-motivation.md) — related
 - [Intrinsic interpersonal motivation positively predicts emotional engagement, but not behavioral or cognitive engagement, in collaborative learning](intrinsic-motivation-predicts-emotional-engagement-only.md) — related

@@ -62,8 +62,9 @@ Same randomized experiment, two-year horizon: 64% of disadvantaged control stude
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Brief belonging interventions raise grades or first-year completion among college students from groups that have historically progressed at lower rates, where the college gives them opportunities to belong](belonging-interventions-improve-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [The social belonging intervention increased disadvantaged students' social and academic integration, which mediated the enrollment effect in experiment 1](belonging-intervention-integration-mediated-enrollment-exp1.md) — related
 - [The intervention boosted disadvantaged students' GPA in the semester immediately following treatment, with the gain narrowing to marginal over the full two-year period.](belonging-intervention-semester-gpa-gain.md) — related
 - [Treated disadvantaged students outperformed campus-wide no-treatment comparison cohorts on sophomore-year continuous enrollment and GPA.](belonging-treatment-institutional-cohort-gains.md) — related

@@ -44,8 +44,9 @@ In the same randomized pilot (n = 20), communication was assessed with the SEGUE
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Situational simulation with CBL produces higher hands-on CPR skill scores than traditional teaching in pediatric interns](simulation-cbl-higher-hands-on-cpr-scores-pediatric-interns.md) — the general claim this finding bears on, with the studies behind it
 - [A hybrid CBL-SST-simulator model produces significantly higher clinical thinking scores than lecture-based learning in preclinical endodontics](hybrid-cbl-sst-higher-clinical-thinking-than-lbl.md) — related
 - [The hybrid CBL-SST-simulator model shows no significant difference from lecture-based learning in theoretical knowledge scores](hybrid-cbl-sst-no-difference-theoretical-knowledge.md) — related
 - [Case-based learning combined with multidisciplinary team teaching yields superior OSCE clinical skills scores, particularly in treatment planning and doctor-patient communication, but not in physical examination.](cbl-mdt-superior-osce-clinical-skills-treatment-planning-communication.md) — related

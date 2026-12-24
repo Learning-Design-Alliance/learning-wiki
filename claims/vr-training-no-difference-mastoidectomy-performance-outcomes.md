@@ -43,8 +43,9 @@ Non-weighted composite Z-score of the three main objective variables (time to co
 
 ## Discussion
 
-
 ## Related Claims
+
+- [VR-based training significantly improves procedural/technical performance compared with traditional teaching methods in health professions education (SMD = 0.90), with considerable heterogeneity](vr-procedural-outcomes-meta-analysis-smd-090.md) — the general claim this finding bears on, with the studies behind it
 - [Novices trained with VR anatomy materials asked for less assistance during their first mastoidectomy than novices trained with traditional materials, but were no faster and did no better work](vr-anatomy-training-less-assistance-first-mastoidectomy.md) — related
 - [Complete novices rate VR-based mastoidectomy training higher than traditional book-based training, especially for 3D perception](vr-training-higher-satisfaction-mastoidectomy-novices.md) — related
 - [Longer operational time is associated with more assistance requests during novices' first mastoidectomy](operational-time-assistance-correlation-mastoidectomy.md) — related

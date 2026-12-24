@@ -44,8 +44,9 @@ Results-section comparison on anonymized Khan Academy eighth-grade Common Core i
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Which knowledge-tracing model predicts learner performance best depends on the data, with logistic regression leading on smaller datasets and very long learner histories and deep knowledge tracing on large or sequential ones](knowledge-tracing-model-choice-depends-on-dataset.md) — the general claim this finding bears on, with the studies behind it
 - [Under one standardised evaluation, most deep knowledge-tracing models published after the original DKT do not beat it, and a common KC-level evaluation shortcut inflates reported accuracy](newer-deep-kt-models-rarely-beat-dkt-standard-protocol.md) — related
 - [On simulated students, RNN and LSTM knowledge tracing matched an oracle with perfect knowledge of model parameters without concept labels, while BKT prediction degraded as hidden concepts increased](dkt-matches-oracle-simulated-data.md) — related
 - [DKT conditional-influence graphs recovered latent concept structure: perfect clustering of five synthetic concepts and a graph of eighth-grade Common Core concept relationships](dkt-influence-graphs-recover-concept-structure.md) — related

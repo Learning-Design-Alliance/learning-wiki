@@ -62,8 +62,9 @@ ANCOVA on the same study, considering pretest scores as the covariate and groups
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Portfolio-based instruction improves EFL learners' reading comprehension scores relative to non-portfolio instruction](portfolio-assessment-improves-efl-reading-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [E-portfolio use was associated with significantly higher post-test performance in all clinical governance standard categories except initial patient assessment](eportfolio-cg-category-gains-except-initial-assessment.md) — related
 - [Objective learning gains did not differ significantly by condition in the primary ANCOVA, but KBD showed a significant positive effect on learning gains in exploratory regressions accounting for learner covariates](kbd-objective-learning-gains-ancova-null-exploratory-positive.md) — related
 - [The adjusted academic performance advantage of embodied learning over traditional lectures was exploratory and did not reach the prespecified multiplicity-corrected significance threshold.](el-academic-performance-exploratory-ancova-nursing.md) — related

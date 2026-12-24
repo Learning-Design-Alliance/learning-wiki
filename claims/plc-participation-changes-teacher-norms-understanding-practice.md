@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Studies of mathematics PLC describe participating teachers as changing their collaboration norms, their understanding of mathematics and its teaching, and their ability to design and carry out teaching"
-description: "Studies of mathematics PLC describe participating teachers as changing their collaboration norms, their understanding of mathematics and its teaching, and their ability to design and carry out teaching"
+title: "Reviewed studies describe teachers in mathematics learning communities giving students more of the talk and gaining insight into students' mathematical thinking"
+description: "Reviewed studies describe teachers in mathematics learning communities giving students more of the talk and gaining insight into students' mathematical thinking"
 id: plc-participation-changes-teacher-norms-understanding-practice
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Studies of mathematics PLC describe participating teachers as changing their collaboration norms, their understanding of mathematics and its teaching, and their ability to design and carry out teaching
+# Reviewed studies describe teachers in mathematics learning communities giving students more of the talk and gaining insight into students' mathematical thinking
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -44,7 +44,7 @@ Synthesis of outcome descriptions across the reviewed studies. Teachers were des
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does taking part in a professional learning community change teachers' knowledge and practice?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **7 distinct studies** (4 review, 2 qualitative, 1 design), `q1`–`q2`, 0 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does taking part in a professional learning community change teachers' knowledge and practice?* This table gathers the studies behind this claim and the 20 narrower claims that bear on it: **19 distinct studies** (6 review, 5 qualitative, 4 causal, 3 design, 1 associational), `q1`–`q3`, 2 of 19 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -55,6 +55,18 @@ Synthesis of outcome descriptions across the reviewed studies. Teachers were des
 | Spain 2018 | q1 · design · r2 | i? | [Teachers in one community's pre-K-to-kindergarten transition project reported that monthly](pktp-plc-supported-implementation.md) (supports) |
 | Sutcher 2017 | q2 · review · r2 | i? | [Networks and professional learning communities of practicing principals support sharing be](principal-networks-professional-learning-communities.md) (supports) |
 | Listening Deeply and Responding Accordingly: R15CC Facilitates a Community of Practice Rooted in the Perspectives of American Indian Education Directors 2024 | q1 · qualitative · r? | i? | [State American Indian Education Directors described a facilitated Community of Practice as](cop-relationships-combat-aie-director-isolation.md) (supports) |
+| [Bulotsky-Shearer RJ 2025](https://doi.org/10.3389/feduc.2024.1488405) | q3 · causal · r2 | i? | [Head Start teachers given practice-based coaching and communities of practice show faster ](pyramid-model-coaching-communities-of-practice-teaching-practices.md) (supports) |
+| [Lay CD 2020](https://doi.org/10.3389/feduc.2020.573129) | q2 · review · r2 | i? | [During a rural mathematics oTPD, teachers adopted more careful and concise mathematics lan](otpd-community-practice-math-discourse-language.md) (supports) |
+| [Gast 2017](https://doi.org/10.3102/0034654317704306) | q2 · qualitative · r2 | i? | [Team-based professional development is associated with shifts toward more student-centered](team-pd-teaching-approach-shift.md) (qualifies) |
+| [Talafian 2024](https://doi.org/10.48550/arxiv.2411.04275) | q2 · associational · r1 | i?; i3 | [Teachers reported significant shifts toward valuing guided inquiry labs after one or more ](retrospective-gis-perception-shifts-toward-guided-inquiry.md) (supports) |
+| [Lesley G.A. de Putter and Marloes M.H.G. Hendrickx 2025](https://doi.org/10.48550/arxiv.2508.10379) | q1 · qualitative · r3 | i? | [Teacher learning takes place in a Networked Faculty Learning Community even when professio](learning-occurs-without-pd-intention.md) (supports) |
+| Stevens 2006 | q2 · qualitative · r2 | i? | [Teacher activities in CHSRI small schools' professional communities were primarily oriente](chrsi-teachers-oriented-toward-supportive-practices.md) (qualifies) |
+| Russell Gersten 2013 | q3 · causal · r2 | i2 | [Vocabulary study groups led by trained school literacy staff improved first-grade teachers](tsg-school-facilitator-fidelity-88-percent-variable.md) (supports) |
+| Catherine Lewis & Rebecca Perry 2014 | q3 · causal · r2 | i? | [Teachers in lesson study supported by a fractions resource kit made significant pre-to-pos](resource-kit-lesson-study-improves-teacher-fraction-knowledge-facets.md) (supports) |
+| Smith 2021 | q1 · design · r3 | i? | [20 of 24 interviewed teachers in a math teaching network said networking opportunities pla](networking-opportunities-greatest-instructional-influence.md) (supports) |
+| [Campbell N 2019](https://doi.org/10.1111/medu.13896) | q2 · review · r3 | i? | [Papers on peer support for clinical teachers report reduced isolation, changes in teaching](peer-support-participant-benefits-student-outcomes-rare.md) (supports) |
+| [Perl-Nussbaum 2026](https://doi.org/10.48550/arxiv.2609.23887) | q1 · design · r2 | i? | [In a six-session physics faculty learning community on AI, the nine faculty who answered a](physics-faculty-learning-community-ai-workshop-series.md) (qualifies) |
+| Laura B. Lang 2014 | q3 · causal · r2 | i? | [No reliable difference in observed classroom formative assessment practice was detected be](mfas-no-opfam-observation-effect.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -62,7 +74,7 @@ Synthesis of outcome descriptions across the reviewed studies. Teachers were des
 
 ## Related Claims
 - [PLC in mathematics in prior research pursue three distinct objects, with developing teachers' repertoire of teaching actions the most common](plc-mathematics-three-objects-repertoire-most-common.md) — related
-- [Productive collaboration norms in mathematics PLC fall into three categories, with trust norms acting as prerequisites for critical inquiry, and develop over time](plc-norms-three-categories-trust-prerequisite.md) — related
+- [A review of teacher collaboration finds that productive norms take time to develop and that critical inquiry needs trust](plc-norms-three-categories-trust-prerequisite.md) — related
 - [Current PLC formulations trivialize teacher practice, which the authors argue severely limits the model's usefulness](plc-literature-trivializes-teacher-practice.md) — related
 - [A small set of mathematics-only studies gives existence proof that teacher participation in a mathematics PLC can enhance student learning, but evidence is insufficient to link formal assessment results to PLC participation](stem-plc-math-student-learning-existence-proof.md) — related
 - [Participating in scoring performance assessments builds teacher capacity in several ways](scoring-activities-build-teacher-capacity.md) — related

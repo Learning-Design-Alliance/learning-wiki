@@ -27,6 +27,154 @@
           "~"
         ]
       ]
+    },
+    {
+      "hub": "reading-apprenticeship-uncertain-reading-comprehension",
+      "question": "Does training subject teachers to teach reading in their own subject raise students' test scores?",
+      "members": [
+        [
+          "raise-full-sample-literacy-impact-not-significant",
+          "+"
+        ],
+        [
+          "reading-apprenticeship-null-grade-outcomes",
+          "+"
+        ],
+        [
+          "reading-apprenticeship-uncertain-social-studies",
+          "+"
+        ],
+        [
+          "reading-apprenticeship-uncertain-mathematics-achievement",
+          "+"
+        ],
+        [
+          "raise-literacy-impact-significant-science-only",
+          "~"
+        ],
+        [
+          "reading-apprenticeship-cohort2-comprehension-significant",
+          "~"
+        ],
+        [
+          "reading-apprenticeship-potentially-positive-science-achievement",
+          "~"
+        ],
+        [
+          "reading-apprenticeship-student-gains",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "integrated-instruction-comprehension-g-040",
+      "question": "Does building content knowledge through literacy lessons on science and social studies texts improve reading comprehension?",
+      "members": [
+        [
+          "knowledge-building-literacy-integration-positive",
+          "+"
+        ],
+        [
+          "more-sustained-content-literacy-science-comprehension-es18",
+          "+"
+        ],
+        [
+          "cali-comprehension-gains-no-opportunity-cost",
+          "~"
+        ],
+        [
+          "disciplinary-literacy-instruction-improves-comprehension",
+          "+"
+        ],
+        [
+          "pact-improves-content-reading-comprehension-not-general",
+          "~"
+        ],
+        [
+          "science-literacy-integration-cervetti-outcomes",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "expert-novice-literary-reading-differences",
+      "question": "Do learners read a subject's texts and images the way its experts do?",
+      "members": [
+        [
+          "poetry-experts-schemata-allusion-contextualization-anticipation",
+          "+"
+        ],
+        [
+          "students-not-spontaneously-use-sourcing-heuristics",
+          "+"
+        ],
+        [
+          "lecturer-student-discernment-mismatch",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "civic-online-reasoning-instruction-improves-evaluation",
+      "question": "When the objects are online sources, which criteria should learners be taught to judge them by?",
+      "members": [
+        [
+          "course-embedded-modules-improve-credibility-scores",
+          "+"
+        ],
+        [
+          "lateral-reading-increased-post-intervention",
+          "+"
+        ],
+        [
+          "surface-strategies-declined-after-modules",
+          "+"
+        ],
+        [
+          "gains-robust-to-test-form-order",
+          "+"
+        ],
+        [
+          "ai-media-literacy-program-large-posttest-gains",
+          "+"
+        ],
+        [
+          "checklist-evaluation-ineffective-online",
+          "~"
+        ],
+        [
+          "collaborative-evidence-critique-shifts-students-toward-procedural-objectivity",
+          "~"
+        ],
+        [
+          "sourcing-intervention-improves-credibility-judgments-written-products",
+          "+"
+        ],
+        [
+          "video-explicit-instruction-justifying-credibility",
+          "+"
+        ],
+        [
+          "video-explicit-instruction-questioning-credibility",
+          "+"
+        ],
+        [
+          "video-explicit-instruction-confirming-null",
+          "~"
+        ],
+        [
+          "training-impact-higher-evaluation-than-search",
+          "+"
+        ],
+        [
+          "info-literacy-curricula-mixed-results",
+          "~"
+        ],
+        [
+          "analytical-strategy-training-improves-online-reading-performance",
+          "+"
+        ]
+      ]
     }
   ]
 }

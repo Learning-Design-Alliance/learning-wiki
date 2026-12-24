@@ -14,7 +14,7 @@ grain_size: lesson
 # Structured AI Prompting Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (14 for, 13 mixed, 3 against) · 24 studies (8 causal, 6 design, 3 associational, 3 theoretical, 2 review, 2 qualitative), `q1`–`q3` · 1 of 24 report an effect size · 28 claims rest on one study
+> **Evidence** · 33 claims (16 for, 13 mixed, 4 against) · 27 studies (8 causal, 6 design, 5 associational, 3 review, 3 theoretical, 2 qualitative), `q1`–`q3` · 1 of 27 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -84,6 +84,16 @@ Ask for three facts when the brief omits them: **what the learner already knows 
 | One `classroom` lesson of about an hour, one tool | Run two passes through steps 1–4 and a written consolidation; skip the second pass rather than the evaluation | untested proposal |
 | Learners work in pairs | One writes the prompt, the other leads the evaluation against the criteria, then swap; each writes their own consolidation note | untested proposal |
 | The work is graded or high stakes | Grade the evaluation notes and an AI-free follow-up answer, not the final AI-assisted product alone | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do learners do better when their AI use is structured (guided prompts, hints instead of answers, own ideas first) than when it is open?* [Across the reviewed corpus, explanation-first and solution-withholding designs, graduated hints, and test- and rubric-grounded assessment are consistently associated with more positive reported outcomes than unconstrained chat interfaces](../claims/genai-design-patterns-outcome-valence.md) [+M]
+- *Does teaching people to prompt improve the prompts they write, and does active practice beat a reminder?* [Learning-oriented prompting gains scaled monotonically with the designed ICAP engagement level of the instruction](../claims/prompting-gains-scale-icap-engagement.md) [+M]
+- *Does a better structured or more detailed prompt get a better answer from the AI?* [Higher-quality prompt engineering skills predict the quality of LLM output in goal-directed use of generative AI tools](../claims/prompt-engineering-skill-predicts-llm-output-quality.md) [+W]
+- *Left to themselves, do students mostly paste in questions and take the first answer rather than refine and check?* [Student chatbot queries were overwhelmingly task-oriented initial inquiries, dominated by definition requests and pasted assignment questions rather than iterative critique](../claims/initial-inquiry-dominates-chatbot-question-types.md) [-W]
+- *Do learners who prompt to understand, and question what comes back, learn more than those who prompt for answers?* [Prompting patterns were unrelated to task performance but understanding-driven prompters with high-quality prompts showed significantly greater learning gains](../claims/understanding-driven-prompting-predicts-learning.md) [~M]
 
 ## Elements and limits
 

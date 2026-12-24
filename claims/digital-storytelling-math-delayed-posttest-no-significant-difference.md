@@ -43,8 +43,9 @@ Delayed-posttest administered eight weeks after the application to measure reten
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students taught with digital stories scored higher on achievement measures than students taught with other methods, by an average of 0.75 standard deviations across 45 studies](digital-story-high-positive-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Digital storytelling instruction produced no statistically significant posttest achievement difference versus direct instruction, though experimental-group means were higher](digital-storytelling-math-posttest-no-significant-difference.md) — related
 - [Multimedia glosses improve EFL students' vocabulary retention two weeks after treatment relative to no glosses](multimedia-glosses-improve-efl-vocabulary-retention.md) — related
 - [In one nonequivalent-groups study, the formative-assessment-embedded group still scored higher than the control group on rating scales of views of the nature of science and scientific knowledge at a retention test given after four weeks](formative-assessment-embedded-explicit-reflective-higher-retention-nos-sks.md) — related

@@ -45,4 +45,6 @@ Moderator analysis by grade level within the random-effects meta-analysis (Table
 Problems in the article itself, found on checking this page against it: Table 1 and Table 3 do not agree: Islami and Yondri (2016) has a much higher control mean (86.00 against 71.07, about -2.5 SD), yet Table 3 gives it +0.89 and the article says every study was positive; the effects listed for the studies after it appear shifted by one row. Natalia and Leonard (2015) and Setiawan et al. (2020) have identical data in Table 1, and Q has 22 degrees of freedom for 22 studies. The pooled 0.89 may be overstated.
 
 ## Related Claims
+
+- [The effect of cooperative learning did not differ statistically by teaching style, outcome type, publication quality, bias status, or report type](cooperative-learning-nonsignificant-moderators.md) — the general claim this finding bears on, with the studies behind it
 - [Cooperative learning has a medium positive effect (0.89) on vocational high school students' mathematics learning outcomes compared with conventional learning](cooperative-learning-vhs-math-medium-effect.md) — a broader claim this one bears on

@@ -60,6 +60,20 @@ ANCOVA adjusting for pre-test scores compared the two groups after the intervent
 
 > "Results showed there was a significant difference between the means in the self-confidence, stress and academic progress before and after intervention with adjusted pre- test score (before intervention) (Table 3)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does mentoring by peers raise mentees' confidence and well-being?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 review), `q2`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Sedigh A 2024](https://doi.org/10.1186/s12909-024-05424-z) | q3 · causal · r2 | i? | this claim; [Peer mentoring reduced stress levels of operating room students compared with traditional ](peer-mentoring-reduces-stress-or-students.md) (supports); [Peer mentoring did not significantly reduce anxiety or depression in operating room studen](peer-mentoring-no-anxiety-depression-reduction-or-students.md) (qualifies) |
+| [Pölczman L 2025](https://doi.org/10.3389/feduc.2024.1523310) | q2 · causal · r1 | i? | [Near-peer mentoring participation is associated with a significant increase in resilience ](near-peer-mentoring-increases-resilience-medical-students.md) (supports); [Depression scores increased significantly in the control group while remaining stable in t](mentoring-protective-against-depression-worsening.md) (supports) |
+| [Pololi LH 2024](https://doi.org/10.1371/journal.pone.0300043) | q3 · causal · r2 | i1 | [Group peer mentoring raised vitality and self-efficacy for career advancement and research](group-peer-mentoring-improved-vitality-self-efficacy.md) (supports) |
+| [Adriana Cardinot and Paul Flynn 2022](https://doi.org/10.3390/educsci12060384) | q2 · review · r2 | i? | [Students with disabilities who were mentored by peers described less stress adjusting to u](mentoring-transition-benefits-mentees-disabilities.md) (supports) |
+| [Eleje George Uchenna 2025](https://doi.org/10.1186/s12909-025-06728-4) | q2 · causal · r1 | i? | [Same-class peer mentorship did not significantly improve mentees' overall subjective vital](peer-mentorship-no-significant-subjective-vitality-gain.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: The text reports standardized Betas (-0.520, 0.220, 0.212) as unstandardized B values; Table 4 gives B = -5.47, 1.90 and 12.11. "Academic progress" was measured with a self-report motivation questionnaire.
 

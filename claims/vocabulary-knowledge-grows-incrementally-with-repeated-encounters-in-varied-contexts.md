@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Vocabulary Knowledge Grows Incrementally With Repeated Encounters In Varied Contexts
+title: "Learners pick up a small share of unknown words from reading, and words met more often tend to be learned more often"
 status: review
 generated:
   by: claude/unspecified
@@ -29,11 +29,11 @@ sources:
     rigour: "?"
 ---
 
-# Vocabulary Knowledge Grows Incrementally With Repeated Encounters In Varied Contexts
+# Learners pick up a small share of unknown words from reading, and words met more often tend to be learned more often
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 quant-synthesis `r?` · `q3` · `i2` medium
-> **Currency** · newest study 2019 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 Word knowledge is not acquired all-at-once; it accumulates gradually across multiple exposures, with each encounter in a different context adding a facet of meaning, usage, and collocation.
 
@@ -64,7 +64,7 @@ This meta-analysis synthesised 45 correlations from 26 second-language studies (
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How much do repeated encounters add, and do words met in input last without review?* This table gathers the studies behind this claim and the 17 narrower claims that bear on it: **16 distinct studies** (6 causal, 4 review, 3 quant-synthesis, 3 associational), `q2`–`q3`, 5 of 16 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*How much do repeated encounters add, and do words met in input last without review?* This table gathers the studies behind this claim and the 25 narrower claims that bear on it: **21 distinct studies** (11 causal, 4 review, 3 quant-synthesis, 3 associational), `q1`–`q3`, 6 of 21 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -77,13 +77,18 @@ This meta-analysis synthesised 45 correlations from 26 second-language studies (
 | [Webb et al. 2023](https://doi.org/10.1017/s0261444822000507) | q3 · quant-synthesis · r2 | i3 · large effect, g = 1.14 on first posttests | [Incidental vocabulary exposure produces reliable learning, but learners pick up only a sma](incidental-vocabulary-exposure-limited.md) (qualifies) |
 | Kamil 2008 | q2 · review · r2 | i? | [Incidental vocabulary exposure produces reliable learning, but learners pick up only a sma](incidental-vocabulary-exposure-limited.md) (qualifies) |
 | [Zou 2019](https://doi.org/10.5539/elt.v12n12p39) | q2 · review · r2 | i? | [The more often learners meet a word while reading, the more likely they are to learn it in](exposure-frequency-predicts-incidental-gains.md) (supports); [Findings on how well incidental vocabulary gains last are mixed, with delayed feedback and](incidental-vocabulary-retention-problems.md) (qualifies) |
-| [Pellicer-Sánchez 2016](https://doi.org/10.1017/s0272263115000224) | q3 · causal · r1 | i3 | [Reading times for unknown words decrease significantly after three to four encounters, and](reading-times-drop-three-four-encounters.md) (supports) |
-| [Aline Godfroid 2017](https://doi.org/10.1017/s1366728917000219) | q3 · associational · r? | i? | [Reading times on unfamiliar words decrease non-linearly, following an S-shaped curve, as e](s-shaped-reading-time-decrease-repeated-exposure.md) (supports) |
+| [Pellicer-Sánchez 2016](https://doi.org/10.1017/s0272263115000224) | q1 / q3 · causal · r1 | i3; i? | [Reading times for unknown words decrease significantly after three to four encounters, and](reading-times-drop-three-four-encounters.md) (supports); [After eight encounters in reading, L2 learners recognize the form and meaning of unknown w](eight-encounters-form-meaning-recognition-exceed-recall.md) (qualifies) |
+| [Aline Godfroid 2017](https://doi.org/10.1017/s1366728917000219) | q3 · associational · r? | i? | [Reading times on unfamiliar words decrease non-linearly, following an S-shaped curve, as e](s-shaped-reading-time-decrease-repeated-exposure.md) (supports); [Number of exposures was the strongest predictor of incidental vocabulary learning of both ](exposure-frequency-strongest-predictor-vocabulary-learning.md) (supports) |
 | [Zhao 2016](https://doi.org/10.64152/10125/66903) | q2 · associational · r2 | i? | [Participants incidentally acquired an average of 3.19 of 20 target words after reading two](incidental-acquisition-rate-3-of-20-words.md) (qualifies) |
 | [Evgeny Chukharev-Hudilainen and Tatiana A. Klepikova 2016](https://doi.org/10.1558/cj.v33i3.26055) | q3 · causal · r2 | i? | [Adding computer-based spaced repetition practice improves vocabulary over usual English cl](spaced-repetition-supplement-triples-vocabulary-retention.md) (supports) |
 | [McLean et al. 2013](https://doi.org/10.29140/jaltcall.v9n1.j149) | q2 · causal · r1 | i3 · large effect on vocabulary size, eta squared = .55 | [Adding computer-based spaced repetition practice improves vocabulary over usual English cl](spaced-repetition-supplement-triples-vocabulary-retention.md) (supports) |
 | [Muqaibal 2020](https://doi.org/10.48683/1926.00096634) | q2 · causal · r2 | i3 · large effect of spaced practice against no practice on recall after 28 days, d = 1.54 | [Adding computer-based spaced repetition practice improves vocabulary over usual English cl](spaced-repetition-supplement-triples-vocabulary-retention.md) (supports) |
 | [Carpenter 2022](https://doi.org/10.1038/s44159-022-00089-1) | q2 · review · r? | i? | [Spaced retrieval practice (successive relearning) produced multi-year retention of foreign](spaced-retrieval-multiyear-vocabulary-retention.md) (supports) |
+| [Brown 2008](https://doi.org/10.64152/10125/66816) | q3 · causal · r2 | i? | [Words met more frequently in the text are more likely to be learned, across both test type](recurrence-frequency-aids-vocabulary-learning.md) (supports) |
+| [Webb et al. 2013](https://doi.org/10.1111/j.1467-9922.2012.00729.x) | q3 · causal · r2 | i? | [Five or more encounters may be necessary to incidentally learn the form of collocations, a](five-encounters-threshold-collocation-form.md) (supports) |
+| [Marie-Josée Bisson 2014](https://doi.org/10.1111/lang.12085) | q3 · causal · r2 | i2; i? | [Per-exposure learning gains decrease as the number of exposures increases: a small but sig](per-exposure-gains-decrease.md) (qualifies); [No significant overall linear trend of exposure number on the incidental learning effect, ](no-linear-trend-two-versus-eight-exposures.md) (qualifies) |
+| [Johns 2016](https://doi.org/10.3758/s13423-015-0980-7) | q3 · causal · r2 | i? | [Words encountered in diverse contexts are identified faster, with a mean 26-ms advantage](diverse-contexts-speed-word-identification.md) (supports) |
+| [Tetiana Zubenko 2022](https://doi.org/10.20535/2410-8286.250501) | q2 · causal · r1 | i? | [ESL students who replayed audio vocabulary lessons once a month scored higher on an end-of](svas-spaced-listening-outperforms-comparison-end-of-experiment.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

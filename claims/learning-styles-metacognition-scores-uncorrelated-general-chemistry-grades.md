@@ -63,11 +63,12 @@ The article concludes from the same correlations that "No significant correlatio
 
 ## Discussion
 
-
 ## Learner Variables
 - [Learning-Style Preferences](../learner-variables/learning-style-preferences.md) — predictor: learners reporting different styles differed here; not a test of matching instruction to style
 
 ## Related Claims
+
+- [Correlational meta-analyses of learning styles and achievement average r = 0.24 but do not test or support the matching hypothesis](learning-style-achievement-correlations-r24.md) — the general claim this finding bears on, with the studies behind it
 - [A controlled isolation study found little correlation between personality types, sociological learning style preference, and performance on pre- and post-tests for buoyancy activities](isolation-study-no-lsp-performance-link.md) — related
 - [Science achievements correlated significantly and positively with preferences for visual, auditory, and agency-support means, but not sensorimotor means, with low coefficients](achievement-correlates-visual-auditory-agency-preferences.md) — reports the opposite
 - [Learning style preference for individual, group, or team environments shows little difference in final physics course grade in either SCALE-UP or traditional sections](lsp-social-preference-no-grade-correlation.md) — related

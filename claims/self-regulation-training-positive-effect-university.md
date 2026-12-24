@@ -53,4 +53,4 @@ The review reports, citing Theobald (2021), that a systematic review highlighted
 - [Extended SRL training programs enhance university students' academic performance, self-reported SRL strategies, and motivation (overall g = .38)](srl-training-university-students-overall-g38.md) — a narrower finding that bears on this claim
 - [Teacher feedback in SRL training programs predicts larger effects on self-reported metacognitive strategies, resource management strategies, and motivation](feedback-moderates-srl-training-effects.md) — related
 - [Strategy Instruction Improves Learning](strategy-instruction-improves-learning.md) — related
-- [Strategy Instruction Improves Academic Performance](strategy-instruction-improves-academic-performance.md) — related
+- [Training school students in self-regulated learning has a medium average effect across performance, strategy use and motivation combined](strategy-instruction-improves-academic-performance.md) — related

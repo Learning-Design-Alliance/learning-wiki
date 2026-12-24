@@ -41,6 +41,27 @@ Random-effects meta-analysis with robust-variance estimation of 205 included stu
 
 > "The overall average effect sizes (ES) for short‐term and follow‐up outcomes were positive and statistically significant (ES = 0.30, 95% confidence interval [CI] = [0.25, 0.34] and ES = 0.27, 95% CI = [0.17, 0.36]), respectively)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does targeted extra teaching raise the maths scores of pupils with or at risk of difficulties?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **12 distinct studies** (9 causal, 3 quant-synthesis), `q2`–`q4`, 8 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Dietrichson 2021](https://doi.org/10.1002/cl2.1152) | q4 · quant-synthesis · r3 | i? | this claim |
+| [Rosholm 2025](https://doi.org/10.1038/s41539-025-00310-9) | q3 · causal · r2 | i2 | [Tailored small-group mathematics instruction significantly improves math outcomes for low ](tailored-small-group-math-instruction-improves-low-achievers.md) (supports) |
+| Number Rockets 2020 | q3 · causal · r? | i1 | [Number Rockets tutoring significantly improves first graders' math performance on TEMA-3 w](number-rockets-tema3-effect-034.md) (supports) |
+| Rolfhus 2013 | q3 · causal · r2 | i1 | [Number Rockets tutoring significantly improves first graders' math performance on TEMA-3 w](number-rockets-tema3-effect-034.md) (supports) |
+| [Bryant 2011](https://doi.org/10.1177/001440291107800101) | q3 · causal · r2 | i2 | [First-graders with mathematics difficulties receiving the Tier 2 early numeracy interventi](tier2-early-numeracy-intervention-temi-pm-total-gain.md) (supports) |
+| [Lindström-Sandahl 2024](https://doi.org/10.1111/bjep.12705) | q3 · causal · r2 | i2 | [An intensive supplemental numeracy programme combining Tier 2 content with Tier 3 one-to-o](tier2-content-tier3-delivery-numeracy-gains.md) (supports) |
+| [Doabler 2016](https://doi.org/10.1177/0014402916660084) | q3 · causal · r2 | i2 | [Kindergartners with mathematics difficulties randomly assigned to the ROOTS intervention m](roots-replication-significant-gains-four-measures.md) (supports) |
+| [Shanley 2017](https://doi.org/10.1177/0022466917720455) | q3 · causal · r2 | i? | [Kindergartners at risk for mathematics difficulties who participated in the ROOTS interven](roots-participation-larger-informal-formal-number-skills-gains.md) (supports) |
+| [Jordan Nancy C. 2012](https://doi.org/10.1037/a0029018) | q4 · causal · r2 | i? | [A targeted small-group number sense intervention improved number competencies and general ](number-sense-intervention-improves-kindergarten-math.md) (supports) |
+| [Stevens 2018](https://doi.org/10.1177/0741932517731887) | q2 / q3 · quant-synthesis · r3 | i? | [Mathematics interventions for students with mathematics difficulty in grades 4–12 show a s](math-interventions-grades-4-12-rve-effect-085.md) (supports); [After adjusting for small-study effects and excluding small-sample studies, the underlying](adjusted-pet-effect-049-math-interventions.md) (qualifies) |
+| [Dietrichson J 2020](https://doi.org/10.1002/cl2.1081) | q3 · quant-synthesis · r3 | i1; i? | [Targeted school-based interventions for Grades 7–12 students with or at risk of academic d](targeted-secondary-interventions-positive-short-run-effects.md) (supports); [Longer-run effects of targeted secondary interventions are small and not statistically sig](long-run-effects-null-seven-studies.md) (qualifies) |
+| Emily Buchanan 2015 | q2 · causal · r2 | i0 | [No reliable difference in English or mathematics was detected between pupils tutored by th](tutor-trust-primary-no-significant-attainment-effect.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

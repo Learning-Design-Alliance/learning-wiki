@@ -43,11 +43,12 @@ Mixed effects models on the same cluster-randomized trial (Table 4): interventio
 
 ## Discussion
 
-
 ## Learner Variables
 - [Physical Well-Being](../learner-variables/physical-wellbeing.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [In-classroom physical activity breaks show no significant pooled gains in children's executive function or attention](icpab-no-effect-cognition.md) — the general claim this finding bears on, with the studies behind it
 - [Integrating task-relevant physical activity into math lessons for one school year improves math achievement in 7-year-old children more than regular math teaching](active-math-improves-math-achievement-rct.md) — related
 - [Sustained aerobic exercise improves children's EFs, with dose-response benefits for the most EF-demanding task and math in the high-dose group only](aerobic-exercise-dose-response-ef.md) — reports the opposite
 - [A 9-month afterschool physical activity program improved cardiorespiratory fitness and the cognitive control of working memory, with ERP evidence of more effective cognitive control](kamijo-afterschool-fitness-working-memory.md) — reports the opposite

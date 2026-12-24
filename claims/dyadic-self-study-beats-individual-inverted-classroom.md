@@ -43,8 +43,9 @@ Comparison of three study groups in a biochemistry seminar, with whole classes a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](collaborative-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [The dyadic-learning advantage is not explained by pairing a more knowledgeable student with a less knowledgeable one; both students benefit](dyad-advantage-not-knowledgeable-partner-effect.md) — related
 - [Students instructed to learn in dyads spend more time on task during the self-study phase than students in the other groups](dyadic-instruction-increases-time-on-task.md) — related
 - [Collaborative dyadic learning in the self-study phase increases students' motivation and interest in the topic](dyadic-learning-raises-motivation-interest.md) — related

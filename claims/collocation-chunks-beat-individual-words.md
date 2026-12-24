@@ -41,6 +41,18 @@ The review reports this corpus-based collocation instruction study, attributing 
 
 > "Ashouri, Armandi, and Rahimi (2014) who studied the impact of corpus -based collocation instruction found that students who learned lexical collocations – chunks of words that often appear together – improved their collocational knowledge better than those learning individual words."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching words together with the words they usually go with work better than teaching single words?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 review), `q2`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Rasikawati 2019 | q2 · review · r2 | i? | this claim |
+| [Mehdi Solhi Andarab 2019](https://doi.org/10.13189/ujer.2019.070409) | q2 · causal · r1 | i? | [Upper-intermediate EFL learners who studied words in collocation sentences on Quizlet scor](collocation-quizlet-sets-outperform-synonym-sets.md) (supports) |
+| Uçar 2015 | q2 · causal · r1 | i? | [EFL students taught verb-noun collocations with COCA concordance lines scored higher on a ](corpus-based-activities-improve-verb-noun-collocation-learning.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

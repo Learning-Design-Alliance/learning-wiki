@@ -66,9 +66,8 @@ Same survey, notable exception: "easier for students when it appeared as part of
 ## Related Claims
 - [Teachers implemented interleaved practice without training and, surveyed before learning the results, mostly judged it useful and viable though slightly harder and more time-consuming](teacher-survey-interleaving-feasibility.md) — possibly the same claim (merge candidate)
 - [Mostly interleaved mathematics practice outscored mostly blocked practice on an unannounced delayed test in a large cluster randomized classroom trial](interleaved-practice-beats-blocked-delayed-test-rohrer-2019.md) — related
-- [Interleaved mathematics assignments nearly doubled final test performance compared with blocked assignments in seventh grade (72% vs. 38%, d = 1.05)](interleaved-math-practice-nearly-doubles-test-scores.md) — related
+- [Interleaved mathematics assignments nearly doubled final test performance compared with blocked assignments in seventh grade (72% vs. 38%, d = 1.05)](interleaved-practice-doubled-delayed-test-scores-grade7.md) — related
 - [A pilot study with 83 seventh graders found a large interleaving benefit (d = 0.97) preceding the main trial](interleaving-pilot-study-large-effect.md) — related
 - [Interleaved practice produces higher mathematics test scores than blocked practice in a classroom experiment](interleaved-practice-higher-math-test-scores.md) — related
-- [Interleaved mathematics practice nearly doubled delayed test scores compared with blocked practice in a grade 7 classroom experiment using superficially dissimilar problems](interleaved-practice-doubled-delayed-test-scores-grade7.md) — related
 - [Classroom mathematics practice benefits from spacing and interleaving, and interleaving's benefits can go beyond the spacing it creates](spacing-interleaving-benefits-real-world-mathematics.md) — related
 - [The interleaving benefit appeared for each of the four problem kinds, with larger effect sizes for kinds introduced later in the practice phase](interleaving-benefit-all-four-problem-kinds-later-larger.md) — related

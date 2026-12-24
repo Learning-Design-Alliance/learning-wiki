@@ -63,8 +63,9 @@ Games–Howell or Tukey HSD pairwise comparisons (Table 3) showed the AI-CAS-PBL
 
 ## Discussion
 
-
 ## Related Claims
+
+- [AI-powered PBL/CBL outperforms traditional lectures for knowledge acquisition, but shows no significant advantage over AI-free PBL/CBL](ai-pbl-cbl-knowledge-subgroups.md) — the general claim this finding bears on, with the studies behind it
 - [AI-CAS-PBL students scored higher on post-test lipid metabolism knowledge and clinical application analysis than conventional PBL and LBL students](ai-cas-pbl-higher-post-test-knowledge-and-application.md) — related
 - [AI-powered PBL/CBL significantly improves students' knowledge acquisition compared with PBL/CBL without AI or traditional lectures](ai-pbl-cbl-improves-knowledge-acquisition.md) — related
 - [AI-assisted PBL-CBL combined teaching yields higher Mini-CEX scores than lecture-based teaching in interviewing, physical examination, clinical judgment and communication, with no statistically significant difference in humanistic qualities/professionalism or organization/efficiency](ai-pbl-cbl-improves-mini-cex-clinical-reasoning-domains.md) — related

@@ -45,4 +45,6 @@ Null moderator findings from the meta-analysis (Table 2 shows non-significant wi
 Problems in the article itself, found on checking this page against it: Printed statistics disagree: Q values of 0.43 to 0.67 are reported as significant at p < .05, and the stated minimum effect size of -.008 conflicts with negative effects down to about -.37 in Table 1.
 
 ## Related Claims
+
+- [Guided Notes Improve Note Accuracy](guided-notes-improve-note-accuracy.md) — the general claim this finding bears on, with the studies behind it
 - [Guided notes produce consistently higher performance on later quizzes than conditions without guided notes, including for learning-disabled students](guided-notes-higher-quiz-performance.md) — related

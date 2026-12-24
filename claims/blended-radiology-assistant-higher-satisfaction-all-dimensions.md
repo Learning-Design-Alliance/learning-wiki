@@ -45,6 +45,8 @@ Secondary outcome: structured 5-point Likert satisfaction questionnaire pilot-te
 Problems in the article itself, found on checking this page against it: Table 3 p values (0.001 to 0.003) do not fit its t values (4.87 to 5.34 with 30 per group, which give p < 0.0001); the direction and significance are unaffected.
 
 ## Related Claims
+
+- [Learners hold significantly more positive attitudes toward blended learning than traditional learning with a medium pooled effect size (d = 0.63)](attitudes-more-positive-toward-blended-meta.md) — the general claim this finding bears on, with the studies behind it
 - [Blended learning achieves higher student satisfaction than traditional lectures in practical immunohematology training](blended-learning-higher-satisfaction-immunohematology.md) — related
 - [MDT-CDIO integrated teaching yields higher student satisfaction across all five evaluated dimensions than traditional teaching](mdt-cdio-higher-satisfaction-all-dimensions.md) — related
 - [Experimental-group students rated the IAVSE course significantly higher than the control group rated traditional instruction across seven Likert-scale pedagogical dimensions](iavse-higher-likert-feedback.md) — related

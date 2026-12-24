@@ -45,6 +45,8 @@ Quasi-experimental pre-test/post-test study with 48 Malaysian ESL undergraduates
 Problems in the article itself, found on checking this page against it: Tables 3 and 5 are reported loosely: Table 3 prints t = 2.72, p = .030 for a control-group fall of 0.24 points that the text calls non-significant "at a level of .001", and Table 5 prints p = .020 for the control group's monitoring gain while the text says no difference was found.
 
 ## Related Claims
+
+- [Reading Strategy Instruction Improves Comprehension](reading-strategy-instruction-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [After explicit metacognitive strategy instruction, ESL learners reported using more monitoring and assessment strategies but not more planning strategies](metacognitive-instruction-increases-monitoring-assessment-not-planning.md) — related
 - [Ethiopian EFL university students taught reading strategies gained significantly from pre-test to post-test but did not significantly outscore a class taught conventionally](strategy-instruction-significant-prepost-gain-efl.md) — a broader claim this one bears on
 - [Grade 11 ESL learners who received explicit reading strategy instruction achieved statistically and practically significantly higher reading comprehension scores than control-group learners](strategy-instruction-improves-grade11-esl-reading-comprehension.md) — a broader claim this one bears on

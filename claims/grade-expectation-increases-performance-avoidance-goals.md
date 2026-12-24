@@ -43,11 +43,12 @@ Field experiment in a Swiss professional school: 115 EFL students in eight class
 
 ## Discussion
 
-
 ## Learner Variables
 - [Achievement Goal Orientation](../learner-variables/achievement-goal-orientation.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [A review reports one experiment with 161 girls in grades 7 to 9 in which intrinsic motivation rose with comments only, and grades alone gave less favourable motivational outcomes than comments](grades-versus-comments-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Reduced autonomous motivation experienced during a graded task mediates the effect of grading on subsequent performance-avoidance goal adoption](autonomous-motivation-mediation-grading-avoidance.md) — related
 - [Expecting a grade does not affect pretask performance-approach goals](grade-expectation-no-effect-performance-approach-goals.md) — related
 - [Perceived competence does not moderate the effect of grading on performance-avoidance goals](perceived-competence-no-moderation-grading-avoidance.md) — related

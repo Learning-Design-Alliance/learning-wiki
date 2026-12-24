@@ -43,8 +43,11 @@ Theoretical argument in the paper's opening, contrasting mainstream consultation
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Staff and students in three California schools describe collaboration among leaders, teachers and students as improving buy-in and creating student leadership opportunities](collaboration-buy-in-student-leadership.md) — the general claim this finding bears on, with the studies behind it
+
+- [In one participatory budgeting case, Latino immigrant participation lapsed under outreach with interpretation and was sustained only after the activity structure was redesigned](resolving-participation-double-bind-requires-redesigned-activity-structures.md) — the general claim this finding bears on, with the studies behind it
 - [Stakeholder consultation with 60 WIL students, employers, and educators generated 1,806 behavioral examples distilled into 59](frtf-stakeholder-survey-behavioral-examples.md) — related
 - [Research questions are rarely conceived in partnership with practitioners, which undermines research impact on educational decision making](research-questions-rarely-designed-with-practitioners.md) — related
-- [Classroom teachers rarely consult research when making decisions about their classroom practices, citing time constraints, the vastness of research, paywalls, and perceived distance from practice](teachers-rarely-consult-research-decision-making.md) — related
+- [Members of one advisory board said that research seldom reaches teachers and can make them nervous](teachers-rarely-consult-research-decision-making.md) — related

@@ -45,8 +45,11 @@ Regression models controlling for pre-test performance and highest level complet
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-explanation prompts beat unguided studying for equal time, but show no overall advantage over instructional explanations and can be weaker than repeated testing](instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) — the general claim this finding bears on, with the studies behind it
+
+- [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](self-explanation-improves-conceptual-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [There were no overall differences between embedded self-explanation and explanatory feedback conditions on pre-post learning gains](no-overall-differences-self-explanation-vs-explanatory-feedback.md) — related
 - [Students across all conditions demonstrated significant pre-post learning gains on near-transfer physics questions, but not on far-transfer questions](significant-near-transfer-learning-gains-all-conditions.md) — a broader claim this one bears on
 - [Overall performance improved significantly for far transfer (r = 0.53) but not for near transfer (r = 0.30, p = 0.19)](far-transfer-total-score-gain-not-near.md) — related

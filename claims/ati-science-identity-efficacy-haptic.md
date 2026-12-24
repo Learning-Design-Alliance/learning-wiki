@@ -64,4 +64,4 @@ Second regression with pretest science efficacy and condition; condition was onl
 
 ## Related Claims
 - [Aptitude-by-treatment interaction favored the haptic MR condition for titration-specific knowledge among students with average or higher prior knowledge](ati-haptic-titration-prior-knowledge.md) — related
-- [High-embodied haptic and keyboard conditions showed equivalent posttest general chemistry knowledge in an RCT](mr-haptics-no-general-chemistry-advantage.md) — related
+- [In a randomised study of 136 undergraduates, a mixed-reality haptic burette condition and a keyboard condition did not differ significantly in posttest general chemistry knowledge](mr-haptics-no-general-chemistry-advantage.md) — related

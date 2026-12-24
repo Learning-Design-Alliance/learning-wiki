@@ -62,8 +62,9 @@ Overall learning-gain comparison between SP-based groups using Welch's t-test: "
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Post-intervention OSCE scores and smoking-knowledge scores do not differ significantly between the SP module and the peer role-play module](no-difference-between-sp-and-role-play-osce-knowledge.md) — the general claim this finding bears on, with the studies behind it
 - [AI-powered simulated patient practice with automated rubric-based feedback: medical students' headache history-taking OSCE scores rose from pre-test to post-test in a single-group pre-post study](aisp-cortex-improves-headache-osce-scores.md) — related
 - [A five-week simulation-based clinical readiness module was associated with statistically significant pre-to-post OSCE improvements in five pediatric dentistry outcomes (Medical History Taking, Child–Parent Communication, Team Dynamics, Fissure Sealant Application, Fluoride Application)](readiness-module-osce-gains-five-outcomes.md) — related
 - [WBLP students show the largest performance gap in procedural skills (bone marrow aspiration and thoracentesis), with gains also in history taking, clinical reasoning, and physical examination](wblp-largest-gap-procedural-skills-station.md) — related

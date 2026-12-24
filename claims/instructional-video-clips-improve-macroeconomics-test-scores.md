@@ -49,5 +49,5 @@ Experiment with 120 undergraduates at the University of Seville, randomly assign
 - [Literature reports mixed and contradictory findings on video effectiveness](mixed-findings-on-video-effectiveness.md) — a broader claim this one bears on
 - [Experimental and control groups differed only in use of instructional videos](experimental-control-groups-differed-only-in-video-use.md) — related
 - [Gender showed no significant effect on test outcomes](gender-no-significant-effect-on-test-outcomes.md) — related
-- [Audio-visual lecture clips produce better comprehension than audio-only clips, with no significant interaction between format and playback speed (1x or 2x)](audio-visual-outperforms-audio-only-at-speed.md) — related
+- [Undergraduates understand lecture clips with slides and the instructor's image better than audio-only clips](audio-visual-outperforms-audio-only-at-speed.md) — related
 - [Exposure to TV-series video clips did not produce a statistically significant advantage in immediate learning of formulaic sequences](tv-clips-no-significant-fs-learning-difference.md) — related

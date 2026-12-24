@@ -38,7 +38,7 @@ The article recommends that instructors reduce active-learning anxiety by being 
 
 ## Claims
 
-- [Cold calling and volunteering to answer questions cause higher student anxiety than clickers, group work, or worksheets](../claims/cold-calling-volunteering-highest-anxiety.md) [+M]
+- [Students rate cold calling and volunteering to answer as more anxiety-provoking than clickers, group work or worksheets](../claims/cold-calling-volunteering-highest-anxiety.md) [+M]
 - [Student explanations of active-learning anxiety align with communication apprehension, social anxiety, and test anxiety](../claims/active-learning-anxiety-evaluative-types.md) [+W]
 
 ## Related Strategies

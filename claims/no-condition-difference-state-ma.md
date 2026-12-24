@@ -71,7 +71,7 @@ Summary of the state-MA mixed-effect models in the classroom experiment: the Min
 
 ## Related Claims
 
-- [The evidence base for school mindfulness interventions is promising but too variable for definitive practice recommendations](mbi-evidence-base-variability-limitation.md) — the general claim this finding bears on, with the studies behind it
+- [School mindfulness programmes share common practices but vary a lot in how they are carried out, for example in length](mbi-evidence-base-variability-limitation.md) — the general claim this finding bears on, with the studies behind it
 - [Executive state-math anxiety fell and algebra scores rose from before to after using an algebra tutoring system, in both versions and with no untreated comparison group](its-reduces-executive-state-ma-improves-algebra.md) — related
 - [Math learning gains did not differ between the Mindful and Cognitive conditions](no-condition-difference-math-learning.md) — related
 - [Mindful-condition students rated the pedagogical agent as more supportive and more concerned about their well-being on two single items, though the full support, warmth and competence scales did not differ significantly](mindful-agent-single-item-support.md) — related

@@ -44,8 +44,9 @@ Meta-analysis of 15 randomized controlled trials with 816 learners (745 medical 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Immersive virtual reality environments had a positive, medium effect (d = 0.526) on students' academic achievement](immersive-vr-medium-positive-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [VR's score advantage over traditional methods (SMD = 0.81) does not hold against other 2D digital methods (SMD = 0.35, non-significant)](vr-anatomy-advantage-depends-on-comparator.md) — a narrower finding that bears on this claim
 - [VR benefits examination scores for medical students but not significantly for residents](vr-anatomy-benefit-medical-students-not-residents.md) — a narrower finding that bears on this claim
 - [Meta-regression finds no significant moderators of VR's effect on anatomy examination scores](vr-anatomy-meta-regression-no-moderators.md) — related

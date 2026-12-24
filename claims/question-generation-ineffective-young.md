@@ -62,11 +62,12 @@ A direct age-comparative study found self-generated questions inferior to provid
 
 ## Discussion
 
-
 ## Learner Variables
 - [Age and Developmental Stage](../learner-variables/age-and-developmental-stage.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Self-questioning improves comprehension](self-questioning-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Practice testing is effective across all age groups, including lower elementary school, though some age-related increases in effectiveness emerge](practice-testing-effective-all-ages.md) — related
 - [Generating drawings is effective for university students but largely ineffective for elementary-school children unless instructional support is extremely high](drawing-ineffective-elementary.md) — related
 - [Peer-assisted learning interventions improve achievement for elementary students](peer-assisted-learning-improves-achievement.md) — related

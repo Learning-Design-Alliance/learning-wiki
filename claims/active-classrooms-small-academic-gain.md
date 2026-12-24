@@ -43,8 +43,9 @@ Meta-analysis pooling 20 randomized trials (cluster-adjusted n = 842) using rand
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A significant overall improvement in academic achievement was detected after physical activity programs compared with controls](pa-interventions-improve-overall-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 
 - [Classroom-based physical activity improves academic achievement when progress monitoring tools are the outcome measure (pooled SMD = 1.03)](academic-achievement-improves-progress-monitoring-tools.md)
 - [Students report higher enjoyment of active classrooms than of traditional classrooms](active-classrooms-higher-enjoyment.md)
@@ -54,7 +55,7 @@ Meta-analysis pooling 20 randomized trials (cluster-adjusted n = 842) using rand
 - [Classroom-based physical activity shows no improvement in academic achievement when measured with national standardised tests (pooled SMD = −1.13, CI crossing zero)](no-achievement-gain-standardised-tests.md)
 - [Active classrooms increase time on task compared with traditional classrooms](active-classrooms-increase-time-on-task.md) — related
 - [Active classrooms show no clear effect on executive function or fluid intelligence](active-classrooms-no-executive-function-effect.md) — related
-- [Classroom-based physical activity improves on-task behaviour and reduces off-task behaviour in primary school children (pooled SMD = 0.60)](classroom-physical-activity-improves-on-task-behaviour.md) — related
+- [Classroom-based physical activity improves on-task behaviour and reduces off-task behaviour in primary school children (pooled SMD = 0.60)](classroom-physical-activity-improves-attention.md) — related
 - [Classroom-based physical activity showed no statistically significant pooled effect on cognitive function in primary school children (SMD = 0.33, CI crossing zero)](classroom-physical-activity-no-effect-cognitive-function.md) — related
 - [Classroom-based physical activity interventions showed no statistically significant pooled effect on children's physical activity levels (SMD = 0.40, CI crossing zero)](classroom-physical-activity-no-effect-overall-pa.md) — related
 - [School-based physical activity interventions have a small positive weighted population effect on children's academic performance (rw = 0.181)](pa-interventions-small-positive-effect-academic-performance.md) — a broader claim this one bears on

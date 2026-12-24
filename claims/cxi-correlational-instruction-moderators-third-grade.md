@@ -65,6 +65,6 @@ Design rationale from the ISI intervention description citing the correlational 
 
 ## Related Claims
 - [Third-grade classrooms provided far more whole-class teacher-managed instruction than small-group code-focused instruction, with wide variation across classrooms](third-grade-literacy-instruction-amounts-descriptive.md) — related
-- [Vocabulary Instruction Improves Comprehension](vocabulary-instruction-improves-comprehension.md) — related
+- [Teaching word meanings improves comprehension of texts that contain those words, with little effect on standardised comprehension tests](vocabulary-instruction-improves-comprehension.md) — related
 - [Students with the lowest initial word decoding skills benefited most from the intervention (significant interaction of group assignment and initial decoding)](lowest-decoders-benefited-most-interaction.md) — related
 - [Third graders whose teachers received the ISI differentiated-instruction intervention made greater gains in reading comprehension than students whose teachers received the non-individualized vocabulary intervention](isi-differentiation-improves-third-grade-comprehension.md) — related

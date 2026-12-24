@@ -43,7 +43,8 @@ Null SEM finding in the N = 370 sample (16.8% actors, 83.2% observers). The arti
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A systematic review of 15 healthcare simulation studies compares what active participants and observers learn](observer-vs-active-role-mostly-no-difference-kirkpatrick-1-2.md) — the general claim this finding bears on, with the studies behind it
 - [Simulation-related hindrances mediate the relationships between background variables and simulation learning outcomes](hindrance-variable-mediates-background-outcomes-sbl.md) — related
 - [Education level and years of professional experience show no direct significant relationship with simulation experience or outcomes](education-experience-no-direct-relationship-sbl.md) — related

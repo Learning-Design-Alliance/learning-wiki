@@ -62,8 +62,11 @@ Same regression set measuring consistency; students studied on average 5.082 of 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a self-regulated MOOC, spacing study across more sessions predicts higher unit quiz performance within participants](self-regulated-spacing-predicts-mooc-quiz-performance.md) — the general claim this finding bears on, with the studies behind it
+
+- [Research findings show that various types of learning benefit from spaced study, with demonstrations of these benefits in educational settings](spacing-benefits-diverse-learning-educational-settings.md) — the general claim this finding bears on, with the studies behind it
 - [Counting questions students procrastinate, practicing little until late in the semester, while counting days spreads practice across the term](counting-questions-procrastination-pattern.md) — related
 - [A counting days grading incentive raises final exam scores more than a per-question points incentive in an introductory programming course](counting-days-incentive-higher-exam-scores.md) — related
 - [Eight-day review improved a five-week science test versus one-day review in a simulated university classroom](eight-day-review-improves-five-week-science-test-versus-one-day-review.md) — related

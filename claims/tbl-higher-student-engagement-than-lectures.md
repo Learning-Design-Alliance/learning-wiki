@@ -62,8 +62,11 @@ The review reports Whittaker et al.'s (2015) non-randomised comparison of underg
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Health learners respond positively to team-based learning, and in one non-randomised study medical students were more engaged in it than an earlier group was in lectures](tbl-improves-engagement.md) — the general claim this finding bears on, with the studies behind it
+
+- [TBL students show significantly higher classroom engagement than LBL students](tbl-higher-engagement-than-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [Meta-analyses of several active-learning methods (flipped classroom, team-based learning, simulation-based medical education with deliberate practice, problem-based learning) suggest improvement over traditional teaching](active-learning-meta-analyses-improvement.md) — a broader claim this one bears on
 - [In a trial with one school per arm, team-based learning students reported significantly higher classroom engagement than lecture students in all three class sessions](tbl-higher-classroom-engagement-than-lbl.md) — possibly the same claim (merge candidate)
 - [The literature on team-based learning in nursing and midwifery higher education is limited and inconclusive, with no significant negative student experiences identified](tbl-literature-limited-and-inconclusive-no-negative-experiences.md) — related

@@ -44,6 +44,7 @@ In the same rotation-design experiment, the abstract reports that "filmstrips pr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Animation produces a small overall learning advantage over static graphics in multimedia instruction](animation-small-overall-advantage-over-static-graphics.md) — the general claim this finding bears on, with the studies behind it
 - [Both sound motion pictures and silent filmstrips contributed to increased learning of fifth-grade social studies.](sound-pictures-and-filmstrips-increase-social-studies-learning.md) — related

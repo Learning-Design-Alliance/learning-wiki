@@ -43,14 +43,15 @@ Single-group pre/post natural experiment with seven rTEE-naive emergency physici
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Procedural skill performance declines significantly from immediately after simulation to 6 months after training](skill-decay-6-months-after-simulation.md) — the general claim this finding bears on, with the studies behind it
 - [A single spaced-repetition simulation session one month after the washout reduces rTEE skill decay from 41% to 19%, though scores do not return to baseline](spaced-repetition-reduces-rtee-decay.md) — related
 - [In one single-group pre-post study with no comparison group, hands-on image acquisition scores did not change from post-training to month 6, while name recall scores fell 29% and probe adjustment scores fell 38%](rtee-decay-varies-by-domain.md) — a narrower finding that bears on this claim
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — a broader claim this one bears on
 - [Bronchoscopy manipulation skills may decay over time, necessitating periodic practice to maintain proficiency](bronchoscopy-skill-decay-periodic-practice.md) — a broader claim this one bears on
 - [Median domain scores improved from month 6 to month 7 but the change was not statistically significant](rtee-median-scores-month6-7-null.md) — related
-- [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — a broader claim this one bears on
+- [A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed](cpr-skills-decay-3-6-months.md) — a broader claim this one bears on
 - [One year after training, participants reported greater comfort with the three guideline-recommended rTEE views than with all eight views, and comfort correlated with simulator performance](rtee-comfort-correlates-performance.md) — related
 - [After 365 days of nonuse, average performance on a skill decays by nearly a full standard deviation (d = -0.92)](skill-decay-365-days-nonuse-d-092.md) — related
 - [Trainees rarely reach proficiency in adherence or skill after EBP training, even with gold-standard training](proficiency-adherence-skill-rarely-reached.md) — related

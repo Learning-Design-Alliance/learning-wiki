@@ -1,0 +1,196 @@
+{
+  "principle": "patterns/linked-multiple-representations",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "multiple-representations-improve-learning",
+      "question": "Does adding a second representation of the same idea help, and when?",
+      "members": [
+        [
+          "video-narration-text-improves-immediate-macs-comprehension",
+          "+"
+        ],
+        [
+          "auditory-descriptions-plus-tactile-graphics-improve-bvi-assessment",
+          "+"
+        ],
+        [
+          "multimodal-valued-complex-visualizations-hinder",
+          "~"
+        ],
+        [
+          "more-representations-mathematical-ideas-higher-achievement",
+          "+"
+        ],
+        [
+          "multiple-representations-aid-understanding-faculty-time",
+          "+"
+        ],
+        [
+          "diverse-llm-explanations-higher-oe-accuracy-not-significant",
+          "~"
+        ],
+        [
+          "mcq-accuracy-no-significant-condition-difference",
+          "~"
+        ],
+        [
+          "diverse-explanations-no-perceived-information-overload",
+          "+"
+        ],
+        [
+          "multiple-representations-improve-conceptual-understanding",
+          "+"
+        ],
+        [
+          "mgr-condition-delayed-posttest-association",
+          "+"
+        ],
+        [
+          "competence-moderates-diverse-representation-benefit",
+          "~"
+        ],
+        [
+          "redundant-mer-no-posttest-accuracy-gain",
+          "-"
+        ],
+        [
+          "mer-benefits-depend-on-instructional-support",
+          "~"
+        ],
+        [
+          "more-than-two-representations-negative-effects-low-prior-knowledge",
+          "-"
+        ],
+        [
+          "cost-of-multiple-concrete-representations",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "mer-benefits-depend-on-instructional-support",
+      "question": "Do learners need help connecting several representations before the extra ones pay off?",
+      "members": [
+        [
+          "explicit-comparison-questions-link-representations",
+          "+"
+        ],
+        [
+          "sense-making-support-first-prerequisite",
+          "~"
+        ],
+        [
+          "connections-only-when-prompted",
+          "+"
+        ],
+        [
+          "students-need-prompting-connect-mers",
+          "+"
+        ],
+        [
+          "multiple-graphical-representations-benefit-with-self-explanation-prompts",
+          "+"
+        ],
+        [
+          "active-integration-improves-learning-exp2",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "immediate-own-motion-most-effective-graphing-motion",
+      "question": "Does linking a graph live to a real or simulated motion improve learners' understanding of motion graphs?",
+      "members": [
+        [
+          "both-technologies-significant-gains-lidar-larger",
+          "+"
+        ],
+        [
+          "tracker-lessons-large-kinematics-gains",
+          "~"
+        ],
+        [
+          "robot-kinematic-activity-no-tug-k-effect",
+          "-"
+        ],
+        [
+          "predict-then-explore-air-track-improves-understanding",
+          "+"
+        ],
+        [
+          "lab-discourse-differs-by-instrumentation",
+          "+"
+        ],
+        [
+          "embodied-graph-interaction-asymmetry",
+          "~"
+        ],
+        [
+          "manual-graphing-outperformed-computer-constructed-graphs",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "geogebra-instruction-higher-geometry-achievement",
+      "question": "Does teaching with software that links figure, graph and formula live raise maths and physics understanding over the usual teaching?",
+      "members": [
+        [
+          "geogebra-guided-discovery-quadratic-achievement-gain",
+          "+"
+        ],
+        [
+          "geogebra-improves-conceptual-knowledge-applications-derivative",
+          "+"
+        ],
+        [
+          "geogebra-improves-quadratic-conceptual-outcomes",
+          "+"
+        ],
+        [
+          "geogebra-react-higher-geometry-concept-understanding",
+          "+"
+        ],
+        [
+          "geogebra-dynamic-visualization-higher-circle-theorem-posttest",
+          "+"
+        ],
+        [
+          "ppt-dmr-infinite-series-conceptual-gains",
+          "+"
+        ],
+        [
+          "interactive-motion-vector-software-improves-conceptual-understanding",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "coordination-of-two-representations-correctless",
+      "question": "Do students find it hard to translate between, or work across, two representations of the same thing?",
+      "members": [
+        [
+          "undergrad-difficulty-translating-quantum-representations",
+          "+"
+        ],
+        [
+          "preliminary-majority-graphs-inconsistent-with-expressions",
+          "+"
+        ],
+        [
+          "narrative-graphic-actions-not-achieved",
+          "+"
+        ],
+        [
+          "recognize-recall-easier-than-generate-generic-state",
+          "~"
+        ],
+        [
+          "translation-difficulty-depends-on-concept-understanding",
+          "~"
+        ]
+      ]
+    }
+  ]
+}

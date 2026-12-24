@@ -49,6 +49,14 @@
         [
           "reward-effects-hold-across-individual-tasks",
           "~"
+        ],
+        [
+          "superfluous-extrinsic-incentives-undermine-later-interest",
+          "+"
+        ],
+        [
+          "post-training-near-transfer-effort-vs-performance-only",
+          "~"
         ]
       ]
     },
@@ -91,6 +99,164 @@
         [
           "autonomy-at-one-level-may-inhibit-another",
           "~"
+        ],
+        [
+          "self-regulatory-burden-harms-low-performers",
+          "+"
+        ],
+        [
+          "choice-benefits-motivation-but-learners-manage-poorly",
+          "~"
+        ],
+        [
+          "teacher-control-versus-student-autonomy-online",
+          "+"
+        ],
+        [
+          "flex-negative-perceptions-self-regulation-interaction",
+          "+"
+        ],
+        [
+          "student-engagement-needs-incentives-support",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "field-trips-small-positive-science-score-effects",
+      "question": "Does taking a class to a museum, a real site or outdoors raise what students know or can do, compared with staying in the classroom?",
+      "members": [
+        [
+          "field-trips-improve-clo-grades",
+          "+"
+        ],
+        [
+          "outdoor-lessons-improve-science-process-skills",
+          "+"
+        ],
+        [
+          "olm-improves-geometry-achievement",
+          "+"
+        ],
+        [
+          "nbi-outperforms-traditional-instruction-dose-response",
+          "+"
+        ],
+        [
+          "field-trip-effects-largest-hispanic-frpl-students",
+          "~"
+        ],
+        [
+          "long-term-knowledge-inconsistent-nature-effects",
+          "~"
+        ],
+        [
+          "nature-of-science-gain-treatment-only",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "grades-versus-comments-motivation",
+      "question": "Does putting a grade on learners' work lower their motivation, compared with comments alone or no grade?",
+      "members": [
+        [
+          "grades-detrimental-creative-thinking-retention",
+          "+"
+        ],
+        [
+          "autonomous-motivation-mediation-grading-avoidance",
+          "+"
+        ],
+        [
+          "high-and-no-grade-raise-task-interest-vs-standard",
+          "~"
+        ],
+        [
+          "wagner-valtin-grades-verbal-reports",
+          "~"
+        ],
+        [
+          "grade-expectation-increases-performance-avoidance-goals",
+          "+"
+        ],
+        [
+          "grade-with-comment-still-raises-performance-avoidance",
+          "+"
+        ],
+        [
+          "comments-alone-increase-interest-butler",
+          "+"
+        ],
+        [
+          "high-and-no-grade-raise-continuing-motivation",
+          "~"
+        ],
+        [
+          "honors-pass-fail-higher-intrinsic-motivation",
+          "+"
+        ],
+        [
+          "grade-expectation-no-effect-performance-approach-goals",
+          "-"
+        ],
+        [
+          "grades-versus-no-feedback-koenka",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "choice-increases-autonomy-triggered-situational-interest",
+      "question": "Does giving learners a choice of activities raise their interest and motivation?",
+      "members": [
+        [
+          "layered-curriculum-student-activity-choice-motivation",
+          "+"
+        ],
+        [
+          "majority-vote-choice-raises-intrinsic-motivation-biology",
+          "+"
+        ],
+        [
+          "choice-raises-emotional-valence-learning-experience",
+          "+"
+        ],
+        [
+          "autonomy-support-choice-engagement-motivation",
+          "+"
+        ],
+        [
+          "montessori-free-choice-benefits-learning",
+          "+"
+        ],
+        [
+          "meaningful-choice-increases-interest-limited",
+          "~"
+        ],
+        [
+          "student-chosen-scenario-increases-motivation-responsibility",
+          "+"
+        ],
+        [
+          "cordova-lepper-1996-choice-liking",
+          "+"
+        ],
+        [
+          "cordova-lepper-1996-choice-willingness-free-time",
+          "+"
+        ],
+        [
+          "robot-adaptiveness-mixed-autonomy-effects",
+          "~"
+        ],
+        [
+          "rsa-free-book-choice-motivates",
+          "+"
+        ],
+        [
+          "storybook-enjoyment-interest-and-choice",
+          "+"
         ]
       ]
     }

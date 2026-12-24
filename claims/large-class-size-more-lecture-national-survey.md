@@ -46,6 +46,6 @@ ANOVA on self-reported percentage of class time spent lecturing across six enrol
 
 ## Related Claims
 - [POGIL's pass-rate advantage was significant in medium-sized classes and with or without reported instructor training; the small-class estimate was not significant and large classes were not analysed](pogil-pass-rate-moderators.md) — related
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — related
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — related
 - [Very active researchers lecture more than other instructors, while instructors involved in education research lecture less](research-activity-and-education-research-lecture-patterns.md) — related
 - [Greater emphasis on student evaluations of teaching is associated with more lecturing, especially where teaching assessment matters for review decisions](set-emphasis-associated-with-more-lecture.md) — related

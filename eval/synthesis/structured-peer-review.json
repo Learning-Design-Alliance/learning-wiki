@@ -25,6 +25,18 @@
         [
           "rubrics-improve-peer-feedback-quality",
           "~"
+        ],
+        [
+          "online-peer-feedback-improves-argumentative-essay-quality",
+          "~"
+        ],
+        [
+          "iterative-peer-review-improves-video-quality",
+          "~"
+        ],
+        [
+          "peer-feedback-prompts-revision-open-ended-homework",
+          "~"
         ]
       ]
     },
@@ -95,6 +107,166 @@
         [
           "peer-assessment-effect-size-versus-achievement-gaps",
           "+"
+        ]
+      ]
+    },
+    {
+      "hub": "provision-support-improves-both-process-qualities",
+      "question": "Does training or scripting reviewers improve the feedback they give and what authors do with it?",
+      "members": [
+        [
+          "fas-improves-peer-feedback-generation",
+          "+"
+        ],
+        [
+          "scripting-interface-higher-quality-peer-feedback",
+          "+"
+        ],
+        [
+          "coached-peer-review-improves-comment-quality-and-uptake",
+          "+"
+        ],
+        [
+          "scripted-dialogic-pf-increases-receptivity",
+          "+"
+        ],
+        [
+          "peer-feedback-training-improves-writing",
+          "+"
+        ],
+        [
+          "rubrics-improve-peer-feedback-quality",
+          "~"
+        ],
+        [
+          "no-group-difference-grade-improvement-control-higher-grades",
+          "~"
+        ],
+        [
+          "prompts-no-effect-feedback-focus-cycle1",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "peer-assessment-adequate-reliability-most-studies",
+      "question": "Do grades given by other learners agree with the teacher's, so that peers can grade where staff cannot?",
+      "members": [
+        [
+          "peer-grades-correlate-highly-with-staff-grades-mooc",
+          "+"
+        ],
+        [
+          "bland-altman-agreement-peer-instructor",
+          "+"
+        ],
+        [
+          "peer-grading-lenient-high-dispersion-moocs",
+          "-"
+        ],
+        [
+          "calibration-weighting-improves-peer-grade-agreement",
+          "~"
+        ],
+        [
+          "probabilistic-peer-grading-reduces-rmse-over-30-percent",
+          "~"
+        ],
+        [
+          "in-group-favoritism-peer-grading-country",
+          "~"
+        ],
+        [
+          "median-aggregation-improves-peer-grade-agreement",
+          "~"
+        ],
+        [
+          "peer-teacher-score-correlation-increases",
+          "+"
+        ],
+        [
+          "peer-instructor-icc-0685-simulation-assessment",
+          "+"
+        ],
+        [
+          "peers-undermark-self-assessors-overmark",
+          "+"
+        ],
+        [
+          "web-spa-peer-review-consistency-and-improvement",
+          "+"
+        ],
+        [
+          "medical-clinical-peer-assessment-lower-agreement",
+          "~"
+        ],
+        [
+          "peer-expert-consistency-concise-vs-diverse-designs",
+          "~"
+        ],
+        [
+          "grader-grade-relates-to-grading-reliability",
+          "~"
+        ],
+        [
+          "peer-grade-inflation-final-assessment-video-project",
+          "~"
+        ],
+        [
+          "ranking-more-reliable-than-rating-peer-grading",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "more-reviewers-improve-accuracy-with-diminishing-returns",
+      "question": "How many peer reviews does each piece of work need?",
+      "members": [
+        [
+          "median-aggregation-improves-peer-grade-agreement",
+          "+"
+        ],
+        [
+          "peer-assessment-null-predictors-training-criteria-counts",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "peer-assessment-benefits-assessor",
+      "question": "Does the learner doing the assessing learn from it, as well as the learner being assessed?",
+      "members": [
+        [
+          "providing-peer-feedback-more-cognitively-engaging",
+          "+"
+        ],
+        [
+          "proposition-2-mutual-evaluation-improves-judgment",
+          "+"
+        ],
+        [
+          "giving-problem-identification-feedback-predicts-assessor-performance",
+          "+"
+        ],
+        [
+          "cognitive-feedback-benefits-assessors-not-assessees",
+          "+"
+        ],
+        [
+          "giver-group-best-fill-in-blank-posttests",
+          "~"
+        ],
+        [
+          "family-experience-by-mode-interaction",
+          "~"
+        ],
+        [
+          "no-significant-giver-receiver-difference-overall",
+          "~"
+        ],
+        [
+          "reviewer-role-gains-exceed-author-role-late-rounds",
+          "~"
         ]
       ]
     }

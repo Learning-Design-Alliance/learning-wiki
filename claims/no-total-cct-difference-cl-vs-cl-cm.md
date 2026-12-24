@@ -44,8 +44,9 @@ Tukey post hoc comparison within the quasi-experimental three-group study found 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Concept mapping is effective in improving critical thinking, while problem-based learning is not significantly effective](concept-mapping-effective-pbl-not-significant.md) — the general claim this finding bears on, with the studies behind it
 - [Cooperative learning, with or without concept maps, produced significantly greater critical and creative thinking gains than lecturing over one semester in higher education](cl-greater-cct-gains-than-lecture.md) — related
 - [Dimension-level change diverged by condition: both cooperative learning classes improved significantly in analysis, synthesis and creativity dimensions, while the lecture class improved only in analysis-a and declined significantly in creativity dimensions](dimension-level-cct-change-patterns.md) — related
 - [Gain comparisons showed the CL+CM class gained more in explanation than the CL-only class, and both cooperative learning classes gained more in creativity dimensions than the lecture class](kruskal-wallis-dimension-gain-differences.md) — related

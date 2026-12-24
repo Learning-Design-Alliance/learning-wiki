@@ -43,8 +43,9 @@ Quasi-experimental comparison of two intact mathematics classes taught by the sa
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Both teaching approaches significantly improve all four mathematical skills within groups](both-approaches-improve-all-four-skills.md) — related
 - [Reflective learning and lecture-discussion produce comparable gains in critical thinking among prospective teachers](reflective-learning-critical-thinking-gains-comparable.md) — related
 - [Reflective learning produces significantly higher mean gains in problem solving than lecture-discussion](reflective-learning-higher-problem-solving-gains.md) — related

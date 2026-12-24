@@ -62,8 +62,9 @@ Same skills assessment for the remaining items: FC advantages on "pre-hemodialys
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80 across four studies), with very wide variation between studies](flipped-classroom-procedural-skills-medical-education.md) — the general claim this finding bears on, with the studies behind it
 - [Hemodialysis nurses trained with flipped classroom scored significantly higher on objective, subjective, and overall theoretical knowledge than nurses trained with lecture-based learning](fc-beats-lbl-hemodialysis-theoretical-knowledge.md) — related
 - [Experimental group outperformed control in clinical case synthesis, emergency management, and aseptic compliance on instructor evaluations](flipped-boppps-instructor-evaluation-advantages.md) — related
 - [At one-month follow-up the experimental group outperformed controls on six specific checklist tasks](modified-peyton-six-checklist-tasks-retention.md) — related

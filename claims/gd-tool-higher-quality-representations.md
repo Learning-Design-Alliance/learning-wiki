@@ -42,6 +42,18 @@ Between-groups comparison of representation quality in a study of 124 eleventh-g
 
 > "Groups in the GD condition however, made representations of signiﬁcantly higher quality than groups in the TD condition. This applied to the Martyrs as well as the Propaganda position. The corresponding effect sizes (Cohen's d) were large."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does a shared visual tool for laying out arguments or information improve what a group or writer produces?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 theoretical), `q2`–`q3`, 2 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Jeroen Janssen 2008](https://doi.org/10.1007/s11251-008-9078-1) | q3 · causal · r2 | i3; i? | this claim; [GD groups wrote essays significantly better in total grounds quality, total conceptual qua](gd-essays-total-grounds-conceptual-quality.md) (qualifies) |
+| [Jeroen Janssen 2020](https://doi.org/10.1007/s11423-019-09729-5) | q2 · theoretical · r3 | i? | [A joint workspace scaffold on a multi-touch table improved discussion intensity, mutual un](joint-workspace-multitouch-hidden-profile.md) (supports) |
+| [Barstow 2017](https://doi.org/10.1007/s40593-016-0130-z) | q2 · causal · r1 | i2 | [Students given argument diagramming support are significantly more likely to include oppos](diagramming-increases-opposing-evidence.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

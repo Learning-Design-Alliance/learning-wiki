@@ -44,8 +44,9 @@ A reflective review article by the Ecolab designers, summarising their earlier s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Scaffolding effectiveness depends on knowledge base: high-guidance scaffolding suits less advanced learners, high-self-regulation scaffolding suits advanced learners](scaffolding-guidance-self-regulation-moderated-by-knowledge-base.md) — the general claim this finding bears on, with the studies behind it
 - [VIS version of Ecolab produced greatest average improvement in test scores but was not most successful for all ability groups](ecolab-vis-greatest-average-gains-not-uniform.md) — related
 - [Children who interacted with multiple complexity phases and completed above-average actions were far more likely to achieve above-average learning gains](ecolab-multi-phase-above-average-gains-odds-ratio.md) — related
 - [Goal orientation affects children's help-seeking behaviour in Ecolab II](goal-orientation-affects-help-seeking-ecolab-ii.md) — related

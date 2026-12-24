@@ -64,7 +64,7 @@ This systematic review looked at 20 studies of mnemonic interventions with 669 s
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do cue-based (mnemonic) methods help students with mild disabilities recall academic facts and vocabulary?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **8 distinct studies** (3 quant-synthesis, 3 review, 2 causal), `q2`–`q4`, 4 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do cue-based (mnemonic) methods help students with mild disabilities recall academic facts and vocabulary?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **11 distinct studies** (5 review, 3 quant-synthesis, 3 causal), `q1`–`q4`, 5 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -76,6 +76,9 @@ This systematic review looked at 20 studies of mnemonic interventions with 669 s
 | [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 · review · r2 | i? | [Retrieval practice beat concept mapping and imagery strategies in experiments one review r](retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) (counts against) |
 | [Mayrhofer et al. 2023](https://doi.org/10.3389/fpsyg.2023.1258359) | q3 · causal · r2 | i? | [Retrieval practice beat concept mapping and imagery strategies in experiments one review r](retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) (counts against) |
 | [Jaeger et al. 2024](https://doi.org/10.3758/s13421-024-01671-z) | q3 · causal · r2 | i3 · large effect in favour of imagery, d = 0.89 on associative memory in Experiment 1 | [Retrieval practice beat concept mapping and imagery strategies in experiments one review r](retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) (counts against) |
+| Lubin 2016 | q2 · review · r1 | i? | [Mnemonic instruction improves recall of science facts in students with learning disabiliti](mnemonic-instruction-science-facts-recall-ld.md) (supports); [Mnemonic instruction improves recall of social studies content in students with learning d](mnemonic-instruction-social-studies-recall-ld.md) (supports); [Small groups of students with mild intellectual disability recalled more science and socia](mnemonic-instruction-mid-recall.md) (supports); [Students with LD and EBD remembered more new vocabulary definitions under an imposed (teac](keyword-mnemonic-imposed-vs-induced.md) (supports) |
+| Aracı 2023 | q1 / q3 · causal · r2 | i? | [Three one-on-one keyword mnemonic lessons raised science concept scores of middle school s](keyword-strategy-improves-science-concepts-sld.md) (supports); [Middle school students with specific learning disabilities scored about as high on taught ](keyword-strategy-gains-retained-six-weeks.md) (supports) |
+| Campbell 2018 | q2 · review · r2 | i2 | [One meta-analysis reports mnemonic instruction as highly effective for teaching science fa](mnemonic-instruction-science-ebd.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

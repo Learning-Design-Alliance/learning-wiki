@@ -69,7 +69,7 @@ Mixed-effect model using state test anxiety measured before the first exam as a 
 ## Related Claims
 - [The cognitive reappraisal intervention failed to reduce test anxiety or improve performance relative to placebo across institutions](reappraisal-intervention-failed-replication.md) — related
 - [Women report higher trait test anxiety than men at the start of an introductory biology course](women-report-higher-trait-test-anxiety-than-men-intro-biology.md) — related
-- [High-stakes examinations can disadvantage marginalised groups, including gendered performance differences in STEM](high-stakes-exams-disadvantage-marginalised-groups.md) — related
+- [Some studies find women score lower than men on examinations but not on other assessment, while others find no such gap](high-stakes-exams-disadvantage-marginalised-groups.md) — related
 - [Learning strategies relate to test anxiety: persistence positively, environmental structuring negatively, time management not significantly, and women report higher test anxiety](learning-strategies-test-anxiety-effects.md) — related
 - [The test anxiety interventions did not change end-of-course self-declared trait anxiety](test-anxiety-intervention-no-trait-anxiety-change.md) — related
 - [Female students report significantly higher trait anxiety than male students](female-students-higher-trait-anxiety.md) — related

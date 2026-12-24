@@ -43,8 +43,11 @@ Monocentric prospective controlled simple-blind randomized study during 2017–2
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a review of image-guided procedure training, simulator or phantom practice carried over to procedures on real patients in the studies described, but most transfer studies were not randomised](ir-simulation-clinical-transfer-limited.md) — the general claim this finding bears on, with the studies behind it
+
+- [Skills lab training shows transfer of procedural skills to clinical practice, though transfer evidence is limited](skills-lab-transfer-to-clinical-practice.md) — the general claim this finding bears on, with the studies behind it
 - [Participation in real-life evaluation of simulation training was low (41 of 388 randomized students performed a first LP)](lp-study-low-participation-rate.md) — related
 - [Simulation-trained students performed lumbar punctures faster than bedside-trained students, though the difference was not statistically significant](ar-simulation-shorter-procedure-duration.md) — related
 - [Trained students required technical assistance from a supervisor less often during their first real LP than controls (19% vs 57%)](lp-simulation-reduces-technical-assistance.md) — related

@@ -44,7 +44,8 @@ Comparative analysis of total assessment scores out of 100 points for 60 student
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students taught with audience response systems (ARS) score slightly higher on examinations than control groups (pooled g = 0.29)](ars-positive-moderate-small-pooled-effect-exam-scores.md) — the general claim this finding bears on, with the studies behind it
 - [The remediation rate after the mid-term examination was lower in the mobile-technology cohort than in the 2015 comparison cohort](lower-remediation-rate-socrative-cohort.md) — related
 - [Students report positive perceptions of and overall satisfaction with using the Socrative mobile classroom application in a medical English course](positive-perceptions-socrative-medical-english.md) — related

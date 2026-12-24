@@ -44,7 +44,8 @@ A natural experiment in over 100 high schools using a computer-based learning sy
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Single noncollaborative, noncompetitive play shows the largest learning effects, significantly larger than single competitive play](single-noncompetitive-play-largest-media-effects.md) — the general claim this finding bears on, with the studies behind it
 - [In one uncontrolled pre-post study of a leaderboard change, performance among previously top-performing students fell 40 percent from prechange to postchange, while the pattern across the prechange performance distribution was monotonic](top-quartile-40-percent-decline-monotonic.md) — a narrower finding that bears on this claim
 - [Average user engagement time in a learning app rose by around 68% from leaderboard off to leaderboard on in a one-group pre-post study of 10 students with no comparison group](leaderboard-increased-engagement-time-upsc-pre.md) — related

@@ -47,4 +47,4 @@ Post-hoc linear mixed-effects contrast including a three-way match dummy variabl
 ## Related Claims
 - [Alignment between recording angle and expected task angle strongly improves task performance, supporting the Expectation Alignment Hypothesis](expectation-alignment-improves-task-performance.md) — related
 - [Mismatch between recording angle and expected angle increases cognitive load both during video observation and during task execution](expectation-mismatch-increases-cognitive-load.md) — related
-- [First-person video modeling examples yield better task performance than third-person videos regardless of expected or task angle, supporting the Embodied Resonance Hypothesis](first-person-recording-angle-performance-advantage.md) — reports the opposite
+- [In one experiment, undergraduates recreated circuits slightly better after first-person than third-person demonstration videos](first-person-recording-angle-performance-advantage.md) — reports the opposite

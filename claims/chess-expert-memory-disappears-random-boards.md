@@ -73,6 +73,6 @@ The same memory paradigm repeated with a random board. The article concludes the
 - [Skilled activity stores relevant information in LTM incidentally: chess players recall positions after move selection as well as when warned of a memory test](incidental-ltm-storage-during-skilled-activity.md) — related
 - [Chess players recall more pieces from coherent middle-game positions as skill increases, while recall of randomized positions is uniformly poor](chess-skill-recall-coherent-positions-gradient.md) — related
 - [EPAM simulation with about 1,000 patterns recalls chess positions about as well as the Class A player but significantly poorer than the Master](epam-simulation-matches-human-chunk-recall.md) — related
-- [Chess masters show a small recall advantage over novices even for random positions when studies are pooled](chess-random-positions-masters-slight-advantage.md) — reports the opposite
+- [A computer model of chess memory (CHREST) showed a small but robust increase in recall of random chess positions as its chunks grew in number and size](chess-random-positions-masters-slight-advantage.md) — reports the opposite
 - [Letter-diagram stimuli, but not response mode, sharply disrupt chess position recall initially, and the effect washes out with practice](letter-diagrams-disrupt-chess-perception-initially.md) — related
 - [Knowledge can outweigh age in working memory: child chess experts outremembered naive adults on chess boards while the usual adult superiority held for digits](chi-chess-knowledge-effect.md) — related

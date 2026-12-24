@@ -44,8 +44,9 @@ A Digital Promise and Grunwald Associates (2015) survey of teachers, presented a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teachers prefer professional learning led by their colleagues over training from outside consultants](teachers-prefer-colleague-led-professional-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Over 90 percent of Bristol teachers who participated in student-led mental health PD reported being more conscious of the experiences of students of color in school](bristol-pd-consciousness-over-90-percent.md) — related
 - [A majority of surveyed teachers (61%) reported that participating in the Verizon Innovative Learning Schools program improved their job satisfaction](vils-teachers-61-percent-improved-job-satisfaction.md) — related
 - [Micro-credentials incorporate prominent features of effective professional development: they are content-focused, job-embedded, and incorporate active learning](micro-credentials-features-of-effective-professional-development.md) — related

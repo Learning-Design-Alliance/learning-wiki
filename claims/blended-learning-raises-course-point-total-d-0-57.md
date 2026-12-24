@@ -43,8 +43,9 @@ Quasi-experimental, non-equivalent control group comparison of a traditional bas
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](blended-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Exam performance was higher in a blended semester than in the earlier traditional semester (partial η2 = 0.14), on the first two unit exams but not the third](blended-semester-higher-exam-performance.md) — related
 - [Students in the PBL-online group had significantly higher grade point averages in their internship semester than the traditional group, but the two groups were not equivalent at baseline](pbl-online-group-gpa-difference.md) — related
 - [Students with access to problem-based learning modules in the blended course had a significantly higher total medical statistics score than blended-learning-only students](pbl-modules-higher-total-medical-statistics-score.md) — related

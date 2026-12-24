@@ -44,13 +44,18 @@ Between-subject experiment (N = 16 without graphs, N = 20 with graphs), 36 engin
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one physics course, giving students a diagram makes no reliable difference on a late quiz problem or on midterm and final exam scores](providing-diagrams-never-beneficial.md) — the general claim this finding bears on, with the studies behind it
+
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](multimedia-principle-improves-learning.md) — the general claim this finding bears on, with the studies behind it
+
+- [Representational pictures relate to better word problem-solving performance only with relatively simple tasks, with the largest effects for first-position-of-the-unknown problems](representational-pictures-help-simple-word-problems.md) — the general claim this finding bears on, with the studies behind it
 - [Performance was unrelated to dwell time on the graph but increased with dwell time on the problem statement](statement-dwell-predicts-performance.md) — related
 - [Frequent eye transitions between graph and problem statement were marginally associated with correct answers](graph-statement-transitions-performance.md) — related
 - [Picture bias: graphs made students more likely to confirm problem statements, irrespective of whether the statements were true](picture-bias-graphs-confirm-statements.md) — related
 - [Contrasting problems show a graph can help on one problem and harm on another: verbal data reveal both more active graph use and more shallow, confident confirmation when graphs were present](graph-helpful-harmful-contrasting-cases.md) — related
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — a broader claim this one bears on
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — a broader claim this one bears on
 - [Students solving problems with graphs were silent slightly more of the time while thinking aloud, but the difference was not significant (p = .07)](graphs-increase-mental-effort-silence.md) — related
 - [Watching a multimedia presentation increases the probability of answering mid-term test questions correctly](multimedia-presentation-increases-probability-correct-answers.md) — reports the opposite
 - [Physics education research consensus: learning with more representations makes students less affected by the representational format of problem statements](multiple-representations-reduce-format-dependence.md) — related

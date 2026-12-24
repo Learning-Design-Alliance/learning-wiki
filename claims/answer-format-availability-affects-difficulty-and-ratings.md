@@ -82,8 +82,9 @@ Regressions predicting perceived task difficulty by relative item difficulty sep
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a study of 186 students, scores on two hands-on science tasks varied with the assessment method, and notebooks tracked direct observation most closely](methods-do-not-converge-science.md) — the general claim this finding bears on, with the studies behind it
 
 - [Participants rated the complex three-population scenario as more difficult than the simple one-population scenario](visigarp-scenario2-difficulty.md) — related
 - [Items requiring integration have higher relative item difficulty than items requiring selecting or organizing, and delayed perceived task difficulty ratings appear closer to integrating-item difficulty, though that correlation comparison is not significant](cognitive-process-integration-raises-item-difficulty.md)

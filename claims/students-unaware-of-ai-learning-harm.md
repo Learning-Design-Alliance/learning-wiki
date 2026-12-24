@@ -45,6 +45,8 @@ End-of-session student surveys reported in SI Appendix Appendix B.3; the article
 
 ## Related Claims
 
+- [Positive LLM tutor perceptions do not necessarily translate to learning gains, creating an over-reliance risk](llm-scaffolding-over-reliance-paradox.md) — the general claim this finding bears on, with the studies behind it
+
 - [Access to AI advice roughly doubled reported confidence in answers in one experiment](ai-access-inflates-confidence.md) — the general claim this finding bears on, with the studies behind it
 - [Students mostly asked standard GPT-4 for answers rather than engaging with the material, which the authors suggest is the main way it harmed learning](gpt-base-crutch-mechanism.md) — related
 - [Review reports a field experiment in which GPT access improved supported practice but was followed by poorer unaided test performance, mitigated by a guarded tutor](gpt4-access-harms-learning-after-withdrawal.md) — related

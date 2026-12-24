@@ -60,6 +60,19 @@ Case evidence for Manuela, a formerly gifted second-generation Mexican-American 
 
 > "The two classes in which Manuel la has done well have been organized to promote student/student interaction."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners do worse in class when its norms differ from those of their home or community?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (2 qualitative, 1 theoretical, 1 review), `q1`–`q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Phelan 1991](https://doi.org/10.1525/aeq.1991.22.3.05x1051k) | q1 · qualitative · r2 | i? | this claim |
+| [J. 't Gilde 2021](https://doi.org/10.1080/0305764x.2021.1906845) | q1 · qualitative · r? | i? | [Sociocultural classroom diversity can produce inequality when school-home discontinuities ](school-home-discontinuities-inequality-superdiverse-classrooms.md) (supports) |
+| [Peter Smagorinsky 1995](https://doi.org/10.3102/00346543065003191) | q2 · theoretical · r3 | i? | [Moll and Greenberg found that Mexican American students judged cognitively deficient in sc](moll-greenberg-culture-laden-evaluative-mediation.md) (supports) |
+| [Chen 2016](https://doi.org/10.7575/aiac.alls.v.7n.3p.168) | q1 · review · r2 | i? | [Review reports that reticent non-local students who resisted local classroom norms were ac](reticent-students-academically-superior-duff.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

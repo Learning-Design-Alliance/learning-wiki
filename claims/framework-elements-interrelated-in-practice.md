@@ -48,7 +48,7 @@ Qualitative finding from student emails and posts in the case study. The authors
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — related
 - [Tutoring benefits both tutors and tutees](peer-tutoring-improves-achievement.md) — related
 - [SEL programs improve social emotional skills](sel-programs-improve-social-emotional-skills.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related
-- [Belonging Interventions Improve Outcomes](belonging-interventions-improve-outcomes.md) — a narrower finding that bears on this claim
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — related
+- [Brief belonging interventions raise grades or first-year completion among college students from groups that have historically progressed at lower rates, where the college gives them opportunities to belong](belonging-interventions-improve-outcomes.md) — a narrower finding that bears on this claim
 - [Teacher autonomy support is associated with students' emotional engagement, playing a complementary role to structure](autonomy-support-associated-emotional-engagement.md) — related
 - [The authors interpret the achievement gain as arising from students feeling more at ease with a peer tutor and from increased time in active learning](peer-tutor-ease-of-interaction-interpretation.md) — related

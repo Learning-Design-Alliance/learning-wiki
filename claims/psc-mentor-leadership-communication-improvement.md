@@ -43,10 +43,11 @@ Pre/post survey of PSC II undergraduate mentors measuring self-rated 21st-centur
 
 ## Discussion
 
-
 ## Learner Variables
 - [Communication Skills](../learner-variables/communication-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Nearly all surveyed teacher-residency mentors (94%) reported that mentoring residents made them more effective teachers](mentoring-residents-improves-mentor-practice.md) — the general claim this finding bears on, with the studies behind it
 - [Undergraduate mentors rated their self-efficacy toward research skills (d = 1.5) and research understanding (d = 2.2) higher after PSC II than before it, in one uncontrolled survey](psc-mentor-research-self-efficacy-increase.md) — related
 - [Undergraduate mentors in the PSC showed statistically significant increases in research knowledge, confidence, and collaboration-related skills](psc-undergrad-mentor-gains.md) — a broader claim this one bears on

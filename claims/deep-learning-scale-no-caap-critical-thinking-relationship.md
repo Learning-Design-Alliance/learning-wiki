@@ -45,8 +45,9 @@ HLM models predicting the CAAP Critical Thinking module (national mean 61.65, SD
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Overall student engagement is positively correlated with academic achievement (r = .269)](overall-engagement-achievement-r269.md) — the general claim this finding bears on, with the studies behind it
 - [A teacher's requirement to use AI shows no significant direct relationship with university EFL students' self-reported deep revision engagement](external-mandate-no-direct-effect-deep-revision.md) — related
 - [A critical thinking instruction program (ARDESOS-DIAPROVE) improved students' metacognition, with significant pre-post gains in the metaknowledge total and most MAI dimensions](ct-instruction-improves-metacognition-mai.md) — related
 - [Falsifiable hypothesis: unrestricted AI use on deep-processing tasks will produce a product–process dissociation—higher-rated assignments but lower unaided delayed transfer](h3-product-process-dissociation-hypothesis.md) — related

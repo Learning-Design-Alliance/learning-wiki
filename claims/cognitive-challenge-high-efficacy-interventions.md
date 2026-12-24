@@ -45,6 +45,6 @@ The review's cross-approach reconciliation in the Discussion identifies patterns
 
 
 ## Related Claims
-- [Mindfulness interventions show comparatively robust efficacy for preschool SR/EF, especially for outcomes requiring integrated mobilisation of EFs and SR](mindfulness-preschool-sr-ef-efficacy.md) — related
+- [Most studies of mindfulness activities with preschool children report some gain in self-regulation or executive function, though about a third of the outcomes tested show none](mindfulness-preschool-sr-ef-efficacy.md) — related
 - [Cognitively engaging physical activity shows amongst the strongest support of the profiled approaches for preschool SR/EF](physical-activity-preschool-sr-ef-efficacy.md) — related
 - [Most preschool SR/EF interventions report at least one significant outcome, but only about half of evaluated effects are significant](preschool-sr-ef-intervention-efficacy-overview.md) — related

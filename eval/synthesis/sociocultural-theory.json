@@ -49,6 +49,74 @@
         [
           "scaffolding-little-incremental-exam-prediction",
           "~"
+        ],
+        [
+          "cbs-pbl-stem-overall-effect-g-0-385",
+          "+"
+        ],
+        [
+          "srl-scaffolds-positive-effect-academic-performance",
+          "+"
+        ],
+        [
+          "value-added-augmented-designs-benefit-learning",
+          "+"
+        ],
+        [
+          "analogical-scaffolding-raises-quiz-scores-most-groups",
+          "~"
+        ],
+        [
+          "graduated-prompts-training-transformations",
+          "+"
+        ],
+        [
+          "gda-pretest-posttest-gain-experimental",
+          "+"
+        ],
+        [
+          "argument-scaffolds-proximal-success-no-knowledge-mediation",
+          "~"
+        ],
+        [
+          "graduated-prompts-analogical-reasoning-gain-not-kept-posttest-autistic-children",
+          "-"
+        ],
+        [
+          "no-significant-difference-ms-rs-postlab-quiz",
+          "-"
+        ],
+        [
+          "scaffolds-improve-irrelevant-evidence-reasoning-third-graders",
+          "+"
+        ],
+        [
+          "media-scaffolding-effective-geometry-concepts",
+          "+"
+        ],
+        [
+          "scaffolding-higher-achievement-emergency-language",
+          "+"
+        ],
+        [
+          "scaffolding-vs-no-scaffolding-itbs-es-09",
+          "+"
+        ],
+        [
+          "scaffolding-improves-recall-not-comprehension-transfer",
+          "~"
+        ],
+        [
+          "interventions-course-dependent-effects",
+          "~"
+        ],
+        [
+          "no-main-effects-of-scaffolds",
+          "-"
+        ],
+        [
+          "worksheet-scaffold-no-significant-learning-effect-pbl",
+          "-"
         ]
       ]
     },
@@ -127,6 +195,58 @@
         [
           "prior-practices-mediate-class-interaction-appropriation",
           "~"
+        ],
+        [
+          "collaborative-inquiry-outperforms-individual-overall",
+          "+"
+        ],
+        [
+          "collaborative-learning-higher-posttest-knowledge-enteral-nutrition",
+          "+"
+        ],
+        [
+          "jpa-group-outperformed-traditional-group-post-test",
+          "+"
+        ],
+        [
+          "enhanced-tools-no-conceptual-understanding-advantage",
+          "-"
+        ],
+        [
+          "pf-collaborative-individual-no-conceptual-knowledge-difference",
+          "-"
+        ],
+        [
+          "collaboration-null-effects-pf-young-students",
+          "-"
+        ],
+        [
+          "collaborative-its-equal-conceptual-gains-elementary",
+          "-"
+        ],
+        [
+          "no-knowledge-difference-jigsaw-vs-tt",
+          "-"
+        ],
+        [
+          "group-work-no-significant-misconception-difference-newton-laws",
+          "-"
+        ],
+        [
+          "chen-2018-meta-analysis-cscl-positive-effects",
+          "+"
+        ],
+        [
+          "collaborative-learning-large-effect-turkish",
+          "+"
+        ],
+        [
+          "dyadic-self-study-beats-individual-inverted-classroom",
+          "+"
+        ],
+        [
+          "lo-modes-no-significant-difference-three-of-four-units",
+          "-"
         ]
       ]
     },

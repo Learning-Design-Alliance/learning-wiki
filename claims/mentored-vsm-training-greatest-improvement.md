@@ -42,8 +42,21 @@ Exploratory study of six female student teachers of 3-5 year-old children with a
 
 > "Teacher training with mentoring was also observed to enhance teacher performance and procedural integrity with sustainable outcomes (teacher training with mentoring improved by 50%; teacher training without mentoring improved by 15%)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does reviewing your own video need feedback from someone else to pay off?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (3 causal), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Slim-Topdjian and Pinto Zipp 2016 | q2 · causal · r1 | i? | this claim |
+| [Gökduman Keleş Mine; Göçmez Sema 2026](https://doi.org/10.1111/nicc.70603) | q3 · causal · r2 | i3; i? | [Personalised video-assisted feedback after simulation raises students' self-confidence in ](personalised-video-feedback-raises-satisfaction-self-confidence.md) (qualifies); [Personalised video-assisted feedback does not significantly improve theoretical knowledge ](personalised-video-feedback-knowledge-not-significant.md) (counts against) |
+| [Liu Boqiang 2026](https://doi.org/10.1186/s12909-026-09104-y) | q2 · causal · r2 | i? | [Self-, peer-, and instructor-feedback within SDTS show no statistically significant differ](feedback-modality-no-significant-difference.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher coaching programs improve teachers' instructional practice by a pooled 0.49 SD across 43 causal studies](coaching-pooled-instruction-effect-0-49-sd.md) — the general claim this finding bears on, with the studies behind it
 - [Daily Slack contact plus regular Zoom mentoring sustains school research activities independently of region](tan-q-online-mentoring-sustainability.md) — related

@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Parent Implemented Intervention Improves Outcomes
+title: "Parent-delivered interventions improve outcomes for children with autism spectrum disorder, by small amounts in the early years and more in group studies at school age"
 status: review
 generated:
   by: claude/unspecified
@@ -8,7 +8,6 @@ generated:
 id: parent-implemented-intervention-improves-outcomes
 evidence_strength: pending
 newest_evidence: 2021
-source_checked: 2026-12-04
 sources:
   - id: nevill-et-al-2018
     resource: "https://doi.org/10.1177/1362361316677838"
@@ -30,11 +29,11 @@ sources:
     rigour: 2
 ---
 
-# Parent Implemented Intervention Improves Outcomes
+# Parent-delivered interventions improve outcomes for children with autism spectrum disorder, by small amounts in the early years and more in group studies at school age
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 quant-synthesis `r2` · `q3` · `i1`–`i2`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 Parent implemented intervention refers to programs in which parents are trained to deliver instructional or behavioral support to their own children, typically in home or community settings. The claim concerns whether such parent-delivered programs improve child outcomes relative to usual care or comparison conditions.
 
@@ -65,7 +64,7 @@ This review examined 18 studies of parent-mediated interventions (PMIs) for scho
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does training the adults around a young person to deliver or support the practice improve the young person's outcomes?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **15 distinct studies** (11 quant-synthesis, 2 causal, 2 review), `q3`–`q4`, 10 of 15 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does training the adults around a young person to deliver or support the practice improve the young person's outcomes?* This table gathers the studies behind this claim and the 17 narrower claims that bear on it: **26 distinct studies** (14 quant-synthesis, 10 causal, 2 review), `q3`–`q4`, 17 of 26 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -84,6 +83,17 @@ This review examined 18 studies of parent-mediated interventions (PMIs) for scho
 | [Castro et al. 2015](https://doi.org/10.1016/j.edurev.2015.01.002) | q3 · quant-synthesis · r? | i? | [Parent involvement is associated with higher academic achievement in meta-analyses of most](parent-involvement-improves-achievement.md) (qualifies) |
 | [Jeynes 2005](https://doi.org/10.1177/0042085905274540) | q3 · quant-synthesis · r? | i2 · medium effect, ~0.7–0.75 SD | [Parent involvement is associated with higher academic achievement in meta-analyses of most](parent-involvement-improves-achievement.md) (qualifies) |
 | [Barger et al. 2019](https://doi.org/10.1037/bul0000201) | q3 · quant-synthesis · r? | i1 · small effect, r = .13 to .23 for academic adjustment | [Parent involvement is associated with higher academic achievement in meta-analyses of most](parent-involvement-improves-achievement.md) (qualifies) |
+| [Pears 2015](https://doi.org/10.1007/s11121-014-0482-2) | q3 · causal · r3 | i1; i? | [The KITS school readiness intervention produces a significant direct positive effect on ch](kits-direct-effect-kindergarten-self-regulation.md) (supports); [The KITS intervention shows no statistically significant effect on children's self-regulat](kits-no-effect-t2-self-regulation.md) (counts against) |
+| [Gardier 2026](https://doi.org/10.1007/s11409-026-09510-z) | q4 · causal · r? | i? | [Enhancing parental metacognitive talk improves toddlers' early metacognition measured via ](parental-talk-improves-toddler-metacognition.md) (supports) |
+| [Pandey A 2018](https://doi.org/10.1001/jamapediatrics.2018.0232) | q3 · quant-synthesis · r3 | i? | [Family-based interventions improved self-regulation in 5 of 9 studies (56%) and had longer](family-based-interventions-improved-sr-5-of-9.md) (qualifies) |
+| [Dowdall 2021](https://doi.org/10.1111/cdev.13619) | q4 · causal · r3 | i1; i2 | [Dialogic book-sharing training improved child language, with receptive gains at post-test ](bebs-child-language-gains.md) (supports) |
+| [Roberts 2015](https://doi.org/10.1542/peds.2014-2134) | q3 · causal · r2 | i1; i? | [A 3-month caregiver-implemented intervention improved receptive language in toddlers with ](caregiver-emt-improves-receptive-language-toddlers.md) (supports); [The caregiver-implemented intervention produced no improvement in broad-based expressive l](caregiver-emt-no-broad-expressive-language-effect.md) (counts against) |
+| Dialogic Reading 2010 | q3 · quant-synthesis · r1 | i? | [Parent-implemented dialogic reading showed no statistically significant differences from a](crain-thoreson-dale-1999-parent-led-null-effects.md) (counts against) |
+| [Lore 2016](https://doi.org/10.15365/joce.1903082016) | q3 · causal · r2 | i2 | [First-grade students whose parents received numeracy training and delivered a home numerac](parent-home-numeracy-intervention-gains-vs-control.md) (supports) |
+| ParentPowered READY4K! Evidence Summary 2016 | q3 · causal · r2 | i1 | [Parent-delivered READY4K! text messages improve preschool children's early literacy perfor](ready4k-texts-improve-preschool-literacy.md) (supports) |
+| [O'Reilly 2026](https://doi.org/10.1037/edu0000973) | q3 · causal · r2 | i? | [The Tips by Text intervention did not produce significant improvements in children's early](tips-by-text-no-reading-improvement.md) (counts against) |
+| [Yijun Ruan 2024](https://doi.org/10.1007/s10648-024-09915-9) | q4 · quant-synthesis · r? | i3 | [Children gain more from interventions administered by researchers or combined implementers](implementer-moderates-intervention-effect.md) (qualifies) |
+| Dorsett 2014 | q3 · causal · r2 | i1 | [No reliable effect on attainment was detected from offering families the Mind the Gap anim](parental-engagement-offer-null-effect.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

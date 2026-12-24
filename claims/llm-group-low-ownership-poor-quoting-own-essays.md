@@ -44,8 +44,9 @@ Post-assessment interviews conducted after each session with participants in all
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Any AI writing support decreases feelings of ownership compared to no AI support, with ownership following a gradient by stage (highest with no AI, then planning, revision, and AI-generated draft lowest).](ai-support-any-stage-decreases-ownership.md) — the general claim this finding bears on, with the studies behind it
 - [Brain connectivity during essay writing systematically scales down with the amount of external support, with Brain-only strongest, Search Engine intermediate, and LLM weakest](brain-connectivity-scales-down-with-external-support-essay-writing.md) — related
 - [Essay quality was highest for AI-generated drafts and lowest with no AI, negatively correlated with ownership, suggesting an ownership-quality tradeoff.](ai-draft-quality-ownership-tradeoff.md) — related
 - [The authors conclude that over four sessions LLM-group essay writers performed worse than Brain-only writers at neural, linguistic and scoring levels, though the LLM group swapped tools in session 4](llm-group-worse-neural-linguistic-scoring-four-sessions.md) — related

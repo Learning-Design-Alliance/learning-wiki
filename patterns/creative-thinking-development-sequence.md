@@ -14,7 +14,7 @@ grain_size: lesson
 # Creative Thinking Development Sequence
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 27 claims (17 for, 9 mixed, 1 against) · 15 studies (10 causal, 3 qualitative, 2 review), `q1`–`q3` · 1 of 15 report an effect size · 27 claims rest on one study
+> **Evidence** · 29 claims (19 for, 9 mixed, 1 against) · 17 studies (12 causal, 3 qualitative, 2 review), `q1`–`q3` · 2 of 17 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 
@@ -86,6 +86,13 @@ Ask for three facts when the brief omits them: **which creativity component is t
 | Only one short lesson and no materials to test ideas | Replace the experimentation phase with a paper or verbal trial against a stated constraint, and say so in the record | untested proposal |
 | The product is graded (`workplace` or course credit) | Keep the generate phase ungraded and grade the product against stated criteria, so idea generation is not penalised | untested proposal |
 | The brief is a content `procedure` or `skill` with one correct method | Do not use this arc; use a configuration for procedural fluency | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does teaching students a creative-thinking method (metacognitive strategies, brainstorming, staged idea-generation models) raise their fluency, flexibility and originality more than ordinary lessons?* [A 50-minute metacognitive strategy lesson raised secondary students' fluency, flexibility and originality of ideas more than a regular brainstorm lesson in both cohorts](../claims/strategy-instruction-improves-divergent-thinking.md) [+M]
+- *Do project-, problem- or STEM-based units raise creative thinking scores compared with conventional teaching?* [Hybrid-PjBL produces significantly higher creative thinking skills than conventional instruction in preservice teacher education](../claims/hybrid-pjbl-higher-creative-thinking.md) [+W]
 
 ## Elements and limits
 

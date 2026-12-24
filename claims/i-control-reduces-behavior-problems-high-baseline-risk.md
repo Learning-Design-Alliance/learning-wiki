@@ -81,8 +81,9 @@ Teacher-reported SSiS Problem Behavior in the same pilot analysis: the effect wa
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom management programmes reduce disruptive behaviour on average, but the size ranges from large in one review to small in randomised trials, and one large trial finds no reliable effect](universal-classroom-management-reduces-problem-behavior.md) — the general claim this finding bears on, with the studies behind it
 - [BEST in CLASS reduced the percentage of children in the clinical or borderline range on all three C-TRF problem-behavior subscales](best-in-class-reduced-clinical-range-c-trf.md) — related
 - [First Step to Success has positive effects on external behavior for children at risk for emotional disturbance (average improvement index +28)](first-step-success-positive-external-behavior.md) — related
 - [On the SPSI-A Problem Orientation scale, I Control effects were larger for students with more positive (lower) pretest scores, with a significant simple effect only at the low covariate value](i-control-spsi-problem-orientation-low-risk-effect.md) — related

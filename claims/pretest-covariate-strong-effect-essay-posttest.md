@@ -48,7 +48,7 @@ Secondary analysis within the robust ANCOVA of the five-group experiment: the co
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Pre-task planning, whether individual or collaborative, with or without teacher feedback, improves structural organization and clarity of argumentative essays relative to no planning](pre-task-planning-improves-essay-organization.md) — related
+- [In one randomised study of 120 Iranian EFL learners, writing scores differed greatly across four kinds of pre-task planning and no planning](pre-task-planning-improves-essay-organization.md) — related
 - [Collaborative pre-task planning produces better essay structural organization and clarity than individual planning](collaborative-planning-beats-individual-planning.md) — related
 - [After treatment, demonstration-method students significantly outperform conventional-approach students in financial accounting achievement, with a large effect](demonstration-method-posttest-advantage-financial-accounting.md) — related
 - [Pretest scores strongly predicted posttest performance and there was no expertise-reversal effect of context](no-expertise-reversal-context.md) — related

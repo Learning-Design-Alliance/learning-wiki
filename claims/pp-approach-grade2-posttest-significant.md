@@ -44,7 +44,8 @@ Independent samples t-test on grade 2 posttest scores (experimental n = 15, cont
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Schema-based instruction significantly improves seventh-grade students' proportional problem solving at posttest compared with business-as-usual instruction](sbi-improves-proportional-problem-solving-posttest.md) — the general claim this finding bears on, with the studies behind it
 - [Nonlinear word problems with more than one operation posed extreme difficulty for at-risk students, even within PP instruction](nonlinear-pps-extreme-difficulty.md) — related
 - [At-risk grade 3 students taught with the Problem Patterns approach showed significantly higher posttest ranks than control students](pp-approach-grade3-posttest-significant.md) — related

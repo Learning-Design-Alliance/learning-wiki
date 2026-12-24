@@ -41,6 +41,22 @@ The review's synthesis of implicit interventions (RQ2), drawing on studies such 
 
 > "teaching methods that emphasize inquiry, open- ended tasks, cross-disciplinary connections, and student-centered learning can contribute significantly to creativity development"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do inquiry, open-ended and problem-based lessons raise creativity without teaching a creativity method?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (6 causal, 1 review), `q2`–`q3`, 1 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Gu 2026](https://doi.org/10.1016/j.edurev.2026.100784) | q2 · review · r2 | i? | this claim |
+| [Muskita 2020](https://doi.org/10.29333/iji.2020.13236a) | q2 · causal · r2 | i? | [Biology education students who used structured inquiry worksheets in plant morphology scor](structured-inquiry-worksheets-critical-creative-thinking.md) (supports) |
+| [Tambunan 2019](https://doi.org/10.29333/iejme/5715) | q2 · causal · r2 | i? | [10th-grade students taught with a problem solving strategy scored higher in mathematical c](problem-solving-strategy-more-effective-creativity.md) (supports) |
+| [Rohaeti 2019](https://doi.org/10.22342/jme.10.1.5391.59-68) | q2 · causal · r1 | i? | [Prospective-teacher students learning with an open-ended VBA-for-Excel approach created mo](open-ended-vba-excel-creativity-better-than-expository.md) (supports) |
+| [Simanjuntak 2021](https://doi.org/10.29333/iji.2021.14330a) | q3 · causal · r2 | i? | [Normalized gains were highest in the PBL-with-simulation group (56% problem-solving, 68% c](pbl-simulation-highest-n-gain-improvement.md) (supports) |
+| [Hsu-Chan Kuo 2022](https://doi.org/10.3390/educsci12090615) | q2 · causal · r1 | i3 | [A digital–physical combined escape room significantly improved fifth graders' verbal creat](escape-room-improves-verbal-creative-thinking.md) (qualifies) |
+| [Tran N-H 2021](https://doi.org/10.3389/feduc.2021.694516) | q2 · causal · r2 | i? | [After a STEAM curriculum, elementary students’ fluency and flexibility scores in scientifi](steam-improves-fluency-flexibility-not-originality.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

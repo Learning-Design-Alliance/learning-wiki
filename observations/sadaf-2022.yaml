@@ -1,0 +1,535 @@
+# Sadaf, Kim & Olesova (2022): how students' ratings of the three Community of Inquiry
+# presences relate to their ratings of their own self- and co-regulation in one online
+# case-based course. One survey, one group, no comparison: `family: observational`.
+#
+# The correlations are Spearman by the Data Analysis section and the text above the table
+# ("based on the Spearman correlation"). Table 3's caption calls them "Pearson
+# Correlation Coefficients" and prints "(n = 17)", while every other place says 47. They
+# are recorded as Spearman on 47, and the caption's wording is kept in each `model`.
+#
+# All measures are students' self-reports on the same survey. Every value is as printed.
+
+schema_version: 2
+study:
+  key: sadaf-2022
+  citation: Sadaf, A., Kim, S. Y., & Olesova, L. (2022). Relationship between metacognition and online
+    Community of Inquiry in an online case-based course. Online Learning, 26(4), 79–93.
+  doi: 10.24059/olj.v26i4.3474
+  design:
+    family: observational
+    design_detail: Single-group survey at the end of an online course, in two consecutive yearly offerings
+      (Spring 2021 and 2022), purposeful sample. Descriptive statistics and bivariate Spearman correlations.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: co-regulation-stronger-presence-relationships-than-self-regulation
+  bearing: supports
+  anchor: sadaf-2022
+- claim: cognitive-presence-highest-least-variable-online-cbi
+  bearing: supports
+  anchor: sadaf-2022
+- claim: social-presence-strongest-metacognition-association-cbi
+  bearing: supports
+  anchor: sadaf-2022
+evidence_base:
+  unit: participants
+  size:
+    value: 47
+    unit: participants
+  population:
+    description: 'Graduate students at a public university in the southeast of the United States: 43 master’s
+      and 4 graduate certificate; 36 female, 8 male, 3 not stated; 36 had taken four or more online courses
+      and 39 rated themselves very comfortable with online discussions.'
+    age_or_stage: 'Graduate students; age in bands: 21 to 25 (5), 26 to 30 (11), 31 to 35 (4), 36 to 40
+      (15), more than 40 (12). No mean is printed.'
+    age: unreported
+  context:
+    setting: “Advanced Instructional Design”, a required sixteen-week asynchronous online course. Two
+      instructor-facilitated case discussions, then four led by students, two weeks each, after individual
+      case analyses.
+    subject: Instructional design
+  arms:
+  - id: online-case-based-course
+    description: 'The whole sample: students in the online case-based instructional design course.'
+    size:
+      value: 47
+      unit: participants
+    elements:
+    - term: case-based instruction
+      anchors:
+      - elements/case-based-learning
+    dose:
+      amount: 16
+      unit: weeks
+      detail: six two-week case discussions
+comparisons:
+- id: whole-sample
+  kind: none
+  description: Correlations and reliabilities across all respondents; no contrast between groups.
+observations:
+- id: mean-cognitive-presence
+  sample:
+    value: 47
+    unit: participants
+  arm_ref: online-case-based-course
+  outcome:
+    construct: Perceived cognitive presence
+    source_language: perceived cognitive presence
+    measure: Community of Inquiry survey, 9 cognitive presence items
+    scale: five-point agreement scale, 1 = strongly disagree to 5 = strongly agree
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the 16-week course, as a final reflection assignment
+  result:
+    measure_type: mean
+    estimate: 4.509
+    sd: 0.428
+    unit: points on a 1 to 5 agreement scale
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Cognitive Presence 4.509 0.428
+  source_location: Table 2
+- id: mean-social-presence
+  sample:
+    value: 47
+    unit: participants
+  arm_ref: online-case-based-course
+  outcome:
+    construct: Perceived social presence
+    source_language: perceived social presence
+    measure: Community of Inquiry survey, 12 social presence items by the article’s count
+    scale: five-point agreement scale, 1 = strongly disagree to 5 = strongly agree
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the 16-week course, as a final reflection assignment
+  result:
+    measure_type: mean
+    estimate: 4.265
+    sd: 0.599
+    unit: points on a 1 to 5 agreement scale
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Social Presence 4.265 0.599
+  source_location: Table 2
+- id: mean-teaching-presence
+  sample:
+    value: 47
+    unit: participants
+  arm_ref: online-case-based-course
+  outcome:
+    construct: Perceived teaching presence
+    source_language: perceived teaching presence
+    measure: Community of Inquiry survey, 13 teaching presence items
+    scale: five-point agreement scale, 1 = strongly disagree to 5 = strongly agree
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the 16-week course, as a final reflection assignment
+  result:
+    measure_type: mean
+    estimate: 4.398
+    sd: 0.718
+    unit: points on a 1 to 5 agreement scale
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Teaching Presence 4.398 0.718
+  source_location: Table 2
+- id: mean-self-regulation
+  sample:
+    value: 47
+    unit: participants
+  arm_ref: online-case-based-course
+  outcome:
+    construct: Perceived self-regulation of cognition
+    source_language: metacognition (self-regulation)
+    measure: Metacognition questionnaire of Garrison and Akyol (2015), self-regulation items
+    scale: five-point agreement scale, 1 = strongly disagree to 5 = strongly agree
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the 16-week course, as a final reflection assignment
+  result:
+    measure_type: mean
+    estimate: 4.417
+    sd: 0.444
+    unit: points on a 1 to 5 agreement scale
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Metacognition (Self-Regulation) 4.417 0.444
+  source_location: Table 2
+- id: mean-co-regulation
+  sample:
+    value: 47
+    unit: participants
+  arm_ref: online-case-based-course
+  outcome:
+    construct: Perceived co-regulation of cognition
+    source_language: metacognition (co-regulation)
+    measure: Metacognition questionnaire of Garrison and Akyol (2015), co-regulation items
+    scale: five-point agreement scale, 1 = strongly disagree to 5 = strongly agree
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the 16-week course, as a final reflection assignment
+  result:
+    measure_type: mean
+    estimate: 4.16
+    sd: 0.551
+    unit: points on a 1 to 5 agreement scale
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Metacognition (Co-Regulation) 4.160 0.551
+  source_location: Table 2
+- id: self-regulation-with-cognitive-presence
+  sample:
+    value: 47
+    unit: participants
+  comparison_ref: whole-sample
+  outcome:
+    construct: Perceived self-regulation of cognition, in relation to cognitive presence
+    source_language: metacognition (self-regulation) and perceived cognitive presence
+    measure: Metacognition questionnaire of Garrison and Akyol (2015), self-regulation items; Community
+      of Inquiry survey, 9 cognitive presence items
+    scale: five-point agreement scale, 1 = strongly disagree to 5 = strongly agree
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the 16-week course, as a final reflection assignment
+  result:
+    measure_type: correlation
+    estimate: 0.39
+    statistic: Spearman correlation
+    p_value: <.01
+    model: Bivariate; the table’s own caption calls the coefficients Pearson and gives n = 17
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: (self-regulation) 0.390* 0.397** 0.096
+  source_location: Table 3, self-regulation row; columns cognitive, social, teaching presence, self-regulation
+- id: self-regulation-with-social-presence
+  sample:
+    value: 47
+    unit: participants
+  comparison_ref: whole-sample
+  outcome:
+    construct: Perceived self-regulation of cognition, in relation to social presence
+    source_language: metacognition (self-regulation) and perceived social presence
+    measure: Metacognition questionnaire of Garrison and Akyol (2015), self-regulation items; Community
+      of Inquiry survey, 12 social presence items by the article’s count
+    scale: five-point agreement scale, 1 = strongly disagree to 5 = strongly agree
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the 16-week course, as a final reflection assignment
+  result:
+    measure_type: correlation
+    estimate: 0.397
+    statistic: Spearman correlation
+    p_value: printed ** (p < .001)
+    model: Bivariate; the table’s own caption calls the coefficients Pearson and gives n = 17
+    note: The table note defines ** as p < .001.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: (self-regulation) 0.390* 0.397** 0.096
+  source_location: Table 3, self-regulation row; columns cognitive, social, teaching presence, self-regulation
+- id: self-regulation-with-teaching-presence
+  sample:
+    value: 47
+    unit: participants
+  comparison_ref: whole-sample
+  outcome:
+    construct: Perceived self-regulation of cognition, in relation to teaching presence
+    source_language: metacognition (self-regulation) and perceived teaching presence
+    measure: Metacognition questionnaire of Garrison and Akyol (2015), self-regulation items; Community
+      of Inquiry survey, 13 teaching presence items
+    scale: five-point agreement scale, 1 = strongly disagree to 5 = strongly agree
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the 16-week course, as a final reflection assignment
+  result:
+    measure_type: correlation
+    estimate: 0.096
+    statistic: Spearman correlation
+    p_value: not significant
+    model: Bivariate; the table’s own caption calls the coefficients Pearson and gives n = 17
+    interpretation: No statistically significant relationship.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: (self-regulation) 0.390* 0.397** 0.096
+  source_location: Table 3, self-regulation row; columns cognitive, social, teaching presence, self-regulation
+- id: co-regulation-with-cognitive-presence
+  sample:
+    value: 47
+    unit: participants
+  comparison_ref: whole-sample
+  outcome:
+    construct: Perceived co-regulation of cognition, in relation to cognitive presence
+    source_language: metacognition (co-regulation) and perceived cognitive presence
+    measure: Metacognition questionnaire of Garrison and Akyol (2015), co-regulation items; Community
+      of Inquiry survey, 9 cognitive presence items
+    scale: five-point agreement scale, 1 = strongly disagree to 5 = strongly agree
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the 16-week course, as a final reflection assignment
+  result:
+    measure_type: correlation
+    estimate: 0.514
+    statistic: Spearman correlation
+    p_value: <.001
+    model: Bivariate; the table’s own caption calls the coefficients Pearson and gives n = 17
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: (co-regulation) 0.514** 0.653** 0.228 0.561**
+  source_location: Table 3, co-regulation row; columns cognitive, social, teaching presence, self-regulation
+- id: co-regulation-with-social-presence
+  sample:
+    value: 47
+    unit: participants
+  comparison_ref: whole-sample
+  outcome:
+    construct: Perceived co-regulation of cognition, in relation to social presence
+    source_language: metacognition (co-regulation) and perceived social presence
+    measure: Metacognition questionnaire of Garrison and Akyol (2015), co-regulation items; Community
+      of Inquiry survey, 12 social presence items by the article’s count
+    scale: five-point agreement scale, 1 = strongly disagree to 5 = strongly agree
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the 16-week course, as a final reflection assignment
+  result:
+    measure_type: correlation
+    estimate: 0.653
+    statistic: Spearman correlation
+    p_value: <.001
+    model: Bivariate; the table’s own caption calls the coefficients Pearson and gives n = 17
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: (co-regulation) 0.514** 0.653** 0.228 0.561**
+  source_location: Table 3, co-regulation row; columns cognitive, social, teaching presence, self-regulation
+- id: co-regulation-with-teaching-presence
+  sample:
+    value: 47
+    unit: participants
+  comparison_ref: whole-sample
+  outcome:
+    construct: Perceived co-regulation of cognition, in relation to teaching presence
+    source_language: metacognition (co-regulation) and perceived teaching presence
+    measure: Metacognition questionnaire of Garrison and Akyol (2015), co-regulation items; Community
+      of Inquiry survey, 13 teaching presence items
+    scale: five-point agreement scale, 1 = strongly disagree to 5 = strongly agree
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the 16-week course, as a final reflection assignment
+  result:
+    measure_type: correlation
+    estimate: 0.228
+    statistic: Spearman correlation
+    p_value: not significant
+    model: Bivariate; the table’s own caption calls the coefficients Pearson and gives n = 17
+    interpretation: No statistically significant relationship.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: (co-regulation) 0.514** 0.653** 0.228 0.561**
+  source_location: Table 3, co-regulation row; columns cognitive, social, teaching presence, self-regulation
+- id: self-regulation-with-co-regulation
+  sample:
+    value: 47
+    unit: participants
+  comparison_ref: whole-sample
+  outcome:
+    construct: Perceived self-regulation of cognition, in relation to co-regulation
+    source_language: metacognition (self-regulation) and metacognition (co-regulation)
+    measure: Metacognition questionnaire of Garrison and Akyol (2015), self-regulation items; Metacognition
+      questionnaire of Garrison and Akyol (2015), co-regulation items
+    scale: five-point agreement scale, 1 = strongly disagree to 5 = strongly agree
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the 16-week course, as a final reflection assignment
+  result:
+    measure_type: correlation
+    estimate: 0.561
+    statistic: Spearman correlation
+    p_value: <.001
+    model: Bivariate; the table’s own caption calls the coefficients Pearson and gives n = 17
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: (co-regulation) 0.514** 0.653** 0.228 0.561**
+  source_location: Table 3, co-regulation row; columns cognitive, social, teaching presence, self-regulation
+- id: coi-survey-alpha
+  sample:
+    value: 47
+    unit: participants
+  comparison_ref: whole-sample
+  outcome:
+    construct: Internal consistency of the Community of Inquiry survey
+    source_language: reliability
+    measure: Community of Inquiry survey, 34 items
+    scale: Cronbach’s alpha
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the 16-week course, as a final reflection assignment
+  result:
+    measure_type: reliability
+    estimate: 0.96
+    reliability:
+      statistic: cronbach_alpha
+      over: items
+    note: 'Subscales: cognitive .88, social .91, teaching presence .97.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the reliability of the CoI survey and metacognition questionnaire was found to be generally
+    satisfactory, with its Cronbach’s alpha value of .96 and .93, respectively.
+  source_location: Methods, Data Collection
+- id: metacognition-questionnaire-alpha
+  sample:
+    value: 47
+    unit: participants
+  comparison_ref: whole-sample
+  outcome:
+    construct: Internal consistency of the Metacognition questionnaire
+    source_language: reliability
+    measure: Metacognition questionnaire, 26 items
+    scale: Cronbach’s alpha
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the 16-week course, as a final reflection assignment
+  result:
+    measure_type: reliability
+    estimate: 0.93
+    reliability:
+      statistic: cronbach_alpha
+      over: items
+    note: 'Subscales: self-regulation .92, co-regulation .91.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the reliability of the CoI survey and metacognition questionnaire was found to be generally
+    satisfactory, with its Cronbach’s alpha value of .96 and .93, respectively.
+  source_location: Methods, Data Collection
+not_yet_extracted:
+- 'Correlations among the three presences: cognitive with social .528, cognitive with teaching .546, social
+  with teaching .258'

@@ -41,11 +41,12 @@ Preregistered confirmatory latent difference score modeling in a randomized pre-
 
 ## Discussion
 
-
 ## Learner Variables
 - [Epistemic Beliefs](../learner-variables/epistemic-beliefs.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Quasi-experimental and experimental interventions can positively change epistemic cognition, but the theory-of-change remains unidentified](interventions-change-epistemic-cognition.md) — the general claim this finding bears on, with the studies behind it
 - [Masking resolvability succeeded: the unresolvable-read group rated the gender-stereotype information as more contradictory than both resolvable groups](manipulation-check-contradictoriness-unresolvable.md) — related
 - [Exploratory D-index analyses indicate presenting diverging information produced stronger change toward advanced topic-specific beliefs than control, with no differences among treatment groups](diverging-information-dindex-exploratory-advantage.md) — related
 - [Topic-specific diverging-information interventions appear more pronounced on topic-specific epistemic belief measures, though this may vary by belief dimension](topic-specific-interventions-topic-specific-measures.md) — related

@@ -47,7 +47,7 @@ Problems in the article itself, found on checking this page against it: abstract
 ## Related Claims
 - [The authors of three case studies (roughly 28 students) argue that a place-based augmented reality game, Mad City Mystery, holds potential for engaging students in scientific argumentation](mad-city-mystery-ar-argumentation-cases.md) — related
 - [Student argument quality in the game showed limits: one group discarded a hypothesis despite evidence still partially supporting it](mercury-case-hypothesis-discarding-limit.md) — a narrower finding that bears on this claim
-- [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) — a broader claim this one bears on
+- [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](argumentation-improves-reasoning.md) — a broader claim this one bears on
 - [Game structures, role playing, and the physical environment are identified as factors shaping students' thinking in AR game play](ar-game-structure-role-environment-shape-thinking.md) — related
 - [With scaffolding built into a handheld sensor-based vocabulary game, low-achieving EFL students' motivation and vocabulary performance rose significantly, according to an editorial's summary of one study](scaffolding-sensor-vocabulary-game-improves-low-achievers.md) — related
 - [The authors report that game-based activities develop students' visual thinking and visualization skills in physics](games-develop-visual-thinking-skills.md) — related

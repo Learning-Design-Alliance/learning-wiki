@@ -44,8 +44,9 @@ Year 2 latent growth curve models (T3-T5) with the same covariates; adding the i
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Stratified teaching has a moderate positive effect on Chinese middle and high school students' academic performance (SMD = 0.53)](stratified-teaching-positive-moderate-effect-chinese-secondary.md) — the general claim this finding bears on, with the studies behind it
 - [Teacher PD on differentiated instruction produced a small significant positive effect on mathematics achievement growth in Year 1 (β = 0.15, p = .007)](pd-differentiation-year1-positive-growth-effect.md) — related
 - [The Year 1 PD effect on achievement growth was similar for low-, average- and high-achieving students, with no evidence of differential effects](pd-effect-similar-across-achievement-groups.md) — related
 - [Short-term mathematics teacher PD (one-time or less than 1 year) is associated with a higher student achievement effect size than PD lasting one academic year.](short-duration-math-pd-higher-effect-than-one-year.md) — related

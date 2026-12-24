@@ -27,7 +27,7 @@ sources:
 # Adopt humanistic and radical approaches so adult learners develop as individuals and can question social injustice
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 17 claims (13 for, 4 mixed) · 16 studies (5 theoretical, 3 causal, 3 associational, 3 qualitative, 2 design), `q1`–`q2` · 1 of 16 report an effect size · 16 claims rest on one study
+> **Evidence** · 19 claims (15 for, 4 mixed) · 21 studies (5 causal, 5 theoretical, 3 associational, 3 qualitative, 2 review, 2 design, 1 quant-synthesis), `q1`–`q3` · 3 of 21 report an effect size · 17 claims rest on one study
 
 ## Conditional relationship
 
@@ -113,6 +113,8 @@ No claim in the wiki compares a humanistic or radical approach with the same con
 ## The evidence by question
 
 - *Does facilitated discussion of learners' own views and of social issues build their sense of voice, critical reflection and readiness to act?* The hub is [One adult educator's first-person reflection reports that facilitated class discussions left her feeling empowered as an individual contributor](../claims/facilitated-self-directed-learning-empowers-adults.md) [+W]; its table will gather the studies behind it and the narrower claims on this question, supporting and limiting.
+- *Does a class where learners can voice and discuss political views freely build civic knowledge and readiness to take part?* [An open and democratic classroom climate with discussion and dialogue appears to effectively promote citizenship development among secondary school students](../claims/open-democratic-classroom-climate-promotes-citizenship.md) [+W]
+- *Does community-based or service learning change civic commitment, attitudes and self-reported growth?* [Service-learning is reported to improve students' self-efficacy, self-esteem and social responsibility, but controlled school studies give mixed and often unreliable results](../claims/service-learning-improves-civic-and-personal-outcomes.md) [+W]
 
 ## Further evidence, not yet read against this model
 

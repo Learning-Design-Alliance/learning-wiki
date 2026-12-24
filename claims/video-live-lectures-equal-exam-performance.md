@@ -60,6 +60,22 @@ Authors' power analysis in the Discussion: at n = 61,705 the study could have de
 
 > "For an α = 0.05 and an assumed β of 0.2, an effect strength of only ω = 0.012128 could have been measured at n = 61,705. The effect strength in this study was ω = 0.003337 significantly smaller."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners score as well after a recorded lecture as after the same lecture live?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **7 distinct studies** (5 causal, 2 review), `q1`–`q3`, 1 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Brockfeld 2018](https://doi.org/10.1080/10872981.2018.1555434) | q1 / q2 · causal · r2 | i0; i? | this claim; [Prior comparative studies of live versus video lectures report contradictory results, most](prior-live-video-studies-contradictory-restricted.md) (qualifies) |
+| [Leinonen J 2020](https://doi.org/10.1002/cre2.300) | q2 · causal · r1 | i? | [Live lectures and videos produced similar knowledge test scores in dental ergonomics, with](live-lectures-videos-similar-ergonomics-outcomes.md) (supports) |
+| [Cincinnati Public Schools; Holmes 1959](https://doi.org/10.1007/bf02713451) | q2 · review · r2 | i? | [Almost 90 percent of comparisons between television and conventional instruction showed no](tv-research-90-percent-no-substantial-differences.md) (supports) |
+| [Twyford 1959](https://doi.org/10.1007/bf02713419) | q2 · causal · r? | i? | [Televised Navy indoctrination instruction produced no differences in achievement scores co](navy-televised-indoctrination-no-achievement-differences.md) (supports) |
+| [Rim Mekonnen Hadgu 2016](https://doi.org/10.5430/jct.v5n1p105) | q1 / q2 · causal · r1 | i? | [Students performed comparably on exam questions from live lectures and pre-recorded lectur](prl-vs-live-lecture-no-overall-difference.md) (supports); [Physiology students answered more comprehension questions correctly on live-lecture topics](classroom-learning-more-comprehensive-than-recorded-video.md) (counts against) |
+| [Schreiber Benjamin E 2010](https://doi.org/10.1186/1472-6920-10-68) | q3 · causal · r2 | i? | [First-year clinical medical students show no statistically significant difference in multi](video-podcast-recall-equals-live-lecture-rct.md) (supports) |
+| [Jansen 2017](https://doi.org/10.1016/j.edurev.2017.10.001) | q2 · review · r2 | i? | [Lecture modality (written, audio, video, live) shows no consistent effect on memory for le](lecture-modality-no-effect-note-taking-memory.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

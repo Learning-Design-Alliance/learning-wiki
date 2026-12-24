@@ -43,8 +43,9 @@ Non-randomised comparison of 109 seventh-grade pupils from five schools (EG n = 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Eighth graders taught conductivity and electrolysis with simulations and physical models scored higher than traditionally taught classes (d = 0.45)](simulations-boost-achievement-conductivity-electrolysis.md) — the general claim this finding bears on, with the studies behind it
 - [Seventh-grade pupils taught chemistry topics with a virtual laboratory scored higher on test tasks with visual elements than pupils taught without it, on four of five tasks](virtual-laboratory-improves-visualization-task-performance.md) — related
 - [Seventh graders who used a water-analogy simulation and then real circuit kits scored higher on a simple electricity test than those who used only the simulation or only the kits](combined-simulation-laboratory-beats-either-alone-electricity.md) — related
 - [Guided inquiry learning with virtual and video experiments during Covid-19 remote schooling significantly improves seventh-graders' conceptual understanding in physics](remote-inquiry-virtual-video-experiments-improve-conceptual-understanding.md) — related

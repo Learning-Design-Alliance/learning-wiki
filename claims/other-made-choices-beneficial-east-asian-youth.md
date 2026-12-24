@@ -55,4 +55,4 @@ The review reports Iyengar and Lepper's (1999) experiments with Anglo-American a
 - [Freedom to choose cases supported residents' sense of autonomy and motivation, while mandatory learning objectives decreased motivation for some](autonomy-case-choice-vr-motivation.md) — reports the opposite
 - [The most valued motivational item was autonomy or freedom of choice of the skills to acquire (M = 8.33)](maes-autonomy-choice-main-motivational-stimulus.md) — reports the opposite
 - [The negative correlation between intrinsic and extrinsic motivation is stronger for Caucasian than for Chinese American students, reversing sign for pleasing the teacher](ethnicity-difference-intrinsic-extrinsic-correlation.md) — related
-- [Autonomy-supportive practices, including homework choice, increase engagement, intrinsic motivation, and test performance](autonomy-support-choice-engagement-motivation.md) — reports the opposite
+- [Students given a choice of homework were more motivated to do it and scored better on unit tests, and students of teachers trained to support autonomy were more engaged in class](autonomy-support-choice-engagement-motivation.md) — reports the opposite

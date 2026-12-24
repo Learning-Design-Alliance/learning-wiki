@@ -43,11 +43,12 @@ A multilevel regression on 2343 probe-quiz data points from Study 2, with partic
 
 ## Discussion
 
-
 ## Learner Variables
 - [Attention](../learner-variables/attention.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Off-task laptop use during lecture is negatively correlated with university exam scores, accounting for 4.8% of variance beyond standardized test scores](off-task-laptop-use-negative-exam-correlation.md) — the general claim this finding bears on, with the studies behind it
 - [Students seated at the back of the lecture hall media multitask more than those seated at the front](back-seating-more-media-multitasking.md) — related
 - [Grit is negatively associated with media multitasking during lectures](grit-negative-media-multitasking.md) — related
 - [Media multitasking rates increase over time during live university lectures](media-multitasking-increases-over-lecture-time.md) — related

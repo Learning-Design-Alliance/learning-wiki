@@ -14,7 +14,7 @@ grain_size: lesson
 # Exemplar-Based Criteria Co-Construction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 25 claims (10 for, 13 mixed, 2 against) · 19 studies (9 causal, 4 design, 2 review, 2 associational, 1 qualitative, 1 theoretical), `q1`–`q3` · 5 of 19 report an effect size · 24 claims rest on one study
+> **Evidence** · 28 claims (12 for, 14 mixed, 2 against) · 24 studies (13 causal, 4 design, 2 review, 2 associational, 1 quant-synthesis, 1 qualitative, 1 theoretical), `q1`–`q3` · 5 of 24 report an effect size · 25 claims rest on one study
 
 ## Description and scope
 
@@ -83,6 +83,16 @@ Ask for three facts when the brief omits them: **what the task and its quality l
 | `online-self-paced` with no group | Replace co-construction with a draft chart that learners test against the exemplars and amend, then assess their own work against it | untested proposal; the expert-example-standards claims do not state a delivery mode |
 | Learners are children or young teenagers | Use fewer exemplars and shorter criteria written in learners' words; check the first revision with an adult | untested proposal; no claim in this wiki tests this pattern with younger learners |
 | Only one lesson is available | Use two exemplars, give a draft chart for learners to edit, and keep the application step full length | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does having a model answer or a set of criteria to compare against make learners judge their own work more accurately?* [Expert example standards improve university students' judgment accuracy (bias, absolute accuracy, and relative accuracy) when evaluating self-generated examples](../claims/expert-example-standards-improve-judgment-accuracy.md) [+M]
+- *Does giving learners exemplars of finished work, analysed against the criteria, improve their own work and their judgement of quality?* [Students who accessed exemplar examination answers on the LMS achieved higher grades than those who did not](../claims/lms-exemplar-access-associated-with-higher-grades.md) [+W]
+- *Does giving learners the criteria, and having them apply them to their own or peers' work, improve the work?* [Self-assessing against a rubric improved the quality of student work in two non-randomised studies, one of which also found more stress and performance-avoidance](../claims/rubrics-improve-student-work.md) [+M]
+- *Does showing learners the criteria, a guide or a modelled example improve the feedback they give their peers?* [Students trained to give feedback wrote a higher percentage of comments with traits of high-quality feedback than untrained students, though no test of the difference is reported](../claims/feedback-guide-increases-spark-trait-presence.md) [+M]
+- *Does setting an incorrect or weak example beside a good one help learners more than good examples alone?* [Comparing incorrect with correct examples can improve understanding more than studying correct examples only, as in one experiment on decimals](../claims/erroneous-examples-build-conceptual-knowledge.md) [~M]
 
 ## Elements and limits
 

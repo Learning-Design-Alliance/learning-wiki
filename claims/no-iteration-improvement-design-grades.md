@@ -44,8 +44,9 @@ Repeated measures ANOVA comparing first and second activity grades in the 30-app
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Lesson-plan quality grows steadily across three iterative design rounds, but no product reaches the excellent grade](iterative-design-steady-growth-no-excellent.md) — the general claim this finding bears on, with the studies behind it
 - [Interface-by-order interaction effects were significant for all three design-quality criteria, so neither interface uniformly outperforms the other](interface-order-interaction-design-quality.md) — related
 - [Doing IVR after paper sketching produced better final designs than paper after IVR for proportion and composition, while paper grades dropped when done second](ivr-after-paper-sketching-order-effect.md) — reports the opposite
 - [Design quality correlated positively with percentage of time in Design mode when IVR followed paper, and negatively with simulation use when IVR came first](ivr-behavior-correlations-design-quality.md) — related

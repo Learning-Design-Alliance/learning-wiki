@@ -47,7 +47,7 @@ The review reports, citing Rohrer and Taylor (2007), an experiment teaching coll
 ## Related Claims
 - [Interleaving Improves Discrimination](interleaving-improves-discrimination.md) — a broader claim this one bears on
 - [Interleaved practice produces superior long-term retention and transfer compared with blocked practice, despite blocked practice yielding faster gains during training](interleaving-beats-blocking-long-term.md) — a broader claim this one bears on
-- [Interleaved mathematics assignments nearly doubled final test performance compared with blocked assignments in seventh grade (72% vs. 38%, d = 1.05)](interleaved-math-practice-nearly-doubles-test-scores.md) — a broader claim this one bears on
+- [Interleaved mathematics assignments nearly doubled final test performance compared with blocked assignments in seventh grade (72% vs. 38%, d = 1.05)](interleaved-practice-doubled-delayed-test-scores-grade7.md) — a broader claim this one bears on
 - [Interleaving exposures to similar concepts produces higher final test scores than blocking for category identification tasks](interleaving-beats-blocking-similar-concepts.md) — a broader claim this one bears on
 - [Interleaved practice produced lower practice-phase performance than blocked practice, replicating prior findings](interleaved-practice-lower-practice-performance.md) — a narrower finding that bears on this claim
 - [Interleaved practice improves formula retrieval and final test performance for math volume problems compared with blocked practice](interleaving-benefits-volume-formula-learning.md) — related

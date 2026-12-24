@@ -43,6 +43,7 @@ The article reports this as the consensus of most psychological investigations o
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Part-task training produced an overall transfer cost relative to whole-task training](ptt-overall-transfer-cost.md) — the general claim this finding bears on, with the studies behind it
 - [Distributing drill repetitions in time gives better learning results than making many repetitions in succession](distributed-drill-repetitions-better-than-succession.md) — related

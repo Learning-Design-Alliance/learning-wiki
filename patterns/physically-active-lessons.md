@@ -14,7 +14,7 @@ grain_size: lesson
 # Physically Active Lessons
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (15 for, 10 mixed, 4 against) · 22 studies (12 causal, 4 quant-synthesis, 3 review, 2 qualitative, 1 design), `q1`–`q3` · 6 of 22 report an effect size · 28 claims rest on one study
+> **Evidence** · 33 claims (17 for, 10 mixed, 6 against) · 23 studies (12 causal, 5 quant-synthesis, 3 review, 2 qualitative, 1 design), `q1`–`q3` · 7 of 23 report an effect size · 32 claims rest on one study
 
 ## Description and scope
 
@@ -85,6 +85,18 @@ Ask for three facts when the brief omits them: **whether the content has a physi
 | The room cannot be cleared, or the plan relies on group tasks to supply movement | Use stand-up or stay-at-desk movements that require the whole body, not seated group work | [Lecturers say group work often leads to hardly any movement](../claims/group-work-minimal-physical-activation.md) [-W] |
 | `online-instructor-led` session | Ask learners to stand and act out the step on or off camera, then answer the retrieval item in chat | untested proposal |
 | `online-self-paced` material | Place a prompt to stand and move after each short video segment, followed by a recall item | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do lessons that build movement into the content raise test scores more than the same lessons taught sitting down?* [Physically active lessons produce a small, significant improvement in overall educational outcomes (academic achievement)](../claims/active-lessons-small-effect-academic-achievement.md) [+M]
+- *Do movement breaks in class, without lesson content, raise academic test scores?* [In-classroom physical activity breaks show no significant effect on primary school children's mathematics performance](../claims/icpab-no-effect-mathematics.md) [-M]
+- *Does physical activity during the school day (movement breaks, active lessons, organised active recess) improve children's on-task behavior and readiness for class?* [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) [~S]
+- *Do classroom activity breaks or active lessons improve children's attention and thinking skills on tests?* [In-classroom physical activity breaks show no significant pooled gains in children's executive function or attention](../claims/icpab-no-effect-cognition.md) [-M]
+- *Do pupils move more during an active lesson than during an ordinary one?* [Physically active lessons produce large, significant increases in lesson-time physical activity compared to control lessons](../claims/active-lessons-large-increase-lesson-time-pa.md) [+M]
+- *Does movement in class raise how active children are over the whole school day or week?* [Classroom-based physical activity interventions showed no statistically significant pooled effect on children's physical activity levels (SMD = 0.40, CI crossing zero)](../claims/classroom-physical-activity-no-effect-overall-pa.md) [-M]
+- *Do learners remember more when the movement matches the content than when it is unrelated to it?* [Movements that match the meaning of the words bring larger embodied vocabulary learning effects than movements that do not, in both between- and within-subject studies](../claims/movement-meaning-congruency-moderates-vocabulary-learning.md) [+M]
 
 ## Elements and limits
 

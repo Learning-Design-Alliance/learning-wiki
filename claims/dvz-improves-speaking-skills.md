@@ -49,6 +49,8 @@ Problems in the article itself, found on checking this page against it: The ques
 - [Oral Language](../learner-variables/oral-language.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Tenth-grade EFL students taught with WSDC debate had higher rated speaking skill at posttest than a comparison group given no treatment](wsdc-debate-improves-efl-speaking-skill.md) — the general claim this finding bears on, with the studies behind it
 - [Students' self-reported ratings of how far debating via Zoom helps social skills rose from before to after the debates in the experimental group, with no significant change in the control group](dvz-improves-social-skills.md) — related
 - [PBL and hybrid PBL improve EFL speaking proficiency, including fluency, grammar, vocabulary, and pronunciation](pbl-improves-efl-speaking-proficiency.md) — related
 - [Debate contributed 96.1% to speaking skill achievement, with fluency the largest contributing aspect (67.4%)](debate-contribution-speaking-aspects.md) — related

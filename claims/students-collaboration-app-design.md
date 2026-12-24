@@ -49,8 +49,8 @@ Teacher interview in the Mathematical thinking skills and mobile CT section. The
 - [Communication Skills](../learner-variables/communication-skills.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — a broader claim this one bears on
-- [Collaborative situations often fail to be productive in practice, so orchestrating collaboration is not simple](collaborative-situations-often-fail-productive.md) — related
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](collaborative-learning-improves-outcomes.md) — a broader claim this one bears on
+- [One presentation asserts, without data, that collaborative situations often fail to be productive](collaborative-situations-often-fail-productive.md) — related
 - [The collective intelligence of groups is higher when members have greater social sensitivity](collective-intelligence-social-sensitivity.md) — related
 - [Students developed mobile CT concepts, practices, and perspectives through app development activities](students-developed-mobile-ct-competencies.md) — related
 - [Kindergarten children spontaneously collaborated when using mathematical apps in a play-based environment](ipad-app-use-promotes-child-collaboration.md) — a narrower finding that bears on this claim

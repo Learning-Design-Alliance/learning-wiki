@@ -46,6 +46,6 @@ A protocol-stage justification (type e, authors' interpretation) for paired trai
 
 
 ## Related Claims
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — related
 - [Learning By Teaching Improves Tutor Learning](learning-by-teaching-improves-tutor-learning.md) — related
 - [Peer and near-peer teaching positively influences peer learners, permits a deeper approach to learning, and reduces learner anxiety](near-peer-teaching-deeper-learning-reduced-anxiety.md) — related

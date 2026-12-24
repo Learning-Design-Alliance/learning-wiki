@@ -62,8 +62,9 @@ Null summative result: written medical record scores did not differ significantl
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Virtual patients and traditional education show no significant difference in knowledge outcomes (pooled SMD=0.11, 95% CI −0.17 to 0.39)](vp-traditional-knowledge-no-difference.md) — the general claim this finding bears on, with the studies behind it
 - [Students trained with VSP-TCM report greater gains in TCM thinking, history collection, communication, and autonomous learning than traditionally trained students](vsp-tcm-student-feedback-gains.md) — related
 - [Both SP-TCM groups outperformed the TT group on summative online knowledge test, TCM technology application, and real-time assessment scores](sp-tcm-summative-assessment-advantage.md) — related
 - [Both SP-TCM groups scored higher than the TT group on written medical records and TCM syndrome differentiation and therapeutic regimen](sp-tcm-written-records-syndrome-differentiation-advantage.md) — related

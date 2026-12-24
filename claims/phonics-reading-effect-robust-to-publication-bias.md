@@ -43,6 +43,9 @@ Publication bias analysis (Duval and Tweedie's trim and fill) applied to the pho
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Phonics instruction has a small but statistically confirmed effect for children with reading disabilities, while Orton-Gillingham structured-literacy programs show positive but non-significant effects](structured-literacy-interventions-help-struggling-readers.md) — the general claim this finding bears on, with the studies behind it
+
+- [Publication-bias adjustment via limit meta-analysis lowers the overall STEM benchmarks to 0.14, 0.32, and 0.59](stem-benchmarks-publication-bias-adjusted.md) — the general claim this finding bears on, with the studies behind it
 - [Phonics instruction is the only treatment approach whose effectiveness on reading performance in children and adolescents with reading disabilities is statistically confirmed](phonics-instruction-only-confirmed-reading-treatment.md) — a broader claim this one bears on

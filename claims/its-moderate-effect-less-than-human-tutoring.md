@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Intelligent tutoring systems show moderate learning benefits but are less effective than human tutoring
-description: Intelligent tutoring systems show moderate learning benefits but are less effective than human tutoring
+title: "A review reports a 2014 meta-analysis in which intelligent tutoring systems had a moderate effect on learning, smaller than human tutoring but larger than other instruction"
+description: "A review reports a 2014 meta-analysis in which intelligent tutoring systems had a moderate effect on learning, smaller than human tutoring but larger than other instruction"
 id: its-moderate-effect-less-than-human-tutoring
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: "?"
 ---
 
-# Intelligent tutoring systems show moderate learning benefits but are less effective than human tutoring
+# A review reports a 2014 meta-analysis in which intelligent tutoring systems had a moderate effect on learning, smaller than human tutoring but larger than other instruction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r?` · `q2`

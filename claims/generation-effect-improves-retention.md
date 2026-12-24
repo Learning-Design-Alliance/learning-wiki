@@ -121,7 +121,7 @@ rather than by adding citations.
 - [Chunking reduces working memory load.](chunking-reduces-working-memory-load.md) — chunked material lowers the generation burden, preserving the effect for weaker learners.
 - [Expertise reversal effect.](../theories/expertise-reversal-effect.md) — the generation benefit shrinks or reverses as learner expertise and task demands interact.
 - [Initial retrieval conditions that provide less cue support, such as free recall rather than recognition or fewer letter cues, tend to produce better retention despite lower initial success](less-initial-retrieval-support-produces-better-retention.md) — related
-- [Pretesting enhances learning](pretesting-enhances-learning.md) — related
+- [Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong](pretesting-enhances-learning.md) — related
 - [Retrieval practice beat concept mapping and imagery strategies in experiments one review reports, but a pre-registered repeat found no reliable difference from concept mapping once concept mappers had equal time to memorise](retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) — related
 - [Attention plays a major role in L2 learning because a task-relevant knowledge base is built in memory through attention](attention-builds-task-relevant-knowledge-base.md) — related
 - [The usefulness of induction and errorful learning varies with the type of terminal task being taught](task-type-moderates-induction-error-usefulness.md) — related

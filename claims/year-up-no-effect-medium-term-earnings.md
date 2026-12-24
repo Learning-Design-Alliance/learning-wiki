@@ -42,8 +42,9 @@ The WWC review of Roder & Elliott (2014), based on 135 students, rated medium-te
 
 ## Discussion
 
-
 ## Related Claims
+
+- [An adult-education market report asserts, quoting earlier research it does not detail, that adult training yields better results the more closely it relates to a real job or occupation](employer-relevant-training-improves-adult-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Year Up may result in little to no change in industry-recognized credential, certificate, or license completion](year-up-no-effect-credential-completion.md) — related
 - [Year Up may result in little to no change in medium-term employment](year-up-no-effect-medium-term-employment.md) — related
 - [Year Up may result in little to no change in short-term employment](year-up-no-effect-short-term-employment.md) — related

@@ -44,11 +44,12 @@ Thematic synthesis of the 36 studies addressing RQ1 on explicit interventions. T
 
 ## Discussion
 
-
 ## Learner Variables
 - [Creativity](../learner-variables/creativity.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [A 50-minute metacognitive strategy lesson raised secondary students' fluency, flexibility and originality of ideas more than a regular brainstorm lesson in both cohorts](strategy-instruction-improves-divergent-thinking.md) — the general claim this finding bears on, with the studies behind it
 - [After verbal ideation training, primary pupils gained in both verbal and figural creativity; after figural training, only on a figural task](ideation-training-domain-specific-transfer.md) — a narrower finding that bears on this claim
 - [Implicit pedagogical approaches—inquiry, open-ended tasks, cross-disciplinary and student-centered learning—contribute significantly to creativity development](implicit-pedagogies-foster-creativity.md) — related
 - [Ideation-based interventions are a robustly implemented explicit approach that improves creative performance](ideation-interventions-improve-creative-performance.md) — a narrower finding that bears on this claim

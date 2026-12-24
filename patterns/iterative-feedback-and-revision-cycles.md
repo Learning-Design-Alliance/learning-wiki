@@ -14,7 +14,7 @@ grain_size: course
 # Iterative Feedback and Revision Cycles
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (14 for, 15 mixed, 1 against) · 28 studies (10 causal, 10 design, 5 qualitative, 2 review, 1 associational), `q1`–`q3` · 2 of 28 report an effect size · 29 claims rest on one study
+> **Evidence** · 33 claims (17 for, 15 mixed, 1 against) · 34 studies (14 causal, 11 design, 5 qualitative, 2 review, 1 quant-synthesis, 1 associational), `q1`–`q4` · 4 of 34 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -88,6 +88,17 @@ Ask for three facts when the brief omits them: **what the artifact is and what t
 | The brief expects top-grade products within a few cycles | Plan more cycles or direct teaching of the criteria that stay low, and state that excellence may not be reached | [Steady growth but no excellent grade](../claims/iterative-design-steady-growth-no-excellent.md) [~M] |
 | Graded high-stakes artifact | Grade the final draft and the use of feedback, not each draft, so that early drafts can be tentative | untested proposal |
 | Learners are anxious about criticism or struggle | Have the instructor name struggle as part of learning in feedback and show an example of a draft improving | [Feedback reframed struggle](../claims/taylor-feedback-struggle-reframe.md) [+W] |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does working through cycles of attempt, feedback and revision improve the quality of learners' work?* [Students' argumentative essay quality improves substantially from initial to revised drafts regardless of feedback source](../claims/essay-quality-improves-from-initial-to-revised.md) [+M]
+- *Is learners' revised work as good after AI feedback as after a teacher's or expert's feedback?* [AI-generated feedback was statistically equivalent to teacher feedback on revised-essay quality within a prespecified ±0.35 SD margin](../claims/ai-feedback-equivalent-to-teacher-on-performance.md) [+M]
+- *Does a responding audience of peers improve later drafts?* [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](../claims/peer-feedback-improves-writing.md) [+M]
+- *Does it matter for revision, or for how useful learners find it, whether feedback is written, spoken or recorded?* [Oral, written and combined teacher feedback produced no reliable difference in how much developmental writing students' revised drafts improved](../claims/feedback-method-no-difference-rubric-revisions.md) [~W]
+- *Do learners go back and improve their work unprompted, or does revision have to be scheduled or required?* [In one simulated design task, scheduled design phases prompted more iteration than later e-mails and chat sessions](../claims/scheduled-cycles-and-peer-review-evoked-iteration-most.md) [+M]
+- *Do students prefer feedback from both AI and people over feedback from one source?* [After PAIRR, most students prefer combined peer and AI feedback over either source alone](../claims/pairr-builds-confidence-in-ai-while-affirming-human-feedback.md) [+W]
 
 ## Elements and limits
 

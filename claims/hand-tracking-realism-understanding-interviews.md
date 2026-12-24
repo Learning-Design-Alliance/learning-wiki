@@ -43,7 +43,8 @@ Individual interviews of about 10 minutes per student with 19 questions on emoti
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Technology acceptance was high for both VR variants, with the simpler controller-based VRlow rated significantly easier and more enjoyable than the hand-tracking VRhigh](vrlow-higher-technology-acceptance-than-vrhigh.md) — the general claim this finding bears on, with the studies behind it
 - [Reported challenges of applying immersive learning environments include headset discomfort, inadequate tracking, lack of tutorials, inadequate vision, and difficulty handling equipment](ile-review-usability-challenges.md) — related
 - [High school students report they learn best through interactive, hands-on projects, real-world applications, and discussions rather than lectures, note-taking, and worksheets](students-report-hands-on-learning-most-effective.md) — a broader claim this one bears on

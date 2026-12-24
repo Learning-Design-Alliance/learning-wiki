@@ -62,8 +62,9 @@ In the same cross-over trial, after both groups had experienced both formats, th
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Live and video lectures produce statistically indistinguishable exam performance across the complete clinical medical-exam content](video-live-lectures-equal-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Third-year dental students have good baseline knowledge of dental ergonomics before any teaching, with no difference between groups](baseline-ergonomics-knowledge-72-percent.md) — related
 - [Teaching dental ergonomics significantly improves students' theoretical knowledge regardless of whether live lectures or videos come first](ergonomics-teaching-significant-knowledge-gain.md) — related
 - [Virtual flipped learning produced no significant difference in short-term recall learning performance compared with virtual traditional live-video lectures in a dental orthodontics pilot crossover trial](vfl-vtl-no-learning-performance-difference-dental-pilot.md) — related

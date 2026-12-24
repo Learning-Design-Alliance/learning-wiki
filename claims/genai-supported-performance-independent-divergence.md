@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In a six-class writing study, open AI collaboration went with the highest supported writing quality and bounded AI support with the highest independent no-AI performance in Week 8"
-description: "In a six-class writing study, open AI collaboration went with the highest supported writing quality and bounded AI support with the highest independent no-AI performance in Week 8"
+title: "Open AI use gives as good or better supported work, while limits on the AI improve later unaided work in some studies and not in others"
+description: "Open AI use gives as good or better supported work, while limits on the AI improve later unaided work in some studies and not in others"
 id: genai-supported-performance-independent-divergence
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-24
 sources:
   - id: chen-x-2026
     title: Chen X 2026
@@ -46,11 +45,11 @@ sources:
     rigour: 3
 ---
 
-# In a six-class writing study, open AI collaboration went with the highest supported writing quality and bounded AI support with the highest independent no-AI performance in Week 8
+# Open AI use gives as good or better supported work, while limits on the AI improve later unaided work in some studies and not in others
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 4 causal `r2`–`r3` · `q2`–`q3` · `i1` small
-> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` During supported assignments, observed writing means were highest in the open collaboration condition and increased across assignments in all conditions. [→ Chen X 2026](#chen-x-2026)
@@ -113,11 +112,39 @@ Classes in a Turkish high school were randomised to practise mathematics with a 
 
 > "These results imply that GPT Base and GPT Tutor would increase performance on the assisted practice sessions by 48% and 127%, respectively, on average relative to the control arm."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does limiting what the AI does, or making learners work first, leave them better able to work without it than an open chatbot does?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **15 distinct studies** (14 causal, 1 theoretical), `q2`–`q4`, 9 of 15 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Chen X 2026](https://doi.org/10.3389/fpsyg.2026.1906199) | q2 · causal · r2 | i?; i3 | this claim; [Bounded AI support outperformed open collaboration on all four Week 8 independent no-AI ou](bounded-beats-open-week8-independent-outcomes.md) (supports) |
+| [Fan & Chang 2026](https://doi.org/10.3390/bs16091671) | q3 · causal · r2 | i1 · small effect, d = 0.35 for AI drafting over AI evaluating | this claim |
+| [Sankaranarayanan 2026](https://doi.org/10.48550/arxiv.2602.20206) | q3 · causal · r2 | i? | this claim |
+| [Bastani et al. 2025](https://doi.org/10.1073/pnas.2422633122) | q3 · causal · r3 | i? | this claim; [Guardrails in the GPT Tutor largely eliminate the negative exam effect, though no positive](gpt-tutor-exam-effect-null.md) (supports) |
+| [Wong 2026](https://doi.org/10.1007/s10648-026-10118-7) | q3 · causal · r2 | i2 · medium effect, d = 0.52 and 0.48 | [In one experiment, a regulated 'think first, ChatGPT later' group outperformed both a huma](regulated-ai-outperforms-independent-originality.md) (qualifies) |
+| [Kumar et al. 2025](https://doi.org/10.1145/3706598.3714198) | q4 · causal · r3 | i? | [In one experiment, a regulated 'think first, ChatGPT later' group outperformed both a huma](regulated-ai-outperforms-independent-originality.md) (qualifies) |
+| [Qin et al. 2025](https://doi.org/10.1145/3706598.3713146) | q3 · causal · r2 | i2 · medium effect, d = 0.747, for overlap with AI ideas | [In one experiment, a regulated 'think first, ChatGPT later' group outperformed both a huma](regulated-ai-outperforms-independent-originality.md) (qualifies) |
+| [Janne Rotter 2026](https://doi.org/10.48550/arxiv.2605.15850) | q2 · causal · r? | i2 | [University students given RL-timed GenAI access scored higher on an unassisted post-test t](rl-timed-genai-access-beats-always-allow-posttest.md) (supports) |
+| [Mahir Akgun 2025](https://doi.org/10.48550/arxiv.2504.10249) | q3 · causal · r2 | i3 | [Pretesting before accessing ChatGPT significantly improves final test performance compared](pretest-before-chatgpt-improves-final-test.md) (supports) |
+| [Ates 2026](https://doi.org/10.1186/s41239-026-00614-9) | q4 · causal · r3 | i1 | [Reflective and hybrid feedback outperform direct GenAI feedback on delayed AI-free transfe](agentic-designs-delayed-ai-free-transfer.md) (supports) |
+| [Azimi 2026](https://doi.org/10.48550/arxiv.2609.16784) | q2 · causal · r1 | i? | [A scaffolded AI Study Coach produced no assignment-performance or concept-inventory advant](scaffolded-coach-no-assignment-performance-advantage.md) (counts against) |
+| [Mohammad Amanlou 2026](https://doi.org/10.48550/arxiv.2606.01375) | q2 · causal · r2 | i2 | [No reliable difference was detected on a statistics exam two weeks after the course betwee](delayed-final-exam-directional-nonconfirmatory.md) (counts against) |
+| [Alexandre Clin Deffarges 2026](https://doi.org/10.48550/arxiv.2609.00584) | q2 · causal · r2 | i3; i? | [In an immediate post-test design, participants with an unrestricted chatbot achieved signi](unrestricted-chatbot-higher-learning-delta-than-socratic-and-adaptive.md) (counts against) |
+| [Daiki Nakamura 2026](https://doi.org/10.1007/s10648-026-10224-6) | q2 · theoretical · r3 | i? | [Chatbot access during mathematics practice improved practice performance but lowered subse](chatbot-crutch-unaided-exam-penalty.md) (supports) |
+| [Shuai Ma 2025](https://doi.org/10.1145/3706598.3713748) | q2 · causal · r2 | i? | [In a within-subjects study (N=24), learners using DBox achieved significantly higher corre](dbox-higher-test-correctness-than-baseline.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 The independent trials agree with only part of this pattern. In programming and in mathematics, unrestricted AI left learners weaker without AI than structured AI did, but unrestricted use did not give better supported work. In the writing trial, students who evaluated and revised AI drafts later wrote better unaided than students who only received AI comments, so what the student has to do with the AI text may matter more than how much text the AI supplies. All three tested unaided performance immediately or in the same session.
 
 ## Related Claims
+
+- [Across the reviewed corpus, explanation-first and solution-withholding designs, graduated hints, and test- and rubric-grounded assessment are consistently associated with more positive reported outcomes than unconstrained chat interfaces](genai-design-patterns-outcome-valence.md) — the general claim this finding bears on, with the studies behind it
+
+- [Reviews citing one randomised trial (Bastani et al. 2025) report that unrestricted GPT-4 access in high-school mathematics raised assisted practice performance but left students worse off after withdrawal](gpt4-access-harms-learning-after-withdrawal.md) — the general claim this finding bears on, with the studies behind it
 
 - [How genAI is used, not who uses it, predicts whether independent performance declines or improves](persistence-costs-concentrated-among-direct-solution-users.md) — the general claim this finding bears on, with the studies behind it
 - [Bounded AI support outperformed open collaboration on all four Week 8 independent no-AI outcomes, though exact wild-cluster p values sat at the 0.050–0.063 boundary](bounded-beats-open-week8-independent-outcomes.md) — related

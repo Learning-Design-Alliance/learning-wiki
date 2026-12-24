@@ -113,6 +113,26 @@
         [
           "retrieval-practice-effects-more-robust-when-initial-retrieval-success-exceeds-75-percent",
           "~"
+        ],
+        [
+          "testing-with-feedback-enhances-recall-over-restudy",
+          "+"
+        ],
+        [
+          "no-testing-advantage-24h-all-trials",
+          "-"
+        ],
+        [
+          "post-testing-effect-dna-course-latimier",
+          "+"
+        ],
+        [
+          "restudy-beat-retrieval-with-memory-ratings-spaced-practice",
+          "-"
+        ],
+        [
+          "recall-no-superiority-vocabulary-learning-thorndike",
+          "~"
         ]
       ]
     },
@@ -163,6 +183,34 @@
         [
           "moderators-congruency-elaborated-retrieval-initial-test-performance",
           "~"
+        ],
+        [
+          "testing-effect-transfer-final-test-experiment-1",
+          "+"
+        ],
+        [
+          "testing-effect-transfer-final-test-experiment-2",
+          "+"
+        ],
+        [
+          "testing-promotes-transfer-across-domains",
+          "+"
+        ],
+        [
+          "practice-tests-probably-more-effective-than-restudying",
+          "+"
+        ],
+        [
+          "transfer-across-term-definition-formats-mixed",
+          "~"
+        ],
+        [
+          "retrieval-practice-premise-recall-not-inference-transfer",
+          "-"
+        ],
+        [
+          "math-practice-no-effect-domain-general-problem-solving",
+          "-"
         ]
       ]
     },
@@ -212,6 +260,34 @@
         ],
         [
           "condition-multivariate-effect-posttest-effort",
+          "+"
+        ],
+        [
+          "pre-testing-effect-trained-questions-latimier",
+          "+"
+        ],
+        [
+          "prequestions-postquestions-beat-restudy-children-exp1",
+          "+"
+        ],
+        [
+          "prequestioning-effect-environmental-chemistry",
+          "+"
+        ],
+        [
+          "prequestioning-null-climate-change-topic",
+          "~"
+        ],
+        [
+          "errorful-learning-no-benefit-equated-time-trivia",
+          "-"
+        ],
+        [
+          "related-question-guessing-no-benefit-over-short-reading",
+          "~"
+        ],
+        [
+          "pretesting-enhances-learning-mc-beats-cued-recall",
           "+"
         ]
       ]
@@ -266,6 +342,18 @@
         ],
         [
           "instructions-increase-learning-time-allocation",
+          "~"
+        ],
+        [
+          "undergraduate-study-habits-survey",
+          "+"
+        ],
+        [
+          "individual-feedback-superior-to-general-instruction-long-term",
+          "~"
+        ],
+        [
+          "intervention-increases-intent-not-reported-use",
           "~"
         ]
       ]

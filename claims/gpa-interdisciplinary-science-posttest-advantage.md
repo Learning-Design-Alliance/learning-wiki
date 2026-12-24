@@ -62,8 +62,11 @@ Bonferroni post-hoc comparisons on the achievement posttest found the control gr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [An article on STEAM teaching cites, through another paper, a meta-analysis of 30 studies (Hartzler, 2000) as evidence that integrated instruction raises student achievement, and gives no effect size](hartzler-2000-meta-analysis-integrated-instruction-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [Integrated instruction significantly improves content knowledge of taught science and social studies material (g = 0.89), but not on standardized knowledge measures](integrated-instruction-content-knowledge-g-089.md) — the general claim this finding bears on, with the studies behind it
 - [Teaching science concepts during the activities was the most effective timing of the three GPA-based treatments](concept-timing-during-activities-most-effective.md) — related
 - [On a control-aligned portal test taken immediately after instruction, GPA-based groups showed no significant difference from the control group](epa-posttest-no-difference.md) — reports the opposite
 - [On the EPA retention test, only the group taught concepts during the activities significantly outperformed the control group](epa-retention-during-activities-advantage.md) — related

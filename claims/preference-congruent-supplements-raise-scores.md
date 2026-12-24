@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learners perform best when supplementary material format matches their stated text or image preference
-description: Learners perform best when supplementary material format matches their stated text or image preference
+title: "In one small set of comparisons without statistical tests, readers who preferred text averaged highest with text summaries and readers who preferred images averaged highest with image summaries"
+description: "In one small set of comparisons without statistical tests, readers who preferred text averaged highest with text summaries and readers who preferred images averaged highest with image summaries"
 id: preference-congruent-supplements-raise-scores
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Learners perform best when supplementary material format matches their stated text or image preference
+# In one small set of comparisons without statistical tests, readers who preferred text averaged highest with text summaries and readers who preferred images averaged highest with image summaries
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
@@ -65,7 +65,7 @@ The image-preference group's best condition was IGenAI Summary, and their lowest
 
 ## Related Claims
 - [AI-generated inline images yield only a slight average improvement over baseline and add performance variability](genai-inline-images-slight-gain-high-variability.md) — related
-- [Learning Styles Matching Does Not Improve Learning](learning-styles-matching-does-not-improve-learning.md) — reports the opposite
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](learning-styles-matching-does-not-improve-learning.md) — reports the opposite
 - [AI-generated summary materials improve reading comprehension, with image summaries raising post-reading test scores by 7.50% over baseline](genai-summary-materials-raise-post-reading-scores.md) — related
 - [Verbal vs. visual preference learners show distinct gaze patterns, though no statistical correlation is claimed](verbal-visual-preference-gaze-patterns.md) — related
 - [Matching instruction (audiobook vs. e-text) to learners' auditory or visual word style preference does not improve immediate comprehension](style-instruction-match-no-comprehension-benefit.md) — reports the opposite

@@ -47,4 +47,4 @@ The review of studies conducted abroad found seven studies reporting no signific
 ## Related Claims
 - [Flipped learning practices concentrate in English, Mathematics, Science Education and IT courses](flipped-learning-discipline-distribution.md) — related
 - [Prior flipped-classroom studies report mixed achievement results, with some finding gains and others no significant differences](flipped-classroom-literature-mixed-achievement-results.md) — possibly the same claim (merge candidate)
-- [Flipped learning has a medium positive effect on students' academic achievement in Turkish experimental studies after publication-bias correction (Hedges's g = 0.713)](flipped-learning-medium-effect-turkey-meta-analysis.md) — reports the opposite
+- [Flipped learning has a medium positive effect on students' academic achievement in Turkish experimental studies after publication-bias correction (Hedges's g = 0.713)](flipped-learning-publication-bias-turkey.md) — reports the opposite

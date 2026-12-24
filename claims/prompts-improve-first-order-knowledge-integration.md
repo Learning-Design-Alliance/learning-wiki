@@ -80,10 +80,24 @@ Follow-up ANOVA on the integrative measure elaborations across domains in the sa
 
 > "For the integrative learning performance measures, the results revealed strong effects of the experimental condition on elaborations across domains, Welch' s F(2,51.63) = 25.23"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do prompts that tell readers to connect several texts improve how well they integrate them?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **4 distinct studies** (4 causal), `q3`, 3 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Lehmann 2024](https://doi.org/10.1007/s11251-023-09655-3) | q3 · causal · r2 | i3 | this claim |
+| [Lehmann 2019](https://doi.org/10.1007/s11423-019-09704-0) | q3 · causal · r2 | i2; i? | [Integration prompts improve structural integration of knowledge across professional domain](integration-prompts-improve-structural-integration-teacher-knowledge.md) (supports); [Integration prompts do not affect semantic similarity of pre-service teachers' mental mode](integration-prompts-no-effect-semantic-similarity.md) (counts against) |
+| [Ziqian Wei 2025](https://doi.org/10.1007/s11423-025-10508-8) | q3 · causal · r2 | i2 | [Integrative reading prompts improve the quantity of multiple document integration compared](integrative-prompts-improve-quantity-of-integration.md) (supports) |
+| [Inka Sara Hähnlein 2024](https://doi.org/10.1007/s11423-024-10363-z) | q3 · causal · r2 | i? | [Prompting type shows no significant effect on rated text quality (transfer, validity of co](prompting-no-effect-rated-text-quality.md) (counts against); [Unprompted pre-service teachers' texts match the combined source-text reference model more](control-group-higher-structural-similarity-reference-model.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [Integrated presentation increases simultaneous application of PPK and PCK to classroom teaching problems](integrated-presentation-increases-simultaneous-application.md) — the general claim this finding bears on, with the studies behind it
 
 - [Domain-specific knowledge gains from the learning session were large but comparable across the three experimental conditions](knowledge-gains-comparable-across-prompt-conditions.md)
 - [Prompted and control groups show no significant differences in separative elaborations within domains or in additions](no-prompt-effect-within-domain-elaborations-additions.md)

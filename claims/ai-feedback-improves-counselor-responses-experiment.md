@@ -43,8 +43,9 @@ Mixed between-within experiment with 43 novice counselors (control N=21, experim
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In an RCT reviewed here, adding AI-generated feedback to a GenAI virtual patient improved medical students' clinical decision-making relative to simulation alone](ai-feedback-improves-clinical-decision-making-rct.md) — the general claim this finding bears on, with the studies behind it
 - [Counselors rate AI feedback highly for awareness, direction, and confidence in interviews](counselor-interview-ratings-ai-feedback.md) — related
 - [Fine-tuned Llama-3.1-8B model outperforms GPT-4o and Claude-3.5-Sonnet at rating the four resistance-response mechanisms](finetuned-llama-outperforms-baselines-resistance-mechanisms.md) — related
 - [Training with textual explanations improves classification over label-only training](explanation-supervision-improves-classification.md) — related

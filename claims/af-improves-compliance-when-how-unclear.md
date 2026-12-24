@@ -43,6 +43,7 @@ The article's Background reports, citing the most recent Cochrane review includi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback based on intraoperative surgical performance improves surgical performance across live and simulated procedures](intraoperative-feedback-improves-surgical-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Follow-up audit compliance improved significantly on all six best practice criteria, with three criteria rising from 0% to 100%](psd-followup-compliance-improved-all-criteria.md) — a narrower finding that bears on this claim

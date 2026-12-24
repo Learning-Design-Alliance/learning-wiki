@@ -43,8 +43,9 @@ Subgroup analysis within the SDTS arm compared self-, peer-, and instructor-feed
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a six-teacher exploratory study, teachers of children with autism who reviewed videos of their own teaching with a mentor improved more in teaching accuracy than teachers who reviewed theirs alone](mentored-vsm-training-greatest-improvement.md) — the general claim this finding bears on, with the studies behind it
 - [SDTS produces post-training OSCE scores in incision and suturing that do not differ significantly from traditional teaching](sdts-equivalent-incision-suturing-osce.md) — related
 - [Traditional teaching outperforms SDTS on the more complex suture removal and dressing change OSCE](traditional-teaching-superior-suture-removal-osce.md) — related
 - [Self-efficacy and performance goal motivation did not change significantly in any of the three groups](no-change-self-efficacy-performance-goal.md) — related

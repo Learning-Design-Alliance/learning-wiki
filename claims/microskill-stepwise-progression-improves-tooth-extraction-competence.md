@@ -44,8 +44,9 @@ Randomized pilot study of 40 fifth-year dental students allocated 1:1 during an 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A meta-analysis of 12 medical simulation studies found proficiency-based progression training reduces procedural errors by 60%, procedure time by 15%, and increases correctly executed steps by 47% versus conventional simulation](pbp-meta-analysis-errors-time-steps.md) — the general claim this finding bears on, with the studies behind it
 - [The microskill stepwise progression model is associated with higher self-reported perceived competence in specific procedural skills after FDR correction.](microskill-stepwise-progression-higher-perceived-competence-items.md) — related
 - [The microskill stepwise progression model reduces variability in assessed procedural competence compared with traditional apprenticeship-based teaching.](microskill-stepwise-progression-reduces-score-variability.md) — related
 - [No statistically significant difference was observed between groups in the psychological self-efficacy domain of the questionnaire.](no-significant-difference-psychological-self-efficacy-domain.md) — related

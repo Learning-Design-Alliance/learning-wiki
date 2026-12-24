@@ -43,11 +43,12 @@ Sub-group analysis of a trial that randomised 30 schools (24 stayed to the end).
 
 ## Discussion
 
-
 ## Learner Variables
 - [Mindset](../learner-variables/mindset.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [A two-session growth mindset intervention reduced students' self-reported fixed-mindset beliefs in a national randomized experiment (0.33 SD)](growth-mindset-reduces-fixed-mindset-beliefs.md) — the general claim this finding bears on, with the studies behind it
 - [No reliable difference in the effect of Catch Up Numeracy or equal-time one-to-one teaching was detected by gender or free school meal eligibility](catch-up-numeracy-no-subgroup-differential-effects.md) — related
 - [No reliable difference was detected for pupils eligible for free school meals in the Research Learning Communities trial, as for all pupils](rlc-no-differential-fsm-impact.md) — related
 - [For children eligible for free school meals, no reliable effect of SPOKES on reading was detected](spokes-no-fsm-impact.md) — related

@@ -44,8 +44,9 @@ Two researchers categorized a random sample of 100 student-authored questions us
 
 ## Discussion
 
-
 ## Related Claims
+
+- [75% of student-authored physics questions met combined high-quality criteria (clear, correct, plausible distractors, above recall, adequate explanation)](peerwise-student-questions-75-percent-high-quality.md) — the general claim this finding bears on, with the studies behind it
 - [Focus-group content analysis finds flexible e-learning video students describe cognition at four revised Bloom's taxonomy levels versus three for lecture students](elearning-video-bloom-taxonomy-levels.md) — related
 - [Student-authored physics questions mostly require application or analysis, with under 5% at the lowest recall level](student-questions-majority-above-recall-bloom.md) — reports the opposite
 - [Pharmacology assessment action verbs are weighted towards the Understand tier of Bloom's revised taxonomy, a pattern unchanged across programmes and years of study](pharmacology-assessment-verbs-weighted-understand-tier.md) — related

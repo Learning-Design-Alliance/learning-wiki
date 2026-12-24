@@ -83,6 +83,26 @@ Random-effects meta-analysis of 33 effect sizes from 21 articles comparing CSCL-
 
 > "As hypothesized, a statistically significant positive, although small, average effect was found (see Table 1). Post hoc power analysis revealed that the statistical power of this test was 87 %."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*When learners work together online, does scripting who does what raise what they learn about the subject?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **11 distinct studies** (7 causal, 2 quant-synthesis, 2 theoretical), `q1`–`q3`, 4 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Radkowitsch 2020](https://doi.org/10.1007/s11412-020-09316-4) | q2 / q3 · quant-synthesis · r2 | i1; i1 · small effect, Hedges' g = 0.24; i2 | this claim; [No reliable difference in posttest achievement was detected between role, reward, combined](interdependence-type-no-achievement-effect-asynchronous.md) (counts against); [The effect of collaboration scripts on domain learning did not differ significantly by whi](specific-activity-combinations-domain-learning-moderator.md) (qualifies) |
+| [Freydis Vogel 2016](https://doi.org/10.1007/s10648-016-9361-7) | q3 · quant-synthesis · r? | i1 | this claim |
+| [Fischer Frank 2013](https://doi.org/10.1080/00461520.2012.748005) | q2 · theoretical · r3 | i? | [External collaboration scripts improve CSCL discourse and knowledge building compared to u](external-scripts-improve-cscl-discourse.md) (qualifies); [External scripts targeted at too low a hierarchical level can impede knowledge acquisition](optimal-external-scripting-level-overscripting.md) (qualifies) |
+| [Sten Ludvigsen 2016](https://doi.org/10.1007/s11412-016-9247-1) | q2 · causal · r? | i? | [Conversational-agent prompts during peer dialogue improved computer science students' outc](conversational-agent-prompts-improve-individual-and-dyad-outcomes.md) (supports) |
+| [Zottmann Jan M. 2018](https://doi.org/10.3205/zma001181) | q3 · causal · r2 | i? | [A collaboration script does not improve objective CRM skills-test performance in simulatio](script-no-effect-objective-crm-skills-test.md) (counts against) |
+| [Kirschner 2018](https://doi.org/10.1007/s11412-018-9277-y) | q2 · theoretical · r3 | i? | [A theoretical article reports, citing one meta-analysis, that CSCL collaboration scripts i](cscl-scripts-improve-learning-outcomes.md) (supports) |
+| Brewer 2003 | q3 · causal · r2 | i? | [No reliable difference in posttest achievement was detected between role, reward, combined](interdependence-type-no-achievement-effect-asynchronous.md) (counts against) |
+| [Premo et al. 2018](https://doi.org/10.1187/cbe.17-08-0176) | q3 · causal · r2 | i? | [No reliable difference in posttest achievement was detected between role, reward, combined](interdependence-type-no-achievement-effect-asynchronous.md) (counts against) |
+| [Heimbuch 2018](https://doi.org/10.1007/s11412-018-9283-0) | q1 / q2 · causal · r2 | i0; i2; i?; i3 | [In the main study, learning gains from pre-test to post-test were not directly influenced ](script-no-direct-effect-learning-gains.md) (counts against); [In the pre-study, dyads using the DDR script were far more likely to integrate their partn](prestudy-ddr-perspective-integration.md) (supports) |
+| [Gerry Stahl 2013](https://doi.org/10.1007/s11412-013-9171-6) | q2 · causal · r? | i? | [Two transactivity-supporting scripts each help dyads, but combining them appears to interf](combined-transactivity-scripts-interfere.md) (qualifies) |
+| [Vogel 2022](https://doi.org/10.1007/s11412-022-09363-z) | q3 · causal · r2 | i2 | [In Experiment 1, the CSCL script condition significantly affected domain-specific MAS, wit](maximal-cscl-script-outperformed-minimal-domain-specific-mas.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
@@ -93,7 +113,7 @@ Random-effects meta-analysis of 33 effect sizes from 21 articles comparing CSCL-
 - [The effect of CSCL scripts on collaboration skills is significantly greater than their effect on domain-specific knowledge](cscl-scripts-effect-larger-for-skills-than-knowledge.md) — related
 - [A meta-analysis of 20 studies found a large effect (Hedges' g = 0.871) for CTA use in training design](cta-training-design-meta-analysis-large-effect.md) — related
 - [Learning with CSCL scripts yields a large positive effect on collaboration skills compared to unstructured CSCL](cscl-scripts-large-effect-collaboration-skills.md) — related
-- [CSCL collaboration scripts substantially improve domain-specific and collaborative-skill outcomes compared with unstructured CSCL](cscl-scripts-improve-learning-outcomes.md) — a broader claim this one bears on
+- [A theoretical article reports, citing one meta-analysis, that CSCL collaboration scripts improve domain-specific and collaborative-skill outcomes compared with unstructured CSCL](cscl-scripts-improve-learning-outcomes.md) — a broader claim this one bears on
 - [The editorial reports that CSCL scripts show positive effects on domain learning and collaboration process skills, and that scaffolding single versus combinations of collaborative activities affects script impact](cscl-scripts-positive-learning-collaboration-skills.md) — a broader claim this one bears on
 - [CSCL scripts have a medium significant positive effect on collaboration skills compared to unstructured collaborative learning](cscl-scripts-medium-positive-collaboration-skills-effect.md) — related
 - [The effectiveness of CSCL scripts for domain learning does not significantly depend on the number of different collaborative activities prompted](cscl-effectiveness-independent-of-number-of-activity-prompts.md) — related

@@ -71,5 +71,5 @@ The commentary reports an interaction between instructional approach and prior k
 - [The effect of practice schedules on learning outcomes depends on students' prior knowledge.](schedule-effect-depends-prior-knowledge.md) — reports the opposite
 - [Year 4 students with low pre-knowledge improved substantially while high pre-knowledge students showed negligible improvement](year-4-forces-module-preknowledge-gradient.md) — reports the opposite
 - [Aptitude-by-treatment interaction favored the haptic MR condition for titration-specific knowledge among students with average or higher prior knowledge](ati-haptic-titration-prior-knowledge.md) — a narrower finding that bears on this claim
-- [Prior knowledge moderates the benefit of interleaved practice: learners with lower pretest scores gained more from interleaving](prior-knowledge-moderates-interleaving.md) — reports the opposite
+- [In one experiment, an exploratory correlation suggests that learners with lower prior knowledge benefit more from interleaved practice](prior-knowledge-moderates-interleaving.md) — reports the opposite
 - [Instructional effectiveness is contingent on student population, prior achievement, and content, so techniques are not universally effective](instructional-effectiveness-contingent-population-content.md) — a broader claim this one bears on

@@ -41,6 +41,38 @@
         [
           "conflict-seed-induces-deeper-reflection",
           "+"
+        ],
+        [
+          "cognitive-conflict-highest-effect-conceptual-understanding",
+          "+"
+        ],
+        [
+          "pdeode-teaching-reduces-condensation-alternative-conceptions",
+          "~"
+        ],
+        [
+          "distractor-analysis-hidden-conceptual-learning",
+          "~"
+        ],
+        [
+          "cognitive-conflict-interventions-weak-effects",
+          "-"
+        ],
+        [
+          "peer-social-conflict-promotes-conservation",
+          "+"
+        ],
+        [
+          "anomalous-data-instruction-single-session-theory-change",
+          "~"
+        ],
+        [
+          "year8-cognitive-dissonance-outperforms-pprim-whole-test",
+          "~"
+        ],
+        [
+          "year9-cognitive-dissonance-outperforms-pprim-and-deep-learning",
+          "~"
         ]
       ]
     },
@@ -99,6 +131,66 @@
         [
           "belief-consistent-facts-better-recognized",
           "~"
+        ],
+        [
+          "refutation-text-moderate-overall-effect",
+          "+"
+        ],
+        [
+          "refutation-texts-greater-conceptual-change-than-standard",
+          "+"
+        ],
+        [
+          "refutation-texts-combined-score-advantage",
+          "+"
+        ],
+        [
+          "refutational-text-light-conceptual-change-fifth-grade",
+          "+"
+        ],
+        [
+          "biology-cc-interventions-large-effects-refutational-text-best",
+          "+"
+        ],
+        [
+          "conceptual-change-texts-concept-maps-beat-traditional-air-pressure-posttest",
+          "+"
+        ],
+        [
+          "cct-posttest-favors-experimental-group",
+          "+"
+        ],
+        [
+          "tecct-greater-conceptual-change-than-traditional",
+          "+"
+        ],
+        [
+          "personalized-refutation-text-conceptual-change-misconception-holders",
+          "~"
+        ],
+        [
+          "refutation-expository-short-term-fraction-gains",
+          "-"
+        ],
+        [
+          "energy-knowledge-gains-maintained-regardless-of-text-type",
+          "-"
+        ],
+        [
+          "misconception-targeting-associated-with-gains",
+          "+"
+        ],
+        [
+          "refutation-texts-explanation-knowledge-revision-adults",
+          "+"
+        ],
+        [
+          "refutation-texts-no-tf-effect",
+          "-"
+        ],
+        [
+          "refutation-text-think-sheet-compensate-misconception-comprehension",
+          "+"
         ]
       ]
     },
@@ -146,6 +238,76 @@
         ],
         [
           "high-mixture-increases-regressive-changes",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "high-confidence-errors-improve-retention",
+      "question": "After corrective feedback, are errors learners were sure of more likely to be put right than ones they were unsure of?",
+      "members": [
+        [
+          "hypercorrection-effect-high-confidence-errors-true-feedback",
+          "+"
+        ],
+        [
+          "hypercorrection-effect-persists-one-week",
+          "+"
+        ],
+        [
+          "grade-3-6-children-hypercorrect-high-confidence-errors",
+          "+"
+        ],
+        [
+          "high-confidence-errors-reproduced-after-delay",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "students-reject-anomalous-data-methodological-error",
+      "question": "When results contradict what learners expect, do they explain the results away instead of changing their ideas?",
+      "members": [
+        [
+          "students-misattribute-theory-experiment-discrepancy",
+          "+"
+        ],
+        [
+          "non-problematizing-groups-confirmation-hoops-frames",
+          "~"
+        ],
+        [
+          "students-do-not-resolve-discrepancies-unprompted",
+          "~"
+        ],
+        [
+          "anomalous-data-instruction-single-session-theory-change",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "negative-academic-emotions-sometimes-improve-learning",
+      "question": "Do learners who are confused while working learn more, or less?",
+      "members": [
+        [
+          "affect-learning-partial-correlations-programming",
+          "~"
+        ],
+        [
+          "regression-contextual-emotions-predict-game-score",
+          "+"
+        ],
+        [
+          "confusion-amplifies-negative-effect-of-incorrect-trials",
+          "-"
+        ],
+        [
+          "confusion-context-dependent-pattern-assistments",
+          "~"
+        ],
+        [
+          "emotion-dynamics-during-problem-solving-predict-learning-outcomes-context-dependently",
           "~"
         ]
       ]

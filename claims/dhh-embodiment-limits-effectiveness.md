@@ -46,7 +46,7 @@ A couple of comments suggested that the lack of embodiment by the instructor, su
 
 ## Related Claims
 - [Guo et al. found engagement depends on video production style: short videos, talking heads on slides, Khan-style drawing more engaging than slides or coding, classroom recording weak online](guo-video-style-engagement-findings.md) — related
-- [Human embodiment in video: perceived social presence benefits learning ratings, but instructor-face inclusion shows no significant learning-performance difference, and learners prefer human over robot presenters with mixed recall](human-embodiment-video-presence-effects.md) — related
+- [Showing the instructor in a video made no reliable difference to learning in most studies, though one small study with very short lectures found higher scores, and learners preferred human to robot presenters](human-embodiment-video-presence-effects.md) — related
 - [Presentation slide visuals were the feature most cited by DHH students for facilitating learning](dhh-presentation-visuals-facilitate-learning.md) — related
 - [Teacher reports on embodying mindfulness online are mixed, with most reporting similar or greater embodiment](online-mbp-embodiment-mixed.md) — related
 - [Human embodiment findings: learners prefer human over robot presenters, and face presence shows no significant learning difference (as reported by the review)](human-embodiment-presence-findings.md) — related

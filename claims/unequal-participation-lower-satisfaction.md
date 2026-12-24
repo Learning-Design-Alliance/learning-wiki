@@ -43,14 +43,26 @@ Spearman correlations between group-level gini coefficient and group-mean satisf
 
 > "The analyses yielded strong significant negative correlations rho(15) = −.61 ( p <. 0 5 ) f o r topic #3 and rho(15) = − .72 (p < .05) for topic #4."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Are learners less satisfied with group work when members take part unevenly?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (1 causal, 1 associational, 1 design, 1 qualitative), `q2`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Strauß 2021](https://doi.org/10.1007/s11412-021-09340-y) | q2 · causal · r1 | i3 | this claim |
+| [H. Ulrich Hoppe 2021](https://doi.org/10.1007/s40593-020-00229-9) | q2 · associational · r1 | i3 | [Perceived satisfaction correlates strongly and negatively with work imbalance (Gini index)](satisfaction-gini-correlation.md) (supports) |
+| [Dawson 2024](https://doi.org/10.3389/fpubh.2024.1334729) | q2 · design · r2 | i? | [Frustrations with group work, especially unequal participation, recurred in every year gro](groupwork-unequal-participation-frustration.md) (supports) |
+| [Scager K 2016](https://doi.org/10.1187/cbe.16-07-0219) | q2 · qualitative · r3 | i? | [All nine groups experienced positive interdependence as needing one another, six discussed](positive-interdependence-responsibility-no-free-riding.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
 ## Related Claims
 
-- [Neither a group awareness tool alone nor combined with adaptive prompts significantly changed the equality of participation in university online collaboration](gat-prompt-no-significant-equal-participation-effect.md)
+- [Neither a group awareness tool alone nor combined with adaptive prompts significantly changed the equality of participation in university online collaboration](tentative-support-equal-participation.md)
 - [Engineering groups' talk was spread across four problem-solving processes closer to a predetermined ideal on a scaffolded ill-structured task than on a later non-scaffolded one](scaffolds-lower-gini-cps-process-distribution.md) — related
-- [A group awareness tool, with or without adaptive prompts, did not significantly change how evenly online groups participated](tentative-support-equal-participation.md) — related
 - [Participation within teams was fairly equal in all conditions, with Gini coefficients close to zero and no significant between-condition differences](equal-participation-across-collaboration-conditions.md) — related
 - [Perceived satisfaction correlates strongly and negatively with work imbalance (Gini index), and willingness to collaborate again correlates with group productivity](satisfaction-gini-correlation.md) — possibly the same claim (merge candidate)
 - [Courses with higher posting participation show more subgroups and more unequal communication than expected by chance, while high-interactivity courses show more equal participation](participation-unequal-communication-interactivity-equal.md) — related

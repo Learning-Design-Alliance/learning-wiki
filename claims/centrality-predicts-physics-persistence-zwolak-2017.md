@@ -43,7 +43,8 @@ The review attributes this finding to a 2017 study by Zwolak and collaborators o
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Higher degree, indegree and closeness centrality at the end of a first-semester mechanics Modeling Instruction course correlate with persistence in any second-semester physics](centrality-degree-closeness-persistence-physics.md) — the general claim this finding bears on, with the studies behind it
 - [For students with intermediate final grades, out-of-class network centrality—not grade or in-class centrality—is the statistically significant predictor of persistence](out-of-class-network-predicts-persistence-intermediate-grades.md) — related
 - [Persistence in Modeling Instruction correlates significantly with whole-network centrality measures (betweenness and closeness) but not with ego-network measures such as degree](betweenness-closeness-persistence-mi.md) — related

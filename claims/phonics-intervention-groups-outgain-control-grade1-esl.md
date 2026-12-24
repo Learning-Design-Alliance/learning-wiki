@@ -63,12 +63,13 @@ The same repeated measures ANOVA on the in-game tasks found statistically signif
 
 ## Discussion
 
-
 ## Learner Variables
 - [Decoding](../learner-variables/decoding.md) — outcome: measured as an outcome of the instruction studied
 - [Phonological Awareness](../learner-variables/phonological-awareness.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Phonological-based instruction shows moderate median effects on non-word reading in primary-school EFL students, with all six comparisons significant](nonword-reading-moderate-effects-efl.md) — the general claim this finding bears on, with the studies behind it
 - [The Phonics+GL group improved more than the Phonics only group on paper-based letter sound knowledge and on all in-game measures](gl-rime-added-value-letter-sound-knowledge.md) — related
 - [In-game progress mediated the effects of attendance at teacher-led phonics instruction and pre-test emergent literacy and word reading skills on post-intervention outcomes](in-game-progress-mediation-learning-transfer.md) — related
 - [Adding GraphoLearn-Rime to classroom phonics instruction produced no significant additional gains on oral- and paper-based literacy measures relative to the math-game control, including on trained items](grapholearn-no-transfer-oral-paper-measures.md) — reports the opposite

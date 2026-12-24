@@ -14,7 +14,7 @@ grain_size: unit
 # Belief-Reframing Intervention (Wise Psychological Intervention)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 36 claims (22 for, 11 mixed, 3 against) · 22 studies (14 causal, 3 review, 3 design, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 10 of 22 report an effect size · 35 claims rest on one study
+> **Evidence** · 40 claims (25 for, 12 mixed, 3 against) · 27 studies (16 causal, 6 review, 3 design, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 11 of 27 report an effect size · 38 claims rest on one study
 
 ## Description and scope
 
@@ -65,7 +65,7 @@ A request to "run a growth mindset intervention" does not specify these inputs. 
   - A [classroom-delivered relevance intervention](../claims/moma-utility-value-effectiveness-scale.md) [+M] left ninth-graders with higher utility value at three months in both delivery conditions (master's-student and teacher delivery), against a waitlist control. The three-month effects on this self-reported measure were smaller than at four weeks and significant only in the preregistered one-tailed tests.
   - An [attribution-reframing intervention](../claims/attribution-reframing-improves-struggling-student-outcomes.md) [+M] is reported by a narrative review to have increased graduation rates for at-risk college STEM students. The review prints no effect size.
   - The claims do not isolate the writing step from the message.
-- **Planning.** A narrative review attributes a [22% increase in academic performance](../claims/goal-setting-intervention-academic-performance-gains.md) [+M] to a goal-setting intervention in which university students identified goals, elaborated action plans and publicly committed. No claim in this wiki tests if-then plans specifically, or planning as a separate phase of a reframing sequence.
+- **Planning.** A narrative review attributes a [22% increase in academic performance](../claims/goal-setting-intervention-boosts-ects-credits.md) [+M] to a goal-setting intervention in which university students identified goals, elaborated action plans and publicly committed. No claim in this wiki tests if-then plans specifically, or planning as a separate phase of a reframing sequence.
 - **Reinforcement and context.**
   - A [purpose intervention improved writing scores only when paired with a purpose-affording teacher note](../claims/purpose-intervention-note-interaction-writing-scores.md) [~M] in a 2 × 2 field experiment at one middle school.
   - A narrative review reports that [wise interventions show larger or lasting effects when the context also supports the perspective](../claims/context-change-complements-wise-interventions.md) [~M].
@@ -102,6 +102,19 @@ Ask for three facts when the brief omits them: **which belief is being reframed 
 | The delivery person varies (teacher or outside staff) | Check that delivery quality is the same across deliverers; do not assume only outside staff can deliver the message | [Relevance intervention raised utility value under both delivery conditions](../claims/moma-utility-value-effectiveness-scale.md) [+M] |
 | Many students are working in a second language | Check reading and writing load, allow plans in a preferred language, and report outcomes for these students separately | [Effects concentrated among nonnative speakers in one exploratory analysis](../claims/purpose-intervention-effects-nonnative-english-speakers.md) [~M] |
 | `workplace` or only one short session available | Keep reframe, one written elaboration and one plan; schedule at least one later cue | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do growth-mindset interventions raise achievement, and for which learners and in which settings?* [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](../claims/growth-mindset-improves-achievement.md) [~S]
+- *Can a brief intervention, a programme or a teacher change a learner's mindset?* [A two-session growth mindset intervention reduced students' self-reported fixed-mindset beliefs in a national randomized experiment (0.33 SD)](../claims/growth-mindset-reduces-fixed-mindset-beliefs.md) [+M]
+- *Does a brief belief message make learners choose harder tasks and stay with them?* [Short growth mindset interventions raised core grades of lower-achieving U.S. ninth graders and raised challenge-seeking among U.S. and Norwegian students](../claims/growth-mindset-interventions-improve-grades-and-challenge-seeking.md) [+W]
+- *Does a belief message work only where the teacher or the setting supports it?* [In two studies, a wise intervention had its main effect only when the context was also changed to support the proffered perspective](../claims/context-change-complements-wise-interventions.md) [~M]
+- *Does having learners write about why the material matters to them raise grades, and for whom?* [Utility-value interventions improve grades, with the largest gains for first-generation and underrepresented minority students, and can improve STEM persistence years later](../claims/utility-value-interventions-improve-grades-and-persistence.md) [+M]
+- *Does teaching learners to put failure down to things they can change improve motivation and results?* [Attribution retraining and growth mind-set instruction improve perceived control, emotions, persistence, and academic performance](../claims/attribution-retraining-growth-mindset-benefits.md) [+W]
+- *Does correcting learners' beliefs about how to study change how they study?* [A refutation-plus-metacognitive-prompt intervention significantly increases students' use of interleaved practice in self-organized study tasks, including after a delay](../claims/refutation-prompt-intervention-increases-self-organized-interleaving.md) [+M]
+- *Does reframing exam nerves as helpful, or writing worries down first, raise exam scores?* [Combined expressive writing and arousal reappraisal interventions raised exam points for all students, with no differential benefit for women or highly anxious students](../claims/test-anxiety-interventions-raise-exam-points-for-all-students.md) [~W]
 
 ## Elements and limits
 

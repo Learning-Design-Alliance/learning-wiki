@@ -43,8 +43,9 @@ Bivariate Pearson chi-square tests on administrative results (n = 472) comparing
 
 ## Discussion
 
-
 ## Related Claims
+
+- [For college students who can choose between online and in-person sections, taking a course online lowers grades both in that course and in future courses](online-course-lower-grades-current-and-future.md) — the general claim this finding bears on, with the studies behind it
 - [Fully online students achieved significantly higher Final Unit Marks than face-to-face students in 2018 and 2019](online-pbl-higher-final-unit-mark-2018-2019.md) — related
 - [Fully online students' Overall PBL Mark was significantly lower than face-to-face students' in 2015, with non-significant differences in later years](online-pbl-mark-lower-2015-mixed-afterwards.md) — related
 - [Overall PBL Achievement differed significantly by enrolment mode only in 2015](online-pbl-achievement-2015-only-significant.md) — related

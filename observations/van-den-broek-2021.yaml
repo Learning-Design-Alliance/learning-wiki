@@ -1,0 +1,1180 @@
+# van den Broek, van Gog, Jansen, Pleijsant & Kester (2021): images during vocabulary retrieval practice.
+# Three classroom experiments, recorded in one file: the evidence base counts the three experiments, each
+# arm belongs to one of them (e1-, e2-, e3-), and every result carries its own number of students.
+#
+# The article prints Cohen's d without a sign, so each comparison puts the higher-scoring condition first
+# and some pairs appear in both orders. Its confidence intervals are for the raw difference and are given in
+# `descriptives`. The PDF text prints "<" as ",", a minus sign as "/C0" and eta squared as "h2"; quotes
+# keep them. The Discussion of Experiment 2 gives the preference split as 68% vs. 32%, against 63.7% and
+# 36.3% in its Results; the Results figure is recorded. The text of Experiment 1 says three
+# practice rounds and Table 2 says four.
+
+schema_version: 2
+study:
+  key: van-den-broek-2021
+  citation: 'van den Broek, G. S. E., van Gog, T., Jansen, E., Pleijsant, M., & Kester, L. (2021). Multimedia
+    effects during retrieval practice: Images that reveal the answer reduce vocabulary learning. Journal
+    of Educational Psychology, 113(8), 1587-1608.'
+  doi: 10.1037/edu0000499
+  design:
+    family: other
+    design_detail: Three classroom experiments, each manipulating practice condition within subjects.
+      In Experiments 1 and 2 two matched lists were assigned to conditions, and the order of conditions,
+      by counterbalancing; in Experiment 3 words were randomly distributed across three interleaved conditions
+      for each student. Experiments 1 and 2 were carried out in parallel.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+  - claim: answer-revealing-images-reduce-vocabulary-retrieval-practice-learning
+    bearing: supports
+    anchor: van-den-broek-2021
+  - claim: answer-revealing-images-worse-than-post-retrieval-images
+    bearing: supports
+    anchor: van-den-broek-2021
+  - claim: overestimating-learning-with-answer-revealing-images
+    bearing: supports
+    anchor: van-den-broek-2021
+  - claim: students-misjudge-hint-images-as-helpful
+    bearing: supports
+    anchor: van-den-broek-2021
+  - claim: students-recognize-harm-only-when-images-reveal-answer
+    bearing: supports
+    anchor: van-den-broek-2021
+evidence_base:
+  unit: studies
+  size:
+    value: 3
+    unit: studies
+  additional_sizes:
+    - value: 80
+      unit: participants
+      note: Experiment 1, practice session; 74 took the posttests
+    - value: 135
+      unit: participants
+      note: Experiment 2; 134 on the idiom recall test, because of a technical problem
+    - value: 78
+      unit: participants
+      note: Experiment 3, from four classes
+  population:
+    description: Students in the higher tracks of Dutch secondary education that prepare for university-level
+      study. Mean ages 13.5 (SD 1.04), 12.30 (SD 0.59) and 13.8 (SD 0.71) in Experiments 1 to 3; 46, 51
+      and 39 girls.
+    age_or_stage: Secondary education; the ages are printed per experiment and are given in the description,
+      not pooled
+  context:
+    setting: Computer-based vocabulary practice in classrooms at school, individually, with corrective
+      feedback after every answer
+  arms:
+    - id: e1-during
+      description: 'The image is visible with the prompt while the student types the answer and stays
+        visible during feedback. Experiment 1: 10 of 20 concrete Spanish nouns per condition, translated
+        into Dutch; images also shown at initial encoding.'
+      size:
+        value: 80
+        unit: participants
+      elements:
+        - term: retrieval practice with feedback, images during and after retrieval
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+      implementation_notes:
+        - The text says three retrieval rounds; Table 2 says four.
+    - id: e1-after
+      description: 'The image appears only in the feedback, after the student has answered. Experiment
+        1: 10 of 20 concrete Spanish nouns per condition, translated into Dutch; images also shown at
+        initial encoding.'
+      size:
+        value: 80
+        unit: participants
+      elements:
+        - term: retrieval practice with feedback, images after retrieval
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+      implementation_notes:
+        - The text says three retrieval rounds; Table 2 says four.
+    - id: e2-during
+      description: 'The image is visible with the prompt while the student types the answer and stays
+        visible during feedback. Experiment 2: 10 of 20 English idioms per condition, produced from a
+        Dutch explanation; images show the literal meaning; images also shown at initial encoding.'
+      size:
+        value: 135
+        unit: participants
+      elements:
+        - term: retrieval practice with feedback, images during and after retrieval
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+      implementation_notes:
+        - 4 rounds of retrieval practice.
+    - id: e2-none
+      description: 'No image during the attempt or the feedback. Experiment 2: 10 of 20 English idioms
+        per condition, produced from a Dutch explanation; images show the literal meaning; images also
+        shown at initial encoding.'
+      size:
+        value: 135
+        unit: participants
+      elements:
+        - term: retrieval practice with feedback
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+      implementation_notes:
+        - 4 rounds of retrieval practice.
+    - id: e3-during
+      description: 'The image is visible with the prompt while the student types the answer and stays
+        visible during feedback. Experiment 3: 8 of 24 abstract French nouns per condition, translated
+        into Dutch, conditions interleaved; no images at initial encoding.'
+      size:
+        value: 78
+        unit: participants
+      elements:
+        - term: retrieval practice with feedback, images during and after retrieval
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+      implementation_notes:
+        - 6 rounds of retrieval practice.
+    - id: e3-after
+      description: 'The image appears only in the feedback, after the student has answered. Experiment
+        3: 8 of 24 abstract French nouns per condition, translated into Dutch, conditions interleaved;
+        no images at initial encoding.'
+      size:
+        value: 78
+        unit: participants
+      elements:
+        - term: retrieval practice with feedback, images after retrieval
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+      implementation_notes:
+        - 6 rounds of retrieval practice.
+    - id: e3-none
+      description: 'No image during the attempt or the feedback. Experiment 3: 8 of 24 abstract French
+        nouns per condition, translated into Dutch, conditions interleaved; no images at initial encoding.'
+      size:
+        value: 78
+        unit: participants
+      elements:
+        - term: retrieval practice with feedback
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+      implementation_notes:
+        - 6 rounds of retrieval practice.
+comparisons:
+  - id: e1-after-vs-during
+    kind: other
+    index_arm: e1-after
+    reference_arm: e1-during
+    description: 'Within-subject contrast: images only after the attempt against images during and after
+      it, Experiment 1.'
+  - id: e2-none-vs-during
+    kind: other
+    index_arm: e2-none
+    reference_arm: e2-during
+    description: 'Within-subject contrast: no images against images during and after the attempt, Experiment
+      2.'
+  - id: e2-during-vs-none
+    kind: other
+    index_arm: e2-during
+    reference_arm: e2-none
+    description: 'Within-subject contrast: the same two conditions of Experiment 2, for outcomes that
+      were higher with images.'
+  - id: e3-none-vs-during
+    kind: other
+    index_arm: e3-none
+    reference_arm: e3-during
+    description: 'Within-subject contrast: no images against images during and after the attempt, Experiment
+      3.'
+  - id: e3-after-vs-during
+    kind: other
+    index_arm: e3-after
+    reference_arm: e3-during
+    description: 'Within-subject contrast: images only after the attempt against images during and after
+      it, Experiment 3.'
+  - id: e3-after-vs-none
+    kind: other
+    index_arm: e3-after
+    reference_arm: e3-none
+    description: 'Within-subject contrast: images only after the attempt against no images, Experiment
+      3.'
+  - id: e3-during-vs-after
+    kind: other
+    index_arm: e3-during
+    reference_arm: e3-after
+    description: 'Within-subject contrast: the same two conditions as after-vs-during, for the test that
+      was higher with images during the attempt.'
+observations:
+  - id: e1-recall-meaning
+    sample:
+      value: 74
+      unit: participants
+    comparison_ref: e1-after-vs-during
+    outcome:
+      construct: Foreign vocabulary recall, word meaning
+      source_language: recall of word meaning
+      measure: Typed Spanish-to-Dutch translation of 20 practised words, no images shown
+      scale: proportion correct, 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 4 days after practice
+      offset:
+        value: 4
+        unit: days
+        from: practice session
+    result:
+      measure_type: cohens_d
+      estimate: 1.01
+      p_value: <.001
+      statistic: t(73) = 8.29
+      descriptives: after 0.64 (SD 0.23) vs during-and-after 0.39 (SD 0.26); 95% CI of the difference
+        .19 to .31
+      interpretation: Lower recall when images were visible during the retrieval attempt
+      note: The article prints d without a sign and does not say which SD forms its denominator; the comparison
+        names the higher-scoring condition as the index arm. Its 95% CIs are for the raw difference, not
+        for d.
+    moderators:
+      reported:
+        - variable: Retrieval success during practice
+          relationship: No interaction with practice condition, F(2, 71) = 1.33, p = .27, eta squared
+            .04 (exploratory; the posttest used is not named)
+          source_quote: this negative effect of adding images dur- ing the response phase of retrieval
+            practice was independent of re- trieval success (that is, there was no signiﬁcant interaction
+            effect, F(2, 71) = 1.33, p = .27, h2 = .04).
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: recall of word meaning, tSpNl(73) = 8.29, p , .001, d = 1.01, 95% CIdiff [.19, .31]
+    source_location: Experiment 1, Results
+  - id: e1-recall-form
+    sample:
+      value: 74
+      unit: participants
+    comparison_ref: e1-after-vs-during
+    outcome:
+      construct: Foreign vocabulary recall, word form
+      source_language: recall of word form
+      measure: Typed Dutch-to-Spanish translation, exact spelling, no images shown
+      scale: proportion correct, 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 4 days after practice
+      offset:
+        value: 4
+        unit: days
+        from: practice session
+    result:
+      measure_type: cohens_d
+      estimate: 0.74
+      p_value: <.001
+      statistic: t(73) = 6.31
+      descriptives: after 0.44 (SD 0.25) vs during-and-after 0.27 (SD 0.21); 95% CI of the difference
+        .12 to .23
+      interpretation: With lenient spelling d = .88; on the same test with images shown d = .72, in the
+        same direction
+      note: The article prints d without a sign and does not say which SD forms its denominator; the comparison
+        names the higher-scoring condition as the index arm. Its 95% CIs are for the raw difference, not
+        for d.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: recall of word form, tNlSp(73) = 6.31, p , .001, d = .74, 95% CIdiff [.12, .23]
+    source_location: Experiment 1, Results
+  - id: e1-mean-meaning-during
+    sample:
+      value: 74
+      unit: participants
+    arm_ref: e1-during
+    outcome:
+      construct: Foreign vocabulary recall, word meaning
+      source_language: recall of word meaning
+      measure: Typed Spanish-to-Dutch translation of 20 practised words, no images shown
+      scale: proportion correct, 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 4 days after practice
+      offset:
+        value: 4
+        unit: days
+        from: practice session
+    result:
+      measure_type: mean
+      estimate: 0.39
+      sd: 0.26
+      unit: proportion correct
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Recall of word meaning 0.39 0.26 0.64 0.23 na na
+    source_location: Table 1
+  - id: e1-mean-meaning-after
+    sample:
+      value: 74
+      unit: participants
+    arm_ref: e1-after
+    outcome:
+      construct: Foreign vocabulary recall, word meaning
+      source_language: recall of word meaning
+      measure: Typed Spanish-to-Dutch translation of 20 practised words, no images shown
+      scale: proportion correct, 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 4 days after practice
+      offset:
+        value: 4
+        unit: days
+        from: practice session
+    result:
+      measure_type: mean
+      estimate: 0.64
+      sd: 0.23
+      unit: proportion correct
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Recall of word meaning 0.39 0.26 0.64 0.23 na na
+    source_location: Table 1
+  - id: e1-mental-effort
+    sample:
+      value: 80
+      unit: participants
+    comparison_ref: e1-after-vs-during
+    outcome:
+      construct: Invested mental effort during practice
+      source_language: invested mental effort
+      measure: One self-report item
+      scale: 1 to 7
+      direction: contextual
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: directly after practice
+    result:
+      measure_type: cohens_d
+      estimate: 1.27
+      p_value: <.001
+      statistic: t(79) = 9.09
+      descriptives: after 3.44 (SD 1.53) vs during-and-after 1.73 (SD 1.10)
+      interpretation: Less effort reported with images during retrieval; effort partly mediated the effect
+        on recall (ab = .07, 95% CI .01 to .16, exploratory)
+      note: The article prints d without a sign and does not say which SD forms its denominator; the comparison
+        names the higher-scoring condition as the index arm. Its 95% CIs are for the raw difference, not
+        for d.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: rated both the experienced task difﬁculty and the amount of invested mental effort during
+      practice signiﬁcantly lower in the images-dur- ing-and-after-retrieval condition ... t(79) = 9.09,
+      p , .001, d = 1.27
+    source_location: Experiment 1, Results
+  - id: e1-task-value
+    sample:
+      value: 80
+      unit: participants
+    comparison_ref: e1-after-vs-during
+    outcome:
+      construct: Perceived usefulness of the exercise
+      source_language: task value
+      measure: Two Intrinsic Motivation Inventory items
+      scale: 1 to 7
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: directly after practice
+    result:
+      measure_type: cohens_d
+      estimate: 0.81
+      p_value: <.001
+      statistic: t(79) = 5.83
+      descriptives: after 5.39 (SD 1.34) vs during-and-after 4.04 (SD 1.94)
+      interpretation: Students rated the more effective practice as more useful
+      note: The article prints d without a sign and does not say which SD forms its denominator; the comparison
+        names the higher-scoring condition as the index arm. Its 95% CIs are for the raw difference, not
+        for d.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: images-after-retrieval condition than in the images-during-and-af- ter-retrieval condition,
+      t(79) = 5.83, p , .001, d = .81
+    source_location: Experiment 1, Results
+  - id: e1-predicted-recall
+    sample:
+      value: 80
+      unit: participants
+    comparison_ref: e1-after-vs-during
+    outcome:
+      construct: Predicted recall
+      source_language: specific JOL
+      measure: Number of the 10 practised words the student expected to recall
+      scale: 0 to 10
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: directly after practice
+    result:
+      measure_type: cohens_d
+      estimate: 0.19
+      p_value: '.144'
+      statistic: t(79) = 1.47
+      descriptives: after 5.16 (SD 2.35) vs during-and-after 4.7 (SD 2.56)
+      interpretation: No significant difference (BF01 = 2.87)
+      note: The article prints d without a sign and does not say which SD forms its denominator; the comparison
+        names the higher-scoring condition as the index arm. Its 95% CIs are for the raw difference, not
+        for d.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: predictions of how many items they expected to recall on a delayed test did also not
+      differ signiﬁcantly between conditions, t(79) = 1.47, p = .144, d = .19
+    source_location: Experiment 1, Results
+  - id: e1-overestimation-images-during
+    sample:
+      value: 74
+      unit: participants
+    arm_ref: e1-during
+    outcome:
+      construct: Accuracy of students’ predictions of their recall
+      source_language: overestimated their retention
+      measure: Predicted against actual recall on the posttest
+      scale: difference between predicted and actual recall
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 4 days after practice
+      offset:
+        value: 4
+        unit: days
+        from: practice session
+    result:
+      measure_type: cohens_d
+      estimate: 0.35
+      p_value: '.015'
+      statistic: t(73) = 2.49
+      descriptives: 95% CI of the difference .02 to .16
+      interpretation: Predicted recall was above actual recall. After practice with images only after
+        retrieval it was below actual recall, t(73) = -4.06, p < .001, d = .50
+      note: The article prints d without a sign and does not say which SD forms its denominator; the comparison
+        names the higher-scoring condition as the index arm. Its 95% CIs are for the raw difference, not
+        for d.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: A repeat of the analysis on squared prediction errors found no significant difference
+      between the conditions (footnote 3).
+    source_quote: overestimated their retention in the images-during-and-after-re- trieval condition,
+      t(73) = 2.49, p = .015, d = .35 (small effect), 95% CIdiff [.02, .16].
+    source_location: Experiment 1, Results
+  - id: e1-preference
+    sample:
+      value: 80
+      unit: participants
+    arm_ref: e1-after
+    outcome:
+      construct: Practice preference
+      source_language: task preference
+      measure: Choice of the preferred practice task at the end of the practice session
+      scale: number of students
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: directly after practice
+    result:
+      measure_type: count
+      estimate: 62
+      unit: students
+      descriptives: 62 of 80 chose images after retrieval; 18 chose images during and after
+      interpretation: Most students preferred the more effective practice
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: 62 out of the 80 students chose the more effective images-after-retrieval condition,
+      and only 18 chose the images-during-and-after-retrieval condition.
+    source_location: Experiment 1, Results
+  - id: e2-idiom-recall
+    sample:
+      value: 134
+      unit: participants
+    comparison_ref: e2-none-vs-during
+    outcome:
+      construct: Foreign idiom recall
+      source_language: idiom recall
+      measure: Typing the English idiom for its Dutch explanation, no images shown
+      scale: proportion correct, 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 2 days after practice
+      offset:
+        value: 2
+        unit: days
+        from: practice session
+    result:
+      measure_type: cohens_d
+      estimate: 0.53
+      p_value: <.001
+      statistic: t(133) = 7.16
+      descriptives: no images 0.71 (SD 0.22) vs images during and after 0.59 (SD 0.23); 95% CI of the
+        difference .09 to .15
+      interpretation: Lower recall after practice with images
+      note: The article prints d without a sign and does not say which SD forms its denominator; the comparison
+        names the higher-scoring condition as the index arm. Its 95% CIs are for the raw difference, not
+        for d.
+    moderators:
+      reported:
+        - variable: Retrieval success during practice
+          relationship: No interaction with practice condition, F(2, 131) = .17, p = .84, eta squared
+            .003 (exploratory)
+          source_quote: This effect of the retrieval prac- tice condition on later recall was independent
+            of retrieval success during practice, Fint(2, 131) = .17, p =.84,h2 = .003.
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: on the idiom recall test, t(133) = 7.16, p , .001, d = .53, 95% CIdiff [.09, .15].
+    source_location: Experiment 2, Results
+  - id: e2-mean-recall-during
+    sample:
+      value: 134
+      unit: participants
+    arm_ref: e2-during
+    outcome:
+      construct: Foreign idiom recall
+      source_language: idiom recall
+      measure: Typing the English idiom for its Dutch explanation, no images shown
+      scale: proportion correct, 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 2 days after practice
+      offset:
+        value: 2
+        unit: days
+        from: practice session
+    result:
+      measure_type: mean
+      estimate: 0.59
+      sd: 0.23
+      unit: proportion correct
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Recall of idioms 0.59 0.23 na na 0.71 0.22
+    source_location: Table 1
+  - id: e2-mean-recall-none
+    sample:
+      value: 134
+      unit: participants
+    arm_ref: e2-none
+    outcome:
+      construct: Foreign idiom recall
+      source_language: idiom recall
+      measure: Typing the English idiom for its Dutch explanation, no images shown
+      scale: proportion correct, 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 2 days after practice
+      offset:
+        value: 2
+        unit: days
+        from: practice session
+    result:
+      measure_type: mean
+      estimate: 0.71
+      sd: 0.22
+      unit: proportion correct
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Recall of idioms 0.59 0.23 na na 0.71 0.22
+    source_location: Table 1
+  - id: e2-transfer
+    sample:
+      value: 135
+      unit: participants
+    comparison_ref: e2-none-vs-during
+    outcome:
+      construct: Use of idioms in a new context
+      source_language: transfer
+      measure: Giving the practised idiom that fits a context sentence, no images shown
+      scale: proportion correct, 0 to 1
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 2 days after practice
+      offset:
+        value: 2
+        unit: days
+        from: practice session
+    result:
+      measure_type: cohens_d
+      estimate: 0.21
+      p_value: '.02'
+      statistic: t(134) = 2.36
+      descriptives: no images 0.34 (SD 0.22) vs images during and after 0.30 (SD 0.21); 95% CI of the
+        difference .01 to .08
+      interpretation: Lower transfer after practice with images
+      note: The article prints d without a sign and does not say which SD forms its denominator; the comparison
+        names the higher-scoring condition as the index arm. Its 95% CIs are for the raw difference, not
+        for d.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: on both the transfer test, t(134) = 2.36, p = .02, d = .21, 95% CIdiff [.01, .08]
+    source_location: Experiment 2, Results
+  - id: e2-recall-test-with-images
+    sample:
+      value: 135
+      unit: participants
+    comparison_ref: e2-during-vs-none
+    outcome:
+      construct: Foreign idiom recall with the practice images shown
+      source_language: idiom recall on test with images
+      measure: Typing the English idiom for its Dutch explanation with the practice image visible
+      scale: proportion correct, 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 2 days after practice
+      offset:
+        value: 2
+        unit: days
+        from: practice session
+    result:
+      measure_type: cohens_d
+      estimate: 0.09
+      p_value: '.28'
+      statistic: t(134) = -1.1
+      descriptives: images during and after 0.90 (SD 0.16) vs no images 0.88 (SD 0.15)
+      interpretation: No significant difference when the practice images were shown on the test (BF01
+        = 5.84)
+      note: The article prints d without a sign and does not say which SD forms its denominator; the comparison
+        names the higher-scoring condition as the index arm. Its 95% CIs are for the raw difference, not
+        for d.
+    moderators:
+      reported:
+        - variable: Practice images present on the final test
+          relationship: The disadvantage of practising with images was found on tests without images and
+            not on the test that showed them
+          source_quote: The only factor that moderated the effects of images during practice was the presence
+            of images on the ﬁnal test.
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: Scores were near the ceiling, and the article asks for caution in reading this
+      test.
+    source_quote: Idiom recall on the test with images was overall high and not signiﬁcantly differ- ent
+      in the two conditions, t(134) = /C01.1, p = .28, d =.09
+    source_location: Experiment 2, Results
+  - id: e2-predicted-recall
+    sample:
+      value: 135
+      unit: participants
+    comparison_ref: e2-during-vs-none
+    outcome:
+      construct: Predicted recall
+      source_language: specific JOL
+      measure: Number of the 10 practised words the student expected to recall
+      scale: 0 to 10
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: directly after practice
+    result:
+      measure_type: cohens_d
+      estimate: 0.18
+      p_value: '.01'
+      statistic: t(134) = -2.50
+      descriptives: images during and after 6.42 (SD 2.48) vs no images 5.97 (SD 2.47)
+      interpretation: Students expected to recall more after practice with images, although they recalled
+        less
+      note: The article prints d without a sign and does not say which SD forms its denominator; the comparison
+        names the higher-scoring condition as the index arm. Its 95% CIs are for the raw difference, not
+        for d.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: 'speciﬁc JOL: t(134) = /C02.50, p = .01, d=.18'
+    source_location: Experiment 2, Results
+  - id: e2-overestimation-images-during
+    sample:
+      value: 134
+      unit: participants
+    arm_ref: e2-during
+    outcome:
+      construct: Accuracy of students’ predictions of their recall
+      source_language: overestimated their retention
+      measure: Predicted against actual recall on the posttest
+      scale: difference between predicted and actual recall
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 2 days after practice
+      offset:
+        value: 2
+        unit: days
+        from: practice session
+    result:
+      measure_type: cohens_d
+      estimate: 0.24
+      p_value: '.03'
+      statistic: t(133) = 2.25
+      descriptives: mean overestimate .57 words of 10 (SD 3.13)
+      interpretation: Predicted recall was above actual recall. After practice without images it was below
+        actual recall, t(133) = 4.49, p < .001, d = .47
+      note: The article prints d without a sign and does not say which SD forms its denominator; the comparison
+        names the higher-scoring condition as the index arm. Its 95% CIs are for the raw difference, not
+        for d.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: Squared prediction errors showed no significant difference between the conditions
+      (footnote 7).
+    source_quote: practice with images-during-and-after-retrieval, students overesti- mated their retention
+      (M = .57, SD = 3.13), t(133) = 2.25, p = .03, d = .24, 95% CIdiff [.07, 1.08].
+    source_location: Experiment 2, Results
+  - id: e2-preference
+    sample:
+      value: 135
+      unit: participants
+    arm_ref: e2-during
+    outcome:
+      construct: Practice preference
+      source_language: task preference
+      measure: Choice of the preferred practice task at the end of the practice session
+      scale: number of students
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: directly after practice
+    result:
+      measure_type: count
+      estimate: 86
+      unit: students
+      descriptives: 86 (63.7%) preferred images during and after retrieval; 49 (36.3%) preferred no images
+      interpretation: Most students preferred the less effective practice
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The Discussion of Experiment 2 gives the split as 68% vs. 32%; the counts from
+      the Results are recorded.
+    source_quote: a majority of 86 students (63.7%) indicated that they preferred the images-during-and-after-retrieval
+      condition, whereas only 49 (36.3%) preferred the no-images condition.
+    source_location: Experiment 2, Results
+  - id: e3-recall-none-vs-during
+    sample:
+      value: 78
+      unit: participants
+    comparison_ref: e3-none-vs-during
+    outcome:
+      construct: Foreign vocabulary recall, word meaning
+      source_language: cued recall of word meaning
+      measure: Typed French-to-Dutch translation of 24 practised abstract words, no images shown
+      scale: proportion correct, 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 1 to 3 days after practice (M = 2.1)
+    result:
+      measure_type: cohens_d
+      estimate: 0.79
+      p_value: <.001
+      statistic: F(1.84, 141.49) = 44.04 for the main effect of condition
+      descriptives: no images 0.59 (SD 0.25) vs images during and after 0.40 (SD 0.23)
+      interpretation: Lower recall with images during retrieval than without images
+      note: The article prints d without a sign and does not say which SD forms its denominator; the comparison
+        names the higher-scoring condition as the index arm. Its 95% CIs are for the raw difference, not
+        for d.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: recall was signiﬁcantly lower in the images-during-and-after-retrieval condi- tion compared
+      with the no-image condition, d = .79, p , .001
+    source_location: Experiment 3, Results
+  - id: e3-recall-after-vs-during
+    sample:
+      value: 78
+      unit: participants
+    comparison_ref: e3-after-vs-during
+    outcome:
+      construct: Foreign vocabulary recall, word meaning
+      source_language: cued recall of word meaning
+      measure: Typed French-to-Dutch translation of 24 practised abstract words, no images shown
+      scale: proportion correct, 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 1 to 3 days after practice (M = 2.1)
+    result:
+      measure_type: cohens_d
+      estimate: 0.98
+      p_value: <.001
+      descriptives: images after 0.64 (SD 0.25) vs images during and after 0.40 (SD 0.23)
+      interpretation: Lower recall with images during retrieval than with images after it
+      note: The article prints d without a sign and does not say which SD forms its denominator; the comparison
+        names the higher-scoring condition as the index arm. Its 95% CIs are for the raw difference, not
+        for d.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: compared with the images-after-retrieval condition, d = .98, p , .001.
+    source_location: Experiment 3, Results
+  - id: e3-recall-after-vs-none
+    sample:
+      value: 78
+      unit: participants
+    comparison_ref: e3-after-vs-none
+    outcome:
+      construct: Foreign vocabulary recall, word meaning
+      source_language: cued recall of word meaning
+      measure: Typed French-to-Dutch translation of 24 practised abstract words, no images shown
+      scale: proportion correct, 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 1 to 3 days after practice (M = 2.1)
+    result:
+      measure_type: cohens_d
+      estimate: 0.18
+      p_value: '.06'
+      descriptives: images after 0.64 (SD 0.25) vs no images 0.59 (SD 0.25)
+      interpretation: 'No significant difference: images shown as feedback did not harm recall and did
+        not reliably help it'
+      note: The article prints d without a sign and does not say which SD forms its denominator; the comparison
+        names the higher-scoring condition as the index arm. Its 95% CIs are for the raw difference, not
+        for d.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: The images-after-retrieval condition led to numerically but not signiﬁcantly higher
+      recall than the no-image condition, d = .18, p = .06.
+    source_location: Experiment 3, Results
+  - id: e3-mean-during
+    sample:
+      value: 78
+      unit: participants
+    arm_ref: e3-during
+    outcome:
+      construct: Foreign vocabulary recall, word meaning
+      source_language: cued recall of word meaning
+      measure: Typed French-to-Dutch translation of 24 practised abstract words, no images shown
+      scale: proportion correct, 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 1 to 3 days after practice (M = 2.1)
+    result:
+      measure_type: mean
+      estimate: 0.4
+      sd: 0.23
+      unit: proportion correct
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Recall of word meaning 0.40 0.23 0.64 0.25 0.59 0.25
+    source_location: Table 1
+  - id: e3-mean-after
+    sample:
+      value: 78
+      unit: participants
+    arm_ref: e3-after
+    outcome:
+      construct: Foreign vocabulary recall, word meaning
+      source_language: cued recall of word meaning
+      measure: Typed French-to-Dutch translation of 24 practised abstract words, no images shown
+      scale: proportion correct, 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 1 to 3 days after practice (M = 2.1)
+    result:
+      measure_type: mean
+      estimate: 0.64
+      sd: 0.25
+      unit: proportion correct
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Recall of word meaning 0.40 0.23 0.64 0.25 0.59 0.25
+    source_location: Table 1
+  - id: e3-mean-none
+    sample:
+      value: 78
+      unit: participants
+    arm_ref: e3-none
+    outcome:
+      construct: Foreign vocabulary recall, word meaning
+      source_language: cued recall of word meaning
+      measure: Typed French-to-Dutch translation of 24 practised abstract words, no images shown
+      scale: proportion correct, 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 1 to 3 days after practice (M = 2.1)
+    result:
+      measure_type: mean
+      estimate: 0.59
+      sd: 0.25
+      unit: proportion correct
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Recall of word meaning 0.40 0.23 0.64 0.25 0.59 0.25
+    source_location: Table 1
+  - id: e3-test-with-images-during-vs-after
+    sample:
+      value: 78
+      unit: participants
+    comparison_ref: e3-during-vs-after
+    outcome:
+      construct: Foreign vocabulary recall with the practice images shown
+      source_language: cued recall on test with images
+      measure: The same words shown together with the image from practice
+      scale: proportion correct, 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 1 to 3 days after practice (M = 2.1)
+    result:
+      measure_type: cohens_d
+      estimate: 0.32
+      p_value: '.005'
+      statistic: F(1.65, 126.82) = 69.36 for the main effect of condition
+      descriptives: images during and after 0.93 (SD 0.10) vs images after 0.90 (SD 0.15)
+      interpretation: The order reversed when the practice images were shown on the test; images after
+        retrieval in turn beat no images, d = .93, p < .001
+      note: The article prints d without a sign and does not say which SD forms its denominator; the comparison
+        names the higher-scoring condition as the index arm. Its 95% CIs are for the raw difference, not
+        for d.
+    moderators:
+      reported:
+        - variable: Practice images present on the final test
+          relationship: Images during retrieval gave the lowest recall on the test without images and
+            the highest on the test with them
+          source_quote: The ﬁnding that the presence of images on the test moderated the effects of images
+            during retrieval practice on test performance in Experiment 3
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: On this test, the images- during-and-after-retrieval condition lead to higher recall
+      than the images-after-retrieval condition, p = .005, d = .32
+    source_location: Experiment 3, Results
+  - id: e3-preference
+    sample:
+      value: 78
+      unit: participants
+    arm_ref: e3-during
+    outcome:
+      construct: Practice preference
+      source_language: task preference
+      measure: Choice of the preferred practice task at the end of the practice session
+      scale: number of students
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: directly after practice
+    result:
+      measure_type: count
+      estimate: 43
+      unit: students
+      descriptives: 43 (55%) images during and after; 17 (22%) images after; 5 (6%) no images; 13 (17%)
+        no preference
+      interpretation: Most students preferred the least effective practice
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Of the 78 students, 43 preferred the images- during-and-after-retrieval condition (55%),
+      17 preferred the images- after-retrieval condition (22%), ﬁve preferred to practice without image
+      (6%), and 13 had no preference (17%).
+    source_location: Experiment 3, Results
+not_yet_extracted:
+  - 'Experiment 1: rated difficulty (d = 1.63), practice accuracy (d = 1.59), speed (d = .75), competence
+    (d = .53), enjoyment (d = .18, p = .089).'
+  - 'Experiment 2: cloze test higher after practice with images, t(134) = 2.24, p = .03, d = .21, which
+    the authors ask to be read with caution because it followed the test with images; practice accuracy
+    (d = .50), speed (d = .44), competence (d = .22); no difference in effort, difficulty, enjoyment or
+    task value.'
+  - 'Experiment 3: practice accuracy and speed; students’ reasons for their preferences.'

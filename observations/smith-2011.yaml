@@ -1,0 +1,654 @@
+# Smith, Wood, Krauter & Knight (2011): what to do between two matched clicker
+# questions - peer discussion, instructor explanation, or both. Two university
+# genetics courses (majors, Fall 2008; nonmajors, Fall 2009).
+#
+# Things to know about how it was recorded:
+# - The main outcome, normalized change <c> from Q1 to Q2 by mode, is shown only in
+#   Figures 4 and 5. No value is printed, so none is recorded: those results are
+#   recorded by what the text says about them (`measure_type: other`, effect size
+#   unreported). The only <c> values printed are for Q1 to Q1ad, the SAME question
+#   before and after discussion.
+# - The authors state that differences between mean <c> values cannot be tested, so
+#   "strikingly higher" for the combination mode is a description, not a test.
+# - The mode was varied within students, by randomly assigning question pairs to
+#   modes. There is no comparison group of students, and the article does not name
+#   a design, so `family: other`.
+# - The nonmajors' course had no peer-discussion-only mode.
+# - The SEM printed after each <c> value is recorded as its standard error.
+# - `sample` is the course's data set (150 or 62). Students averaging 0 or 100
+#   percent on both questions were dropped from <c>, and the article does not say
+#   how many, so the n behind a <c> value may be smaller.
+
+schema_version: 2
+study:
+  key: smith-2011
+  citation: Smith, M. K., Wood, W. B., Krauter, K., & Knight, J. K. (2011). Combining peer discussion
+    with instructor explanation increases student learning from in-class concept questions. CBE—Life Sciences
+    Education, 10(1), 55-63.
+  doi: 10.1187/cbe.10-08-0101
+  design:
+    family: other
+    design_detail: Classroom study in two courses. Each matched question pair was randomly assigned to
+      a mode, and which question of the pair came first was also random, so every student met every mode
+      used in the course. No group of students without the activities. Time on each mode was not held
+      constant.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: peer-discussion-improves-conceptual-understanding
+  bearing: supports
+  anchor: smith-et-al-2011
+evidence_base:
+  unit: participants
+  size:
+    value: 150
+    unit: participants
+  additional_sizes:
+  - value: 62
+    unit: participants
+    note: students in the nonmajors' course; `size` is the majors' course, and the article prints no total
+      for the two
+  - value: 32
+    unit: pairs
+    note: matched question pairs analysed over both courses, after five pairs judged not to test the same
+      concept were removed
+  - value: 2
+    unit: classes
+    note: courses, taught by two of the authors
+  population:
+    description: 'Undergraduates at the University of Colorado, Boulder. Majors'' genetics: 41% female,
+      7% freshman, 31% sophomore, 29% junior, 26% senior; 98% hoped for a career related to science. Nonmajors''
+      genetics: 66% female, 36% freshman, 37% sophomore, 11% junior, 13% senior.'
+    age_or_stage: Undergraduate
+    age: unreported
+  context:
+    setting: Regular lecture classes, three 50-minute sessions a week, about four clicker questions a
+      class; clicker questions earned participation points only
+    content: Genetics concept questions, rated on average at the application level of Bloom's taxonomy
+  arms:
+  - id: majors-peer-discussion
+    description: Majors' course. Vote on Q1 alone, discuss with neighbours, revote on Q1, hear the correct
+      answer with no explanation, then vote on Q2 alone.
+    elements:
+    - term: peer discussion
+      anchors:
+      - elements/peer-discussion
+    dose:
+      detail: 'Mean time between the votes on Q1 and Q2: 2 min 54 s (SEM 17 s). Question pairs: students
+        answered a mean of 5.8 of 7.'
+  - id: majors-instructor-explanation
+    description: Majors' course. Vote on Q1 alone; the instructor asks for volunteers' reasons, explains
+      the solution and answers questions; then vote on Q2 alone.
+    dose:
+      detail: 'Mean time between the votes on Q1 and Q2: 1 min 54 s (SEM 25 s). Question pairs: students
+        answered a mean of 5.3 of 6.'
+  - id: majors-combination
+    description: Majors' course. Vote on Q1 alone, discuss with neighbours, revote on Q1, then the instructor
+      explanation as in the instructor mode; then vote on Q2 alone.
+    elements:
+    - term: peer discussion followed by instructor explanation
+      anchors:
+      - patterns/peer-instruction
+    dose:
+      detail: 'Mean time between the votes on Q1 and Q2: 4 min 42 s (SEM 53 s). Question pairs: students
+        answered a mean of 4.0 of 5.'
+  - id: nonmajors-instructor-explanation
+    description: Nonmajors' course. Vote on Q1 alone; the instructor asks for volunteers' reasons, explains
+      the solution and answers questions; then vote on Q2 alone.
+    dose:
+      detail: 'Mean time between the votes on Q1 and Q2: 3 min 19 s (SEM 45 s). Question pairs: students
+        answered a mean of 4.0 of 5.'
+  - id: nonmajors-combination
+    description: Nonmajors' course. Vote on Q1 alone, discuss with neighbours, revote on Q1, then the
+      instructor explanation as in the instructor mode; then vote on Q2 alone.
+    dose:
+      detail: 'Mean time between the votes on Q1 and Q2: 5 min 5 s (SEM 60 s). Question pairs: students
+        answered a mean of 7.1 of 9.'
+comparisons:
+- id: majors-combination-vs-single
+  kind: other
+  index_arm: majors-combination
+  reference_arm:
+  - majors-peer-discussion
+  - majors-instructor-explanation
+  description: 'Within students, over different question pairs: the combination mode against each single
+    mode.'
+- id: majors-peer-vs-instructor
+  kind: other
+  index_arm: majors-peer-discussion
+  reference_arm: majors-instructor-explanation
+  description: 'Within students, over different question pairs: peer discussion alone against instructor
+    explanation alone.'
+- id: nonmajors-combination-vs-instructor
+  kind: other
+  index_arm: nonmajors-combination
+  reference_arm: nonmajors-instructor-explanation
+  description: 'Within students, over different question pairs: the combination mode against instructor
+    explanation alone.'
+- id: majors-q2-vs-q1
+  kind: within-subject-baseline
+  index_arm:
+  - majors-peer-discussion
+  - majors-instructor-explanation
+  - majors-combination
+  description: Second matched question against the first, each mode tested separately.
+- id: nonmajors-q2-vs-q1
+  kind: within-subject-baseline
+  index_arm:
+  - nonmajors-instructor-explanation
+  - nonmajors-combination
+  description: Second matched question against the first, each mode tested separately.
+- id: revote-after-discussion
+  kind: within-subject-baseline
+  index_arm:
+  - majors-peer-discussion
+  - majors-combination
+  - nonmajors-combination
+  description: Revote on Q1 after peer discussion against the first vote on the same question.
+observations:
+- id: q1-revote-gain-peer-majors
+  sample:
+    value: 150
+    unit: participants
+  arm_ref: majors-peer-discussion
+  outcome:
+    construct: Correct answers to the same question after peer discussion
+    source_language: learning through peer discussion
+    measure: Normalized change from the individual vote on Q1 to the revote on the same question after
+      discussion (Q1ad), averaged per student
+    scale: normalized change <c>, percent of possible gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: revote after a few minutes of peer discussion, same class session
+  result:
+    measure_type: mean
+    estimate: 41.5
+    standard_error: 3.4
+    unit: percent normalized change, Q1 to Q1ad
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: In the majors’ course, this value was 41.5% (±3.4) for the peer-discussion mode
+  source_location: Results, The Learning Gains between Q1 and Q1ad
+- id: q1-revote-gain-combination-majors
+  sample:
+    value: 150
+    unit: participants
+  arm_ref: majors-combination
+  outcome:
+    construct: Correct answers to the same question after peer discussion
+    source_language: learning through peer discussion
+    measure: Normalized change from the individual vote on Q1 to the revote on the same question after
+      discussion (Q1ad), averaged per student
+    scale: normalized change <c>, percent of possible gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: revote after a few minutes of peer discussion, same class session
+  result:
+    measure_type: mean
+    estimate: 37.2
+    standard_error: 3.4
+    unit: percent normalized change, Q1 to Q1ad
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: 37.2% (±3.4) for the combination mode
+  source_location: Results, The Learning Gains between Q1 and Q1ad
+- id: q1-revote-gain-combination-nonmajors
+  sample:
+    value: 62
+    unit: participants
+  arm_ref: nonmajors-combination
+  outcome:
+    construct: Correct answers to the same question after peer discussion
+    source_language: learning through peer discussion
+    measure: Normalized change from the individual vote on Q1 to the revote on the same question after
+      discussion (Q1ad), averaged per student
+    scale: normalized change <c>, percent of possible gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: revote after a few minutes of peer discussion, same class session
+  result:
+    measure_type: mean
+    estimate: 56.9
+    standard_error: 5.5
+    unit: percent normalized change, Q1 to Q1ad
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: For the nonmajors, the mean <c> between Q1 and Q1ad for the combination mode was somewhat
+    higher at 56.9% (±5.5%).
+  source_location: Results, The Learning Gains between Q1 and Q1ad
+- id: q1-revote-improves
+  comparison_ref: revote-after-discussion
+  outcome:
+    construct: Correct answers to clicker questions
+    source_language: mean percentage of correct answers
+    measure: Percent of clicker questions answered correctly, averaged per student
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same class session, right after the activity on Q1
+  result:
+    measure_type: other
+    interpretation: Percent correct on the revote was significantly higher than on the first vote in every
+      mode with discussion, in both courses. The values are shown only in the figure and are not read
+      off.
+    p_value: <.05
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: In all cases, students’ mean performance on Q1ad was significantly higher than on Q1 (dependent
+    t-test, p < 0.05).
+  source_location: Results; Figure 3
+- id: q2-improves-majors
+  sample:
+    value: 150
+    unit: participants
+  comparison_ref: majors-q2-vs-q1
+  outcome:
+    construct: Correct answers to clicker questions
+    source_language: mean percentage of correct answers
+    measure: Percent of clicker questions answered correctly, averaged per student
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same class session, right after the activity on Q1
+  result:
+    measure_type: other
+    interpretation: Percent correct was higher on Q2 than on Q1 in all three modes. The values are shown
+      only in the figure and are not read off.
+    p_value: <.05
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the mean percentage of correct answers was higher for Q2, indicating that performance
+    improved in all three modes (Figure 3, dependent t-test, p < 0.05 in all cases)
+  source_location: Results; Figure 3A
+- id: q2-improves-nonmajors
+  sample:
+    value: 62
+    unit: participants
+  comparison_ref: nonmajors-q2-vs-q1
+  outcome:
+    construct: Correct answers to clicker questions
+    source_language: mean percentage of correct answers
+    measure: Percent of clicker questions answered correctly, averaged per student
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same class session, right after the activity on Q1
+  result:
+    measure_type: other
+    interpretation: Percent correct was higher on Q2 than on Q1 in both modes used. The values are shown
+      only in the figure and are not read off.
+    p_value: <.05
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the mean percentage of correct answers was significantly higher for Q2 than for Q1, indicating
+    that performance improved in both the instructor-explanation and combination modes
+  source_location: Results; Figure 3B
+- id: peer-vs-instructor-majors
+  sample:
+    value: 150
+    unit: participants
+  comparison_ref: majors-peer-vs-instructor
+  outcome:
+    construct: Understanding of a genetics concept, shown on a new matched question
+    source_language: student performance on Q1 and Q2
+    measure: Normalized change from the individual vote on Q1 to the individual vote on a matched second
+      question (Q2), averaged per student
+    scale: normalized change <c>, percent of possible gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same class session, right after the activity on Q1
+  result:
+    measure_type: other
+    interpretation: Similar mean normalized change; no test. The values are shown only in the figure and
+      are not read off.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: in the majors’ course, the peer discussion and instructor-explanation modes resulted in
+    similar mean <c> values, suggesting that each of these modes alone is equally effective
+  source_location: Results; Figure 4
+- id: combination-vs-single-majors
+  sample:
+    value: 150
+    unit: participants
+  comparison_ref: majors-combination-vs-single
+  outcome:
+    construct: Understanding of a genetics concept, shown on a new matched question
+    source_language: student performance on Q1 and Q2
+    measure: Normalized change from the individual vote on Q1 to the individual vote on a matched second
+      question (Q2), averaged per student
+    scale: normalized change <c>, percent of possible gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same class session, right after the activity on Q1
+  result:
+    measure_type: other
+    interpretation: Higher mean normalized change in the combination mode than in either single mode;
+      no test. The values are shown only in the figure and are not read off.
+    note: The Discussion puts the combination mode at "approximately twice as effective in promoting learning
+      gains as the instructor-explanation mode, in both courses".
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: in both courses, the combination mode resulted in strikingly higher <c> values than either
+    of the other modes alone
+  source_location: Results; Figure 4
+- id: combination-vs-instructor-nonmajors
+  sample:
+    value: 62
+    unit: participants
+  comparison_ref: nonmajors-combination-vs-instructor
+  outcome:
+    construct: Understanding of a genetics concept, shown on a new matched question
+    source_language: student performance on Q1 and Q2
+    measure: Normalized change from the individual vote on Q1 to the individual vote on a matched second
+      question (Q2), averaged per student
+    scale: normalized change <c>, percent of possible gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same class session, right after the activity on Q1
+  result:
+    measure_type: other
+    interpretation: Higher mean normalized change in the combination mode; described in the Discussion
+      as about twice the gain of instructor explanation; no test. The values are shown only in the figure
+      and are not read off.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the combination mode was on average approximately twice as effective in promoting learning
+    gains as the instructor-explanation mode, in both courses
+  source_location: Discussion; Figure 4
+- id: by-ability-majors
+  sample:
+    value: 150
+    unit: participants
+  comparison_ref: majors-combination-vs-single
+  outcome:
+    construct: Understanding of a genetics concept, shown on a new matched question
+    source_language: student performance on Q1 and Q2
+    measure: Normalized change from the individual vote on Q1 to the individual vote on a matched second
+      question (Q2), averaged per student
+    scale: normalized change <c>, percent of possible gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same class session, right after the activity on Q1
+  result:
+    measure_type: other
+    interpretation: Combination was most effective for weak, medium and strong clicker performers; instructor
+      explanation appeared least effective for the strong group. No interaction test. The values are shown
+      only in the figure and are not read off.
+  moderators:
+    reported:
+    - variable: Clicker performance group (weak, medium, strong by mean Q1 score)
+      relationship: The advantage of the combination mode is described group by group; the article reports
+        no interaction test.
+      source_quote: the combination mode was clearly most effective for all three groups of students.
+        For the weak and medium groups, the peer-discussion and instructor-explanation modes appeared
+        equally effective, whereas for the strong group, the instructor mode appeared least effective.
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the combination mode was clearly most effective for all three groups of students. For
+    the weak and medium groups, the peer-discussion and instructor-explanation modes appeared equally
+    effective, whereas for the strong group, the instructor mode appeared least effective.
+  source_location: Results; Figure 5A
+- id: by-ability-nonmajors
+  sample:
+    value: 62
+    unit: participants
+  comparison_ref: nonmajors-combination-vs-instructor
+  outcome:
+    construct: Understanding of a genetics concept, shown on a new matched question
+    source_language: student performance on Q1 and Q2
+    measure: Normalized change from the individual vote on Q1 to the individual vote on a matched second
+      question (Q2), averaged per student
+    scale: normalized change <c>, percent of possible gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same class session, right after the activity on Q1
+  result:
+    measure_type: other
+    interpretation: Combination was most effective for medium and strong performers; for weak performers
+      it was similar to instructor explanation. No interaction test. The values are shown only in the
+      figure and are not read off.
+  moderators:
+    reported:
+    - variable: Clicker performance group (weak, medium, strong by mean Q1 score)
+      relationship: The advantage of the combination mode is described group by group; the article reports
+        no interaction test.
+      source_quote: the combination mode was most effective for all three groups of students, except for
+        the weak performers, for whom the gains for the instructor-explanation and combination modes were
+        similar
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the combination mode was most effective for all three groups of students, except for the
+    weak performers, for whom the gains for the instructor-explanation and combination modes were similar
+  source_location: Results; Figure 5B
+- id: q1-difficulty-equal-majors
+  sample:
+    value: 150
+    unit: participants
+  comparison_ref: majors-combination-vs-single
+  outcome:
+    construct: Correct answers to clicker questions
+    source_language: mean percentage of correct answers
+    measure: Percent of clicker questions answered correctly, averaged per student
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first individual vote, before the activity
+  result:
+    measure_type: other
+    interpretation: First votes did not differ among the three modes, a check that the question sets were
+      of similar difficulty. The values are shown only in the figure and are not read off.
+    p_value: '>.05'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: were not statistically different between the three different protocol modes for the majors
+    (Figure 3A, repeated measures analysis of variance, p > 0.05)
+  source_location: Results; Figure 3A
+- id: q1-difficulty-equal-nonmajors
+  sample:
+    value: 62
+    unit: participants
+  comparison_ref: nonmajors-combination-vs-instructor
+  outcome:
+    construct: Correct answers to clicker questions
+    source_language: mean percentage of correct answers
+    measure: Percent of clicker questions answered correctly, averaged per student
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first individual vote, before the activity
+  result:
+    measure_type: other
+    interpretation: First votes did not differ between the two modes. The values are shown only in the
+      figure and are not read off.
+    p_value: '>.05'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: were not statistically different between the instructor-explanation and combination modes
+    (Figure 3B, paired t-test, p > 0.05)
+  source_location: Results; Figure 3B
+- id: survey-prepares-majors
+  sample:
+    value: 122
+    unit: participants
+  arm_ref: majors-combination
+  outcome:
+    construct: View that peer discussion prepares for the explanation
+    source_language: Having a discussion with my neighbors prepares me to listen to the instructor's explanation
+    measure: Agreement with one statement on an end-of-course survey
+    scale: percent agreeing
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the course
+  result:
+    measure_type: probability
+    estimate: 64
+    unit: percent of respondents agreeing
+    note: Self-report. The article prints the majors figure in words ("Sixty-four percent").
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: (n = 122 major respondents, n = 45 nonmajor respondents) ... Sixty-four percent of the
+    majors
+  source_location: Discussion
+- id: survey-prepares-nonmajors
+  sample:
+    value: 45
+    unit: participants
+  arm_ref: nonmajors-combination
+  outcome:
+    construct: View that peer discussion prepares for the explanation
+    source_language: Having a discussion with my neighbors prepares me to listen to the instructor's explanation
+    measure: Agreement with one statement on an end-of-course survey
+    scale: percent agreeing
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the course
+  result:
+    measure_type: probability
+    estimate: 84
+    unit: percent of respondents agreeing
+    note: Self-report.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: (n = 122 major respondents, n = 45 nonmajor respondents) ... 84% of the nonmajors agreed
+  source_location: Discussion
+not_yet_extracted:
+- 'Item discrimination of the Q1 questions by mode (Table 5): 0.37 to 0.55.'
+- 'Percent correct on Q1, Q1ad and Q2 by mode, and all Q1-to-Q2 normalized changes: in Figures 3 to 5
+  only.'

@@ -43,6 +43,7 @@ Meta-analysis of 26 experimental dissertations (2018-2020) comparing STEM and no
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching with STEM practices raised academic achievement compared with traditional teaching in a meta-analysis (mean effect 0.44), with results varying widely between studies](stem-practices-moderate-academic-achievement-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Odds ratios exceed 1 in 22 of the 26 dissertations, indicating increased probability of the researched outcome in STEM groups](stem-dissertations-odds-ratios-above-one.md) — related

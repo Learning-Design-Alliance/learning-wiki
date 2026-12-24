@@ -68,6 +68,6 @@ A follow-up that retested returning subjects from the earlier experiments on new
 - [Retention interval moderates the testing effect: effects are larger after a day or more than at shorter intervals, where individual studies vary from reliable to null or reversed](retention-interval-moderates-testing-effect.md) — related
 - [Self-constructing a complete concept map produces better delayed recall than completing, sorting a map, or writing a summary, with the largest effect in the I+C structure](self-constructed-cm-better-recall.md) — related
 - [Studying prior related material as prose yields no transfer advantage over studying it as a summary](transfer-no-prose-advantage-related-material.md) — related
-- [The advantage of having read the story was evident up to three weeks later on both quiz and recall measures](story-advantage-persists-three-weeks.md) — related
+- [The authors report that students who had read the story still did better on quiz and recall three weeks later, though in Experiment 2 the effect on recall was only marginal by then (p = .08)](story-advantage-persists-three-weeks.md) — related
 - [The retrieval (TTST) advantage appeared at both short (5 min) and long (24 h) retention delays, with no reliable evidence that it differed between them](ttst-advantage-not-different-at-5min-24h.md) — related
 - [The advantage of summaries over full text is larger for direct than for indirect questions](summary-text-question-type-interaction.md) — reports the opposite

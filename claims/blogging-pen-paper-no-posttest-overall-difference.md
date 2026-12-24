@@ -43,8 +43,9 @@ Independent-samples t-test comparing posttest overall writing performance of the
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Authentic Audiences Improve Student Work](authentic-audiences-improve-student-work.md) — the general claim this finding bears on, with the studies behind it
 - [Blogging group outperforms pen-and-paper group on the content domain of posttest writing performance](blogging-content-domain-advantage.md) — related
 - [Iranian graduate students find blogging more motivating than pen-and-paper but not easier to use](blogging-motivating-not-easier.md) — related
 - [Both blogging and pen-and-paper groups improve significantly from pretest to posttest in overall writing performance and all five domains](both-groups-pre-post-writing-gains.md) — related

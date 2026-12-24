@@ -44,8 +44,9 @@ Comparison of two small groups on the same 45 concrete test examples: three tuto
 
 ## Discussion
 
-
 ## Related Claims
+
+- [IEGI students significantly outperformed DEGI students in oral production of English tenses one week after treatment](iegi-outperforms-degi-oral-production.md) — the general claim this finding bears on, with the studies behind it
 - [The inductively tutored group gave distinctly better-quality explanations of the fallacies they detected than the class-taught group](inductive-drill-superior-fallacy-explanations.md) — related
 - [Inductively trained observers carried their learned fallacy patterns over to new material, deciding correctly on every one of 47 additional untabulated test examples](inductive-patterns-transfer-new-material.md) — related
 - [The tutored and class-taught groups showed no meaningful difference in time taken per test example](no-time-difference-fallacy-detection.md) — related

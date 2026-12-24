@@ -63,8 +63,9 @@ The same mid-test questionnaire. On learning attitude, "Group B also scored mode
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student-centered, problem-driven learning has a small, positive, heterogeneous effect on students' motivation compared to teacher-centered instruction (d = 0.498)](problem-driven-learning-small-positive-effect-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Perma Pbl Vs Traditional Course Comprehension No Difference](perma-pbl-vs-traditional-course-comprehension-no-difference.md)
 - [Students' attitude toward the teaching method falls when they switch from well-being-oriented problem-based learning back to traditional teaching](attitude-falls-when-switching-from-perma-pbl-to-traditional.md) — related
 - [Vocational students rate their positive psychological qualities higher after a term phase of well-being-oriented problem-based learning than after traditional teaching](perma-pbl-vs-traditional-self-rated-positive-psychological-qualities.md) — related

@@ -42,8 +42,9 @@ Within-group analysis of the CAPL-2 daily behavior domain in the quasi-experimen
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom-based physical activity interventions showed no statistically significant pooled effect on children's physical activity levels (SMD = 0.40, CI crossing zero)](classroom-physical-activity-no-effect-overall-pa.md) — the general claim this finding bears on, with the studies behind it
 - [The active-break program improved motivation and confidence and knowledge and understanding domains, but not daily activity behaviour](active-breaks-improve-motivation-knowledge-not-daily-activity.md) — reports the opposite
 - [Total physical literacy rose over 7 weeks in children aged 8–12 given active breaks and not in control classes, but the groups did not differ significantly at post-test](active-breaks-improve-total-physical-literacy.md) — a broader claim this one bears on
 - [Physical competence scores (CAMSA, plank, PACER) rose in children given active breaks, but did not differ significantly from control classes at post-test](active-breaks-improve-physical-competence-domain.md) — related

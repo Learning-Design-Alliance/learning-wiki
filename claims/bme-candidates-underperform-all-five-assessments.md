@@ -43,8 +43,9 @@ Observational analysis of the linked examination database, in which 854 (37.4%) 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Candidates from minority ethnic backgrounds, especially Black or Black British candidates, are significantly less likely to pass postgraduate medical examinations at first attempt](minority-ethnic-lower-first-attempt-pass-odds.md) — the general claim this finding bears on, with the studies behind it
 - [AKT correlations with MRCP(UK) are similar in White and BME candidates, but CSA correlations with MRCP(UK) are stronger in BME candidates](csa-stronger-correlations-bme-candidates.md) — related
 - [Ethnicity effects on examination performance persist after taking performance at previous assessment stages into account](ethnicity-effects-persist-after-prior-performance-adjustment.md) — related
 - [Male and female candidates differed significantly in ethnicity, PMQ region, GMC registration and examination centre location](candidate-demographics-differ-by-sex.md) — related

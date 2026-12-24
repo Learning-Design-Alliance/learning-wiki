@@ -13,7 +13,7 @@ generated:
 # Incredible Years Teacher Classroom Management (IY TCM) program
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 6 claims (6 for) · 4 studies (4 causal), `q2`–`q3` · 3 of 4 report an effect size · 5 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 4 studies (4 causal), `q2`–`q3` · 3 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 A six-day universal teacher-training and coaching programme developed by The Incredible Years for elementary teachers, focused on teacher–student and teacher–parent relationships and effective classroom management.

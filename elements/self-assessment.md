@@ -52,7 +52,7 @@ Self-assessment is the element in which learners judge their own work, understan
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Prior Knowledge Needed For Accurate Self Assessment](../claims/prior-knowledge-needed-for-accurate-self-assessment.md) [+W]
-- [Self Assessment Improves Self Regulated Learning](../claims/self-assessment-improves-self-regulated-learning.md) [+M]
+- [Self-assessment has a small and inconsistent effect on self-regulated learning, and a larger one on self-efficacy](../claims/self-assessment-improves-self-regulated-learning.md) [+M]
 - [Students reported increased personal responsibility and described the reflective self-assessment process as confidence-building during their transition to university](../claims/reflection-builds-responsibility-and-confidence-transition.md) [+W] — attached 2026-10-11 from Pedlow et al. (2026), which proposed "GenAI-focused reflective self-assessment instrument for commencing university students".
 - [In one 2×2 experiment with 120 undergraduates, the group given only an Assessment-Performance Calibration Activity (APCA) had the lowest average self-assessment error and overconfidence rate, while the raw figures for the group given APCA plus a feedback-literacy script were slightly higher than those for ordinary AI use, with no test of these differences printed](../claims/apca-improves-self-assessment-accuracy-overconfidence.md) [+W] — attached 2026-10-11 from Dai (2026), which proposed "APCA Assessment-Performance Calibration Activity"; tests this page's relationship.
 - [Guided reflection embedded in self-assessment supports commencing students to engage responsibly and confidently with GenAI while maintaining academic integrity](../claims/guided-reflection-self-assessment-responsible-genai-engagement.md) [+W]
@@ -132,8 +132,8 @@ Self-assessment is the element in which learners judge their own work, understan
 
 ## The evidence by question
 
-- *Should learners assess their own work, and can their self-ratings be trusted?* [Self Assessment Improves Self Regulated Learning](../claims/self-assessment-improves-self-regulated-learning.md) [+M]
-- *Can learners' own monitoring be trusted, and can it be trained?* [Self Assessment Accuracy Is Low Without Training](../claims/self-assessment-accuracy-is-low-without-training.md) [~S]
+- *Should learners assess their own work, and can their self-ratings be trusted?* [Self-assessment has a small and inconsistent effect on self-regulated learning, and a larger one on self-efficacy](../claims/self-assessment-improves-self-regulated-learning.md) [+M]
+- *Can learners' own monitoring be trusted, and can it be trained?* [Students' self-assessments vary widely in accuracy, and studying modeled examples of self-assessment makes them more accurate](../claims/self-assessment-accuracy-is-low-without-training.md) [~S]
 
 ## Related Elements
 - [Reflection](reflection.md)

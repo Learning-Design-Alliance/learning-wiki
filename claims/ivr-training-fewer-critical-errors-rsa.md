@@ -62,8 +62,9 @@ Step-level error counts from the same cadaveric assessment: 6 of 9 controls vers
 
 ## Discussion
 
-
 ## Related Claims
+
+- [VR-based training significantly improves procedural/technical performance compared with traditional teaching methods in health professions education (SMD = 0.90), with considerable heterogeneity](vr-procedural-outcomes-meta-analysis-smd-090.md) — the general claim this finding bears on, with the studies behind it
 - [IVR-trained residents scored higher on verbal questioning about pathology recognition and procedural decision-making than video-trained controls](ivr-training-higher-verbal-questioning-scores.md) — related
 - [IMR-SS trainees made significantly fewer procedural errors than digital-textbook trainees; safety breaches were fewer but not significantly so](imr-ss-fewer-errors-assessment.md) — related
 - [Proficiency-based progression simulation training produces superior objectively assessed surgical performance in novice CIED implanters than traditional simulation training](pbp-superior-surgical-performance-novel-cied-implanters.md) — related

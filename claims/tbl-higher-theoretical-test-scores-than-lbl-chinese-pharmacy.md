@@ -45,6 +45,8 @@ Meta-analysis of 12 randomized controlled studies involving 1271 participants (6
 Problems in the article itself, found on checking this page against it: The printed p values do not fit their confidence intervals (e.g. SMD = 4.37, 95% CI [1.33, 7.40] is given p < 0.00001 but implies about .005; RR = 1.45 [1.04, 2.02] is given p < 0.0001 but implies about .03); the results stay significant.
 
 ## Related Claims
+
+- [TBL outperforms lecture-based learning on short-term cognitive outcomes such as theoretical exam performance](tbl-superior-lecture-short-term-cognitive.md) — the general claim this finding bears on, with the studies behind it
 - [TBL improves theoretical test scores in both experiments-oriented and theory-oriented pharmacy courses](tbl-effective-experiments-and-theory-oriented-courses.md) — a narrower finding that bears on this claim
 - [TBL students achieve significantly higher post-test final scores than LBL students in medical education](tbl-higher-post-test-scores-than-lbl.md) — a broader claim this one bears on
 - [Eight new teaching methods (PBL + CBL, PBL + CP, CBL + WeChat, PBL + WeChat, TBL, PBL, PBL + EBM, CBL) each significantly outperform LBL on residents' theoretical scores](new-methods-outperform-lbl-theoretical-scores.md) — a broader claim this one bears on

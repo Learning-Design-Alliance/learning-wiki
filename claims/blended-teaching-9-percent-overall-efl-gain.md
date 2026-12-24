@@ -43,8 +43,9 @@ Multiple linear regression (Equation 1) on 676 learners’ CET6 scores, controll
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](blended-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Blended Blackboard CMC instruction using discussion boards, blogs and wikis significantly improves integrated reading/writing performance in EFL college students](blackboard-cmc-improves-integrated-reading-writing.md) — a narrower finding that bears on this claim
 - [In a graduate public health course, course point totals were higher in a blended semester than in the earlier traditional semester (d = 0.57)](blended-learning-raises-course-point-total-d-0-57.md) — related
 - [Blog-integrated writing instruction produced greater writing-score gains than traditional in-class process-oriented instruction in Chinese tertiary EFL classes](blog-integrated-writing-instruction-better-performance.md) — a narrower finding that bears on this claim

@@ -43,8 +43,9 @@ Reliability analysis of assessment scores from 34 student groups rated by peers 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Peer marks and grades show acceptably high reliability with teachers' marks in most comparison studies, but a substantial minority report low reliability](peer-assessment-adequate-reliability-most-studies.md) — the general claim this finding bears on, with the studies behind it
 - [Peer and instructor scores show no significant differences in primary assessment, diagnostic actions, therapeutic actions, or communication](no-category-score-differences-peer-instructor.md) — related
 - [Total assessment scores do not differ significantly between peers and instructors (3.50 ± 0.68 vs 3.50 ± 0.51)](no-total-score-difference-peer-instructor.md) — related
 - [Assessment reliability was high: intra-rater ICCs of 0.98 and 0.79 and inter-rater ICCs of 0.92 and 0.73](osats-assessor-reliability-iccs.md) — related

@@ -47,9 +47,8 @@ Quasi-experimental comparison of two cohorts (traditional N = 47, transformed N 
 
 ## Related Claims
 - [After comparison-cycle instruction, students were far more likely to identify and correctly interpret disagreements between their data and a physical model, sustained into a sophomore lab course](comparison-cycles-model-critique.md) — related
-- [In a transformed electronics course whose guide explicitly prompted each modeling step, all 44 students' write-ups of one voltage-divider lab refined the measurement model](universal-engagement-with-prompting.md) — related
+- [In a transformed electronics course whose guide explicitly prompted each modeling step, all 44 students' write-ups of one voltage-divider lab refined the measurement model](explicit-prompting-increases-model-refinement.md) — related
 - [In a traditional electronics lab whose guide did not explicitly prompt model revision, most students identified why model and measurement disagreed but only 27% refined the model](students-do-not-resolve-discrepancies-unprompted.md) — related
-- [Students in a transformed electronics lab course (which made the prompt to compare model and measurement explicit, among many other changes) refined their measurement models far more often than students in the traditional course](explicit-prompting-increases-model-refinement.md) — related
 - [Even in the highly scaffolded voltage divider activity, some students followed an alternate modeling pathway by carrying over the measurement device's finite input resistance from the first circuit](alternate-modeling-pathway-voltage-divider.md) — related
 - [Documented completion of a modeling cycle varied across three lab activities with differing scaffolding (74%, 53% and 68%), and in the least scaffolded one no student iterated on their model](scaffolding-levels-affect-documented-modeling-completeness.md) — related
 - [In the first run of a physics lab redesigned from cookbook to inquiry, the developers report that students engaged with the work and identified at least one known experimental nuance during initial data collection](inquiry-lab-first-run-students-found-nuances.md) — related

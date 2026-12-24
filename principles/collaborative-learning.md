@@ -47,7 +47,7 @@ sources:
 # Collaborative Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 121 claims (56 for, 58 mixed, 7 against) · 120 studies (41 causal, 16 associational, 15 review, 15 theoretical, 14 quant-synthesis, 13 qualitative, 6 design), `q1`–`q4` · 28 of 120 report an effect size · 111 claims rest on one study
+> **Evidence** · 126 claims (59 for, 60 mixed, 7 against) · 125 studies (44 causal, 16 review, 16 associational, 15 quant-synthesis, 15 theoretical, 13 qualitative, 6 design), `q1`–`q4` · 30 of 125 report an effect size · 114 claims rest on one study
 
 ## Conditional relationship
 
@@ -124,16 +124,23 @@ Keep each study's learners, task, comparator, setting, duration and outcome when
 
 Each question below links a general claim that gathers the studies behind it into one table, one row per distinct study, with each study's design and effect as recorded and no averaged verdict (`eval/synthesis/collaborative-learning.json`, `scripts/synthesize_claim.py`). The count is of distinct studies across the claim and the narrower claims that bear on it.
 
-- Does working jointly on a task raise achievement over working alone or instruction without group work? [Collaborative Learning Improves Outcomes](../claims/collaborative-learning-improves-outcomes.md) [+S]: 20 distinct studies.
+- Does working jointly on a task raise achievement over working alone or instruction without group work? [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](../claims/collaborative-learning-improves-outcomes.md) [+S]: 20 distinct studies.
 - Does what the group achieves together show what each member has learned? [Co-construction of shared understanding needed to be accompanied by students' personal construction and sense making for conceptual change to be stable over time](../claims/personal-construction-required-stable-conceptual-change.md) [~M]: 3 distinct studies.
-- What makes joint work fail: the task, group size and composition, or how members take part? [Collaborative situations often fail to be productive in practice, so orchestrating collaboration is not simple](../claims/collaborative-situations-often-fail-productive.md) [~W]: 12 distinct studies.
+- What makes joint work fail: the task, group size and composition, or how members take part? [One presentation asserts, without data, that collaborative situations often fail to be productive](../claims/collaborative-situations-often-fail-productive.md) [~W]: 12 distinct studies.
+- *Does solving problems or working in cooperative groups improve learners' critical thinking?* [Collaborative problem-solving significantly improves students' critical thinking overall (ES = 0.82)](../claims/collaborative-problem-solving-improves-critical-thinking-overall.md) [+M]
+- *Can learners practise a professional skill in pairs without performing worse on their own later?* [Dyad practice is non-inferior to individual practice in transferring simulation-based ultrasound skills to clinical performance with patients](../claims/dyad-practice-non-inferior-skills-transfer-ultrasound.md) [+W]
+- *Does scripting how a group works together online improve what its members learn about the subject?* [CSCL scripts have a small significant positive effect on domain learning compared to unstructured collaborative learning](../claims/cscl-scripts-small-positive-domain-learning-effect.md) [+M]
+- *Does practising with a collaboration script make learners better at collaborating?* [Learning with CSCL scripts yields a large positive effect on collaboration skills compared to unstructured CSCL](../claims/cscl-scripts-large-effect-collaboration-skills.md) [+M]
+- *How large can a learning group be before the benefit shrinks?* [Mixed courses show the largest effect among teaching types (ES = 1.34), and effects decline as group size increases beyond 2–3 members](../claims/mixed-courses-and-small-groups-strongest-cps-effects.md) [~M]
+- *Do mixed groups learn more than groups of similar learners?* [A review reports more benefits for heterogeneously than for homogeneously formed teams, but two controlled studies in college biology detected no overall difference in learning](../claims/heterogeneous-teams-more-benefits-than-homogeneous.md) [~W]
+- *Are learners less satisfied with group work when members take part unevenly?* [More unequal distribution of participation in online collaboration groups is associated with lower satisfaction with the collaboration](../claims/unequal-participation-lower-satisfaction.md) [~W]
 
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-02 (maintainer's decision): claims this page cited before the 2026-10-02 rewrite, which kept only claims whose sources it had re-read. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Claims this page cites that do not change the model above. Each was read against it on 2026-10-19 (the claims linked since the rewrite, including those from the journal sweep, were read the same day and those that bear on the model moved into it); each note says why it stays here.
 
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [+S] — read 2026-10-19: its studies prompt individual learners, not groups; a candidate mechanism (explaining) for why joint work helps, but it does not compare joint with individual work.
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M] — read 2026-10-19: about tutor-to-learner support, not peer collaboration; bears on how a teacher monitors groups, not on the model.
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M] — read 2026-10-19: about tutor-to-learner support, not peer collaboration; bears on how a teacher monitors groups, not on the model.
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [~M] — read 2026-10-19: individual self-regulation theory; no group comparison.
 - [Excessive dependence on AI may reduce human interaction and dehumanize adult education](../claims/over-reliance-ai-reduces-human-interaction.md) [+W] — read 2026-10-19: a policy discussion with no data; consistent with the AI rows above, but changes nothing.
 - [Dennis, following Ravenscroft, argues that dialogue underpins networked learning, because thinking in networks usually means thinking through collaborative dialogue](../claims/dialogue-underpins-networked-learning.md) [+W] — read 2026-10-19: a theoretical position, no test.
@@ -291,7 +298,7 @@ Collaborative learning is the principle of designing tasks so learners build und
 
 ## Implications
 
-Collaborative learning is strongest when the task genuinely benefits from multiple perspectives, shared reasoning, or distributed effort. It is not synonymous with placing learners in groups. The principle works when collaboration changes the intellectual work itself: learners explain, challenge, compare, synthesize, and co-construct understanding in ways that would be less likely in isolation [Self-explanation improves conceptual understanding and problem-solving performance.](../claims/self-explanation-improves-conceptual-understanding.md) [+S]. The main design problem is quality control. Without structure, group work often becomes uneven participation, social loafing, or parallel solo work under a collective label, which is why collaboration improves when facilitation and support respond to actual learner needs rather than assuming groups will self-organize productively [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M]. Collaborative work is also stronger when groups monitor progress against visible goals and criteria instead of relying on vague goodwill [Self-monitoring improves self-regulation and supports better learning decisions.](../claims/self-monitoring-improves-self-regulation.md) [~M].
+Collaborative learning is strongest when the task genuinely benefits from multiple perspectives, shared reasoning, or distributed effort. It is not synonymous with placing learners in groups. The principle works when collaboration changes the intellectual work itself: learners explain, challenge, compare, synthesize, and co-construct understanding in ways that would be less likely in isolation [Self-explanation improves conceptual understanding and problem-solving performance.](../claims/self-explanation-improves-conceptual-understanding.md) [+S]. The main design problem is quality control. Without structure, group work often becomes uneven participation, social loafing, or parallel solo work under a collective label, which is why collaboration improves when facilitation and support respond to actual learner needs rather than assuming groups will self-organize productively [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M]. Collaborative work is also stronger when groups monitor progress against visible goals and criteria instead of relying on vague goodwill [Self-monitoring improves self-regulation and supports better learning decisions.](../claims/self-monitoring-improves-self-regulation.md) [~M].
 
 ### Context
 #### Requirements
@@ -323,7 +330,7 @@ Collaborative learning is strongest when the task genuinely benefits from multip
 ### Claims
 
 - [Self-explanation improves conceptual understanding and problem-solving performance.](../claims/self-explanation-improves-conceptual-understanding.md) [+S] — explaining ideas to peers can deepen understanding and reveal gaps
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M] — collaboration improves when support and facilitation respond to learner needs rather than assuming groups will self-organize productively
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M] — collaboration improves when support and facilitation respond to learner needs rather than assuming groups will self-organize productively
 - [Self-monitoring improves self-regulation and supports better learning decisions.](../claims/self-monitoring-improves-self-regulation.md) [~M] — collaborative work is stronger when learners and groups monitor progress against visible goals and criteria
 - [Embodied collaborative construction can build shared geometric reasoning](../claims/embodied-collaborative-construction-can-build-shared-geometric-reasoning.md) [+W] — a small case study found that jointly naming perceptual structures during physical construction gave a group reusable resources for coordination and later formal reasoning
 - [Homogeneous problem perceptions predict better regulation outcomes in collaborative groups](../claims/homogeneous-problem-perceptions-predict-regulation-success.md) [+M] — groups whose members perceive collaboration problems similarly report higher satisfaction, perceived regulation success, and subjective learning gain
@@ -467,7 +474,7 @@ Discussion-Based Learning is a pattern in which understanding is built through s
 - Social constructivist perspectives — knowledge is shaped through dialogue and shared interpretation.
 - Dialogic learning perspectives — structured discussion helps learners articulate and revise thinking.
 - Collaborative learning perspectives — peers can co-construct understanding through guided exchange.
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M]
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M]
 #### Contradicting / Qualifying
 - Discussion needs structure; open talk alone does not ensure conceptual progress.
 - Discussion alone does not guarantee learning; prompt quality and facilitation determine depth.
@@ -573,7 +580,7 @@ The pattern is useful across in-person, online, synchronous, and asynchronous se
 ### Claims
 #### Supporting
 - [Self-explanation improves conceptual understanding and problem-solving performance.](../claims/self-explanation-improves-conceptual-understanding.md) [~S]
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M]
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M]
 - [Self-monitoring improves self-regulation and supports better learning decisions.](../claims/self-monitoring-improves-self-regulation.md) [~M]
 #### Contradicting
 

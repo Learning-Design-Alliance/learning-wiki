@@ -45,5 +45,7 @@ Two paired t-tests (24 d.f.) on the experimental group's sport and geography pre
 Problems in the article itself, found on checking this page against it: The conclusion does not follow from the article's data: it compares two t-values. The printed raw scores give a larger gain for sport (3.64) than geography (about 2.2; the printed geography pretest mean 4.16 is 4.04 from the raw scores), and paired t-values recalculated from them are about 17.6 for sport and 11.5 for geography, not 16 and 18.3.
 
 ## Related Claims
+
+- [An IES practice-guide presentation recommends personalized problem contexts, asserting without cited studies that students engage more actively and perform better in them](personalized-problem-contexts-boost-engagement-grades-4-8.md) — the general claim this finding bears on, with the studies behind it
 - [Contextual vocabulary teaching produced statistically significant pretest-to-posttest vocabulary gains in Iranian intermediate EFL learners](contextual-vocabulary-teaching-significant-gains-iranian-efl.md) — related
 - [In a survey of 41 institute students, sport was the most liked reading topic and geography among the most disliked](survey-sport-most-liked-geography-disliked.md) — related

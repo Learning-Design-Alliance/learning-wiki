@@ -1,0 +1,1261 @@
+# Fan & Chang (2026): which stage of report writing should students hand to AI? A four-arm
+# individually randomised experiment with undergraduates in China, plus a small replication.
+#
+# `evidence_base.size` is the 639 students analysed at the main site; Site B's two contrasts are
+# observations with ids starting `site-b-`, naming the same arms. The sample of a pairwise contrast
+# is 639, the n the article's tables print for them; the arm counts are on the arms.
+# The moderator, dependent offloading tendency, was measured and not manipulated. The analysis
+# plan was fixed in advance but not registered, in the authors' own words.
+
+schema_version: 2
+study:
+  key: fan-2026
+  citation: 'Fan, M., & Chang, P. (2026). Telling Students to Evaluate Does Not Make It Happen: Task Stage,
+    Offloading Tendency, and Error Detection in AI-Assisted Student Writing. Behavioral Sciences, 16(9),
+    1671.'
+  doi: 10.3390/bs16091671
+  design:
+    family: randomized-controlled-trial
+    design_detail: Four-arm, between-participants randomised experiment at Site A, with a reduced three-arm
+      conceptual replication at Site B (no AI-revises arm, no peer review). Students were randomised individually
+      within strata of baseline writing tertile and faculty classification. Complete-case analysis by
+      assigned arm.
+    preregistration:
+      status: not-preregistered
+      source_quote: The plan was fixed internally within the research team and carries no third-party
+        timestamp; these analyses are therefore pre-specified rather than preregistered.
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext (PMC13603190)
+  verification: unverified
+appears_in:
+- claim: genai-supported-performance-independent-divergence
+  bearing: qualifies
+  anchor: fan-chang-2026
+- claim: offloading-mediation-lower-independent-hot
+  bearing: qualifies
+  anchor: fan-chang-2026
+evidence_base:
+  unit: participants
+  size:
+    value: 639
+    unit: participants
+  additional_sizes:
+  - value: 744
+    unit: participants
+    note: randomised at Site A, 186 per arm; 639 completed the post-test and were analysed
+  - value: 126
+    unit: participants
+    note: randomised at Site B, 42 per arm in three arms
+  - value: 109
+    unit: participants
+    note: completed and analysed at Site B
+  - value: 12
+    unit: classes
+    note: class sections at Site A (four more at Site B); not the unit of assignment and not modelled
+  population:
+    description: Third-year undergraduates majoring in e-commerce at two institutions in a provincial
+      capital in central China; the primary site is the less selective one. Gender was not collected.
+    age_or_stage: Third-year undergraduates
+    age: unreported
+  context:
+    setting: A credit course in the spring semester of 2024-2025, taught and assessed in Chinese. All
+      AI arms used the same model (Qwen 3.0) and prompt templates on a platform that opened the model
+      only at the assigned stage and logged every request.
+  arms:
+  - id: ai-drafts
+    description: Arm A. AI produces the draft; the student evaluates it against the rubric and then revises
+      it, free to consult the model once the draft is returned.
+    size:
+      value: 158
+      unit: participants
+    elements:
+    - term: student evaluates an AI-produced draft
+      anchors:
+      - elements/ai-output-critique
+    dose:
+      amount: 4
+      unit: rounds of report writing
+      detail: One 2500-3000 word report a week, Weeks 2-5, on the course platform, graded coursework
+    delivery:
+      grouping: individual
+      role: core-curriculum
+      basis: inferred
+    implementation_notes:
+    - 'Mean re-outsourcing ratio 0.28: students handed part of the assigned evaluation back to the model.'
+  - id: ai-evaluates
+    description: Arm B. The student drafts; AI evaluates that draft against the rubric and returns feedback;
+      the student revises accordingly.
+    size:
+      value: 162
+      unit: participants
+    dose:
+      amount: 4
+      unit: rounds of report writing
+      detail: One 2500-3000 word report a week, Weeks 2-5, on the course platform, graded coursework
+    delivery:
+      grouping: individual
+      role: core-curriculum
+      basis: inferred
+  - id: ai-revises
+    description: Arm C. The student drafts; AI returns a revised version; the student accepts or rejects
+      each change with a stated reason, in a form with no channel to the model.
+    size:
+      value: 160
+      unit: participants
+    dose:
+      amount: 4
+      unit: rounds of report writing
+      detail: One 2500-3000 word report a week, Weeks 2-5, on the course platform, graded coursework
+    delivery:
+      grouping: individual
+      role: core-curriculum
+      basis: inferred
+  - id: no-ai
+    description: Arm D. The student drafts, evaluates and revises without AI.
+    size:
+      value: 159
+      unit: participants
+    dose:
+      amount: 4
+      unit: rounds of report writing
+      detail: One 2500-3000 word report a week, Weeks 2-5, on the course platform, graded coursework
+    delivery:
+      grouping: individual
+      role: core-curriculum
+      basis: inferred
+comparisons:
+- id: across-arms
+  kind: between-groups
+  index_arm:
+  - ai-drafts
+  - ai-evaluates
+  - ai-revises
+  reference_arm: no-ai
+  description: Omnibus test across the four arms, and its interaction with dependent tendency.
+- id: drafts-vs-evaluates
+  kind: between-groups
+  index_arm: ai-drafts
+  reference_arm: ai-evaluates
+  description: AI drafts and the student evaluates, against the student drafts and AI evaluates.
+- id: revises-vs-evaluates
+  kind: between-groups
+  index_arm: ai-revises
+  reference_arm: ai-evaluates
+  description: AI revises and the student adjudicates each change, against AI only evaluating.
+- id: any-ai-vs-no-ai
+  kind: between-groups
+  index_arm:
+  - ai-drafts
+  - ai-evaluates
+  - ai-revises
+  reference_arm: no-ai
+  description: Mean of the three AI arms against no AI.
+- id: drafts-vs-no-ai
+  kind: between-groups
+  index_arm: ai-drafts
+  reference_arm: no-ai
+  description: AI drafts and the student evaluates, against no AI.
+- id: revises-vs-no-ai
+  kind: between-groups
+  index_arm: ai-revises
+  reference_arm: no-ai
+  description: AI revises and the student adjudicates, against no AI.
+- id: evaluates-vs-no-ai
+  kind: between-groups
+  index_arm: ai-evaluates
+  reference_arm: no-ai
+  description: AI evaluates the student’s draft, against no AI.
+- id: drafts-vs-revises
+  kind: between-groups
+  index_arm: ai-drafts
+  reference_arm: ai-revises
+  description: Judging a whole AI draft against adjudicating localised AI changes; the arms differ in
+    at least four respects.
+- id: none-assoc
+  kind: none
+  description: Association across all Site A completers; no contrast of arms.
+observations:
+- id: transfer-arm-effect
+  sample:
+    value: 639
+    unit: participants
+  comparison_ref: across-arms
+  outcome:
+    construct: Unaided report writing on a new topic
+    source_language: Transfer performance (primary outcome)
+    measure: Independent report on a new topic of equivalent difficulty, written without AI; six-dimension
+      rubric, mean of three blinded raters
+    scale: 0-24 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Week 6 post-test, immediately after the final intervention round
+    offset:
+      value: 0
+      unit: weeks
+      from: the final intervention round
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.037
+    statistic: F(3, 634) = 8.18
+    p_value: <0.001
+    model: ANCOVA with baseline writing ability as covariate
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: 'Students sat in intact classes but class was not retained, so residual correlation
+    within classes is not modelled; the authors say this may make the standard errors too small. Complete
+    cases: 639 of 744 randomised.'
+  source_quote: Transfer performance differed by arm, F(3, 634) = 8.18, p < 0.001, ηp2 = 0.037.
+  source_location: Results 3.2
+- id: transfer-drafts-vs-evaluates
+  sample:
+    value: 639
+    unit: participants
+  comparison_ref: drafts-vs-evaluates
+  outcome:
+    construct: Unaided report writing on a new topic
+    source_language: Transfer performance (primary outcome)
+    measure: Independent report on a new topic of equivalent difficulty, written without AI; six-dimension
+      rubric, mean of three blinded raters
+    scale: 0-24 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Week 6 post-test, immediately after the final intervention round
+    offset:
+      value: 0
+      unit: weeks
+      from: the final intervention round
+  result:
+    measure_type: cohens_d
+    estimate: 0.35
+    ci_lower: 0.13
+    ci_upper: 0.57
+    interval_type: confidence
+    p_value: 0.004 (Holm-adjusted)
+    note: Planned contrast. Complete-case mean difference 1.425 points (Table 2).
+    statistic: t = 3.16
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: 'Students sat in intact classes but class was not retained, so residual correlation
+    within classes is not modelled; the authors say this may make the standard errors too small. Complete
+    cases: 639 of 744 randomised.'
+  source_quote: Having AI draft outperformed having AI evaluate, d = 0.35, 95% CI [0.13, 0.57], Holm-adjusted
+    p = 0.004
+  source_location: Results 3.2
+- id: transfer-revises-vs-evaluates
+  sample:
+    value: 639
+    unit: participants
+  comparison_ref: revises-vs-evaluates
+  outcome:
+    construct: Unaided report writing on a new topic
+    source_language: Transfer performance (primary outcome)
+    measure: Independent report on a new topic of equivalent difficulty, written without AI; six-dimension
+      rubric, mean of three blinded raters
+    scale: 0-24 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Week 6 post-test, immediately after the final intervention round
+    offset:
+      value: 0
+      unit: weeks
+      from: the final intervention round
+  result:
+    measure_type: cohens_d
+    estimate: 0.36
+    ci_lower: 0.14
+    ci_upper: 0.58
+    interval_type: confidence
+    p_value: 0.004 (Holm-adjusted)
+    note: Planned contrast. Complete-case mean difference 1.334 points (Table 2).
+    statistic: t = 3.21
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: 'Students sat in intact classes but class was not retained, so residual correlation
+    within classes is not modelled; the authors say this may make the standard errors too small. Complete
+    cases: 639 of 744 randomised.'
+  source_quote: having AI revise outperformed having AI evaluate, d = 0.36 [0.14, 0.58], p = 0.004
+  source_location: Results 3.2
+- id: transfer-any-ai-vs-no-ai
+  sample:
+    value: 639
+    unit: participants
+  comparison_ref: any-ai-vs-no-ai
+  outcome:
+    construct: Unaided report writing on a new topic
+    source_language: Transfer performance (primary outcome)
+    measure: Independent report on a new topic of equivalent difficulty, written without AI; six-dimension
+      rubric, mean of three blinded raters
+    scale: 0-24 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Week 6 post-test, immediately after the final intervention round
+    offset:
+      value: 0
+      unit: weeks
+      from: the final intervention round
+  result:
+    measure_type: cohens_d
+    estimate: 0.23
+    ci_lower: 0.05
+    ci_upper: 0.41
+    interval_type: confidence
+    p_value: 0.012 (Holm-adjusted)
+    interpretation: Below the smallest effect size of interest set in advance (d = 0.30)
+    statistic: t = 2.51
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: 'Students sat in intact classes but class was not retained, so residual correlation
+    within classes is not modelled; the authors say this may make the standard errors too small. Complete
+    cases: 639 of 744 randomised.'
+  source_quote: combining AI arms outperformed the no-AI control, d = 0.23 [0.05, 0.41], p = 0.012
+  source_location: Results 3.2
+- id: transfer-drafts-vs-no-ai
+  sample:
+    value: 639
+    unit: participants
+  comparison_ref: drafts-vs-no-ai
+  outcome:
+    construct: Unaided report writing on a new topic
+    source_language: Transfer performance (primary outcome)
+    measure: Independent report on a new topic of equivalent difficulty, written without AI; six-dimension
+      rubric, mean of three blinded raters
+    scale: 0-24 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Week 6 post-test, immediately after the final intervention round
+    offset:
+      value: 0
+      unit: weeks
+      from: the final intervention round
+  result:
+    measure_type: cohens_d
+    estimate: 0.35
+    ci_lower: 0.13
+    ci_upper: 0.57
+    interval_type: confidence
+    p_value: 0.009 (Holm-adjusted across six pairs)
+    note: Contrast added after the plan was fixed.
+    statistic: t = 3.12
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: 'Students sat in intact classes but class was not retained, so residual correlation
+    within classes is not modelled; the authors say this may make the standard errors too small. Complete
+    cases: 639 of 744 randomised.'
+  source_quote: Arm A exceeded the control, d = 0.35 [0.13, 0.57], adjusted p = 0.009
+  source_location: Results 3.2
+- id: transfer-revises-vs-no-ai
+  sample:
+    value: 639
+    unit: participants
+  comparison_ref: revises-vs-no-ai
+  outcome:
+    construct: Unaided report writing on a new topic
+    source_language: Transfer performance (primary outcome)
+    measure: Independent report on a new topic of equivalent difficulty, written without AI; six-dimension
+      rubric, mean of three blinded raters
+    scale: 0-24 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Week 6 post-test, immediately after the final intervention round
+    offset:
+      value: 0
+      unit: weeks
+      from: the final intervention round
+  result:
+    measure_type: cohens_d
+    estimate: 0.36
+    ci_lower: 0.13
+    ci_upper: 0.58
+    interval_type: confidence
+    p_value: 0.009 (Holm-adjusted across six pairs)
+    note: Contrast added after the plan was fixed.
+    statistic: t = 3.17
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: 'Students sat in intact classes but class was not retained, so residual correlation
+    within classes is not modelled; the authors say this may make the standard errors too small. Complete
+    cases: 639 of 744 randomised.'
+  source_quote: as did arm C, d = 0.36 [0.13, 0.58], adjusted p = 0.009
+  source_location: Results 3.2
+- id: transfer-evaluates-vs-no-ai
+  sample:
+    value: 639
+    unit: participants
+  comparison_ref: evaluates-vs-no-ai
+  outcome:
+    construct: Unaided report writing on a new topic
+    source_language: Transfer performance (primary outcome)
+    measure: Independent report on a new topic of equivalent difficulty, written without AI; six-dimension
+      rubric, mean of three blinded raters
+    scale: 0-24 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Week 6 post-test, immediately after the final intervention round
+    offset:
+      value: 0
+      unit: weeks
+      from: the final intervention round
+  result:
+    measure_type: cohens_d
+    estimate: -0.004
+    ci_lower: -0.22
+    ci_upper: 0.22
+    interval_type: confidence
+    p_value: 1.000 (Holm-adjusted across six pairs)
+    interpretation: 'Statistically equivalent: TOST against bounds of 0.30 d either way, p = 0.004; this
+      equivalence test was planned.'
+    statistic: t = -0.04
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: 'Students sat in intact classes but class was not retained, so residual correlation
+    within classes is not modelled; the authors say this may make the standard errors too small. Complete
+    cases: 639 of 744 randomised.'
+  source_quote: Arm B was statistically equivalent to the no-AI control on transfer, d = −0.004 [−0.22,
+    0.22], TOST against ±0.30 d, p = 0.004
+  source_location: Results 3.2
+- id: transfer-mean-ai-drafts
+  sample:
+    value: 158
+    unit: participants
+  arm_ref: ai-drafts
+  outcome:
+    construct: Unaided report writing on a new topic
+    source_language: Transfer performance (primary outcome)
+    measure: Independent report on a new topic of equivalent difficulty, written without AI; six-dimension
+      rubric, mean of three blinded raters
+    scale: 0-24 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Week 6 post-test, immediately after the final intervention round
+    offset:
+      value: 0
+      unit: weeks
+      from: the final intervention round
+  result:
+    measure_type: mean
+    estimate: 16.01
+    sd: 4.18
+    unit: rubric points of 24
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Means were 16.01 (SD = 4.18) in arm A, 14.59 (SD = 3.89) in arm B, 15.92 (SD = 3.56) in
+    arm C, and 14.60 (SD = 3.86) in arm D
+  source_location: Results 3.2
+- id: transfer-mean-ai-evaluates
+  sample:
+    value: 162
+    unit: participants
+  arm_ref: ai-evaluates
+  outcome:
+    construct: Unaided report writing on a new topic
+    source_language: Transfer performance (primary outcome)
+    measure: Independent report on a new topic of equivalent difficulty, written without AI; six-dimension
+      rubric, mean of three blinded raters
+    scale: 0-24 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Week 6 post-test, immediately after the final intervention round
+    offset:
+      value: 0
+      unit: weeks
+      from: the final intervention round
+  result:
+    measure_type: mean
+    estimate: 14.59
+    sd: 3.89
+    unit: rubric points of 24
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Means were 16.01 (SD = 4.18) in arm A, 14.59 (SD = 3.89) in arm B, 15.92 (SD = 3.56) in
+    arm C, and 14.60 (SD = 3.86) in arm D
+  source_location: Results 3.2
+- id: transfer-mean-ai-revises
+  sample:
+    value: 160
+    unit: participants
+  arm_ref: ai-revises
+  outcome:
+    construct: Unaided report writing on a new topic
+    source_language: Transfer performance (primary outcome)
+    measure: Independent report on a new topic of equivalent difficulty, written without AI; six-dimension
+      rubric, mean of three blinded raters
+    scale: 0-24 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Week 6 post-test, immediately after the final intervention round
+    offset:
+      value: 0
+      unit: weeks
+      from: the final intervention round
+  result:
+    measure_type: mean
+    estimate: 15.92
+    sd: 3.56
+    unit: rubric points of 24
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Means were 16.01 (SD = 4.18) in arm A, 14.59 (SD = 3.89) in arm B, 15.92 (SD = 3.56) in
+    arm C, and 14.60 (SD = 3.86) in arm D
+  source_location: Results 3.2
+- id: transfer-mean-no-ai
+  sample:
+    value: 159
+    unit: participants
+  arm_ref: no-ai
+  outcome:
+    construct: Unaided report writing on a new topic
+    source_language: Transfer performance (primary outcome)
+    measure: Independent report on a new topic of equivalent difficulty, written without AI; six-dimension
+      rubric, mean of three blinded raters
+    scale: 0-24 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Week 6 post-test, immediately after the final intervention round
+    offset:
+      value: 0
+      unit: weeks
+      from: the final intervention round
+  result:
+    measure_type: mean
+    estimate: 14.6
+    sd: 3.86
+    unit: rubric points of 24
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Means were 16.01 (SD = 4.18) in arm A, 14.59 (SD = 3.89) in arm B, 15.92 (SD = 3.56) in
+    arm C, and 14.60 (SD = 3.86) in arm D
+  source_location: Results 3.2
+- id: transfer-arm-by-tendency
+  sample:
+    value: 639
+    unit: participants
+  comparison_ref: across-arms
+  outcome:
+    construct: Unaided report writing on a new topic
+    source_language: Transfer performance (primary outcome)
+    measure: Independent report on a new topic of equivalent difficulty, written without AI; six-dimension
+      rubric, mean of three blinded raters
+    scale: 0-24 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Week 6 post-test, immediately after the final intervention round
+    offset:
+      value: 0
+      unit: weeks
+      from: the final intervention round
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.033
+    statistic: F(3, 629) = 7.25
+    p_value: <0.001
+    model: Arm x centred dependent tendency, with autonomous tendency and baseline ability
+    interpretation: Interaction. At the low end of tendency, having AI draft was worth 3.97 points over
+      writing without AI.
+  moderators:
+    reported:
+    - variable: dependent offloading tendency
+      relationship: The benefit of the AI-drafts arm over no AI shrank as tendency rose and was not distinguishable
+        from zero above 3.45 on the five-point scale; slopes in the other three arms were indistinguishable
+        from zero
+      source_quote: The interaction of arm with dependent offloading tendency was reliable (F(3, 629)
+        = 7.25, p < 0.001, ηp2 = 0.033)
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: 'Students sat in intact classes but class was not retained, so residual correlation
+    within classes is not modelled; the authors say this may make the standard errors too small. Complete
+    cases: 639 of 744 randomised. Tendency was measured, not manipulated.'
+  source_quote: The interaction of arm with dependent offloading tendency was reliable (F(3, 629) = 7.25,
+    p < 0.001, ηp2 = 0.033)
+  source_location: Results 3.4
+- id: tendency-slope-ai-drafts
+  sample:
+    value: 158
+    unit: participants
+  arm_ref: ai-drafts
+  outcome:
+    construct: Unaided report writing on a new topic
+    source_language: Transfer performance (primary outcome)
+    measure: Independent report on a new topic of equivalent difficulty, written without AI; six-dimension
+      rubric, mean of three blinded raters
+    scale: 0-24 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Week 6 post-test, immediately after the final intervention round
+    offset:
+      value: 0
+      unit: weeks
+      from: the final intervention round
+  result:
+    measure_type: regression_coefficient
+    estimate: -1.41
+    ci_lower: -1.97
+    ci_upper: -0.85
+    interval_type: confidence
+    standard_error: 0.28
+    p_value: <0.001
+    unit: transfer points per one-point difference in dependent tendency (1-5)
+    model: Simple slope within the arm, controlling autonomous tendency and baseline ability
+    note: 'Other arms: AI evaluates b = -0.07, p = 0.806; AI revises b = 0.23, p = 0.367; no AI b = -0.10,
+      p = 0.719.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: An association within one arm; tendency was measured, not manipulated.
+  source_quote: a one-point difference in dependent tendency was associated with 1.41 fewer transfer points
+    (95% CI [−1.97, −0.85], p < 0.001)
+  source_location: Results 3.4
+- id: tendency-predicts-reoutsourcing
+  sample:
+    value: 158
+    unit: participants
+  arm_ref: ai-drafts
+  outcome:
+    construct: Handing assigned judgement back to the AI
+    source_language: re-outsourcing ratio
+    measure: Share of a participant’s logged prompts asking the model to make or substitute a judgement;
+      two coders on 20% of prompts, kappa 0.83
+    scale: proportion of prompts
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: logged over the four rounds, Weeks 2-5
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.072
+    ci_lower: 0.054
+    ci_upper: 0.09
+    interval_type: confidence
+    p_value: <0.001
+    unit: proportion of prompts per scale point of dependent tendency
+    note: Mean re-outsourcing in this arm was 0.28.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: the proportion of prompts that re-delegated judgement rose with dependent tendency (b
+    = 0.072 per scale point, 95% CI [0.054, 0.090], p < 0.001)
+  source_location: Results 3.4
+- id: reoutsourcing-transfer-correlation
+  sample:
+    value: 158
+    unit: participants
+  arm_ref: ai-drafts
+  outcome:
+    construct: Unaided report writing on a new topic
+    source_language: Transfer performance (primary outcome)
+    measure: Independent report on a new topic of equivalent difficulty, written without AI; six-dimension
+      rubric, mean of three blinded raters
+    scale: 0-24 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: prompts logged in Weeks 2-5, writing at the Week 6 post-test
+  result:
+    measure_type: correlation
+    estimate: -0.31
+    p_value: <0.001
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: No interval is printed.
+  source_quote: that proportion was itself negatively associated with transfer (r = −0.31, p < 0.001)
+  source_location: Results 3.4
+- id: reoutsourcing-mediation
+  sample:
+    value: 158
+    unit: participants
+  arm_ref: ai-drafts
+  outcome:
+    construct: Unaided report writing on a new topic
+    source_language: Transfer performance (primary outcome)
+    measure: Independent report on a new topic of equivalent difficulty, written without AI; six-dimension
+      rubric, mean of three blinded raters
+    scale: 0-24 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: prompts logged in Weeks 2-5, writing at the Week 6 post-test
+  result:
+    measure_type: other
+    estimate: -0.03
+    ci_lower: -0.4
+    ci_upper: 0.36
+    interval_type: confidence
+    model: Indirect effect of dependent tendency on transfer through the re-outsourcing ratio, bootstrap
+      interval, within the AI-drafts arm
+    interpretation: Not distinguishable from zero. With tendency in the model the ratio did not predict
+      transfer (b = -0.42, p = 0.863); the direct effect of tendency remained (b = -1.40, p < 0.001).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The indirect path was not distinguishable from zero (ab = −0.03, bootstrap 95% CI [−0.40,
+    0.36])
+  source_location: Results 3.4
+- id: peer-review-explanation-drafts-vs-evaluates
+  sample:
+    value: 639
+    unit: participants
+  comparison_ref: drafts-vs-evaluates
+  outcome:
+    construct: 'Peer-review quality: explaining problems'
+    source_language: problem explanation
+    measure: Evaluation of a common sample manuscript within 25 minutes, three blinded raters
+    scale: 0-5
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Week 6 post-test, immediately after the final intervention round
+    offset:
+      value: 0
+      unit: weeks
+      from: the final intervention round
+  result:
+    measure_type: cohens_d
+    estimate: 0.41
+    ci_lower: 0.19
+    ci_upper: 0.63
+    interval_type: confidence
+    p_value: 0.003 (Holm-adjusted)
+    descriptives: M (SD) 2.77 (0.85) vs 2.43 (0.78)
+    note: Identification d = 0.24 [0.02, 0.46], p = 0.139, and suggestion d = 0.26 [0.04, 0.48], p = 0.125,
+      did not survive correction.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: 'Students sat in intact classes but class was not retained, so residual correlation
+    within classes is not modelled; the authors say this may make the standard errors too small. Complete
+    cases: 639 of 744 randomised.'
+  source_quote: Arm A exceeded arm B on problem explanation, d = 0.41 [0.19, 0.63], adjusted p = 0.003
+  source_location: Results 3.3
+- id: peer-review-identification-evaluates-vs-no-ai
+  sample:
+    value: 639
+    unit: participants
+  comparison_ref: evaluates-vs-no-ai
+  outcome:
+    construct: 'Peer-review quality: identifying problems'
+    source_language: problem identification
+    measure: Evaluation of a common sample manuscript within 25 minutes, three blinded raters
+    scale: 0-5
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Week 6 post-test, immediately after the final intervention round
+    offset:
+      value: 0
+      unit: weeks
+      from: the final intervention round
+  result:
+    measure_type: cohens_d
+    estimate: -0.03
+    ci_lower: -0.24
+    ci_upper: 0.19
+    interval_type: confidence
+    descriptives: M (SD) 2.50 (0.75) vs 2.52 (0.86)
+    interpretation: Statistically equivalent against bounds of 0.30 d either way (TOST p = 0.007), as
+      were explanation (d = -0.05) and suggestion (d = 0.04).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: 'Students sat in intact classes but class was not retained, so residual correlation
+    within classes is not modelled; the authors say this may make the standard errors too small. Complete
+    cases: 639 of 744 randomised.'
+  source_quote: 'On problem identification, the two were indistinguishable: d = −0.03 [−0.24, 0.19]'
+  source_location: Results 3.3
+- id: detection-arm-effect
+  sample:
+    value: 639
+    unit: participants
+  comparison_ref: across-arms
+  outcome:
+    construct: Detecting errors in an AI-generated text
+    source_language: error detection
+    measure: Catch rate on 12 errors planted in an AI-generated report of about 1200 words, each with
+      a justification; one blinded scorer
+    scale: proportion of 12
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Week 6 post-test, immediately after the final intervention round
+    offset:
+      value: 0
+      unit: weeks
+      from: the final intervention round
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.048
+    statistic: F(3, 633) = 10.64
+    p_value: <0.001
+    model: Arm effect on catch rate, controlling baseline ability and false positives
+    descriptives: Catch rate 0.612 AI drafts, 0.525 AI evaluates, 0.508 AI revises, 0.511 no AI
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: 'Students sat in intact classes but class was not retained, so residual correlation
+    within classes is not modelled; the authors say this may make the standard errors too small. Complete
+    cases: 639 of 744 randomised. KR-20 of the 12-item instrument was 0.619.'
+  source_quote: Arm affected detection (F(3, 633) = 10.64, p < 0.001, ηp2 = 0.048)
+  source_location: Results 3.5
+- id: detection-drafts-vs-no-ai
+  sample:
+    value: 639
+    unit: participants
+  comparison_ref: drafts-vs-no-ai
+  outcome:
+    construct: Detecting errors in an AI-generated text
+    source_language: error detection
+    measure: Catch rate on 12 errors planted in an AI-generated report of about 1200 words, each with
+      a justification; one blinded scorer
+    scale: proportion of 12
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Week 6 post-test, immediately after the final intervention round
+    offset:
+      value: 0
+      unit: weeks
+      from: the final intervention round
+  result:
+    measure_type: cohens_d
+    estimate: 0.48
+    ci_lower: 0.26
+    ci_upper: 0.7
+    interval_type: confidence
+    p_value: <0.001 (Holm-adjusted)
+    descriptives: catch rate 0.612 vs 0.511
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: 'Students sat in intact classes but class was not retained, so residual correlation
+    within classes is not modelled; the authors say this may make the standard errors too small. Complete
+    cases: 639 of 744 randomised.'
+  source_quote: versus D, d = 0.48 [0.26, 0.70]
+  source_location: Results 3.5
+- id: detection-drafts-vs-revises
+  sample:
+    value: 639
+    unit: participants
+  comparison_ref: drafts-vs-revises
+  outcome:
+    construct: Detecting errors in an AI-generated text
+    source_language: error detection
+    measure: Catch rate on 12 errors planted in an AI-generated report of about 1200 words, each with
+      a justification; one blinded scorer
+    scale: proportion of 12
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Week 6 post-test, immediately after the final intervention round
+    offset:
+      value: 0
+      unit: weeks
+      from: the final intervention round
+  result:
+    measure_type: cohens_d
+    estimate: 0.51
+    ci_lower: 0.28
+    ci_upper: 0.73
+    interval_type: confidence
+    p_value: <0.001 (Holm-adjusted)
+    descriptives: catch rate 0.612 vs 0.508
+    note: 'The same two arms did not differ on transfer: d = 0.02 [-0.20, 0.24], TOST p = 0.007.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: 'Students sat in intact classes but class was not retained, so residual correlation
+    within classes is not modelled; the authors say this may make the standard errors too small. Complete
+    cases: 639 of 744 randomised.'
+  source_quote: versus C, d = 0.51 [0.28, 0.73]
+  source_location: Results 3.5
+- id: detection-revises-vs-no-ai
+  sample:
+    value: 639
+    unit: participants
+  comparison_ref: revises-vs-no-ai
+  outcome:
+    construct: Detecting errors in an AI-generated text
+    source_language: error detection
+    measure: Catch rate on 12 errors planted in an AI-generated report of about 1200 words, each with
+      a justification; one blinded scorer
+    scale: proportion of 12
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Week 6 post-test, immediately after the final intervention round
+    offset:
+      value: 0
+      unit: weeks
+      from: the final intervention round
+  result:
+    measure_type: cohens_d
+    estimate: -0.02
+    ci_lower: -0.24
+    ci_upper: 0.2
+    interval_type: confidence
+    p_value: 1.000 (Holm-adjusted)
+    interpretation: Statistically equivalent to no AI (TOST p = 0.006)
+    note: The text prints the same contrast as d = -0.015.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: 'Students sat in intact classes but class was not retained, so residual correlation
+    within classes is not modelled; the authors say this may make the standard errors too small. Complete
+    cases: 639 of 744 randomised.'
+  source_quote: "C vs. D\t−0.02 [−0.24, 0.20]\t1.000\t0.006 (equivalent)"
+  source_location: Table 6b
+- id: tendency-predicts-detection
+  sample:
+    value: 639
+    unit: participants
+  comparison_ref: none-assoc
+  outcome:
+    construct: Detecting errors in an AI-generated text
+    source_language: error detection
+    measure: Catch rate on 12 errors planted in an AI-generated report of about 1200 words, each with
+      a justification; one blinded scorer
+    scale: proportion of 12
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Week 6 post-test, immediately after the final intervention round
+    offset:
+      value: 0
+      unit: weeks
+      from: the final intervention round
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.042
+    ci_lower: -0.057
+    ci_upper: -0.027
+    interval_type: confidence
+    standard_error: 0.008
+    p_value: <0.001
+    unit: catch rate (proportion of 12) per scale point of dependent tendency
+    model: Controls baseline writing ability and false-positive rate
+    note: Autonomous tendency (b = -0.004, p = 0.610) and metacognitive monitoring (b = 0.007, p = 0.571)
+      did not predict it.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Dependent tendency predicted lower detection (b = −0.042 per scale point, 95% CI [−0.057,
+    −0.027], p < 0.001)
+  source_location: Results 3.5
+- id: satisfaction-detection-correlation
+  sample:
+    value: 639
+    unit: participants
+  comparison_ref: none-assoc
+  outcome:
+    construct: Detecting errors in an AI-generated text
+    source_language: error detection
+    measure: Catch rate on 12 errors planted in an AI-generated report of about 1200 words, each with
+      a justification; one blinded scorer
+    scale: proportion of 12
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Week 6 post-test, immediately after the final intervention round
+    offset:
+      value: 0
+      unit: weeks
+      from: the final intervention round
+  result:
+    measure_type: correlation
+    estimate: 0.015
+    ci_lower: -0.063
+    ci_upper: 0.092
+    interval_type: confidence
+    interpretation: Equivalent to zero against bounds of 0.10 either way (TOST p = 0.016)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The catch rate was uncorrelated with immediate satisfaction with their own output (r =
+    0.015, 95% CI [−0.063, 0.092])
+  source_location: Results 3.5
+- id: site-b-transfer-drafts-vs-evaluates
+  sample:
+    value: 109
+    unit: participants
+  comparison_ref: drafts-vs-evaluates
+  outcome:
+    construct: Unaided report writing on a new topic
+    source_language: Transfer performance (primary outcome)
+    measure: Independent report on a new topic of equivalent difficulty, written without AI; six-dimension
+      rubric, mean of three blinded raters
+    scale: 0-24 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Week 6 post-test, immediately after the final intervention round
+    offset:
+      value: 0
+      unit: weeks
+      from: the final intervention round
+  result:
+    measure_type: cohens_d
+    estimate: 0.54
+    ci_lower: 0.08
+    ci_upper: 1.0
+    interval_type: confidence
+    descriptives: M (SD) 16.60 (3.96) vs 14.67 (3.13)
+    note: 'Omnibus arm test at Site B: F(2, 101) = 2.85, p = 0.063.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Site B, the reduced three-arm replication. The sample given is all 109 completers
+    across its three arms; completers per arm are not printed as counts.
+  source_quote: providing d = 0.54 [0.08, 1.00] for A versus B and d = 0.49 [0.01, 0.96] for A versus
+    D
+  source_location: Results 3.6
+- id: site-b-transfer-drafts-vs-no-ai
+  sample:
+    value: 109
+    unit: participants
+  comparison_ref: drafts-vs-no-ai
+  outcome:
+    construct: Unaided report writing on a new topic
+    source_language: Transfer performance (primary outcome)
+    measure: Independent report on a new topic of equivalent difficulty, written without AI; six-dimension
+      rubric, mean of three blinded raters
+    scale: 0-24 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Week 6 post-test, immediately after the final intervention round
+    offset:
+      value: 0
+      unit: weeks
+      from: the final intervention round
+  result:
+    measure_type: cohens_d
+    estimate: 0.49
+    ci_lower: 0.01
+    ci_upper: 0.96
+    interval_type: confidence
+    descriptives: M (SD) 16.60 (3.96) vs 14.59 (4.27)
+    note: The arm x tendency interaction was not significant at Site B, F(2, 101) = 0.98, p = 0.378; the
+      authors call it inconclusive given about 35 per arm.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Site B, the reduced three-arm replication. The sample given is all 109 completers
+    across its three arms; completers per arm are not printed as counts.
+  source_quote: providing d = 0.54 [0.08, 1.00] for A versus B and d = 0.49 [0.01, 0.96] for A versus
+    D
+  source_location: Results 3.6
+not_yet_extracted:
+- 'Detection by error type (exploratory): d for AI drafts vs no AI 0.51 fabricated citation, 0.23 logical
+  fallacy, 0.34 evidence-conclusion mismatch.'
+- Remaining peer-review contrasts (Table 4) and the multivariate test, Wilks 0.967, F(9, 1538.3) = 2.39,
+  p = 0.011.
+- 'Detection, AI drafts vs AI evaluates: d = 0.42 [0.20, 0.65]; AI evaluates vs AI revises d = 0.09.'
+- Self-rated quality with transfer r = 0.100, p = 0.012; with catch rate r = 0.080, gone after adjustment.
+- Sensitivity to missing data (Table 2), exploratory pooled two-site analysis and rater reliabilities
+  (Appendix B).

@@ -13,6 +13,30 @@
         [
           "self-directed-iep-increases-student-participation",
           "+"
+        ],
+        [
+          "family-involved-sdlmi-improves-goal-attainment",
+          "+"
+        ],
+        [
+          "students-exceeded-teacher-gas-expectations",
+          "+"
+        ],
+        [
+          "sdlmi-self-determination-rating-increases",
+          "+"
+        ],
+        [
+          "sdlmi-goal-attainment-scaling-outcomes",
+          "~"
+        ],
+        [
+          "self-determination-instruction-increased-targeted-skill-capacity",
+          "+"
+        ],
+        [
+          "problem-solving-instruction-increases-target-behaviors-developmental-disabilities",
+          "+"
         ]
       ]
     },
@@ -31,6 +55,268 @@
         [
           "retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration",
           "-"
+        ],
+        [
+          "mnemonic-instruction-science-facts-recall-ld",
+          "+"
+        ],
+        [
+          "mnemonic-instruction-social-studies-recall-ld",
+          "+"
+        ],
+        [
+          "mnemonic-instruction-mid-recall",
+          "+"
+        ],
+        [
+          "keyword-strategy-improves-science-concepts-sld",
+          "+"
+        ],
+        [
+          "keyword-strategy-gains-retained-six-weeks",
+          "+"
+        ],
+        [
+          "keyword-mnemonic-imposed-vs-induced",
+          "+"
+        ],
+        [
+          "mnemonic-instruction-science-ebd",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "reading-interventions-large-trained-reading-effect-id",
+      "question": "Does teaching reading directly improve the reading of students with intellectual disabilities?",
+      "members": [
+        [
+          "phonics-large-effect-decoding-intellectual-disability",
+          "+"
+        ],
+        [
+          "evidence-based-strategies-shared-reading-id",
+          "+"
+        ],
+        [
+          "rr-intervention-increases-cwpm-trained-texts-id",
+          "+"
+        ],
+        [
+          "rr-epm-accuracy-small-or-null-generalization",
+          "~"
+        ],
+        [
+          "researcher-designed-tests-larger-effects-than-standardized",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "inclusion-general-no-increase-or-decrease-learning-psychosocial",
+      "question": "Does placing children with special educational needs in inclusive rather than segregated settings change their learning and psychosocial adjustment?",
+      "members": [
+        [
+          "inclusion-math-outcomes-smd-005-nonsignificant",
+          "+"
+        ],
+        [
+          "inclusion-language-literacy-smd-004-nonsignificant",
+          "+"
+        ],
+        [
+          "inclusion-psychosocial-adjustment-smd-020-nonsignificant",
+          "~"
+        ],
+        [
+          "prior-inclusion-reviews-equivocal-wang-baker-033",
+          "~"
+        ],
+        [
+          "inclusion-effects-heterogeneous-moderator-analyses-inconclusive",
+          "~"
+        ],
+        [
+          "inclusion-evidence-low-quality-serious-risk-of-bias",
+          "~"
+        ],
+        [
+          "inclusive-preschool-benefits-reduced-identification",
+          "~"
+        ],
+        [
+          "capacity-opportunity-empowerment-predict-self-determination-not-inclusion",
+          "+"
+        ],
+        [
+          "cars-matched-pairs-inclusive-outperform-segregated",
+          "-"
+        ],
+        [
+          "ci-regression-predictors-of-outcomes",
+          "~"
+        ],
+        [
+          "nps-placements-costlier-lower-growth",
+          "-"
+        ],
+        [
+          "italy-complete-inclusion-social-abilities",
+          "+"
+        ],
+        [
+          "inclusion-peers-not-harmed-sen-outcomes-inconsistent",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "aac-interventions-moderately-large-effects-asd-id",
+      "question": "Do signs, picture systems or speech devices improve communication for learners who speak little?",
+      "members": [
+        [
+          "aided-aac-large-effects-asd-single-case-meta-analysis",
+          "+"
+        ],
+        [
+          "aac-positive-all-outcomes-communication-skills-greater",
+          "+"
+        ],
+        [
+          "sgd-first-greater-tscu-week-24",
+          "+"
+        ],
+        [
+          "late-sgd-augmentation-not-superior-intensification",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "aided-vs-unaided-aac-no-significant-difference",
+      "question": "Does it matter whether a learner is taught manual signs, picture exchange or a speech device?",
+      "members": [
+        [
+          "aided-systems-advantage-over-manual-signs",
+          "~"
+        ],
+        [
+          "no-consistent-pe-vs-sgd-effectiveness-differences",
+          "+"
+        ],
+        [
+          "pecs-sgd-larger-than-other-picture-based-systems",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "mobile-devices-very-effective-id-mean-pnd-91-8",
+      "question": "Does teaching with a phone, tablet or computer help people with intellectual disabilities learn skills?",
+      "members": [
+        [
+          "ds-posttest-tema3-higher-control",
+          "+"
+        ],
+        [
+          "vrg-id-memory-self-control-gains",
+          "+"
+        ],
+        [
+          "computer-instruction-prompting-independent-living-hypothesis",
+          "~"
+        ],
+        [
+          "tool-access-alone-insufficient-editing",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "motion-recognition-intervention-tgmd3-total-large-effect",
+      "question": "Do planned exercise programmes improve the movement skills of people with intellectual disabilities?",
+      "members": [
+        [
+          "life-kinetik-bilateral-coordination-mid-improvement",
+          "+"
+        ],
+        [
+          "kin-ball-program-improves-physical-fitness-intellectual-disabilities",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "peer-tutoring-improves-achievement",
+      "question": "Does structured peer tutoring, a paired form of cooperative work, raise achievement, and does its structure matter?",
+      "members": [
+        [
+          "structured-peer-tutoring-outperforms-unstructured",
+          "+"
+        ],
+        [
+          "peer-tutoring-response-groups-positive-eld-effects",
+          "+"
+        ],
+        [
+          "cross-level-peer-tutoring-null-oral-proficiency",
+          "~"
+        ],
+        [
+          "peer-assisted-learning-improves-achievement",
+          "+"
+        ],
+        [
+          "pll-moderate-positive-effect-cognitive-achievement",
+          "+"
+        ],
+        [
+          "peer-tutoring-knowledge-level-achievement",
+          "+"
+        ],
+        [
+          "peer-tutoring-audio-prompting-vocabulary-gains",
+          "+"
+        ],
+        [
+          "near-peer-addition-improves-osce-total-score",
+          "+"
+        ],
+        [
+          "peer-tutoring-effective-ebd",
+          "+"
+        ],
+        [
+          "paired-reading-no-impact-overall-reading-ability",
+          "-"
+        ],
+        [
+          "peer-tutoring-final-grade-advantage",
+          "~"
+        ],
+        [
+          "cross-age-tutoring-positive-academic-effects-both-roles",
+          "+"
+        ],
+        [
+          "peer-tutoring-biology-posttest-achievement",
+          "+"
+        ],
+        [
+          "peer-teaching-improves-math-achievement-undergraduate-oman",
+          "+"
+        ],
+        [
+          "peer-tutoring-higher-nursing-research-knowledge-oman",
+          "+"
+        ],
+        [
+          "peer-support-raises-low-achievers-english-posttest",
+          "+"
+        ],
+        [
+          "peer-tutoring-disability-status-moderator",
+          "~"
         ]
       ]
     }

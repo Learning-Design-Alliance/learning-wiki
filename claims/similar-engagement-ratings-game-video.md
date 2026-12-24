@@ -43,8 +43,9 @@ Five-point Likert user-experience ratings (motivation, fun, interactivity, engag
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Game-based learning in primary and early secondary STEM education shows moderate positive effects on cognition, motivation, and behaviour compared to traditional classrooms](games-stem-moderate-positive-effects-cognition-motivation-behaviour.md) — the general claim this finding bears on, with the studies behind it
 - [In a pilot fNIRS study, the game-based learning group showed descriptively higher overall prefrontal ∆HbO than the video group, with no statistically significant difference](gbl-higher-pfc-hbo-pilot-fnirs.md) — related
 - [Students rated the game positively, most often citing fun/interactive features, visuals, and new information learned](losing-the-lake-positive-student-feedback.md) — related
 - [Four of six activity groups are rated better in multimedia format, but quizzes and picture descriptions are rated equally across formats](activity-format-moderates-motivational-ratings.md) — related

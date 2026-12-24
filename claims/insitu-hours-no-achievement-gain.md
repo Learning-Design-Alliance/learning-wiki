@@ -44,6 +44,7 @@ Comparison of the two conditions in the quasi-experiment: the applied experience
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Pre-service biology teachers who taught in a school as part of the Plan–Teach–Reflect Cycle gained more pPCK than a self-selected group that gave oral presentations of lesson plans instead](teach-component-strengthens-ppck-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Pre-service teachers in an embedded-design inclusive education course recorded significantly higher pedagogical content knowledge posttest scores than peers in an applied-experience condition](embedded-design-higher-pck-posttest.md) — related

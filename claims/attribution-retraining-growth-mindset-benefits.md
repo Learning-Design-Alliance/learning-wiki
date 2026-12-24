@@ -41,6 +41,19 @@ The review reports school-based attribution and mind-set intervention research; 
 
 > "In school-based interventions, training students to endorse the notion that everyone can learn with effort and the right strategies, or to think about academic successes as control- lable and academic failures as unstable, is beneficial for attri- butions, emotion, persistence, and performance"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching learners to put failure down to things they can change improve motivation and results?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (3 review, 1 causal), `q1`–`q2`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Linnenbrink-Garcia et al. 2016](https://doi.org/10.1177/2372732216644450) | q2 · review · r2 | i? | this claim |
+| [Shan Li 2026](https://doi.org/10.1007/s10648-025-10114-3) | q2 · review · r2 | i? | [Attribution reframing interventions improved outcomes for struggling students (review-repo](attribution-reframing-improves-struggling-student-outcomes.md) (supports) |
+| [Paul 2016](https://doi.org/10.1016/j.ijer.2016.05.011) | q2 · review · r2 | i3 | [Reading comprehension strategy instruction with attribution retraining produced large effe](strategy-instruction-attribution-retraining-large-effects.md) (supports) |
+| [Meshesha Yeshitla Meaza 2026](https://doi.org/10.1186/s40359-026-04357-0) | q1 · causal · r1 | i2 | [Grade 10 students showed significant pre-to-post changes in the intended direction on near](intervention-improves-attributions-self-regulation-motivation.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

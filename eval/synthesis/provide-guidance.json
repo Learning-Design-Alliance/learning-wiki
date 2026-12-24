@@ -141,6 +141,10 @@
         [
           "agent-enacted-conflict-shifts-design-thinking",
           "-"
+        ],
+        [
+          "diy-digital-learning-hits-wall",
+          "+"
         ]
       ]
     },
@@ -255,6 +259,38 @@
         [
           "chatgpt-hint-error-rate-self-consistency",
           "~"
+        ],
+        [
+          "contingency-by-working-time-interaction-achievement",
+          "~"
+        ],
+        [
+          "knowledge-assignment-null-contingency-effects",
+          "-"
+        ],
+        [
+          "adaptive-icap-scaffolding-improves-posttest-logic-tutor",
+          "+"
+        ],
+        [
+          "dynamic-scaffolding-stronger-writing-effects",
+          "+"
+        ],
+        [
+          "adaptive-vs-nonadaptive-scaffolding-no-differences-gbl",
+          "-"
+        ],
+        [
+          "system-control-not-superior-transfer",
+          "-"
+        ],
+        [
+          "contingent-instruction-no-outcome-advantage-replication",
+          "-"
+        ],
+        [
+          "tutor-accuracy-no-posttest-association",
+          "-"
         ]
       ]
     },
@@ -317,6 +353,34 @@
         [
           "expertise-reversal-writing-journal-prompts-fading",
           "+"
+        ],
+        [
+          "scaffolding-customization-fading-adding-highest",
+          "+"
+        ],
+        [
+          "adaptive-fading-lab-delayed-transfer-advantage",
+          "+"
+        ],
+        [
+          "fading-out-prompts-beat-permanent-prompts",
+          "+"
+        ],
+        [
+          "within-teacher-performance-trajectories-as-scaffolds-faded",
+          "~"
+        ],
+        [
+          "fading-pace-effect-depends-on-prior-knowledge",
+          "~"
+        ],
+        [
+          "fading-collaborative-argumentation-mixed-results",
+          "~"
+        ],
+        [
+          "fading-external-scripts-mixed-effects",
+          "~"
         ]
       ]
     },
@@ -471,6 +535,34 @@
         [
           "audience-prior-knowledge-determines-information-density",
           "+"
+        ],
+        [
+          "high-prior-knowledge-learners-benefit-from-low-assistance",
+          "+"
+        ],
+        [
+          "expertise-reversal-redundancy-retention",
+          "+"
+        ],
+        [
+          "year6-auditory-only-transfer-advantage-magnetism",
+          "+"
+        ],
+        [
+          "no-expertise-reversal-context",
+          "-"
+        ],
+        [
+          "ivr-signaling-prior-knowledge-cognitive-load-interaction",
+          "+"
+        ],
+        [
+          "full-width-spaces-stronger-facilitation-low-proficiency-readers",
+          "~"
+        ],
+        [
+          "ivr-signaling-interaction-null-motivation-performance",
+          "-"
         ]
       ]
     }

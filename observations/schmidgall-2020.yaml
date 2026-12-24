@@ -1,0 +1,752 @@
+# Schmidgall, Scheiter & Eitel (2020): tablet-based drawing with and without support, while
+# learning from a text. One laboratory experiment, four randomised groups of 39.
+#
+# The abstract says all three drawing conditions beat control on transfer. The post-hoc
+# tests do not show that for global support (all ps > 0.19); the results section is followed.
+#
+# Table 1 prints one row per group with the columns run together, so the quote for a mean is
+# the start of the row: n, recognition M and SD, transfer M and SD. The second n in each row
+# (39, 39, 37, 38) sits beside the drawing test, whose analysis had 153 participants.
+# Means not given an observation of their own are in the descriptives of the omnibus tests.
+
+schema_version: 2
+
+study:
+  key: schmidgall-2020
+  citation: Schmidgall, S. P., Scheiter, K., & Eitel, A. (2020). Can we further improve tablet-based drawing
+    to enhance learning? An empirical test of two types of support. Instructional Science, 48, 453–474.
+  doi: 10.1007/s11251-020-09513-6
+  design:
+    family: randomized-controlled-trial
+    design_detail: One-factorial between-subjects laboratory experiment; participants randomly assigned
+      to one of four conditions (read only, unsupported drawing, drawing with global support, drawing
+      with local support). Sample size set by an a priori power analysis.
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: drawing-no-recognition-benefit-local-worse
+    bearing: supports
+    anchor: steffen-p-schmidgall-2020
+  - claim: drawing-outperforms-control-transfer
+    bearing: supports
+    anchor: steffen-p-schmidgall-2020
+  - claim: drawing-support-did-not-increase-quality
+    bearing: supports
+    anchor: steffen-p-schmidgall-2020
+  - claim: drawing-support-increased-perceived-difficulty
+    bearing: supports
+    anchor: steffen-p-schmidgall-2020
+
+evidence_base:
+  unit: participants
+  size:
+    value: 156
+    unit: participants
+  additional_sizes:
+    - value: 157
+      unit: participants
+      note: recruited; one was excluded for insufficient German
+    - value: 153
+      unit: participants
+      note: analysed on the drawing test; three left before it (two global support, one local support)
+  population:
+    description: Undergraduates at a university in southern Germany (119 of 156 female), paid 12 euros
+      or given course credit; biology, medicine, physics and sports science majors were excluded as likely
+      to know the content.
+    age_or_stage: Undergraduates
+    age:
+      unit: years
+      mean: 21.58
+      sd: 2.94
+  context:
+    setting: Laboratory sessions of up to five participants in semiprivate cubicles, on tablet computers.
+    content: 'Biomechanics of human swimming: a 983-word German text in nine paragraphs, one per page.'
+  arms:
+    - id: control
+      description: Read the text on a tablet, identified the key concepts and reread passages not understood;
+        no drawing.
+      size:
+        value: 39
+        unit: participants
+    - id: no-support
+      description: Read the text and made a free-hand drawing for each of the nine paragraphs on a blank
+        area beside it.
+      size:
+        value: 39
+        unit: participants
+      elements:
+        - term: learner-generated representational drawing
+    - id: global-support
+      description: Read the text and completed a pre-given partial drawing (background) for each paragraph.
+      size:
+        value: 39
+        unit: participants
+      elements:
+        - term: learner-generated representational drawing
+        - term: pre-given drawing background
+    - id: local-support
+      description: Read the text and built each drawing by dragging objects and labels, including distractors,
+        from two boxes onto a blank canvas; no lines were drawn.
+      size:
+        value: 39
+        unit: participants
+      elements:
+        - term: learner-generated representational drawing
+        - term: pre-given elements and labels with distractors
+      implementation_notes:
+        - Run on a Windows tablet (Surface Pro 2), the other arms on an iPad 4.
+        - No feedback on whether the chosen objects or labels were correct.
+
+comparisons:
+  - id: drawing-conditions-vs-control
+    kind: between-groups
+    index_arm:
+      - no-support
+      - global-support
+      - local-support
+    reference_arm: control
+    description: Omnibus test over the four conditions, with the pairwise comparisons against reading
+      only.
+  - id: local-vs-no-support
+    kind: between-groups
+    index_arm: local-support
+    reference_arm: no-support
+    description: Drawing with local support against unsupported drawing.
+  - id: support-vs-no-support
+    kind: between-groups
+    index_arm:
+      - global-support
+      - local-support
+    reference_arm: no-support
+    description: Omnibus test over the three drawing conditions, with pairwise comparisons.
+  - id: within-sample-association
+    kind: none
+    description: Correlation across participants; no contrast of conditions.
+
+observations:
+  - id: transfer-omnibus
+    sample:
+      value: 156
+      unit: participants
+    comparison_ref: drawing-conditions-vs-control
+    outcome:
+      construct: Transfer of learned principles
+      source_language: transfer performance
+      measure: Nine multiple-choice items applying the text's principles to new contexts
+      scale: percent correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediate posttest, after the self-paced learning episode
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.05
+      statistic: F(3,151) = 2.69, MSE = 371.58
+      p_value: < 0.05
+      model: ANCOVA, condition between subjects, prior knowledge as covariate
+      descriptives: control 41.03 (SD 17.69); no support 51.85 (18.96); global support 46.15 (19.17);
+        local support 51.28 (20.96)
+      interpretation: Unsupported drawing (SE = 4.37, p = 0.02) and local support (SE = 4.37, p = 0.02)
+        beat control; global support did not differ from any other condition (all ps > 0.19).
+      note: The abstract says all three drawing conditions scored better than control on transfer; this
+        test does not show it for global support.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Experimental conditions differed statistically significantly, F(3,151) = 2.69, MSE =
+      371.58, p < 0.05, partial η2 = 0.05.
+    source_location: Results, Assessments of higher-order knowledge, p. 466
+  - id: transfer-local-vs-no-support-null
+    comparison_ref: local-vs-no-support
+    outcome:
+      construct: Transfer of learned principles
+      source_language: transfer performance
+      measure: Nine multiple-choice items applying the text's principles to new contexts
+      scale: percent correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediate posttest, after the self-paced learning episode
+    result:
+      measure_type: other
+      standard_error: 4.37
+      p_value: '0.90'
+      model: Post-hoc multiple comparison after the ANCOVA
+      descriptives: local support 51.28 (SD 20.96); no support 51.85 (18.96)
+      interpretation: 'No difference: local support added nothing to unsupported drawing.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: The no support and local support conditions did not differ significantly (SE = 4.37,
+      p = 0.90).
+    source_location: Results, Assessments of higher-order knowledge, p. 466
+  - id: transfer-mean-control
+    sample:
+      value: 39
+      unit: participants
+    arm_ref: control
+    outcome:
+      construct: Transfer of learned principles
+      source_language: transfer performance
+      measure: Nine multiple-choice items applying the text's principles to new contexts
+      scale: percent correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediate posttest, after the self-paced learning episode
+    result:
+      measure_type: mean
+      estimate: 41.03
+      sd: 17.69
+      unit: percent correct
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Control 39 74.36 12.99 41.03 17.69
+    source_location: Table 1, p. 465
+  - id: transfer-mean-no-support
+    sample:
+      value: 39
+      unit: participants
+    arm_ref: no-support
+    outcome:
+      construct: Transfer of learned principles
+      source_language: transfer performance
+      measure: Nine multiple-choice items applying the text's principles to new contexts
+      scale: percent correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediate posttest, after the self-paced learning episode
+    result:
+      measure_type: mean
+      estimate: 51.85
+      sd: 18.96
+      unit: percent correct
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: No support 39 68.08 12.33 51.85* 18.96
+    source_location: Table 1, p. 465
+  - id: transfer-mean-global-support
+    sample:
+      value: 39
+      unit: participants
+    arm_ref: global-support
+    outcome:
+      construct: Transfer of learned principles
+      source_language: transfer performance
+      measure: Nine multiple-choice items applying the text's principles to new contexts
+      scale: percent correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediate posttest, after the self-paced learning episode
+    result:
+      measure_type: mean
+      estimate: 46.15
+      sd: 19.17
+      unit: percent correct
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Global support 39 71.28 13.11 46.15 19.17
+    source_location: Table 1, p. 465
+  - id: transfer-mean-local-support
+    sample:
+      value: 39
+      unit: participants
+    arm_ref: local-support
+    outcome:
+      construct: Transfer of learned principles
+      source_language: transfer performance
+      measure: Nine multiple-choice items applying the text's principles to new contexts
+      scale: percent correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediate posttest, after the self-paced learning episode
+    result:
+      measure_type: mean
+      estimate: 51.28
+      sd: 20.96
+      unit: percent correct
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Local support 39 65.13* 14.35 51.28* 20.96
+    source_location: Table 1, p. 465
+  - id: drawing-test-omnibus
+    sample:
+      value: 153
+      unit: participants
+    comparison_ref: drawing-conditions-vs-control
+    outcome:
+      construct: Visuo-spatial knowledge of the content
+      source_language: drawing test performance
+      measure: Four items answered by drawing, completing or labelling; maximum 13 points
+      scale: percent correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediate posttest, after the self-paced learning episode
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.06
+      statistic: F(3,148) = 2.88, MSE = 398.49
+      p_value: < 0.05
+      model: ANCOVA, condition between subjects, prior knowledge as covariate
+      descriptives: control 37.96 (SD 20.10); no support 47.54 (22.83); global support 49.17 (19.16);
+        local support 49.52 (17.22)
+      interpretation: No support (SE = 4.52, p = 0.03), global support (SE = 4.58, p = 0.02) and local
+        support (SE = 4.55, p = 0.01) all beat control and did not differ from one another (all ps > 0.68).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The outcome is itself a drawing task, so it is close to what the drawing conditions
+      practised.
+    source_quote: the experimental conditions differed statistically significantly, F(3,148) = 2.88, MSE
+      = 398.49, p < 0.05, partial η2 = 0.06.
+    source_location: Results, p. 467
+  - id: recognition-omnibus
+    sample:
+      value: 156
+      unit: participants
+    comparison_ref: drawing-conditions-vs-control
+    outcome:
+      construct: Recognition of text content
+      source_language: recognition performance
+      measure: 20 verification items (right / wrong / I don't know), the same items as the prior knowledge
+        test
+      scale: percent correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediate posttest, after the self-paced learning episode
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.07
+      statistic: F(3,151) = 3.56, MSE = 174.79
+      p_value: < 0.05
+      model: ANCOVA, condition between subjects, prior knowledge as covariate
+      descriptives: control 74.36 (SD 12.99); no support 68.08 (12.33); global support 71.28 (13.11);
+        local support 65.13 (14.35)
+      interpretation: Control scored higher than local support (SE = 2.99, p = 0.01); all other differences
+        were not significant (all ps > 0.23).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: F(3,151) = 3.56, MSE = 174.79, p < 0.05, partial η2 = 0.07.
+    source_location: Results, Assessments of lower-order knowledge, p. 466
+  - id: recognition-mean-control
+    sample:
+      value: 39
+      unit: participants
+    arm_ref: control
+    outcome:
+      construct: Recognition of text content
+      source_language: recognition performance
+      measure: 20 verification items (right / wrong / I don't know), the same items as the prior knowledge
+        test
+      scale: percent correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediate posttest, after the self-paced learning episode
+    result:
+      measure_type: mean
+      estimate: 74.36
+      sd: 12.99
+      unit: percent correct
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Control 39 74.36 12.99 41.03 17.69
+    source_location: Table 1, p. 465
+  - id: recognition-mean-local-support
+    sample:
+      value: 39
+      unit: participants
+    arm_ref: local-support
+    outcome:
+      construct: Recognition of text content
+      source_language: recognition performance
+      measure: 20 verification items (right / wrong / I don't know), the same items as the prior knowledge
+        test
+      scale: percent correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediate posttest, after the self-paced learning episode
+    result:
+      measure_type: mean
+      estimate: 65.13
+      sd: 14.35
+      unit: percent correct
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Local support 39 65.13* 14.35 51.28* 20.96
+    source_location: Table 1, p. 465
+  - id: drawing-quality-omnibus
+    comparison_ref: support-vs-no-support
+    outcome:
+      construct: Accuracy of drawings made while learning
+      source_language: drawing quality
+      measure: One point per correctly drawn main concept unit over nine drawings, maximum 76
+      scale: percent correct
+      direction: higher-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the learning episode
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.35
+      statistic: F(2,114) = 31.26, MSE = 131.49
+      p_value: < 0.001
+      model: ANOVA, condition between subjects
+      descriptives: no support 36.00 (SD 11.80); global support 33.05 (13.83); local support 16.93 (8.00)
+      interpretation: Local support gave less accurate drawings than no support (SE = 2.60, p < 0.001)
+        and than global support (SE = 2.60, p < 0.001); no support and global support did not differ (p
+        = 0.77).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: drawing quality differed significantly between conditions, F(2,114) = 31.26, MSE = 131.49,
+      p < 0.001, partial η2 = 0.35.
+    source_location: Results, Effects of drawing support, p. 467
+  - id: drawing-quality-mean-no-support
+    sample:
+      value: 39
+      unit: participants
+    arm_ref: no-support
+    outcome:
+      construct: Accuracy of drawings made while learning
+      source_language: drawing quality
+      measure: One point per correctly drawn main concept unit over nine drawings, maximum 76
+      scale: percent correct
+      direction: higher-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the learning episode
+    result:
+      measure_type: mean
+      estimate: 36.0
+      sd: 11.8
+      unit: percent correct
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: the no support condition (M = 36.00%, SD = 11.80)
+    source_location: Results, Effects of drawing support, p. 467
+  - id: drawing-quality-mean-global-support
+    sample:
+      value: 39
+      unit: participants
+    arm_ref: global-support
+    outcome:
+      construct: Accuracy of drawings made while learning
+      source_language: drawing quality
+      measure: One point per correctly drawn main concept unit over nine drawings, maximum 76
+      scale: percent correct
+      direction: higher-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the learning episode
+    result:
+      measure_type: mean
+      estimate: 33.05
+      sd: 13.83
+      unit: percent correct
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: The global support condition (M = 33.05%, SD = 13.83)
+    source_location: Results, Effects of drawing support, p. 467
+  - id: drawing-quality-mean-local-support
+    sample:
+      value: 39
+      unit: participants
+    arm_ref: local-support
+    outcome:
+      construct: Accuracy of drawings made while learning
+      source_language: drawing quality
+      measure: One point per correctly drawn main concept unit over nine drawings, maximum 76
+      scale: percent correct
+      direction: higher-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the learning episode
+    result:
+      measure_type: mean
+      estimate: 16.93
+      sd: 8.0
+      unit: percent correct
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: (M = 16.93%, SD = 8.00, SE = 2.60 p < 0.001)
+    source_location: Results, Effects of drawing support, p. 467
+  - id: perceived-difficulty-omnibus
+    sample:
+      value: 156
+      unit: participants
+    comparison_ref: drawing-conditions-vs-control
+    outcome:
+      construct: Perceived difficulty (extraneous cognitive load)
+      source_language: perceived difficulty
+      measure: Three self-report items rated on a 7-point scale from very easy to very difficult
+      scale: mean rating, 0-6
+      direction: lower-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Rated straight after the learning episode
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.1
+      statistic: F(3,151) = 5.29, MSE = 1.61
+      p_value: < 0.01
+      model: ANCOVA, condition between subjects, prior knowledge as covariate
+      descriptives: control 2.37 (SD 1.28); no support 2.71 (1.20); global support 3.26 (1.08); local
+        support 3.03 (1.06)
+      interpretation: Control was rated easier than global support (SE = 0.29, p < 0.001) and local support
+        (SE = 0.29, p = 0.02); no support was rated easier than global support (SE = 0.29, p = 0.01).
+        All other differences were not significant (all ps > 0.17), local against no support among them.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: F(3,151) = 5.29, MSE = 1.61, p < 0.01, partial η2 = 0.10.
+    source_location: Results, Does drawing support lower perceived difficulty?, p. 468
+  - id: quality-recognition-r
+    comparison_ref: within-sample-association
+    outcome:
+      construct: Recognition of text content
+      source_language: recognition performance
+      measure: 20 verification items (right / wrong / I don't know), the same items as the prior knowledge
+        test
+      scale: percent correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediate posttest, after the self-paced learning episode
+    result:
+      measure_type: correlation
+      estimate: 0.42
+      p_value: < 0.001
+      interpretation: More accurate drawings went with higher scores, across the three drawing conditions.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: drawing quality was positively associated with better performance in the recognition
+      (r = 0.42, p < 0.001), transfer (r = 0.21, p < 0.05), and drawing test (r = 0.28, p < 0.01).
+    source_location: Results, Is there a prognostic drawing effect?, p. 467
+  - id: quality-transfer-r
+    comparison_ref: within-sample-association
+    outcome:
+      construct: Transfer of learned principles
+      source_language: transfer performance
+      measure: Nine multiple-choice items applying the text's principles to new contexts
+      scale: percent correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediate posttest, after the self-paced learning episode
+    result:
+      measure_type: correlation
+      estimate: 0.21
+      p_value: < 0.05
+      interpretation: More accurate drawings went with higher scores, across the three drawing conditions.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: drawing quality was positively associated with better performance in the recognition
+      (r = 0.42, p < 0.001), transfer (r = 0.21, p < 0.05), and drawing test (r = 0.28, p < 0.01).
+    source_location: Results, Is there a prognostic drawing effect?, p. 467
+  - id: quality-drawing-test-r
+    comparison_ref: within-sample-association
+    outcome:
+      construct: Visuo-spatial knowledge of the content
+      source_language: drawing test performance
+      measure: Four items answered by drawing, completing or labelling; maximum 13 points
+      scale: percent correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediate posttest, after the self-paced learning episode
+    result:
+      measure_type: correlation
+      estimate: 0.28
+      p_value: < 0.01
+      interpretation: More accurate drawings went with higher scores, across the three drawing conditions.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: drawing quality was positively associated with better performance in the recognition
+      (r = 0.42, p < 0.001), transfer (r = 0.21, p < 0.05), and drawing test (r = 0.28, p < 0.01).
+    source_location: Results, Is there a prognostic drawing effect?, p. 467
+  - id: difficulty-recognition-r
+    comparison_ref: within-sample-association
+    outcome:
+      construct: Recognition of text content
+      source_language: recognition performance
+      measure: 20 verification items (right / wrong / I don't know), the same items as the prior knowledge
+        test
+      scale: percent correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediate posttest, after the self-paced learning episode
+    result:
+      measure_type: correlation
+      estimate: -0.28
+      p_value: < 0.001
+      interpretation: Higher perceived difficulty went with lower recognition.
+      note: Not significantly correlated with transfer or drawing test performance (both |rs| < 0.11,
+        ps > 0.21).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Perceived difficulty was negatively correlated with recognition performance (r = − 0.28,
+      p < 0.001)
+    source_location: Results, p. 468

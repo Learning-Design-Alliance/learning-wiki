@@ -65,6 +65,8 @@ Table 1 row for the Tutoring Protocols component: pre-test M 0.44 to post-test M
 Problems in the article itself, found on checking this page against it: Table 1 prints Wilcoxon z values of 9.46 to 9.91 for 22 students with three prompts each; the largest possible z for 66 pairs is about 7.1, so the z values and the effect sizes computed from them cannot be right.
 
 ## Related Claims
+
+- [Learning-oriented prompting gains scaled monotonically with the designed ICAP engagement level of the instruction](prompting-gains-scale-icap-engagement.md) — the general claim this finding bears on, with the studies behind it
 - [CS novices' self-confidence in LLM-based learning initially misaligns with actual prompting skill, and the intervention corrects and increases perceived ability](llm-confidence-misalignment-corrected-by-intervention.md) — related
 - [Most student participants are extremely willing to use pedagogical prompts in future learning, though a minority express reluctance](student-willingness-to-use-pedagogical-prompts.md) — related
 - [Students’ prompt self-efficacy increased significantly after the scaffolded GenAI course (t = 3.729, p < .001)](prompt-self-efficacy-significant-increase.md) — related

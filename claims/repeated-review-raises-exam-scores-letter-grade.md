@@ -81,8 +81,9 @@ Per-exam analysis in the randomized trial shows the review effect was not unifor
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom testing (quizzing) significantly boosts student academic achievement to a medium extent (g = 0.499).](classroom-quizzing-medium-effect-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Cohorts given more review questions scored higher on exams than earlier cohorts taught in the same class format](additional-review-questions-raise-scores-within-format.md) — a narrower finding that bears on this claim
 - [No significant interaction between class format and repeated review on exam scores](no-format-review-interaction-exam-scores.md) — related
 - [Flipped and lecture sections with equivalent review questions had similar exam averages in a randomized trial](rct-equivalent-review-flipped-lecture-similar-exam-averages.md) — related

@@ -57,6 +57,22 @@ Follow-up multilevel analysis after an 8-week summer break and the transition to
 
 > "Interaction between the self-assessment condition and Time 3 and interactions between the peer-assessment condition and Time 3 (Table 7) revealed no signiﬁcant effects, indicating that there was no decrease in self-regulation"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does formative assessment strengthen students' self-regulation, self-efficacy or motivation?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **7 distinct studies** (6 causal, 1 review), `q2`–`q3`, 0 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Beekman K 2021](https://doi.org/10.3389/feduc.2021.746819) | q3 · causal · r2 | i? | this claim; [Formative assessment intervention effects on intrinsic motivation emerged by posttest and ](formative-assessment-intrinsic-motivation-gains-persist-transition.md) (supports); [Self-efficacy did not differ between formative assessment conditions across time after the](formative-assessment-no-self-efficacy-condition-time-effect.md) (counts against) |
+| [Rakoczy 2019](https://doi.org/10.1016/j.learninstruc.2018.01.004) | q3 · causal · r2 | i? | [The formative assessment intervention raised students' self-efficacy regarding a forthcomi](fa-intervention-raises-self-efficacy.md) (supports) |
+| [Shute 2013](https://doi.org/10.1007/978-1-4614-3185-5_25) | q2 · review · r2 | i? | [A review chapter reports, citing a few studies, that formative assessment can raise studen](formative-assessment-self-efficacy-low-achievers.md) (supports) |
+| [Zhang H 2025](https://doi.org/10.3389/fpsyg.2025.1664871) | q2 · causal · r1 | i? | [Autonomy and competence gains under formative assessment were modest and non-significant a](fa-autonomy-competence-gains-non-significant.md) (qualifies) |
+| [Ozan 2018](https://doi.org/10.12738/estp.2018.1.0216) | q2 · causal · r2 | i? | [Formative assessment practices did not significantly affect fifth-graders' self-regulation](formative-assessment-no-significant-self-regulation-effect.md) (counts against) |
+| [Zhang Y-r 2022](https://doi.org/10.3389/fpubh.2022.974281) | q2 · causal · r2 | i? | [Intern nurses mentored with formative evaluation rated their self-directed learning higher](formative-evaluation-ed-intern-self-directed-learning.md) (supports) |
+| [Zheng 2023](https://doi.org/10.1186/s41239-023-00415-4) | q2 · causal · r2 | i? | [Groups receiving knowledge graph-based feedback showed richer socially shared regulation b](kg-feedback-ssr-behavioural-transitions.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: Table 6 marks F = 0.65 (time, self-regulation) as p < 0.05, which is impossible, and the text contradicts the table on time effects for external regulation and extrinsic motivation. The condition and condition × time results the claims rest on are consistent.
 

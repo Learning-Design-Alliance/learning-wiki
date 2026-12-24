@@ -44,7 +44,7 @@ Fading is the element in which instructional support is deliberately reduced as 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](../claims/expertise-reversal-effect.md) [+M]
-- [Fading support promotes the transfer of responsibility from instructor to learner.](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M]
+- [Fading worked steps improves near transfer over fixed example-problem pairs, while the idea that fading hands responsibility to the learner is a concept that studies have not isolated](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M]
 - [Worked-example guidance becomes less effective as learner expertise increases.](../claims/worked-examples-less-effective-with-expertise.md) [+M]
 - [Working memory did not significantly moderate the effect of fading on posttest math performance](../claims/wm-does-not-moderate-fading.md) [~W] — attached 2026-11-05 from Miller‐Cotto et al. (2026), which proposed "ASSISTments-delivered faded worked example homework unit on surface area and volume"; tests this page's relationship.
 - [Perceived cognitive load did not differ significantly across instructional conditions and did not moderate the fading effect](../claims/cognitive-load-no-condition-differences.md) [~W] — attached 2026-11-05 from Miller‐Cotto et al. (2026), which proposed "ASSISTments-delivered faded worked example homework unit on surface area and volume"; tests this page's relationship.

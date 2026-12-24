@@ -68,9 +68,9 @@ Meta-analysis of 45 samples reporting pass/fail or DFW rates. The article report
 
 ## Discussion
 
-
-
 ## Related Claims
+
+- [In a low-certainty meta-analysis of 44 studies with very high heterogeneity (I² = 98%), undergraduate health professional students in flipped classes score higher than those in traditional classes (SMD = 0.57)](flipped-classroom-improves-academic-performance-hpe.md) — the general claim this finding bears on, with the studies behind it
 
 - [Cohorts taught with the flipped classroom earned significantly higher average grades than earlier cohorts taught traditionally, in a non-equivalent-groups comparison](flipped-classroom-higher-grades-than-traditional.md) — related
 - [Notable grades were far more common in the cohorts taught with the flipped classroom than in earlier cohorts taught traditionally (39% vs 6%)](flipped-classroom-notable-grade-odds.md) — related

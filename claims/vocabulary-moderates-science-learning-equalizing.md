@@ -43,11 +43,12 @@ Preregistered quantile-regression moderation of science learning: WISC Vocabular
 
 ## Discussion
 
-
 ## Learner Variables
 - [Vocabulary](../learner-variables/vocabulary.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Self-questioning improves comprehension](self-questioning-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Baseline science knowledge moderates the question-asking benefit on willingness-to-pay: children with lower background knowledge gain more](baseline-science-knowledge-moderates-valuation-benefit.md) — related
 - [The spacing incentive benefits lower-GPA students more, nearly equalizing exam performance across prior GPA levels](counting-days-benefits-lower-gpa-students.md) — related
 - [Cognitive control mechanisms do not moderate the beneficial effects of book exposure on early literacy outcomes](cognitive-control-does-not-moderate-book-exposure.md) — related

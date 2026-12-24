@@ -44,8 +44,9 @@ Postintervention between-group t test in the randomized comparative trial report
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Individually played serious games with objective knowledge assessment outperform traditional learning for health professions knowledge, with moderate-to-large effect sizes](serious-gaming-knowledge-superior-traditional-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Both training formats significantly improved TCCC knowledge test scores from pre- to post-intervention](tccc-knowledge-gains-both-formats.md) — related
 - [In an RCT of ICU nurses summarised by a scoping review, the simulation-based education group improved within-group in knowledge, confidence and competence but did not differ from the video-only control at 6 weeks](sbe-icu-within-group-gains-no-between-group.md) — reports the opposite
 - [Simulator practice produces greater quiz-score improvement than video review after an identical didactic lecture](simulator-practice-beats-video-review-eom-quiz-gain.md) — a broader claim this one bears on

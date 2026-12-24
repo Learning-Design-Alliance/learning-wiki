@@ -69,6 +69,50 @@
         [
           "combined-srl-training-with-app-diaries-improved-more",
           "~"
+        ],
+        [
+          "quiz-reflection-vs-extended-quiz-unit-exam-no-difference",
+          "-"
+        ],
+        [
+          "critical-reflection-peer-evaluation-no-quiz-gain",
+          "-"
+        ],
+        [
+          "journal-writing-wtl-improves-fourth-grade-science-achievement",
+          "+"
+        ],
+        [
+          "journal-keeping-no-achievement-effect",
+          "-"
+        ],
+        [
+          "retention-very-large-effect-sizes-meta-analysis",
+          "+"
+        ],
+        [
+          "learning-journals-reflection-type-moderates-benefit",
+          "~"
+        ],
+        [
+          "reflective-writing-significant-posttest-gain-chemistry-lab",
+          "+"
+        ],
+        [
+          "blogging-fosters-reflective-practice-learning",
+          "~"
+        ],
+        [
+          "peer-reflection-larger-midterm-to-final-gain",
+          "~"
+        ],
+        [
+          "llm-reflection-exam-no-significant-gain-study1",
+          "-"
+        ],
+        [
+          "no-academic-performance-effect",
+          "-"
         ]
       ]
     },

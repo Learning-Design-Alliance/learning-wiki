@@ -57,7 +57,7 @@ Haifang Liu. (2026). AI-enhanced legal pedagogy: a case study of generative AI i
 
 `q1 · i?` · `causal · r1`
 
-The authors' interpretive statement drawn from the usage-log analysis in the GenAI interaction patterns section; it is an interpretation rather than a tested contrast, so it is coded as such with no effect size.
+The authors' interpretive statement drawn from the usage-log analysis in the GenAI interaction patterns section; it is an interpretation rather than a tested contrast, so it is coded as such with no effect size. The article's Table 8 also gives each usage type an effectiveness rating, highest for Socratic dialogue (9.1/10, against 8.2/10 for case analysis), said to be based on correlation with learning gains and on student-reported usefulness; no test of these ratings is printed.
 
 > "Efficient patterns, which reflect learning outcomes, incorporate dialogue interactions rather than the passive analysis of AI, suggesting the importance of engagement with GenAI tools as learning partners over just using the tools as resources to answer questions."
 

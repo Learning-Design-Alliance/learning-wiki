@@ -41,7 +41,8 @@ Wilcoxon signed-rank comparison of the overall awareness score (mean of the 10 i
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Korean elementary students' perceptions, attitudes and behavior toward people with disabilities improved after disability simulation programs, with a pooled d of .80 drawn mostly from pre-post comparisons without a control group](disability-simulation-elementary-korea-overall-effect-d-080.md) — the general claim this finding bears on, with the studies behind it
 - [Primary pupils' self-rated cognitive attitudes toward people with disabilities were significantly higher after a 10-hour disability awareness programme than before it (r = .31; no control group)](awareness-intervention-improved-cognitive-dimension.md) — related
 - [Gains were maintained at the three-week follow-up, with the experimental group higher than the control group on all criteria, though some effect sizes decreased slightly](ds-followup-maintenance-partial-decline.md) — related

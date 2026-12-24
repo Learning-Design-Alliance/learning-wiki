@@ -47,6 +47,8 @@ Quasi-experimental pre-test/post-test study of 44 first-year Visual Art students
 Problems in the article itself, found on checking this page against it: Self-efficacy post-test means of 32.70 (SD 3.87) and 17.10 (SD 3.72) imply a gap of about four SDs, which does not fit F(1, 41) = 9.85 and partial eta squared 0.194; the achievement F prints 33 error df where 44 students and one covariate give 41.
 
 ## Related Claims
+
+- [K-12 flipped classrooms yield neutral or positive effects on student achievement compared with traditional classrooms, with no reported detrimental effect](k12-flipped-classroom-achievement-neutral-or-positive.md) — the general claim this finding bears on, with the studies behind it
 - [Control-group students reported that limited instructional hours and lack of reference resources hindered their learning of textile weaving](control-students-report-limited-hours-resources.md) — related
 - [Students in a flipped-classroom weaving class rated their self-efficacy higher after the course than a class taught in the traditional teacher-centred way](fc-enhances-weaving-self-efficacy.md) — related
 - [Experimental-group students reported that the flipped classroom advanced self-efficacy and supported learner engagement](fc-students-report-engagement-self-efficacy.md) — related

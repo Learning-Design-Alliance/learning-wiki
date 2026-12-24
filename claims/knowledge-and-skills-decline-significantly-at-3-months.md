@@ -43,8 +43,11 @@ Farah T, Besbes H, Ajmi H, Zayani S, Chemli J, Chouchane S. (2026). Comparing vi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Procedural skill performance declines in nearly all students within 3 to 6 months regardless of teaching method](skill-decline-nearly-all-students.md) — the general claim this finding bears on, with the studies behind it
+
+- [Trained skills show substantial loss over periods of nonuse, with decay growing from near zero immediately after training to over one standard deviation after more than a year](substantial-skill-loss-with-nonuse.md) — the general claim this finding bears on, with the studies behind it
 - [Robotic simulation technical performance (OSATS) was significantly lower after training gaps of at least one month (median about three months)](robotic-simulation-osats-decay-after-training-gap.md) — related
 - [Clinicians' pulmonary rehabilitation knowledge scores were still above baseline three months after a short training program, with a small decline since training that was not significant after correction](pr-knowledge-decline-at-3-months-above-baseline.md) — related
 - [Self-rated knowledge, skills, and confidence improved across all domains and were sustained at 3 months](pr-training-self-rated-gains-sustained-3-months.md) — reports the opposite
@@ -59,7 +62,7 @@ Farah T, Besbes H, Ajmi H, Zayani S, Chemli J, Chouchane S. (2026). Comparing vi
 - [One-time educational interventions show transient effects, with knowledge and performance declining within months of initial training](one-time-education-transient-effects-infection-control.md) — possibly the same claim (merge candidate)
 - [Skill scores decline within seven days after video-based acquisition, while self-study after an initial low score raises performance](skill-decline-seven-days-after-video.md) — related
 - [Medical students' ascites puncture checklist scores were slightly higher three months after a simulation session than at its end (median 8 against 7 out of 10), with no comparison group](simulation-ascites-puncture-three-month-skill-retention.md) — related
-- [Skill retention 4–8 weeks after VAD training is superior after practice-based training: theory-trained participants deteriorated significantly while practice-trained participants remained stable](practice-based-vad-training-superior-retention.md) — related
+- [Maternity staff whose hands-on vacuum-delivery practice was instructed one-to-one kept their skills 4-8 weeks later, while those who practised on their own after the same presentation deteriorated significantly](practice-based-vad-training-superior-retention.md) — related
 - [BLS knowledge and practical skills are not maintained 2 years after initial training in dental students](bls-skills-decay-two-years-without-retraining.md) — a narrower finding that bears on this claim
 - [Most laypersons felt capable of performing BLS/AED three months after course completion irrespective of teaching technique](bls-aed-self-confidence-retained-three-months.md) — related
 - [Both self-training modalities improved CPR theoretical and practical scores from baseline](both-modalities-improve-cpr-scores.md) — related

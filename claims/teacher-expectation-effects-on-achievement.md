@@ -89,7 +89,7 @@ This German study followed 1,026 first-grade students in 64 classrooms over one 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do a feedback giver's expectations of a learner, or of the learner's group, show in the feedback given and in the learner's later performance?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **8 distinct studies** (4 associational, 1 qualitative, 1 design, 1 review, 1 causal), `q1`–`q2`, 0 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do a feedback giver's expectations of a learner, or of the learner's group, show in the feedback given and in the learner's later performance?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **10 distinct studies** (4 associational, 2 review, 2 causal, 1 qualitative, 1 design), `q1`–`q3`, 2 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -101,6 +101,8 @@ This German study followed 1,026 first-grade students in 64 classrooms over one 
 | Gifted and talented students at risk for underachievement 2008 | q2 · review · r1 | i? | [Teachers underrefer culturally and linguistically diverse students for gifted identificati](teacher-underreferral-diverse-gifted.md) (supports) |
 | [Littenberg-Tobias 2021](https://doi.org/10.1177/23328584211045685) | q2 · associational · r1 | i? | [In Coach Wright, Asset-mindset participants noticed Jeremy's positive behaviors while Defi](coach-wright-topics-track-asset-deficit-mindsets.md) (qualifies) |
 | [Tan et al. 2026](https://doi.org/10.1145/3785022.3785113) | q2 · causal · r2 | i? | [Race prompts elicit culturally stereotyped feedback: Black, Hispanic, and Asian students a](race-prompts-cultural-stereotype-feedback.md) (qualifies); [Prompting a learning disability shifts feedback toward word- and sentence-level remediatio](learning-disability-feedback-lowered-expectations.md) (qualifies) |
+| [Hu J and Qian S 2025](https://doi.org/10.3389/fpsyg.2025.1516405) | q3 · causal · r2 | i?; i3 | [Teacher expectations positively and significantly affect junior high school students' acad](teacher-expectations-raise-junior-high-academic-achievement.md) (supports) |
+| [Lisa Bardach 2021](https://doi.org/10.1007/s10648-021-09614-9) | q3 · review · r3 | i1; i? | [Interventions on teachers’ expectations have a small positive average effect on student ac](teacher-expectation-interventions-student-achievement-synthesis.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

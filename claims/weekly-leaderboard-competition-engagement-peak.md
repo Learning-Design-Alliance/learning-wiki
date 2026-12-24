@@ -45,6 +45,8 @@ Figure 13 plots app sessions and duration over a 4-week trial with 50 pupils in 
 Problems in the article itself, found on checking this page against it: The printed statistics do not agree: Cohen's d is given as 4.87, but means of 42.8 (SD 12.4) and 88.6 (SD 8.1) give about 4.4, and the paired t of 21.34 with 50 pupils gives about 3.0. Sessions are described as 3 per week (12 in all) but also as 4.2 per day per pupil. Treat its effect sizes with caution.
 
 ## Related Claims
+
+- [In longitudinal studies, activity in gamified settings is high at first and drops once the novelty wears off](gamification-novelty-effect-short-term-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Gamification shows mixed results for learning performance, especially when based on scores and leaderboards](gamification-mixed-learning-results-leaderboards.md) — a broader claim this one bears on
 - [Internal medicine residents identified the leaderboard as the single most important motivator of participation in a gamified knowledge competition.](leaderboard-top-motivator-residents-kaizen-im.md) — related
 - [Students across competitive-preference levels reported enjoying the Kahoot activities consistently throughout the semester, with no detectable wear-out effect](kahoot-enjoyment-stable-across-groups-and-time.md) — related

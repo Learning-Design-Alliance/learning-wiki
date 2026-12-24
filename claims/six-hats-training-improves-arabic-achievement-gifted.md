@@ -43,7 +43,8 @@ ANCOVA on the researcher-developed Arabic achievement test (units 11 and 12) for
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students in the Level 1 and 2 programs scored somewhat higher in academic performance than controls (d = 0.38), with negligible differences in autonomy and personal growth](gift-combined-experimental-vs-control.md) — the general claim this finding bears on, with the studies behind it
 - [A Six Hats Model training program significantly improves creative thinking scores of gifted seventh-grade students](six-hats-training-improves-creative-thinking-gifted.md) — related
 - [University students trained with a six thinking hats program scored higher on an Islamic concepts test than students taught in the usual way](six-hats-program-improves-islamic-concepts-achievement.md) — related

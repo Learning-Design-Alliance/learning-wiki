@@ -43,7 +43,8 @@ The editorial reports the boundary condition from Zong and Schunn's study: "fine
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review reports more benefits for heterogeneously than for homogeneously formed teams, but two controlled studies in college biology detected no overall difference in learning](heterogeneous-teams-more-benefits-than-homogeneous.md) — the general claim this finding bears on, with the studies behind it
 - [This issue's peer-review study is reported to find fine-grained matching by prior performance is needed to yield a significant effect of pairing, unlike coarse-grained matching](fine-grained-skill-matching-needed-peer-review.md) — a broader claim this one bears on
 - [Pairs of non-Black students and pairs of non-EL students receive less individual attention than mixed-composition pairs](pair-composition-race-el-attention.md) — related

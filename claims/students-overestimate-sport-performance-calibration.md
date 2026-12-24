@@ -46,7 +46,7 @@ A tribute commentary (Kolovelonis) reports his calibration research findings, ci
 
 
 ## Related Claims
-- [Self Assessment Accuracy Is Low Without Training](self-assessment-accuracy-is-low-without-training.md) — a broader claim this one bears on
+- [Students' self-assessments vary widely in accuracy, and studying modeled examples of self-assessment makes them more accurate](self-assessment-accuracy-is-low-without-training.md) — a broader claim this one bears on
 - [In one 2×2 experiment with 120 undergraduates, the group given only an Assessment-Performance Calibration Activity (APCA) had the lowest average self-assessment error and overconfidence rate, while the raw figures for the group given APCA plus a feedback-literacy script were slightly higher than those for ordinary AI use, with no test of these differences printed](apca-improves-self-assessment-accuracy-overconfidence.md) — a broader claim this one bears on
 - [No trace format supported calibrated self-evaluation: perceived-achieved correlations were low and non-significant in all conditions](no-trace-format-supported-calibrated-self-evaluation.md) — related
 - [A theoretical article, citing two simulation studies, reports that novice clinical learners overestimated their performance and that their confidence exceeded their accuracy](novice-metacognitive-calibration-deficits.md) — related

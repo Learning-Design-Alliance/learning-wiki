@@ -44,8 +44,9 @@ Validity check on the 45-item baseball knowledge questionnaire (Cronbach's alpha
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Subjects with a more developed schema for a body of knowledge show higher recall for materials related to that knowledge](developed-schema-higher-recall.md) — the general claim this finding bears on, with the studies behind it
 - [Readers show a general underconfidence bias in predicting test performance, and the bias is less extreme for higher-knowledge readers](underconfidence-bias-less-extreme-higher-knowledge.md) — related
 - [Domain knowledge is unrelated to relative (within-domain) metacomprehension accuracy, contradicting claims that experts judge relative comprehension worse](domain-knowledge-unrelated-relative-metacomprehension-accuracy.md) — related
 - [Baseball knowledge positively predicts absolute metacomprehension accuracy within the baseball domain, accounting for 13% of variance after controls](domain-knowledge-positive-absolute-metacomprehension-accuracy.md) — related

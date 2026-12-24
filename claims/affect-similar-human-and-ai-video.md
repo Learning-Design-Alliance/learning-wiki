@@ -65,7 +65,7 @@ Pearson correlation between the 16-item affective ratings of the two video condi
 
 ## Related Claims
 - [Student satisfaction is similarly high for AI voice cloning and traditional audio recording](ai-voice-cloning-similar-satisfaction.md) — related
-- [Human embodiment in video: perceived social presence benefits learning ratings, but instructor-face inclusion shows no significant learning-performance difference, and learners prefer human over robot presenters with mixed recall](human-embodiment-video-presence-effects.md) — related
+- [Showing the instructor in a video made no reliable difference to learning in most studies, though one small study with very short lectures found higher scores, and learners preferred human to robot presenters](human-embodiment-video-presence-effects.md) — related
 - [Post-hoc item contrasts show mixed per-item advantages: human video leads on some items, AI synthetic video on another, and text conditions beat AI video on others](recall-item-posthoc-contrasts-mixed.md) — related
 - [Adult learners prefer learning from video formats over text materials](adult-learners-prefer-video-over-text.md) — related
 - [Adult learners show no statistically significant difference in recognition performance across human-framed text, AI-framed text, human video, and AI synthetic video conditions](ai-synthetic-video-no-recognition-difference.md) — related

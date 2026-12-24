@@ -1,0 +1,150 @@
+{
+  "principle": "patterns/error-embedded-simulation",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "physical-roe-hazard-detection-under-half",
+      "question": "How many of the errors planted in a simulation do participants find?",
+      "members": [
+        [
+          "opioid-roh-error-detection-rates",
+          "~"
+        ],
+        [
+          "poor-pressure-ulcer-risk-identification-room-of-horrors",
+          "+"
+        ],
+        [
+          "interprofessional-teams-better-pressure-ulcer-hazard-identification",
+          "~"
+        ],
+        [
+          "roh-isolation-precautions-overlooked",
+          "+"
+        ],
+        [
+          "roh-students-recognized-common-safety-errors",
+          "~"
+        ],
+        [
+          "students-fail-detect-ceramic-inlay-errors",
+          "+"
+        ],
+        [
+          "low-junior-detection-of-embedded-ai-errors",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "deliberate-erring-improves-near-transfer-experimental-design",
+      "question": "Does practice that invites or includes errors lead to better later performance than practice that avoids them?",
+      "members": [
+        [
+          "errorful-learning-improves-design-critique",
+          "+"
+        ],
+        [
+          "derring-far-transfer-facorial-design-advantage",
+          "~"
+        ],
+        [
+          "difficult-emt-improves-adaptive-expertise-head-ct",
+          "~"
+        ],
+        [
+          "em-not-detrimental-to-performance",
+          "~"
+        ],
+        [
+          "em-framing-cd-equivalence-trend-superiority",
+          "~"
+        ],
+        [
+          "encouraged-mistakes-better-simulation-transfer",
+          "+"
+        ],
+        [
+          "errorless-discrimination-learning-transfer-advantage",
+          "-"
+        ],
+        [
+          "task-type-moderates-induction-error-usefulness",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "simulation-training-contributes-to-patient-safety",
+      "question": "Does simulation training reduce the errors people make afterwards, compared with conventional training or none?",
+      "members": [
+        [
+          "simulation-training-reduced-major-errors-significantly",
+          "+"
+        ],
+        [
+          "simulation-training-minor-errors-not-significant",
+          "~"
+        ],
+        [
+          "imr-ss-fewer-errors-assessment",
+          "+"
+        ],
+        [
+          "simulation-training-fewer-safety-red-flags",
+          "+"
+        ],
+        [
+          "vrt-reduces-intraoperative-errors-versus-nat",
+          "+"
+        ],
+        [
+          "vr-trained-residents-faster-fewer-injuries-mist-vr",
+          "+"
+        ],
+        [
+          "vr-simulator-reduces-critical-errors-dental",
+          "+"
+        ],
+        [
+          "dbss-reduces-clinical-practice-error-rates",
+          "+"
+        ],
+        [
+          "targeted-errors-decreased-post-simulation",
+          "~"
+        ],
+        [
+          "haptic-vr-hip-arthroplasty-iderror-null",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "iss-assessment-identifies-risks",
+      "question": "Does running a simulation in the real workplace bring hidden safety hazards to light?",
+      "members": [
+        [
+          "ts-anaesthesia-lst-identification",
+          "+"
+        ],
+        [
+          "insitu-sim-reports-frequently-record-lsts",
+          "+"
+        ],
+        [
+          "in-situ-simulation-identifies-latent-safety-threats",
+          "+"
+        ],
+        [
+          "in-situ-simulation-latent-safety-threats",
+          "+"
+        ],
+        [
+          "pdsa-simulations-identified-gaps-and-lsts",
+          "+"
+        ]
+      ]
+    }
+  ]
+}

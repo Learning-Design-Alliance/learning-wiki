@@ -42,6 +42,19 @@ Narrative review of educational research in Section 2.2; the paper attributes th
 
 > "Research shows that when students learn using age nt-based models and simulations, they ﬁrst use their intuitive knowledge at the agent level to manipulate and reason about the behaviors of individual age nts."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do agent-based simulations help learners explain phenomena that emerge from many small interactions?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (1 review, 1 causal, 1 theoretical, 1 design), `q2`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Pratim Sengupta 2017](https://doi.org/10.48550/arxiv.1702.04855) | q2 · review · r1 | i? | this claim |
+| [Polly K. Lai 2026](https://doi.org/10.1007/s11251-025-09776-x) | q3 · causal · r2 | i3 | [The agent-based model group outperforms the visualization video group on transfer problems](abm-outperforms-video-transfer-problems.md) (supports); [Both agent-based model and visualization video conditions produce comparable gains in decl](abm-video-equal-declarative-knowledge-gains.md) (qualifies) |
+| [Sengupta 2018](https://doi.org/10.1007/978-3-319-93566-9_4) | q2 · theoretical · r3 | i? | [Embodied modeling followed by agent-based simulation supported progressively more complex ](embodied-modeling-mechanistic-explanations.md) (supports) |
+| [Pratim Sengupta and Uri Wilensky 2018](https://doi.org/10.48550/arxiv.1802.04165) | q2 · design · r2 | i? | [Electron Sink group students showed large significant gains in macro-micro complementary e](electron-sink-model-gains-macro-micro-complementary-explanations.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

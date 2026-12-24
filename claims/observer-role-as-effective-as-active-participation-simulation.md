@@ -43,6 +43,7 @@ The article reports, citing Stegmann et al. (2012), that in a study simulating d
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A systematic review of 15 healthcare simulation studies compares what active participants and observers learn](observer-vs-active-role-mostly-no-difference-kirkpatrick-1-2.md) — the general claim this finding bears on, with the studies behind it
 - [The more a CSCL practice requires transactive application of knowledge, the better that knowledge is learned](transactive-knowledge-application-improves-learning.md) — related

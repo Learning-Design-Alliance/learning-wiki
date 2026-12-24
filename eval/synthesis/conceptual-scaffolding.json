@@ -49,6 +49,74 @@
         [
           "scaffolding-little-incremental-exam-prediction",
           "~"
+        ],
+        [
+          "cbs-pbl-stem-overall-effect-g-0-385",
+          "+"
+        ],
+        [
+          "srl-scaffolds-positive-effect-academic-performance",
+          "+"
+        ],
+        [
+          "value-added-augmented-designs-benefit-learning",
+          "+"
+        ],
+        [
+          "analogical-scaffolding-raises-quiz-scores-most-groups",
+          "~"
+        ],
+        [
+          "graduated-prompts-training-transformations",
+          "+"
+        ],
+        [
+          "gda-pretest-posttest-gain-experimental",
+          "+"
+        ],
+        [
+          "argument-scaffolds-proximal-success-no-knowledge-mediation",
+          "~"
+        ],
+        [
+          "graduated-prompts-analogical-reasoning-gain-not-kept-posttest-autistic-children",
+          "-"
+        ],
+        [
+          "no-significant-difference-ms-rs-postlab-quiz",
+          "-"
+        ],
+        [
+          "scaffolds-improve-irrelevant-evidence-reasoning-third-graders",
+          "+"
+        ],
+        [
+          "media-scaffolding-effective-geometry-concepts",
+          "+"
+        ],
+        [
+          "scaffolding-higher-achievement-emergency-language",
+          "+"
+        ],
+        [
+          "scaffolding-vs-no-scaffolding-itbs-es-09",
+          "+"
+        ],
+        [
+          "scaffolding-improves-recall-not-comprehension-transfer",
+          "~"
+        ],
+        [
+          "interventions-course-dependent-effects",
+          "~"
+        ],
+        [
+          "no-main-effects-of-scaffolds",
+          "-"
+        ],
+        [
+          "worksheet-scaffold-no-significant-learning-effect-pbl",
+          "-"
         ]
       ]
     },
@@ -111,6 +179,34 @@
         [
           "expertise-reversal-writing-journal-prompts-fading",
           "+"
+        ],
+        [
+          "scaffolding-customization-fading-adding-highest",
+          "+"
+        ],
+        [
+          "adaptive-fading-lab-delayed-transfer-advantage",
+          "+"
+        ],
+        [
+          "fading-out-prompts-beat-permanent-prompts",
+          "+"
+        ],
+        [
+          "within-teacher-performance-trajectories-as-scaffolds-faded",
+          "~"
+        ],
+        [
+          "fading-pace-effect-depends-on-prior-knowledge",
+          "~"
+        ],
+        [
+          "fading-collaborative-argumentation-mixed-results",
+          "~"
+        ],
+        [
+          "fading-external-scripts-mixed-effects",
+          "~"
         ]
       ]
     },
@@ -149,6 +245,34 @@
         [
           "diverse-explanations-no-perceived-information-overload",
           "+"
+        ],
+        [
+          "multiple-representations-improve-conceptual-understanding",
+          "+"
+        ],
+        [
+          "mgr-condition-delayed-posttest-association",
+          "+"
+        ],
+        [
+          "competence-moderates-diverse-representation-benefit",
+          "~"
+        ],
+        [
+          "redundant-mer-no-posttest-accuracy-gain",
+          "-"
+        ],
+        [
+          "mer-benefits-depend-on-instructional-support",
+          "~"
+        ],
+        [
+          "more-than-two-representations-negative-effects-low-prior-knowledge",
+          "-"
+        ],
+        [
+          "cost-of-multiple-concrete-representations",
+          "-"
         ]
       ]
     },
@@ -174,6 +298,70 @@
         ],
         [
           "example-variability-interaction-with-cognitive-load",
+          "~"
+        ],
+        [
+          "comparison-beats-separate-case-study",
+          "+"
+        ],
+        [
+          "schema-induction-facilitates-remote-transfer",
+          "+"
+        ],
+        [
+          "schema-aids-beneficial-with-two-analogs",
+          "+"
+        ],
+        [
+          "comparison-support-dose-response-transfer",
+          "+"
+        ],
+        [
+          "two-models-comparison-far-across-domain-transfer",
+          "+"
+        ],
+        [
+          "self-explanation-analogy-conceptual-gains-classroom-physics",
+          "~"
+        ],
+        [
+          "joint-presentation-alone-partial-effect",
+          "~"
+        ],
+        [
+          "mixed-problem-solving-transfer-worked-example-conditions",
+          "~"
+        ],
+        [
+          "unguided-contrasting-cases-no-learning-effect",
+          "-"
+        ],
+        [
+          "case-comparisons-higher-learning-gain-low-prior-knowledge",
+          "~"
+        ],
+        [
+          "comparison-no-procedural-knowledge-gain-estimation",
+          "-"
+        ],
+        [
+          "simultaneous-improves-interleaved-low-similarity",
+          "~"
+        ],
+        [
+          "contrasting-cases-alone-no-fraction-division-benefit",
+          "-"
+        ],
+        [
+          "comparison-greater-flexibility-estimation",
+          "+"
+        ],
+        [
+          "general-rule-beats-case-by-case-magnitude-midtest",
+          "~"
+        ],
+        [
+          "gr-advantage-persists-after-direct-instruction",
           "~"
         ]
       ]

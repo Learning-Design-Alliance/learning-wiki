@@ -66,6 +66,8 @@ Independent samples t-test on mean differences between the 97 baseline and 118 n
 Problems in the article itself, found on checking this page against it: The text gives posttest amotivation as 2.38 in the need-supportive group and 2.18 in the baseline group, the reverse of Table 3 and of its own conclusion; the change scores the claim uses agree with Table 3.
 
 ## Related Claims
+
+- [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Autonomous motivation decreased and controlled motivation increased overall, with no differences between the need-supportive and baseline conditions](autonomous-controlled-motivation-unaffected.md) — related
 - [Both intervention conditions unexpectedly increased students' perceived cost relative to control](moma-perceived-cost-increase.md) — related
 - [SDT-based interventions that support needs and autonomous motivation increase exercise behavior, though not all trials show between-group differences](sdt-based-interventions-increase-exercise.md) — related

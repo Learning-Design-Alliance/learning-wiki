@@ -43,6 +43,7 @@ The review reports, citing Yeo et al. (2011), a study of how teacher bias around
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Blind versus open grading shows no significant ethnic bias in university exam grades](no-ethnic-bias-blind-grading-quasi-experiment.md) — the general claim this finding bears on, with the studies behind it
 - [The likelihood of being identified as at risk increases as historically underserved background characteristics intersect, with variation by gender and race/ethnicity, and school characteristics also matter](intersectional-risk-likelihood.md) — related

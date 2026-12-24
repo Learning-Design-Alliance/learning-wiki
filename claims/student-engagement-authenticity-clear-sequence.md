@@ -46,6 +46,8 @@ Synthesis of post-project student focus group feedback in the Student Feedback s
 
 ## Related Claims
 
+- [Students in design studio courses report high personal motivation and attribute it to world impact, authentic career-relevant work, autonomy and outside collaboration](studio-authentic-motivation-beyond-grades.md) — the general claim this finding bears on, with the studies behind it
+
 - [A clear variable coordinate lesson produced higher achievement than an unclear lesson with the same concept structure on all five measures](clear-variable-coordinate-beats-unclear.md) — the general claim this finding bears on, with the studies behind it
 - [In a qualitative pilot with 10 speech-language pathology graduate students, most felt the Simucase assessment cases lacked authenticity because they included too few behavioral modifications](simucase-lacks-behavioral-authenticity.md) — related
 - [Respondents identified five main areas of benefit from the redesigned principal preparation policy, including more rigorous selection and a more extensive competency-based internship](illinois-principal-preparation-five-benefit-areas.md) — related

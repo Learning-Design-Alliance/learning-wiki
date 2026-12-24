@@ -61,6 +61,18 @@ The review reports a Taiwanese university study as a moderator example: instrume
 
 > "instrumental BGM improved reading speed for intermediate learners but had no effect for advanced learners, possibly due to differences in automaticity."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does background music with lyrics hurt reading and listening comprehension?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **3 distinct studies** (2 review, 1 causal), `q2`–`q3`, 2 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Nguyen Phuong Bao Tran 2025](https://doi.org/10.12688/f1000research.170296.1) | q2 · review · r2 | i? | this claim |
+| [Sun Y 2024](https://doi.org/10.3389/fpsyg.2024.1363562) | q3 · causal · r2 | i3; i? | [Pop music with lyrics lowers reading comprehension accuracy compared to no music](lyrics-music-lowers-reading-comprehension.md) (supports); [Music type by text language interaction: same-language lyrics reduce reading comprehension](same-language-lyrics-greater-reading-distraction.md) (qualifies); [Non-listeners show lower reading comprehension accuracy than listeners when music is prese](non-listeners-more-disrupted-by-lyrical-music.md) (qualifies) |
+| [Xinxin Wang and Yuyi Sun 2026](https://doi.org/10.3389/fpsyg.2026.1759884) | q2 · review · r2 | i1 | [Background music with lyrics lowers recall and reading comprehension relative to silence, ](lyrical-music-recall-reading-costs-esports-review.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -63,6 +63,23 @@ This narrative review reports, without printing statistics, that experiments by 
 
 > "In general, the results of Kirschner et al. experiments confirmed this interaction hypothesis. For learning tasks imposing a high load, individual learners did not have sufficient processing capacity to successfully process the information."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*When does working in a group lighten the load of a task compared with working alone?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **8 distinct studies** (4 review, 2 theoretical, 2 causal), `q2`–`q3`, 1 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Kirschner 2018](https://doi.org/10.1007/s11412-018-9277-y) | q2 · theoretical · r3 | i? | this claim |
+| [Fred Paas & John Sweller 2011](https://doi.org/10.1007/s10648-011-9179-2) | q2 · theoretical · r3 | i? | this claim |
+| [Janssen 2010](https://doi.org/10.1007/s10648-010-9131-x) | q2 · review · r3 | i? | [Collaborating learners learn more effectively and efficiently than individual learners on ](task-complexity-moderates-group-learning-advantage.md) (supports) |
+| [Fred Paas 2010](https://doi.org/10.1007/s10648-010-9133-8) | q2 · review · r1 | i? | [Collaborative learning distributes cognitive load across multiple working memories, aiding](collaborative-learning-collective-working-memory-advantage.md) (supports) |
+| [Paas 2020](https://doi.org/10.1177/0963721420922183) | q2 · review · r1 | i? | [Collaborative learning distributes cognitive load across multiple working memories, aiding](collaborative-learning-collective-working-memory-advantage.md) (supports) |
+| [Abbott Eduardo F. 2021](https://doi.org/10.1186/s12909-021-02786-6) | q3 · causal · r2 | i? | [Cognitive load is similar for dyad and individual trainees in a complex non-procedural sim](dyad-cognitive-load-similar-complex-task.md) (counts against) |
+| [Wilson K. J. 2018](https://doi.org/10.1187/cbe.17-12-0258) | q2 · review · r2 | i? | [Task complexity moderates relative gains: groups outperform individuals on complex, ill-de](task-complexity-moderates-group-versus-individual-gains.md) (supports) |
+| [Dita Surwanti 2025](https://doi.org/10.3390/educsci15101392) | q3 · causal · r2 | i1; i0 | [Working in cooperative triads on a complex writing task shows no significant difference fr](triads-vs-individual-writing-mental-load-efficiency-no-difference.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
@@ -73,7 +90,7 @@ This narrative review reports, without printing statistics, that experiments by 
 - [Collaborative learning distributes cognitive load across multiple working memories, aiding learning of high-load tasks](collaborative-learning-collective-working-memory-advantage.md) — possibly the same claim (merge candidate)
 - [Collaborative tasks should be complex enough that joint effort is worthwhile, engaging the collective working memory effect](collective-working-memory-effect-task-complexity.md) — possibly the same claim (merge candidate)
 - [Unrecognised prior-knowledge asymmetry and absent prior group experience negatively affect learning in complex collaborative tasks](knowledge-asymmetry-prior-experience-harm-collaboration.md) — related
-- [Collaborative situations often fail to be productive in practice, so orchestrating collaboration is not simple](collaborative-situations-often-fail-productive.md) — related
+- [One presentation asserts, without data, that collaborative situations often fail to be productive](collaborative-situations-often-fail-productive.md) — related
 - [Collaborating learners learn more effectively and efficiently than individual learners on cognitively challenging tasks, but group work becomes disadvantageous on cognitively unchallenging tasks](task-complexity-moderates-group-learning-advantage.md) — possibly the same claim (merge candidate)
 - [Collaboration facilitates learning only under specific knowledge and experience conditions; with advanced learners it can be detrimental via the expertise reversal effect](collaboration-beneficial-conditions-expertise-reversal.md) — related
 - [Experienced groups show higher instructional efficiency than inexperienced groups in the delayed retention test after collaborative learning](zambrano-2019-experienced-groups-more-efficient-retention.md) — related

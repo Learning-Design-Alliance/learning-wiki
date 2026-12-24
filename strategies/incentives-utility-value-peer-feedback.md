@@ -40,7 +40,7 @@ The authors conclude that because students differed substantially in the effort 
 ## Claims
 
 - [Students who perceive high utility value in giving peer feedback may give better feedback (authors' expectancy-value interpretation)](../claims/utility-value-better-peer-feedback.md) [+W]
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](../claims/task-value-increases-motivation-and-engagement.md) [+M]
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](../claims/task-value-increases-motivation-and-engagement.md) [+M]
 - [Instruction should present the learning task as engaging and meaningful and promote positive expectations of success, because effort requires that learners value the task and believe they can succeed](../claims/effort-requires-task-value-and-expectation-of-success-arcs-rationale.md) [+W]
 
 ## Related Strategies

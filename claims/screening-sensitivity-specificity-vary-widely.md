@@ -44,8 +44,9 @@ Descriptive synthesis of sensitivity and specificity data from nine validation s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Literacy screener benchmarks predict which grade 3 students will not meet MCAS ELA expectations, but not necessarily who will meet them](screeners-predict-mcas-failure-not-success.md) — the general claim this finding bears on, with the studies behind it
 - [DIBELS is the most frequently used screening tool for tier assignment, and literacy is the most assessed domain](dibels-most-frequent-literacy-dominant-screening.md) — related
 - [Very few studies (18 of 127) provide validity data for screening tools used in tier assignment, and none test whether screening itself improves achievement](few-studies-assess-screening-validity.md) — related
 - [Screening domain is a significant moderator of validity: literacy-literacy correlations (r = .55) exceed language-literacy (r = .38) and mathematics/literacy-achievement (r = .27)](domain-moderates-screening-validity.md) — related

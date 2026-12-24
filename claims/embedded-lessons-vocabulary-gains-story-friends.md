@@ -45,11 +45,12 @@ Cluster randomized trial of 32 preschool classrooms in Ohio and Kansas; the Part
 
 ## Discussion
 
-
 ## Learner Variables
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Dialogic reading styles significantly increase children's word learning from shared storybook reading relative to non-dialogic styles](dialogic-reading-style-moderates-word-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Preschoolers learn almost no challenging vocabulary from hearing stories without embedded lessons](storybook-exposure-alone-little-learning.md) — related
 - [Vocabulary learning under embedded instruction declined over the course of the school year](vocabulary-learning-decline-over-units.md) — related
 - [Dosage and preintervention language skills showed little moderation of vocabulary treatment effects](moderation-dosage-celf-small.md) — related

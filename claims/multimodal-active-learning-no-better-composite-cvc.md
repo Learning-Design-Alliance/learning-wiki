@@ -43,8 +43,11 @@ Primary-outcome analysis in a prospective, single-center randomized study of 89 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Combining teaching methods (PBL + WeChat, CBL + WeChat, PBL + CBL) achieves better academic performance than single methods in Chinese resident training](combined-methods-better-academic-performance-residents.md) — the general claim this finding bears on, with the studies behind it
+
+- [Adding simulation to online patient-safety training improved nursing students' patient safety competency, but adding classroom teaching to clinical simulation did not further improve teamwork attitudes](blended-simulation-versus-simulation-alone-mixed.md) — the general claim this finding bears on, with the studies behind it
 - [Post-session MCQ knowledge scores did not differ significantly between the multimodal and simulation-only groups](mcq-knowledge-no-difference-cvc-groups.md) — related
 - [Using a procedural task-based observer tool during CVC simulation training did not improve the immediate composite learning score of incoming anesthesia residents](observer-tool-no-immediate-composite-score-benefit.md) — related
 - [Observer tool use did not improve early clinical transfer outcomes of first internal jugular CVC insertions](observer-tool-no-clinical-transfer-benefit.md) — related

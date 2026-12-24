@@ -43,15 +43,16 @@ Quasi-experiment with a control group (taught traditionally, no video access) an
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped classroom has a moderately positive effect on college students' academic performance (SMD = 0.66)](flipped-classroom-moderate-positive-effect-college.md) — the general claim this finding bears on, with the studies behind it
 - [Students in a flipped classroom group rated their instructional material motivation higher than a traditionally taught group, in a quasi-experiment](flipped-classroom-higher-motivation-imms.md) — related
 - [Pre-service mathematics teachers in a flipped instructional technologies course scored higher on the achievement posttest than a traditionally taught group, in a quasi-experiment](flipped-classroom-higher-achievement-preservice-math.md) — related
 - [Cohorts taught with the flipped classroom earned significantly higher average grades than earlier cohorts taught traditionally, in a non-equivalent-groups comparison](flipped-classroom-higher-grades-than-traditional.md) — related
 - [Students in a blended/hybrid flipped calculus course with a flipped-classroom orientation module performed better and had more favourable perceptions than in the traditional lecture format](spencer-2022-hybrid-fc-improved-performance.md) — a broader claim this one bears on
 - [No statistically significant difference in calculus achievement was found among students by major (medicine, applied medical science, engineering, computer science, science)](no-achievement-difference-by-major-flipped-calculus.md) — related
 - [Medical students taught under the reformed biochemistry model (stomatology cohorts) earned significantly higher final-exam grades than traditionally taught peers (clinical medicine cohorts) across 2020–2022, with mean differences of 2.76–3.92 points](biochem-reform-higher-exam-scores-three-cohorts.md) — related
-- [Differentiated instruction in a 16-week calculus program produced significantly higher final-exam scores than traditional teaching for Taiwanese college freshmen](differentiated-instruction-improves-calculus-achievement-college.md) — related
+- [Taiwanese college freshmen given 16 weeks of differentiated calculus instruction scored higher on the final exam than traditionally taught freshmen, but they had also scored much higher on the pre-test (51.70 against 31.03)](differentiated-instruction-improves-calculus-achievement-college.md) — related
 - [Flipped classroom instruction produces higher post-test social connectedness scores than traditional lecturing among Saudi preparatory-year university students](flipped-classroom-raises-social-connectedness-preparatory-2019.md) — related
 - [Flipped classroom instruction produces higher post-test self-regulation scores than traditional lecturing among Saudi preparatory-year university students](flipped-classroom-raises-srl-saudi-preparatory-2019.md) — related
 - [Fifth-grade students taught with a flipped classroom approach achieved significantly higher English post-test scores than peers taught traditionally in a Saudi multi-shift border school](flipped-classroom-higher-english-achievement-border-schools.md) — related

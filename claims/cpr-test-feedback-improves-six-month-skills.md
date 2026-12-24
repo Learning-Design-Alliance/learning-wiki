@@ -68,6 +68,6 @@ Item-level analysis of the 6-month Cardiff test in the same cluster randomised t
 - [Students who received a practical test with feedback report higher confidence and self-rated knowledge after CPR training than students with training only](cpr-test-feedback-higher-confidence-self-rated-knowledge.md) — related
 - [Neither test-with-feedback nor reflection added to CPR training affects long-term willingness to make a life-saving effort at 6-month follow-up](cpr-interventions-no-willingness-effect-six-months.md) — related
 - [Reflection immediately after CPR training increases willingness to intervene for a stranger, but the effect is not present at 6 months](reflection-stranger-willingness-short-term-only.md) — related
-- [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — related
+- [A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed](cpr-skills-decay-3-6-months.md) — related
 - [Adding video-debriefing to standard HBB training improved competence retention over 6 months post-training](video-debriefing-improved-hbb-competence-retention-6-months.md) — related
 - [Additional supervised scanning raised six-month practical performance versus control, but the difference was no longer significant at 12 months](supervised-scanning-benefit-fades-12-months.md) — related

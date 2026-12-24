@@ -44,8 +44,9 @@ Post-redesign evaluation of the Open Library website interface reports that "a s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students rated a user-centred redesign prototype of a university information system about 6 points more usable than the current system, though still below the acceptable level](ucd-redesign-significant-sus-improvement-ais.md) — the general claim this finding bears on, with the studies behind it
 - [After the Double Diamond redesign, the Digilib Unsri website prototype reached a webuse satisfaction score of 0.85, at the excellent usage level](digilib-unsri-redesign-satisfaction-085.md) — related
 - [Parents and teachers rated a children's learning website at SUS 65.75 before a user-centred redesign and 83.47 on a partial prototype after it](pintara-sus-score-65-75-to-83-47.md) — related
 - [A redesigned user-interface prototype for the UMN library website was rated by students as easier to use and easier to understand than the old version](umn-library-prototype-easier-than-old-version.md) — related

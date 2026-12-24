@@ -43,8 +43,11 @@ Multilevel regression analysis of 622 at-risk students in 54 school-based tutori
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Tutoring programs conducted during school tend to have larger impacts than after-school programs](during-school-tutoring-larger-impacts.md) — the general claim this finding bears on, with the studies behind it
+
+- [Tier 2 dosage and scheduling findings are mixed: more frequent kindergarten sessions helped, but first-grade studies found no outcome differences across 16-hour and 32-hour schedules](tier2-dosage-scheduling-mixed-findings.md) — the general claim this finding bears on, with the studies behind it
 - [Slightly fewer than half (42 percent) of students who started the year in the at risk DIBELS category moved to a lower risk category after a full year of Project On-Track tutoring](ontrack-42-percent-at-risk-improved-category.md) — related
 - [Schools using only teachers, administrators, or paraprofessionals as tutors were more likely to serve students with higher baseline DIBELS scores](ontrack-tutor-qualifications-baseline-selection.md) — related
 - [Timing of tutoring was significantly associated with tutor qualifications and with student grade level and baseline risk](ontrack-timing-associations-qualifications-grade-risk.md) — related

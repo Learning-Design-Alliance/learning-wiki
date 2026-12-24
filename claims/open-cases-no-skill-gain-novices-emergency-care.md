@@ -43,8 +43,9 @@ Randomized post-test-only experiment with 61 fourth-year medical students (16 co
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Virtual patients improve clinical skills more than traditional education on average (pooled SMD 0.90), but results vary widely and some trials find no difference](vp-traditional-skills-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [The high-fidelity simulation game raised students' engagement more than text-based cases or the e-module alone, but engagement did not translate into more study time or better skills](game-engagement-higher-without-learning-gain.md) — related
 - [Working on open patient cases in addition to the e-module led students to study about two hours longer than the e-module alone](open-cases-increase-study-time.md) — related
 - [The high-fidelity simulation game produced higher intrinsic and germane cognitive load than low-fidelity text-based cases, with comparable extraneous load](game-higher-intrinsic-germane-load-than-cases.md) — related

@@ -41,7 +41,7 @@ The article discusses learning styles theory as its theoretical framework for ex
 - [Learning Styles Classify Student Preferences](../claims/learning-styles-classify-student-preferences.md) [+W]
 - [Learning styles impact teachers, pedagogy, student engagement, and assessment in K-12 education](../claims/learning-styles-impact-teachers-pedagogy-engagement-assessment.md) [+W]
 - [The literature contains a gap regarding the development of assessments based on learning styles](../claims/learning-styles-assessment-development-gap.md) [+W]
-- [Learning Styles Matching Does Not Improve Learning](../claims/learning-styles-matching-does-not-improve-learning.md) [-S]
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](../claims/learning-styles-matching-does-not-improve-learning.md) [-S]
 
 ## Related Theories
 - 

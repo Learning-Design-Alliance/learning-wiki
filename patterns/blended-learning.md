@@ -15,7 +15,7 @@ grain_size: course
 # Blended Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 166 claims (109 for, 54 mixed, 3 against) · 121 studies (74 causal, 18 quant-synthesis, 12 associational, 7 review, 4 qualitative, 3 design, 3 theoretical), `q1`–`q4` · 35 of 121 report an effect size · 156 claims rest on one study
+> **Evidence** · 168 claims (110 for, 55 mixed, 3 against) · 123 studies (74 causal, 20 quant-synthesis, 12 associational, 7 review, 4 qualitative, 3 design, 3 theoretical), `q1`–`q4` · 36 of 123 report an effect size · 158 claims rest on one study
 
 ## Description and scope
 
@@ -91,7 +91,12 @@ Do not combine these into one strength or rank them: their comparators (face-to-
 
 ## The evidence by question
 
-- *Does a blended course produce better learning outcomes than the same course taught in one mode?* [Blended Learning Improves Outcomes](../claims/blended-learning-improves-outcomes.md) [~M]
+- *Does a blended course produce better learning outcomes than the same course taught in one mode?* [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](../claims/blended-learning-improves-outcomes.md) [~M]
+- *Does blended learning raise achievement for school pupils, as it does on average for older students?* [Online or blended learning beat face-to-face instruction on average for undergraduates and for graduate and professional learners, but no reliable difference was detected for K–12 students](../claims/learner-type-moderator-nonsignificant-k12-null.md) [~M]
+- *Do students learn more in a blended course than in a fully online one?* [Blended learning shows an upper-medium positive effect on student performance compared to online learning (SMD = 0.611)](../claims/bl-outperforms-ol-meta-analytic-advantage.md) [+M]
+- *Can a blended course teach hands-on skills as well as, or better than, face-to-face training?* [Across trials of community nurse training, hybrid programmes show a larger effect on nurses' skills than onsite programmes, each compared with its own control group](../claims/hybrid-training-larger-skill-effects-than-onsite.md) [+W]
+- *Are students more satisfied with blended courses than with face-to-face ones?* [Learners hold significantly more positive attitudes toward blended learning than traditional learning with a medium pooled effect size (d = 0.63)](../claims/attitudes-more-positive-toward-blended-meta.md) [+M]
+- *Given the choice, do learners prefer a blend over all-online or all-classroom teaching?* [After experiencing exclusive e-learning, a majority of Croatian health sciences students preferred a future combination of classroom and e-learning over either alone](../claims/students-prefer-blended-future.md) [+W]
 
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-02: claims this page cited before the 2026-10-02 rewrite and did not use in the model above. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
@@ -244,7 +249,7 @@ This pattern is scoped to dividing a course between online and in-person work. I
 - [Physiology students answered more comprehension questions correctly on live-lecture topics than on pre-recorded-lecture topics, but overall scores did not differ](../claims/classroom-learning-more-comprehensive-than-recorded-video.md) [~W]
 - [Self-rated self-regulated learning rose significantly from pre-test to post-test in the blended group and one face-to-face group but not in the other face-to-face group](../claims/srl-within-group-gains-mixed-across-controls.md) [~W]
 - [Learners taught with a task-based method scored higher on a resumptive-pronoun posttest than learners taught with blended learning, though no between-group significance test is reported](../claims/tblt-more-effective-than-blended-learning-for-rps.md) [-W]
-- [Third graders in blended-teaching classes scored higher on a mathematics test than those in traditionally taught classes, after adjusting for pretest scores](../claims/blended-teaching-third-grade-maths-achievement.md) [+W]
+- [Third graders in blended-teaching classes scored higher on a mathematics test than those in traditionally taught classes, after adjusting for pretest scores](../claims/bonferroni-corrected-means-blended-vs-traditional.md) [+W]
 - [After using learning roadmaps at several universities, the authors concluded that junior students had almost no readiness for self-directed study in blended learning, while senior students welcomed blended learning yet still preferred traditional forms](../claims/junior-senior-readiness-blended-learning-roadmaps.md) [~W]
 - [Both blended learning and problem-based learning produced significantly higher algebra achievement than traditional lecture method, while BL and PBL did not differ significantly](../claims/bl-pbl-outperform-tlm-algebra.md) [+W]
 - [Students viewed WeChat mobile learning as a supplement to, not a substitute for, traditional classroom teaching](../claims/wechat-mobile-learning-supplement-not-substitute.md) [~W]
@@ -266,7 +271,6 @@ This pattern is scoped to dividing a course between online and in-person work. I
 - [ICM students' ratings of the importance of in-person teaching changed over twelve weeks, which the authors read as growing openness to digital formats](../claims/icm-openness-digital-teaching-methods.md) [+W]
 - [ICM students rated time flexibility and overall flexibility significantly higher than frontal-teaching students](../claims/icm-higher-flexibility-ratings-dental.md) [+W]
 - [Vocational students in a five-week blended e-learning unit rated their own knowledge and skill higher than students taught traditionally, although no reliable difference in test scores was found](../claims/blended-elearning-self-assessment-cognition-skill.md) [~W]
-- [Third graders taught a number unit with a blend of computer-based and traditional teaching scored higher on a mathematics test than classes taught traditionally by the same teachers](../claims/bonferroni-corrected-means-blended-vs-traditional.md) [+W]
 - [No reliable difference was detected between third-grade boys and girls in how much blended teaching raised mathematics scores over traditional teaching](../claims/no-strategy-gender-interaction-maths-achievement.md) [~W]
 - [Undergraduates taught introductory SQL face to face for two weeks scored higher on the final test than those who used an online course with 20 minutes of lecture per lesson](../claims/f2f-outperformed-blended-sql-final-test-pilot.md) [~W]
 - [Sri Lankan Grade 10-11 students taught Oriental Music half online and half face to face gained about 6.5 marks more on an achievement test than students taught by traditional methods](../claims/blended-learning-improves-oriental-music-achievement-secondary.md) [+W]
@@ -349,7 +353,7 @@ A large U.S. Department of Education meta-analysis of K-12 and higher-education 
 
 ## Claims
 
-- [Blended Learning Improves Outcomes](../claims/blended-learning-improves-outcomes.md) [+W]
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](../claims/blended-learning-improves-outcomes.md) [+W]
 - [In a single-teacher case study, a teacher said that teaching a blended class led her to see students as co-facilitators and as co-designers of the curriculum](../claims/blended-teaching-shifts-identity-to-co-facilitator.md) [+W]
 - [In a survey of 236 blended-learning students, learners readily ranked teacher, student and content interaction, which the authors read as supporting both theses of the Interaction Equivalency Theorem](../claims/theorem-theses-confirmed-by-survey.md) [+W]
 -->

@@ -65,6 +65,8 @@ Post-test performance in the time-zones study (N = 36), a 17-question test worth
 Problems in the article itself, found on checking this page against it: Study 1 prints d = 0.43 for boredom against flow on task performance, but its means and SDs (69.26, 19.24; 42.44, 12.23) give about 1.7. The i3 code rests on the main effect (eta squared 0.75) and the overload contrast.
 
 ## Related Claims
+
+- [The learning benefits of perceptual disfluency reported by Diemand-Yauman et al. (2011) do not replicate in any general way](disfluency-benefits-do-not-replicate.md) — the general claim this finding bears on, with the studies behind it
 - [Medium moderated disfluency effects on reasoning: disfluent text fostered calibration and performance on screen but not on paper](screen-paper-moderates-disfluency-reasoning.md) — related
 - [Germane load measurement is problematic: GCL-outcome correlations and item understanding show weaknesses across instruments](germane-load-measurement-problems.md) — related
 - [Variations in cognitive activation are reflected in the germane cognitive load scale: prompted imagination and disfluent text raise GCL](activation-variations-reflected-in-gcl-scale.md) — related

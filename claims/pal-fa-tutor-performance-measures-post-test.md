@@ -77,6 +77,8 @@ Faculty-rated procedural-skills teaching at post-test, compared via tutor-level 
 Problems in the article itself, found on checking this page against it: The printed Cohen's d values for PES-TBL, Mini-CEX and DOPS (0.47, 0.42, 0.82) cannot come from the printed means, SDs and t(120) values, which give about 1.3, 1.7 and 2.0.
 
 ## Related Claims
+
+- [School tutoring programmes that are more structured tend to show larger achievement effects than less structured ones](structured-peer-tutoring-outperforms-unstructured.md) — the general claim this finding bears on, with the studies behind it
 - [Mini-CEX intervention groups achieved significantly higher ward test scores than control groups (Cohen's d = 0.65)](mini-cex-higher-ward-test-scores.md) — related
 - [Structured reflective sessions significantly improve procedural skills (DOPS) of operating room technology students](reflective-sessions-improve-dops-skills.md) — related
 - [CCS training yields significantly greater post-clerkship Mini-CEX improvements than traditional training across all assessment domains](ccs-greater-post-clerkship-mini-cex-gains.md) — related

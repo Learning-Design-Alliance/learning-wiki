@@ -43,8 +43,9 @@ In the same 2x2 ANCOVA on posttest scores with pretest covariate, the instructio
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](multimedia-principle-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Multimedia initial instruction lowers students' perceived difficulty of problems across instruction, practice, and posttest phases](multimedia-instruction-lowers-perceived-difficulty.md) — related
 - [Spontaneous drawings at posttest mediate the effect of multimedia instruction on posttest performance, but not the effect of multimedia feedback](spontaneous-drawings-mediate-instruction-effect.md) — reports the opposite
 - [Multimedia initial instruction, but not multimedia feedback, increases students' spontaneous diagram generation across learning phases](multimedia-instruction-increases-spontaneous-drawings.md) — related

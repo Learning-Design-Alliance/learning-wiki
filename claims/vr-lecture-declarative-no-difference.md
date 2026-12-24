@@ -46,6 +46,8 @@ Two-sample t-test (Welch's correction) comparing declarative-knowledge percentag
 Problems in the article itself, found on checking this page against it: Table 3's standard deviations for the declarative and procedural percentages (1.03% to 2.95%) cannot be SDs: the printed t of 2.0974 only follows if they are variances. The text says only pre-learning total score predicted a post-learning outcome, but Table 7 shows pre-learning declarative score also did (p < 0.01).
 
 ## Related Claims
+
+- [Immersive virtual reality environments had a positive, medium effect (d = 0.526) on students' academic achievement](immersive-vr-medium-positive-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Imaginative capability did not show a statistically significant rise from lecture to VR in one uncontrolled pre-post study](vr-imaginative-capability-no-significant-gain.md) — related
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
 - [A VR module and conventional document-based instruction produced no statistically significant difference in declarative knowledge gain for CECT brain imaging (test × group interaction not significant)](vr-vs-document-no-knowledge-gain-difference-cect.md) — related

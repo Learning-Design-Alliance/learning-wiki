@@ -62,8 +62,9 @@ Meta-analysis of 3 RCTs (349 participants) with overall CPR quality assessed dic
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Randomized controlled trials show automated real-time and AI-based feedback improves surgical skill acquisition, particularly for under-performers](automated-feedback-rct-improves-surgical-skills.md) — the general claim this finding bears on, with the studies behind it
 - [CPR feedback devices during training improve chest recoil compliance, with a larger effect in healthcare professionals (SMD 0.53)](feedback-devices-improve-recoil-compliance-acquisition.md) — a narrower finding that bears on this claim
 - [CPR feedback devices during training improve mean compression depth immediately after training (SMD 0.76)](feedback-devices-improve-mean-compression-depth-acquisition.md) — a narrower finding that bears on this claim
 - [CPR feedback devices during training improve compression depth compliance immediately after training (SMD 0.98)](feedback-devices-improve-depth-compliance-acquisition.md) — a narrower finding that bears on this claim

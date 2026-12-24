@@ -43,8 +43,9 @@ Wilcoxon signed ranks tests comparing pre- and post-course Likert-scale attitude
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching evidence-based practice to postgraduate health professionals has small to moderate effects on skills, behavior and attitudes measured separately](ebp-teaching-small-moderate-effects-skills-behavior-attitudes.md) — the general claim this finding bears on, with the studies behind it
 - [Attitudinal gains from computer-based EBM teaching are similar to those from lectures](attitudinal-gains-similar-computer-versus-lecture.md) — related
 - [After the e-EBM course, trainees showed significant attitudinal gains in confidence to assess research evidence and support for national clinical-effectiveness research programmes](e-ebm-attitudinal-gains-confidence-and-research-programme.md) — related
 - [Attitudinal change towards evidence-based medicine does not differ significantly between e-learning and lecture-based course groups](ebm-attitude-gain-similar-elearning-lecture.md) — related

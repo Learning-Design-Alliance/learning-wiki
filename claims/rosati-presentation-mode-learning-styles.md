@@ -46,7 +46,7 @@ The article reports, citing Rosati (1999), an experiment comparing a sensing and
 
 ## Related Claims
 - [In one author's classroom media experiments, intuitive learners tended to score above sensing learners, though not in every format comparison](intuitive-learners-outperform-sensing-learners.md) — related
-- [Learning Styles Matching Does Not Improve Learning](learning-styles-matching-does-not-improve-learning.md) — a broader claim this one bears on
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](learning-styles-matching-does-not-improve-learning.md) — a broader claim this one bears on
 - [Cook et al. (2009) found no support for sensing/intuitive style-by-sequence interaction in medical education](cook-medical-education-no-style-interaction.md) — related
 - [Study preferences exist and show some stability, but this alone does not justify learning-styles assessment in education](study-preferences-exist-but-insufficient.md) — a broader claim this one bears on
 - [The included studies did not test the learning-style-by-instructional-method interaction, so the achievement gains cannot be attributed to matching instruction to styles](learning-styles-studies-lack-style-method-interaction-test.md) — a broader claim this one bears on

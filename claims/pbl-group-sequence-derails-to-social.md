@@ -44,8 +44,9 @@ Sequence mining and distribution plots of group-level interactions (RQ1) showed 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Online students taught discussion strategies and post labels wrote more Phase I and II posts than a non-randomised comparison section, with no significant difference in Phases III to V](intervention-raises-phases-i-ii-not-iii-v.md) — the general claim this finding bears on, with the studies behind it
 - [Interactions kindle similar-level interactions: argumentation triggers high-cognitive exchanges while sharing and discussing without reasoning keep interactions low-cognitive](high-cognitive-kindles-high-cognitive.md) — related
 - [In one online case-based course social presence had the strongest association with metacognition and teaching presence no reliable one, but two other surveys found teaching presence related to regulation](social-presence-strongest-metacognition-association-cbi.md) — related
 - [Script-supported groups mainly engaged in accepted intra-group metacognitive interaction, with co-constructed interaction infrequent and highly variable between groups](accepted-interaction-dominant-co-construction-rare.md) — related

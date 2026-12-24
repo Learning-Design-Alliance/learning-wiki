@@ -62,8 +62,11 @@ On the second retention procedure, a left-sided model new to all participants, t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Procedural skill performance declines significantly from immediately after simulation to 6 months after training](skill-decay-6-months-after-simulation.md) — the general claim this finding bears on, with the studies behind it
+
+- [Trained skills show substantial loss over periods of nonuse, with decay growing from near zero immediately after training to over one standard deviation after more than a year](substantial-skill-loss-with-nonuse.md) — the general claim this finding bears on, with the studies behind it
 - [Relative reaction time remained stable from end of training to retention for the varied-model group but was higher at retention for the identical-model group.](relative-reaction-time-retention-vm-stable-im-higher.md) — related
 - [After ten training procedures, the varied-model group outperformed the identical-model group on final-product performance (20.6 vs 18.2 points, P = .02), especially on sigmoid sinus and tegmen tympani items.](varied-models-higher-end-of-training-mastoidectomy-scores.md) — related
 - [Microsurgical skill retention is influenced by procedural complexity, practice frequency, and initial proficiency, with complex procedures prone to rapid deterioration without rehearsal](microsurgical-skill-retention-influenced-by-complexity-frequency-proficiency.md) — a broader claim this one bears on

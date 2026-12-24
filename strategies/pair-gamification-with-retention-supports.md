@@ -44,7 +44,7 @@ A retention strategy from the article’s conclusions: educators and policymaker
 - [Strong early-warning monitoring systems paired with strong norms and routines help students recover emotionally and engage academically](../claims/early-warning-systems-norms-routines-support-recovery.md) [+W]
 - [Reviewed studies indicate AI predictive analytics can project student progress, group learners by risk, and enable early intervention](../claims/ai-predictive-analytics-early-intervention.md) [+W]
 - [Monitoring all students and proactively intervening on early warning signs has minimal-level evidence of improving dropout-related outcomes](../claims/proactive-monitoring-minimal-evidence.md) [~W]
-- [AI-powered predictive analytics improves academic performance by enabling early identification of at-risk students and timely intervention](../claims/ai-predictive-analytics-improves-academic-performance.md) [+W]
+- [AI models can flag at-risk students early, according to a narrative review that does not show whether acting on the flags improves performance](../claims/ai-predictive-analytics-improves-academic-performance.md) [+W]
 - [Students show signs of dropout risk early in high school, and schools that reach out in the ninth-grade year can keep them on track to graduate](../claims/ninth-grade-early-outreach-keeps-students-on-track.md) [+W]
 
 ## Related Strategies

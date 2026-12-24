@@ -60,6 +60,26 @@ The abstract-level synthesis finding is that "the assessment of predicative has 
 
 > "However the assessment of predicative has been low across the majority of studies."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do scores on a simulated task separate trainees from experienced performers, and also neighbouring training levels?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **11 distinct studies** (7 design, 3 associational, 1 review), `q1`–`q3`, 3 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Edler AA 2009](https://doi.org/10.3352/jeehp.2009.6.3) | q3 · review · r2 | i? | this claim |
+| [Rahimi A. Masie 2023](https://doi.org/10.1007/s00464-023-09905-y) | q2 · associational · r1 | i? | [On a robotic suturing task, completion time, mean force, maximum impulse and force volume ](force-parameters-distinguish-robotic-surgery-experience-groups.md) (qualifies) |
+| [Deravi Noosha D. 2026](https://doi.org/10.1007/s00464-026-12957-5) | q2 · associational · r1 | i3 | [Novices' first attempts fell short of expert-derived time and score benchmarks on all six ](frs-vr-benchmarks-discriminate-novice-expert.md) (supports) |
+| [Cai Bohong 2026](https://doi.org/10.1186/s12891-026-10630-5) | q3 · design · r2 | i3 | [Simulator GRS scores discriminate PTED experience levels, with novice scores significantly](simulator-grs-discriminates-experience.md) (supports) |
+| [Jin Piaopiao 2026](https://doi.org/10.1186/s12893-026-03840-0) | q2 · design · r2 | i? | [Scores on a pork-based surgical simulation separated first-year residents from second- and](pork-model-stratifies-competency-pgy-levels.md) (supports) |
+| [Garces-Palacios S 2026](https://doi.org/10.1007/s00464-026-12767-9) | q3 · design · r2 | i? | [Experienced participants scored significantly higher than novices on both OSATS and TSMs i](experienced-outperform-novices-osats-tsm.md) (supports) |
+| [Hohlstein Philipp 2026](https://doi.org/10.1007/s00464-025-12396-8) | q3 · design · r2 | i? | [Experienced endoscopists complete virtual simulator modules faster than novices, supportin](endonix-construct-validity-experienced-faster.md) (supports) |
+| [Jacobsen Mads Emil 2026](https://doi.org/10.1186/s12909-026-08983-5) | q1 / q2 / q3 · design · r2 | i3; i? | [A composite total simulator score on an expert-informed iVR simulator significantly discri](ivr-total-score-discriminates-novices-experienced-drf.md) (supports); [Experienced surgeons significantly outperformed novices on nine of 32 individual simulator](individual-metric-contrasts-nine-favor-surgeons-one-reverse.md) (qualifies) |
+| [Nielsen Martine S. 2022](https://doi.org/10.5116/ijme.6321.8e5d) | q3 · design · r2 | i? | [A VR simulation-based TTE test distinguishes novice from experienced physicians on all par](vr-tte-test-distinguishes-experience-levels.md) (supports) |
+| [Preisler Louise MD 2015](https://doi.org/10.1097/md.0000000000000440) | q2 · associational · r1 | i? | [A virtual-reality simulator test significantly discriminates between novice and experience](vr-colonoscopy-test-discriminates-experience-groups.md) (supports) |
+| [Sharma Mitesh MS 2012](https://doi.org/10.4293/108680812x13462882735818) | q2 · design · r2 | i? | [Fresh frozen cadaver training shows construct validity: experts scored significantly highe](ffc-training-construct-validity-four-of-five-tasks.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -44,8 +44,9 @@ Comparison across three intact classes taught by different instructors, without 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [All semesters using research-based Tutorials in recitation produced higher learning gains than any semester with traditional recitations](tutorials-beat-traditional-recitations.md) — the general claim this finding bears on, with the studies behind it
 - [Upper-division physics students show high engineering error ratios (above 50%) but low science error ratios (~10%) on a Stirling-cycle efficiency test](stirling-test-high-engineering-error-ratios.md) — related
 - [Misunderstanding the regenerator is the most common error on a Stirling-cycle efficiency test](regenerator-misunderstanding-most-common-error.md) — related
 - [Most students associate Carnot's theorem only with the Carnot cycle, not with other reversible cycles such as the Stirling cycle](carnot-theorem-tied-to-carnot-cycle-only.md) — related

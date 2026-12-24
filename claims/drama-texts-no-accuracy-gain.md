@@ -43,8 +43,9 @@ In the same true-experimental design, the accuracy posttest comparison shows the
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Across 63 experimental studies, students taught with creative drama scored much higher on skill measures than students taught by other methods, with very uneven results between studies](creative-drama-large-effect-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Drama-based instruction with modern English drama texts increased EFL students' speaking fluency scores compared with a control group](drama-texts-increase-speaking-fluency.md) — related
 - [Fluency and accuracy moved in opposite directions under drama-based instruction](fluency-accuracy-tradeoff-drama.md) — reports the opposite
 - [The experimental and control groups were statistically homogeneous in speaking ability before the treatment](groups-homogeneous-speaking-pretest.md) — related

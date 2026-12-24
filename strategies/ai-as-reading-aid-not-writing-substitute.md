@@ -39,7 +39,7 @@ In the experiment's Active condition, participants read the paper and could opti
 ## Claims
 
 - [AI-assisted guided active reading lowers comprehension accuracy by 12% on average relative to manual writing, with the most variable (bimodal) outcomes across participants](../claims/ai-assisted-reading-accuracy-decline-bimodal.md) [-M]
-- [Complete reliance on generative AI for summary-writing tasks reduces reading-comprehension accuracy by 25.1% relative to manual writing, after adjusting for background knowledge and demographics](../claims/ai-writing-reliance-reduces-comprehension-accuracy.md) [-M]
+- [In a pilot with 32 college-educated adults, reading-comprehension accuracy was lower when AI wrote the summary than when participants wrote it themselves (25.1% lower after adjustment)](../claims/ai-writing-reliance-reduces-comprehension-accuracy.md) [-M]
 - [Participants with stronger prior knowledge and writing skill benefit most from AI-assisted active reading, while reading outside one's best field lowers accuracy](../claims/prior-knowledge-moderates-ai-learning-benefit.md) [~W]
 
 ## Related Strategies

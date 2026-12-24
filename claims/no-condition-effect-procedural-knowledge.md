@@ -44,8 +44,9 @@ p = 0.039. As such, the expectation that direct instruction would prepare studen
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PS-I shows no pooled benefit for procedural knowledge (g = −0.03, nonsignificant)](psi-procedural-knowledge-null-pooled-effect.md) — the general claim this finding bears on, with the studies behind it
 - [The three preparatory conditions did not differ on procedural knowledge acquisition](no-condition-differences-procedural-knowledge.md) — related
 - [Students who observed diverse failed solution attempts before instruction scored higher on conceptual knowledge than students who observed low-diversity attempts or received instruction first](vf-high-outperforms-vf-low-and-di-conceptual.md) — related
 - [Conceptual knowledge did not differ significantly between students who observed diverse failed solution attempts and students who made failed attempts themselves before instruction](vf-high-as-effective-as-pf.md) — related

@@ -64,13 +64,27 @@ In the same three-condition randomized experiment, the contrast on combined use 
 
 > "Planned contrasts revealed that the integrated conditions showed a greater simultaneous application of both knowledge types than the separated condition, t(65) = 2.27, p = 0.014 (one-tailed), ηp2 = 0.07"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners use related kinds of knowledge together more when the material presents or prompts the connections?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 review), `q2`–`q3`, 4 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Harr 2014](https://doi.org/10.3389/fpsyg.2014.00924) | q3 · causal · r2 | i2 | this claim |
+| [Harr N 2015](https://doi.org/10.3389/fpsyg.2015.00738) | q3 · causal · r2 | i2 | this claim |
+| [Lehmann 2019](https://doi.org/10.1007/s11423-019-09704-0) | q3 · causal · r2 | i2; i? | [Integration prompts improve structural integration of knowledge across professional domain](integration-prompts-improve-structural-integration-teacher-knowledge.md) (supports); [Integration prompts do not affect semantic similarity of pre-service teachers' mental mode](integration-prompts-no-effect-semantic-similarity.md) (counts against) |
+| [Habiyaremye HT 2022](https://doi.org/10.12688/f1000research.125073.1) | q2 · review · r2 | i? | [A review reports one experiment with 60 mathematics students in which teaching pedagogical](integrated-ppk-pck-instruction-positive-effects.md) (supports) |
+| [Lehmann 2024](https://doi.org/10.1007/s11251-023-09655-3) | q3 · causal · r2 | i3 | [Relevance instructions and guiding questions both improve pre-service teachers' first-orde](prompts-improve-first-order-knowledge-integration.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
 
 ## Related Claims
 
-- [Integrating pedagogical/psychological knowledge with PCK in instruction showed positive effects on teacher training outcomes](integrated-ppk-pck-instruction-positive-effects.md) — a broader claim this one bears on
+- [A review reports one experiment with 60 mathematics students in which teaching pedagogical and psychological knowledge together with pedagogical content knowledge led to wider use of the former than teaching them separately](integrated-ppk-pck-instruction-positive-effects.md) — a broader claim this one bears on
 - [Integrated presentation does not improve application of PCK aspects relative to separated presentation](integration-no-pck-application-effect.md) — reports the opposite
 - [Third graders taught with simultaneous speech and gesture retain math equivalence problems better at a one-day delay than children taught the same strategies sequentially](simultaneous-speech-gesture-next-day-retention.md) — related
 - [Presenting related material contiguously in space and time yields large learning benefits](contiguity-spatial-temporal-large-learning-benefits.md) — a broader claim this one bears on

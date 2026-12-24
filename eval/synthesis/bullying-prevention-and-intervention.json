@@ -25,6 +25,104 @@
         [
           "swpbis-main-effects-robust-across-demographics",
           "~"
+        ],
+        [
+          "learning-together-intervention-secondary-wellbeing-bullying",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "anti-bullying-programs-reduce-perpetration-and-victimization-globally",
+      "question": "Do school programmes designed to stop bullying reduce it?",
+      "members": [
+        [
+          "anti-bullying-programs-reduce-bullying-20-23-percent",
+          "+"
+        ],
+        [
+          "anti-bullying-intervention-effects-weak",
+          "~"
+        ],
+        [
+          "cyberbullying-interventions-reduce-incidents-meta-analysis",
+          "+"
+        ],
+        [
+          "bpp-reduced-victimisation-versus-control",
+          "+"
+        ],
+        [
+          "learning-together-intervention-secondary-wellbeing-bullying",
+          "+"
+        ],
+        [
+          "seals-no-effect-subtype-placement",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "stac-knowledge-confidence-increase-both-groups-carryover",
+      "question": "Does teaching pupils to step in when they see bullying make them more confident or willing to do it?",
+      "members": [
+        [
+          "remind-increased-self-efficacy-for-defending",
+          "~"
+        ],
+        [
+          "sel-ssstp-willingness-intervene-disabilities",
+          "~"
+        ],
+        [
+          "learners-learned-definition-and-defending",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "antibullying-attitudes-intervention-likelihood-positive",
+      "question": "Which teachers say they would step in when they see bullying: do their attitudes, empathy and sense of how serious it is matter?",
+      "members": [
+        [
+          "perceived-severity-predicts-teacher-reaction",
+          "+"
+        ],
+        [
+          "teacher-empathy-bullying-intervention",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "school-climate-predicts-bullying",
+      "question": "Is there less bullying where school climate and relationships with teachers are better?",
+      "members": [
+        [
+          "supportive-environment-predicts-bullying-fear-reduction",
+          "+"
+        ],
+        [
+          "indirect-teaching-style-effects-bullying",
+          "+"
+        ],
+        [
+          "tsr-bullying-link-marginally-significant",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "bullying-involvement-lower-academic-achievement",
+      "question": "Do pupils caught up in bullying do worse at school?",
+      "members": [
+        [
+          "bullying-victimization-academic-social-functioning",
+          "+"
+        ],
+        [
+          "peer-victimization-academic-costs",
+          "+"
         ]
       ]
     }

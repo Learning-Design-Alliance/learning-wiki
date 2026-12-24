@@ -61,6 +61,24 @@ Within the experimental group, paired-samples t-test showed post-test scores wer
 
 > "A paired-samples t-test for the experimental group demonstrated that their post-test scores were significantly higher than their pre-test scores (t(67) = 6.48, p < 0.001)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do science lessons with computer simulations raise test scores more than usual teaching?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **9 distinct studies** (8 causal, 1 review), `q2`–`q3`, 4 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Ahmad Basheer 2025](https://doi.org/10.3390/educsci15121629) | q3 · causal · r2 | i2; i? | this claim |
+| [Polly K. Lai 2026](https://doi.org/10.1007/s11251-025-09776-x) | q3 · causal · r2 | i3 | [Undergraduate students learning nanoscience with agent-based models show greater gains in ](abm-greater-explanatory-knowledge-gains-nanoscience.md) (supports) |
+| [Timur Koparan 2015](https://doi.org/10.13189/ujer.2015.031101) | q2 · causal · r2 | i3 | [Prospective mathematics teachers taught probability with computer simulations scored highe](ancova-final-test-simulation-advantage.md) (supports) |
+| Mihindo W. Jane 2017 | q2 · causal · r2 | i? | [Kenyan secondary classes taught electrolysis with computer-based simulations scored higher](cbs-beats-rtm-chemistry-achievement-kenya.md) (supports) |
+| [Okwuduba Emmanuel Nkemakolam; Offiah Francisca Chinelo; Madichie Chinyere Jane 2018](https://doi.org/10.20448/journal.522.2018.44.284.289) | q2 · causal · r2 | i? | [Secondary students whose teacher demonstrated computer simulations scored higher in chemis](computer-simulation-beats-lecture-chemistry-achievement.md) (supports) |
+| Teke 2015 | q2 · causal · r1 | i? | [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method sco](simulation-method-higher-posttest-human-body-unit.md) (qualifies) |
+| [Mehriniso Turakulova 2026](https://doi.org/10.1038/s41598-026-82232-z) | q2 · causal · r2 | i3 | [In six Uzbek schools, Grade 7 classes taught biology with a virtual laboratory platform sc](virtual-lab-grade7-biology-higher-posttest.md) (supports) |
+| Herga et al. 2014 | q2 · causal · r1 | i? | [Seventh-grade pupils taught chemistry topics with a virtual laboratory added to usual less](virtual-laboratory-improves-chemical-knowledge-acquisition.md) (supports) |
+| Ton de Jong 1998 | q2 · review · r3 | i? | [Studies comparing pure simulation-based discovery learning with expository teaching show n](no-clear-simulation-advantage-over-expository.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: Printed effect sizes do not fit the t tests: classroom climate d = 0.3 with t(128) = 6.70 (about 1.2), achievement d = 0.45 with t(128) = 2.05 (about 0.36). The non-significant gender test is printed as p < 0.05, and the number of schools is given as one, two and three.
 

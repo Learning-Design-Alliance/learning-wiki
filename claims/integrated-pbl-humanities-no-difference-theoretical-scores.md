@@ -67,6 +67,10 @@ This meta-analysis pooled 9 randomised studies that compared narrative medicine 
 No second study of the combined model was found. For the humanities part alone, Dai et al. (2026) also found no reliable change in residents' theory scores, with very wide disagreement between trials. For the PBL part alone, several reviews of Chinese medical courses report higher theory scores than with lectures, so this null result should not be read as showing that PBL leaves theory scores unchanged. Neither null result shows that the methods are equal.
 
 ## Related Claims
+
+- [Four meta-analyses, all carried out in China, found PBL more effective than lecture-based learning for knowledge and other skills](chinese-meta-analyses-favor-pbl.md) — the general claim this finding bears on, with the studies behind it
+
+- [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](pbl-overall-effect-modest-large-heterogeneity.md) — the general claim this finding bears on, with the studies behind it
 - [Microscopic image interpretation scores showed a borderline between-group difference favoring the integrated PBL and medical humanities group over LBL](integrated-pbl-humanities-borderline-microscopic-interpretation.md) — related
 - [Students taught with integrated PBL and medical humanities reported significantly higher learning motivation, self-directed learning ability, and communication and expression skills than LBL students](integrated-pbl-humanities-higher-motivation-self-directed-communication.md) — related
 - [PBL produces higher examination scores than LBL in undergraduate pharmacology education (SMD = 2.03)](pbl-higher-examination-scores-pharmacology.md) — reports the opposite

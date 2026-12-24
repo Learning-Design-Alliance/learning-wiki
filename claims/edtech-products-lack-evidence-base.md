@@ -65,6 +65,6 @@ The article cites an EdWeek survey of 1058 educators, in which "only 16% of 1058
 
 
 ## Related Claims
-- [No readily accessible sources of rigorous evidence exist for most ed-tech products](no-rigorous-evidence-ed-tech-products.md) — a broader claim this one bears on
+- [School district staff report having no readily accessible source of rigorous evidence on ed-tech products and rely largely on peers' and their own educators' recommendations](no-rigorous-evidence-ed-tech-products.md) — a broader claim this one bears on
 - [Only 20% of the 100 most used edtech products have a research rationale](only-20-percent-top-edtech-research-rationale.md) — related
 - [More than 70 percent of the 180 most popular literacy applications referenced no research in their design](literacy-apps-lack-research-reference.md) — related

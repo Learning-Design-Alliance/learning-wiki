@@ -43,7 +43,8 @@ Paired real-classroom experiment in which the same teacher-training master's stu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A recent study showed no difference in undergraduate biology lab performance between maximally heterogeneous groups and randomly assigned groups.](no-difference-heterogeneous-vs-random-biology-lab.md) — the general claim this finding bears on, with the studies behind it
 - [Students rated teams formed by a learning-styles (CHAEA) grouping algorithm higher than randomly formed teams only on group maturity, not on the other five scales](chaea-mecg-groups-differ-random-only-maturity.md) — related
 - [In synthetic classrooms, a genetic algorithm formed groups more alike to one another, while the authors suggest their entropy-based method (MECG) formed groups more mixed within](mecg-intra-heterogeneous-ga-inter-homogeneous.md) — related

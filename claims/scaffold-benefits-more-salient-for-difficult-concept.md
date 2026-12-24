@@ -50,7 +50,7 @@ Moderator analysis within the classroom intervention (N = 221): the article repo
 - [How students' displayed emotions during problem-solving correlate with posttest scores depends on the scaffolding design](emotion-dynamics-during-problem-solving-predict-learning-outcomes-context-dependently.md) — related
 - [In a model of retrieval practice, earlier unsuccessful attempts predicted later success less strongly than earlier successful ones, and the gap was wider for short-answer and applied questions](unsuccessful-retrieval-smaller-benefit-than-successful.md) — related
 - [Retrieval Failure Reduces Benefit](retrieval-failure-reduces-benefit.md) — related
-- [Coping versus mastery model benefits depend on task difficulty and observers' prior success](coping-versus-mastery-models-task-difficulty.md) — related
+- [On a fractions task at which they had had few successes, children benefit more from coping models than from mastery models](coping-versus-mastery-models-task-difficulty.md) — related
 - [Task difficulty moderated the facilitating effect of flexibility on ideal manipulation only, with the effect more salient for harder tasks](difficulty-moderates-flexibility-ideal-manipulation-only.md) — related
 - [The constructive method benefited higher-performing students more, while the explicit group had a lower failure percentage](constructive-method-failure-rate-lower-performers.md) — related
 - [Problem difficulty level relates to metacognitive knowledge level: the more difficult the problem, the higher the metacognitive knowledge required](problem-difficulty-metacognitive-level.md) — related

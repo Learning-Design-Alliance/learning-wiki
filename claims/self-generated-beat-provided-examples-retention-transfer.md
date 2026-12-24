@@ -62,8 +62,9 @@ Planned contrasts on knowledge transfer in the same experiment; Table 3 prints d
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Prompting learners to self-explain, one generative strategy, improves learning by a moderate average amount; other generative activities are not tested by the evidence recorded here](generative-processing-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Instruction followed by either self-generated or provided illustrative examples outperformed instruction only on knowledge retention and transfer in student teachers](examples-after-instruction-beat-instruction-only-retention-transfer.md) — related
 - [Perceived learning control enhanced transfer via knowledge retention only for students in the non-generative conditions (provided examples, instruction only), not for example generators](mediation-control-retention-transfer-non-generative-only.md) — related
 - [Teacher students who generated their own examples after instruction achieved better retention and transfer than those given examples, with text-only performing worst](self-generated-examples-better-retention-transfer.md) — possibly the same claim (merge candidate)

@@ -60,6 +60,21 @@ Narrative review reporting a study by Walton, Okonofua et al. (in prep) with ado
 
 > "But when a letter was also delivered to an adult of the student's choosing, in which the student asked for the adult's support, recidivism dropped sharply"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does a belief message work only where the teacher or the setting supports it?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (4 causal, 2 review), `q2`–`q4`, 2 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Walton 2020](https://doi.org/10.1177/0963721420904453) | q2 · review · r2 | i? | this claim |
+| [Reeves 2020](https://doi.org/10.1037/pspa0000246) | q3 · causal · r2 | i?; i1 | [A purpose lay theory intervention improved writing performance only when paired with a pur](purpose-intervention-note-interaction-writing-scores.md) (supports) |
+| Yeager et al. 2021 | q3 · causal · r2 | i? | [The intervention raised math grades (0.11 grade points, p < .001) only in classrooms of te](mindset-intervention-effect-only-growth-mindset-teachers.md) (supports) |
+| [Yeager 2019](https://doi.org/10.1038/s41586-019-1466-y) | q4 · causal · r3 | i? | [GPA treatment effects among lower-achieving students were larger in schools whose peer nor](peer-norms-sustain-mindset-gpa-effects.md) (supports) |
+| [Yeager 2020](https://doi.org/10.1037/amp0000794) | q3 · review · r3 | i? | [Mindset intervention effects are moderated by context: effects were larger where peers sho](nslm-context-moderation-peer-teacher.md) (supports) |
+| [Qin Xu 2021](https://doi.org/10.1080/19345747.2021.1894520) | q3 · causal · r3 | i?; i0 | [Challenge-seeking significantly mediated the intervention's GPA impact among low-achieving](challenge-seeking-mediation-medium-achieving-schools.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

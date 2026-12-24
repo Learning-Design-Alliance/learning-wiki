@@ -44,13 +44,14 @@ Quasi-experimental study in Boston Public Schools: six volunteer schools impleme
 
 ## Discussion
 
-
 ## Learner Variables
 - [Academic and Critical Literacy](../learner-variables/academic-and-critical-literacy.md) — outcome: instruction changes it
 - [English-Learner Status](../learner-variables/english-learner-status.md) — moderator: an instructional effect differs with it
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Academic vocabulary instruction improves linguistically diverse sixth graders' knowledge of the academic words taught](alias-academic-vocabulary-improves-word-level-vocabulary.md) — the general claim this finding bears on, with the studies behind it
 - [Both English-only and language minority students maintained and even improved knowledge of taught words over a second school year](word-generation-knowledge-retained-year-two.md) — related
 - [A WWC practice guide rests its recommendation to teach academic vocabulary intensively across several days on six studies meeting WWC standards (five RCTs, one quasi-experiment)](academic-vocabulary-intensive-instruction-strong-evidence.md) — a broader claim this one bears on
 - [In the San Francisco multisite randomized study, Word Generation students learned more words than controls, and former ELLs outperformed English-only classmates for four years after reclassification, with the gap diminishing yearly](word-generation-san-francisco-ell-advantage.md) — related

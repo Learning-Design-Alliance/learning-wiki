@@ -49,6 +49,5 @@ Regression comparison of section I against grouped sections II and IV, which wer
 - [Treatment and control sections showed similar, statistically indistinguishable FCI conceptual gains](fci-gains-similar-not-significant.md) — related
 - [Ideas-first students had about 2.8 times higher odds of scoring A- or better on final-exam problems 5-8](higher-odds-good-grade-treatment-group.md) — possibly the same claim (merge candidate)
 - [Students in an ideas-first physics section scored higher on the final exam than students in a section by the same instructor that interleaved ideas and calculations](ideas-first-sequencing-final-exam-advantage.md) — a broader claim this one bears on
-- [A physics section that met ideas largely qualitatively for six weeks before four weeks of computationally complicated practice scored higher on the final exam than a section taught topic by topic](qualitative-first-organization-higher-final-exam-scores.md) — a broader claim this one bears on
 - [Treatment-group students were almost twice as likely as control students to earn a B- or better on the final exam](treatment-nearly-twice-likely-b-or-better.md) — related
 - [The final-exam advantage of an ideas-first physics section was concentrated among students above the lowest concept-pretest tertile](treatment-effect-absent-lowest-fci-tertile.md) — related

@@ -45,8 +45,9 @@ Coded behavioural analysis of 63,328 events from the same 119-learner log datase
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Only 39% of learners used blueprinted feedback to direct further learning, and usefulness ratings declined through the course](low-use-declining-usefulness-blueprinted-feedback.md) — the general claim this finding bears on, with the studies behind it
 - [Students edited their work after AI-generated feedback more often in a semester using an Enacted Feedback workflow than in earlier semesters using Directed or Self-Directed workflows](enacted-feedback-higher-uptake-than-directed-self-directed.md) — related
 - [Enacted Feedback produces more post-workflow revisions per resource than the comparison workflows](enacted-feedback-more-revisions-per-resource.md) — related
 - [In the Enacted Feedback workflow most resources moved from AI feedback to suggestion selection, while optional AI assistance was rarely entered](event-flow-selection-versus-optional-assistance-use.md) — related

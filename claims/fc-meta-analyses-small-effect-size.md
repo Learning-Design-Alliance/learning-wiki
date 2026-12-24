@@ -48,6 +48,6 @@ Narrative review statement reporting multiple meta-analyses (Cheng et al. 2019; 
 - [High school courses flipped with a First Principles of Instruction approach showed greater student achievement in three of four subject areas](lo-2018-fpi-fc-greater-achievement.md) — related
 - [Students in a blended/hybrid flipped calculus course with a flipped-classroom orientation module performed better and had more favourable perceptions than in the traditional lecture format](spencer-2022-hybrid-fc-improved-performance.md) — related
 - [In a flipped calculus course, students with better online learning outcomes tended to be better prepared in class and to do better after class and on exams](spencer-2022-accumulative-fc-achievements.md) — related
-- [Blended Learning Improves Outcomes](blended-learning-improves-outcomes.md) — related
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](blended-learning-improves-outcomes.md) — related
 - [Blended learning and flipped classroom formats are more effective than face-to-face teaching, but reported effect sizes are predominantly small](blended-flipped-small-advantage-over-presence.md) — a broader claim this one bears on
 - [Seven meta-analyses of K-12 flipped-classroom research all report positive effects compared with traditional teaching, with effect sizes from g = 0.21 to d = 1.89](seven-meta-analyses-positive-fc-effects-k12.md) — related

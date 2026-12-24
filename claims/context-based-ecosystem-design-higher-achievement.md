@@ -57,9 +57,9 @@ Post-hoc comparison following the ANCOVA on post-test AT scores in the quasi-exp
 
 ## Discussion
 
-
-
 ## Related Claims
+
+- [In controlled studies from Turkish theses, students taught through context-based learning achieve more than control groups (g = 0.97)](cbl-positive-overall-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 
 - [Post-test environmental attitudes did not differ significantly between experimental and control groups in the ANCOVA](posttest-eas-ancova-no-significant-difference.md) — related
 - [Fourth graders in a cooperative learning class scored higher in mathematics than those in a traditionally taught class](cooperative-learning-improves-math-achievement-fourth-grade.md) — related
@@ -71,7 +71,7 @@ Post-hoc comparison following the ANCOVA on post-test AT scores in the quasi-exp
 - [After a 27-week performance-focused intervention, 9th-grade students in the experimental group scored significantly higher on the posttest performance measure than control-group students](performance-activities-posttest-favor-experimental.md) — related
 - [Differentiated instruction strategies produced a statistically significant post-test difference in overall English achievement favoring the experimental group over the one-size-fits-all control group](di-significant-posttest-difference-jordan-grade8.md) — related
 - [Problem solving performance of Grade 10 learners rose significantly from pre-test to post-test after CBPSI, in one uncontrolled pre-post study](cbpsi-improves-problem-solving-performance-grade-10.md) — related
-- [Peer instruction students scored higher than lecture students on post-test comprehension after adjusting for pre-test scores](ancova-group-effect-peer-instruction-posttest.md) — related
+- [Peer instruction students scored higher than lecture students on post-test comprehension after adjusting for pre-test scores](peer-instruction-higher-posttest-conceptual-comprehension.md) — related
 - [CoBl students showed greater learning achievement than traditional-instruction control students (p = .001)](cobl-beats-traditional-achievement.md) — a narrower finding that bears on this claim
 - [Video-production experiential teaching raises theoretical knowledge scores more than lecture-based instruction in dental preventive medicine students](video-production-experiential-teaching-improves-theoretical-knowledge.md) — related
 - [The iHEC cohort showed higher post-rotation self-directed learning readiness than the conventional cohort (Cohen's d = 0.78)](ihec-higher-sdl-readiness.md) — related

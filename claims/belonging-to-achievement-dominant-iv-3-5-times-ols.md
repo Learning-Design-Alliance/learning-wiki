@@ -81,5 +81,6 @@ Second-stage IV estimates for girls: "d = 0.567; 95% CI [0.351, 0.784]" (reading
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Belongingness is among the factors that most strongly and reliably affect learners' academic motivation and achievement](belongingness-strongly-affects-motivation-achievement.md) — the general claim this finding bears on, with the studies behind it

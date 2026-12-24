@@ -44,11 +44,12 @@ Experiment 1 randomly assigned 168 online participants to audio, audio+text, or 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [On-screen instructor presence does not reliably improve learning performance, retention, or transfer](instructor-presence-cognitive-outcomes-inconclusive.md) — the general claim this finding bears on, with the studies behind it
 - [Across two randomised experiments combined, showing the instructor lowered lecture comprehension slightly relative to audio alone, though the second experiment was not significant by itself](instructor-comprehension-cost-replication.md) — related
 - [Learners enjoyed a captioned lecture most, and believed they learned best from it, when the instructor was visible, although their comprehension was no better](instructor-presence-effect-liking-learning-dissociation.md) — a broader claim this one bears on
-- [Audio-visual lecture clips produce better comprehension than audio-only clips, with no significant interaction between format and playback speed (1x or 2x)](audio-visual-outperforms-audio-only-at-speed.md) — related
+- [Undergraduates understand lecture clips with slides and the instructor's image better than audio-only clips](audio-visual-outperforms-audio-only-at-speed.md) — related
 - [Textual slides yield a small comprehension advantage over pictorial slides in narrated lecture clips played at 1x or 2x speed, with no significant effect of speed](textual-beats-pictorial-slides-speeded-lectures.md) — related
 - [Learners' judgments of learning track actual test performance in single-evaluation mode but not in joint-evaluation mode](jol-divergence-single-vs-joint-evaluation.md) — related
 - [Instructor visuals do not reduce mind wandering during video lectures](instructor-visuals-no-mind-wandering-reduction.md) — related

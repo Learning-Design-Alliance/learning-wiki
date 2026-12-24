@@ -60,9 +60,9 @@ Scheffe post hoc comparisons from a factorial ANOVA of exam scores of 94 undergr
 
 ## Discussion
 
-
-
 ## Related Claims
+
+- [Meta-analysis shows open-book exams yield higher STEM exam scores than closed-book exams, with an overall mean difference of 5.91 despite very high heterogeneity](obe-higher-scores-than-cbe-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
 
 - [Student-prepared aids did not yield significantly better exam performance than standard no-aids testing conditions](student-prepared-aids-not-significantly-better-than-no-aids.md) — related
 - [Undergraduates scored higher on statistics exams with aid sheets they prepared themselves than with instructor-prepared sheets or an open textbook, but not reliably higher than with no aid](student-prepared-aids-beat-instructor-aids-and-open-textbook.md) — related

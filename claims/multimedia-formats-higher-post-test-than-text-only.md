@@ -45,8 +45,12 @@ Post-intervention Kruskal–Wallis comparison in the randomized study (n = 60) w
 Problems in the article itself, found on checking this page against it: Printed Kruskal-Wallis p values do not fit their H values for total scores: H = 6.458 with 2 df gives p = 0.040 (printed 0.003) and H = 5.789 gives p = 0.055 (printed 0.005, so the overall-gain difference may not be significant). Both p values fit if the numbers are F statistics from an ANOVA, in which case the printed eta squared values are too small.
 
 ## Related Claims
+
+- [Video replacing static media (e.g., text) benefits learning more than video replacing a teacher](video-vs-static-media-stronger-than-vs-teacher.md) — the general claim this finding bears on, with the studies behind it
+
+- [Replacing existing teaching with video produces small improvements in student learning in higher education (g = 0.28)](video-replacement-small-learning-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [Knowledge scores rose significantly from pre-test to post-test within all three instructional groups](all-groups-significant-within-group-knowledge-gains-caf.md) — related
-- [Audio-visual lecture clips produce better comprehension than audio-only clips, with no significant interaction between format and playback speed (1x or 2x)](audio-visual-outperforms-audio-only-at-speed.md) — related
+- [Undergraduates understand lecture clips with slides and the instructor's image better than audio-only clips](audio-visual-outperforms-audio-only-at-speed.md) — related
 - [Presentation condition does not differentially affect microstructure comprehension over five weeks, though VNT and NT groups improved while the text-only group did not](mics-pre-post-no-group-differential-effect.md) — related
 - [Question-level differences favoured Visual-text over Text-only on four questions and Video over Text-only on one question](question-level-differences-visual-text-video-versus-text-only.md) — a narrower finding that bears on this claim
 - [B.Ed students taught Educational Psychology with video podcasts, plus feedback and repeat screenings where needed, had higher gain scores than conventionally taught students](video-podcast-higher-gain-scores-bed-psychology.md) — related

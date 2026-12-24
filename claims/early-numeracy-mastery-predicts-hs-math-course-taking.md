@@ -43,11 +43,12 @@ The article's title and abstract state the study's central longitudinal finding:
 
 ## Discussion
 
-
 ## Learner Variables
 - [Number Sense](../learner-variables/number-sense.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Nearly half of US children who start kindergarten in the bottom fifth in reading or maths are still there in third grade, and more than half of those who start in the top fifth stay there](kindergarten-scores-predict-third-grade-trajectories.md) — the general claim this finding bears on, with the studies behind it
 - [Early numeracy mastery at 54 months predicts college attendance](early-numeracy-mastery-predicts-college-attendance.md) — related
 - [Early numeracy mastery is measurable at 54 months across three competencies in a large longitudinal sample](numeracy-measurable-54-months-three-competencies.md) — related
 - [Early childhood education attendance is associated with higher high school completion, college attendance, and employment](ece-higher-completion-college-employment.md) — related

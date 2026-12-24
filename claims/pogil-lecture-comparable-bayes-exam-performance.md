@@ -44,8 +44,9 @@ Model-based results from the retained main-effects Bayesian bivariate GLM (M0) f
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students taught with POGIL score slightly but significantly higher on achievement measures than students in standard lecture (g = 0.29)](pogil-small-achievement-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Bayes' theorem exam scores showed a pronounced ceiling effect, with roughly 28–31% of students earning perfect scores in both conditions](bayes-exam-ceiling-effect-perfect-scores.md) — related
 - [POGIL and lecture students reported comparable High satisfaction, though sensitivity analyses show POGIL generally lower on upper-tail satisfaction probabilities](pogil-lecture-satisfaction-comparable-upper-tail-mixed.md) — related
 - [Exam performance and High satisfaction showed no clear differences by STEM major status, gender, or race after covariate adjustment](bayes-outcomes-no-demographic-differences.md) — related

@@ -44,11 +44,15 @@ Scatterplot displays (Figures 1 and 2) of mean IRAT and mean TRAT scores versus 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Which readiness score says something about later individual performance?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **1 distinct studies** (1 associational), `q2`, 0 of 1 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Which readiness score says something about later individual performance?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **5 distinct studies** (4 associational, 1 review), `q2`–`q3`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Bell 2022](https://doi.org/10.29333/iji.2022.15142a) | q2 · associational · r1 | i? | this claim; [IRAT scores correlate low-to-moderately and significantly with pharmacy calculations lectu](irat-low-moderate-correlation-lecture-assessments.md) (supports); [TRAT scores mostly correlate weakly with lecture assessment scores, with significant corre](trat-weak-correlation-lecture-assessments.md) (supports); [Neither IRAT nor TRAT distinguishes itself in correlation with module high scores, with is](rat-module-high-scores-no-distinction.md) (qualifies) |
+| [Woodbury J 2024](https://doi.org/10.1187/cbe.24-02-0090) | q2 · associational · r2 | i? | [In a team-based biochemistry course, average iRAT score, used as a proxy for preclass prep](irat-preparation-predicts-exam-performance.md) (supports) |
+| [Sheader Elizabeth 2026](https://doi.org/10.1186/s12909-026-09612-x) | q3 · associational · r2 | i? | [Individual weekly readiness assurance test (iRAT) scores are strongly predictive of summat](tbl-readiness-scores-predict-summative-performance.md) (supports) |
+| [Ahmad-Naik Danish 2026](https://doi.org/10.1186/s12909-026-08713-x) | q2 · review · r2 | i? | [Included studies report positive correlations between TBL participation and assessment per](tbl-participation-correlates-assessment-performance.md) (supports) |
+| [Fedor Duzhin and Anders Gustafsson 2018](https://doi.org/10.3390/educsci8010007) | q2 · associational · r1 | i? | [In a team-based-learning calculus course, high involvement in team activities (peer evalua](tbl-team-involvement-indicative-of-course-gain.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

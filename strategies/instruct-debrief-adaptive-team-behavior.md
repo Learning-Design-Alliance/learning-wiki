@@ -40,7 +40,7 @@ The article's discussion proposes that temporary teams can be helped to cooperat
 ## Claims
 
 - [Lower self-rated learning climate is associated with a higher probability of voting against the team majority](../claims/lower-learning-climate-higher-probability-discordant-vote.md) [+W]
-- [Learning climate is rated lower in temporary than in permanent TBL teams, while intrinsic motivation and iRAT/tRAT correctness are similar](../claims/temporary-teams-poorer-climate-similar-motivation.md) [+W]
+- [Learning climate is rated lower in temporary than in permanent TBL teams, while intrinsic motivation and iRAT/tRAT correctness are similar](../claims/temporary-teams-poorer-learning-climate-similar-motivation.md) [+W]
 - [Discordant tRAT votes are submitted more frequently in temporary than in permanent TBL teams, for both correct and incorrect majority decisions](../claims/discordant-trat-more-frequent-temporary-teams.md) [+W]
 
 ## Related Strategies

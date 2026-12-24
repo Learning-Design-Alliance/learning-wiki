@@ -41,6 +41,26 @@ The statement cites a meta-analysis of 12 medical simulation studies comparing p
 
 > "Meta-analysis of 12 medical simulation studies shows PBP training reduces procedural errors by 60%, procedure time by 15%, and increases correctly executed steps by 47% compared to conventional simulation."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does training to a fixed standard before moving on beat ordinary training of the same skill, in the lab and with patients?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **11 distinct studies** (7 causal, 3 review, 1 quant-synthesis), `q3`–`q4`, 3 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Ernst S 2026](https://doi.org/10.1093/europace/euag081) | q3 · review · r2 | i? | this claim |
+| [Mascheroni J 2024](https://doi.org/10.1093/europace/euae229) | q4 · causal · r2 | i?; i0 | [Proficiency-based progression simulation training produces superior objectively assessed s](pbp-superior-surgical-performance-novel-cied-implanters.md) (supports); [Fewer non-critical Errors and no procedure-duration difference: PBP advantage did not exte](pbp-noncritical-errors-and-duration-not-significant.md) (qualifies) |
+| [Kallidaikurichi Srinivasan Karthikeyan 2018](https://doi.org/10.1136/bmjopen-2017-020099) | q3 · causal · r2 | i? | [Proficiency-based progression training reduces labour epidural failure rate compared with ](pbp-training-reduces-labour-epidural-failure-rate.md) (supports) |
+| [Breen Dorothy 2019](https://doi.org/10.1136/bmjopen-2018-025992) | q3 · causal · r2 | i? | [Adding proficiency-based progression simulation to e-learning produces higher proficiency ](pbp-simulation-higher-isbar-proficiency-than-e-learning-or-standard-simulation.md) (supports) |
+| [González-Sanz A 2026](https://doi.org/10.2196/87898) | q3 · review · r3 | i? | [Adding proficiency-based progression simulation to e-learning produces higher proficiency ](pbp-simulation-higher-isbar-proficiency-than-e-learning-or-standard-simulation.md) (supports) |
+| [Mawyin-Muñoz CE 2025](https://doi.org/10.1186/s12909-025-07610-z) | q3 · review · r2 | i? | [Robotic simulation training improves surgical skill acquisition, with progressive competen](robotic-simulation-competency-training.md) (supports) |
+| [Xu Kailun 2026](https://doi.org/10.1186/s12909-026-09688-5) | q3 · causal · r2 | i? | [Stepwise CBME training significantly improves ultrasound-guided biopsy pathological concor](stepwise-cbme-improves-biopsy-concordance.md) (supports); [Stepwise CBME training significantly improves catheterization success rate for venous acce](stepwise-cbme-improves-port-catheterization-success.md) (supports) |
+| [Wu Zongxi 2026](https://doi.org/10.1016/j.identj.2026.111097) | q3 · causal · r2 | i3 | [A structured microskill stepwise progression model improves end-of-rotation tooth extracti](microskill-stepwise-progression-improves-tooth-extraction-competence.md) (supports) |
+| [Vermylen JH 2026](https://doi.org/10.1097/sih.0000000000000895) | q3 · quant-synthesis · r3 | i2 | [Competency-based simulation effects are large for skills measured in the simulation lab bu](competency-simulation-large-skill-small-clinical-effects.md) (qualifies) |
+| [McCarthy Nora 2023](https://doi.org/10.1136/bmjopen-2023-072488) | q4 · causal · r3 | i? | [Post-intervention, PBP e-learning produced the highest simulation proficiency (81.1%) amon](pbp-elearning-highest-post-simulation-proficiency.md) (supports) |
+| [Puliatti Stefano 2026](https://doi.org/10.1111/bju.70130) | q3 · causal · r2 | i? | [All PBP-based trainees reached the robotic suturing proficiency benchmark versus 58% of ap](pbp-100-percent-proficiency-versus-58-apprenticeship.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

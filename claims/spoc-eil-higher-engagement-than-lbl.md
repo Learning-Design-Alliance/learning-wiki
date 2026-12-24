@@ -43,8 +43,9 @@ Randomized controlled comparison of 79 fourth-year dental students (LBL n=39, EI
 
 ## Discussion
 
-
 ## Related Claims
+
+- [TBL students show significantly higher classroom engagement than LBL students](tbl-higher-engagement-than-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [EIL raises students' active-learning ratings without increasing their perceived academic burden](eil-active-learning-no-added-burden.md) — related
 - [PBL-SP students show higher classroom attendance and engagement than LBL-SP students](pbl-sp-higher-classroom-attendance-engagement.md) — related
 - [EIL students apply a wider range of bonding methods in practice than LBL students](eil-wider-range-bonding-methods.md) — related

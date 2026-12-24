@@ -47,6 +47,8 @@ Pre-experimental one-group pre-test/post-test study of a service-learning progra
 Problems in the article itself, found on checking this page against it: Feature-level paired t-tests are printed as t(2) = -6.928 and t(1) = -35.000 for a sample of 98, so they cannot be tests on participants; Results also say the non-significant factors "influence the results of the scale", contradicting the discussion.
 
 ## Related Claims
+
+- [Perceived professional learning scores rose significantly from pre-test to post-test in four of six IMAPS-AFD-FI dimensions in the experimental group after service learning](sl-improves-professional-learning-pete.md) — the general claim this finding bears on, with the studies behind it
 - [After a service-learning programme with no control group, pre-service teachers rated their ability to take risks and ability to learn and evolve higher than before](sl-improves-risk-taking-learn-evolve-features.md) — a narrower finding that bears on this claim
 - [In life-history interviews, students in the longer service-learning group (EGI) described developing all personal, social, and innovative SEC features, with more than 2,400 references to social entrepreneurship](sl-life-histories-substantial-sec-development.md) — related
 - [Social entrepreneurship competency scale scores of PETE students rose significantly from pre-test to post-test in both service-learning groups, in a pre-post study without an untreated comparison group](sl-sec-significant-prepost-gains-both-groups.md) — possibly the same claim (merge candidate)

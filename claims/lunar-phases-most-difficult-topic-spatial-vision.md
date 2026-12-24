@@ -47,8 +47,9 @@ distancias enormes."
 
 ## Discussion
 
-
 ## Related Claims
+
+- [One article, citing earlier literature, names frames of reference as a main cause of students' difficulty interpreting motions in astronomy](referential-change-difficulty-astronomy-students.md) — the general claim this finding bears on, with the studies behind it
 - [Con opciones múltiples, más del 56% de los futuros docentes eligió la explicación científica correcta de las fases lunares, pero pocos la justificaron con dibujos, que a menudo reflejaban la teoría del eclipse](fases-lunares-eleccion-correcta-dibujos-eclipse.md) — a narrower finding that bears on this claim
 - [Los futuros docentes muestran notoria dificultad con la Luna: solo un 12% recuerda sus movimientos de rotación y traslación, y casi un tercio atribuye ver siempre la misma cara a la falta de rotación](dificultad-movimientos-luna-futuros-docentes.md) — a narrower finding that bears on this claim
 - [En la prueba piloto, ninguna encuestada se animó a explicar los temas lunares y muchas sorprendidas de que la Luna muestre siempre la misma cara](piloto-16-alumnas-preguntas-luna-sin-respuesta.md) — a narrower finding that bears on this claim

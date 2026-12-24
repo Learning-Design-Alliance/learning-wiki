@@ -45,7 +45,7 @@ Post-test questionnaire with 215 valid responses from both experimental and cont
 
 
 ## Related Claims
-- [CG-based form-focused instruction is at least moderately effective in fostering mostly explicit grammatical knowledge of the English present tense/progressive](cg-instruction-effective-explicit-grammar-knowledge.md) — related
+- [Cognitive-grammar-based instruction raised Polish senior high school students' mostly explicit knowledge of the English present simple and progressive, but the traditionally taught group gained more by the first posttest](cg-instruction-effective-explicit-grammar-knowledge.md) — related
 - [All student groups preferred explicit over implicit grammar instruction](efl-students-prefer-explicit-over-implicit-grammar-instruction.md) — a broader claim this one bears on
 - [Learners with better language competence outperformed lower-competence learners in tense-form learning with the Comprehensive Charts](language-competence-moderates-tense-learning.md) — related
 - [Planned focus on form via corrective feedback on simple past tense errors improves Iranian EFL learners' oral accuracy by the final treatment session](planned-focus-on-form-improves-oral-accuracy-session-six.md) — related

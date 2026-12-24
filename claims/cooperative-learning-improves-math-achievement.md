@@ -43,8 +43,9 @@ Same quasi-experiment: 48 sixth-grade female students taught a 16-lesson geometr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cooperative learning produces a medium, positive, significant effect on mathematics achievement compared with traditional methods (d++ = 0.59)](cooperative-learning-medium-positive-effect-math-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Sixth graders taught geometry through cooperative learning scored higher than traditionally taught students on a self-report decision-making scale in a Jordanian UNRWA school](cooperative-learning-improves-decision-making-skill.md) — related
 - [Review evidence cited in the article: in 67 studies of achievement impacts, 61% found greater achievement in cooperative than in traditionally taught control groups](cl-achievement-review-evidence.md) — a broader claim this one bears on
 - [A 15-week cooperative learning intervention significantly improved grade-5 students' overall mathematical problem-solving and problem-solving in geometry, but not multiplication/division or proportionality](cl-intervention-improves-total-and-geometry-problem-solving.md) — related

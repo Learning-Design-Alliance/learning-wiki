@@ -45,5 +45,5 @@ The article offers this as a stated purpose of the report system without present
 
 
 ## Related Claims
-- [Metacognitive Strategies Improve Learning](metacognitive-strategies-improve-learning.md) — related
+- [Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement](metacognitive-strategies-improve-learning.md) — related
 - [Feedback that answers three questions (Where am I going? How am I doing? Where to next?) improves learning](feedback-answers-three-questions-improves-learning.md) — related

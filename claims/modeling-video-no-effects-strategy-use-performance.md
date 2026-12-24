@@ -44,11 +44,12 @@ Intervention vs. control comparison of differential scores across measurement po
 
 ## Discussion
 
-
 ## Learner Variables
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [In a meta-analysis of scaffolding, expert modeling and feedback had close to medium effects, while question prompts had a negligible effect](scaffolding-strategy-moderator-question-prompts-null.md) — the general claim this finding bears on, with the studies behind it
 - [Self-efficacy and performance goal motivation did not change significantly in any of the three groups](no-change-self-efficacy-performance-goal.md) — related
 - [Neither instructional method nor reflection affected self-efficacy beliefs for the writing task](method-reflection-no-effect-self-efficacy.md) — related
 - [University students who watched a self-regulated learning modeling video showed a larger drop in beliefs inconsistent with SRL theory than those who watched a control video](modeling-video-reduces-inconsistent-beliefs.md) — related

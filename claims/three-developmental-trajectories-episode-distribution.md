@@ -44,8 +44,9 @@ The author observed one class of 27 students aged 13–15 over six sessions and 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students' critical examination of AI-generated outputs increased across learning cycles, though unevenly, with some participants continuing to seek confirmation from AI](critical-evaluation-of-ai-outputs-increased-unevenly.md) — the general claim this finding bears on, with the studies behind it
 - [In AI-mediated SSH classrooms, generative sense-making is the most frequent category of AI involvement, with AI used predominantly as interpretive support rather than full substitute](generative-sense-making-most-frequent-ai-involvement.md) — related
 - [AI-mediated SSH learning externalizes interpretive cognition as students delegate thematic identification, contextual explanation, and comparative analysis to AI systems](externalization-of-interpretive-cognition.md) — related
 - [A theoretical taxonomy proposes that professionals' metacognition may develop along several viable pathways rather than one linear sequence](equifinality-metacognitive-trajectories.md) — related

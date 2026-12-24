@@ -43,8 +43,9 @@ In the same pilot, d2 attention-test scores collected in both environments showe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Short-term passive exposure to nature produces cognitive benefits in 12 of 14 reviewed studies across educational levels, mainly as directed attention restoration](short-term-green-exposure-restores-attention-12-of-14.md) — the general claim this finding bears on, with the studies behind it
 - [Observed cognitive score differences favouring the natural environment reflect a practice effect from condition sequence, not the environment](practice-effect-condition-sequence-inflates-natural-environment-scores.md) — related
 - [No environment-related difference in event or phasic vagal tone during mental load in children](no-event-phasic-vagal-tone-environment-difference.md) — related
 - [In secondary school students, breaks with green views or walks in larger green spaces improve attention performance](green-exposure-secondary-school-attention.md) — reports the opposite

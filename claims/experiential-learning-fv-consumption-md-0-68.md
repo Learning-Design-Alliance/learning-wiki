@@ -43,8 +43,9 @@ Meta-analysis of eight experiential-learning studies on FV consumption or prefer
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review concludes that experiential learning is a useful strategy for children's healthy-eating knowledge, attitudes, and behaviors, though results across its trials are mixed](experiential-learning-improves-children-healthy-eating-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Cross-curricular approaches are the most effective strategy for reducing sugar consumption or preference in primary school children (Md = 0.42)](cross-curricular-reducing-sugar-consumption-md-0-42.md) — related
 - [Enhanced curriculum approaches alone show minimal effect on reducing food consumption or energy intake (Md = 0.12) but improve nutritional knowledge (Md = 0.75) and FV consumption or preference (Md = 0.45)](curriculum-approaches-effects-vary-by-outcome.md) — related
 - [Experiential learning approaches (school/community gardens, cooking, food preparation) produce the largest effects on reducing food consumption and energy intake in primary school children](experiential-learning-largest-effect-food-consumption-energy-intake.md) — related

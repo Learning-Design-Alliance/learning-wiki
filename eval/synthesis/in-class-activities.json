@@ -65,6 +65,54 @@
         [
           "instructional-no-immediate-mkc-mrc-change",
           "+"
+        ],
+        [
+          "discussion-method-beats-lecture-chemistry-achievement",
+          "+"
+        ],
+        [
+          "active-learning-exam-advantage-varies-by-exam",
+          "~"
+        ],
+        [
+          "pogil-confirms-freeman-meta-analysis",
+          "+"
+        ],
+        [
+          "ie-courses-double-normalized-gain-of-traditional",
+          "+"
+        ],
+        [
+          "pi-larger-normalized-learning-gains-than-lecture",
+          "+"
+        ],
+        [
+          "active-learning-no-consistent-shelf-improvement",
+          "-"
+        ],
+        [
+          "reflective-learning-higher-conceptual-understanding-gains",
+          "+"
+        ],
+        [
+          "prescribed-active-learning-higher-exam-scores",
+          "+"
+        ],
+        [
+          "prescribed-active-learning-lower-failure-rate-biology",
+          "~"
+        ],
+        [
+          "active-gains-exceed-passive-short-term",
+          "+"
+        ],
+        [
+          "active-learning-humanities-kozamitis-moderators",
+          "+"
+        ],
+        [
+          "active-learning-higher-posttest-achievement-my-town-unit",
+          "+"
         ]
       ]
     },

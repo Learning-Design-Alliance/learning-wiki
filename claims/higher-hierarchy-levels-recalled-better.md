@@ -127,6 +127,8 @@ In the first of two experiments, 40 fourth graders read a 174-word passage twice
 In these studies ideas at the top of a hierarchy were generally remembered best, but the pattern is not a steady decline: Eylon and Reif's historical organization and Meyer and McConkie's passages showed no consistent difference among lower levels, and skilled fourth graders recalled some low-level ideas as well as higher ones. The later entries concern the structure of a text that was read or heard, not an organization students were trained to acquire. None of the studies separates an idea's level from what it says, so importance or familiarity could explain part of the difference.
 
 ## Related Claims
+
+- [Organized texts are better remembered when readers are aware of their structure, and high-level information is more likely to be recalled than details](organized-text-high-structure-recall-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Advance organizers produce a small average learning benefit, larger for high-ability than for low-ability learners](advance-organizers-improve-learning.md) — related
 - [In one physics experiment, learners trained on a hierarchical organization of the content did better on complex recall and problem-solving tasks than learners trained on a single-level organization](hierarchical-organization-improves-complex-task-performance.md) — a broader claim this one bears on
 - [In one physics experiment, the hierarchical-organization advantage was significant for medium-ability but not low-ability subjects; no ability-by-treatment interaction was reported](ability-moderates-hierarchical-organization-benefit.md) — related

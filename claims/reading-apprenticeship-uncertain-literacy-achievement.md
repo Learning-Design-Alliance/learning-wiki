@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Reading Apprenticeship® shows uncertain effects on literacy achievement across five studies
-description: Reading Apprenticeship® shows uncertain effects on literacy achievement across five studies
+title: "Reading Apprenticeship® shows uncertain effects on literacy achievement across three studies that met What Works Clearinghouse standards"
+description: "Reading Apprenticeship® shows uncertain effects on literacy achievement across three studies that met What Works Clearinghouse standards"
 id: reading-apprenticeship-uncertain-literacy-achievement
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Reading Apprenticeship® shows uncertain effects on literacy achievement across five studies
+# Reading Apprenticeship® shows uncertain effects on literacy achievement across three studies that met What Works Clearinghouse standards
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`

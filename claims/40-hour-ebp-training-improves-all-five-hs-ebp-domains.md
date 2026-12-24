@@ -43,8 +43,9 @@ Posttest analysis of the quasi-experimental study with 80 clinical nurses (40 ex
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching evidence-based practice to postgraduate health professionals has small to moderate effects on skills, behavior and attitudes measured separately](ebp-teaching-small-moderate-effects-skills-behavior-attitudes.md) — the general claim this finding bears on, with the studies behind it
 - [K-means cluster analysis of HS-EBP change scores regrouped the training group into a lower-competence cluster (exposure A) and a higher-competence cluster (exposure B), each of 20 nurses](kmeans-cluster-split-exposure-a-b.md) — related
 - [Among lower-baseline nurses (exposure A), the training program yielded the largest gains in the science (MD=29.93) and assess (MD=25.04) domains](exposure-a-largest-gains-science-assess.md) — related
 - [Among ICU nurses, scores for skills, knowledge, practice, motivation and work engagement for VAP prevention rose from pre-test to post-test after EBP training with mentoring, in one uncontrolled pre-post study (all p < 0.001)](ebp-training-mentoring-improves-icu-nurse-competency.md) — related

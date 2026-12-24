@@ -45,6 +45,8 @@ Experiment 1 transfer test (four open-ended lightning questions): students "gene
 Problems in the article itself, found on checking this page against it: In Experiment 2 the printed music means run opposite to the stated results: retention 3.57 with music against 2.76 without, and transfer 4.40 against 3.37, while the text says music lowered both. The labels look swapped; the follow-up tests support the text.
 
 ## Related Claims
+
+- [Coherence Principle Irrelevant Material Hurts Learning](coherence-principle-irrelevant-material-hurts-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Groups did not differ significantly on the matching test in either experiment, which the authors attribute to a ceiling effect](matching-test-no-group-differences-ceiling.md) — related
 - [Adding background music to a narrated animation reduced the verbal material students remembered from the narration in two experiments](music-impairs-retention-narrated-animation.md) — related
 - [Component-model pre-training improved problem-solving transfer from narrated animations in Experiments 1 and 2](pretraining-transfer-benefit-brakes-experiments-1-2.md) — related

@@ -43,8 +43,9 @@ Qualitative interview study: 10 semi-structured interviews with simulation centr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — the general claim this finding bears on, with the studies behind it
 - [With current technology, IVR is a barrier to training sensorimotor skills and non-verbal teamwork skills, while verbal communication goals remain feasible](ivr-limits-sensorimotor-and-nonverbal-teamwork-skills.md) — possibly the same claim (merge candidate)
 - [The advantage of VR acupuncture training over instructor-led teaching cannot be credited to VR alone, because self-direction, feedback and instructor involvement also differed](vr-acupuncture-confounded-comparison.md) — related
 - [EVT team members experience simulation training as a valuable introduction to the angio suite, equipment, team roles and communication](evt-simulation-valued-introduction.md) — related

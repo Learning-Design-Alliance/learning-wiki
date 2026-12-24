@@ -43,8 +43,9 @@ Clinical skill test results from the randomized controlled trial's formative eva
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Virtual patients improve clinical skills more than traditional education on average (pooled SMD 0.90), but results vary widely and some trials find no difference](vp-traditional-skills-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [VSP training produced significantly greater improvement in physical and auxiliary examination ability than traditional teaching](cl-vsp-greater-physical-auxiliary-exam-gains.md) — related
 - [VSP training produced significantly greater improvement in theoretical knowledge scores than traditional case-based teaching](cl-vsp-greater-theoretical-knowledge-gains.md) — related
 - [VSP training produced significantly greater improvement in medical history-taking ability than traditional teaching](cl-vsp-greater-history-taking-gains.md) — related

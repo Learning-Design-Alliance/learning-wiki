@@ -65,7 +65,7 @@ This review examined 35 experimental research studies that taught self-questioni
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do annotations that make the reader generate questions, explanations or summaries improve comprehension?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **12 distinct studies** (5 quant-synthesis, 4 causal, 2 review, 1 associational), `q2`–`q4`, 4 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do annotations that make the reader generate questions, explanations or summaries improve comprehension?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **17 distinct studies** (8 causal, 5 quant-synthesis, 3 review, 1 associational), `q2`–`q4`, 7 of 17 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -81,6 +81,11 @@ This review examined 35 experimental research studies that taught self-questioni
 | [McNamara et al. 2024](https://doi.org/10.1016/j.cedpsych.2023.102238) | q3 · causal · r? | i1 · small effect favouring rereading, η²=0.020 for holistic score and for source use and inferencing | [Training in text structure improves college students' summaries, but summarizing has not b](summarization-improves-learning.md) (qualifies) |
 | [Redfield & Rousseau 1981](https://doi.org/10.3102/00346543051002237) | q3 · quant-synthesis · r? | i? | [Questioning Strategies Improve Learning](questioning-strategies-improve-learning.md) (supports) |
 | [Tobin 1987](https://doi.org/10.3102/00346543057001069) | q3 · review · r? | i? | [Questioning Strategies Improve Learning](questioning-strategies-improve-learning.md) (supports) |
+| [Khansir 2014](https://doi.org/10.5539/elt.v7n4p38) | q2 · causal · r1 | i? | [Question-generation strategy significantly improves Iranian male EFL learners' reading com](question-generation-improves-male-efl-reading-comprehension.md) (supports) |
+| [Sason H 2020](https://doi.org/10.3389/fpsyg.2020.595745) | q3 · causal · r2 | i3 | [Reading scientific texts with support for generating either Extra-Text or Within-Text link](self-questioning-support-beats-no-support-scientific-literacy.md) (supports) |
+| [Garvin Brod 2021](https://doi.org/10.1007/s10648-020-09571-9) | q2 / q3 · review · r3 | i1; i? | [Generating questions is effective for university students but likely ineffective for young](question-generation-ineffective-young.md) (qualifies) |
+| [Park 2025](https://doi.org/10.1038/s41539-025-00384-5) | q2 · causal · r3 | i? | [Baseline vocabulary moderates the effect of question-asking practice on science learning, ](vocabulary-moderates-science-learning-equalizing.md) (qualifies) |
+| [Stephanie L. Day 2024](https://doi.org/10.48550/arxiv.2403.02496) | q3 · causal · r2 | i0; i? | [No comprehension strategy version (word learning/general comprehension, summarization, or ](wkebook-no-strategy-version-effect.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -111,7 +116,7 @@ This review examined 35 experimental research studies that taught self-questioni
 - [Trained students use more diverse higher-order prompting strategies, including generating new questions absent among controls](trained-students-higher-order-prompting-strategies.md) — related
 - [Whether strategy instruction works better in authentic content-area tasks is untested, and the one meta-analytic comparison recorded found larger gains in strategic ability in language-arts than in content-area classes](learning-strategy-instruction-contextualized-more-effective.md) — related
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — a broader claim this one bears on
-- [Metacognitive Strategies Improve Learning](metacognitive-strategies-improve-learning.md) — a broader claim this one bears on
+- [Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement](metacognitive-strategies-improve-learning.md) — a broader claim this one bears on
 - [The review reports reciprocal teaching of reading, an approach exemplifying cognitive apprenticeship, was remarkably effective in raising reading comprehension scores, especially for poor readers](reciprocal-teaching-raises-reading-comprehension-poor-readers.md) — related
 - [Reading comprehension strategy programs in grades 3–6 yield a medium average effect size of 0.34](grades36-comprehension-programs-es-034.md) — related
 - [Pedagogical interventions and scaffolds increase learners' use of self-regulated reading strategies](pedagogy-increases-self-regulated-reading-strategies.md) — related

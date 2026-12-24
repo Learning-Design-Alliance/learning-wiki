@@ -44,8 +44,9 @@ Qualitative coding of the 38 interviews (11 of 38 students). Students described 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students rate cold calling and volunteering to answer as more anxiety-provoking than clickers, group work or worksheets](cold-calling-volunteering-highest-anxiety.md) — the general claim this finding bears on, with the studies behind it
 - [Female physics students reported feeling belittled for their questions or efforts by instructors/TAs, which discouraged them from asking questions](belittled-questions-efforts-discourage-asking.md) — related
 - [Female physics students reported feeling marginalized due to differential gender dynamics in instructor and TA interactions](differential-gender-dynamics-marginalization.md) — related
 - [Perceived condescension from male professors activated stereotype threat for a woman physics major, reducing her sense of belonging and discouraging her from asking questions](condescension-stereotype-threat-disengagement.md) — related

@@ -13,14 +13,14 @@ generated:
 # Pre-Class Video/Lecture
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 44 claims (20 for, 17 mixed, 7 against) · 45 studies (26 causal, 6 review, 4 quant-synthesis, 3 associational, 3 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 8 of 45 report an effect size · 38 claims rest on one study
+> **Evidence** · 43 claims (20 for, 17 mixed, 6 against) · 45 studies (26 causal, 6 review, 4 quant-synthesis, 3 associational, 3 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 8 of 45 report an effect size · 37 claims rest on one study
 
 ## Description
 Instructional content — exposition, worked demonstrations, or recorded lectures — is delivered via video before class, so that synchronous time can be spent on application, discussion, and feedback rather than first exposure. The video functions as the initial-instruction component of a [Flipped Classroom](../principles/flipped-learning.md), shifting information transmission outside the group learning space.
 
 ## Design Implications
 
-Pre-class video works only when paired with accountability and application: students who watch without a follow-up task learn little, and class time that merely re-lectures the video undermines the design [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](../claims/worked-examples-with-practice-improve-transfer.md) [+S]. Videos should be short, segmentable, and aligned to specific in-class activities; multimedia design principles (signaling, segmenting, conversational narration) measurably improve learning from video [Media presentations combining narration and relevant visuals affect recall and retention.](../claims/media-combinations-affect-recall-and-retention.md) [+M].
+Pre-class video works only when paired with accountability and application: students who watch without a follow-up task learn little, and class time that merely re-lectures the video undermines the design [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](../claims/worked-examples-with-practice-improve-transfer.md) [+S]. Videos should be short, segmentable, and aligned to specific in-class activities; multimedia design principles (signaling, segmenting, conversational narration) measurably improve learning from video [Media presentations combining narration and relevant visuals affect recall and retention.](../claims/media-combinations-affect-recall-and-retention.md) [+M].
 
 ### Context
 #### Requirements
@@ -75,7 +75,6 @@ Pre-class video works only when paired with accountability and application: stud
 - [Students given multimedia pre-lectures scored almost 6 points higher than textbook-only students on an immediate assessment of economics concepts](../claims/multimedia-prelectures-higher-immediate-assessment.md) [+W] — attached 2026-11-01 from Jose J. Vazquez et al. (2016), which proposed "Four multimedia pre-lecture modules for principles of microeconomics topics"; tests this page's relationship.
 - [Using videos and 3D animations in classroom activities versus as homework produced no statistically significant difference in post-test conceptual understanding scores](../claims/videos-3d-animations-classroom-vs-homework-no-difference.md) [-W]
 - [Physiology students answered more comprehension questions correctly on live-lecture topics than on pre-recorded-lecture topics, but overall scores did not differ](../claims/classroom-learning-more-comprehensive-than-recorded-video.md) [-W]
-- [Students performed significantly better on comprehension questions after live lecture than after pre-recorded lecture](../claims/live-lecture-better-comprehension-questions.md) [-W]
 - [Students performed comparably on exam questions from live lectures and pre-recorded lectures overall, including on memory questions](../claims/prl-vs-live-lecture-no-overall-difference.md) [+W]
 - [Students perceived flipped learning as having a distinct set of affordances (flexible video access, preparation, interaction) and constraints (video length, lack of guidance while watching)](../claims/flipped-learning-affordances-constraints-perceptions.md) [+W]
 - [Some students found summaries in video lectures helpful for review, note-taking and attention, while others found them redundant in short or simple videos, or distracting](../claims/student-perceptions-of-video-summaries-positive.md) [~W]

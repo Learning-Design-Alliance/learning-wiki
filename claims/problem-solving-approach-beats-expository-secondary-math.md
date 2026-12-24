@@ -43,8 +43,11 @@ Perveen, K. (2010). Effect Of The Problem-Solving Approach On Academic Achieveme
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching problem-solving strategies shows positive effects, with larger ranges for reflection on problem solving than for multiple-strategy instruction](problem-solving-strategies-positive-effects.md) — the general claim this finding bears on, with the studies behind it
+
+- [One fourth-grade class made no significant gain on word problems after three weeks of explicit, language-focused strategy instruction](explicit-strategy-instruction-no-significant-gain.md) — the general claim this finding bears on, with the studies behind it
 - [Collaborative and individual problem solving in traditional PF do not differ in conceptual knowledge after instruction](pf-collaborative-individual-no-conceptual-knowledge-difference.md) — related
 - [Productive failure students significantly outperformed lecture-practice and facilitated complex problem solving students on well-structured and higher-order application post-test problems](pf-outperformed-lp-fcps-post-test-problems.md) — related
 - [Experimental-group students scored higher on the post-test achievement test than control-group students (62.47 vs 48.08)](context-based-ecosystem-design-higher-achievement.md) — related

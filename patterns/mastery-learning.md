@@ -30,7 +30,7 @@ grain_size: unit
 # Mastery Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 39 claims (17 for, 20 mixed, 2 against) · 45 studies (24 causal, 9 quant-synthesis, 3 review, 3 theoretical, 2 associational, 2 qualitative, 2 design), `q1`–`q4` · 12 of 45 report an effect size · 28 claims rest on one study
+> **Evidence** · 41 claims (19 for, 20 mixed, 2 against) · 50 studies (27 causal, 10 quant-synthesis, 4 review, 3 theoretical, 2 associational, 2 qualitative, 2 design), `q1`–`q4` · 13 of 50 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 
@@ -98,8 +98,11 @@ Ask for four facts when the brief omits them: **the unit criterion and how it is
 ## The evidence by question
 
 - *Does making progress depend on reaching a unit criterion, with correction and a recheck, raise examination performance over conventional pacing?* [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](../claims/mastery-learning-improves-outcomes.md) [+M]
-- *Which variant: how high a criterion, group-paced or self-paced, and measured how?* [Mastery learning effects are larger with a higher mastery standard, group-based pacing, local tests, and less feedback for the comparison group](../claims/mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) [~M]
+- *Which variant: how high a criterion, group-paced or self-paced, and measured how?* [Across studies, larger mastery learning effects go with group pacing, higher standards and locally made tests, but one trial found no effect of the standard](../claims/mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) [~M]
 - *What does it cost in time and coverage, and what happens when learners do not reach the criterion?* [Teachers trained in mastery learning reported covering as much material as in prior years, though other studies found mastery classes took longer or spent more days on tests](../claims/mastery-learning-did-not-slow-pace-or-scope.md) [~M]
+- *Do male and female students do equally well under mastery learning?* [Gender did not significantly influence the achievement of Nigerian SS1 students taught the mole concept with mastery learning instructional strategy.](../claims/mastery-learning-gender-no-significant-effect-mole-concept.md) [~W]
+- *Does training built around deliberate practice (mastery standards, feedback on each attempt, repetition) beat ordinary training?* [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](../claims/simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) [+M]
+- *Does training clinicians until they meet a set standard bring them to competence in a procedure?* [Proficiency-based training, including mastery learning, is effective for achieving competence in neuraxial access](../claims/proficiency-based-training-effective-neuraxial-competence.md) [+W]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -145,7 +148,7 @@ This pattern is scoped to cumulative units with a definable check. Performances 
 - [In an adaptive sixth-grade science unit with an 80% mastery threshold, students needed 2–4 remediation cycles each; 60% reached mastery without repeated remediation and all reached it by the end of the unit](../claims/lms-process-indicators-pilot.md) [+W]
 - [Mastery learning has overall positive effects on student affect, with the exception of slightly lower grade expectations](../claims/mastery-positive-affective-effects.md) [+W]
 - [Group-based mastery learning improves retention of learned material, with an average effect size of .62 across four studies](../claims/mastery-improves-retention.md) [+W]
-- [Mastery learning effects are larger with a higher mastery standard, group-based pacing, local tests, and less feedback for the comparison group](../claims/mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) [~M]
+- [Across studies, larger mastery learning effects go with group pacing, higher standards and locally made tests, but one trial found no effect of the standard](../claims/mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) [~M]
 - [In one meta-analysis, mastery learning gains persisted about eight weeks after instruction, while a review of group-based mastery teaching in schools found a median retention effect of essentially zero](../claims/mastery-learning-gains-persist-at-follow-up.md) [+M]
 - [Lower-aptitude students gained more than higher-aptitude students from mastery learning on average in one meta-analysis, but not significantly, and score spread was usually narrower in mastery classes](../claims/mastery-learning-effects-larger-for-lower-aptitude-students.md) [~M]
 - [Self-paced mastery programs (PSI) tend to have lower college course completion than conventional classes, a gap that did not explain their examination advantage in a meta-analysis](../claims/self-paced-mastery-programs-reduce-college-course-completion.md) [-M]
@@ -217,7 +220,7 @@ Mastery Learning is a pattern in which instruction is organized around clear cri
 
 ### Claims
 
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M]
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [+M]
 - [Self-monitoring improves self-regulation and supports better learning decisions.](../claims/self-monitoring-improves-self-regulation.md) [+M]
 
 ## Design

@@ -44,8 +44,9 @@ Stepped-wedge cluster randomized trial at Mulago National Referral Hospital, Uga
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Simulation-based CRM training may translate to improved patient outcomes, including decreased mortality, based on a small number of studies](simulation-crm-training-patient-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [The training program produced no statistically significant change in maternal mortality rate or perinatal mortality rate separately](no-change-maternal-perinatal-mortality-separately.md) — a narrower finding that bears on this claim
 - [Prior simulation-based obstetric training studies in sub-Saharan Africa reported improved maternal or perinatal outcomes, contrasting with this trial's null result](prior-african-obstetric-simulation-studies-reported-improvements.md) — related
 - [The training program did not change vacuum extraction rates, cesarean section rates, or Weighted Adverse Outcome Scores](no-change-secondary-obstetric-outcomes.md) — related

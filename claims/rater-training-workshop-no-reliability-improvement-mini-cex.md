@@ -43,7 +43,8 @@ The review's characteristics section reports the only assessor-training evaluati
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Brief frame-of-reference rater training made raters grade more stringently, closer to observers' overall level, but did not improve rating accuracy](rater-training-increases-stringency-toward-observers.md) — the general claim this finding bears on, with the studies behind it
 - [A pharmacist-specific Chinese-language Mini-CEX with nine domains achieved acceptable inter-rater reliability (0.7) after expert Delphi validation and evaluator workshops](pharmacist-chinese-mini-cex-reliability-0-7.md) — related
 - [A 9-point mini-CEX rating scale showed better agreement with established competence levels than a 5-point scale, with similar inter-rater reliability](9-point-vs-5-point-mini-cex-scale-agreement.md) — related

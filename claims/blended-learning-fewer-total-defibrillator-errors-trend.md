@@ -45,6 +45,8 @@ Randomized controlled trial of 101 nurses and residents randomized 1:1 to blende
 Problems in the article itself, found on checking this page against it: Table 2's P values for error-free procedures do not follow from its counts by the Fisher's exact test it names: 5/50 against 3/51 gives about .49 (printed .19), 15/50 against 10/51 about .26 (printed .14).
 
 ## Related Claims
+
+- [Across trials of community nurse training, hybrid programmes show a larger effect on nurses' skills than onsite programmes, each compared with its own control group](hybrid-training-larger-skill-effects-than-onsite.md) — the general claim this finding bears on, with the studies behind it
 - [The effect of blended learning on errors is not modified by PALS training or years of experience, while occupation category favours error reduction for residents exposed to blended learning versus nurses](blended-learning-effect-modifiers-occupation-category.md) — related
 - [Both blended and face-to-face learning performed only once are insufficient to maintain defibrillator skills over 2 months, with error increases independent of the intervention](single-session-defibrillator-skills-decay-two-months.md) — related
 - [More blended learning participants performed error-free procedures than face-to-face participants, though not statistically significant, with cardioversion the most error-prone procedure](blended-learning-more-error-free-procedures.md) — related

@@ -84,18 +84,19 @@ Across 30 pooled effects, learner prior knowledge did not significantly moderate
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*When does presentation design matter most: pacing and complexity?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **8 distinct studies** (4 causal, 2 quant-synthesis, 1 associational, 1 review), `q2`–`q4`, 5 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*When does presentation design matter most: pacing and complexity?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **9 distinct studies** (4 causal, 2 quant-synthesis, 2 review, 1 associational), `q2`–`q4`, 5 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Noetel 2022](https://doi.org/10.3102/00346543211052329) | q2 / q3 / q4 · quant-synthesis · r3 | i2; i?; i1; i1 · small-to-moderate average effect, g=0.38 (g=0.70 for complex materials) | this claim; [Multimedia design principles improve learning by g = 0.38 on average across the 11 largest](multimedia-design-principles-improve-learning-overall.md) (supports); [Cognitive Overload Degrades Learning](cognitive-overload-degrades-learning.md) (supports) |
-| [Ginns 2006](https://doi.org/10.1016/j.learninstruc.2006.10.001) | q3 · quant-synthesis · r2 | i2 | [The learning benefit of increasing integration is substantially larger for high element in](element-interactivity-moderates-contiguity-effect.md) (supports) |
-| [Guzmán & Zambrano 2024](https://doi.org/10.3390/educsci14091035) | q3 · causal · r2 | i1 · small effect of integration with low interactivity tasks at the delayed test, partial eta squared = 0.05 | [The learning benefit of increasing integration is substantially larger for high element in](element-interactivity-moderates-contiguity-effect.md) (supports) |
+| [Ginns 2006](https://doi.org/10.1016/j.learninstruc.2006.10.001) | q3 · quant-synthesis · r2 | i2 | [A meta-analysis finds integration helps more with high than low element interactivity mate](element-interactivity-moderates-contiguity-effect.md) (supports) |
+| [Guzmán & Zambrano 2024](https://doi.org/10.3390/educsci14091035) | q3 · causal · r2 | i1 · small effect of integration with low interactivity tasks at the delayed test, partial eta squared = 0.05 | [A meta-analysis finds integration helps more with high than low element interactivity mate](element-interactivity-moderates-contiguity-effect.md) (supports) |
 | [Kala 2023](https://doi.org/10.36681/tused.2023.027) | q2 · causal · r2 | i? | [In one thermodynamics study, retention and transfer scores tended to be lower on topics of](retention-transfer-scores-decrease-with-element-interactivity.md) (supports); [In the software group of one thermodynamics study, mental effort and study time per screen](mental-effort-study-time-indicate-element-interactivity.md) (qualifies) |
 | [Schmidt et al. 2025](https://doi.org/10.3389/fpsyg.2025.1718397) | q4 · causal · r3 | i0 · negligible, partial eta squared = 0.008 | [Multimedia design principles improve learning by g = 0.38 on average across the 11 largest](multimedia-design-principles-improve-learning-overall.md) (supports) |
 | [Tarr & Alicea-Muñoz 2024](https://doi.org/10.1119/perc.2024.pr.tarr) | q2 · associational · r1 | i0 · d from -0.25 to 0.53 across seven principles, four of them below 0.2 in size | [Multimedia design principles improve learning by g = 0.38 on average across the 11 largest](multimedia-design-principles-improve-learning-overall.md) (supports) |
 | [Sweller 1988](https://doi.org/10.1207/s15516709cog1202_4) | q3 · causal · r? | i? | [Cognitive Overload Degrades Learning](cognitive-overload-degrades-learning.md) (supports) |
 | [Scheiter 2007](https://doi.org/10.1007/s10648-007-9046-3) | q2 · review · r? | i? | [Usability problems — disorientation, distraction, and cognitive overload — hinder demonstr](hypermedia-usability-problems-hinder-effectiveness.md) (qualifies) |
+| [Ouhao Chen · Fred Paas · John Sweller 2023](https://doi.org/10.1007/s10648-023-09782-w) | q3 · review · r2 | i? | [Split-attention and redundancy effects occur for high element interactivity material but d](load-effects-vanish-low-element-interactivity.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -113,9 +114,9 @@ Across 30 pooled effects, learner prior knowledge did not significantly moderate
 - [Cognitive Load Management](cognitive-load-management.md) — related
 - [Redundancy Effect Impairs Learning](redundancy-principle.md) — a narrower finding that bears on this claim
 - [Related prior knowledge is the single most powerful influence mediating subsequent learning, so multimedia should layer information by complexity](prior-knowledge-most-powerful-influence-multimedia-layering.md) — reports the opposite
-- [The learning benefit of increasing integration is substantially larger for high element interactivity (complex) materials than for low element interactivity materials](element-interactivity-moderates-contiguity-effect.md) — related
+- [A meta-analysis finds integration helps more with high than low element interactivity materials, but one classroom experiment found a benefit only for low interactivity tasks](element-interactivity-moderates-contiguity-effect.md) — related
 - [Cognitive Overload Degrades Learning](cognitive-overload-degrades-learning.md) — related
 - [Presentation pacing moderates the modality effect: large under system-paced conditions and not significant under self-paced conditions, where it may disappear or reverse](modality-effect-moderated-by-pacing.md) — related
-- [Signaling Improves Learning](signaling-improves-learning.md) — related
+- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](signaling-improves-learning.md) — related
 - [Multimedia design interventions yield small average improvements in cognitive load management (g = 0.22), with personalisation and modality showing the largest effects](design-principles-improve-cognitive-load-management.md) — related
 - [Instructional design principles are rarely reported in medical CBL software, with the media principle most common at 29.5% of studies](instructional-design-principles-rarely-reported-cbl.md) — related

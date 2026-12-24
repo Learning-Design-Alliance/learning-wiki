@@ -62,8 +62,9 @@ Same RCT transfer analysis comparing both tutoring conditions against the contro
 
 ## Discussion
 
-
 ## Related Claims
+
+- [ITS substitution: meta-analyses find no significant cognitive learning differences between ITS and human tutoring or small-group instruction](its-substitution-equivalent-to-human-tutoring.md) — the general claim this finding bears on, with the studies behind it
 - [Interactive tutoring from a human tutor or supervised LearnLM outperformed static hints on immediate mistake remediation](interactive-tutoring-beats-static-hints-second-attempt.md) — related
 - [Interactive tutoring resolved misconceptions more often than static hints, with no meaningful difference between supervised LearnLM and human tutors](misconception-resolution-interactive-tutoring-superior-hints.md) — related
 - [Supervised LearnLM sessions appeared more efficient, with tutors sustaining more simultaneous conversations, though throughput was not rigorously measured](supervised-learnlm-sessions-efficiency-signals.md) — related

@@ -43,8 +43,9 @@ Overall pattern across the four-station OSCE in the quasi-experimental cohort co
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review of 42 nursing studies judged simulation as good as or better than its comparison in every study, although some individual measures favoured less simulation](no-study-worse-for-simulation.md) — the general claim this finding bears on, with the studies behind it
 - [No statistically significant difference between SBT and CBT groups on the theoretical knowledge OSCE station](no-significant-difference-theoretical-knowledge-station.md) — related
 - [Authors attribute SBT performance advantages to repeated structured rehearsal in a controlled learning environment](sbt-advantage-attributed-repeated-structured-rehearsal.md) — related
 - [Simulation-trained students significantly outperformed clinically trained peers on the radiation safety procedures OSCE station](sbt-outperforms-cbt-safety-procedures-station.md) — a narrower finding that bears on this claim

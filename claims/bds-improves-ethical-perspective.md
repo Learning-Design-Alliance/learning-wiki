@@ -64,6 +64,8 @@ Item-level WWC calculations in Appendix A4 for the ethical perspective scale: Di
 
 ## Related Claims
 
+- [A review cites a meta-analysis of 55 studies finding that dilemma discussion has a moderate effect on moral education](dilemma-discussion-meta-analysis-moderate-effect.md) — the general claim this finding bears on, with the studies behind it
+
 - [All three instructional groups began at comparable, mostly low decision-making levels and all improved over the intervention](all-groups-improved-from-low-baseline.md) — the general claim this finding bears on, with the studies behind it
 
 - [SEL programs improve social emotional skills](sel-programs-improve-social-emotional-skills.md) — the general claim this finding bears on, with the studies behind it

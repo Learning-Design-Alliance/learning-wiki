@@ -39,7 +39,7 @@ Following Ellis (2005), the article recommends that instead of matching language
 
 ## Claims
 
-- [Learning Styles Matching Does Not Improve Learning](../claims/learning-styles-matching-does-not-improve-learning.md) [+S]
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](../claims/learning-styles-matching-does-not-improve-learning.md) [+S]
 
 ## Related Strategies
 

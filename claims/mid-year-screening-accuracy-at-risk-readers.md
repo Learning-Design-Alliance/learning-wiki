@@ -45,8 +45,9 @@ Accuracy analysis classifying students below the 25th percentile in end-of-year 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Literacy screener benchmarks predict which grade 3 students will not meet MCAS ELA expectations, but not necessarily who will meet them](screeners-predict-mcas-failure-not-success.md) — the general claim this finding bears on, with the studies behind it
 - [Mid-year assessments explain substantially more variance in end-of-year Word Reading Fluency than fall assessments](mid-year-assessments-greater-predictive-variance.md) — possibly the same claim (merge candidate)
 - [Letter Naming Fluency and Letter Sound Fluency significantly predict end-of-year Word Reading Fluency in kindergarten and grade 1 at both fall and mid-year](lnf-lsf-significant-predictors-end-of-year-wrf.md) — related
 - [In hierarchical regression controlling for prior word reading, mid-year LNF added unique variance for kindergarten, and PSF2 showed a small significant contribution for grade 1](hierarchical-regression-unique-contributions-wrf.md) — related

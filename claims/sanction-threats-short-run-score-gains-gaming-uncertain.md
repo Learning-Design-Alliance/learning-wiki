@@ -60,6 +60,21 @@ The same background statement notes that "the extent to which these test score i
 
 > "Although the threat of sanctions on low-performing schools can raise student test scores in the short run, the extent to which these test score improvements are due to schools' manipulation of the accountability system has remained uncertain."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does attaching consequences for schools or learners to test results raise achievement, or only scores on that test?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **6 distinct studies** (4 causal, 1 review, 1 associational), `q1`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Hanley Chiang 2009 | q3 · causal · r? | i? | this claim |
+| Brian Gill 2009 | q3 · causal · r? | i? | [Schools that missed AYP showed some positive subsequent achievement impacts under NCLB acc](missing-ayp-positive-achievement-impacts.md) (supports); [Accountability sanction effects were not consistent across years and outcomes](ayp-effects-inconsistent-across-years-and-outcomes.md) (qualifies) |
+| Allensworth 2004 | q2 · causal · r2 | i? | [Eighth-grade achievement rose substantially in postpolicy cohorts, with the 1998 cohort's ](chicago-gate-achievement-rise.md) (supports) |
+| Dunbar 1991 | q2 · review · r2 | i? | [Test-based accountability of the 1980s raised test scores considerably more than actual ac](claim-1980s-accountability-score-inflation.md) (supports) |
+| [Lee 2013](https://doi.org/10.14507/epaa.v21n67.2013) | q2 / q3 · causal · r2 | i? | [State assessment gains in New York far exceeded NAEP gains in grade 4 and 8 reading and gr](state-naep-gain-discrepancy-test-inflation.md) (supports); [After propensity-score matching, NCLB accountability interventions showed negative or null](nclb-interventions-negative-null-effects-iptw.md) (counts against) |
+| Oakes 2020 | q1 · associational · r1 | i? | [New Mexico's 8th-grade score progress stalled while the state relied on high-stakes testin](high-stakes-testing-without-investment-failed.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

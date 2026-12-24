@@ -43,8 +43,9 @@ Narrative synthesis of subgroup findings across reviewed studies. The review rep
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A significant overall improvement in academic achievement was detected after physical activity programs compared with controls](pa-interventions-improve-overall-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 
 - [Large-scale Scandinavian multicomponent PA interventions showed no significant positive effects on mathematics performance, raising a possible upper-limit question](multicomponent-pa-scandinavian-null-math.md)
 - [Intervention effect sizes on mathematics are negatively associated with participants' age and intervention duration, while intervention type does not explain heterogeneity](pa-math-effect-modifiers-age-duration.md)

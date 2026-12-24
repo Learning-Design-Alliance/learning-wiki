@@ -90,6 +90,22 @@ Meta-analysis of 173 studies (192 independent samples, 532 effect sizes, 43,278 
 > "The overall mean eﬀect size was g = 0.37 (SE = 0.025) with a 95% conﬁdence interval ranging from 0.32 to 0.41 (and the uncorrected eﬀect was 0.38)."
 -->
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*How large is the gain from flipping when studies from all subjects are pooled, and does it survive correction for publication bias?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **7 distinct studies** (7 quant-synthesis), `q3`–`q4`, 6 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Kapur et al. 2022](https://doi.org/10.3389/feduc.2022.956416) | q4 · quant-synthesis · r2 | i1; i? | this claim |
+| [Torstein Låg 2019](https://doi.org/10.1177/2332858419870489) | q3 · quant-synthesis · r3 | i1; i? | [Flipped classroom interventions produce a small positive effect on continuous learning out](flipped-classroom-small-positive-learning-effect.md) (supports); [Smaller, underpowered studies report larger flipped classroom effect sizes, indicating sma](small-study-bias-inflates-flipped-classroom-effects.md) (qualifies) |
+| [Hew 2021](https://doi.org/10.14742/ajet.6475) | q3 · quant-synthesis · r3 | i2 | [Flipped classroom shows a significant positive effect on higher education students' learni](flipped-classroom-positive-effect-second-order-meta-analysis.md) (supports) |
+| [Hwan Young Jang and Hye Jeong Kim 2020](https://doi.org/10.3390/educsci10040115) | q3 · quant-synthesis · r2 | i1 | [Flipped classrooms in higher education show a medium overall positive effect on student ou](flipped-classroom-medium-overall-effect-higher-education.md) (supports); [Flipped classrooms benefit students in STEM subjects such as chemistry, engineering, mathe](flipped-classroom-smaller-effects-stem-subjects.md) (qualifies) |
+| [Chen Kuo‐Su 2018](https://doi.org/10.1111/medu.13616) | q3 · quant-synthesis · r2 | i2 | [Flipped classroom learning is associated with significantly higher examination scores than](fc-better-examination-scores-than-lb.md) (supports) |
+| [Aydin 2021](https://doi.org/10.17718/tojde.849878) | q3 · quant-synthesis · r2 | i2 | [Across 25 controlled studies in Turkey, students in flipped classes outscored comparison s](flipped-learning-publication-bias-turkey.md) (supports) |
+| [Mustafa Çevik 2022](https://doi.org/10.29329/ijpe.2022.431.8) | q3 · quant-synthesis · r2 | i? | [STEM education with 7E instruction, flipped learning, problem-based learning or technology](seitla-nonsignificant-approaches.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: The active-learning contrast is printed as "no differences" with t = 4.11, df = 690, p < 0.001; the printed means and SEs (0.42, 0.036; 0.33, 0.044) give t of about 1.6. Text and statistic cannot both be right.
 

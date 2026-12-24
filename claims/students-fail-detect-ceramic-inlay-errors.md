@@ -44,8 +44,9 @@ Analysis of error-detection examination answer sheets from 86 fifth-year student
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Prior physical Room of Error evaluations found participants detected fewer than half of embedded hazards, with interprofessional group interaction enhancing error detection](physical-roe-hazard-detection-under-half.md) — the general claim this finding bears on, with the studies behind it
 - [Student questionnaire responses indicated the error-detection examination was new to most students, revealed their knowledge level, and increased motivation to restudy conservative dentistry](error-detection-exam-positive-student-evaluation.md) — related
 - [More than 30% of fifth-year dental students forgot basic cavity preparation procedures despite prior classroom assessment and clinical training](students-forget-basic-cavity-preparation.md) — related
 - [Most students reported increased motivation for independent study and improved understanding of fundamental inlay/onlay concepts after platform use](vr-inlay-platform-motivation-and-concept-understanding.md) — related

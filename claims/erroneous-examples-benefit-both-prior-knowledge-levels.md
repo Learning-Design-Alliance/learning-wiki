@@ -45,8 +45,9 @@ Median-split analysis (200 low, 190 high prior knowledge) plus a stepwise regres
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Prior knowledge moderates the effectiveness of erroneous and contrasting erroneous examples, with low-prior-knowledge learners benefiting in several studies but findings contradictory](prior-knowledge-moderates-errex-effectiveness.md) — the general claim this finding bears on, with the studies behind it
 - [The delayed erroneous-examples advantage replicated at one school but was not statistically significant at the other](delayed-advantage-mixed-across-schools.md) — related
 - [Time on task does not explain the erroneous-examples delayed learning advantage](time-on-task-does-not-explain-delayed-advantage.md) — related
 - [Erroneous examples and problem solving do not differ significantly on an immediate posttest](erroneous-examples-no-immediate-difference.md) — related

@@ -43,8 +43,9 @@ Hypothesis test reported in the Results section: the Winer combined test was app
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cooperative learning produces a medium, positive, significant effect on mathematics achievement compared with traditional methods (d++ = 0.59)](cooperative-learning-medium-positive-effect-math-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [The mean effect size of cooperative learning on Nigerian students' mathematics achievement is 0.54, a large effect](cooperative-learning-math-nigeria-mean-effect-0-54.md) — related
 - [29.16% of the variance in Nigerian students' mathematics achievement is attributable to cooperative learning](cooperative-learning-math-nigeria-variance-29-16.md) — related
 - [42 of 45 primary studies (92.33%) reported statistically significant effects of cooperative learning on mathematics achievement, 3 did not](cooperative-learning-math-nigeria-primary-studies-significant.md) — a narrower finding that bears on this claim

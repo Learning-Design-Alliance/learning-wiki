@@ -43,8 +43,9 @@ Randomized, self-matched trial at a single academic medical center in which Pear
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Spaced online education yields a small advantage in knowledge retention over massed education at follow-up](spaced-online-education-knowledge-retention-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Each quiz included both intervention and control questions, which the authors state substantially minimized bias from the low 20% response rate](self-matched-quiz-design-minimizes-low-response-bias.md) — related
 - [Spaced education reinforcement significantly improved retention among interns but not among junior and senior residents](spaced-education-benefit-interns-only.md) — related
 - [A resident-authored case-based ECG email curriculum did not significantly improve ECG test performance compared to standard training among first-year internal medicine residents](ecg-email-curriculum-no-significant-improvement-over-control.md) — related

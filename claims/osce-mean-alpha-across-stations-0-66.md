@@ -63,8 +63,9 @@ Same meta-analysis, across-items sample: "A total of 49 values of alpha were tak
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In direct writing assessments, score reliability tends to be lower, often markedly lower, than rater reliability](claim-score-reliability-lower-than-rater-reliability.md) — the general claim this finding bears on, with the studies behind it
 - [Communication skills are less reliable than clinical skills across stations but more reliable within stations](osce-communication-skills-reliability-reversal.md) — related
 - [Generalisability coefficients for OSCEs average lower than alpha coefficients](osce-generalisability-lower-than-alpha.md) — related
 - [Correlations between different OSCE station scores are weak, with a pooled Pearson correlation of 0.27](pt-osce-station-station-correlation-weak.md) — related

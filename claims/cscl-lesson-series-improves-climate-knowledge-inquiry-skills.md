@@ -62,8 +62,9 @@ Quasi-experimental pre-test–post-test study with 230 students in two condition
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Secondary students' science knowledge scores rise from before to after a web-based collaborative inquiry project](web-based-collaborative-inquiry-significant-knowledge-gains.md) — the general claim this finding bears on, with the studies behind it
 - [In iteration 3, inquiry-skill gains were significantly larger for drawing research conclusions than for formulating research questions and investigation, with no significant difference between the latter two](inquiry-skill-gains-largest-for-conclusions.md) — a narrower finding that bears on this claim
 - [Development of collaborative classrooms and effective CSCL curriculum is a multi-year, multi-iteration process requiring sustained institutional commitment](cscl-teacher-development-multi-year-multi-iteration.md) — a broader claim this one bears on
 - [In a case study of seven dyads in one class, collaborative learning with simulation programs was followed by conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](cscl-simulation-conceptual-change-cognitive-engagement.md) — related

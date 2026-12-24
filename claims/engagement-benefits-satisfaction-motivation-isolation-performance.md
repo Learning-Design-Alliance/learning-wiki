@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Student engagement in online courses is associated with satisfaction, motivation, reduced isolation, and improved performance
-description: Student engagement in online courses is associated with satisfaction, motivation, reduced isolation, and improved performance
+title: "An article on engagement strategies asserts, without giving data for it, that student engagement in online courses raises satisfaction, motivation and performance and reduces isolation"
+description: "An article on engagement strategies asserts, without giving data for it, that student engagement in online courses raises satisfaction, motivation and performance and reduces isolation"
 id: engagement-benefits-satisfaction-motivation-isolation-performance
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# Student engagement in online courses is associated with satisfaction, motivation, reduced isolation, and improved performance
+# An article on engagement strategies asserts, without giving data for it, that student engagement in online courses raises satisfaction, motivation and performance and reduces isolation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2018 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Student engagement increases satisfaction, enhances motivation to learn, reduces the sense of isolation, and improves performance in online courses. [→ Martin 2018](#martin-2018)
+`q1 i?` The article asserts as its premise, without data of its own, that student engagement increases satisfaction, enhances motivation to learn, reduces the sense of isolation, and improves performance in online courses. [→ Martin 2018](#martin-2018)
 
 ## Evidence
 

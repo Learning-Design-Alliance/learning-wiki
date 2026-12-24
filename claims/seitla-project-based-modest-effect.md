@@ -43,8 +43,9 @@ Table 5 subgroup row for project-based learning in the random-effects model: 11 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Project-based learning raises achievement on average in a meta-analysis and slightly in one large US trial, but a large English trial found no reliable effect](project-based-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [STEM education combined with a mastery learning approach produced the largest effect on learning achievement (g = 2.09)](seitla-mastery-learning-largest-effect.md) — related
 - [STEM education integrated with teaching-learning approaches shows a large overall mean effect on learning outcomes (g = 0.88) across 33 experimental studies](seitla-overall-large-effect-learning-outcomes.md) — a broader claim this one bears on
 - [Evidence-based learning, blended learning and computer-based learning combined with STEM showed large significant effects on learning achievement](seitla-evidence-blended-computer-large-effects.md) — related

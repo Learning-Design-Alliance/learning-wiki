@@ -43,8 +43,9 @@ One-way ANOVA on the 19-item Motivation Scale towards Science Learning in the sa
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The 5E and related models significantly improve student motivation outcomes (g = 0.24)](5e-model-improves-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Learning cycle approach-based science teaching produced higher academic achievement post-test scores than teacher-centered teaching in 4th-grade students](learning-cycle-higher-achievement-posttest.md) — related
 - [Learning cycle approach-based teaching did not significantly change attitudes towards science course compared with teacher-centered teaching](learning-cycle-no-attitude-difference.md) — related
 - [Learning cycle approach-based teaching produced higher retention test scores eight months after implementation](learning-cycle-higher-retention-8-months.md) — related

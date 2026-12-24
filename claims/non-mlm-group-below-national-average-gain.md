@@ -43,6 +43,8 @@ CSEM normalized gain data from the two non-MLM semesters (Fa10 and Sp11, n = 44)
 
 ## Discussion
 ## Related Claims
+
+- [Interactive Engagement introductory mechanics courses achieve average normalized gains about twice those of Traditional courses](ie-courses-double-normalized-gain-of-traditional.md) — the general claim this finding bears on, with the studies behind it
 - [Students completing multimedia learning modules before tutorials achieve significantly higher normalized learning gains on the CSEM than students preparing via textbook reading and lecture](mlm-preparation-higher-csem-normalized-gain.md) — related
 - [Hake's survey found interactive-engagement courses achieved average normalized gains about two standard deviations greater than traditional courses, with overall gain–pretest correlation of +0.02](hake-ie-gains-two-sd-greater.md) — related
 - [Introductory physics students taught with Just-in-Time Teaching showed larger overall Force Concept Inventory gains (37.6%±2.0%) than students in traditional lecture courses (17.9%±2.5%)](jitt-larger-fci-gains-than-lecture.md) — related

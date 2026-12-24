@@ -43,8 +43,9 @@ Randomized controlled trial (TAKUMI-1) with 20 robotic surgery trainees randomiz
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Pretraining learners on a system's key parts and terms before the main lesson improved knowledge and real-world transfer in one VR experiment, and is reported second-hand to improve learning in multimedia studies](pretraining-improves-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Video-prepared trainees also scored significantly higher on efficiency (time, economy of motion, workspace range) than control trainees](educational-video-raises-robotic-simulation-efficiency-score.md) — related
 - [Pre-training educational video review improved simulator scores and shortened the learning curve but temporarily increased completion time](video-review-improves-scores-plateau-earlier.md) — possibly the same claim (merge candidate)
 - [Video-prepared trainees committed fewer penalties, particularly instrument collisions and out-of-view instruments](educational-video-lowers-robotic-simulation-penalty-score.md) — a narrower finding that bears on this claim

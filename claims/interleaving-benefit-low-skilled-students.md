@@ -43,8 +43,11 @@ Quoted from Sana et al.'s commentary as reported in this article: in Ostrow et a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one experiment, an exploratory correlation suggests that learners with lower prior knowledge benefit more from interleaved practice](prior-knowledge-moderates-interleaving.md) — the general claim this finding bears on, with the studies behind it
+
+- [A greater dose of interleaved mathematics practice produces higher final-test scores than blocked practice across more than a dozen randomized controlled studies](interleaved-practice-higher-delayed-test-scores-rcts.md) — the general claim this finding bears on, with the studies behind it
 - [Interleaving category examples improves inductive category learning for visual and mathematical materials, but not for expository texts or word categories](interleaving-improves-inductive-learning.md) — related
 - [Interleaved practice produces higher mathematics test scores than blocked practice in a classroom experiment](interleaved-practice-higher-math-test-scores.md) — related
 - [The interleaving benefit is not caused by spacing, and the benefit extends to delayed tests](interleaving-not-spacing-persists-over-delay.md) — related

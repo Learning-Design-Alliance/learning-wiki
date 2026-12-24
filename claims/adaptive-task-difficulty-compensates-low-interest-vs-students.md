@@ -63,12 +63,13 @@ In the same GLMM analysis, the complex interaction term for self-concept was sig
 
 ## Discussion
 
-
 ## Learner Variables
 - [Academic Self-Concept](../learner-variables/academic-self-concept.md) — moderator: an instructional effect differs with it
 - [Interest](../learner-variables/interest.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Increasing-difficulty training benefited transfer when difficulty increased adaptively but cost transfer when increased in fixed steps](id-adaptive-benefit-fixed-cost.md) — the general claim this finding bears on, with the studies behind it
 - [Hypothesized ATI effects of individualized explanations based on typical mistakes were not supported; exploratory benefits emerged for high-resource vocational-school students](individualized-explanations-ati-hypotheses-not-supported.md) — related
 - [Evidence on synergistic openness–interest effects on knowledge attainment is mixed, with supporting, compensating, and zero findings reported](ofci-openness-interest-synergy-mixed.md) — related
 - [Dynamic visualizations compensate vocational-school students with low general reasoning when learning with analogies](dynamic-visualizations-compensate-low-general-reasoning-vs-students.md) — related

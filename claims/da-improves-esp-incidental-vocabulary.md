@@ -43,8 +43,9 @@ A quasi-experimental paired-sample t-test compared pre- and post-test vocabulary
 
 ## Discussion
 
-
 ## Related Claims
+
+- [G-DA instruction improved L2 writing performance: the experimental group outperformed the control group on the posttest](gda-outperformed-control-writing-posttest.md) — the general claim this finding bears on, with the studies behind it
 - [DA mediation using structured hints raises mean vocabulary scores from 16.94 to 19.26 out of 20.](da-hints-raise-mean-vocabulary-scores.md) — possibly the same claim (merge candidate)
 - [DA makes learners aware of word-guessing strategies of identifying, evaluating, and monitoring.](da-promotes-vocabulary-strategy-awareness.md) — related
 - [Task-based teaching of technical vocabulary produces significantly better post-test performance than traditional translation-based teaching in Iranian ESP courses](tblt-beats-traditional-esp-vocabulary.md) — related

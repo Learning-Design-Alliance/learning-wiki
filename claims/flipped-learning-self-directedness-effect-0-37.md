@@ -43,8 +43,9 @@ Meta-analysis of 5 effect sizes for self-directedness from controlled flipped-le
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped classroom teaching raises nursing students' self-rated self-directed learning compared with traditional teaching](fc-improves-self-directed-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Flipped learning has its largest effect on critical thinking ability in nursing education (Hedges' g = 0.87)](flipped-learning-critical-thinking-effect-0-87.md) — related
 - [Flipped learning shows a statistically significant medium overall effect (Hedges' g = 0.68) on nursing education outcomes compared with lecture-style instruction](flipped-learning-nursing-overall-effect-0-68.md) — a broader claim this one bears on
 - [Flipped classroom interventions show no reliable average gain in student satisfaction after bias correction](flipped-classroom-no-satisfaction-gain.md) — related

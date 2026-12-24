@@ -43,8 +43,9 @@ ANCOVA with pretest covariate comparing module types; treatment group posttest m
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](argumentation-improves-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [Argumentation-infused modules produced better team sales scenario performance but no advantage on individual sales call or overall team score](argumentation-infusion-team-sales-scenario-advantage-only.md) — related
 - [Both module types increased content knowledge and argumentation skill with no significant between-group differences favoring argumentation infusion](cde-modules-increase-content-knowledge-and-argumentation-skill-regardless-of-infusion.md) — reports the opposite
 - [Inquiry-based instruction produces higher argumentation skills than the subject matter approach in secondary agriscience students](inquiry-based-instruction-higher-argumentation-skills-agriscience.md) — related

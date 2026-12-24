@@ -47,7 +47,7 @@ Editorial assessment of Thorndike Scale Alpha, attributed by the editorial to Th
 
 ## Related Claims
 - [Classroom reading comprehension practice differs from formal assessment in item placement relative to the passage](classroom-versus-formal-assessment-item-placement-difference.md) — related
-- [Vocabulary Instruction Improves Comprehension](vocabulary-instruction-improves-comprehension.md) — related
+- [Teaching word meanings improves comprehension of texts that contain those words, with little effect on standardised comprehension tests](vocabulary-instruction-improves-comprehension.md) — related
 - [Reciprocal Teaching Improves Reading Comprehension](reciprocal-teaching-improves-reading-comprehension.md) — related
 - [In operational reading-test data, ignoring local dependence inflates reliability estimates, with passage-based alpha 2.3%-4.9% lower than item-based alpha across six test forms](real-data-reliability-overestimated-2-3-to-4-9-percent.md) — related
 - [Free narrative reports are incomplete but relatively free from mistakes, while interrogatory reports contain a large proportion of wrong statements](narrative-versus-interrogatory-report-accuracy.md) — related

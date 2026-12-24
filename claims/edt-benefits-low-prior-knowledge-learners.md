@@ -44,11 +44,12 @@ Subgroup analysis of 63 learners classified as low prior knowledge (maximum two 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Teacher Guided Inquiry Outperforms Student Led](teacher-guided-inquiry-outperforms-student-led.md) — the general claim this finding bears on, with the studies behind it
 - [Low prior knowledge learners given detailed research questions without the EDT showed very little learning gain, with descriptive gains lower than in the main-questions-only condition](cs-condition-little-gain-added-task-demands.md) — related
 - [Providing the Experiment Design Tool did not improve conceptual knowledge gains overall compared to control conditions](edt-no-overall-difference-between-conditions.md) — related
 - [Inquiry learning in a virtual laboratory on Archimedes' principle produces significant conceptual knowledge gains in all three guidance conditions](significant-learning-gains-all-inquiry-conditions-archimedes.md) — a broader claim this one bears on

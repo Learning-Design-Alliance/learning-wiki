@@ -41,11 +41,12 @@ Repeated-measures ANCOVA in the same 179-participant online quasi-experiment com
 
 ## Discussion
 
-
 ## Learner Variables
 - [Interest](../learner-variables/interest.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [A classroom-delivered relevance intervention raised ninth-graders' utility value at 3-month follow-up in both delivery conditions, despite an average decline in self-reported utility value](moma-utility-value-effectiveness-scale.md) — the general claim this finding bears on, with the studies behind it
 - [The UVI influenced short-term performance through engagement and long-term persistence through personal focus, two distinct motivational processes](uvi-two-distinct-motivational-processes.md) — related
 - [A utility-value intervention interacted with students' confidence to predict enrollment in the second biology course and biomedical major two years post-intervention](uvi-confidence-interaction-biomedical-persistence.md) — related
 - [FG-URM students became particularly engaged with utility-value writing, and essay length partially mediated the intervention's effect on their course grades](uv-essay-engagement-mediates-fg-urm-grade-benefit.md) — related

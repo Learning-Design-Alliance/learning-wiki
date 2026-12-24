@@ -1,0 +1,152 @@
+{
+  "principle": "patterns/scaffolded-student-question-authoring",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "mcq-writing-positive-learning-medical-students",
+      "question": "Do students who write their own test questions do better on the exam?",
+      "members": [
+        [
+          "mcq-authoring-course-performance",
+          "+"
+        ],
+        [
+          "question-authoring-quality-predicts-mcq-exam",
+          "~"
+        ],
+        [
+          "authoring-quality-predicts-saq-deeper-understanding",
+          "~"
+        ],
+        [
+          "cooperative-question-authoring-predicts-metabolism-exam",
+          "~"
+        ],
+        [
+          "mcq-authoring-higher-exam-mcq-score",
+          "+"
+        ],
+        [
+          "question-writing-frequency-correlates-summative-performance",
+          "+"
+        ],
+        [
+          "mcq-writing-null-rct-results",
+          "~"
+        ],
+        [
+          "good-mcq-quality-respiratory-exam-gain",
+          "~"
+        ],
+        [
+          "peerwise-authoring-rating-not-significant-predictors",
+          "-"
+        ],
+        [
+          "written-question-intervention-no-overall-score-effect",
+          "-"
+        ],
+        [
+          "nt-vs-mcq-no-exam-performance-difference",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "peerwise-answering-predicts-stage4-exam",
+      "question": "Do students who answer more of their classmates' questions do better on the exam?",
+      "members": [
+        [
+          "peerwise-answering-multiyear-replication",
+          "+"
+        ],
+        [
+          "peerwise-benefit-limited-to-upper-ability-quartiles",
+          "~"
+        ],
+        [
+          "peerwise-frequency-group-threshold-answering",
+          "~"
+        ],
+        [
+          "no-significant-self-testing-effect-mcq-section",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "peerwise-student-questions-75-percent-high-quality",
+      "question": "Can learners write good questions of their own, and what support do they need to?",
+      "members": [
+        [
+          "student-questions-majority-above-recall-bloom",
+          "+"
+        ],
+        [
+          "teachers-surprised-by-student-questioning-capability",
+          "+"
+        ],
+        [
+          "ur-student-generated-question-engagement",
+          "+"
+        ],
+        [
+          "questioning-habits-internalized-after-ai-removal",
+          "+"
+        ],
+        [
+          "trained-students-higher-order-prompting-strategies",
+          "~"
+        ],
+        [
+          "students-rarely-ask-specific-questions",
+          "-"
+        ],
+        [
+          "question-quality-limited-first-cycle-outcomes",
+          "-"
+        ],
+        [
+          "first-generation-students-ask-fewer-ai-questions",
+          "~"
+        ],
+        [
+          "generation-differences-in-question-type-usage",
+          "~"
+        ],
+        [
+          "student-mcq-quality-guidance",
+          "+"
+        ],
+        [
+          "student-generated-mcq-high-quality-post-review",
+          "+"
+        ],
+        [
+          "student-mcqs-majority-application-analysis",
+          "+"
+        ],
+        [
+          "student-mcq-repository-quality",
+          "+"
+        ],
+        [
+          "student-explanations-majority-good-or-excellent",
+          "+"
+        ],
+        [
+          "peerwise-question-cognitive-level-distribution",
+          "~"
+        ],
+        [
+          "students-cover-118-of-144-blueprint-items",
+          "~"
+        ],
+        [
+          "student-perceptions-curriculum-specificity-faculty-review",
+          "~"
+        ]
+      ]
+    }
+  ]
+}

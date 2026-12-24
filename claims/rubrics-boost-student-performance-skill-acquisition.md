@@ -43,6 +43,7 @@ Narrative synthesis across the review's 23 studies of educational impact. The re
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-assessing against a rubric improved the quality of student work in two non-randomised studies, one of which also found more stress and performance-avoidance](rubrics-improve-student-work.md) — the general claim this finding bears on, with the studies behind it
 - [Rubric-based grading in dental education mostly showed high inter-rater reliability, especially among faculty](rubrics-enhance-grading-consistency-dental-education.md) — related

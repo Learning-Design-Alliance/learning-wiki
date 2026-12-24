@@ -43,6 +43,8 @@ Multilevel analysis of self-efficacy (STPQ) across the three measurement occasio
 Problems in the article itself, found on checking this page against it: Table 6 marks F = 0.65 (time, self-regulation) as p < 0.05, which is impossible, and the text contradicts the table on time effects for external regulation and extrinsic motivation. The condition and condition × time results the claims rest on are consistent.
 
 ## Related Claims
+
+- [A review chapter reports, citing a few studies, that formative assessment can raise students' self-efficacy and motivation](formative-assessment-self-efficacy-low-achievers.md) — the general claim this finding bears on, with the studies behind it
 - [The formative assessment intervention did not affect students' external regulation after the transition to secondary education](formative-assessment-no-effect-external-regulation.md) — related
 - [Sixth graders given formative self- or peer-assessment reported better self-regulation at posttest, and the gains persisted after the transition to secondary education](formative-assessment-self-regulation-gains-persist-transition.md) — related
 - [Formative assessment intervention effects on intrinsic motivation emerged by posttest and showed no decrease after the transition to secondary education](formative-assessment-intrinsic-motivation-gains-persist-transition.md) — related

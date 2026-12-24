@@ -43,7 +43,8 @@ Survey comparison item from the N=247 perception questionnaire. The table prints
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The combined escape room significantly improved learning motivation overall and in the affect and executive volition dimensions, but not in value and expectation](escape-room-improves-learning-motivation-affect-volition.md) — the general claim this finding bears on, with the studies behind it
 - [Students most frequently named collaborative teamwork as the best aspect of escape room teaching, and suggested more briefing, smaller groups and more playing time](escape-room-teamwork-best-aspect.md) — related
 - [Remote educational escape rooms appear effective for learning databases, but a recent meta-analysis found remote escape rooms less effective than face-to-face ones, and comparison to other remote activities remains untested](remote-escape-rooms-effectiveness-open-questions.md) — related

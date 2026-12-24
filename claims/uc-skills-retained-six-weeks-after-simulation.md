@@ -43,8 +43,9 @@ In the main study, 31 participants were tested on real patients one week after t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Procedural skill performance declines significantly from immediately after simulation to 6 months after training](skill-decay-6-months-after-simulation.md) — the general claim this finding bears on, with the studies behind it
 - [UC performance scores showed no significant difference between the simulation posttest and clinical transfer test on real patients, measured within one group](uc-simulation-skills-transfer-to-real-patients.md) — related
 - [Watching a five-minute instructional video immediately before the first clinical UC performance does not significantly improve performance compared with no preparation](pre-performance-video-no-significant-gain-uc.md) — related
 - [More than 90% of simulation-trained medical students demonstrate acceptable or better UC performance on their first real patient](over-90-percent-acceptable-uc-performance-on-real-patients.md) — related

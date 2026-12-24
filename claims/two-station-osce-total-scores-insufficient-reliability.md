@@ -63,8 +63,9 @@ Variance-component analysis with organ-adjusted between-station ICC and Spearman
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Performance assessments need a relatively large number of tasks to meet traditional generalizability standards](many-tasks-needed-performance-assessment-generalizability.md) — the general claim this finding bears on, with the studies behind it
 - [Aggregated criterion- and organ-level difficulty results from a brief peer-assessed OSCE are highly concordant across three cohorts and can inform iterative review of a student-led course](aggregated-osce-results-reproducible-across-cohorts.md) — related
 - [Correlations between different OSCE station scores are weak, with a pooled Pearson correlation of 0.27](pt-osce-station-station-correlation-weak.md) — a broader claim this one bears on
 - [Each OSCE station score correlates strongly with the total OSCE score, with a pooled Pearson correlation of 0.71](pt-osce-station-total-correlation-strong.md) — related

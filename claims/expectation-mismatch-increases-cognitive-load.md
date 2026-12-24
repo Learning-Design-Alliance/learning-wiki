@@ -69,6 +69,6 @@ Linear mixed-effects model on cognitive load during task execution. Match condit
 - [Recording angle alone does not affect self-reported cognitive load during video observation or task execution](recording-angle-no-cognitive-load-effect.md) — reports the opposite
 - [Participants informed in advance about a misaligned task angle performed worse and reported higher video cognitive load than those surprised by the misalignment](informed-misalignment-worse-performance.md) — related
 - [Full alignment of recording, expected, and task angles yields significantly higher task performance than any non-full-alignment configuration](full-three-angle-alignment-higher-performance.md) — related
-- [First-person video modeling examples yield better task performance than third-person videos regardless of expected or task angle, supporting the Embodied Resonance Hypothesis](first-person-recording-angle-performance-advantage.md) — related
+- [In one experiment, undergraduates recreated circuits slightly better after first-person than third-person demonstration videos](first-person-recording-angle-performance-advantage.md) — related
 - [Mental rotation ability moderates the alignment benefit: higher-ability participants benefit more from recording–expected angle alignment](mental-rotation-moderates-alignment-benefit.md) — related
 - [Increased image rotation and suboptimal camera and monitor angles degrade MIS performance](image-rotation-camera-angle-degrade-mis-performance.md) — related

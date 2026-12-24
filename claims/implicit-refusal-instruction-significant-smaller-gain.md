@@ -43,8 +43,9 @@ Wilcoxon Signed Ranks Test results for the implicit group in the same 60-learner
 
 ## Discussion
 
-
 ## Related Claims
+
+- [English learners taught pragmatic routines explicitly scored higher at post-test than learners taught them implicitly, though they had also started ahead](explicit-teaching-beats-implicit-for-pragmatic-routines.md) — the general claim this finding bears on, with the studies behind it
 - [Control-group exposure to dialogs without pragmatic instruction produces no significant change in refusal performance](control-group-no-significant-refusal-change.md) — related
 - [Iranian EFL learners taught refusals explicitly had higher ratings after instruction than those taught implicitly, though the two groups were not tested against each other](explicit-outperforms-implicit-refusal-instruction.md) — related
 - [Explicit instruction of refusals significantly improves Iranian EFL learners' pragmatic performance of refusals](explicit-refusal-instruction-improves-pragmatic-performance.md) — related

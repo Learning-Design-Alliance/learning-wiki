@@ -43,8 +43,9 @@ Comparison of instructor and peer mean grades for the same questions (Table 4), 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Peer marks and grades show acceptably high reliability with teachers' marks in most comparison studies, but a substantial minority report low reliability](peer-assessment-adequate-reliability-most-studies.md) — the general claim this finding bears on, with the studies behind it
 - [For individual students, GPT-4 grades match instructor grades more closely than peer grades do, with smaller dispersion](gpt4-individual-student-grading-beats-peer-grading.md) — related
 - [In three astronomy MOOCs, GPT-3.5 and GPT-4 grades are closer to instructor grades with lower dispersion than peer grades](llm-grading-closer-to-instructor-than-peer-grading.md) — related
 - [LLM grading performance is markedly worse for open-ended history and philosophy questions than for content-based astronomy and astrobiology questions](llm-grading-worse-on-open-ended-questions.md) — related

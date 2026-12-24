@@ -43,11 +43,12 @@ Planned post-hoc comparisons from the MANCOVA in Study 1, a randomized laborator
 
 ## Discussion
 
-
 ## Learner Variables
 - [Domain Context](../learner-variables/domain-context.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Coherence Principle Irrelevant Material Hurts Learning](coherence-principle-irrelevant-material-hurts-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Irrelevant instructional humour yields worse recall performance than relevant humour in adolescent learners](irrelevant-humour-worse-recall-adolescents.md) — related
 - [Evidence for a seductive-details effect of irrelevant humour versus control is inconsistent across studies](seductive-humour-effect-inconsistent.md) — related
 - [Relevant humour does not outperform no additional elements on learning outcomes](relevant-humour-no-benefit-vs-control.md) — related

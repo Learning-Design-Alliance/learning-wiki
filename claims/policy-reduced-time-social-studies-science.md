@@ -41,8 +41,22 @@ Survey of CPS elementary teachers and principals on curriculum narrowing under t
 
 > "Approximately 40 per- cent of teachers and principals agreed that, as a result of the promotion policy, they were spending less time on social studies and science than they used to."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do high-stakes tests narrow what gets taught?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (2 associational, 1 review, 1 qualitative), `q1`–`q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Jacob 2004 | q2 · associational · r2 | i? | this claim |
+| [Wenya Zhang 2024](https://doi.org/10.2139/ssrn.4969409) | q2 · review · r1 | i? | [NAPLAN narrowed the curriculum, reducing time and emphasis on subjects beyond literacy and](naplan-curriculum-narrowing.md) (supports) |
+| Yedigöz-Kara 2022 | q2 · qualitative · r2 | i? | [When high-stakes exams did not change along with a communicative English curriculum, teach](macro-testing-policy-misalignment-hinders-adoption.md) (supports) |
+| Oakes 2020 | q1 · associational · r1 | i? | [New Mexico's 8th-grade score progress stalled while the state relied on high-stakes testin](high-stakes-testing-without-investment-failed.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [When high-stakes exams did not change along with a communicative English curriculum, teachers reported teaching towards the exams instead](macro-testing-policy-misalignment-hinders-adoption.md) — the general claim this finding bears on, with the studies behind it
 - [Educators reported the promotion policy increased parental concern about student progress](promotion-policy-increased-parental-concern.md) — related

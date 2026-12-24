@@ -46,7 +46,7 @@ One of five exploratory hypotheses drawn from 8 studies falling short of WWC sta
 
 ## Related Claims
 - [An adult-education market report asserts, quoting earlier research it does not detail, that adult training yields better results the more closely it relates to a real job or occupation](employer-relevant-training-improves-adult-outcomes.md) — a broader claim this one bears on
-- [In Georgia, a two-month accelerated manufacturing program with micro-credentials led to recent high school graduates being hired, including employers making an exception to their under-21 hiring practice](tcsg-manufacturing-microcredentials-led-to-hiring.md) — related
+- [In a Georgia pilot, two of seven recent high school graduates in a two-month manufacturing program with micro-credentials were offered jobs, and employers made an exception to their practice of not hiring anyone under 21](tcsg-manufacturing-microcredentials-led-to-hiring.md) — related
 - [Individuals involved in technology exposure and exploration programs are more likely to pursue or enroll in technology-related education and training](exposure-programs-increase-tech-pursuit.md) — related
 - [The blueprint asserts that K-12 systems are well positioned to advance students into entry-level career credentials and employment](k12-systems-positioned-for-entry-level-career-credentials.md) — a broader claim this one bears on
 - [The gap between technical AI exposure and actual employer adoption is a limited opportunity window for CTE programs to shape adoption](exposure-adoption-gap-opportunity-window.md) — related

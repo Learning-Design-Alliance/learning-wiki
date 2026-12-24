@@ -49,5 +49,5 @@ Survey comparisons of practice anxiety among the three courses; clicker anxiety 
 - [Affect Regulation](../learner-variables/affect-regulation.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Cold calling and volunteering to answer questions cause higher student anxiety than clickers, group work, or worksheets](cold-calling-volunteering-highest-anxiety.md) — related
+- [Students rate cold calling and volunteering to answer as more anxiety-provoking than clickers, group work or worksheets](cold-calling-volunteering-highest-anxiety.md) — related
 - [A subset (16%) of introductory biology students report moderately high general classroom anxiety, and anxiety levels differ among the three classes](intro-biology-16-percent-high-class-anxiety.md) — related

@@ -1,0 +1,863 @@
+# Rexhäuser et al. (2026): self-explaining worked examples against solving problems, and specific against
+# general self-explanation prompts, for collaborative diagnostic reasoning (CDR) in trainee car mechanics.
+#
+# Design label. The article calls this a pre-post experiment with three experimental groups. It states that
+# trainees were randomly assigned to dyads and to roles, and that the dyads "were evenly distributed across
+# the three experimental groups"; it never says that dyads were randomly assigned to the conditions.
+# `family: other` carries that rather than a randomised design the article does not state.
+#
+# Level of analysis. Knowledge and cognitive load are individual scores of trainees who worked in pairs, in
+# nine classes; process and outcome are dyad scores. The article reports no adjustment for pair or class.
+#
+# Which test lost a pretest is inconsistent in the article: the Analyses section says the application test,
+# the table notes and the degrees of freedom (Table 3: 1, 151 for declarative knowledge; 1, 152 for
+# application) say the declarative knowledge test. The degrees of freedom are kept as printed.
+#
+# Table 5 runs its F, p and effect-size columns as separate stacks in the text layer; its rows were matched
+# by position. There the prompt-by-time effect on the outcome is printed as F 1.372 with p 0.282, the same p
+# as the row block above it (F 1.185); both are kept as printed.
+#
+# Pretest means sit in `descriptives`; the posttest means have observations of their own.
+
+schema_version: 2
+
+study:
+  key: rexhauser-2026
+  citation: "Rexhäuser, D., Radkowitsch, A., Richters, C., Glogger-Frey, I., Vogel-Blaschka, D., Meier, J., & Abele, S. (2026). Effects of specificity of self-explanation prompts for worked examples on computer-supported learning of collaborative diagnostic reasoning. International Journal of Computer-Supported Collaborative Learning, 21, 369–415."
+  doi: "10.1007/s11412-026-09468-9"
+  design:
+    family: other
+    design_detail: >-
+      Pre-post experiment with three groups of dyads: worked examples with specific self-explanation prompts,
+      worked examples with general prompts, and problem solving without worked examples. Trainees were randomly
+      assigned to dyads within their classes; how dyads were allocated to conditions is not described beyond
+      "evenly distributed". Repeated-measures ANOVAs (time by condition); ANOVA for cognitive load, measured once.
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: assisting-prompts-foster-conceptual-knowledge
+    bearing: qualifies
+    anchor: rexhäuser-et-al-2026
+  - claim: worked-examples-improve-information-exchange-process
+    bearing: supports
+    anchor: rexhäuser-2026
+  - claim: worked-examples-improve-information-exchange-process
+    bearing: supports
+    anchor: rexhäuser-2026-2
+  - claim: worked-examples-no-improvement-knowledge-application
+    bearing: supports
+    anchor: rexhäuser-2026
+
+evidence_base:
+  unit: participants
+  size: {value: 154, unit: participants}
+  additional_sizes:
+    - {value: 77, unit: pairs, note: "dyads; the unit placed in a condition and the unit analysed for process and outcome"}
+    - {value: 9, unit: classes, note: "vocational school classes"}
+    - {value: 4, unit: schools, note: "vocational schools in Saxony"}
+  population:
+    description: "Automotive technician trainees in their third year of vocational training in Saxony, Germany; 145 of 154 male (94.2%); German the only language for 136; 117 with a secondary school leaving certificate (Mittlere Reife), 23 with a university entrance qualification, 14 with a lower secondary certificate."
+    age_or_stage: "Third year of vocational training"
+    age: {unit: years, min: 17, max: 37, mean: 19.82, sd: 3.05}
+  context:
+    setting: "Two sessions 8 days apart, in regular vocational school hours in the trainees' classrooms. Dyads diagnosed simulated car faults through a text chat, one trainee as workshop and one as hotline employee. The same cases were used at pretest and posttest."
+  arms:
+    - id: worked-examples-specific-prompts
+      description: "Individual study of two computer-based worked examples of a collaborative diagnosis (one poor, one good collaboration) with self-explanation prompts pointing to concrete parts of the example, then a sample solution."
+      size: {value: 54, unit: participants}
+      allocation: {value: 27, unit: pairs}
+      elements: &we_el
+        - term: "worked examples"
+          anchors: [elements/worked-examples, principles/worked-examples]
+        - term: "self-explanation prompts"
+          anchors: [elements/self-explanation, principles/prompted-self-explanation]
+      dose: {amount: 30, unit: minutes, detail: "15 min per example; same time in every condition, after the same individual paper-based instruction on the CDR strategy"}
+      delivery: {grouping: individual, basis: stated}
+    - id: worked-examples-general-prompts
+      description: "The same two worked examples and the same sample solutions, with prompts asking more generally what was good or poor, without pointing to the specific principle."
+      size: {value: 48, unit: participants}
+      allocation: {value: 24, unit: pairs}
+      elements: *we_el
+      dose: {amount: 30, unit: minutes, detail: "15 min per example"}
+      delivery: {grouping: individual, basis: stated}
+    - id: problem-solving
+      description: "Dyads solved the same two cases in the simulation environment, with the strategy summary on paper and no further guidance."
+      size: {value: 52, unit: participants}
+      allocation: {value: 26, unit: pairs}
+      elements:
+        - term: "learning by solving CDR problems"
+          anchors: [elements/problem-solving]
+      dose: {amount: 30, unit: minutes, detail: "15 min per case"}
+      delivery: {grouping: pair, basis: stated}
+
+comparisons:
+  - id: worked-examples-vs-problem-solving
+    kind: between-groups
+    index_arm: [worked-examples-specific-prompts, worked-examples-general-prompts]
+    reference_arm: problem-solving
+    description: "Both worked-example groups together against problem solving. The groups also differ in that worked examples were studied alone and problems were solved in dyads."
+  - id: specific-vs-general-prompts
+    kind: between-groups
+    index_arm: worked-examples-specific-prompts
+    reference_arm: worked-examples-general-prompts
+    description: "Specific against general self-explanation prompts, within the worked-example condition."
+  - id: whole-sample-association
+    kind: none
+    description: "Association across all dyads between information exchanged and diagnostic outcome; no contrast between configurations."
+
+observations:
+
+  - id: declarative-knowledge-interaction
+    comparison_ref: worked-examples-vs-problem-solving
+    outcome:
+      construct: "Declarative knowledge of collaborative diagnosis strategies"
+      source_language: "declarative knowledge of CDR strategies"
+      measure: "Knowledge test, two open tasks (kappa .59 to .65)"
+      scale: "0-8 points"
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "pretest (session 1) to posttest (session 2, 8 days later)"
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.068
+      statistic: "F(1, 151) = 10.980"
+      p_value: "0.001"
+      model: "Repeated-measures ANOVA, time point by example condition"
+      descriptives: "worked examples 2.29 (SD 1.24) to 3.91 (SD 1.72); problem solving 2.64 (SD 1.24) to 3.35 (SD 1.64)"
+      interpretation: "Larger gain with worked examples."
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: "the worked example group demonstrated a significant improvement compared with the problem-solving group (significant interaction between time point and condition). ... 1, 151 10.980 0.001 0.068"
+    source_location: "Results, RQ1, H1.1a; Tables 2 and 3"
+
+  - id: knowledge-application-interaction
+    comparison_ref: worked-examples-vs-problem-solving
+    outcome:
+      construct: "Application of strategy knowledge"
+      source_language: "application of CDR strategy knowledge"
+      measure: "Eight open tasks: write messages to a fictitious partner (kappa .53 to .96)"
+      scale: "0-39 points"
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "pretest (session 1) to posttest (session 2, 8 days later)"
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.004
+      statistic: "F(1, 152) = 0.585"
+      p_value: "0.446"
+      model: "Repeated-measures ANOVA, time point by example condition"
+      descriptives: "worked examples 14.05 (SD 5.03) to 13.78 (SD 6.15); problem solving 14.13 (SD 5.25) to 13.24 (SD 5.37)"
+      interpretation: "Not significant; neither group improved (time point F(1, 152) = 1.833, p = 0.178)."
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: "the worked example groups did not demonstrate a stronger improvement than the problem-solving group (no significant interaction between time point and condition). ... 1, 152 0.585 0.446 0.004"
+    source_location: "Results, RQ1, H1.1b; Tables 2 and 3"
+
+  - id: process-quality-interaction
+    sample: {value: 77, unit: pairs}
+    comparison_ref: worked-examples-vs-problem-solving
+    outcome:
+      construct: "Exchange of relevant information during joint diagnosis"
+      source_language: "quality of the CDR process"
+      measure: "Correctly exchanged pieces of relevant information in the chat of a simulated case (kappa .68)"
+      scale: "0-22 points, per dyad"
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "pretest (session 1) to posttest (session 2, 8 days later)"
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.092
+      statistic: "F(1, 75) = 7.604"
+      p_value: "0.007"
+      model: "Repeated-measures ANOVA, time point by example condition"
+      descriptives: "worked examples 7.72 (SD 3.96) to 11.16 (SD 3.70); problem solving 9.12 (SD 4.08) to 9.50 (SD 3.79)"
+      interpretation: "Larger gain with worked examples."
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: "the worked example group demonstrated a stronger improvement in the exchange of relevant information, as indicator for the quality of the CDR process, than the problem-solving group from pretest to posttest ... 1, 75 7.604 0.007 0.092"
+    source_location: "Results, RQ1, H1.2; Tables 2 and 3"
+
+  - id: outcome-quality-interaction
+    sample: {value: 77, unit: pairs}
+    comparison_ref: worked-examples-vs-problem-solving
+    outcome:
+      construct: "Diagnostic accuracy of the dyad"
+      source_language: "quality of the CDR outcome"
+      measure: "Five-level diagnostic accuracy score on a simulated case (kappa .60 to .74)"
+      scale: "0-4 points, per dyad"
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "pretest (session 1) to posttest (session 2, 8 days later)"
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.063
+      statistic: "F(1, 75) = 5.031"
+      p_value: "0.028"
+      model: "Repeated-measures ANOVA, time point by example condition"
+      descriptives: "worked examples 0.76 (SD 1.42) to 0.67 (SD 0.91); problem solving 0.50 (SD 0.99) to 1.12 (SD 1.34)"
+      interpretation: "In favour of problem solving, against the hypothesis."
+    moderators:
+      reported: []
+      candidate: ["Problem-solving dyads practised together in the simulation used for the test; worked examples were studied alone"]
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: "the quality of the CDR outcome decreased in the worked example group and increased in the problem-solving group (significant interaction between time point and condition). ... 1, 75 5.031 0.028 0.063"
+    source_location: "Results, RQ1, H1.3; Tables 2 and 3"
+
+  - id: extraneous-load
+    sample: {value: 154, unit: participants}
+    comparison_ref: worked-examples-vs-problem-solving
+    outcome:
+      construct: "Extraneous cognitive load"
+      source_language: "extraneous load"
+      measure: "Three self-report items (alpha .72)"
+      scale: "1-7"
+      direction: lower-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "session 2, after the learning phase"
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.022
+      statistic: "F(1, 152) = 3.487"
+      p_value: "0.064"
+      model: "ANOVA, measured once"
+      descriptives: "worked examples 3.16 (SD 1.18); problem solving 3.54 (SD 1.25)"
+      interpretation: "Not significant."
+      note: "The article says its sample narrowly missed the planned size for this test (154 instead of 159)."
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: "While extraneous load was descriptively lower in the worked example group than in the problem-solving group, this difference was not significant. ... 1, 152 3.487 0.064 0.022"
+    source_location: "Results, RQ1, H1.4a; Tables 2 and 3"
+
+  - id: germane-load
+    sample: {value: 154, unit: participants}
+    comparison_ref: worked-examples-vs-problem-solving
+    outcome:
+      construct: "Germane cognitive load"
+      source_language: "germane load"
+      measure: "Two self-report items (alpha .68)"
+      scale: "1-7"
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "session 2, after the learning phase"
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.012
+      statistic: "F(1, 152) = 1.771"
+      p_value: "0.185"
+      model: "ANOVA, measured once"
+      descriptives: "worked examples 4.76 (SD 1.39); problem solving 5.06 (SD 1.07)"
+      interpretation: "Not significant."
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: "Germane load was not significantly different either. ... 1, 152 1.771 0.185 0.012"
+    source_location: "Results, RQ1, H1.4b; Tables 2 and 3"
+
+  - id: step-initial-situation-interaction
+    sample: {value: 77, unit: pairs}
+    comparison_ref: worked-examples-vs-problem-solving
+    outcome:
+      construct: "Exchange of relevant information: initial situation"
+      source_language: "process steps of the initial situation"
+      measure: "Correctly exchanged pieces of relevant information in the chat of a simulated case (kappa .68)"
+      scale: "pieces of relevant information, per dyad"
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "pretest (session 1) to posttest (session 2, 8 days later)"
+    result:
+      measure_type: eta_squared
+      estimate: 0.14
+      statistic: "F(1,75) = 12.191"
+      p_value: "<.001"
+      model: "Repeated-measures ANOVA, time point by example condition"
+      interpretation: "Larger gain with worked examples."
+      note: "Exploratory. Printed as eta squared in the text; the Analyses section says partial eta squared was the effect size used."
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: "exchanging more information about the process steps of the initial situation, F(1,75) = 12.191, p <.001, η2 =.140, and the generation of hypotheses, F(1,75) = 5.962, p =.017, η2 =.074."
+    source_location: "Results, RQ1, exploratory analyses"
+
+  - id: step-hypotheses-interaction
+    sample: {value: 77, unit: pairs}
+    comparison_ref: worked-examples-vs-problem-solving
+    outcome:
+      construct: "Exchange of relevant information: generating hypotheses"
+      source_language: "the generation of hypotheses"
+      measure: "Correctly exchanged pieces of relevant information in the chat of a simulated case (kappa .68)"
+      scale: "pieces of relevant information, per dyad"
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "pretest (session 1) to posttest (session 2, 8 days later)"
+    result:
+      measure_type: eta_squared
+      estimate: 0.074
+      statistic: "F(1,75) = 5.962"
+      p_value: ".017"
+      model: "Repeated-measures ANOVA, time point by example condition"
+      interpretation: "Larger gain with worked examples."
+      note: "Exploratory. Printed as eta squared in the text; the Analyses section says partial eta squared was the effect size used."
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: "exchanging more information about the process steps of the initial situation, F(1,75) = 12.191, p <.001, η2 =.140, and the generation of hypotheses, F(1,75) = 5.962, p =.017, η2 =.074."
+    source_location: "Results, RQ1, exploratory analyses"
+
+  - id: step-generating-evidence-interaction
+    sample: {value: 77, unit: pairs}
+    comparison_ref: worked-examples-vs-problem-solving
+    outcome:
+      construct: "Exchange of relevant information: generating evidence"
+      source_language: "generation of evidence"
+      measure: "Correctly exchanged pieces of relevant information in the chat of a simulated case (kappa .68)"
+      scale: "pieces of relevant information, per dyad"
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "pretest (session 1) to posttest (session 2, 8 days later)"
+    result:
+      measure_type: eta_squared
+      estimate: 0.02
+      statistic: "F(1,75) = 1.494"
+      p_value: ".225"
+      model: "Repeated-measures ANOVA, time point by example condition"
+      interpretation: "Not significant."
+      note: "Exploratory. Printed as eta squared in the text; the Analyses section says partial eta squared was the effect size used."
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: "no differences between the groups with regard to the exchange of relevant information concerning the process steps of generation of evidence, F(1,75) = 1.494, p =.225, η2 =.020, and the interpretation of evidence, F(1,75) = 0.191, p =.663, η2 =.003."
+    source_location: "Results, RQ1, exploratory analyses"
+
+  - id: step-interpreting-evidence-interaction
+    sample: {value: 77, unit: pairs}
+    comparison_ref: worked-examples-vs-problem-solving
+    outcome:
+      construct: "Exchange of relevant information: interpreting evidence"
+      source_language: "interpretation of evidence"
+      measure: "Correctly exchanged pieces of relevant information in the chat of a simulated case (kappa .68)"
+      scale: "pieces of relevant information, per dyad"
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "pretest (session 1) to posttest (session 2, 8 days later)"
+    result:
+      measure_type: eta_squared
+      estimate: 0.003
+      statistic: "F(1,75) = 0.191"
+      p_value: ".663"
+      model: "Repeated-measures ANOVA, time point by example condition"
+      interpretation: "Not significant."
+      note: "Exploratory. Printed as eta squared in the text; the Analyses section says partial eta squared was the effect size used."
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: "no differences between the groups with regard to the exchange of relevant information concerning the process steps of generation of evidence, F(1,75) = 1.494, p =.225, η2 =.020, and the interpretation of evidence, F(1,75) = 0.191, p =.663, η2 =.003."
+    source_location: "Results, RQ1, exploratory analyses"
+
+  - id: evidence-exchange-outcome-correlation
+    sample: {value: 77, unit: pairs}
+    comparison_ref: whole-sample-association
+    outcome:
+      construct: "Diagnostic accuracy of the dyad"
+      source_language: "quality of the CDR outcome"
+      measure: "Five-level diagnostic accuracy score on a simulated case (kappa .60 to .74)"
+      scale: "0-4 points, per dyad"
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "session 2, after the learning phase"
+    result:
+      measure_type: correlation
+      estimate: 0.487
+      p_value: "<.001"
+      note: "Spearman, information exchanged on generating evidence with diagnostic outcome. Interpretation of evidence: rho = .468, p < .001."
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: "The article does not say which time point the scores in the correlation come from."
+    source_quote: "the quality of the CDR outcome correlated significantly with the exchange of relevant information regarding the generation of evidence (ρ =.487; p <.001) and interpretation of evidence (ρ =.468; p <.001)."
+    source_location: "Results, RQ1, exploratory analyses"
+
+  - id: initial-situation-outcome-correlation
+    sample: {value: 77, unit: pairs}
+    comparison_ref: whole-sample-association
+    outcome:
+      construct: "Diagnostic accuracy of the dyad"
+      source_language: "quality of the CDR outcome"
+      measure: "Five-level diagnostic accuracy score on a simulated case (kappa .60 to .74)"
+      scale: "0-4 points, per dyad"
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "session 2, after the learning phase"
+    result:
+      measure_type: correlation
+      estimate: -0.004
+      p_value: ".970"
+      note: "Spearman, information exchanged on the initial situation with diagnostic outcome. Generating hypotheses: rho = .021, p = .858."
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: "The article does not say which time point the scores in the correlation come from."
+    source_quote: "the quality of the CDR outcome did not correlate with the exchange of relevant information of the initial situation (ρ = −.004; p =.970) and generating hypotheses (ρ =.021; p =.858)"
+    source_location: "Results, RQ1, exploratory analyses"
+
+  - id: prompt-specificity-declarative-knowledge
+    comparison_ref: specific-vs-general-prompts
+    outcome:
+      construct: "Declarative knowledge of collaborative diagnosis strategies"
+      source_language: "declarative knowledge of CDR strategies"
+      measure: "Knowledge test, two open tasks (kappa .59 to .65)"
+      scale: "0-8 points"
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "pretest (session 1) to posttest (session 2, 8 days later)"
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.02
+      statistic: "F(1, 97) = 1.617"
+      p_value: "0.206"
+      model: "Repeated-measures ANOVA, time point by prompt condition, with prior collaborative skill as moderator"
+      descriptives: "specific 2.01 (SD 1.19) to 3.36 (SD 1.61); general 2.59 (SD 1.23) to 4.53 (SD 1.63)"
+      interpretation: "Not significant."
+      note: "In the model with prior diagnostic skill: F = 0.006, p = 0.941, partial eta squared printed as < 0.000."
+    moderators:
+      reported:
+        - variable: "Prior diagnostic skill"
+          relationship: "No significant three-way interaction (F(1, 97) = 0.249, p = 0.619, partial eta squared 0.002)"
+          source_quote: "Contrary to our expectations, we did not find a significant three-way interaction between time point, self-explanation prompt condition, and prior diagnostic or collaborative skills in relation to knowledge of CDR strategies, the quality of the CDR process, or the CDR outcome."
+        - variable: "Prior collaborative skill"
+          relationship: "No significant three-way interaction (F(1, 97) = 0.550, p = 0.460, partial eta squared 0.006)"
+          source_quote: "Contrary to our expectations, we did not find a significant three-way interaction between time point, self-explanation prompt condition, and prior diagnostic or collaborative skills in relation to knowledge of CDR strategies, the quality of the CDR process, or the CDR outcome."
+      candidate: ["Both prompt groups then self-explained the same specific sample solutions, which the authors think may have outweighed the difference in prompts"]
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: "we found no significant differences between specific and general prompts on the development of declarative knowledge of CDR strategies, the application of CDR strategy knowledge, the quality of the CDR process, or the quality of the CDR outcome. ... 1.617 0.401 0.425 0.033 0.206 0.528 0.518 0.857 0.020 0.004 0.009"
+    source_location: "Results, RQ2; Tables 4 and 5"
+
+  - id: prompt-specificity-application
+    comparison_ref: specific-vs-general-prompts
+    outcome:
+      construct: "Application of strategy knowledge"
+      source_language: "application of CDR strategy knowledge"
+      measure: "Eight open tasks: write messages to a fictitious partner (kappa .53 to .96)"
+      scale: "0-39 points"
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "pretest (session 1) to posttest (session 2, 8 days later)"
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.004
+      statistic: "F(1, 98) = 0.401"
+      p_value: "0.528"
+      model: "Repeated-measures ANOVA, time point by prompt condition, with prior collaborative skill as moderator"
+      descriptives: "specific 13.63 (SD 5.33) to 12.94 (SD 6.59); general 14.53 (SD 4.67) to 14.80 (SD 5.52)"
+      interpretation: "Not significant."
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: "we found no significant differences between specific and general prompts on the development of declarative knowledge of CDR strategies, the application of CDR strategy knowledge, the quality of the CDR process, or the quality of the CDR outcome. ... 1.617 0.401 0.425 0.033 0.206 0.528 0.518 0.857 0.020 0.004 0.009"
+    source_location: "Results, RQ2; Tables 4 and 5"
+
+  - id: prompt-specificity-process
+    sample: {value: 51, unit: pairs}
+    comparison_ref: specific-vs-general-prompts
+    outcome:
+      construct: "Exchange of relevant information during joint diagnosis"
+      source_language: "quality of the CDR process"
+      measure: "Correctly exchanged pieces of relevant information in the chat of a simulated case (kappa .68)"
+      scale: "0-22 points, per dyad"
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "pretest (session 1) to posttest (session 2, 8 days later)"
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.009
+      statistic: "F(1, 47) = 0.425"
+      p_value: "0.518"
+      model: "Repeated-measures ANOVA, time point by prompt condition, with prior collaborative skill as moderator"
+      descriptives: "specific 7.26 (SD 3.68) to 10.48 (SD 3.34); general 8.25 (SD 4.28) to 11.92 (SD 3.99)"
+      interpretation: "Not significant."
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: "we found no significant differences between specific and general prompts on the development of declarative knowledge of CDR strategies, the application of CDR strategy knowledge, the quality of the CDR process, or the quality of the CDR outcome. ... 1.617 0.401 0.425 0.033 0.206 0.528 0.518 0.857 0.020 0.004 0.009"
+    source_location: "Results, RQ2; Tables 4 and 5"
+
+  - id: prompt-specificity-outcome
+    sample: {value: 51, unit: pairs}
+    comparison_ref: specific-vs-general-prompts
+    outcome:
+      construct: "Diagnostic accuracy of the dyad"
+      source_language: "quality of the CDR outcome"
+      measure: "Five-level diagnostic accuracy score on a simulated case (kappa .60 to .74)"
+      scale: "0-4 points, per dyad"
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "pretest (session 1) to posttest (session 2, 8 days later)"
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.03
+      statistic: "F(1, 47) = 1.372"
+      p_value: "0.282"
+      model: "Repeated-measures ANOVA, time point by prompt condition, with prior diagnostic skill as moderator"
+      descriptives: "specific 0.70 (SD 1.34) to 0.56 (SD 0.74); general 0.83 (SD 1.52) to 0.79 (SD 1.06)"
+      interpretation: "Not significant."
+      note: "The same p is printed for the time-point row (F 1.185), so one of the two may be a slip. In the model with prior collaborative skill: F = 0.033, p = 0.857."
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: "we found no significant differences between specific and general prompts on the development of declarative knowledge of CDR strategies, the application of CDR strategy knowledge, the quality of the CDR process, or the quality of the CDR outcome. ... 0.006 0.073 0.015 1.372 0.941 0.788 0.903 0.282"
+    source_location: "Results, RQ2; Tables 4 and 5"
+
+  - id: prompt-specificity-response-quality
+    sample: {value: 102, unit: participants}
+    comparison_ref: specific-vs-general-prompts
+    outcome:
+      construct: "Quality of written self-explanations"
+      source_language: "response quality"
+      measure: "Answers to the prompts compared with the sample solutions, 0 to 2 points"
+      scale: "0-2 points"
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "during the learning phase of session 2"
+    result:
+      measure_type: other
+      estimate: 0.571
+      unit: "r, effect size of a Mann-Whitney U test"
+      statistic: "U = 444.00, Z = −5.765"
+      p_value: "<.001"
+      descriptives: "specific mean 1.70 (SD 0.51); general mean 1.36 (SD 0.32)"
+      interpretation: "Higher with specific prompts; exploratory."
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: "demonstrated that learners in the specific prompt condition provided higher response quality (M = 1.70, SD = 0.51) than learners in the general prompt condition (M = 1.36, SD = 0.32)."
+    source_location: "Results, RQ2, exploratory analysis"
+
+  - id: declarative-posttest-mean-worked-examples
+    arm_ref: [worked-examples-specific-prompts, worked-examples-general-prompts]
+    outcome:
+      construct: "Declarative knowledge of collaborative diagnosis strategies"
+      source_language: "declarative knowledge of CDR strategies"
+      measure: "Knowledge test, two open tasks (kappa .59 to .65)"
+      scale: "0-8 points"
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "session 2, after the learning phase"
+    result:
+      measure_type: mean
+      estimate: 3.91
+      sd: 1.72
+      unit: "points, 0-8 points"
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: "Strategiesa 2.64 1.24 3.35 1.64 2.29 1.24 3.91 1.72"
+    source_location: "Table 2"
+
+  - id: declarative-posttest-mean-problem-solving
+    sample: {value: 52, unit: participants}
+    arm_ref: problem-solving
+    outcome:
+      construct: "Declarative knowledge of collaborative diagnosis strategies"
+      source_language: "declarative knowledge of CDR strategies"
+      measure: "Knowledge test, two open tasks (kappa .59 to .65)"
+      scale: "0-8 points"
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "session 2, after the learning phase"
+    result:
+      measure_type: mean
+      estimate: 3.35
+      sd: 1.64
+      unit: "points, 0-8 points"
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: "Strategiesa 2.64 1.24 3.35 1.64 2.29 1.24 3.91 1.72"
+    source_location: "Table 2"
+
+  - id: process-posttest-mean-worked-examples
+    sample: {value: 51, unit: pairs}
+    arm_ref: [worked-examples-specific-prompts, worked-examples-general-prompts]
+    outcome:
+      construct: "Exchange of relevant information during joint diagnosis"
+      source_language: "quality of the CDR process"
+      measure: "Correctly exchanged pieces of relevant information in the chat of a simulated case (kappa .68)"
+      scale: "0-22 points, per dyad"
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "session 2, after the learning phase"
+    result:
+      measure_type: mean
+      estimate: 11.16
+      sd: 3.7
+      unit: "points, 0-22 points, per dyad"
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: "9.12 4.08 9.50 3.79 7.72 3.96 11.16 3.70"
+    source_location: "Table 2"
+
+  - id: process-posttest-mean-problem-solving
+    sample: {value: 26, unit: pairs}
+    arm_ref: problem-solving
+    outcome:
+      construct: "Exchange of relevant information during joint diagnosis"
+      source_language: "quality of the CDR process"
+      measure: "Correctly exchanged pieces of relevant information in the chat of a simulated case (kappa .68)"
+      scale: "0-22 points, per dyad"
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "session 2, after the learning phase"
+    result:
+      measure_type: mean
+      estimate: 9.5
+      sd: 3.79
+      unit: "points, 0-22 points, per dyad"
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: "9.12 4.08 9.50 3.79 7.72 3.96 11.16 3.70"
+    source_location: "Table 2"
+
+  - id: outcome-posttest-mean-worked-examples
+    sample: {value: 51, unit: pairs}
+    arm_ref: [worked-examples-specific-prompts, worked-examples-general-prompts]
+    outcome:
+      construct: "Diagnostic accuracy of the dyad"
+      source_language: "quality of the CDR outcome"
+      measure: "Five-level diagnostic accuracy score on a simulated case (kappa .60 to .74)"
+      scale: "0-4 points, per dyad"
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "session 2, after the learning phase"
+    result:
+      measure_type: mean
+      estimate: 0.67
+      sd: 0.91
+      unit: "points, 0-4 points, per dyad"
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: "0.50 0.99 1.12 1.34 0.76 1.42 0.67 0.91"
+    source_location: "Table 2"
+
+  - id: outcome-posttest-mean-problem-solving
+    sample: {value: 26, unit: pairs}
+    arm_ref: problem-solving
+    outcome:
+      construct: "Diagnostic accuracy of the dyad"
+      source_language: "quality of the CDR outcome"
+      measure: "Five-level diagnostic accuracy score on a simulated case (kappa .60 to .74)"
+      scale: "0-4 points, per dyad"
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "session 2, after the learning phase"
+    result:
+      measure_type: mean
+      estimate: 1.12
+      sd: 1.34
+      unit: "points, 0-4 points, per dyad"
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: "0.50 0.99 1.12 1.34 0.76 1.42 0.67 0.91"
+    source_location: "Table 2"
+
+not_yet_extracted:
+  - "Main effects of time point (Table 3): declarative knowledge F 70.561, process F 11.929, both p < 0.001; outcome F 2.646, p = 0.108."
+  - "Prompt specificity by prior skill, three-way interactions on application, process and outcome (Table 5), all non-significant."
+  - "Share of dyads exchanging and correctly using the one conflicting reference value: worked examples 59% and 37%, problem solving 69% and 58%."
+  - "Interrater reliabilities and scale reliabilities, named in the measures above."

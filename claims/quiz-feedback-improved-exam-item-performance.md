@@ -43,8 +43,9 @@ Item analysis of 42 identical summative examination items across the 2010-2011 (
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback Enhances Retrieval Practice](feedback-enhances-retrieval-practice.md) — the general claim this finding bears on, with the studies behind it
 - [Student agreement that weekly quizzes helped prepare for summative examinations rose from 35.8% to almost 80% after corrective feedback was added](quiz-helpfulness-ratings-rose-with-feedback.md) — related
 - [Second-year international medical students in a peer-guided exam preparation course scored significantly higher on a repeated-question post-test than on weekly pre-tests](peerguided-course-prepost-mcq-gain-international-students.md) — related
 - [Medical laboratory science students recorded performing histology techniques and reviewing the video with expert feedback achieved significantly higher summative practical examination scores and final grades than control students receiving peer feedback](video-feedback-higher-practical-scores-final-grades.md) — related

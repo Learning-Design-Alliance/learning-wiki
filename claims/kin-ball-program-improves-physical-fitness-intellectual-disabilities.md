@@ -81,8 +81,9 @@ Effect-size analysis of the balance outcome (static balance test) in the same pr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A 10-week motion recognition-based exercise intervention improved overall fundamental motor skills (TGMD-3 Total) in children with intellectual disability with a large effect](motion-recognition-intervention-tgmd3-total-large-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Coordination showed the largest improvement from the Kin-Ball program, with a moderate effect size (d = 0.779)](kin-ball-coordination-moderate-effect.md) — related
 - [The Kin-Ball program produced no meaningful change in BMI (null effect, d = 0.034)](kin-ball-program-null-bmi-effect.md) — related
 - [In the control group receiving traditional PE, muscular endurance measured by the 30-s abdominal test showed no statistically significant pre-post change, while speed actually decreased significantly](cg-abdominals-null-speed-decline.md) — related

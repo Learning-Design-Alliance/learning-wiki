@@ -46,6 +46,8 @@ The review reports, citing Mayer and colleagues (2019), a series of studies on m
 Problems in the article itself, found on checking this page against it: The article cites Mayer and colleagues (2019) for synced narration, but its reference list gives that work as a study of learner-controlled pacing of a slideshow, so the source of the synced-narration finding may be miscited in the article.
 
 ## Related Claims
+
+- [Split Attention Effect Degrades Learning](split-attention-effect-degrades-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Matching modality by conveying complementary information through auditory and visual channels increases retention, transfer, and engagement](modality-matching-complementary-channels-video.md) — related
 - [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](modality-effect-narration-over-text.md) — related
 - [Voice-based multimedia settings (animation+voice and picture+voice) beat picture+text in one small experiment, but in later studies voice with pictures helped only on some measures or paces, or showed no reliable advantage](voice-media-outperform-picture-text-overall.md) — related

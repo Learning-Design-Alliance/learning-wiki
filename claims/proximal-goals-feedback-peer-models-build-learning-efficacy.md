@@ -86,7 +86,7 @@ Jain, S., Bruce, M. A., Stellern, J., & Srivastava, N. (2007). Self-efficacy as 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Which instruction raises learners' self-efficacy: close goals, feedback on progress, guided practice?* This table gathers the studies behind this claim and the 21 narrower claims that bear on it: **19 distinct studies** (12 causal, 3 review, 2 qualitative, 2 design), `q1`–`q3`, 3 of 19 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Which instruction raises learners' self-efficacy: close goals, feedback on progress, guided practice?* This table gathers the studies behind this claim and the 22 narrower claims that bear on it: **20 distinct studies** (13 causal, 3 review, 2 qualitative, 2 design), `q1`–`q3`, 3 of 20 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -103,12 +103,13 @@ Jain, S., Bruce, M. A., Stellern, J., & Srivastava, N. (2007). Self-efficacy as 
 | [McKim 2016](https://doi.org/10.5032/jae.2016.01073) | q2 · review · r2 | i? | [Vicarious experiences are positively related to agriculture student teachers' general teac](vicarious-experiences-positive-teaching-efficacy.md) (supports); [Mastery experiences may not be the optimal method for initially increasing preservice agri](mastery-experiences-not-optimal-initially-preservice-efficacy.md) (qualifies); [How social persuasion relates to student teacher efficacy depends on its form: verbal feed](social-persuasion-form-moderates-efficacy-effect.md) (qualifies) |
 | [Sung 2026](https://doi.org/10.19173/irrodl.v27i2.9140) | q2 · causal · r1 | i? | [An online PD program using unplugged explainable machine-learning activities increased K–1](unplugged-ml-pd-raises-teacher-ai-self-efficacy.md) (supports) |
 | Sutcher 2017 | q2 · review · r2 | i? | [A review of principal training describes problem-based learning that links coursework and ](problem-based-principal-preparation-self-efficacy.md) (supports) |
-| [selfefficacy-yahaira](https://doi.org/10.51388/20.500.12265/217) | q2 · qualitative · r? | i? | [Authentic, challenging projects in the Learning Studio developed students' self-efficacy f](authentic-projects-build-career-self-efficacy.md) (supports) |
+| [selfefficacy-yahaira](https://doi.org/10.51388/20.500.12265/217) | q2 · qualitative · r? | i? | [Authors of a project report say that one student's podcasting project in the Learning Stud](authentic-projects-build-career-self-efficacy.md) (supports) |
 | [Babineau 2025](https://doi.org/10.51388/20.500.12265/263) | q1 · design · r2 | i? | [Early exposure to career pathways in high school is reported to enhance students' self-eff](early-career-pathway-exposure-enhances-self-efficacy.md) (supports) |
 | [Daniel M. Oppenheimer 2025](https://doi.org/10.1007/s40593-025-00521-6) | q1 · causal · r1 | i? | [Students' self-reported confidence in using generative AI was higher after the fifth LLM a](self-efficacy-growth-generative-ai-semester.md) (supports) |
 | [Bellhäuser 2022](https://doi.org/10.3389/fpsyg.2022.813381) | q3 · causal · r2 | i? | [Students given web-based SRL training, a diary and small peer feedback groups (Group TDP) ](peer-feedback-groups-added-to-web-based-srl-training-raise-srl-self-efficacy-and-math-focus-score.md) (supports) |
 | [Elaheh Sanoubari 2026](https://doi.org/10.48550/arxiv.2604.00300) | q2 · design · r2 | i2 | [Children's perceived self-efficacy for defending peers was higher after playing REMind tha](remind-increased-self-efficacy-for-defending.md) (supports) |
 | [Zain Naboulsi 2026](https://doi.org/10.48550/arxiv.2604.17460) | q2 · causal · r? | i3; i? | [A within-subjects pilot with 27 professional software engineers found statistically signif](cc-self-train-pilot-self-efficacy-gains.md) (supports); [Pilot self-efficacy gains decreased with self-reported expertise: beginners gained most (+](cc-self-train-gains-by-expertise-level.md) (qualifies) |
+| [Sides 2020](https://doi.org/10.29333/iji.2020.1341a) | q3 · causal · r1 | i? | [Goal setting did not affect self-efficacy in mathematics for elementary students over eigh](goal-setting-no-effect-elementary-math-self-efficacy.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

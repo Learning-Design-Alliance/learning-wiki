@@ -64,5 +64,5 @@ The review's frequency analysis of studied learning outcomes across the 48 studi
 
 
 ## Related Claims
-- [Most CBL interventions report positive effects on knowledge, attitudes, and skills, but studies finding no positive effect were often randomized controlled trials](cbl-outcomes-mostly-positive-rcts-often-null.md) — related
+- [Most computer-based learning interventions in medical education report positive effects on knowledge and attitudes, but studies finding no positive effect were often randomized controlled trials](cbl-outcomes-mostly-positive-rcts-often-null.md) — related
 - [Active methodologies show no definitive superiority over traditional teaching in undergraduate dentistry](no-definitive-superiority-active-methods-dentistry.md) — related

@@ -43,8 +43,9 @@ A systematic review describes Fink et al. (2020), a quasi-experimental pre-post 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A 50-minute metacognitive strategy lesson raised secondary students' fluency, flexibility and originality of ideas more than a regular brainstorm lesson in both cohorts](strategy-instruction-improves-divergent-thinking.md) — the general claim this finding bears on, with the studies behind it
 - [Explicit creativity training programs are effective in fostering creativity in formal schooling](explicit-creativity-training-programs-effective.md) — a broader claim this one bears on
 - [Ideation-based interventions are a robustly implemented explicit approach that improves creative performance](ideation-interventions-improve-creative-performance.md) — a broader claim this one bears on
 - [Concrete reward increases children's mean ideational fluency on creativity tasks relative to control conditions](concrete-reward-increases-mean-ideational-fluency.md) — related

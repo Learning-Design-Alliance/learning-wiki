@@ -62,7 +62,8 @@ Histogram comparison of the raw observed distribution (Fig. 5) against the bias-
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cohen's generic small, medium, and large conventions mislead for education outcomes; by appropriate norms an effect size of .25 on standardized achievement tests is large and .50 is huge](cohen-benchmarks-misleading-education-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Publication-bias adjustment via limit meta-analysis lowers the overall STEM benchmarks to 0.14, 0.32, and 0.59](stem-benchmarks-publication-bias-adjusted.md) — related
 - [Effect sizes for all activity predictors were about 30% or less of Cohen's threshold for a small effect](effect-sizes-below-small-threshold.md) — related

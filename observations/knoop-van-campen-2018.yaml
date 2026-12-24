@@ -1,0 +1,970 @@
+# Knoop-van Campen, Segers & Verhoeven (2018): learner-paced illustrated lessons with
+# written text, audio, or both, for Dutch 11-year-olds with and without dyslexia.
+# Every child studied all three versions (one lesson each, order randomised), so the
+# contrasts are within subject and the design family is `other`, not a trial label the
+# article does not use. Dyslexia against typical reading is a comparison of existing
+# groups. Knowledge results pool the test after the lesson and the one a week later,
+# as the article's models do; the means at each time are in Table 2.
+# 
+# The article says typical readers "spent significantly more time" with text and audio
+# than text on a test printed as p = .088; it then says there was no difference. That
+# follow-up is not recorded as an effect. Quotes keep the article's own hyphen character.
+
+schema_version: 2
+
+study:
+  key: knoop-van-campen-2018
+  citation: Knoop-van Campen, C. A. N., Segers, E., & Verhoeven, L. (2018). The modality and redundancy
+    effects in multimedia learning in children with dyslexia. Dyslexia, 24(2), 140-155.
+  doi: 10.1002/dys.1585
+  design:
+    family: other
+    design_detail: 'Within-subjects experiment: each child studied three multimedia lessons, one per
+      condition, "in a randomized-block design with lessons, modalities, and posttests randomized
+      per child". Children with dyslexia and typical readers from the same classrooms were compared.
+      Tests straight after each lesson and a week later; repeated-measures ANCOVAs with working memory
+      as covariates.'
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: outcome-constructs-test-formats-moderate-redundancy
+    bearing: qualifies
+    anchor: knoop-van-campen-et-al-2018
+  - claim: reader-fluency-prior-knowledge-moderate-redundancy
+    bearing: contradicts
+    anchor: knoop-van-campen-et-al-2018
+  - claim: redundancy-effect-not-significant-middle-school
+    bearing: supports
+    anchor: knoopvan-campen-et-al-2018
+  - claim: system-paced-moderates-verbal-redundancy
+    bearing: supports
+    anchor: knoop-van-campen-et-al-2018
+
+evidence_base:
+  unit: participants
+  size:
+    value: 64
+    unit: participants
+  additional_sizes:
+    - value: 26
+      unit: participants
+      note: children with an official dyslexia diagnosis (13 boys)
+    - value: 38
+      unit: participants
+      note: typically developing children from the same classrooms (22 boys)
+    - value: 13
+      unit: schools
+      note: schools that signed up
+    - value: 46
+      unit: participants
+      note: children with recorded learning time (17 with dyslexia, 29 typical readers)
+  population:
+    description: Monolingual primary school children in the central Netherlands, with no developmental
+      deficit other than dyslexia. Mean age 11.22 years (SD 0.53) with dyslexia and 10.92 years (SD
+      0.37) without; the article prints no overall mean. The dyslexia group scored lower on word reading
+      (d = 2.49) and verbal working memory (d = 1.24).
+    age_or_stage: About 11 years old; the lessons came from a textbook one school year above theirs
+  context:
+    setting: Individual testing in a quiet room at school, 45 minutes a week for four weeks, January
+      to April 2016. Lessons on balance in nature, motion, and global warmth.
+    country: Netherlands
+  arms:
+    - id: text
+      description: Pictures with written text on screen, learner-paced.
+      elements:
+        - term: pictures with written text
+          anchors:
+            - principles/multimedia-learning
+      dose:
+        amount: 12
+        unit: slides
+        detail: about 530 words with pictures; learner-paced, one lesson a week
+      delivery:
+        grouping: individual
+        basis: stated
+    - id: audio
+      description: Pictures with the same text spoken, learner-paced.
+      elements:
+        - term: pictures with spoken text
+          anchors:
+            - principles/modality
+      dose:
+        amount: 12
+        unit: slides
+        detail: about 530 words with pictures; learner-paced, one lesson a week
+      delivery:
+        grouping: individual
+        basis: stated
+    - id: text-and-audio
+      description: Pictures with the text both written and spoken, learner-paced.
+      elements:
+        - term: identical written and spoken text
+          anchors:
+            - principles/redundancy
+      dose:
+        amount: 12
+        unit: slides
+        detail: about 530 words with pictures; learner-paced, one lesson a week
+      delivery:
+        grouping: individual
+        basis: stated
+
+comparisons:
+  - id: text-audio-vs-audio
+    kind: other
+    index_arm: text-and-audio
+    reference_arm: audio
+    description: 'Within-subject contrast: adding written text to audio (redundancy effect).'
+  - id: text-audio-vs-text
+    kind: other
+    index_arm: text-and-audio
+    reference_arm: text
+    description: 'Within-subject contrast: adding audio to written text (redundancy effect).'
+  - id: audio-vs-text
+    kind: other
+    index_arm: audio
+    reference_arm: text
+    description: 'Within-subject contrast: spoken against written text (modality effect).'
+  - id: one-week-decline
+    kind: within-subject-baseline
+    index_arm:
+      - text
+      - audio
+      - text-and-audio
+    description: The same children a week later against straight after the lessons, over all three
+      conditions.
+
+observations:
+  - id: retention-redundancy-vs-audio
+    sample:
+      value: 64
+      unit: participants
+    comparison_ref: text-audio-vs-audio
+    outcome:
+      construct: Retention of lesson facts
+      source_language: retention knowledge
+      measure: Eight multiple-choice questions per posttest
+      scale: 0 to 8 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Straight after each lesson and one week later, both in the model
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.026
+      statistic: F(1, 60) = 1.62
+      p_value: '.208'
+      model: 'Repeated-measures ANCOVA: time and condition within subject, group between; verbal and
+        visual working memory as covariates'
+      descriptives: 'Means (SD) after the lesson: dyslexia audio 5.62 (1.70), text and audio 5.58
+        (1.58); typical readers 5.53 (1.47), 5.89 (1.57). After a week: 5.08 (1.55), 5.20 (1.83);
+        4.82 (1.61), 5.37 (1.36).'
+      interpretation: Not significant. No two- or three-way interactions (ps > .10).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: Five missing week-later scores were replaced by group means.
+    source_quote: or audio condition versus combined text‐and‐audio condition, F(1, 60) = 1.62, p
+      = .208, η2 p = .026.
+    source_location: Section 3.3.1
+  - id: retention-redundancy-vs-text
+    sample:
+      value: 64
+      unit: participants
+    comparison_ref: text-audio-vs-text
+    outcome:
+      construct: Retention of lesson facts
+      source_language: retention knowledge
+      measure: Eight multiple-choice questions per posttest
+      scale: 0 to 8 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Straight after each lesson and one week later, both in the model
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.019
+      statistic: F(1, 60) = 1.13
+      p_value: '.292'
+      model: 'Repeated-measures ANCOVA: time and condition within subject, group between; verbal and
+        visual working memory as covariates'
+      interpretation: Not significant.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: Five missing week-later scores were replaced by group means.
+    source_quote: text condition versus combined text‐and‐audio condition, F(1, 60) = 1.13, p = .292,
+      η2 p = .019
+    source_location: Section 3.3.1
+  - id: transfer-redundancy-vs-audio
+    sample:
+      value: 64
+      unit: participants
+    comparison_ref: text-audio-vs-audio
+    outcome:
+      construct: Transfer of lesson content
+      source_language: transfer knowledge
+      measure: Four open-ended questions per posttest, scored 0 to 2 each by the first author
+      scale: 0 to 8 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Straight after each lesson and one week later, both in the model
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.006
+      statistic: F(1, 60) = 0.35
+      p_value: '.556'
+      model: 'Repeated-measures ANCOVA: time and condition within subject, group between; verbal and
+        visual working memory as covariates'
+      descriptives: 'Means (SD) after the lesson: dyslexia audio 4.19 (1.81), text and audio 3.73
+        (2.15); typical readers 4.00 (1.77), 4.63 (1.84). After a week: 4.00 (1.63), 3.60 (1.65);
+        4.00 (1.74), 3.97 (1.65).'
+      interpretation: Not significant.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: Five missing week-later scores were replaced by group means.
+    source_quote: or audio condition versus combined text‐and‐audio condition, F(1, 60) = 0.35, p
+      = .556, η2 p = .006.
+    source_location: Section 3.3.2
+  - id: transfer-redundancy-by-group
+    sample:
+      value: 64
+      unit: participants
+    comparison_ref: text-audio-vs-audio
+    outcome:
+      construct: Transfer of lesson content
+      source_language: transfer knowledge
+      measure: Four open-ended questions per posttest, scored 0 to 2 each by the first author
+      scale: 0 to 8 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Straight after each lesson and one week later, both in the model
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.115
+      statistic: F(1, 60) = 7.83
+      p_value: '.007'
+      model: 'Repeated-measures ANCOVA: time and condition within subject, group between; verbal and
+        visual working memory as covariates'
+      descriptives: 'Means (SD) after the lesson: dyslexia audio 4.19 (1.81), text and audio 3.73
+        (2.15); typical readers 4.00 (1.77), 4.63 (1.84). After a week: 4.00 (1.63), 3.60 (1.65);
+        4.00 (1.74), 3.97 (1.65).'
+      interpretation: The authors conclude there were indications of a difference in typical readers,
+        "but deeper analysis did not show significant differences".
+    moderators:
+      reported:
+        - variable: group (dyslexia or typically developing)
+          relationship: The contrast of audio with text and audio differed between the groups on transfer;
+            pairwise follow-ups were not significant.
+          source_quote: a significant interaction was found between condition and group, F(1, 60)
+            = 7.83, p = .007, η2 p = .115
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: Five missing week-later scores were replaced by group means.
+    source_quote: a significant interaction was found between condition and group, F(1, 60) = 7.83,
+      p = .007, η2 p = .115.
+    source_location: Section 3.3.2
+  - id: transfer-redundancy-dyslexia
+    sample:
+      value: 26
+      unit: participants
+    comparison_ref: text-audio-vs-audio
+    outcome:
+      construct: Transfer of lesson content
+      source_language: transfer knowledge
+      measure: Four open-ended questions per posttest, scored 0 to 2 each by the first author
+      scale: 0 to 8 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Straight after each lesson and one week later, both in the model
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.095
+      statistic: F(1, 23) = 2.42
+      p_value: '.133'
+      model: Same analysis, children with dyslexia only
+      interpretation: Not significant.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: Five missing week-later scores were replaced by group means.
+    source_quote: children with dyslexia performed similar in the audio and the combined text‐and‐audio
+      condition, F(1, 23) = 2.42, p = .133, η2 p = .095
+    source_location: Section 3.3.2
+  - id: transfer-redundancy-typical-readers
+    sample:
+      value: 38
+      unit: participants
+    comparison_ref: text-audio-vs-audio
+    outcome:
+      construct: Transfer of lesson content
+      source_language: transfer knowledge
+      measure: Four open-ended questions per posttest, scored 0 to 2 each by the first author
+      scale: 0 to 8 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Straight after each lesson and one week later, both in the model
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.108
+      statistic: F(1, 35) = 4.24
+      p_value: '.047'
+      model: Same analysis, typically developing children only
+      interpretation: Significant in the ANCOVA, but the pairwise comparison was not (p = .670).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: Five missing week-later scores were replaced by group means.
+    source_quote: typically developing children differed in scores on the audio condition compared
+      with the combined text‐and‐audio condition, F(1, 35) = 4.24, p = .047, η2 p = .108. However,
+      pairwise comparisons of the latter group showed no significant difference
+    source_location: Section 3.3.2
+  - id: retention-modality
+    sample:
+      value: 64
+      unit: participants
+    comparison_ref: audio-vs-text
+    outcome:
+      construct: Retention of lesson facts
+      source_language: retention knowledge
+      measure: Eight multiple-choice questions per posttest
+      scale: 0 to 8 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Straight after each lesson and one week later, both in the model
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.002
+      statistic: F(1, 60) = 0.09
+      p_value: '.765'
+      model: 'Repeated-measures ANCOVA: time and condition within subject, group between; verbal and
+        visual working memory as covariates'
+      interpretation: Not significant. No interactions (ps > .10).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: Five missing week-later scores were replaced by group means.
+    source_quote: No significant main effects were found on condition, F(1, 60) = 0.09, p = .765,
+      η2 p = .002
+    source_location: Section 3.2.1
+  - id: transfer-modality
+    sample:
+      value: 64
+      unit: participants
+    comparison_ref: audio-vs-text
+    outcome:
+      construct: Transfer of lesson content
+      source_language: transfer knowledge
+      measure: Four open-ended questions per posttest, scored 0 to 2 each by the first author
+      scale: 0 to 8 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Straight after each lesson and one week later, both in the model
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.003
+      statistic: F(1, 60) = 0.16
+      p_value: '.693'
+      model: 'Repeated-measures ANCOVA: time and condition within subject, group between; verbal and
+        visual working memory as covariates'
+      interpretation: Not significant. No interactions (ps > .10).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: Five missing week-later scores were replaced by group means.
+    source_quote: on condition; F(1, 60) = 0.16, p = .693, η2 p = .003
+    source_location: Section 3.2.2
+  - id: retention-decline-one-week
+    sample:
+      value: 64
+      unit: participants
+    comparison_ref: one-week-decline
+    outcome:
+      construct: Retention of lesson facts
+      source_language: retention knowledge
+      measure: Eight multiple-choice questions per posttest
+      scale: 0 to 8 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: One week after the lesson
+      offset:
+        value: 1
+        unit: weeks
+        from: the lesson
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.288
+      statistic: F(1, 60) = 24.29
+      p_value: <.001
+      model: 'Repeated-measures ANCOVA: time and condition within subject, group between; verbal and
+        visual working memory as covariates'
+      interpretation: Scores fell over the week, in the analysis of all three conditions.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: Five missing week-later scores were replaced by group means.
+    source_quote: showed a significant decrease in scores over time, F(1, 60) = 24.29, p < .001, η2
+      p = .288.
+    source_location: Section 3.3.1
+  - id: time-modality
+    sample:
+      value: 46
+      unit: participants
+    comparison_ref: audio-vs-text
+    outcome:
+      construct: Time spent studying the lesson
+      source_language: learning time
+      measure: Log-data time to the last slide
+      scale: minutes
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the lesson
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.238
+      statistic: F(1, 42) = 13.15
+      p_value: '.001'
+      model: 'Repeated-measures ANCOVA: condition within subject, group between; verbal and visual
+        working memory as covariates'
+      interpretation: More time in the text condition than with audio.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: Learning time was recorded for only part of the children (17 with dyslexia,
+      29 typical readers) because of a computer malfunction.
+    source_quote: showed a significant main effect of condition, F(1, 42) = 13.15, p = .001, η2 p
+      = .238.
+    source_location: Section 3.2.3
+  - id: time-modality-by-group
+    sample:
+      value: 46
+      unit: participants
+    comparison_ref: audio-vs-text
+    outcome:
+      construct: Time spent studying the lesson
+      source_language: learning time
+      measure: Log-data time to the last slide
+      scale: minutes
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the lesson
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.246
+      statistic: F(1, 42) = 13.68
+      p_value: '.001'
+      model: 'Repeated-measures ANCOVA: condition within subject, group between; verbal and visual
+        working memory as covariates'
+      note: 'Dyslexia: F(1, 14) = 6.80, p = .021, partial eta squared .327. Typical readers: F(1,
+        26) = 1.65, p = .211, .060.'
+    moderators:
+      reported:
+        - variable: group (dyslexia or typically developing)
+          relationship: Only children with dyslexia spent longer with written text than with audio.
+          source_quote: children with dyslexia spent significantly more time in the text condition
+            than in the audio condition, F(1, 14) = 6.80, p = .021, η2 p = .327
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: Learning time was recorded for only part of the children (17 with dyslexia,
+      29 typical readers) because of a computer malfunction.
+    source_quote: A significant interaction effect between condition and group was found, F(1, 42)
+      = 13.68, p = .001, η2 p = .246.
+    source_location: Section 3.2.3
+  - id: time-redundancy-vs-text
+    sample:
+      value: 46
+      unit: participants
+    comparison_ref: text-audio-vs-text
+    outcome:
+      construct: Time spent studying the lesson
+      source_language: learning time
+      measure: Log-data time to the last slide
+      scale: minutes
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the lesson
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.206
+      statistic: F(1, 42) = 10.93
+      p_value: '.002'
+      model: 'Repeated-measures ANCOVA: condition within subject, group between; verbal and visual
+        working memory as covariates'
+      note: 'Interaction with group F(1, 42) = 14.15, p = .001, partial eta squared .252: only children
+        with dyslexia were quicker with text and audio than with text.'
+    moderators:
+      reported:
+        - variable: group (dyslexia or typically developing)
+          relationship: Children with dyslexia took longer with text alone than with text and audio;
+            typical readers showed no reliable difference.
+          source_quote: children with dyslexia spent significantly more time in the text condition
+            than in the combined text‐and‐audio condition, F(1, 14) = 7.40, p = .017, η2 p = .346
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: Learning time was recorded for only part of the children (17 with dyslexia,
+      29 typical readers) because of a computer malfunction.
+    source_quote: text condition versus the combined text‐and‐audio condition, F(1, 42) = 10.93, p
+      = .002, η2 p = .206
+    source_location: Section 3.3.3
+  - id: time-redundancy-vs-audio
+    sample:
+      value: 46
+      unit: participants
+    comparison_ref: text-audio-vs-audio
+    outcome:
+      construct: Time spent studying the lesson
+      source_language: learning time
+      measure: Log-data time to the last slide
+      scale: minutes
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the lesson
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.007
+      statistic: F(1, 42) = 0.31
+      p_value: '.582'
+      model: 'Repeated-measures ANCOVA: condition within subject, group between; verbal and visual
+        working memory as covariates'
+      interpretation: Not significant.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: Learning time was recorded for only part of the children (17 with dyslexia,
+      29 typical readers) because of a computer malfunction.
+    source_quote: but not for the audio condition versus combined text‐and‐audio condition, F(1, 42)
+      = 0.31, p = .582, η2 p = .007.
+    source_location: Section 3.3.3
+  - id: time-mean-dyslexia-text
+    sample:
+      value: 17
+      unit: participants
+    arm_ref: text
+    outcome:
+      construct: Time spent studying the lesson
+      source_language: learning time
+      measure: Log-data time to the last slide
+      scale: minutes
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the lesson
+    result:
+      measure_type: mean
+      estimate: 8.32
+      sd: 4.38
+      unit: minutes
+      model: Children with dyslexia
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: "Time text condition\t17\t8.32\t4.38"
+    source_location: Table 1
+  - id: time-mean-dyslexia-audio
+    sample:
+      value: 17
+      unit: participants
+    arm_ref: audio
+    outcome:
+      construct: Time spent studying the lesson
+      source_language: learning time
+      measure: Log-data time to the last slide
+      scale: minutes
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the lesson
+    result:
+      measure_type: mean
+      estimate: 4.9
+      sd: 0.33
+      unit: minutes
+      model: Children with dyslexia
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: "Time audio condition\t17\t4.90\t0.33"
+    source_location: Table 1
+  - id: time-mean-dyslexia-text-and-audio
+    sample:
+      value: 17
+      unit: participants
+    arm_ref: text-and-audio
+    outcome:
+      construct: Time spent studying the lesson
+      source_language: learning time
+      measure: Log-data time to the last slide
+      scale: minutes
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the lesson
+    result:
+      measure_type: mean
+      estimate: 5.0
+      sd: 1.15
+      unit: minutes
+      model: Children with dyslexia
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: "Time text and audio condition\t17\t5.00\t1.15"
+    source_location: Table 1
+  - id: retention-week-mean-dyslexia-text
+    sample:
+      value: 26
+      unit: participants
+    arm_ref: text
+    outcome:
+      construct: Retention of lesson facts
+      source_language: retention knowledge
+      measure: Eight multiple-choice questions per posttest
+      scale: 0 to 8 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: One week after the lesson
+      offset:
+        value: 1
+        unit: weeks
+        from: the lesson
+    result:
+      measure_type: mean
+      estimate: 4.96
+      sd: 1.82
+      unit: points out of 8
+      model: Children with dyslexia
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: Five missing week-later scores were replaced by group means.
+    source_quote: "Text\t5.65\t1.65\t4.96\t1.82\t5.79\t1.42\t5.03\t1.55"
+    source_location: Table 2
+  - id: retention-week-mean-dyslexia-audio
+    sample:
+      value: 26
+      unit: participants
+    arm_ref: audio
+    outcome:
+      construct: Retention of lesson facts
+      source_language: retention knowledge
+      measure: Eight multiple-choice questions per posttest
+      scale: 0 to 8 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: One week after the lesson
+      offset:
+        value: 1
+        unit: weeks
+        from: the lesson
+    result:
+      measure_type: mean
+      estimate: 5.08
+      sd: 1.55
+      unit: points out of 8
+      model: Children with dyslexia
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: Five missing week-later scores were replaced by group means.
+    source_quote: "Audio\t5.62\t1.70\t5.08\t1.55\t5.53\t1.47\t4.82\t1.61"
+    source_location: Table 2
+  - id: retention-week-mean-dyslexia-text-and-audio
+    sample:
+      value: 26
+      unit: participants
+    arm_ref: text-and-audio
+    outcome:
+      construct: Retention of lesson facts
+      source_language: retention knowledge
+      measure: Eight multiple-choice questions per posttest
+      scale: 0 to 8 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: One week after the lesson
+      offset:
+        value: 1
+        unit: weeks
+        from: the lesson
+    result:
+      measure_type: mean
+      estimate: 5.2
+      sd: 1.83
+      unit: points out of 8
+      model: Children with dyslexia
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: Five missing week-later scores were replaced by group means.
+    source_quote: "Text and audio\t5.58\t1.58\t5.20\t1.83\t5.89\t1.57\t5.37\t1.36"
+    source_location: Table 2
+  - id: retention-week-mean-typical-text
+    sample:
+      value: 38
+      unit: participants
+    arm_ref: text
+    outcome:
+      construct: Retention of lesson facts
+      source_language: retention knowledge
+      measure: Eight multiple-choice questions per posttest
+      scale: 0 to 8 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: One week after the lesson
+      offset:
+        value: 1
+        unit: weeks
+        from: the lesson
+    result:
+      measure_type: mean
+      estimate: 5.03
+      sd: 1.55
+      unit: points out of 8
+      model: Typically developing children
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: Five missing week-later scores were replaced by group means.
+    source_quote: "Text\t5.65\t1.65\t4.96\t1.82\t5.79\t1.42\t5.03\t1.55"
+    source_location: Table 2
+  - id: retention-week-mean-typical-audio
+    sample:
+      value: 38
+      unit: participants
+    arm_ref: audio
+    outcome:
+      construct: Retention of lesson facts
+      source_language: retention knowledge
+      measure: Eight multiple-choice questions per posttest
+      scale: 0 to 8 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: One week after the lesson
+      offset:
+        value: 1
+        unit: weeks
+        from: the lesson
+    result:
+      measure_type: mean
+      estimate: 4.82
+      sd: 1.61
+      unit: points out of 8
+      model: Typically developing children
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: Five missing week-later scores were replaced by group means.
+    source_quote: "Audio\t5.62\t1.70\t5.08\t1.55\t5.53\t1.47\t4.82\t1.61"
+    source_location: Table 2
+  - id: retention-week-mean-typical-text-and-audio
+    sample:
+      value: 38
+      unit: participants
+    arm_ref: text-and-audio
+    outcome:
+      construct: Retention of lesson facts
+      source_language: retention knowledge
+      measure: Eight multiple-choice questions per posttest
+      scale: 0 to 8 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: One week after the lesson
+      offset:
+        value: 1
+        unit: weeks
+        from: the lesson
+    result:
+      measure_type: mean
+      estimate: 5.37
+      sd: 1.36
+      unit: points out of 8
+      model: Typically developing children
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: Five missing week-later scores were replaced by group means.
+    source_quote: "Text and audio\t5.58\t1.58\t5.20\t1.83\t5.89\t1.57\t5.37\t1.36"
+    source_location: Table 2
+
+not_yet_extracted:
+  - 'Table 2: means straight after the lessons and all transfer means (given in the descriptives of
+    the contrasts with audio, not as separate observations).'
+  - 'Transfer, text against text and audio: F(1, 60) = 0.03, p = .874, partial eta squared < .001.'
+  - 'Working memory as a covariate: no significant effect on any outcome.'
+  - Group differences on the background tests (Table 1).

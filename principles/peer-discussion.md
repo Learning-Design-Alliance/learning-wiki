@@ -22,7 +22,7 @@ sources:
 # Peer Discussion
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 31 claims (14 for, 16 mixed, 1 against) · 44 studies (21 causal, 9 review, 8 quant-synthesis, 3 associational, 2 theoretical, 1 qualitative), `q1`–`q4` · 12 of 44 report an effect size · 19 claims rest on one study
+> **Evidence** · 35 claims (16 for, 18 mixed, 1 against) · 50 studies (22 causal, 11 quant-synthesis, 9 review, 4 associational, 2 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 14 of 50 report an effect size · 21 claims rest on one study
 
 ## Conditional relationship
 
@@ -75,12 +75,16 @@ Keep assignment, learner population, question type, instructor follow-up, outcom
 
 Each question below links a general claim that gathers the studies behind it into one table, one row per distinct study, with each study's design and effect as recorded and no averaged verdict (`eval/synthesis/peer-discussion.json`, `scripts/synthesize_claim.py`). The count is of distinct studies across the claim and the narrower claims that bear on it.
 
-- Does discussing a committed answer with peers improve a later individual answer on a new question? [Peer Discussion Improves Conceptual Understanding](../claims/peer-discussion-improves-conceptual-understanding.md) [+M]: 4 distinct studies.
+- Does discussing a committed answer with peers improve a later individual answer on a new question? [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](../claims/peer-discussion-improves-conceptual-understanding.md) [+M]: 4 distinct studies.
 - How much comes from answering the question at all, before any discussion? [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](../claims/classroom-quizzing-improves-exam-performance-across-grades-and-content.md) [+M]: 2 distinct studies.
 - Which questions to discuss: recall-level or higher-order? [HOCS clicker questions during learning improve performance on LOCS exam questions more than LOCS clicker questions do](../claims/hocs-clickers-improve-locs-exam-performance.md) [~M]: 2 distinct studies.
 - What should follow the in-class discussion? [Homework explanations demonstrating understanding predict better isomorphic exam performance across all quartiles](../claims/homework-explanation-quality-predicts-exam-performance.md) [~M]: 1 distinct studies.
 - What makes a discussion fail to revise understanding? [In one community college chemistry study, sections using conceptual change strategies in cooperative groups had fewer misconceptions at posttest than comparison sections, but poor group leadership undermined discussion](../claims/cooperative-conceptual-change-chemistry-misconceptions.md) [~M]: 7 distinct studies.
-- Does small-group work beat working alone, and how should groups be set up? [Collaborative Learning Improves Outcomes](../claims/collaborative-learning-improves-outcomes.md) [+S]: 20 distinct studies.
+- Does small-group work beat working alone, and how should groups be set up? [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](../claims/collaborative-learning-improves-outcomes.md) [+S]: 20 distinct studies.
+- *Can a group reach the right answer when none of its members had it alone?* [Peer pairs co-constructed correct responses in 29% of eligible cases, at a frequency roughly ten times higher than predicted by random guessing.](../claims/peer-co-construction-correct-group-response.md) [+W]
+- *Does the number of learners in a small group change how much they learn from working together?* [mCSCL effects do not differ significantly by group size, though tetrads show the largest subgroup effect and dyads alone are not significant](../claims/mcscl-group-size-moderator.md) [~M]
+- *When partners disagree, do students change their answer because of who is confident or because of the argument?* [When peers disagree, students are more likely to keep their answer when it is correct, when they are more confident and when their partner is less confident](../claims/confidence-predicts-answer-switching.md) [~M]
+- *Does scripting how a group works together online improve what its members learn about the subject?* [CSCL scripts have a small significant positive effect on domain learning compared to unstructured collaborative learning](../claims/cscl-scripts-small-positive-domain-learning-effect.md) [+M]
 
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-01 (maintainer's decision): claims this page cited before the 2026-10-01 rewrite, which kept only claims whose sources it had re-read. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
@@ -109,7 +113,7 @@ An immediate isomorphic-question gain, delayed retention, transfer to an unfamil
 
 ## Claims
 
-- [Learners with lower own confidence are more inclined to change their assumption in the face of disagreement](../claims/low-own-confidence-drives-assumption-change.md) [~W]
+- [When others disagreed, learners were more likely to change the answers they were less confident in](../claims/low-own-confidence-drives-assumption-change.md) [~W]
 - [Scripted students tended to answer either all or none of a discussion's input questions, more so with the structured interface than with written instructions alone](../claims/script-all-or-none-input-answering.md) [~W]
 - [In an online collective-intelligence task on hate speech, two small groups did not improve on questions 1 and 4; one declined on question 2 and the other improved only on question 2](../claims/small-groups-no-improvement-hate-speech-scores.md) [-W]
 - [Partner confidence does not significantly affect whether learners change their assumption in the face of disagreement](../claims/partner-confidence-no-effect-on-change.md) [~W]

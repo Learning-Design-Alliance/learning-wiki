@@ -42,8 +42,8 @@ A 12-session, three-hour competency-based training on Positive Behavior Support 
 - ability to write high-quality behavior intervention plans
 
 ### Claims
-- [Pbs Teacher Training Knowledge Gains](../claims/pbs-teacher-training-knowledge-gains.md) [+M]
-- [Pbs Plan Quality Improved Feedback](../claims/pbs-plan-quality-improved-feedback.md) [+M]
+- [Pbs Teacher Training Knowledge Gains](../claims/pbs-teacher-training-knowledge-gains.md) [+W]
+- [Pbs Plan Quality Improved Feedback](../claims/pbs-plan-quality-improved-feedback.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

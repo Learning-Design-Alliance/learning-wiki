@@ -46,7 +46,7 @@ Systematic review with Mantel-Haenszel random-effects meta-analysis in Review Ma
 
 ## Related Claims
 - [Both video-based tools and interactive modules show beneficial effects on assessment outcomes, with interactive modules showing the larger pooled mean difference](videos-versus-interactive-modules-pooled-effects.md) — a narrower finding that bears on this claim
-- [Virtual patients more effectively improve skills than traditional education (pooled SMD=0.90)](vp-traditional-skills-advantage.md) — related
+- [Virtual patients improve clinical skills more than traditional education on average (pooled SMD 0.90), but results vary widely and some trials find no difference](vp-traditional-skills-advantage.md) — related
 - [AI-powered PBL/CBL shows favourable but heterogeneous effects on clinical reasoning capability that could not be statistically pooled](ai-pbl-cbl-clinical-reasoning.md) — related
 - [GenAI significantly improves academic writing scores for both clinical medicine and nursing students](genai-improves-academic-writing-scores.md) — related
 - [All three ECE modalities show significant positive effects, with real clinical interactions showing the largest pooled effect](ece-types-subgroup-effects.md) — related

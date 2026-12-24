@@ -60,6 +60,20 @@ The report's JiTT section summarizes published literature indicating JiTT "decre
 
 > "JiTT has also been shown to decrease failure rates, 51 decrease attrition rates, 35 and improve student perceptions of learning. 42 , 52"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do students in Just-in-Time Teaching courses learn more, or fail less often, than in the usual course?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **5 distinct studies** (3 causal, 1 review, 1 design), `q2`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Montemayor VJ 2025](https://doi.org/10.1002/acm2.70259) | q2 · review · r2 | i? | this claim |
+| [S. P. Formica 2010](https://doi.org/10.1103/physrevstper.6.020106) | q2 · causal · r? | i? | [Introductory physics students taught with Just-in-Time Teaching showed larger overall Forc](jitt-larger-fci-gains-than-lecture.md) (supports) |
+| [Marrs 2004](https://doi.org/10.1187/cbe.03-11-0022) | q2 · design · r2 | i? | [JiTT implementation was associated with a decreased DFW rate in Contemporary Biology, from](jitt-decreased-dfw-rate-n100.md) (supports); [Test questions reinforced by Warm Up questions or Cooperative Learning activities showed h](jitt-higher-normalized-gains-reinforced-questions.md) (supports) |
+| Turnip et al. 2016 | q2 · causal · r1 | i? | [Physics students taught with the Inquiry Training model based on JITT show higher problem-](it-jitt-higher-problem-solving-than-cooperative.md) (supports) |
+| [Rewadee Chantoem & Saowalak Rattanavich 2016](https://doi.org/10.5539/elt.v9n1p65) | q2 · causal · r1 | i? | [Vocational students taught with JiTT through web technologies scored higher in writing tha](jitt-web-writing-ability-significant.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
@@ -68,7 +82,7 @@ The report's JiTT section summarizes published literature indicating JiTT "decre
 - [Introductory physics students taught with Just-in-Time Teaching showed larger overall Force Concept Inventory gains (37.6%±2.0%) than students in traditional lecture courses (17.9%±2.5%)](jitt-larger-fci-gains-than-lecture.md) — a narrower finding that bears on this claim
 - [Students self-reported less cramming and more class preparation in the JiTT course than in their non-JiTT courses, except students receiving D or F grades](jitt-improves-study-habits-self-report.md) — related
 - [Cooperative learning exercises were rated highly useful by >94% of students and were associated with roughly doubled class attendance](cooperative-learning-usefulness-attendance.md) — related
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — a broader claim this one bears on
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — a broader claim this one bears on
 - [Physics classes that prepared for in-class tutorials with textbook reading and lecture gained less than the national average for traditional courses, while classes that prepared with multimedia modules gained about twice as much](non-mlm-group-below-national-average-gain.md) — reports the opposite
 - [CLASP students achieved an average normalized FCI gain of 0.39, above the traditional-course range and in the middle of the interactive-engagement range, despite only about a third of one quarter on mechanics](clasp-fci-normalized-gain.md) — related
 - [In Harvard's introductory physics course, average FCI posttest scores and normalized gain rose sharply in the year it switched from traditional lectures to Peer Instruction](fci-gain-increased-peer-instruction-harvard.md) — related

@@ -43,8 +43,9 @@ Mann-Whitney U tests comparing final examination submodules between experimental
 
 ## Discussion
 
-
 ## Related Claims
+
+- [BOPPPS teaching significantly improves final knowledge examination scores compared with LBL with a large effect (SMD 1.56)](boppps-improves-knowledge-examination-scores-vs-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](boppps-higher-final-exam-process-assessment.md) — related
 - [Saudi young EFL learners taught with talking story books scored higher on true-false questions about the stories than a control group taught traditionally](talking-story-books-understanding-true-false.md) — related
 - [No statistically significant difference between the BOPPPS and traditional teaching groups on multiple-choice (theoretical) question scores](boppps-his-no-difference-multiple-choice.md) — related

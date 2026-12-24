@@ -44,11 +44,12 @@ The comparison of gains set two classrooms whose teachers agreed to be trained a
 
 ## Discussion
 
-
 ## Learner Variables
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Dialogic Reading Improves Language Outcomes](dialogic-reading-improves-language-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Spanish-speaking preschoolers whose mothers also read aloud interactively and played vocabulary games at home gained more Spanish expressive vocabulary than classmates who had the programme only at preschool, in a comparison with six self-selected families](home-plus-preschool-beats-preschool-only-spanish.md) — related
 - [Four Spanish-speaking preschoolers named more pictures in Spanish after their mothers were coached in interactive reading and vocabulary games at home, and the rise held after coaching ended](link-home-single-case-tau-u.md) — related
 - [Dual language narrative intervention produced a large English vocabulary gain (d = .98) but only a small Spanish vocabulary gain (d = .34)](english-vocabulary-large-effect-spanish-small.md) — related

@@ -46,4 +46,4 @@ Questionnaires on synthesizing information, thinking logically, and analyzing pr
 
 ## Related Claims
 - [Nearly 96% of surveyed pharmaceutical analysis students reported that the chemical structure teaching method aroused their interest](cst-survey-burden-interest.md) — related
-- [PBL shows significant pooled advantages over LBL on learning attitude, problem-solving skill, self-directed learning skill and collaborative skill](pbl-attitude-skills-outcomes-china.md) — a broader claim this one bears on
+- [In a few questionnaire studies, students in problem-based learning rate their attitude, problem solving and self-directed learning higher than lecture students; the difference in collaborative skill is uncertain](pbl-attitude-skills-outcomes-china.md) — a broader claim this one bears on

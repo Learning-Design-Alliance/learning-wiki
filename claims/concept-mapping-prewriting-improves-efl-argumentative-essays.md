@@ -42,6 +42,18 @@ Paired t-test on pre-test versus post-test mean scores of the 19-student experim
 
 > "The results obtained highlight the effectiveness of concept mapping strategy training in enhancing the students' performance in the writing aspects of point of view (0.005), unity and coherence (0.008), development (0.004), organization (0.004), and thinking (0.010)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does mapping or diagramming the argument before writing improve students' argumentative writing?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (3 causal), `q2`–`q3`, 2 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Al-Shaer 2014](https://doi.org/10.20429/ijsotl.2014.080210) | q3 · causal · r2 | i? | this claim |
+| [Mochizuki 2019](https://doi.org/10.1007/s11423-019-09676-1) | q2 · causal · r1 | i3 | [Undergraduate students who created knowledge maps from underlined text wrote essays with s](knowledge-mapping-improves-argumentative-essay-quality.md) (supports) |
+| [Barstow 2017](https://doi.org/10.1007/s40593-016-0130-z) | q2 · causal · r1 | i2; i1 | [Students given argument diagramming support are significantly more likely to include oppos](diagramming-increases-opposing-evidence.md) (supports); [Inclusion of supporting evidence did not differ significantly across diagramming iteration](supporting-evidence-no-significant-difference.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: Table 5 and Table 4 report paired t-tests with df = 35 for groups of 19 (a paired test would have df = 18), so the tests appear to be independent-samples tests; the thinking row's mean difference has the wrong sign. The printed p values may not be right.
 
@@ -55,6 +67,6 @@ Problems in the article itself, found on checking this page against it: Table 5 
 - [In one uncontrolled pre-post study, tertiary students' argumentative essay writing scores in EFL writing classes rose significantly from pre-test to post-test after reflective blogfolios](reflective-blogfolios-improved-argumentative-writing.md) — related
 - [The experimental and control groups did not differ significantly in writing scores at pre-test, supporting attribution of post-test differences to the instructional methods](groups-equivalent-at-pretest-writing.md) — related
 - [EFL students trained to use a rubric as an instructional tool outperformed control students on compare-and-contrast essay writing](rubric-instruction-improves-efl-writing-performance.md) — related
-- [Pre-task planning, whether individual or collaborative, with or without teacher feedback, improves structural organization and clarity of argumentative essays relative to no planning](pre-task-planning-improves-essay-organization.md) — related
+- [In one randomised study of 120 Iranian EFL learners, writing scores differed greatly across four kinds of pre-task planning and no planning](pre-task-planning-improves-essay-organization.md) — related
 - [EFL learners taught writing with explicit CT instruction significantly outperformed writing-only learners on CT skills in argumentative essays](ct-infusion-writing-outperforms-writing-only.md) — related
 - [Flipped writing instruction produced significantly higher overall quality of argumentative essays than traditional instruction among Iranian EFL learners](flipped-classroom-better-argumentative-essay-quality.md) — related

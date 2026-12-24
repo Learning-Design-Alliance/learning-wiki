@@ -55,7 +55,7 @@ Individual growth curve modeling of three survey waves across the first academic
 - [Sense of mathematics belonging predicts algebra learning, even after controlling for prior knowledge and background factors](mathematics-belonging-predicts-algebra-learning.md) — related
 - [Belongingness is more strongly associated with academic achievement among marginalized students than among white students](belonging-achievement-stronger-marginalized-students.md) — related
 - [A welcoming campus racial climate fosters African American students' sense of belonging and intent to continue enrollment in mostly White schools](welcoming-climate-belonging-enrollment-intent.md) — related
-- [Belonging Interventions Improve Outcomes](belonging-interventions-improve-outcomes.md) — related
+- [Brief belonging interventions raise grades or first-year completion among college students from groups that have historically progressed at lower rates, where the college gives them opportunities to belong](belonging-interventions-improve-outcomes.md) — related
 - [Sense of belonging significantly predicts intent to persist among physics and astronomy graduate students](sb-significantly-predicts-ip-physics-grad.md) — related
 - [Sense of belonging to math predicts intent to pursue math beyond other predictors](sense-of-belonging-predicts-math-intent.md) — a narrower finding that bears on this claim
 - [Belonging uncertainty before college predicted lower first-year persistence among urban charter graduates](belonging-uncertainty-predicted-charter-persistence.md) — related

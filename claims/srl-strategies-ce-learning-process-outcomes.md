@@ -81,8 +81,9 @@ Pooled three-level meta-analysis of avoidance behavior studies (k = 6 effect siz
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self Regulated Learning Predicts Achievement](self-regulated-learning-predicts-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Instructional design features of CE activities (peer interaction, feedback, self-assessments, flipped classroom) are positively associated with SRL strategies](ce-instructional-features-associated-srl.md) — related
 - [Operationalization of variables, setting, and work-relatedness of the CE activity moderate the relationships between SRL strategies and associated factors](srl-ce-moderators-operationalization-setting-work-relatedness.md) — related
 - [Metacognitive and composite SRL strategy measures show the strongest relationships with learning performance in continuing education](srl-strategy-type-performance-differences.md) — a narrower finding that bears on this claim

@@ -62,7 +62,8 @@ The review's summary of Zimmerman and Kitsantas's six-group randomized intervent
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Observational learning is more effective than no observational learning for students' motor skill learning in physical education (strong evidence)](observational-learning-improves-pe-motor-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Peer models raised self-efficacy and skill better than teacher models, but model-competence findings conflict across studies](peer-model-similarity-effects-mixed-evidence.md) — related
-- [Coping versus mastery model benefits depend on task difficulty and observers' prior success](coping-versus-mastery-models-task-difficulty.md) — related
+- [On a fractions task at which they had had few successes, children benefit more from coping models than from mastery models](coping-versus-mastery-models-task-difficulty.md) — related

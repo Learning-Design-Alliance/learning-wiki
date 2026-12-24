@@ -147,7 +147,9 @@ Open questions: how the four levels interact in real classrooms (e.g., whether p
 
 ## Related Claims
 
-- [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Content-specific feedback shows the strongest effect (g = .91); praise is moderate (g = .42); objective feedback is weak and non-significant (g = .13)](content-specific-feedback-strongest-effect-type.md) — the general claim this finding bears on, with the studies behind it
+
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](contingent-scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - Feedback at the self level (praise, trait judgments) adds little instructional value — the contrast case that defines this claim. *(page not yet created)*
 - [Assessment for learning improves achievement](../claims/assessment-for-learning-improves-achievement.md) — feedback is a core mechanism through which formative assessment acts.

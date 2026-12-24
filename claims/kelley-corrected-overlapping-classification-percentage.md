@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Corrected measures of overlapping show 33 per cent correct classification rather than the 17 per cent previously reported, and 19.5 per cent rather than 33 per cent exceeding or falling short of the adjacent grade's median"
-description: "Corrected measures of overlapping show 33 per cent correct classification rather than the 17 per cent previously reported, and 19.5 per cent rather than 33 per cent exceeding or falling short of the adjacent grade's m..."
+title: "Kelley's 1918 correction to published figures on how far school grades overlap raises the share correctly classified from 17 to 33 per cent, and lowers the share beyond the adjacent grade's median from 33 to 19.5 per cent"
+description: "Kelley's 1918 correction to published figures on how far school grades overlap raises the share correctly classified from 17 to 33 per cent, and lowers the share beyond the adjacent grade's median from 33 to 19.5 per cent"
 id: kelley-corrected-overlapping-classification-percentage
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: "?"
 ---
 
-# Corrected measures of overlapping show 33 per cent correct classification rather than the 17 per cent previously reported, and 19.5 per cent rather than 33 per cent exceeding or falling short of the adjacent grade's median
+# Kelley's 1918 correction to published figures on how far school grades overlap raises the share correctly classified from 17 to 33 per cent, and lowers the share beyond the adjacent grade's median from 33 to 19.5 per cent
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r?` · `q2`
@@ -43,6 +43,7 @@ Kelley's analytical correction applied to previously reported grade-overlapping 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Intelligence-test scores overlap substantially across non-consecutive grades, with some fourth graders scoring above the fifth-grade norm](grade-overlapping-of-point-scale-scores.md) — the general claim this finding bears on, with the studies behind it
 - [Starch's arithmetic scale shows decided grade-to-grade overlap: about 33% of any grade reach or exceed the median of the grade above, with a strong sex difference favoring boys](starch-arithmetic-scale-overlap-sex-difference.md) — related

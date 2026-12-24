@@ -43,11 +43,14 @@ Cross-sectional survey; Kolb's Learning Styles Inventory and previous-semester G
 
 ## Discussion
 
-
 ## Learner Variables
 - [Learning-Style Preferences](../learner-variables/learning-style-preferences.md) — predictor: learners reporting different styles differed here; not a test of matching instruction to style
 
 ## Related Claims
+
+- [In one study reported by a review, personality scores of students with different Kolb styles contradicted what the theory predicts](kolb-inventory-limited-validity-career-and-personality.md) — the general claim this finding bears on, with the studies behind it
+
+- [Correlational meta-analyses of learning styles and achievement average r = 0.24 but do not test or support the matching hypothesis](learning-style-achievement-correlations-r24.md) — the general claim this finding bears on, with the studies behind it
 - [Critical thinking skills are not significantly related to the academic achievement of nursing students](critical-thinking-not-related-academic-achievement-nursing.md) — related
 - [Diverging is the most common learning style among nursing students, and critical thinking does not differ across style groups](diverging-dominant-style-ct-similar-across-styles.md) — related
 - [Senior nursing students earn higher critical thinking total scores than lower-grade peers](critical-thinking-total-score-increases-educational-level.md) — related

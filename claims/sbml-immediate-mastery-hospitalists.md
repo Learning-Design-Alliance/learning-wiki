@@ -43,8 +43,9 @@ Table 2 of the cohort study reports immediate post-training performance: 19 of 1
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Proficiency-based training, including mastery learning, is effective for achieving competence in neuraxial access](proficiency-based-training-effective-neuraxial-competence.md) — the general claim this finding bears on, with the studies behind it
 - [Hospitalists report very low annual procedural volumes, limiting opportunity to maintain procedural skill](hospitalists-low-annual-procedural-volume.md) — related
 - [Most credentialed hospitalists fail to meet minimum passing standards on LP and AP simulators at baseline](hospitalists-low-baseline-procedural-competence.md) — related
 - [Self-reported procedural confidence rises immediately after SBML then declines without returning fully to baseline](procedural-confidence-rise-then-decline.md) — related

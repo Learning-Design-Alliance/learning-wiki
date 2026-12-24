@@ -63,8 +63,9 @@ Secondary analysis at the 30-day delay showed significant interleaving benefits 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A greater dose of interleaved mathematics practice produces higher final-test scores than blocked practice across more than a dozen randomized controlled studies](interleaved-practice-higher-delayed-test-scores-rcts.md) — the general claim this finding bears on, with the studies behind it
 - [At a 1-day test delay, interleaved practice yields a moderate benefit over blocked practice (d = 0.42)](interleaved-benefit-one-day-delay-d042.md) — related
 - [Interleaved practice produces higher mathematics test scores than blocked practice in a classroom experiment](interleaved-practice-higher-math-test-scores.md) — related
 - [Interleaved practice provided near immunity against forgetting over a 30-fold increase in test delay](interleaved-practice-near-immunity-forgetting.md) — related

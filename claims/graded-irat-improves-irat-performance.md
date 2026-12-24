@@ -43,8 +43,9 @@ Quasi-experimental study of medical students (N = 220) from three cohorts under 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students whose ECG examination was summative had about five times the odds of correctly identifying at least three of five diagnoses as students in other cohorts whose examination was formative](summative-assessment-increases-ecg-diagnosis-odds.md) — the general claim this finding bears on, with the studies behind it
 - [Grading the individual readiness assurance test increases medical students' downloading of pre-class materials before team-based learning sessions](graded-irat-increases-pre-class-material-downloads.md) — related
 - [iRAT performance appears to affect end-of-year examination performance in team-based learning](irat-performance-relates-to-examination-scores.md) — related
 - [Dental students in a revised TBL format and medical students in the original format performed similarly on iRAT and tRAT sessions, in a non-randomised comparison of two cohorts](tbl-formats-similar-irat-trat-performance.md) — related

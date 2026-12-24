@@ -48,7 +48,7 @@ Post-test t-test on lexical density between the OFD group (M = 0.20, SD = 0.04) 
 ## Related Claims
 - [Synchronous online forum discussion produces no statistically significant difference in lexical diversity compared with asynchronous blog writing in EFL post-test writing](ofd-blog-no-difference-lexical-diversity.md) — related
 - [Synchronous online forum discussion produces no statistically significant difference in syntactic complexity compared with asynchronous blog writing, though the OFD mean was slightly higher](ofd-blog-no-difference-syntactic-complexity.md) — related
-- [Students communicate more frequently but with lower-quality content in the synchronous chat room than in the asynchronous discussion forum](synchronous-vs-asynchronous-communication-quality.md) — related
+- [In one cohort of 164 students, chat messages differ slightly from forum posts in their share of social and cognitive process words, but not in affective words](synchronous-vs-asynchronous-communication-quality.md) — related
 - [Synchronous online discussions produce higher behavioral, emotional, and cognitive engagement than asynchronous online discussions in online math courses](synchronous-discussion-increases-engagement.md) — related
 - [Four EFL learners interviewed about synchronous online forum discussion described seven themes: positive feelings, motivation, interaction, writing-skill gains and autonomy, alongside practical challenges and a cultural issue](ofd-learner-perceptions-seven-themes.md) — related
 - [Asynchronous and synchronous e-learning produce no difference in total clinical record writing quality among speech therapy students](async-sync-no-difference-cr-total-score.md) — related

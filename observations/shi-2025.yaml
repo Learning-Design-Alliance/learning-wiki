@@ -1,0 +1,771 @@
+# Shi, Bi, Lin & Dai: learning strategies that go with less digital distraction among college students
+# in online courses. One survey, association rule mining and clustering of the rules. No intervention.
+#
+# Read from the arXiv copy (2609.04125), which is undated in its text. The DOI is the study's OSF
+# deposit (data and code), the one the wiki cites; it is not a DOI of the article.
+# Reading Table 2: the rules' outcome is HIGH distraction. The article does not say so in the table,
+# but its counts require it (241 students in one rule, against 216 in the low group), and its text
+# reads lift below 1 and negative phi as "a negative association with digital distraction". So a
+# confidence of .55 is the share of endorsers in the high group, and most endorsers of every
+# item were still in the high group (59.2% of the whole sample is).
+# The article calls all 19 rules significant by lift and phi; the chi-square p-values, recorded as
+# printed, are above .05 for several. It describes the high/low split both as by "mean values"
+# and as a "median split".
+
+schema_version: 2
+study:
+  key: shi-2025
+  citation: 'Shi, H., Bi, R., Lin, X., & Dai, Y. (2025). Decreasing digital distraction in college students:
+    Associated online learning strategies identified by unsupervised data mining approaches.'
+  doi: 10.17605/osf.io/p85s3
+  design:
+    family: observational
+    design_detail: Cross-sectional online survey, convenience sample at one university. Items were dichotomized
+      and mined for association rules (lift < 0.95, phi < 0, support at least 20%, confidence at least
+      50%), then the two-antecedent rules were clustered. Exploratory; many rules were tested and no correction
+      for multiple tests is mentioned.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-author-manuscript
+  verification: unverified
+appears_in:
+- claim: demographics-not-associated-lower-distraction
+  bearing: supports
+  anchor: shi-2025
+- claim: demographics-not-associated-lower-distraction
+  bearing: supports
+  anchor: shi-2025-2
+- claim: instructor-content-engagement-associated-lower-distraction
+  bearing: supports
+  anchor: shi-2025
+- claim: srl-strategies-associated-lower-digital-distraction
+  bearing: supports
+  anchor: shi-2025
+- claim: technical-competency-associated-lower-distraction
+  bearing: supports
+  anchor: shi-2025
+evidence_base:
+  unit: participants
+  size:
+    value: 530
+    unit: participants
+  additional_sizes:
+  - value: 764
+    unit: participants
+    note: students who completed the survey before incomplete, unengaged, incorrect or too-fast responses
+      were removed
+  population:
+    description: Full-time college students at a public university in the southeastern United States who
+      had attended at least one synchronous online course; about 91% undergraduates; 74.0% female, 24.7%
+      male; 68.9% White, 13.0% Hispanic, 6.0% Black, 4.7% Asian.
+    age_or_stage: College students, freshman to graduate
+    age:
+      unit: years
+      mean: 21.63
+      sd: 5.39
+  context:
+    setting: Synchronous online university courses, any subject; self-report on engagement strategies
+      (ESOQ), online learning readiness (OLRQ), self-regulated learning (SRLQ) and digital distraction
+      (DDQ).
+  arms:
+  - id: low-distraction-group
+    description: Students below the sample split on self-reported digital distraction. Not an assigned
+      condition.
+    size:
+      value: 216
+      unit: participants
+  - id: high-distraction-group
+    description: Students above the sample split on self-reported digital distraction. Not an assigned
+      condition.
+    size:
+      value: 314
+      unit: participants
+comparisons:
+- id: low-vs-high
+  kind: between-groups
+  index_arm: low-distraction-group
+  reference_arm: high-distraction-group
+  description: Students with low against high self-reported distraction; groups formed from the outcome,
+    not assigned.
+- id: item-association
+  kind: none
+  description: Association over the whole sample between endorsing a survey item and being in the high
+    or low distraction group.
+- id: gender-contrast
+  kind: none
+  description: Male against female students across the whole sample; not a contrast of the arms above.
+observations:
+- id: goal-setting-high-standard-phi
+  sample:
+    value: 530
+    unit: participants
+  comparison_ref: item-association
+  outcome:
+    construct: Keeping a high standard for learning (goal setting), against digital distraction
+    source_language: I keep a high standard for my learning in my online courses
+    measure: SRLQ item 3 above neutral, against the high or low group on the Digital Distraction Questionnaire
+      (4 items)
+    scale: phi coefficient
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, looking back on a synchronous online course
+  result:
+    measure_type: correlation
+    estimate: -0.167
+    p_value: <.001
+    statistic: support 0.455, confidence 0.554, lift 0.935, odds ratio 0.374
+    model: Association rule with one antecedent; chi-square test
+    interpretation: Endorsing the item went with less distraction.
+    note: Phi coefficient between endorsing the item and digital distraction; negative means less distraction.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: GS SRLQ 3 > Neutral 241 0.455 0.554 0.935 -0.167 0.374 <.001
+  source_location: Table 2
+- id: goal-setting-manage-time-phi
+  sample:
+    value: 530
+    unit: participants
+  comparison_ref: item-association
+  outcome:
+    construct: Setting goals to manage study time (goal setting), against digital distraction
+    source_language: I set goals to help me manage studying time for my online courses
+    measure: SRLQ item 4 above neutral, against the high or low group on the Digital Distraction Questionnaire
+      (4 items)
+    scale: phi coefficient
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, looking back on a synchronous online course
+  result:
+    measure_type: correlation
+    estimate: -0.127
+    p_value: '.004'
+    statistic: support 0.449, confidence 0.561, lift 0.947, odds ratio 0.505
+    model: Association rule with one antecedent; chi-square test
+    interpretation: Endorsing the item went with less distraction.
+    note: Phi coefficient between endorsing the item and digital distraction; negative means less distraction.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: GS SRLQ 4 > Neutral 238 0.449 0.561 0.947 -0.127 0.505 .004
+  source_location: Table 2
+- id: goal-setting-quality-phi
+  sample:
+    value: 530
+    unit: participants
+  comparison_ref: item-association
+  outcome:
+    construct: Not compromising the quality of work (goal setting), against digital distraction
+    source_language: I don't compromise the quality of my work because it is online
+    measure: SRLQ item 5 above neutral, against the high or low group on the Digital Distraction Questionnaire
+      (4 items)
+    scale: phi coefficient
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, looking back on a synchronous online course
+  result:
+    measure_type: correlation
+    estimate: -0.113
+    p_value: '.009'
+    statistic: support 0.406, confidence 0.558, lift 0.943, odds ratio 0.588
+    model: Association rule with one antecedent; chi-square test
+    interpretation: Endorsing the item went with less distraction.
+    note: Phi coefficient between endorsing the item and digital distraction; negative means less distraction.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: GS SRLQ 5 > Neutral 215 0.406 0.558 0.943 -0.113 0.588 .009
+  source_location: Table 2
+- id: environment-structuring-time-phi
+  sample:
+    value: 530
+    unit: participants
+  comparison_ref: item-association
+  outcome:
+    construct: Choosing a study time with few distractions (environment structuring), against digital
+      distraction
+    source_language: I choose a time with few distractions for studying for my online courses
+    measure: SRLQ item 9 above neutral, against the high or low group on the Digital Distraction Questionnaire
+      (4 items)
+    scale: phi coefficient
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, looking back on a synchronous online course
+  result:
+    measure_type: correlation
+    estimate: -0.135
+    p_value: '.002'
+    statistic: support 0.438, confidence 0.558, lift 0.941, odds ratio 0.492
+    model: Association rule with one antecedent; chi-square test
+    interpretation: Endorsing the item went with less distraction.
+    note: Phi coefficient between endorsing the item and digital distraction; negative means less distraction.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: ES SRLQ 9 > Neutral 232 0.438 0.558 0.941 -0.135 0.492 .002
+  source_location: Table 2
+- id: time-management-even-spread-phi
+  sample:
+    value: 530
+    unit: participants
+  comparison_ref: item-association
+  outcome:
+    construct: Spreading study time evenly over the week (time management), against digital distraction
+    source_language: I still try to distribute my studying time evenly across
+    measure: SRLQ item 16 above neutral, against the high or low group on the Digital Distraction Questionnaire
+      (4 items)
+    scale: phi coefficient
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, looking back on a synchronous online course
+  result:
+    measure_type: correlation
+    estimate: -0.1
+    p_value: '.021'
+    statistic: support 0.302, confidence 0.548, lift 0.925, odds ratio 0.661
+    model: Association rule with one antecedent; chi-square test
+    interpretation: Endorsing the item went with less distraction.
+    note: Phi coefficient between endorsing the item and digital distraction; negative means less distraction.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: TMTS SRLQ 16 > Neutral 160 0.302 0.548 0.925 -0.100 0.661 .021
+  source_location: Table 2
+- id: content-optional-resources-phi
+  sample:
+    value: 530
+    unit: participants
+  comparison_ref: item-association
+  outcome:
+    construct: 'Learner-content engagement: optional online resources, against digital distraction'
+    source_language: Students use optional online resources to explore topics in more depth
+    measure: ESOQ item 22 = Agree, against the high or low group on the Digital Distraction Questionnaire
+      (4 items)
+    scale: phi coefficient
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, looking back on a synchronous online course
+  result:
+    measure_type: correlation
+    estimate: -0.102
+    p_value: '.019'
+    statistic: support 0.287, confidence 0.545, lift 0.920, odds ratio 0.658
+    model: Association rule with one antecedent; chi-square test
+    interpretation: Endorsing the item went with less distraction.
+    note: Phi coefficient between endorsing the item and digital distraction; negative means less distraction.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: LC ESOQ 22 = Agree 152 0.287 0.545 0.920 -0.102 0.658 .019
+  source_location: Table 2
+- id: content-realistic-scenarios-phi
+  sample:
+    value: 530
+    unit: participants
+  comparison_ref: item-association
+  outcome:
+    construct: 'Learner-content engagement: realistic scenarios, against digital distraction'
+    source_language: Students work on realistic scenarios to apply content
+    measure: ESOQ item 28 = Agree, against the high or low group on the Digital Distraction Questionnaire
+      (4 items)
+    scale: phi coefficient
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, looking back on a synchronous online course
+  result:
+    measure_type: correlation
+    estimate: -0.113
+    p_value: '.009'
+    statistic: support 0.234, confidence 0.530, lift 0.894, odds ratio 0.629
+    model: Association rule with one antecedent; chi-square test
+    interpretation: Endorsing the item went with less distraction.
+    note: Phi coefficient between endorsing the item and digital distraction; negative means less distraction.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: LC ESOQ 28 = Agree 124 0.234 0.530 0.894 -0.113 0.629 .009
+  source_location: Table 2
+- id: instructor-course-orientation-phi
+  sample:
+    value: 530
+    unit: participants
+  comparison_ref: item-association
+  outcome:
+    construct: 'Learner-instructor engagement: course orientation, against digital distraction'
+    source_language: The instructor creates a course orientation for students
+    measure: ESOQ item 14 = Agree, against the high or low group on the Digital Distraction Questionnaire
+      (4 items)
+    scale: phi coefficient
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, looking back on a synchronous online course
+  result:
+    measure_type: correlation
+    estimate: -0.069
+    p_value: '.111'
+    statistic: support 0.217, confidence 0.550, lift 0.929, odds ratio 0.750
+    model: Association rule with one antecedent; chi-square test
+    interpretation: The chi-square test did not reach p < .05, although the article lists it among its
+      significant rules.
+    note: Phi coefficient between endorsing the item and digital distraction; negative means less distraction.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: LI ESOQ 14 = Agree 115 0.217 0.550 0.929 -0.069 0.750 .111
+  source_location: Table 2
+- id: instructor-reflection-phi
+  sample:
+    value: 530
+    unit: participants
+  comparison_ref: item-association
+  outcome:
+    construct: 'Learner-instructor engagement: opportunity to reflect, against digital distraction'
+    source_language: The instructor provides students with an opportunity to reflect
+    measure: ESOQ item 18 = Agree, against the high or low group on the Digital Distraction Questionnaire
+      (4 items)
+    scale: phi coefficient
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, looking back on a synchronous online course
+  result:
+    measure_type: correlation
+    estimate: -0.055
+    p_value: '.201'
+    statistic: support 0.217, confidence 0.558, lift 0.942, odds ratio 0.794
+    model: Association rule with one antecedent; chi-square test
+    interpretation: The chi-square test did not reach p < .05, although the article lists it among its
+      significant rules.
+    note: Phi coefficient between endorsing the item and digital distraction; negative means less distraction.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: LI ESOQ 18 = Agree 115 0.217 0.558 0.942 -0.055 0.794 .201
+  source_location: Table 2
+- id: instructor-synchronous-features-phi
+  sample:
+    value: 530
+    unit: participants
+  comparison_ref: item-association
+  outcome:
+    construct: 'Learner-instructor engagement: interactive features in synchronous sessions, against digital
+      distraction'
+    source_language: The instructor uses various features in synchronous sessions to interact with students
+    measure: ESOQ item 20 = Agree, against the high or low group on the Digital Distraction Questionnaire
+      (4 items)
+    scale: phi coefficient
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, looking back on a synchronous online course
+  result:
+    measure_type: correlation
+    estimate: -0.078
+    p_value: '.071'
+    statistic: support 0.204, confidence 0.543, lift 0.916, odds ratio 0.720
+    model: Association rule with one antecedent; chi-square test
+    interpretation: The chi-square test did not reach p < .05, although the article lists it among its
+      significant rules.
+    note: Phi coefficient between endorsing the item and digital distraction; negative means less distraction.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: LI ESOQ 20 = Agree 108 0.204 0.543 0.916 -0.078 0.720 .071
+  source_location: Table 2
+- id: technical-confidence-phi
+  sample:
+    value: 530
+    unit: participants
+  comparison_ref: item-association
+  outcome:
+    construct: 'Technical competency: confidence using computer technologies, against digital distraction'
+    source_language: I have a sense of self-confidence in using computer technologies for specific tasks
+    measure: OLRQ item 1 = Agree, against the high or low group on the Digital Distraction Questionnaire
+      (4 items)
+    scale: phi coefficient
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, looking back on a synchronous online course
+  result:
+    measure_type: correlation
+    estimate: -0.072
+    p_value: '.098'
+    statistic: support 0.283, confidence 0.558, lift 0.941, odds ratio 0.746
+    model: Association rule with one antecedent; chi-square test
+    interpretation: The chi-square test did not reach p < .05, although the article lists it among its
+      significant rules.
+    note: Phi coefficient between endorsing the item and digital distraction; negative means less distraction.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: TC OLRQ 1 = Agree 150 0.283 0.558 0.941 -0.072 0.746 .098
+  source_location: Table 2
+- id: confidence-informing-instructor-phi
+  sample:
+    value: 530
+    unit: participants
+  comparison_ref: item-association
+  outcome:
+    construct: 'Social competency with instructor: informing the instructor in time, against digital distraction'
+    source_language: I am confident that I can timely inform the instructor when unexpected situations
+      arise
+    measure: OLRQ item 10 above neutral, against the high or low group on the Digital Distraction Questionnaire
+      (4 items)
+    scale: phi coefficient
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, looking back on a synchronous online course
+  result:
+    measure_type: correlation
+    estimate: -0.114
+    p_value: .009 (printed "009")
+    statistic: support 0.421, confidence 0.560, lift 0.946, odds ratio 0.574
+    model: Association rule with one antecedent; chi-square test
+    interpretation: Endorsing the item went with less distraction.
+    note: Phi coefficient between endorsing the item and digital distraction; negative means less distraction.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: SCI OLRQ 10 > Neutral 223 0.421 0.560 0.946 -0.114 0.574 009
+  source_location: Table 2
+- id: not-sharing-problems-with-classmates-phi
+  sample:
+    value: 530
+    unit: participants
+  comparison_ref: item-association
+  outcome:
+    construct: 'Peer help-seeking: NOT sharing problems with classmates online, against digital distraction'
+    source_language: I share my problems with my classmates online so we know what we are struggling with
+      and how to solve our problems
+    measure: SRLQ item 18 below neutral, against the high or low group on the Digital Distraction Questionnaire
+      (4 items)
+    scale: phi coefficient
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, looking back on a synchronous online course
+  result:
+    measure_type: correlation
+    estimate: -0.129
+    p_value: '.003'
+    statistic: support 0.268, confidence 0.530, lift 0.894, odds ratio 0.590
+    model: Association rule with one antecedent; chi-square test
+    interpretation: Disagreeing with the item (sharing problems with classmates) went with less distraction.
+    note: Phi coefficient between endorsing the item and digital distraction; negative means less distraction.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: HS SRLQ 18 < Neutral 142 0.268 0.530 0.894 -0.129 0.590 .003
+  source_location: Table 2
+- id: high-standard-plus-quiet-time-phi
+  sample:
+    value: 530
+    unit: participants
+  comparison_ref: item-association
+  outcome:
+    construct: Keeping a high standard and choosing a study time with few distractions, both, against
+      digital distraction
+    source_language: 'rules with two antecedents: goal setting and environment structuring'
+    measure: SRLQ items 3 and 9 both above neutral, against the high or low distraction group
+    scale: phi coefficient
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, looking back on a synchronous online course
+  result:
+    measure_type: correlation
+    estimate: -0.194
+    statistic: support 0.370, confidence 0.530, lift 0.894, odds ratio 0.401
+    model: Association rule with two antecedents
+    note: No p-value is printed for the two-antecedent rules. One of 42 such rules.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: GS + ES SRLQ 3>Neutral SRLQ 9>Neutral 196 0.370 0.530 0.894 -0.194 0.401
+  source_location: Appendix A (two-antecedent rules)
+- id: demographics-no-rules
+  sample:
+    value: 530
+    unit: participants
+  comparison_ref: item-association
+  outcome:
+    construct: Demographic characteristics as part of a low-distraction profile
+    source_language: student demographic characteristics (i.e., gender, age, race) and majors
+    measure: Association rule mining with support > .20 and confidence > .50
+    scale: rules found
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, looking back on a synchronous online course
+  result:
+    measure_type: other
+    interpretation: No significant rule included gender, age, race or major, with one antecedent or with
+      two.
+    note: The article reports the absence of rules under its thresholds, not a test of equivalence.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: We found no significant rules that included student demographic characteristics (i.e.,
+    gender, age, race) and majors
+  source_location: Results, Step 1
+- id: gender-difference
+  sample:
+    value: 530
+    unit: participants
+  comparison_ref: gender-contrast
+  outcome:
+    construct: Self-reported digital distraction in online classes
+    source_language: digital distraction
+    measure: Digital Distraction Questionnaire, 4 items (reliability .814), split into high and low at
+      the sample average
+    scale: high vs low digital distraction group
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, looking back on a synchronous online course
+  result:
+    measure_type: other
+    statistic: t = 0.86
+    p_value: '.39'
+    model: Independent samples t-test, male vs female students
+    interpretation: No significant difference in digital distraction between male and female students.
+    note: Group means and degrees of freedom are not printed. Table 1 separately gives chi-square = 0.01
+      (1), p = .935, for gender by distraction group.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: 131 men and 392 women are listed in Table 1; the n of the test is not printed.
+  source_quote: an independent samples t-test indicated that no significant difference in digital distraction
+    between male and female students (t = 0.86, p = .39)
+  source_location: Participants
+- id: age-by-group
+  sample:
+    value: 530
+    unit: participants
+  comparison_ref: low-vs-high
+  outcome:
+    construct: Age by digital distraction group
+    source_language: age
+    measure: Self-report in the survey
+    scale: as reported
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, looking back on a synchronous online course
+  result:
+    measure_type: other
+    statistic: t(528) = 1.52
+    p_value: '.130'
+    descriptives: low 22.06 (SD 6.32) vs high 21.33 (SD 4.64) years
+    interpretation: No significant difference between the low and high distraction groups.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Age in years, Mean (SD) 21.63 (5.39) 22.06 (6.32) 21.33 (4.64) 1.52 (528) .130
+  source_location: Table 1
+- id: race-by-group
+  sample:
+    value: 530
+    unit: participants
+  comparison_ref: low-vs-high
+  outcome:
+    construct: Race by digital distraction group
+    source_language: race
+    measure: Self-report in the survey
+    scale: as reported
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, looking back on a synchronous online course
+  result:
+    measure_type: other
+    statistic: chi-square = 11.66 (df 7)
+    p_value: '.112'
+    descriptives: White 73.1% of the low group, 65.9% of the high group
+    interpretation: No significant difference between the low and high distraction groups.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Race, N (%)    11.66 (7) .112
+  source_location: Table 1
+- id: major-by-group
+  sample:
+    value: 530
+    unit: participants
+  comparison_ref: low-vs-high
+  outcome:
+    construct: Major by digital distraction group
+    source_language: major
+    measure: Self-report in the survey
+    scale: as reported
+    direction: contextual
+    role: learner-characteristic
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: single survey, looking back on a synchronous online course
+  result:
+    measure_type: other
+    statistic: chi-square = 1.18 (df 6)
+    p_value: '.978'
+    descriptives: seven groups of majors
+    interpretation: No significant difference between the low and high distraction groups.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Major, N (%)    1.18 (6) .978
+  source_location: Table 1
+not_yet_extracted:
+- 'Table 2 rules not recorded: OLRQ 11 (phi -0.077, p = .077), OLRQ 12 and 13 below neutral (-0.069, -0.057),
+  SRLQ 1 (-0.082), SRLQ 10 (-0.063), SRLQ 17 below neutral (-0.081).'
+- The other 41 two-antecedent rules, and their four clusters (structured environment and instructor interaction;
+  learner-content engagement; reduced peer reliance; disciplined time management).
+- 'Supplementary analysis of the lowest (174) against the highest (150) distraction students: nine of
+  the same rules. Its table prints figures identical to the main table, including counts too large for
+  those subgroups, so it is not recorded.'
+- Scale reliabilities (DDQ .814; SRLQ subscales .637 to .858) and confirmatory factor analyses.

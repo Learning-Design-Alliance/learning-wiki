@@ -45,5 +45,7 @@ Post hoc pairwise comparison t-tests on adjusted posttest means in the quasi-exp
 Problems in the article itself, found on checking this page against it: The text transposes the adjusted means of the during- and after-reading groups (the tables give during 70.32 and after 74.11 for microbiology, and likewise for literacy and motivation), so quoted sentences show the "better" group with the lower mean; the pretest statistics are impossible as printed (F(1,201) = 13.56 with p > 0.18), and the Table 8 correlations are too close to differ significantly at these group sizes.
 
 ## Related Claims
+
+- [In a meta-analysis of scaffolding, motivation scaffolds were the only type whose effect on learning was not significantly greater than zero](scaffolding-design-features-no-moderation.md) — the general claim this finding bears on, with the studies behind it
 - [Before-reading metamotivational scaffolding produced the highest self-reported motivational regulation on the total score and the same ordering emerged for all eight management strategies](bef-scaffolding-best-motivational-regulation.md) — related
 - [Before-reading metamotivational scaffolding produced the highest general science literacy on the total score and the same ordering emerged for all five literacy components](bef-scaffolding-best-science-literacy.md) — related

@@ -46,4 +46,4 @@ Theoretical argument within the TSMS model (Assumption 6), not an empirical test
 
 ## Related Claims
 - [The TSMS model assumes metacognitive feelings of rightness (FOR) and difficulty (FOD) shape task-related self-efficacy, value, and cost evaluations](for-fod-shape-task-motivational-evaluations.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on

@@ -42,7 +42,7 @@ The article's discussion aligns with professional societies and guidelines "reco
 ## Claims
 
 - [Cup application accuracy relative to the flexion point at 4–8 weeks remained significantly improved over baseline only in the practice-based group](../claims/cup-placement-retained-practice-based-only.md) [+W]
-- [Skill retention 4–8 weeks after VAD training is superior after practice-based training: theory-trained participants deteriorated significantly while practice-trained participants remained stable](../claims/practice-based-vad-training-superior-retention.md) [+W]
+- [Maternity staff whose hands-on vacuum-delivery practice was instructed one-to-one kept their skills 4-8 weeks later, while those who practised on their own after the same presentation deteriorated significantly](../claims/practice-based-vad-training-superior-retention.md) [+W]
 - [Procedure-specific skill decay after 4–8 weeks differs by training type: theory-based training lost cup placement, traction direction, examination and oxytocin-assessment skills, while practice-based training lost only perineum protection](../claims/procedure-specific-skill-decay-pattern.md) [+W]
 
 ## Related Patterns

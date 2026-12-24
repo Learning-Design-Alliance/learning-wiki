@@ -43,8 +43,9 @@ Three-level meta-analysis of 215 effect sizes from 66 studies comparing SA inter
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Metacognitive strategy instruction, which includes comprehension monitoring, improves academic performance by a medium amount, and in one non-randomised study comprehension-monitoring training raised low achievers' reading scores](self-monitoring-comprehension-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Peer-assessment interventions significantly improve academic performance compared with control conditions (g = 0.613)](pa-intervention-improves-academic-performance.md) — related
 - [Combined SA+PA (mixed) interventions significantly improve academic performance (g = 0.448) but less than either intervention alone](mixed-sa-pa-intervention-effect.md) — related
 - [No statistically significant difference between the effects of SA and PA interventions when compared within the same studies](sa-vs-pa-no-significant-difference.md) — related

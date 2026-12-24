@@ -45,7 +45,7 @@ Sensitivity analyses of the examination-score dataset across four categories of 
 
 ## Related Claims
 
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Active learning's performance benefits hold across all STEM disciplines](active-learning-benefits-hold-across-stem-disciplines.md) — related
 - [The flipped classroom effect is robust to research design and controls for student and instructor equivalence](flipped-effect-robust-to-design-and-equivalence-controls.md) — related
 - [No significant effect size differences were found for subject discipline, literature sources, year of publication, meta-analytic quality, or instructor equivalence](flipped-classroom-non-significant-moderators.md) — related

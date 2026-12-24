@@ -43,8 +43,11 @@ Longitudinal cluster randomized trial in which 30 schools were assigned to treat
 
 ## Discussion
 
-
 ## Related Claims
+
+- [An article on STEAM teaching cites, through another paper, a meta-analysis of 30 studies (Hartzler, 2000) as evidence that integrated instruction raises student achievement, and gives no effect size](hartzler-2000-meta-analysis-integrated-instruction-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [Integrated literacy and content-area instruction significantly improves comprehension, including on standardized measures (g = 0.40 overall; g = 0.25 standardized)](integrated-instruction-comprehension-g-040.md) — the general claim this finding bears on, with the studies behind it
 - [Grade 1 thematic lessons plus summer wide reading reduced summer losses on domain-general reading relative to control](more-grade1-summer-smaller-reading-losses.md) — related
 - [Treatment teachers reported providing more incidental exposure to target vocabulary than control teachers (ES = .54)](treatment-teachers-more-incidental-exposure.md) — related
 - [Grade 1 and Grade 2 domain-specific vocabulary knowledge explained 69% of the MORE intervention's treatment effect on Grade 2 domain-specific reading comprehension](vocabulary-mediation-69-percent-treatment-effect.md) — related

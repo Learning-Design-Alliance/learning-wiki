@@ -43,6 +43,7 @@ The article's review section on context-based science education reports, citing 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In controlled studies from Turkish theses, students taught through context-based learning achieve more than control groups (g = 0.97)](cbl-positive-overall-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Programs partnering scientists with classrooms improve student motivation, questioning, content knowledge and attitudes toward science](scientist-classroom-partnership-benefits.md) — related

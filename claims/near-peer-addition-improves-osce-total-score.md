@@ -44,7 +44,10 @@ Randomised trial with blinded outcome assessment at Technische Universität Mün
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Face-to-face peer-led learning is associated with higher achievement in college courses than comparison conditions without it, with an average effect of g = 0.36 across 28 studies](pll-moderate-positive-effect-cognitive-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [Peer Tutoring Improves Achievement](peer-tutoring-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Candidates receiving additional musculoskeletal training (lectures, workshops, video, spaced education, or SCIM) scored higher or similar on OSCEs compared with controls](additional-msk-training-osce-higher-or-similar.md) — a broader claim this one bears on
 - [A video-based, student tutor-led ultrasound course yields OSCE total scores comparable to a faculty staff-led course without media support](vist-osce-total-score-comparable-to-faculty-course.md) — related

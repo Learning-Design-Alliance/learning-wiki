@@ -43,11 +43,12 @@ Regression-based mediation (PROCESS) with cognitive load as mediator between Too
 
 ## Discussion
 
-
 ## Learner Variables
 - [Working Memory](../learner-variables/working-memory.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Higher extraneous cognitive load predicted lower post-test scores after controlling for prior knowledge](extraneous-load-predicts-lower-post-test.md) — the general claim this finding bears on, with the studies behind it
 - [Learners using annotations perceive lower cognitive load than learners using hyperlinks](annotations-lower-cognitive-load-than-hyperlinks.md) — related
 - [The effect of tool type on hypervideo product quality is partially mediated by performing fewer macro-actions](macro-actions-mediate-tool-effect-on-product-quality.md) — related
 - [Affect, motivation, and cognitive load did not mediate the relationship between error condition and CVS learning](no-mediation-affect-motivation-cognitive-load.md) — related

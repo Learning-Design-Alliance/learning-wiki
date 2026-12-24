@@ -45,6 +45,8 @@ Quasi-experimental nonequivalent-control group study of two classes of 33 third 
 Problems in the article itself, found on checking this page against it: Participants section gives 18 boys and 15 girls per class; Table 5 gives 17 and 16.
 
 ## Related Claims
+
+- [The review reports that students learning with serious games often perform better on content knowledge assessments than those in traditional settings](serious-games-better-content-knowledge-than-traditional.md) — the general claim this finding bears on, with the studies behind it
 - [Third graders taught nutrition with computer games rated their food and drink habits slightly higher than a class taught with PowerPoint](game-based-instruction-improves-food-drink-habits.md) — related
 - [Published studies of homemade PowerPoint games show no significant performance difference between game-creating and control groups](ppt-games-no-performance-difference-studies.md) — reports the opposite
 - [Anesthesiology residents' anesthetic-drug knowledge scores rose significantly from pretest to posttest around a card-game session, in a single-group study with no control group](card-game-improves-anesthesiology-resident-pharmacology-knowledge.md) — a narrower finding that bears on this claim

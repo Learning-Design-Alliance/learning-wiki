@@ -42,8 +42,9 @@ Simple-effect analysis on Untrained (transfer) material in the same repeated-mea
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Vocabulary instruction increases knowledge of taught words but shows limited transfer to untaught words or general reading comprehension](vocabulary-instruction-limited-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [After a year of Chinese study, CFL learners chose the right unfamiliar character in a sentence cloze about half the time (chance 25%) before any radical lesson, which the authors attribute to implicit radical knowledge](one-year-cfl-learners-above-chance-radical-inference.md) — related
 - [The teaching effect on trained radicals was larger than the transfer effect on untaught radicals](teaching-effect-exceeds-transfer-effect-cloze.md) — related
 - [After a 90-minute "old-for-new" semantic radical lesson, CFL learners inferred unfamiliar characters containing the taught radicals more accurately than before it, while a control group did not change significantly](semantic-radical-teaching-trained-inference-gain.md) — related

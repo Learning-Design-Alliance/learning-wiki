@@ -88,5 +88,4 @@ Experiment 2 analogy and inference results: only a trend toward a window effect 
 - [Argument writing tasks produce better understanding of multi-source web text than narrative or essay writing on transformed sentences, inference verification, and critical analogy measures](argument-writing-better-understanding-than-narrative-essay.md) — related
 - [In Experiment 1, the two-window/argument condition with instructions outperformed single-window/narrative writing on all measures, but only when students were given specific instructions](two-window-instructions-argument-outperformed-exp1.md) — related
 - [Writing from multiple web sources produced more transformed and causal essays than writing from a textbook chapter (Experiment 1)](multiple-web-sources-transformed-causal-essays.md) — related
-- [Argument writing tasks produce better understanding of electronic text than narrative or essay writing](argument-writing-task-better-understanding-electronic-text.md) — related
 - [Two-window browser with explicit instructions improved understanding in history but not clearly in science](two-window-browser-instructions-history-not-science.md) — related

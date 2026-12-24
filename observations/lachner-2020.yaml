@@ -1,0 +1,1077 @@
+# Lachner, Backfisch, Hoogerheide, van Gog & Renkl (2020): explaining to a fictitious
+# fellow student between two study phases against after them, and against retrieval
+# practice. Two laboratory experiments with German university students, in one record.
+#
+# The two samples are separate people, so evidence_base counts two studies and gives each
+# experiment's N beside it; every arm and observation is prefixed exp1 or exp2.
+#
+# `family: other`: Experiment 1 says students were randomly assigned to conditions.
+# Experiment 2 says only that they "were either assigned to" the four conditions (its
+# procedure is described as identical to Experiment 1), so one randomised label is not
+# given to the whole record.
+#
+# Experiment 2's conceptual result is ONE planned contrast over all four conditions
+# (weights 2, 1, -1, -2). It is not a main effect of timing and not a pairwise test.
+#
+# Read from the authors' accepted manuscript on OSF, which says it is not the copy of
+# record. It writes partial eta squared as "ηp 2". It prints .021 for both MANOVA main
+# effects of Experiment 2 although their F values differ, kept in notes as printed.
+
+schema_version: 2
+study:
+  key: lachner-2020
+  citation: Lachner, A., Backfisch, I., Hoogerheide, V., van Gog, T., & Renkl, A. (2020). Timing matters!
+    Explaining between study phases enhances students’ learning. Journal of Educational Psychology, 112(4),
+    841–853.
+  doi: 10.1037/edu0000396
+  design:
+    family: other
+    design_detail: 'Two between-subjects laboratory experiments. Experiment 1: three conditions, randomly
+      assigned (in-between explaining, after-study explaining, oral retrieval practice after study). Experiment
+      2: 2 x 2 factorial, timing (in-between, after-study) by activity (explaining, written retrieval
+      practice); the article does not say how students were assigned. Planned contrasts with prior knowledge
+      as covariate.'
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-author-manuscript
+  verification: unverified
+appears_in:
+- claim: explaining-no-better-than-oral-retrieval-practice-exp1
+  bearing: supports
+  anchor: lachner-2020
+- claim: in-between-activities-raise-mental-effort-second-text-unit
+  bearing: supports
+  anchor: lachner-2020
+- claim: in-between-explaining-beats-after-study-explaining-conceptual-knowledge
+  bearing: supports
+  anchor: lachner-2020
+- claim: in-between-explaining-increases-monitoring-activities
+  bearing: supports
+  anchor: lachner-2020
+- claim: monitoring-metacomprehension-serial-mediation-explaining-timing
+  bearing: supports
+  anchor: lachner-2020
+- claim: no-transfer-effects-explaining-timing
+  bearing: supports
+  anchor: lachner-2020
+- claim: no-transfer-effects-explaining-timing
+  bearing: supports
+  anchor: lachner-2020-2
+evidence_base:
+  unit: studies
+  size:
+    value: 2
+    unit: studies
+  additional_sizes:
+  - value: 91
+    unit: participants
+    note: Experiment 1, final sample; 99 took part and 8 were excluded
+  - value: 126
+    unit: participants
+    note: Experiment 2, final sample, a separate sample; 132 took part and 6 were excluded
+  - value: 89
+    unit: participants
+    note: Experiment 1, with a usable recording of the learning activity
+  population:
+    description: 'Students from non-technical study programmes of a German university. Experiment 1: 20
+      of 91 male, 69 in humanities or social programmes and 22 in science without an engineering focus.
+      Experiment 2: 79.37% female, 66.46% in humanities. All final participants were native speakers of
+      German. Paid 12 euros.'
+    age_or_stage: University students. Experiment 1 mean age 24.76 (SD 7.74), in their sixth semester
+      on average; Experiment 2 mean age 23.24 (SD 3.17).
+    age:
+      unit: years
+      mean: 24.76
+      sd: 7.74
+      note: Experiment 1; Experiment 2 prints a mean of 23.24 and SD of 3.17
+  context:
+    setting: Laboratory session of 1.5 hours in sound-proof cubicles, on a tablet computer, with time
+      on each task fixed.
+    subject: 'Four-stroke combustion engines: an adapted German Wikipedia article of 2,048 words in two
+      units, general principles first and then the gasoline and diesel engines as examples'
+  arms:
+  - id: exp1-in-between-explaining
+    description: Read text unit 1, recorded a video explanation of it for a fictitious fellow student,
+      then read text unit 2.
+    size:
+      value: 32
+      unit: participants
+    elements:
+    - term: explaining to a fictitious other between study phases
+      anchors:
+      - strategies/learning-by-teaching
+    dose:
+      amount: 15
+      unit: minutes
+      detail: one learning activity; the two text units were read for 10 minutes each
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+  - id: exp1-after-study-explaining
+    description: Read both text units, then recorded a video explanation of the text for a fictitious
+      fellow student.
+    size:
+      value: 30
+      unit: participants
+    elements:
+    - term: explaining to a fictitious other after study
+      anchors:
+      - strategies/learning-by-teaching
+    dose:
+      amount: 15
+      unit: minutes
+      detail: one learning activity; the two text units were read for 10 minutes each
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+  - id: exp1-oral-retrieval
+    description: Read both text units, then freely recalled the text aloud, recorded.
+    size:
+      value: 29
+      unit: participants
+    elements:
+    - term: oral free recall after study
+      anchors:
+      - principles/retrieval-practice
+    dose:
+      amount: 15
+      unit: minutes
+      detail: one learning activity; the two text units were read for 10 minutes each
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+  - id: exp2-in-between-explaining
+    description: 'As in Experiment 1: explained on video between the two text units.'
+    size:
+      value: 34
+      unit: participants
+    elements:
+    - term: explaining to a fictitious other between study phases
+      anchors:
+      - strategies/learning-by-teaching
+    dose:
+      amount: 15
+      unit: minutes
+      detail: one learning activity; the two text units were read for 10 minutes each
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+  - id: exp2-in-between-written-retrieval
+    description: Read text unit 1, wrote down everything remembered on a sheet, then read text unit 2.
+    size:
+      value: 30
+      unit: participants
+    elements:
+    - term: written free recall between study phases
+      anchors:
+      - principles/retrieval-practice
+    dose:
+      amount: 15
+      unit: minutes
+      detail: one learning activity; the two text units were read for 10 minutes each
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+  - id: exp2-after-study-explaining
+    description: 'As in Experiment 1: explained on video after both text units.'
+    size:
+      value: 29
+      unit: participants
+    elements:
+    - term: explaining to a fictitious other after study
+      anchors:
+      - strategies/learning-by-teaching
+    dose:
+      amount: 15
+      unit: minutes
+      detail: one learning activity; the two text units were read for 10 minutes each
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+  - id: exp2-after-study-written-retrieval
+    description: Read both text units, then wrote down everything remembered on a sheet.
+    size:
+      value: 33
+      unit: participants
+    elements:
+    - term: written free recall after study
+      anchors:
+      - principles/retrieval-practice
+    dose:
+      amount: 15
+      unit: minutes
+      detail: one learning activity; the two text units were read for 10 minutes each
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+comparisons:
+- id: exp1-in-between-vs-after
+  kind: between-groups
+  index_arm: exp1-in-between-explaining
+  reference_arm: exp1-after-study-explaining
+  contrast:
+    method: planned contrast
+    note: in-between explaining 1, after-study explaining -1, retrieval practice 0
+  description: 'Experiment 1: explaining between the text units against explaining after both. In-between
+    explainers had read only the first unit when they explained.'
+- id: exp1-explaining-vs-retrieval
+  kind: between-groups
+  index_arm:
+  - exp1-in-between-explaining
+  - exp1-after-study-explaining
+  reference_arm: exp1-oral-retrieval
+  contrast:
+    method: planned contrast
+    note: in-between explaining 1, after-study explaining 1, retrieval practice -2
+  description: 'Experiment 1: both explaining conditions against oral retrieval practice after study.'
+- id: exp1-all-three
+  kind: between-groups
+  index_arm:
+  - exp1-in-between-explaining
+  - exp1-after-study-explaining
+  reference_arm: exp1-oral-retrieval
+  description: 'Experiment 1: omnibus test across the three conditions; no contrast weights.'
+- id: exp2-in-between-vs-after
+  kind: between-groups
+  index_arm:
+  - exp2-in-between-explaining
+  - exp2-in-between-written-retrieval
+  reference_arm:
+  - exp2-after-study-explaining
+  - exp2-after-study-written-retrieval
+  description: 'Experiment 2: main effect of timing over both activities.'
+- id: exp2-cascaded-trend
+  kind: between-groups
+  index_arm:
+  - exp2-in-between-explaining
+  - exp2-in-between-written-retrieval
+  reference_arm:
+  - exp2-after-study-explaining
+  - exp2-after-study-written-retrieval
+  contrast:
+    method: planned contrast, cascaded trend
+    note: in-between explaining 2, in-between retrieval 1, after-study explaining -1, after-study retrieval
+      -2
+  description: 'Experiment 2: the predicted ordering of all four conditions, tested as one contrast.'
+- id: test-properties
+  kind: none
+  description: Reliability of the knowledge tests; no contrast.
+observations:
+- id: exp1-conceptual-in-between-vs-after
+  sample:
+    value: 91
+    unit: participants
+  comparison_ref: exp1-in-between-vs-after
+  outcome:
+    construct: Conceptual knowledge of internal combustion engines
+    source_language: conceptual knowledge
+    measure: Eight open-answer questions, two points each (maximum 16), the same test as the pretest with
+      question order randomised
+    scale: proportion of the maximum score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest in the same session, directly after the learning phase
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.063
+    statistic: F(1, 87) = 5.88
+    p_value: '.017'
+    model: Contrast analysis with prior knowledge as covariate; weights in-between 1, after-study -1,
+      retrieval 0
+    descriptives: in-between .61 (SD .19), after-study .51 (SD .28), oral retrieval .52 (SD .22)
+    interpretation: In-between explaining higher than after-study explaining; a medium effect on the thresholds
+      the authors state (.06 to .14).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: the in-between-contrast was significant, F(1, 87) = 5.88, p = .017, ηp 2  = .063, indicating
+    that in-between explaining was more beneficial than after-study explaining
+  source_location: Experiment 1, Results, Learning-outcome hypotheses
+- id: exp1-conceptual-explaining-vs-retrieval
+  sample:
+    value: 91
+    unit: participants
+  comparison_ref: exp1-explaining-vs-retrieval
+  outcome:
+    construct: Conceptual knowledge of internal combustion engines
+    source_language: conceptual knowledge
+    measure: Eight open-answer questions, two points each (maximum 16), the same test as the pretest with
+      question order randomised
+    scale: proportion of the maximum score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest in the same session, directly after the learning phase
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.005
+    statistic: F(1, 87) = 0.47
+    p_value: '.496'
+    model: Contrast analysis with prior knowledge as covariate; weights in-between 1, after-study 1, retrieval
+      -2
+    interpretation: Not significant. The authors read this as explaining being as effective as oral retrieval
+      practice; no equivalence test is reported.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: the explaining-contrast was not significant, F(1, 87) = 0.47, p = .496, ηp 2  = .005,
+    suggesting that explaining was as effective as retrieval practice.
+  source_location: Experiment 1, Results, Learning-outcome hypotheses
+- id: exp1-transfer-in-between-vs-after
+  sample:
+    value: 91
+    unit: participants
+  comparison_ref: exp1-in-between-vs-after
+  outcome:
+    construct: Transfer to other combustion engines
+    source_language: transfer
+    measure: Two open questions applying the principles to a gas turbine and a two-stroke engine
+    scale: proportion of the maximum score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest in the same session, directly after the learning phase
+  result:
+    measure_type: other
+    statistic: F < 1
+    model: Contrast analysis with prior knowledge as covariate
+    descriptives: in-between .27 (SD .16), after-study .29 (SD .16), oral retrieval .29 (SD .15)
+    interpretation: Not significant; transfer was very low in all three conditions.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The transfer test has two items and a Cronbach’s alpha of .45.
+  source_quote: none of the contrasts were significant (F < 1), indicating that students showed similar
+    (and very low) transfer performance across all experimental conditions
+  source_location: Experiment 1, Results, Learning-outcome hypotheses
+- id: exp1-transfer-explaining-vs-retrieval
+  sample:
+    value: 91
+    unit: participants
+  comparison_ref: exp1-explaining-vs-retrieval
+  outcome:
+    construct: Transfer to other combustion engines
+    source_language: transfer
+    measure: Two open questions applying the principles to a gas turbine and a two-stroke engine
+    scale: proportion of the maximum score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest in the same session, directly after the learning phase
+  result:
+    measure_type: other
+    statistic: F < 1
+    model: Contrast analysis with prior knowledge as covariate
+    descriptives: in-between .27 (SD .16), after-study .29 (SD .16), oral retrieval .29 (SD .15)
+    interpretation: Not significant; transfer was very low in all three conditions.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The transfer test has two items and a Cronbach’s alpha of .45.
+  source_quote: none of the contrasts were significant (F < 1), indicating that students showed similar
+    (and very low) transfer performance across all experimental conditions
+  source_location: Experiment 1, Results, Learning-outcome hypotheses
+- id: exp1-metacomprehension-in-between-vs-after
+  sample:
+    value: 91
+    unit: participants
+  comparison_ref: exp1-in-between-vs-after
+  outcome:
+    construct: Absolute metacomprehension accuracy
+    source_language: absolute accuracy of students’ final metacomprehension judgments
+    measure: Absolute difference between the final judgment of learning (0 to 16 points) and the posttest
+      score
+    scale: 0 = completely accurate to 1 = completely inaccurate
+    direction: lower-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: final judgment of learning, after the entire learning phase
+  result:
+    measure_type: other
+    statistic: F < 1
+    model: Contrast analysis with judgments made during the reading phase as covariate
+    descriptives: in-between .22 (SD .18), after-study .21 (SD .14), oral retrieval .16 (SD .11); signed
+      bias -.17 (SD .24), -.01 (SD .26), -.11 (SD .16)
+    interpretation: Not significant; nor was the contrast of explaining against retrieval practice. Students
+      on the whole underestimated their comprehension.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: showed that neither the explaining-contrast, nor the in-between- contrast was statistically
+    significant (F < 1), indicating that students’ mean accuracy did not statistically differ across conditions
+  source_location: Experiment 1, Results, Metacomprehension-accuracy hypotheses
+- id: exp1-monitoring-in-between-vs-after
+  sample:
+    value: 89
+    unit: participants
+  comparison_ref: exp1-in-between-vs-after
+  outcome:
+    construct: Monitoring of understanding during the learning activity
+    source_language: monitoring activities
+    measure: Share of idea units in the transcribed explanation or think-aloud recall in which the student
+      expressed understanding or non-understanding
+    scale: proportion of idea units
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the learning activity
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.071
+    statistic: F(1, 86) = 6.57
+    p_value: '.012'
+    model: Contrast analysis; weights in-between 1, after-study -1, retrieval 0
+    descriptives: in-between .16 (SD .14), after-study .07 (SD .12), oral retrieval .16 (SD .15)
+    note: The oral retrieval group, which recalled after study, has the same printed mean as the in-between
+      explainers.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Two recordings were lost, one from the in-between explaining and one from the retrieval
+    practice condition.
+  source_quote: the test of the contrast was significant, F(1, 86) = 6.57, p = .012, ηp 2  = .071, indicating
+    that in-between explaining triggered students to engage in more monitoring of potential knowledge
+    gaps in early stages of their study phases than after-study explaining.
+  source_location: Experiment 1, Results, Process hypotheses
+- id: exp1-inferences-explaining-vs-retrieval
+  sample:
+    value: 89
+    unit: participants
+  comparison_ref: exp1-explaining-vs-retrieval
+  outcome:
+    construct: Inferential processes during the learning activity
+    source_language: inferential processes
+    measure: Share of idea units relating different passages of the text
+    scale: proportion of idea units
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the learning activity
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.005
+    statistic: F(1, 86) = 0.47
+    p_value: '.494'
+    model: Contrast analysis; weights 1, 1, -2
+    interpretation: 'Not significant. Paraphrasing also did not differ: F(1, 86) = 1.89, p = .173, partial
+      eta squared .021.'
+    descriptives: in-between .11 (SD .15), after-study .09 (SD .11), oral retrieval .12 (SD .20)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: the test of the contrast was not significant, neither for students’ inferential processes,
+    F(1, 86) = 0.47, p = .494, ηp 2  = .005
+  source_location: Experiment 1, Results, Process hypotheses
+- id: exp1-elaborations-explaining-vs-retrieval
+  sample:
+    value: 89
+    unit: participants
+  comparison_ref: exp1-explaining-vs-retrieval
+  outcome:
+    construct: Elaborative processes during the learning activity
+    source_language: elaborative processes
+    measure: Share of idea units linking the text to prior knowledge
+    scale: proportion of idea units
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the learning activity
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.003
+    statistic: F(1, 86) = 0.29
+    p_value: '.590'
+    model: Contrast analysis; weights 1, 1, -2
+    interpretation: Not significant.
+    descriptives: in-between .03 (SD .06), after-study .07 (SD .12), oral retrieval .06 (SD .09)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: nor for the elaborative processes, F(1, 86) = 0.29, p = .590, ηp 2  = .003.
+  source_location: Experiment 1, Results, Process hypotheses
+- id: exp1-serial-mediation
+  comparison_ref: exp1-in-between-vs-after
+  outcome:
+    construct: Conceptual knowledge of internal combustion engines
+    source_language: conceptual knowledge
+    measure: Eight open-answer questions, two points each (maximum 16), the same test as the pretest with
+      question order randomised
+    scale: proportion of the maximum score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest in the same session, directly after the learning phase
+  result:
+    measure_type: other
+    estimate: 0.07
+    unit: indirect effect a x d x b, unstandardised path coefficients
+    ci_lower: 0.01
+    ci_upper: 0.27
+    interval_type: confidence
+    model: OLS path analysis (PROCESS), 10,000 bias-corrected bootstrap samples; condition coded retrieval
+      0, after-study -1, in-between 1; mediators monitoring then absolute metacomprehension accuracy;
+      prior knowledge and reading-phase accuracy controlled
+    interpretation: 'The path from accuracy to learning was positive on an inaccuracy scale: less accurate
+      judgments, mostly underestimations, went with more conceptual learning.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The analysed n of the path model is not printed; two students had no recording.
+    The mediators were measured, not manipulated.
+  source_quote: We found a significant indirect effect of the two-serial mediator model (via monitoring
+    activities → absolute metacomprehension accuracy), a×d ×b = .07, 95% CI [.01, .27], as zero was not
+    included in the confidence interval
+  source_location: Experiment 1, Results, Mediation analyses
+- id: exp1-mental-effort-manova
+  sample:
+    value: 91
+    unit: participants
+  comparison_ref: exp1-all-three
+  outcome:
+    construct: Self-reported mental effort
+    source_language: students' invested mental effort
+    measure: Ratings after text unit 1, text unit 2 and the learning activity, tested together
+    scale: 9-point rating scale, 1 (very low) to 9 (very high effort)
+    direction: contextual
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the learning phase
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.036
+    statistic: F(6, 174) = 1.09
+    p_value: '.373'
+    model: MANOVA across the three conditions
+    interpretation: Not significant.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: a MANOVA showed that there were no significant differences among conditions in reported
+    mental effort investment in the different activities (reading text unit 1, reading text unit 2, learning
+    activity), F(6, 174) = 1.09, p = .373, ηp 2  = .036.
+  source_location: Experiment 1, Results, Preliminary analyses
+- id: exp2-conceptual-cascaded-trend
+  sample:
+    value: 126
+    unit: participants
+  comparison_ref: exp2-cascaded-trend
+  outcome:
+    construct: Conceptual knowledge of internal combustion engines
+    source_language: conceptual knowledge
+    measure: Eight open-answer questions, two points each (maximum 16), the same test as the pretest with
+      question order randomised
+    scale: proportion of the maximum score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest in the same session, directly after the learning phase
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.048
+    statistic: F(1, 121) = 6.13
+    p_value: '.015'
+    model: Contrast analysis with prior knowledge as covariate
+    interpretation: Significant. One planned contrast tests the whole ordering; the article reports no
+      separate tests of timing, of activity, or of any pair of conditions.
+    descriptives: in-between explaining .62 (SD .21), in-between retrieval .56 (SD .23), after-study explaining
+      .52 (SD .22), after-study retrieval .49 (SD .25)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The contrast was indeed significant, F(1, 121) = 6.13, p = .015, ηp 2  = .048,
+  source_location: Experiment 2, Results, Learning-outcome hypotheses
+- id: exp2-transfer-cascaded-trend
+  sample:
+    value: 126
+    unit: participants
+  comparison_ref: exp2-cascaded-trend
+  outcome:
+    construct: Transfer to other combustion engines
+    source_language: transfer
+    measure: Two open questions applying the principles to a gas turbine and a two-stroke engine
+    scale: proportion of the maximum score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest in the same session, directly after the learning phase
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.012
+    statistic: F(1, 121) = 1.43
+    p_value: '.234'
+    model: Contrast analysis with prior knowledge as covariate
+    interpretation: Not significant.
+    descriptives: in-between explaining .28 (SD .14), in-between retrieval .26 (SD .17), after-study explaining
+      .26 (SD .14), after-study retrieval .23 (SD .15)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Regarding students’ transfer, as in Experiment 1 the contrast was not significant, F(1,
+    121) = 1.43, p = .234, ηp 2  = .012.
+  source_location: Experiment 2, Results, Learning-outcome hypotheses
+- id: exp2-mental-effort-second-unit
+  sample:
+    value: 126
+    unit: participants
+  comparison_ref: exp2-in-between-vs-after
+  outcome:
+    construct: Self-reported mental effort
+    source_language: students' invested mental effort
+    measure: Rating given directly after reading the second text unit
+    scale: 9-point rating scale, 1 (very low) to 9 (very high effort)
+    direction: contextual
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: directly after reading the second text unit
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.064
+    statistic: F(1, 122) = 8.36
+    p_value: '.005'
+    model: ANOVA following a MANOVA on the three ratings (main effect of timing F(3, 120) = 3.75, p =
+      .013, partial eta squared printed as .021)
+    descriptives: in-between explaining 6.76 (SD 1.04), in-between retrieval 7.07 (SD 1.39), after-study
+      explaining 6.59 (SD 1.59), after-study retrieval 5.76 (SD 1.68)
+    interpretation: Higher effort with an in-between activity.
+    note: In the MANOVA the main effect of learning activity was not significant (F(3, 120) = 0.86, p
+      = .463) and the interaction was F(3, 120) = 2.65, p = .052, partial eta squared .062.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: the effect of timing on students’ mental effort was only significant for reported effort
+    investment in reading the second text unit, F(1, 122) = 8.36, p = .005, ηp 2  = .064
+  source_location: Experiment 2, Results, Preliminary analyses
+- id: exp2-metacomprehension-cascaded-trend
+  sample:
+    value: 126
+    unit: participants
+  comparison_ref: exp2-cascaded-trend
+  outcome:
+    construct: Absolute metacomprehension accuracy
+    source_language: absolute accuracy of students’ final metacomprehension judgments
+    measure: Absolute difference between the final judgment of learning (0 to 16 points) and the posttest
+      score
+    scale: 0 = completely accurate to 1 = completely inaccurate
+    direction: lower-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: final judgment of learning, after the entire learning phase
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.008
+    statistic: F(1, 121) = 1.02
+    p_value: '.315'
+    model: Contrast analysis with judgments made during the reading phase as covariate
+    interpretation: Not significant.
+    descriptives: in-between explaining .18 (SD .14), in-between retrieval .21 (SD .11), after-study explaining
+      .18 (SD .15), after-study retrieval .21 (SD .13)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: was not significant, F(1, 121) = 1.02, p = .315, ηp 2  = .008.
+  source_location: Experiment 2, Results, Metacomprehension-accuracy hypothesis
+- id: mean-conceptual-exp1-in-between-explaining
+  sample:
+    value: 32
+    unit: participants
+  arm_ref: exp1-in-between-explaining
+  outcome:
+    construct: Conceptual knowledge of internal combustion engines
+    source_language: conceptual knowledge
+    measure: Eight open-answer questions, two points each (maximum 16), the same test as the pretest with
+      question order randomised
+    scale: proportion of the maximum score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest in the same session, directly after the learning phase
+  result:
+    measure_type: mean
+    estimate: 0.61
+    sd: 0.19
+    unit: proportion of the maximum score (the table prints .xx and calls it a percentage score)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Conceptual Knowledgeb .52 (.22) .61 (.19) .51 (.28)
+  source_location: 'Table 3, columns: retrieval practice, in-between explaining, after-study explaining'
+- id: mean-conceptual-exp1-after-study-explaining
+  sample:
+    value: 30
+    unit: participants
+  arm_ref: exp1-after-study-explaining
+  outcome:
+    construct: Conceptual knowledge of internal combustion engines
+    source_language: conceptual knowledge
+    measure: Eight open-answer questions, two points each (maximum 16), the same test as the pretest with
+      question order randomised
+    scale: proportion of the maximum score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest in the same session, directly after the learning phase
+  result:
+    measure_type: mean
+    estimate: 0.51
+    sd: 0.28
+    unit: proportion of the maximum score (the table prints .xx and calls it a percentage score)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Conceptual Knowledgeb .52 (.22) .61 (.19) .51 (.28)
+  source_location: 'Table 3, columns: retrieval practice, in-between explaining, after-study explaining'
+- id: mean-conceptual-exp1-oral-retrieval
+  sample:
+    value: 29
+    unit: participants
+  arm_ref: exp1-oral-retrieval
+  outcome:
+    construct: Conceptual knowledge of internal combustion engines
+    source_language: conceptual knowledge
+    measure: Eight open-answer questions, two points each (maximum 16), the same test as the pretest with
+      question order randomised
+    scale: proportion of the maximum score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest in the same session, directly after the learning phase
+  result:
+    measure_type: mean
+    estimate: 0.52
+    sd: 0.22
+    unit: proportion of the maximum score (the table prints .xx and calls it a percentage score)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Conceptual Knowledgeb .52 (.22) .61 (.19) .51 (.28)
+  source_location: 'Table 3, columns: retrieval practice, in-between explaining, after-study explaining'
+- id: mean-conceptual-exp2-in-between-explaining
+  sample:
+    value: 34
+    unit: participants
+  arm_ref: exp2-in-between-explaining
+  outcome:
+    construct: Conceptual knowledge of internal combustion engines
+    source_language: conceptual knowledge
+    measure: Eight open-answer questions, two points each (maximum 16), the same test as the pretest with
+      question order randomised
+    scale: proportion of the maximum score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest in the same session, directly after the learning phase
+  result:
+    measure_type: mean
+    estimate: 0.62
+    sd: 0.21
+    unit: proportion of the maximum score (the table prints .xx and calls it a percentage score)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Conceptual Knowledge .62 (.21) .56 (.23) .52 (.22) .49 (.25)
+  source_location: 'Table 4, columns: in-between explaining, in-between retrieval, after-study explaining,
+    after-study retrieval'
+- id: mean-conceptual-exp2-in-between-written-retrieval
+  sample:
+    value: 30
+    unit: participants
+  arm_ref: exp2-in-between-written-retrieval
+  outcome:
+    construct: Conceptual knowledge of internal combustion engines
+    source_language: conceptual knowledge
+    measure: Eight open-answer questions, two points each (maximum 16), the same test as the pretest with
+      question order randomised
+    scale: proportion of the maximum score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest in the same session, directly after the learning phase
+  result:
+    measure_type: mean
+    estimate: 0.56
+    sd: 0.23
+    unit: proportion of the maximum score (the table prints .xx and calls it a percentage score)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Conceptual Knowledge .62 (.21) .56 (.23) .52 (.22) .49 (.25)
+  source_location: 'Table 4, columns: in-between explaining, in-between retrieval, after-study explaining,
+    after-study retrieval'
+- id: mean-conceptual-exp2-after-study-explaining
+  sample:
+    value: 29
+    unit: participants
+  arm_ref: exp2-after-study-explaining
+  outcome:
+    construct: Conceptual knowledge of internal combustion engines
+    source_language: conceptual knowledge
+    measure: Eight open-answer questions, two points each (maximum 16), the same test as the pretest with
+      question order randomised
+    scale: proportion of the maximum score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest in the same session, directly after the learning phase
+  result:
+    measure_type: mean
+    estimate: 0.52
+    sd: 0.22
+    unit: proportion of the maximum score (the table prints .xx and calls it a percentage score)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Conceptual Knowledge .62 (.21) .56 (.23) .52 (.22) .49 (.25)
+  source_location: 'Table 4, columns: in-between explaining, in-between retrieval, after-study explaining,
+    after-study retrieval'
+- id: mean-conceptual-exp2-after-study-written-retrieval
+  sample:
+    value: 33
+    unit: participants
+  arm_ref: exp2-after-study-written-retrieval
+  outcome:
+    construct: Conceptual knowledge of internal combustion engines
+    source_language: conceptual knowledge
+    measure: Eight open-answer questions, two points each (maximum 16), the same test as the pretest with
+      question order randomised
+    scale: proportion of the maximum score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest in the same session, directly after the learning phase
+  result:
+    measure_type: mean
+    estimate: 0.49
+    sd: 0.25
+    unit: proportion of the maximum score (the table prints .xx and calls it a percentage score)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Conceptual Knowledge .62 (.21) .56 (.23) .52 (.22) .49 (.25)
+  source_location: 'Table 4, columns: in-between explaining, in-between retrieval, after-study explaining,
+    after-study retrieval'
+- id: conceptual-test-alpha
+  comparison_ref: test-properties
+  outcome:
+    construct: Internal consistency of the conceptual knowledge test
+    source_language: reliability of the conceptual knowledge test
+    measure: Eight open-answer questions
+    scale: Cronbach’s alpha
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Experiment 1; whether pretest, posttest or both is not said
+  result:
+    measure_type: reliability
+    estimate: 0.8
+    reliability:
+      statistic: cronbach_alpha
+      over: items
+    note: 'Inter-rater reliability on 10% of the tests: ICC = .96.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: partial
+    effect_size: unreported
+  source_quote: The reliability of the conceptual knowledge test was good, α = .80 (Cronbach’s alpha).
+  source_location: Experiment 1, Method
+- id: transfer-test-alpha
+  comparison_ref: test-properties
+  outcome:
+    construct: Internal consistency of the transfer test
+    source_language: Cronbach’s alpha was relatively low
+    measure: Two open transfer questions
+    scale: Cronbach’s alpha
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest, Experiment 1
+  result:
+    measure_type: reliability
+    estimate: 0.45
+    reliability:
+      statistic: cronbach_alpha
+      over: items
+    note: 'Inter-rater reliability on 10% of the tasks: ICC = .93.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Cronbach’s alpha was relatively low (α = .45)
+  source_location: Experiment 1, Method
+not_yet_extracted:
+- Table 3 and Table 4 means for transfer, bias, absolute accuracy, mental effort and learning activities
+  are given in descriptives, not as observations of their own; prior knowledge and the two other effort
+  ratings are not recorded
+- 'Paraphrasing contrast, Experiment 1: F(1, 86) = 1.89, p = .173, partial eta squared .021'
+- Baseline comparisons of age, prior knowledge, gender and reading skill, none significant
+- Path coefficients of the mediation model, shown only in the figure

@@ -44,8 +44,9 @@ Independent samples t-test on practical skills assessed via OSCE checklist in th
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In ten randomised trials with nursing students, serious games have a very large average effect on clinical skill that varies widely between trials](gamified-learning-skill-performance-largest-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Nursing students who used a digital game-based head trauma study guide scored significantly higher on post-intervention knowledge than control students](game-based-study-guide-higher-post-knowledge-head-trauma.md) — related
 - [Theoretical and practical examination scores rose from pre-intervention to post-intervention in one uncontrolled pre-post study after checklist-based core competency training](checklist-competency-training-exam-scores-improved.md) — related
 - [Nursing students receiving game-based learning score significantly higher than conventionally taught controls on self-directed learning and academic self-efficacy at posttest and one-month follow-up](gbl-between-group-advantage-sustained.md) — related

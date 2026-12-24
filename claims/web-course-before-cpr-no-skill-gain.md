@@ -43,8 +43,9 @@ Cluster randomised trial of 13-year-olds; 432 students analysed for practical sk
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Pretraining learners on a system's key parts and terms before the main lesson improved knowledge and real-world transfer in one VR experiment, and is reported second-hand to improve learning in multimedia studies](pretraining-improves-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [A preparatory web course before CPR training significantly improves students' theoretical knowledge of stroke, AMI and lifestyle factors, persisting at 6 months](web-course-improves-theoretical-knowledge.md) — related
 - [A preparatory web course before CPR training does not significantly increase willingness to act in a cardiac arrest situation, though willingness regarding a friend was marginally higher at 6 months](web-course-cpr-willingness-null.md) — related
 - [Most students value school CPR training and report increased confidence and sufficient knowledge after training, with no difference between web-course and control groups](students-value-cpr-training-confidence.md) — related

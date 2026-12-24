@@ -43,10 +43,11 @@ VKS format test pretest-posttest analysis in the quasi-experiment (N=48); Table 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Teaching vocabulary through semantic mapping significantly improves EFL learners' overall vocabulary achievement compared with usual vocabulary instruction](semantic-mapping-improves-vocabulary-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [The GOs advantage on the VKS is mixed across self-report levels: significant on Stages 2, 3 and 4 but not on Stage 1](gos-vks-advantage-mixed-across-stages.md) — related
 - [Prior research on graphic organizers shows generally positive but not unanimous effects on vocabulary learning](go-prior-research-mixed-positive.md) — related

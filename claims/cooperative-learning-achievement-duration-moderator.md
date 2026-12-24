@@ -45,5 +45,7 @@ Moderator analysis by experimental duration in the meta-analysis, comparing 3–
 Problems in the article itself, found on checking this page against it: Attitude result is inconsistent: abstract and discussion give d = 0.16 'significant', the findings print 'ES = 0.6' with a 95% CI of -0.20 to 0.52, which includes zero. The publication-status test (QB = 3.97, two groups) is printed with p = 0.70, but Q = 3.97 on 1 df gives p of about .046.
 
 ## Related Claims
+
+- [The effect of cooperative learning did not differ statistically by teaching style, outcome type, publication quality, bias status, or report type](cooperative-learning-nonsignificant-moderators.md) — the general claim this finding bears on, with the studies behind it
 - [In secondary-school research, cooperative learning beat frontal teaching in 68% of comparisons, with STAD most and Jigsaw least successful](secondary-cooperative-learning-newmann-thompson.md) — related
 - [In a review of school meditation, well-being effects were more often significant in programmes that were longer, practised more than once a day, teacher-led or for senior students](meditation-programme-characteristics-moderators.md) — related

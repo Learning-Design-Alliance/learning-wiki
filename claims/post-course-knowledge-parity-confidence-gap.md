@@ -62,8 +62,9 @@ Paired 't' test of post-course confidence scores for the two item types in the s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Four meta-analyses, all carried out in China, found PBL more effective than lecture-based learning for knowledge and other skills](chinese-meta-analyses-favor-pbl.md) — the general claim this finding bears on, with the studies behind it
 - [Post-course knowledge and confidence correlated moderately and positively for both pedagogies (r = 0.514 lecture-based; r = 0.495 problem-based), but no significant correlation existed at pre-course or pre-clinics evaluation](post-course-knowledge-confidence-moderate-correlation.md) — related
 - [Dental students' knowledge and confidence scores rose significantly from pre-course to post-course for didactic lecture-based and PBL items over a Head and Neck Anatomy course, in one single-group pre-post study](pbl-didactic-short-term-knowledge-confidence-gains.md) — related
 - [Fifteen months after the course, lecture-based knowledge and confidence scores decreased significantly from post-course to pre-clinics, while problem-based knowledge and confidence scores showed no significant decrease in one group with no comparison group](pbl-long-term-retention-pre-clinics.md) — related

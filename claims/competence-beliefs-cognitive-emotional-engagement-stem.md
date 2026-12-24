@@ -43,11 +43,12 @@ Two-time-point path analyses (N = 247) with Time 1 SEVT motivation predicting Ti
 
 ## Discussion
 
-
 ## Learner Variables
 - [Motivation](../learner-variables/motivation.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — the general claim this finding bears on, with the studies behind it
 - [Attainment value predicts behavioral and cognitive engagement in undergraduate introductory math and science courses](attainment-value-behavioral-cognitive-engagement.md) — related
 - [Intrinsic value shows the most consistent associations with self-reported engagement: behavioral, emotional, agentic and, less reliably, social, but not cognitive engagement](intrinsic-value-predicts-four-engagement-dimensions.md) — related
 - [Math self-efficacy positively predicted behavioral, cognitive, emotional, and social engagement in math](math-self-efficacy-predicts-all-engagement-dimensions.md) — reports the opposite

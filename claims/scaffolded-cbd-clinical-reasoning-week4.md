@@ -43,8 +43,9 @@ Week 4 post-intervention comparison in a randomized controlled trial of 12 anest
 
 ## Discussion
 
-
 ## Related Claims
+
+- [CBL improves medical students' case analysis ability more than LBL (pooled SMD 1.29, 3 RCTs)](cbl-improves-case-analysis-smd-1-29.md) — the general claim this finding bears on, with the studies behind it
 - [Advantages of scaffolded case-based learning persist and widen at Week 8, including significant knowledge retention differences](scaffolded-cbd-week8-retention.md) — related
 - [Scaffolded case-based learning yields higher self-directed learning capacity than lecture-based teaching at Week 4, driven by resource utilization and reflective learning](scaffolded-cbd-self-directed-learning-week4.md) — related
 - [Residents in the scaffolded case-based learning group report maximal teaching satisfaction compared with the lecture-based group](scaffolded-cbd-teaching-satisfaction.md) — related

@@ -50,7 +50,7 @@ The review reports a meta-analysis of 148 independent studies comparing three go
 ## Related Claims
 - [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) — possibly the same claim (merge candidate)
 - [Meta-analytic evidence cited by the article shows cooperative goal structures outperform competitive ones in most offline task scenarios](sit-meta-analysis-cooperation-outperforms-competition-offline.md) — related
-- [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — possibly the same claim (merge candidate)
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](collaborative-learning-improves-outcomes.md) — possibly the same claim (merge candidate)
 - [Cooperative learning produces higher achievement and productivity than competitive or individualistic learning across subjects and age groups](cooperative-beats-competitive-individualistic-achievement.md) — a broader claim this one bears on
 - [Three practitioner digests report, second-hand, Johnson and Johnson's finding that cooperative learning tends to promote higher achievement than competitive and individualistic learning across ages, subjects, and types of learning](cooperative-learning-higher-achievement-than-competitive-individualistic.md) — a broader claim this one bears on
 - [Small-group learning improves undergraduate STEM achievement](small-group-learning-improves-stem-achievement.md) — related

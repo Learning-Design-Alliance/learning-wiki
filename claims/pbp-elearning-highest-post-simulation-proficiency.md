@@ -43,8 +43,9 @@ Multi-arm randomised double-blind controlled trial; primary analysis of 114 fina
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A meta-analysis of 12 medical simulation studies found proficiency-based progression training reduces procedural errors by 60%, procedure time by 15%, and increases correctly executed steps by 47% versus conventional simulation](pbp-meta-analysis-errors-time-steps.md) — the general claim this finding bears on, with the studies behind it
 - [An extra 67.6% of the PBP group became proficient from pre- to post-intervention, significantly more than either comparison group](pbp-elearning-greater-proficiency-gains.md) — related
 - [The PBP group made the fewest critical errors post-intervention, significantly fewer than both comparison groups](pbp-elearning-fewer-critical-errors.md) — related
 - [The PBP group completed significantly more ISBAR steps post-intervention, and its pre-to-post gain was 1.7 steps larger than either comparison group](pbp-elearning-more-steps-completed.md) — related

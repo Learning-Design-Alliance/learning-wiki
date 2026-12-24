@@ -43,7 +43,8 @@ Stratified examination of AI safeguard-related behaviors by teacher-authored gua
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A general-purpose LLM used as a tutor without pedagogical prompting overwhelmingly provides high assistance, with more than 95% of responses classified as Explaining or Solving](default-llm-tutoring-high-assistance-concentration.md) — the general claim this finding bears on, with the studies behind it
 - [Prompt specificity changes AI tutor pedagogy: a no-direct-answer guardrail alone produces uniform questioning, while a detailed guided protocol produces varied, impasse-sensitive responses](prompt-specificity-shapes-tutor-pedagogy.md) — related
 - [When K-12 students directly asked for answers, the AI gave a direct answer more often (26.1% vs. 12.5% baseline; r = 0.14), though it kept scaffolding in most cases](student-pressure-shifts-ai-toward-answers.md) — related

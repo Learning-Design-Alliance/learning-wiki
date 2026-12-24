@@ -14,7 +14,7 @@ grain_size: unit
 # Design-Based Learning (Iterative Design Cycle)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (16 for, 12 mixed, 1 against) · 21 studies (7 qualitative, 6 design, 5 causal, 2 review, 1 theoretical), `q1`–`q2` · 1 of 21 report an effect size · 29 claims rest on one study
+> **Evidence** · 30 claims (17 for, 12 mixed, 1 against) · 22 studies (7 qualitative, 6 design, 5 causal, 3 review, 1 theoretical), `q1`–`q2` · 1 of 22 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 
@@ -90,6 +90,14 @@ Ask for three facts when the brief omits them: **who the learners are and what t
 | `online-instructor-led` or AI tools allowed | Ask learners to log generation, selection, evaluation and revision separately, and still require a test against criteria | [AI-supported iteration has four activities](../claims/ai-iteration-generation-selection-evaluation-revision.md) [~M] |
 | Teams of four or more, or graded for a team product | Add an individual explanation at the share and base credit partly on it | untested proposal |
 | `online-self-paced` with no peers | Replace peer testing with scripted self-tests against the criteria and an instructor or peer review point, and keep a revision log | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does learning through a design process raise achievement over ordinary teaching?* [Learning-by-design shows medium- to large-sized positive effects on student achievement in K-12 STEM education, per meta-analysis cited by the review](../claims/learning-by-design-medium-large-effects-stem.md) [+W]
+- *Do learners' designs get better when they go round the design cycle again?* [Lesson-plan quality grows steadily across three iterative design rounds, but no product reaches the excellent grade](../claims/iterative-design-steady-growth-no-excellent.md) [~M]
+- *Do design and hands-on making projects motivate learners more than ordinary lessons?* [Lower secondary pupils in design-based cross-domain STEM lessons reported higher intrinsic motivation than pupils in reconstruction-based or biology-only lessons](../claims/design-group-higher-intrinsic-motivation-than-reconstruction-biology.md) [+M]
 
 ## Elements and limits
 

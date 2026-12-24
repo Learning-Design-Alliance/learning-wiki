@@ -43,6 +43,7 @@ Anonymous end-of-semester survey question on relevance perceptions, added to the
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interviewed biology students at one university welcomed physics and mathematics applications when they saw them as relevant to biology, and some resisted when they did not](authentic-relevance-drives-life-science-student-engagement.md) — the general claim this finding bears on, with the studies behind it
 - [Biological science majors and premedical students give PHYS 170 a comparable overall evaluation to a lower-workload traditional-syllabus course and a higher one than a comparable-workload traditional course](phys170-comparable-or-higher-set-than-traditional.md) — related

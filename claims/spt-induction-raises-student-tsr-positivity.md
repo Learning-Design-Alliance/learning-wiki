@@ -71,6 +71,21 @@ Student-reported outcomes from the same field experiment (Table 5, Mean Effect S
 > "Student construct TSR-positivity 40/51/- 0.82 (0.29, 1.37) 0.82 (0.20, 1.44) 0.82 (0.30, 1.36) 0.28 (-0.23, 0.81)"
 -->
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Can a short programme for teachers improve their relationships with their students?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (4 causal, 2 review), `q2`–`q4`, 2 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Gehlbach 2021](https://doi.org/10.35542/osf.io/yvcdb) | q3 · causal · r3 | i3 | this claim |
+| [Vösgen-Nordloh M 2024](https://doi.org/10.3389/feduc.2024.1430959) | q2 · review · r2 | i? | [Relationship-enhancing interventions appear to be effective for students with EBPs](relationship-enhancing-interventions-effective-ebp.md) (supports) |
+| [Gehlbach 2016](https://doi.org/10.1037/edu0000042) | q3 · causal · r2 | i2; i? | [Teacher Treatment improves teachers' perceived teacher-student relationships but shows min](teacher-treatment-improves-teacher-perceived-tsr-not-student.md) (qualifies) |
+| [Mas-Expósito 2022](https://doi.org/10.3390/educsci12030187) | q3 / q4 · review · r3 | i? | [WSRA based on the International Institute of Restorative Practices model improve teacher-s](iirp-wsra-relationships-discipline-mixed-rct.md) (qualifies) |
+| [Robinson et al. 2019](https://doi.org/10.1177/2332858419839707) | q3 · causal · r3 | i? | [The similarity intervention produced no detectable effects on college instructor-student r](similarity-intervention-null-on-isr-grades-exams-persistence.md) (counts against) |
+| [Duong et al. 2022](https://doi.org/10.1007/s12310-022-09516-3) | q3 · causal · r2 | i? | [E-EMR showed no significant main effects on ninth graders' student–teacher relationships, ](e-emr-no-significant-main-effects-high-school.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

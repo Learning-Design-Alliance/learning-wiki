@@ -45,6 +45,14 @@
         [
           "elaborative-interrogation-improves-misbelief-items-pretest-posttest",
           "+"
+        ],
+        [
+          "read-twice-beats-questioning-pretest-incorrect",
+          "-"
+        ],
+        [
+          "poor-question-answer-quality-elaborative-interrogation-correlation",
+          "~"
         ]
       ]
     },
@@ -111,6 +119,14 @@
         [
           "generative-strategies-boundary-conditions",
           "~"
+        ],
+        [
+          "self-generated-beat-provided-examples-retention-transfer",
+          "+"
+        ],
+        [
+          "classifying-examples-beats-reading-generating-relational-categories",
+          "-"
         ]
       ]
     },
@@ -177,6 +193,184 @@
         [
           "prior-knowledge-not-related-to-performance",
           "-"
+        ]
+      ]
+    },
+    {
+      "hub": "learning-by-teaching-improves-tutor-learning",
+      "question": "Does preparing to teach a part, and then teaching it, improve the teaching learner's own understanding?",
+      "members": [
+        [
+          "chatgpt-teachable-agent-knowledge-gains",
+          "+"
+        ],
+        [
+          "learning-by-teaching-llm-improves-assignments-projects",
+          "~"
+        ],
+        [
+          "kbr-predicts-tutor-posttest-conceptual-procedural",
+          "~"
+        ],
+        [
+          "ta-improves-basic-and-added-value-gains-fourth-grade",
+          "+"
+        ],
+        [
+          "tutoring-simstudent-improves-procedural-not-conceptual",
+          "~"
+        ],
+        [
+          "betty-brain-classroom-performance-dichotomy",
+          "~"
+        ],
+        [
+          "basic-llm-tutee-yields-knowledge-telling",
+          "~"
+        ],
+        [
+          "pal-peer-teachers-higher-clinical-exam-marks-paramedic",
+          "+"
+        ],
+        [
+          "assistant-role-no-achievement-effect",
+          "-"
+        ],
+        [
+          "paired-reading-no-impact-overall-reading-ability",
+          "-"
+        ],
+        [
+          "non-interactive-teaching-immediate-knowledge-advantage",
+          "+"
+        ],
+        [
+          "explaining-fictitious-student-beats-restudying",
+          "+"
+        ],
+        [
+          "modality-challenge-oral-written-explanations",
+          "~"
+        ],
+        [
+          "restudy-fosters-surface-level-knowledge",
+          "~"
+        ],
+        [
+          "digital-explaining-superior-or-equivalent-deep-knowledge",
+          "~"
+        ],
+        [
+          "explaining-during-discussion-improves-delayed-recall",
+          "+"
+        ],
+        [
+          "no-immediate-advantage-of-explaining-over-listening",
+          "-"
+        ],
+        [
+          "explaining-teaching-improve-comprehension-over-notetaking",
+          "+"
+        ],
+        [
+          "peer-educator-role-improves-exam-performance",
+          "+"
+        ],
+        [
+          "peer-teaching-benefits-student-teachers",
+          "+"
+        ],
+        [
+          "peer-teacher-slight-nonsignificant-score-advantage",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "problem-analysis-facilitates-text-recall",
+      "question": "Does discussing a problem before reading help learners remember the text?",
+      "members": [
+        [
+          "pbl-discussion-prior-to-text-increases-free-recall",
+          "+"
+        ],
+        [
+          "pbl-recall-benefit-general-not-explanation-specific",
+          "+"
+        ],
+        [
+          "pbl-discussion-no-increase-in-immediate-inferences",
+          "~"
+        ],
+        [
+          "elaboration-prior-knowledge-interaction-immediate-recall",
+          "~"
+        ],
+        [
+          "elaboration-without-prior-knowledge-harms-recall",
+          "~"
+        ],
+        [
+          "no-main-effect-of-elaboration-on-recall",
+          "~"
+        ],
+        [
+          "explaining-during-discussion-improves-delayed-recall",
+          "~"
+        ],
+        [
+          "prior-knowledge-activation-little-effect-on-retention",
+          "~"
+        ],
+        [
+          "elaboration-with-prior-knowledge-beats-elaboration-without",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "self-explanation-quality-predicts-learning-gains",
+      "question": "Do learners who explain better, or more, learn more?",
+      "members": [
+        [
+          "self-explanations-no-predictive-effect-pvcm",
+          "-"
+        ],
+        [
+          "more-self-explanations-correlate-with-better-learning",
+          "+"
+        ],
+        [
+          "self-explanation-quality-correlations-null-gain",
+          "-"
+        ],
+        [
+          "no-self-explanation-quality-mediation-worked-example-effect",
+          "-"
+        ],
+        [
+          "elaborations-in-explanations-predict-learning",
+          "+"
+        ],
+        [
+          "prompt-elaboration-quality-large-effect-posttest",
+          "+"
+        ],
+        [
+          "successful-learners-self-explanation-patterns",
+          "+"
+        ],
+        [
+          "computer-prompted-self-explanation-human-automatic-equivalent",
+          "+"
+        ],
+        [
+          "self-explanations-mediate-open-book-immediate-advantage",
+          "+"
+        ],
+        [
+          "self-explanation-effect-worked-examples",
+          "+"
         ]
       ]
     }

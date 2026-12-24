@@ -51,6 +51,6 @@ Tukey-adjusted pairwise comparisons (emmeans, Kenward-Roger df) on monitoring-ba
 
 ## Related Claims
 - [Model answers improve both monitoring-based and comprehension-based regulation accuracy](model-answers-improve-regulation-accuracy.md) — related
-- [Self Assessment Accuracy Is Low Without Training](self-assessment-accuracy-is-low-without-training.md) — related
+- [Students' self-assessments vary widely in accuracy, and studying modeled examples of self-assessment makes them more accurate](self-assessment-accuracy-is-low-without-training.md) — related
 - [Receiving two model answer diagrams improves secondary students' delayed-diagramming text comprehension relative to no model answers](two-model-answers-improve-comprehension-delayed-diagramming.md) — related
 - [Model answers and self-assessment instructions showed no significant effect on monitoring accuracy after delayed diagramming](model-answers-no-monitoring-accuracy-effect.md) — related

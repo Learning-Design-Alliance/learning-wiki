@@ -43,8 +43,9 @@ An experiment in which subjects first read four problems with solutions, includi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In Gick and Holyoak's radiation-problem studies, most trained participants did not transfer a solution without a hint, but virtually all solved the problem once told to use the earlier one](hinted-analogical-transfer-spontaneous-failure.md) — the general claim this finding bears on, with the studies behind it
 - [Familiarity with a story analogue drives deep-structure transfer: 75 percent of American versus 25 percent of Chinese students solved the trail puzzle](deep-structure-familiarity-enables-transfer.md) — related
 - [A metacognitive hint that two problems are similar raises solution rates but leaves most solvers unable to proceed](metacognitive-hint-improves-but-insufficient.md) — related
 - [Experts categorise problems by solution principles while novices categorise by surface features](experts-categorise-by-solution-novices-by-surface.md) — related

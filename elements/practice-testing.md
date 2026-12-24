@@ -13,7 +13,7 @@ generated:
 # Practice Testing
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 87 claims (42 for, 39 mixed, 6 against) · 68 studies (39 causal, 9 review, 9 associational, 7 quant-synthesis, 2 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 27 of 68 report an effect size · 77 claims rest on one study
+> **Evidence** · 87 claims (42 for, 39 mixed, 6 against) · 69 studies (40 causal, 9 review, 9 associational, 7 quant-synthesis, 2 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 27 of 69 report an effect size · 76 claims rest on one study
 
 ## Description
 Practice testing (retrieval practice) asks learners to recall or apply information from memory — via low- or no-stakes quizzes, flashcards, free recall, or problem-solving — before or instead of restudying. The act of successful retrieval itself strengthens memory and reveals gaps, making testing a learning event rather than merely an assessment event.
@@ -142,8 +142,8 @@ Retrieval practice produces substantially larger and more durable learning gains
 ## The evidence by question
 - *Does retrieving material (quizzes, practice tests, recall) improve later retention more than restudying it?* [Retrieval practice improves long-term retention](../claims/retrieval-practice-improves-retention.md) [+S]
 - *Does the benefit carry to new questions, inferences and applications, or only to the items practised?* [Retrieval Practice Improves Transfer](../claims/retrieval-practice-improves-transfer.md) [+S]
-- *Does testing learners before instruction, when they cannot yet answer, improve what they learn from it?* [Pretesting enhances learning](../claims/pretesting-enhances-learning.md) [+S]
-- *Will learners choose to test themselves on their own, and can they be taught to?* [Learners underuse effective learning strategies such as spacing and retrieval practice](../claims/learners-underuse-effective-learning-strategies.md) [+M]
+- *Does testing learners before instruction, when they cannot yet answer, improve what they learn from it?* [Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong](../claims/pretesting-enhances-learning.md) [+S]
+- *Will learners choose to test themselves on their own, and can they be taught to?* [Most surveyed undergraduates say they test themselves, but many also reread and cram, about half do not space their study, and few quiz themselves in order to learn](../claims/learners-underuse-effective-learning-strategies.md) [+M]
 
 ## Related Elements
 - [Practice](practice.md) — practice testing is the memory-focused subset of practice; both depend on active production rather than review

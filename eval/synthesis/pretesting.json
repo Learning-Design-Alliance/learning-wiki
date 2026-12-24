@@ -49,6 +49,34 @@
         [
           "condition-multivariate-effect-posttest-effort",
           "+"
+        ],
+        [
+          "pre-testing-effect-trained-questions-latimier",
+          "+"
+        ],
+        [
+          "prequestions-postquestions-beat-restudy-children-exp1",
+          "+"
+        ],
+        [
+          "prequestioning-effect-environmental-chemistry",
+          "+"
+        ],
+        [
+          "prequestioning-null-climate-change-topic",
+          "~"
+        ],
+        [
+          "errorful-learning-no-benefit-equated-time-trivia",
+          "-"
+        ],
+        [
+          "related-question-guessing-no-benefit-over-short-reading",
+          "~"
+        ],
+        [
+          "pretesting-enhances-learning-mc-beats-cued-recall",
+          "+"
         ]
       ]
     },
@@ -73,6 +101,44 @@
         [
           "confusion-amplifies-negative-effect-of-incorrect-trials",
           "~"
+        ]
+      ]
+    },
+    {
+      "hub": "curiosity-enhances-learning",
+      "question": "Does being curious about an answer improve memory for it, and for other material met at the same time?",
+      "members": [
+        [
+          "curiosity-state-improves-trivia-answer-recall",
+          "+"
+        ],
+        [
+          "curiosity-memory-benefits-persist-one-day",
+          "+"
+        ],
+        [
+          "curiosity-enhances-trivia-memory-children-adolescents",
+          "+"
+        ],
+        [
+          "curiosity-associated-with-better-memory",
+          "+"
+        ],
+        [
+          "studying-high-curiosity-items-improves-recall",
+          "+"
+        ],
+        [
+          "curiosity-did-not-predict-recall-accuracy",
+          "-"
+        ],
+        [
+          "no-curiosity-spillover-incidental-faces-children",
+          "-"
+        ],
+        [
+          "high-curiosity-trivia-pairs-worse-scholastic-memory",
+          "-"
         ]
       ]
     }

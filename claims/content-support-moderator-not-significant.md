@@ -46,6 +46,8 @@ For collaboration skills, no mean effect could be estimated for the no-support s
 Problems in the article itself, found on checking this page against it: The script-level test for collaboration skills is printed as Q(df = 2) = .78, p = .09, but that Q gives p of about .68; the conclusion (not significant) is unaffected.
 
 ## Related Claims
+
+- [In a meta-analysis, studies using multiple kinds of SRL scaffolds showed larger effects on academic performance than studies using a single scaffold](multiple-scaffolds-outperform-unique.md) — the general claim this finding bears on, with the studies behind it
 - [Whether a CSCL script prompts transactive activities does not significantly moderate its effects on domain-specific knowledge, and for collaboration skills the difference runs opposite to the expected direction](transactivity-moderator-not-significant.md) — related
 - [The script level a CSCL script mainly targets does not significantly moderate its effects on domain-specific knowledge or collaboration skills](script-level-moderator-not-significant.md) — related
 - [Subject discipline significantly moderates CSCL script effects on collaboration skills, while study duration and measurement level do not significantly moderate effects](further-moderators-discipline-duration-measurement-level.md) — related

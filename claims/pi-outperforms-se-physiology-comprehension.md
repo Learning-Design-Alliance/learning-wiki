@@ -43,8 +43,11 @@ Randomized pre-post comparison within a compulsory physiology course for first-y
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-explanation prompts beat unguided studying for equal time, but show no overall advantage over instructional explanations and can be weaker than repeated testing](instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) — the general claim this finding bears on, with the studies behind it
+
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [Both peer instruction and self-explanation significantly improve post-test comprehension scores relative to pre-test](pi-and-se-improve-comprehension-prepost.md) — related
 - [Peer instruction improves student scores and comprehension compared with traditional lecture and with self-explanation](peer-instruction-improves-scores-comprehension.md) — possibly the same claim (merge candidate)
 - [Both PI and SE improve transfer performance versus no intervention, with no significant difference between them](pi-se-transfer-versus-control.md) — reports the opposite

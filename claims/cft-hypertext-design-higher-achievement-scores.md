@@ -48,11 +48,13 @@ Comparison of two groups of 73 students each, formed by splitting each pretest a
 Problems in the article itself, found on checking this page against it: The article contradicts itself on test time: Table 2 and its text give 7.51 minutes to the flexible group and 6.18 to the direct group, while the hypothesis section gives 6.18 to the experimental group and 7.51 to the control group. The achievement averages (76% and 59%) are consistent throughout.
 
 ## Related Claims
+
+- [Seventh graders taught technical education with a hypertext didactic text scored higher on a final didactic test than pupils taught by traditional methods](hypertext-didactic-text-higher-didactic-test-scores-grade-7.md) — the general claim this finding bears on, with the studies behind it
 - [The experimental group answered achievement tests faster (6.18 minutes) than the control group (7.51 minutes)](cft-hypertext-design-faster-test-completion.md) — related
 - [Experimental-group students accessed the online course and learning activities more frequently (6.38 and 7.92) than control-group students (2.67 and 6.05)](cft-hypertext-design-higher-access-rates.md) — related
 - [Experimental-group students held more positive attitudes toward flexible hypertext course design than control-group students toward direct design (t = 4.723)](cft-hypertext-design-more-positive-attitudes.md) — related
 - [More experimental-group answers achieved 100% accuracy on achievement tests (23) than control-group answers (13)](cft-hypertext-design-more-perfect-scores.md) — related
 - [Presenting multiple cases from different perspectives supports transfer in ill-structured domains](cognitive-flexibility-theory-multiple-cases.md) — a broader claim this one bears on
-- [Case-based learning improves exam performance](case-based-learning-improves-exam-performance.md) — related
+- [In one college biology class, students scored higher on exam questions about topics taught with case studies than about topics taught with lectures and reading](case-based-learning-improves-exam-performance.md) — related
 - [Medium and large achievement effects are confounded by combined interventions or non-controlled designs](lad-achievement-effects-confounded.md) — related
 - [Hypertext-based acquisition of scientific content is associated with higher student motivation and academic performance and increased use of cognitive and metacognitive strategies](hypertext-science-learning-motivation-strategies.md) — related

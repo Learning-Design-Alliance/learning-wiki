@@ -47,7 +47,7 @@ Theoretical argument in the introduction, attributed to de Bruin et al. (2020), 
 ## Related Claims
 - [Emotions may act as extraneous cognitive load by competing for limited working memory resources with task-irrelevant processing](emotion-as-extraneous-cognitive-load.md) — a broader claim this one bears on
 - [Metacognitive monitoring declines under high working memory load, suggesting functional dependence of MC on WM](monitoring-declines-under-high-wm-load.md) — related
-- [Training a cognitive learning strategy together with metacognitive regulation gives preliminary evidence of far transfer to effort regulation (Wirth et al., 2025)](far-metacognitive-transfer-effort-regulation.md) — related
+- [Training a cognitive learning strategy together with metacognitive regulation gives preliminary evidence of far transfer to effort regulation (Wirth et al., 2025)](far-transfer-metacognitive-regulation-mental-effort.md) — related
 - [Task difficulty shows an inverted U-shaped relation with cognitive strategy use and a positive linear relation with metacognitive strategy use, mediated by cognitive load (Seufert et al., 2024)](task-difficulty-inverted-u-strategy-use.md) — related
 - [The authors hypothesize that the cognitive load of complex procedures dilutes the additional visual repetitions of Peyton's 4-step approach](cognitive-load-hypothesis-peyton-complex-procedures.md) — a narrower finding that bears on this claim
 - [RCDP can impose high cognitive load and lower learning satisfaction compared to traditional training, per prior literature cited by the authors](rcdp-cognitive-load-and-satisfaction-concerns.md) — related

@@ -65,5 +65,5 @@ The review reports the Baker, Gersten, and Lee (2002) empirical synthesis of mat
 
 ## Related Claims
 - [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — a narrower finding that bears on this claim
-- [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — related
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — related
 - [Strategy Instruction Improves Learning](strategy-instruction-improves-learning.md) — a broader claim this one bears on

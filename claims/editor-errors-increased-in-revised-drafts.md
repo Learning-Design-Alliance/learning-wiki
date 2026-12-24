@@ -43,7 +43,8 @@ Change from first to revised draft of one narrative paragraph for 70 community c
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students' argumentative essay quality improves substantially from initial to revised drafts regardless of feedback source](essay-quality-improves-from-initial-to-revised.md) — the general claim this finding bears on, with the studies behind it
 - [Revised drafts were significantly longer than first drafts, with significant effects of COMPASS score and treatment condition on word count](word-count-increased-significantly-revisions.md) — related
 - [Oral, written and combined teacher feedback produced no reliable difference in how much developmental writing students' revised drafts improved](feedback-method-no-difference-rubric-revisions.md) — related

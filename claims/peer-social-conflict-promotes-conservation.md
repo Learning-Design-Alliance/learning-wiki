@@ -43,8 +43,11 @@ Post-hoc individual comparisons in this pretest-posttest experiment with 114 fir
 
 ## Discussion
 
-
 ## Related Claims
+
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — the general claim this finding bears on, with the studies behind it
+
+- [Conflict-based instruction improves science conceptual learning, though staged contradictions helped only learners who reported being confused, and no study isolates disequilibrium as the mechanism](cognitive-disequilibrium-motivates-conceptual-change.md) — the general claim this finding bears on, with the studies behind it
 - [Second graders obtained significantly higher conservation posttest scores than first graders, with no treatment-by-grade interaction](grade-effect-conservation-posttests.md) — related
 - [Conserver superiority in peer argument is specific to conservation and does not reflect general social dominance](conserver-advantage-specific-to-conservation.md) — related
 - [Posttest conservation change after a single dyadic discussion is modest, with better performance on the discussed problem than on the second trial](modest-posttest-change-single-dyadic-discussion.md) — related

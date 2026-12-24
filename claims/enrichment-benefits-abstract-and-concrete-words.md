@@ -44,8 +44,9 @@ Mixed effects modeling of composite scores by word type in the 75-child interven
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Embodied learning significantly improves vocabulary learning outcomes compared with non-embodied conditions in between-subject designs (Hedges' g = 0.65)](embodied-learning-between-subject-vocabulary-g-0-65.md) — the general claim this finding bears on, with the studies behind it
 - [Concrete L2 words are learned better than abstract words overall, but this concreteness advantage appears only in 14-year-olds](concreteness-advantage-only-in-eighth-graders.md) — related
 - [Gesture enrichment specifically aided translation of abstract words in Experiment 1, but this word-type specificity did not replicate in Experiment 2](gesture-benefit-abstract-word-specificity-mixed.md) — a narrower finding that bears on this claim
 - [Gesture-enriched learning improves 8-year-olds' L2 vocabulary translation and free recall compared with non-enriched learning, persisting up to 6 months](gesture-enrichment-l2-vocabulary-children.md) — related

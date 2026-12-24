@@ -42,11 +42,12 @@ Randomized quasi-experimental study with control group of 192 university student
 
 ## Discussion
 
-
 ## Learner Variables
 - [Emotional Intelligence](../learner-variables/emotional-intelligence.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [An emotional intelligence program significantly increased adolescent emotional intelligence (attention, clarity, repair) relative to control](ei-program-increases-adolescent-ei.md) — the general claim this finding bears on, with the studies behind it
 - [The coaching modality achieved the best results in teaching emotional intelligence among the three EITP modalities](coaching-modality-best-ei-results.md) — related
 - [Emotional competence can be taught and effectively learned by university students](emotional-competence-can-be-taught-higher-education.md) — a broader claim this one bears on
 - [EITP significantly improves both trait EI (EQ-i factors) and skill-based EI (STEU and STEM) after the intervention](eitp-improves-eqi-and-steu-stem.md) — related

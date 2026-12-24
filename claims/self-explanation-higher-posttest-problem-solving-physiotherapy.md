@@ -63,8 +63,9 @@ Tukey post-hoc HSD comparisons on post-test problem-solving (near transfer) in t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students who self-explain worked examples learn more effectively than those who do not, and the quality of self-explanations relates to explaining deep structure](self-explanation-effect-worked-examples.md) — the general claim this finding bears on, with the studies behind it
 - [Self Explanation Lower Mental Effort Posttest](self-explanation-lower-mental-effort-posttest.md)
 - [Studying model concept maps after worked/completion example pairs yields higher post-test conceptual knowledge than self-explaining or concept map completion in novice physiotherapy students](concept-map-study-higher-posttest-conceptual-knowledge.md) — related
 - [Post-test mental effort correlates negatively with global post-test performance in all three integrative-activity conditions](mental-effort-posttest-negatively-correlated-performance.md) — related

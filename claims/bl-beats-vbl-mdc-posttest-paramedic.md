@@ -44,11 +44,12 @@ Randomized quasi-experimental 2-group pretest–posttest study of 151 paramedic 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Operations and Place Value](../learner-variables/operations-and-place-value.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Blended learning shows an upper-medium positive effect on student performance compared to online learning (SMD = 0.611)](bl-outperforms-ol-meta-analytic-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Both video-based e-learning and blended learning improve paramedic students' medication dosage calculation skills from pretest to posttest](both-vbl-and-bl-improve-mdc-skills.md) — related
 - [Blended learning outperformed video-based learning in 3 of 5 MDC learning areas, with the largest advantage in infusion treatments](bl-vbl-mdc-learning-area-differences.md) — a narrower finding that bears on this claim
 - [First-year medical students who completed an integrated blended-learning course scored higher on a video-based shoulder examination than students in a lecture-and-self-study control group](integrated-blended-learning-improves-shoulder-exam-performance.md) — a broader claim this one bears on

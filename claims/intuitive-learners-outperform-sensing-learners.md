@@ -63,7 +63,7 @@ In an extended experiment with a postgraduate Multimedia Interface Design class,
 
 ## Related Claims
 
-- [Learning Styles Matching Does Not Improve Learning](learning-styles-matching-does-not-improve-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](learning-styles-matching-does-not-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [Coherence principle: irrelevant material hurts learning](../claims/coherence-principle-irrelevant-material-hurts-learning.md) — presentation design, not learner preference, drives multimedia outcomes
 - [Cognitive overload degrades learning](../claims/cognitive-overload-degrades-learning.md) — overload explains why text-only formats disadvantage sensing learners

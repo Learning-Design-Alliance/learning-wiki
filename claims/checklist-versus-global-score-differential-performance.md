@@ -44,8 +44,9 @@ Interpretation of the G-study and D-study variance and reliability estimates for
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Checklist and GRS scores correlate very strongly in a high-stakes undergraduate OSCE](checklist-grs-strong-correlation-osce.md) — the general claim this finding bears on, with the studies behind it
 - [The CHAT achieves good reliability for assessing an individual handover call, with G = 0.73 using four assessors and G = 0.80 using six](chat-good-reliability-assessing-call.md) — related
 - [No significant difference in CHAT scores between nurses and medical students, or between students early versus late in placement](no-score-difference-nurses-students-placement-stage.md) — related
 - [Global rating scales discriminate between performance levels without a ceiling effect, making them useful for high-stakes summative assessment of advanced residents](global-rating-scales-summative-advanced-residents.md) — a broader claim this one bears on

@@ -62,8 +62,9 @@ Exploratory subgroup analysis restricted to children (n = 163, including 54 low-
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Leaderboards increased student motivation but demotivated some students who could not reach high ranks](leaderboards-mixed-motivation-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Earning badges was associated with greater completion of remaining questions only in round 2, with no significant badge effect in rounds 1 and 3.](badge-effect-on-completion-mixed-by-round.md) — related
 - [Improvement-based relative performance feedback strongly boosts motivation and effort for low-achieving primary-school children without hurting middle- and high-achievers](rpf-improvement-boosts-motivation-effort-low-achievers.md) — related
 - [Improvement-based relative performance feedback translates into improved math learning outcomes for low-achievers, closing about 80% of the initial gap in Math Multiplication/Division](rpf-improvement-improves-math-outcomes-low-achievers.md) — related

@@ -43,8 +43,9 @@ The article's introduction says that "some studies presenting more than two repr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Informative pictures relate to poorer word problem-solving performance, with negative effects from g = −1.08 to −0.08](informative-pictures-negative-effects.md) — related
 - [Contrasting problems show a graph can help on one problem and harm on another: verbal data reveal both more active graph use and more shallow, confident confirmation when graphs were present](graph-helpful-harmful-contrasting-cases.md) — related
 - [Learning time did not differ significantly between more than two and exactly two external representations, on only five effects](more-than-two-representations-no-learning-time-difference.md) — related

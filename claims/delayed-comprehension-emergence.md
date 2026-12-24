@@ -43,7 +43,8 @@ Trial with 375 fourth graders in 29 classes of 23 teachers in five US schools; t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching word meanings improves comprehension of texts that contain those words, with little effect on standardised comprehension tests](vocabulary-instruction-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Fourth graders receiving multi-component social studies vocabulary instruction made significantly greater vocabulary gains on a curriculum-based measure than comparison peers](multicomponent-vocab-cbm-gains.md) — related
 - [Graphic-organizer vocabulary instruction raises positive achievement emotions (enjoyment, hope, pride) more than the C(2)QU contextual process in fourth-grade social studies](gos-instruction-raises-positive-achievement-emotions.md) — related

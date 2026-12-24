@@ -43,8 +43,9 @@ Exploratory moderation analyses in the RCT found a significant treatment × pre-
 
 ## Discussion
 
-
 ## Related Claims
+
+- [High school students' gains in knowledge and attitudes after playing online clinical trial simulations did not differ reliably by gender or by minority status](vct-benefits-across-gender-ethnicity.md) — the general claim this finding bears on, with the studies behind it
 - [NBA Math Hoops significantly improves elementary and middle school students' math achievement compared to business-as-usual summer STEM programming (0.19 SD gain)](nba-math-hoops-improves-summer-math-achievement.md) — related
 - [NBA Math Hoops was implemented with high fidelity: teachers completed an average of 8.31 of 10 lessons and played 14.5 games per classroom over roughly 15 days](nba-math-hoops-high-implementation-fidelity.md) — related
 - [NBA Math Hoops students scored significantly lower than controls on a composite SEL measure (−0.21 SD), though remaining at moderately high levels](nba-math-hoops-lower-composite-sel.md) — related

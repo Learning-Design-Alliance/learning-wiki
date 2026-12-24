@@ -48,7 +48,7 @@ Reading Apprenticeship® is a secondary-school academic literacy curriculum and 
 - [Reading Apprenticeship® shows no effect on vocabulary (effect size 0.00)](../claims/reading-apprenticeship-no-vocabulary-effect.md) [~W]
 - [Reading Apprenticeship® has potentially positive effects on student science achievement in grades 7–9, based on one qualifying study](../claims/reading-apprenticeship-potentially-positive-science-achievement.md) [+W]
 - [Reading Apprenticeship® shows uncertain effects on life sciences achievement in one study](../claims/reading-apprenticeship-uncertain-life-sciences.md) [~W]
-- [Reading Apprenticeship® shows uncertain effects on literacy achievement across five studies](../claims/reading-apprenticeship-uncertain-literacy-achievement.md) [~W]
+- [Reading Apprenticeship® shows uncertain effects on literacy achievement across three studies that met What Works Clearinghouse standards](../claims/reading-apprenticeship-uncertain-literacy-achievement.md) [~W]
 - [Reading Apprenticeship® shows uncertain effects on mathematics achievement, with one significant negative finding](../claims/reading-apprenticeship-uncertain-mathematics-achievement.md) [~W]
 
 ## Related Products and Programmes
@@ -140,7 +140,7 @@ Reading Apprenticeship® is a professional development program that trains teach
 - [Reading Apprenticeship® has potentially positive effects on grade point average in core subjects, based on one qualifying study](../claims/reading-apprenticeship-potentially-positive-gpa.md) [+W]
 - [Reading Apprenticeship® has potentially positive effects on student science achievement in grades 7–9, based on one qualifying study](../claims/reading-apprenticeship-potentially-positive-science-achievement.md) [+W]
 - [Reading Apprenticeship® shows uncertain effects on life sciences achievement in one study](../claims/reading-apprenticeship-uncertain-life-sciences.md) [~W]
-- [Reading Apprenticeship® shows uncertain effects on literacy achievement across five studies](../claims/reading-apprenticeship-uncertain-literacy-achievement.md) [~W]
+- [Reading Apprenticeship® shows uncertain effects on literacy achievement across three studies that met What Works Clearinghouse standards](../claims/reading-apprenticeship-uncertain-literacy-achievement.md) [~W]
 - [Reading Apprenticeship® shows uncertain effects on mathematics achievement, with one significant negative finding](../claims/reading-apprenticeship-uncertain-mathematics-achievement.md) [~W]
 
 ## Related Elements

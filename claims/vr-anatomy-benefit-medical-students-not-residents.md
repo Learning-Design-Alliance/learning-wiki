@@ -45,6 +45,8 @@ Subgroup analysis by learner type across the 15 trials (12 studies of medical st
 Problems in the article itself, found on checking this page against it: Table 3 (meta-regression) prints confidence intervals that do not fit their coefficients and standard errors, e.g. year −0.12, SE 0.20, CI −3.06 to 0.67; intervention −0.33, SE 0.79, CI −0.53 to 0.27. The residents' upper limit is 1.01 in the text and 1.79 in Table 2.
 
 ## Related Claims
+
+- [Four longitudinal studies give no clear answer on whether less experienced users gain more from XR training](novices-benefit-more-from-xr-training.md) — the general claim this finding bears on, with the studies behind it
 - [VR-based anatomy teaching moderately improves learners' examination scores compared with traditional or 2D digital methods](vr-anatomy-teaching-improves-test-scores.md) — a broader claim this one bears on
 - [HF simulation's knowledge benefit was significant among residents and third/fourth-year students but not first-year students, and its skill benefit only among residents](participant-seniority-moderates-hf-benefit.md) — related
 - [VR-based training yields higher standardized knowledge examination scores than model simulation for otorhinolaryngology residents](vr-training-higher-knowledge-examination-scores-ent-residents.md) — reports the opposite

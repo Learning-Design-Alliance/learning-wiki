@@ -45,6 +45,8 @@ Comparative study with a control group pretest and post-test design at the Bangk
 Problems in the article itself, found on checking this page against it: Some printed effect sizes are implausible: d = 8.55 for the English program in grades one to two, and 2.61 and 3.40 in other grades.
 
 ## Related Claims
+
+- [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [A meta-analysis of 76 CLE research studies found students taught with CLE models 1-3 in Thai and English achieved at much higher percentages than traditionally taught students, with printed effect sizes from d = 0.60 to d = 8.55](cle-meta-analysis-large-effects-thai-english.md) — a broader claim this one bears on
 - [CLE classes showed more frequent learning behaviors, emotional-intelligence behaviors, and student-centered teacher behaviors than traditional classes, by Chi-Square comparison](cle-blind-study-behaviors-chi-square.md) — related
 - [In the large-scale Thai CLE project, 73% of control students in the northeast and 74% in the southern provinces scored below the experimental-group mean on Thai communicative performance](cle-thailand-large-scale-experiment-73-74-percent.md) — a broader claim this one bears on

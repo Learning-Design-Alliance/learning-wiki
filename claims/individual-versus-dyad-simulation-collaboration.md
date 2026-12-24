@@ -43,6 +43,8 @@ In a 2×2 experiment, 178 pre-service teachers (analysed as 60 individuals and 5
 
 ## Discussion
 ## Related Claims
+
+- [Dyad practice is non-inferior to individual practice in transferring simulation-based ultrasound skills to clinical performance with patients](dyad-practice-non-inferior-skills-transfer-ultrasound.md) — the general claim this finding bears on, with the studies behind it
 - [Automatic adaptive feedback based on artificial neural networks facilitates pre-service teachers' quality of justifications in written assignments in simulation-based learning](adaptive-feedback-improves-diagnosis-justification.md) — related
 - [Adaptive feedback does not improve pre-service teachers' diagnostic accuracy in simulation-based learning](ann-adaptive-feedback-no-diagnostic-accuracy-effect.md) — related
 - [Static expert-solution feedback had detrimental effects on the learning process when pre-service teachers worked in dyads](static-feedback-detrimental-dyads.md) — related

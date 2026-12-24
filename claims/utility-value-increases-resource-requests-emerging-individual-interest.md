@@ -53,4 +53,4 @@ Meta-analyzed logistic regression of the binary resource-request outcome across 
 - [Directly-communicated utility value increases beliefs about the usefulness of regression, unmoderated by baseline confidence or interest](utility-value-increases-usefulness-beliefs-unmoderated.md) — related
 - [Providing meaningful choice during a lesson increases perceived autonomy and triggered situational interest in undergraduates learning statistics](choice-increases-autonomy-triggered-situational-interest.md) — related
 - [Both choice and utility value manipulations increase maintained situational interest in regression by similar small amounts](both-manipulations-increase-maintained-situational-interest.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on

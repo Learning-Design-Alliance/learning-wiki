@@ -81,7 +81,8 @@ The same chi-squared comparison showed the potential-solution decision was 'refe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching problem-solving strategies shows positive effects, with larger ranges for reflection on problem solving than for multiple-strategy instruction](problem-solving-strategies-positive-effects.md) — the general claim this finding bears on, with the studies behind it
 - [DP1 students' problem-solving decision patterns are closer to experts' than RP2 students' are, by Euclidean distance, Manhattan distance, and multi-dimensional scaling](dp1-closer-to-experts-distances-mds.md) — related
 - [Experts consider difficult or uncertain problem areas, needed information, priorities, and information-gathering plans significantly more than novices, while novices more often focus on a potential solution](novice-expert-problem-solving-decision-differences.md) — related

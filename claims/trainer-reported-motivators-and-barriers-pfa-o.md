@@ -62,8 +62,9 @@ Qualitative analysis of open-ended responses from 39 participants on factors lim
 
 ## Discussion
 
-
 ## Related Claims
+
+- [People trained to pass on MECC training feel readier to deliver it when it fits their role and strategic goals, and are less motivated by goals imposed on them](preparedness-role-goals-mecc-cascade.md) — the general claim this finding bears on, with the studies behind it
 - [Trainers rate the PFA-O tool favourably overall, with workload cost and perceived capacity to account for trainee progress scoring lowest](criteria-scores-workload-and-progress-lowest.md) — related
 - [The 15-criterion didactic model predicts 71% of the variance in trainer motivation](didactic-model-predicts-71-percent-motivation-variance.md) — related
 - [Trainer motivation correlates with the usability, usefulness and acceptability dimensions and with the number of introductory PFA-O sessions conducted per year](motivation-correlates-dimensions-and-sessions-conducted.md) — related

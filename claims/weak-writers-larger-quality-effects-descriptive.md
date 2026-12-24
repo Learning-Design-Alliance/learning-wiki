@@ -46,6 +46,6 @@ Meta-regression comparing students with weak versus typical baseline writing ski
 
 ## Related Claims
 - [For writing quality, SRSD outperformed transcription instruction (β = 1.32) and effects were larger for weak writers (β = 0.92), both significant](srsd-vs-transcription-moderation-writing-quality.md) — related
-- [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — related
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — related
 - [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — related
 - [Effects of writing instruction vary across dimensions of composition: quality 0.32, productivity 0.31, other 0.34, but fluency smaller and non-significant (0.15)](writing-instruction-effects-vary-by-composition-dimension.md) — related

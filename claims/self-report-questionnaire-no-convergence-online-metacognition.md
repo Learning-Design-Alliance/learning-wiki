@@ -44,8 +44,9 @@ Correlational analysis of three metacognition measures in a grade 5 sample (effe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [When SRL is measured at a fine grain size (specific strategies), self-reports show low calibration with behavioral measures](fine-grained-srl-self-reports-low-calibration.md) — the general claim this finding bears on, with the studies behind it
 
 - [No significant relationship found between DLC interaction and self-reported metacognitive abilities on the MSLQ](no-mslq-relationship-dlc.md) — a narrower finding that bears on this claim
 - [The VisA instrument predicts word problem solving performance in grade 5, explaining 23 percent of variance](visa-instrument-predicts-word-problem-solving.md)

@@ -44,8 +44,9 @@ DLP year 2 survey: coached core-subject teachers reported better PD fit than non
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Effective CPD programs are tailored to participating teachers' specific needs and grounded in deep understanding of their contexts](cpd-programs-tailored-teacher-needs.md) — the general claim this finding bears on, with the studies behind it
 - [Teachers who report coaching as a partnership report more improvement in classroom challenges and higher technology-use confidence; voluntary participation and non-evaluative support correlate with improvement in classroom challenges](coaching-partnership-voluntary-non-evaluative.md) — related
 - [Coached teachers rated one-to-one meetings and classroom visits as among their most valuable interactions with a coach, and more often than non-coached peers said they had time to try and evaluate new ideas](job-embedded-coaching-active-learning.md) — related
 - [In one survey, coached teachers more often report sustained, followed-up professional development than non-coached peers, and more than 81% received at least 30 minutes of one-on-one coaching a week](sustained-coaching-contact-hours.md) — related

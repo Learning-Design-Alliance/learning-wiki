@@ -41,10 +41,22 @@ The review reports Kroesbergen et al. (2004) randomly assigned 265 students with
 
 > "At posttest, explicit instruction students significantly outperformed constructivist and control students on a computation multiplication measure and a measure of multiplication word problems."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do students learn more mathematics when methods are taught explicitly, or when they work them out themselves?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 review), `q2`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Powell 2011](https://doi.org/10.1111/j.1540-5826.2011.00329.x) | q3 · review · r2 | i? | this claim |
+| [Voskoglou 2019](https://doi.org/10.3390/educsci9030204) | q2 · causal · r1 | i? | [The constructive method benefited higher-performing students more, while the explicit grou](constructive-method-failure-rate-lower-performers.md) (qualifies) |
+| [Parwati et al. 2018](https://doi.org/10.3926/jotse.401) | q3 · causal · r2 | i? | [PSBLW improves mathematical problem-solving ability more than direct instruction](psblw-improves-math-problem-solving-ability.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
 ## Related Claims
-- [Schema-based instruction outperformed general-strategy instruction on word-problem measures](schema-based-instruction-outperforms-general-strategy.md) — related
+- [Schema-based instruction beats general-strategy instruction on third graders' word problems in one randomised trial and does not differ from it in another](schema-based-instruction-outperforms-general-strategy.md) — related
 - [Schema-broadening tutoring with mathematical equations improves word-problem outcomes for students at-risk for or with LD](schema-broadening-equations-tutoring.md) — related
 - [Single-subject schema-based instruction improved word-problem solving for three students with LD](schema-based-single-subject-jitendra-hoff.md) — related

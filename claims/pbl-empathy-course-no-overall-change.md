@@ -43,11 +43,12 @@ Pre/post paired t-test on K-IRI total scores for 45 Year 2 medical students comp
 
 ## Discussion
 
-
 ## Learner Variables
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Behavioural empathy interventions for physicians and medical students improve empathy skills with a moderate pooled effect (d = 0.50)](empathy-interventions-physicians-moderate-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Students with lower pre-test empathy improved significantly in empathy scores after the project-based course, while higher-empathy students did not](pbl-empathy-lower-group-improved.md) — a narrower finding that bears on this claim
 - [Residents did not report significant decreases in anxiety or improvements in management of emotions after PERCS-ICU](percs-icu-no-anxiety-or-emotion-management-gains.md) — related
 - [A semester-long seminar co-taught by educational specialists with intellectual disabilities showed no statistically significant scale-level pre–post changes in pre-service teachers' inclusion attitudes or self-efficacy](seminar-cotaught-id-no-scale-level-attitude-change.md) — related

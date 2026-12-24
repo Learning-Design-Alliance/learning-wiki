@@ -43,8 +43,9 @@ Within-subjects field experiment in which the honesty-associated story was adapt
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Evidence for a direct socialization effect of classic stories on children's moral behavior is weak and inconsistent](classic-stories-weak-inconsistent-moral-behavior-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Positive Consequence Moral Stories Promote Child Honesty](positive-consequence-moral-stories-promote-child-honesty.md)
 - [Moral stories emphasizing negative consequences of lying did not significantly affect honest or lying behaviour compared to control](negative-consequence-moral-stories-no-honesty-effect.md) — a broader claim this one bears on
 - [The honesty-promoting effect of positive-consequence moral stories is significant for 7–10-year-olds but not for 11-year-olds](positive-story-honesty-effect-ages-7-10.md) — related

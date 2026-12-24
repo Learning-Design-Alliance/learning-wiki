@@ -44,8 +44,9 @@ Experiment 1, a two-hour randomized lesson with 252 sixth graders assigned by cl
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The jigsaw classroom overall leads to positive effects, but findings vary depending on the academic subjects and psychosocial variables measured](jigsaw-overall-positive-effects-vary-by-subject-and-variable.md) — the general claim this finding bears on, with the studies behind it
 - [An internal meta-analysis across the five experiments estimated the jigsaw effect on learning at ES = 0.00, 95% CI (-0.10, 0.09)](internal-meta-analysis-jigsaw-es-zero.md) — a broader claim this one bears on
 - [With scrambled randomization and novel material, jigsaw produced no difference versus individualistic learning on a life-sciences test](jigsaw-vs-individualistic-null-sleep-cycle-e2.md) — related
 - [In a semester-long crossover experiment with a real teacher, learning scores under jigsaw were not higher than under teaching-as-usual in physics and chemistry](jigsaw-vs-tau-null-semester-e3a.md) — related

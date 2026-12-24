@@ -43,8 +43,9 @@ Between-groups comparison in the experiment with 89 graduate students assigned t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Content-specific feedback shows the strongest effect (g = .91); praise is moderate (g = .42); objective feedback is weak and non-significant (g = .13)](content-specific-feedback-strongest-effect-type.md) — the general claim this finding bears on, with the studies behind it
 - [A four-condition experimental design crossing feedback content (concise general vs. elaborated specific) with sender competence (high vs. low) plus a control group is feasible for studying peer feedback in writing revision](four-experimental-groups-feedback-content-competence-design.md) — a broader claim this one bears on
 - [Elaborated specific peer feedback from a high-competent peer is perceived as more adequate but elicits more negative affect than other feedback conditions in academic writing revision tasks](esf-high-competent-peer-more-adequate-more-negative-affect.md) — related
 - [Groups receiving feedback attributed to a low-competent peer outperformed groups receiving feedback attributed to a high-competent peer at posttest](low-competent-sender-outperformed-high-at-posttest.md) — related

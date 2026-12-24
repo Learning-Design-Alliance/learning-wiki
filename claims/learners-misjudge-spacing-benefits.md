@@ -65,7 +65,7 @@ Participants used a web-based programme to learn GRE-type vocabulary word pairs,
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Will learners space their study on their own?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **10 distinct studies** (4 associational, 2 causal, 2 review, 2 design), `q1`–`q3`, 1 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Will learners space their study on their own?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **14 distinct studies** (5 causal, 4 associational, 3 review, 2 design), `q1`–`q3`, 2 of 14 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -75,10 +75,14 @@ Participants used a web-based programme to learn GRE-type vocabulary word pairs,
 | [Bjork Dunlosky Kornell 2013](https://doi.org/10.1146/annurev-psych-113011-143823) | q2 · review · r? | i? | [Learners misjudge which learning strategies are effective](learners-misjudge-effective-learning-strategies.md) (supports) |
 | [transfer-funnel](https://doi.org/10.48550/arxiv.2607.01692) | q2 · design · r2 | i? | [Students rarely open transfer-practice cards immediately after solving; some want such pro](transfer-practice-timing-mismatch-delayed-review.md) (qualifies) |
 | transfer-funnel (2) | q2 · design · r3 | i? | [Students rarely open transfer-practice cards immediately after solving; some want such pro](transfer-practice-timing-mismatch-delayed-review.md) (qualifies) |
-| [Carpenter 2022](https://doi.org/10.1038/s44159-022-00089-1) | q2 · review · r2 | i? | [Learners underuse effective learning strategies such as spacing and retrieval practice](learners-underuse-effective-learning-strategies.md) (supports) |
-| [Hartwig & Dunlosky 2012](https://doi.org/10.3758/s13423-011-0181-y) | q2 · associational · r1 | i? | [Learners underuse effective learning strategies such as spacing and retrieval practice](learners-underuse-effective-learning-strategies.md) (supports) |
-| [Fergus 2022](https://doi.org/10.53761/1.19.2.8) | q1 · associational · r1 | i? | [Learners underuse effective learning strategies such as spacing and retrieval practice](learners-underuse-effective-learning-strategies.md) (supports) |
-| [Feenstra et al. 2024](https://doi.org/10.1007/s44217-024-00312-6) | q1 · associational · r1 | i3 · large gap between ideal and realistic days of study, d = 1.29 (self-report) | [Learners underuse effective learning strategies such as spacing and retrieval practice](learners-underuse-effective-learning-strategies.md) (supports) |
+| [Carpenter 2022](https://doi.org/10.1038/s44159-022-00089-1) | q2 · review · r2 | i? | [Most surveyed undergraduates say they test themselves, but many also reread and cram, abou](learners-underuse-effective-learning-strategies.md) (supports) |
+| [Hartwig & Dunlosky 2012](https://doi.org/10.3758/s13423-011-0181-y) | q2 · associational · r1 | i? | [Most surveyed undergraduates say they test themselves, but many also reread and cram, abou](learners-underuse-effective-learning-strategies.md) (supports) |
+| [Fergus 2022](https://doi.org/10.53761/1.19.2.8) | q1 · associational · r1 | i? | [Most surveyed undergraduates say they test themselves, but many also reread and cram, abou](learners-underuse-effective-learning-strategies.md) (supports) |
+| [Feenstra et al. 2024](https://doi.org/10.1007/s44217-024-00312-6) | q1 · associational · r1 | i3 · large gap between ideal and realistic days of study, d = 1.29 (self-report) | [Most surveyed undergraduates say they test themselves, but many also reread and cram, abou](learners-underuse-effective-learning-strategies.md) (supports) |
+| [Zechmeister 1980](https://doi.org/10.3758/bf03329756) | q3 · causal · r2 | i? | [Learners' predictions of recall miss the benefit of spacing: they rated massed items no lo](judgments-overconfidence-massed-items.md) (supports) |
+| [Zulkiply 2012](https://doi.org/10.3758/s13421-012-0238-9) | q3 · causal · r2 | i? | [Participants judged massing more effective than spacing even when their performance favore](massing-judged-more-effective-despite-performance.md) (supports) |
+| Kornell 2007 | q2 · review · r3 | i? | [Learners misapprehend the benefits of spacing: most perform better with spaced presentatio](spacing-benefits-misapprehended.md) (supports) |
+| [Wahlheim et al. 2011](https://doi.org/10.3758/s13421-010-0063-y) | q3 · causal · r2 | i2; i3 | [Metacognitive judgments (JOLs, CLJs, and confidence judgments) are sensitive to the benefi](metacognitive-judgments-sensitive-to-spacing.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -103,7 +107,7 @@ Participants used a web-based programme to learn GRE-type vocabulary word pairs,
 
 ## Related Claims
 
-- [Learners underuse effective learning strategies such as spacing and retrieval practice](learners-underuse-effective-learning-strategies.md) — the general claim this finding bears on, with the studies behind it
+- [Most surveyed undergraduates say they test themselves, but many also reread and cram, about half do not space their study, and few quiz themselves in order to learn](learners-underuse-effective-learning-strategies.md) — the general claim this finding bears on, with the studies behind it
 
 - [Spaced practice improves long-term retention](spaced-practice-improves-retention.md) — the effectiveness claim that learners' scheduling misjudgments prevent them from exploiting
 - [Cognitive overload degrades learning.](cognitive-overload-degrades-learning.md) — shares the theme that subjective experience during study is an unreliable guide to learning outcomes

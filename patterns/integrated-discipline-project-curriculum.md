@@ -14,7 +14,7 @@ grain_size: unit
 # Integrated-Discipline Project Curriculum
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (18 for, 9 mixed, 2 against) · 26 studies (8 causal, 6 design, 4 review, 4 qualitative, 2 associational, 2 theoretical), `q1`–`q3` · 3 of 26 report an effect size · 28 claims rest on one study
+> **Evidence** · 30 claims (19 for, 9 mixed, 2 against) · 27 studies (8 causal, 6 design, 4 review, 4 qualitative, 2 associational, 2 theoretical, 1 quant-synthesis), `q1`–`q3` · 4 of 27 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 
@@ -84,6 +84,14 @@ Ask for three facts when the brief omits them: **which disciplines the artifact 
 | Team size is unspecified | Start with three-person teams, and give each member a discipline role. | untested proposal |
 | The unit is graded and stakes are high | Credit each discipline's criteria separately, and add individual probes beside the team artifact. | untested proposal |
 | Teachers from different disciplines must co-design | Schedule regular joint meetings to map content, rubrics and project scope. Let teachers build an artifact themselves first. | [Mixed-discipline teacher making](../claims/mixed-disciplinary-teacher-making-supports-transdisciplinary-epistemic-liberation.md) [+M]; the joint meetings are an untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does teaching science, technology, engineering and maths together raise achievement over the usual teaching?* [Teaching with STEM practices raised academic achievement compared with traditional teaching in a meta-analysis (mean effect 0.44), with results varying widely between studies](../claims/stem-practices-moderate-academic-achievement-effect.md) [+M]
+- *Do designs that have groups integrate disciplinary perspectives together (themed units, simulations, guided deliberation) develop interdisciplinary competences and practices?* [Interdisciplinary humanities units improve students' interdisciplinary competences](../claims/interdisciplinary-humanities-units-improve-interdisciplinary-competences.md) [+M]
+- *Do students learn more from an integrated curriculum than from separate subject courses?* [Recent synthesis work, as reported in an opinion article on engineering education, finds no universal winner between subject-based and integrated curricula](../claims/no-universal-winner-integrated-versus-subject-based-curricula-engineering-review.md) [~W]
 
 ## Elements and limits
 

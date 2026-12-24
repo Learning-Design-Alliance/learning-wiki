@@ -43,9 +43,12 @@ Independent-samples t-test comparing post-test scores of 142 undergraduates rand
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Single noncollaborative, noncompetitive play shows the largest learning effects, significantly larger than single competitive play](single-noncompetitive-play-largest-media-effects.md) — the general claim this finding bears on, with the studies behind it
+
+- [Theoretically augmented game designs produce better learning outcomes than standard game versions (g = 0.34), with enhanced scaffolding designs showing g = 0.41](value-added-augmented-designs-benefit-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
 - [CS students who learned CT concepts through the iThinkSmart VR game-based application demonstrated significantly better CT competency scores than students in the control group](ithinksmart-vr-better-ct-competency-scores.md) — related
-- [A competition environment increases learners' motivation toward the instructional game](competition-increases-motivation-imms.md) — related
+- [In one study, students who played an instructional game with competition reported somewhat higher motivation than students who played it without](competition-increases-motivation-imms.md) — related
 - [Path analysis supports an indirect path from competition through motivation and in-game accuracy to post-test scores](path-analysis-competition-motivation-accuracy.md) — related

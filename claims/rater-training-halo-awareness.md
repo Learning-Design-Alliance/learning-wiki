@@ -47,4 +47,3 @@ Questionnaire finding from the randomised trial: untrained raters denied the hal
 ## Related Claims
 - [Brief frame-of-reference rater training made raters grade more stringently, closer to observers' overall level, but did not improve rating accuracy](rater-training-increases-stringency-toward-observers.md) — related
 - [Making trustworthiness metrics and visualizations explicit increased inter-rater reliability among learning engineers evaluating LLM responses](trustworthiness-metrics-visualizations-increase-expert-agreement.md) — related
-- [Frame-of-reference rater training has no measurable effect on individual rating accuracy in a real-life standardized physical examination assessment](rater-training-no-accuracy-effect-real-exams.md) — related

@@ -43,8 +43,9 @@ Experiment 1: 15 students per group from the UCSB Psychology Subject Pool, all l
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Part-task training produced an overall transfer cost relative to whole-task training](ptt-overall-transfer-cost.md) — the general claim this finding bears on, with the studies behind it
 - [Subjective difficulty ratings changed across presentations in the pattern cognitive load theory predicts](difficulty-ratings-track-part-whole-transition.md) — related
 - [Learner-paced part-part presentation yielded better transfer than whole-whole presentation in Experiment 2](exp2-part-part-transfer-advantage.md) — related
 - [Part and whole presentation orders produced equivalent retention in both experiments](retention-equivalent-across-presentation-orders.md) — related

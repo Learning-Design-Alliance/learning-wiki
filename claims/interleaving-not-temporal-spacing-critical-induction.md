@@ -43,8 +43,9 @@ Experiment 1 (80 introductory psychology students; 2 × 2 × 4 mixed design; 12 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The interleaving benefit is not caused by spacing, and the benefit extends to delayed tests](interleaving-not-spacing-persists-over-delay.md) — the general claim this finding bears on, with the studies behind it
 - [The effect of presentation style on inductive learning interacted with category discriminability in Experiment 2](discriminability-presentation-style-interaction-induction.md) — related
 - [Increasing temporal spacing between paintings while keeping a blocked-by-artist sequence produces test performance no better than massed presentation (Experiment 1)](temporal-spacing-alone-insufficient-for-induction.md) — possibly the same claim (merge candidate)
 - [The spacing advantage in perceptual induction learning persists when the memory load is low (only three similar artists to learn)](interleaving-benefit-persists-low-memory-load.md) — related

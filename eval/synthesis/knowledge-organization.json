@@ -45,6 +45,192 @@
         [
           "teacher-initiated-and-student-mediated-mapping-no-difference",
           "~"
+        ],
+        [
+          "concept-maps-moderate-overall-science-achievement-effect",
+          "+"
+        ],
+        [
+          "concept-map-effects-vary-by-science-subject",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "experts-categorise-by-solution-novices-by-surface",
+      "question": "Do experts group problems by underlying principle while beginners group them by surface features?",
+      "members": [
+        [
+          "surface-deep-crossing-replication-sorting",
+          "+"
+        ],
+        [
+          "expert-novice-problem-categorization-review",
+          "+"
+        ],
+        [
+          "novices-segment-experts-generalize-problem-representation",
+          "+"
+        ],
+        [
+          "qm-students-poor-problem-categorization",
+          "+"
+        ],
+        [
+          "faculty-qm-categorizations-rated-higher-than-students",
+          "+"
+        ],
+        [
+          "wider-expertise-spectrum-large-classes-categorization",
+          "~"
+        ],
+        [
+          "intro-students-select-expert-categories-contrary-to-chi",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "organized-text-high-structure-recall-advantage",
+      "question": "Is a well-organized, coherent text understood and remembered better than a poorly organized one?",
+      "members": [
+        [
+          "high-coherence-text-greater-multiple-choice-accuracy",
+          "+"
+        ],
+        [
+          "coherence-changes-improve-main-ideas",
+          "+"
+        ],
+        [
+          "story-grammar-structure-aids-narrative-memory",
+          "+"
+        ],
+        [
+          "reverse-cohesion-effect-background-knowledge",
+          "~"
+        ],
+        [
+          "cohesion-no-effect-delayed-recall",
+          "-"
+        ],
+        [
+          "higher-hierarchy-levels-recalled-better",
+          "~"
+        ],
+        [
+          "structural-signals-aid-problem-solving-not-recall",
+          "~"
+        ],
+        [
+          "prior-knowledge-coherence-interaction-keyword-sorting",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "developed-schema-higher-recall",
+      "question": "Do learners who already have a framework for a topic remember more of new material about it?",
+      "members": [
+        [
+          "schema-perspective-improves-text-recall",
+          "+"
+        ],
+        [
+          "baseball-knowledge-predicts-domain-comprehension-selectively",
+          "+"
+        ],
+        [
+          "prior-knowledge-determines-new-learning",
+          "~"
+        ],
+        [
+          "knowledge-compensates-textbase-not-inference",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "hierarchical-organization-improves-complex-task-performance",
+      "question": "Does giving learners the content as an organised whole, general ideas above details, improve performance over the same details without that organisation, and on which tasks and for whom?",
+      "members": [
+        [
+          "organization-task-match-determines-benefit",
+          "~"
+        ],
+        [
+          "strong-acquisition-tasks-improve-internalization",
+          "+"
+        ],
+        [
+          "higher-hierarchy-levels-recalled-better",
+          "~"
+        ],
+        [
+          "no-organization-effect-on-local-tasks",
+          "~"
+        ],
+        [
+          "ability-moderates-hierarchical-organization-benefit",
+          "~"
+        ],
+        [
+          "advance-organizers-improve-learning",
+          "~"
+        ],
+        [
+          "hierarchical-schema-instruction-transfer",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "integrated-presentation-increases-simultaneous-application",
+      "question": "Do learners use related kinds of knowledge together more when the material presents or prompts the connections?",
+      "members": [
+        [
+          "integration-prompts-improve-structural-integration-teacher-knowledge",
+          "+"
+        ],
+        [
+          "integrated-ppk-pck-instruction-positive-effects",
+          "+"
+        ],
+        [
+          "prompts-improve-first-order-knowledge-integration",
+          "+"
+        ],
+        [
+          "integration-prompts-no-effect-semantic-similarity",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "sorting-overlap-correlates-classroom-test-scores",
+      "question": "Do learners whose knowledge is organised more like an expert's score higher on tests?",
+      "members": [
+        [
+          "mc-scores-weakly-correlate-structural-knowledge",
+          "~"
+        ],
+        [
+          "weak-inconsistent-predictors-of-exam-gains",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "history-textbooks-lack-explanatory-structure",
+      "question": "Do textbooks leave out the links and main ideas that would show learners how the content fits together?",
+      "members": [
+        [
+          "causal-links-implicit-in-history-textbooks",
+          "+"
+        ],
+        [
+          "textbooks-fail-postulate-attribution",
+          "+"
         ]
       ]
     }

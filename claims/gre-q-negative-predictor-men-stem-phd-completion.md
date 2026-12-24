@@ -43,8 +43,9 @@ Logistic regression and two-way ANOVA of GRE scores and completion for 1805 U.S.
 
 ## Discussion
 
-
 ## Related Claims
+
+- [GRE subtest scores do not predict graduating with a Ph.D. among biomedical graduate students after controlling for other admissions criteria](gre-no-predict-phd-completion.md) — the general claim this finding bears on, with the studies behind it
 - [In engineering, men who left doctoral programs had significantly higher GRE Q scores than men who completed, and lowest-quartile men completed at a rate 25% higher than highest-quartile men](engineering-men-gre-q-negative-predictor.md) — a narrower finding that bears on this claim
 - [GRE scores do not differ between students who leave STEM PhD programs during the first year and those who complete](gre-no-difference-first-year-leavers.md) — reports the opposite
 - [Women enrolled in STEM PhD programs had GRE Q scores averaging about 40 points lower than men at each institution while completing at similar rates](gre-q-gender-gap-similar-completion.md) — related

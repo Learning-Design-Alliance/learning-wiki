@@ -43,7 +43,7 @@ Because generating self-explanations takes considerable time and is not a widely
 
 ## Claims
 
-- [Self-explanation beats unguided studying for equal time, but instructional explanations, problem solving and retrieval practice can be equally or more effective](../claims/instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) [+W]
+- [Self-explanation prompts beat unguided studying for equal time, but show no overall advantage over instructional explanations and can be weaker than repeated testing](../claims/instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) [+W]
 
 ## Related Strategies
 

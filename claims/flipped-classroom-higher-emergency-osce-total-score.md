@@ -46,6 +46,8 @@ Prospective intervention-control study in which 165 fifth-year students (79 flip
 Problems in the article itself, found on checking this page against it: The text says the flipped group did better in all but two clusters, but Table 3 shows the classic group significantly higher on Stroke basic measures (98.0 vs 90.0).
 
 ## Related Claims
+
+- [Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80 across four studies), with very wide variation between studies](flipped-classroom-procedural-skills-medical-education.md) — the general claim this finding bears on, with the studies behind it
 - [Flipped classroom students score higher than classic classroom students on 19 of 22 OSCE item-group clusters, with no significant difference on two and a lower score on one (stroke basic measures)](flipped-classroom-osce-item-group-clusters.md) — a narrower finding that bears on this claim
 - [AI-assisted CBL+FC residents achieve higher OSCE total scores than lecture controls, driven by history collection and physical examination stations](ai-assisted-cbl-fc-osce-total-scores.md) — related
 - [AI-assisted peer teaching improves OSCE performance, with the largest effect on clinical reasoning](ai-assisted-peer-teaching-osce-clinical-reasoning.md) — related

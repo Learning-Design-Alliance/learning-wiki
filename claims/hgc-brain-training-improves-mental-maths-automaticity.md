@@ -81,8 +81,9 @@ Pre-test equivalence check using independent samples t-test showed "no significa
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mathematics video games yield a small, marginally significant achievement advantage over traditional classroom instruction in PreK-12](gbl-math-small-positive-overall-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Comparison classes that later received the HGC intervention showed greater improvement after using HGCs than during traditional instruction, replicating the initial finding](hgc-replication-crossover-classes.md) — a narrower finding that bears on this claim
 - [Brain games produce statistically significant cognitive performance gains in older adults, but gains are modest and do not detect improvements over control tasks or produce far transfer](brain-gains-modest-no-far-transfer.md) — related
 - [The HGC intervention group significantly outperformed the comparison group on each of the four Basic Number Facts sub-tests (addition, subtraction, multiplication, division)](hgc-gains-across-all-four-operations.md) — related

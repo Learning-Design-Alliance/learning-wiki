@@ -43,8 +43,9 @@ Randomized two-condition experiment in teacher education seminars (n = 36 with p
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Coherence Principle Irrelevant Material Hurts Learning](coherence-principle-irrelevant-material-hurts-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Related decorative pictures do not increase triggered or maintained situational interest; in Experiment 2 they reduced maintained interest](related-pictures-no-interest-increase.md) — related
 - [Related decorative pictures improved the accuracy of eighth-graders' confidence judgments for knowledge items but not transfer items (Experiment 2); university students showed no such gain (Experiment 1)](related-pictures-improve-metacognitive-monitoring-exp2.md) — related
 - [Related decorative pictures do not enhance transfer performance in either experiment (null results for correctness and metacognitive monitoring)](related-decorative-pictures-no-transfer-effect.md) — related

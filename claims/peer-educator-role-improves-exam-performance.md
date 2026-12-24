@@ -43,7 +43,8 @@ Randomized cross-over study of 135 first-year medical students in the Gastroente
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning By Teaching Improves Tutor Learning](learning-by-teaching-improves-tutor-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Process expertise of preceptors is associated with a small, statistically significant improvement in first-year medical students' end-of-course examination performance](process-expertise-improves-small-group-learning-outcomes.md) — related
 - [Assuming the peer educator role increases students' self-reported preparation time for small-group sessions (Cohen's d 1.3)](peer-educator-role-increases-preparation-time.md) — related

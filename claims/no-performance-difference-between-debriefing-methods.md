@@ -43,8 +43,9 @@ Between-group comparison in the randomised pilot trial using constrained linear 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Medical students' performance in simulated crises does not differ significantly between peer-led and instructor-led debriefing](peer-led-debriefing-as-effective-as-instructor-led.md) — the general claim this finding bears on, with the studies behind it
 - [ABCDE adherence rose significantly from baseline to follow-up within both debriefing groups in pre-test–post-test comparisons following immersive VR paediatric emergency training](vr-training-improves-abcde-adherence.md) — related
 - [Time to critical actions improved significantly only in the self-guided debriefing group](time-to-critical-actions-improved-self-guided-only.md) — related
 - [Immersive VR paediatric emergency training significantly improves interprofessional teamwork from baseline to 1-month follow-up in both debriefing groups](vr-training-improves-teamwork-both-debriefing-groups.md) — related

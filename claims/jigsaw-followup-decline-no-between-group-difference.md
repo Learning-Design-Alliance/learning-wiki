@@ -64,6 +64,8 @@ Dependent t test within the jigsaw group (n=23) one month after instruction; the
 Problems in the article itself, found on checking this page against it: Printed statistics cannot be right: final-test t = 41.318 for means 83.04 and 71.96 (SD 6.61 and 6.17, n = 23 each), which give t of about 5.9; the jigsaw final mean is 83.70 in Table 7 and 83.04 in Table 8; the 22.18-point rise matches neither.
 
 ## Related Claims
+
+- [Jigsaw cooperative learning produces greater knowledge retention than lecture-based teaching in delayed testing](jigsaw-greater-retention-vietnam-mae.md) — the general claim this finding bears on, with the studies behind it
 - [Knowledge gained through performing-arts teaching persisted: permanence-test scores four weeks later showed no significant drop from posttest and remained higher than the control group](performing-arts-knowledge-permanence.md) — related
 - [Writing gains from written corrective feedback decline between post-test and delayed post-test](wcf-gains-decline-delayed-posttest.md) — related
 - [Technology-supported teaching produced higher learning retention four months later, while control-group retention fell below its pre-test level](technology-supported-teaching-higher-retention-four-months.md) — related

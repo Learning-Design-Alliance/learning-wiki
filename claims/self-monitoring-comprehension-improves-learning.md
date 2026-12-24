@@ -66,21 +66,31 @@ Low-achieving Nigerian senior-secondary students (n=127, in four intact classes)
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does teaching learners to check their own work during a task improve their performance on it?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **11 distinct studies** (4 quant-synthesis, 3 causal, 2 review, 1 theoretical, 1 associational), `q2`–`q4`, 3 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does teaching learners to check their own work during a task improve their performance on it?* This table gathers the studies behind this claim and the 15 narrower claims that bear on it: **21 distinct studies** (11 causal, 6 quant-synthesis, 2 review, 1 theoretical, 1 associational), `q2`–`q4`, 6 of 21 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [de Boer et al. 2018](https://doi.org/10.1016/j.edurev.2018.03.002) | q4 · quant-synthesis · r? | i2 · medium effect, Hedges' g=0.50 (posttest), g=0.63 (follow-up) | this claim |
 | [Adimora et al. 2017](https://doi.org/10.18844/prosoc.v3i3.1582) | q2 · causal · r1 | i? | this claim |
-| [Guo 2022](https://doi.org/10.1111/jcal.12650) | q4 · quant-synthesis · r? | i2 · medium effect, g=0.40, 95% CI [0.31, 0.49] | [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) (supports) |
-| [Wong et al. 2019](https://doi.org/10.1080/10447318.2018.1543084) | q3 · review · r2 | i? | [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) (supports) |
+| [Guo 2022](https://doi.org/10.1111/jcal.12650) | q4 · quant-synthesis · r? | i2 · medium effect, g=0.40, 95% CI [0.31, 0.49] | [In computer-based and online learning, metacognitive prompts raise self-regulated learning](metacognitive-prompts-improve-learning.md) (supports) |
+| [Wong et al. 2019](https://doi.org/10.1080/10447318.2018.1543084) | q3 · review · r2 | i? | [In computer-based and online learning, metacognitive prompts raise self-regulated learning](metacognitive-prompts-improve-learning.md) (supports) |
 | [Zimmerman 2002](https://doi.org/10.1207/s15430421tip4102_2) | q3 · review · r? | i? | [Self-regulated learning models treat self-monitoring as a core process through which learn](self-monitoring-improves-self-regulation.md) (supports) |
 | [Butler & Winne 1995](https://doi.org/10.3102/00346543065003245) | q3 · theoretical · r? | i? | [Self-regulated learning models treat self-monitoring as a core process through which learn](self-monitoring-improves-self-regulation.md) (supports) |
-| [Scheibel et al. 2023](https://doi.org/10.1177/01626434221085554) | q3 · quant-synthesis · r1 | i? | [Self Monitoring Improves On Task Behavior](self-monitoring-improves-on-task-behavior.md) (qualifies) |
-| [McDougall et al. 2015](https://doi.org/10.64546/jaasep.289) | q3 · quant-synthesis · r? | i? | [Self Monitoring Improves On Task Behavior](self-monitoring-improves-on-task-behavior.md) (qualifies) |
-| [Bellhäuser 2022](https://doi.org/10.3389/fpsyg.2022.813381) | q3 · causal · r2 | i? | [A daily learning diary alone (Group D) did not produce statistically significant pre-post ](learning-diary-alone-no-significant-srl-gains-online-math-prep-course.md) (qualifies) |
+| [Scheibel et al. 2023](https://doi.org/10.1177/01626434221085554) | q3 · quant-synthesis · r1 | i? | [In small single-case studies, self-monitoring prompted by an app or vibrating device impro](self-monitoring-improves-on-task-behavior.md) (qualifies) |
+| [McDougall et al. 2015](https://doi.org/10.64546/jaasep.289) | q3 · quant-synthesis · r? | i? | [In small single-case studies, self-monitoring prompted by an app or vibrating device impro](self-monitoring-improves-on-task-behavior.md) (qualifies) |
+| [Bellhäuser 2022](https://doi.org/10.3389/fpsyg.2022.813381) | q3 · causal · r2 | i? | [A daily learning diary alone (Group D) did not produce statistically significant pre-post ](learning-diary-alone-no-significant-srl-gains-online-math-prep-course.md) (qualifies); [Web-based SRL training combined with a learning diary (Group TD) produced statistically si](web-based-srl-training-with-diary-raises-srl-knowledge-and-self-efficacy-not-math.md) (counts against) |
 | [Gentner et al. 2024](https://doi.org/10.1007/s11251-024-09671-x) | q3 · causal · r2 | i3 · rise in self-reported metacognitive strategy use over four weeks, ηp² = 0.30 (within one group) | [A daily learning diary alone (Group D) did not produce statistically significant pre-post ](learning-diary-alone-no-significant-srl-gains-online-math-prep-course.md) (qualifies) |
 | Lallé 2017 | q2 · associational · r1 | i? | [In a 16-student dataset, behavioral measures of compliance with MetaTutor's stay-on-page a](no-learning-effect-for-metacognitive-monitoring-prompts.md) (qualifies) |
+| [Dignath 2023](https://doi.org/10.1007/s10648-023-09718-4) | q3 · quant-synthesis · r? | i2 | [Monitoring tools produce a moderate effect on academic achievement (d = 0.42), supporting ](monitoring-tools-achievement-d042.md) (supports) |
+| [Yan et al. 2022](https://doi.org/10.1016/j.edurev.2022.100484) | q4 · quant-synthesis · r2 | i2 | [Self-assessment interventions significantly improve academic performance compared with con](sa-intervention-improves-academic-performance.md) (supports) |
+| [Arslantas 2017](https://doi.org/10.21890/ijres.327905) | q2 · causal · r2 | i? | [Self-monitoring strategies used during or at the end of Social Studies lessons significant](self-monitoring-strategies-improve-achievement.md) (supports) |
+| [Raaijmakers 2018](https://doi.org/10.1007/s11251-017-9434-0) | q3 · causal · r2 | i? | [Video modeling training of self-assessment and task-selection skills improves secondary st](video-modeling-srl-training-improves-posttest-performance.md) (supports) |
+| Javaherbakhsh 2010 | q2 · causal · r1 | i? | [Iranian EFL learners who assessed their own writing with a checklist and received the teac](self-assessment-checklist-improves-efl-writing-posttest.md) (qualifies) |
+| [Athavale et al. 2026](https://doi.org/10.1007/s11409-026-09500-1) | q2 · causal · r2 | i2 · medium effect on self-reported metacognitive awareness, d = 0.50; learning outcomes not significant | [Web-based SRL training combined with a learning diary (Group TD) produced statistically si](web-based-srl-training-with-diary-raises-srl-knowledge-and-self-efficacy-not-math.md) (counts against) |
+| [de Bruin 2017](https://doi.org/10.1007/s11409-016-9159-5) | q3 · causal · r2 | i? | [The Monitoring Exercise had no significant main effect on the accuracy of exam score predi](monitoring-exercise-reduced-overconfidence-only.md) (counts against) |
+| [McCarthy 2017](https://doi.org/10.1007/978-3-319-61425-0_17) | q3 · causal · r2 | i? | [Neither metacognitive support (performance threshold or self-assessment) enhanced learning](metacognitive-supports-no-effect-istart.md) (counts against) |
+| [Nadja Gentner & Tina Seufert 2020](https://doi.org/10.1007/s11409-020-09227-7) | q3 · causal · r2 | i? | [Cognitive and metacognitive prompts did not increase self-reported online strategy use, th](prompts-no-effect-strategy-use-outcomes-hypermedia.md) (counts against) |
+| [Rebecca Pape 2026](https://doi.org/10.1016/j.learninstruc.2025.102294) | q2 · causal · r2 | i? | [Metacognitive prompting did not significantly support young learners’ recall learning perf](prompting-no-recall-performance-effect.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -102,17 +112,17 @@ Open questions for future evidence passes: whether the benefit of monitoring lie
 - [Assessment for learning improves achievement.](assessment-for-learning-improves-achievement.md) — low-stakes checks provide external calibration for self-monitoring
 - [Retrieval practice improves retention.](retrieval-practice-improves-retention.md) — retrieval exposes comprehension gaps that fluency-based self-judgments miss
 - [Self-regulated learning](../theories/self-regulated-learning.md) — the theoretical framework in which comprehension monitoring is a core phase
-- [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — related
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](metacognitive-prompts-improve-learning.md) — related
 - [Mnemonic Instruction Improves Recall For Students With Disabilities](mnemonic-instruction-improves-recall-for-students-with-disabilities.md) — related
 - [Prior Knowledge Needed For Accurate Self Assessment](prior-knowledge-needed-for-accurate-self-assessment.md) — related
 - [Reading Strategy Instruction Improves Comprehension](reading-strategy-instruction-improves-comprehension.md) — a narrower finding that bears on this claim
 - [Reflective Practice Improves Outcomes When Structured](reflective-practice-improves-outcomes-when-structured.md) — related
-- [Self Talk Improves Learning And Performance](self-talk-improves-learning-and-performance.md) — related
+- [Self-talk interventions improve performance on tasks, mostly in sport, by a medium amount on average](self-talk-improves-learning-and-performance.md) — related
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — a broader claim this one bears on
 - [Strategy Instruction Improves Learning](strategy-instruction-improves-learning.md) — a broader claim this one bears on
-- [Metacognitive Strategies Improve Learning](metacognitive-strategies-improve-learning.md) — a broader claim this one bears on
+- [Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement](metacognitive-strategies-improve-learning.md) — a broader claim this one bears on
 - [Self-questioning improves comprehension](self-questioning-improves-comprehension.md) — a narrower finding that bears on this claim
-- [Writing To Learn Improves Understanding](writing-to-learn-improves-understanding.md) — related
+- [Writing about content during instruction gives a small gain in achievement over conventional teaching](writing-to-learn-improves-understanding.md) — related
 - [In high-stakes homework settings, answer-first checking functions as a rational self-regulation strategy and diagnostic checkpoint rather than shortcutting](answer-first-checking-as-self-regulated-diagnostic-checkpoint.md) — a narrower finding that bears on this claim
 - [Two novice programmers said an AI tutor became clearer once it added checkpoints and paused between ideas, and they asked for brief definitions of new terms](checkpoints-and-definitions-improved-clarity.md) — a narrower finding that bears on this claim
 - [Qualitatively, Socratic prompts supported reflective monitoring while directive feedback was associated with overload and resistance](socratic-prompts-reflection-directive-overload-qualitative.md) — a narrower finding that bears on this claim

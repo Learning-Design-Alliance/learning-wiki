@@ -47,6 +47,6 @@ A proposed research opportunity stated in the article's theoretical reflection; 
 ## Related Claims
 - [The ontology and specificity of the representational scheme used are crucial factors, defining what can be expressed and how much room for interpretation remains](representational-scheme-ontology-and-specificity-crucial.md) — related
 - [Recall from bar graphs is more accurate when the recall format matches the studied graph format, a small effect that the content's thematic emphasis can override](mismatched-graphic-organizers-increase-extraneous-load.md) — related
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — related
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — related
 - [CSCL environments in which students share external representations share characteristics that induce considerable cognitive load](cscl-environments-induce-considerable-cognitive-load.md) — related
 - [From a cognitive load theory point of view, studying worked-out external representations may lead to better learning outcomes than (co)-construction, the standard mode of operation in CSCL](studying-worked-out-representations-may-beat-co-construction.md) — related

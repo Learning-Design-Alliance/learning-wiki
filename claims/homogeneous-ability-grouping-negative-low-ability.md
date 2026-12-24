@@ -58,11 +58,16 @@ Meta-analysis of studies on differentiation practices in primary education. The 
 
 ## Discussion
 
-
 ## Learner Variables
 - [General Cognitive Ability](../learner-variables/general-cognitive-ability.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Stratified teaching has a moderate positive effect on Chinese middle and high school students' academic performance (SMD = 0.53)](stratified-teaching-positive-moderate-effect-chinese-secondary.md) — the general claim this finding bears on, with the studies behind it
+
+- [A practice-framework article, quoting Johnston and Wildy (2016), reports that the literature generally finds attainment grouping (streaming) harms learning outcomes, while noting the research is contested](streaming-impacts-negatively-on-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
+
+- [A review reports more benefits for heterogeneously than for homogeneously formed teams, but two controlled studies in college biology detected no overall difference in learning](heterogeneous-teams-more-benefits-than-homogeneous.md) — the general claim this finding bears on, with the studies behind it
 - [Differentiation embedded in a broader program or reform has small to moderate positive effects on primary students' performance](differentiation-within-broader-program-positive-effects.md) — related
 - [The double-dose policy led schools to track algebra classes by entering math skills, making classrooms more homogeneous in ability](double-dose-induced-algebra-tracking.md) — related
 - [Interactive pedagogy increased nearly half a standard deviation for below-norm students in homogeneous double-dose algebra classes](interactive-pedagogy-increased-below-norm.md) — related

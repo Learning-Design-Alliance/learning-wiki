@@ -44,8 +44,9 @@ ANCOVA on post-test scores of a quasi-experimental study with 45 fifth-graders i
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Assessment for learning improves achievement](assessment-for-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [A fifth-grade class taught with formative assessment reported more positive attitudes toward social studies than a comparison class](formative-assessment-improved-attitudes-toward-lesson.md) — related
 - [Integrating weekly Kahoot! activities improved elementary students' post-test science knowledge compared with textbook-only instruction](kahoot-post-science-knowledge-gains.md) — related
 - [Formative assessment practices did not significantly affect fifth-graders' self-regulation skills relative to the control group](formative-assessment-no-significant-self-regulation-effect.md) — related

@@ -63,8 +63,9 @@ Null result within the same trial's DOPS assessment: obtaining informed consent 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [BOPPPS teaching significantly improves skill scores compared with lecture-based learning in Chinese medical education (SMD 1.15)](boppps-improves-skill-scores-vs-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [The BOPPPS-based micro-lecture group outperformed controls on eight of eleven DOPS clinical skills indicators (p < 0.005), with preoperative preparation at the significance threshold and no differences on informed consent or patient communication](boppps-microlecture-dops-clinical-skills.md) — related
 - [Integrated online-PBL-CBL teaching improves six DOPS procedural dimensions but not overall DOPS performance](online-pbl-cbl-dops-six-dimensions-improved.md) — related
 - [Integrated model improves six of seven DOPS domains but not humanistic literacy](microskills-cptm-dops-mixed.md) — related

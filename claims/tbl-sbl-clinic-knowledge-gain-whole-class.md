@@ -46,6 +46,8 @@ Retrospective single-group pre-post study of the whole cohort (n = 40) using Wil
 Problems in the article itself, found on checking this page against it: The article contradicts itself on when the team test was taken: the methods say both before the simulation started and at the end of the simulation clinic; the results say before the simulation component.
 
 ## Related Claims
+
+- [Students perform significantly higher on the team portion of the Readiness Assessment Test than on the individual portion in a TBL laboratory module](team-rat-scores-higher-than-individual-rat.md) — the general claim this finding bears on, with the studies behind it
 - [The voluntary survey subgroup (n = 25) also showed a significant knowledge gain from IRAT to TRAT (r = .85)](tbl-sbl-clinic-knowledge-gain-subgroup.md) — a narrower finding that bears on this claim
 - [Students' overall self-rated clinical confidence in infant dysphagia care rose significantly after the integrated clinic (n = 25, r = .87)](tbl-sbl-clinic-confidence-gain-overall.md) — related
 - [Hands-on CPR, endotracheal intubation, and defibrillation operational scores rose significantly from pre-test to post-test in paediatric postgraduates after integrated simulation with TBL, in a single-group pre-post study](simulation-tbl-improves-paediatric-cpr-skill-scores.md) — related

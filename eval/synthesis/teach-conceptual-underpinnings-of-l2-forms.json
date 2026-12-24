@@ -93,6 +93,154 @@
         [
           "grammar-as-skill-is-a-conflation",
           "-"
+        ],
+        [
+          "instructed-learners-outperform-others-simple-rules",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "cl-image-schemas-outperform-traditional-preposition-instruction",
+      "question": "Does explaining the meaning behind a second-language form teach it better than standard rules or translation?",
+      "members": [
+        [
+          "cl-gains-spatial-exceed-metaphorical",
+          "~"
+        ],
+        [
+          "cognitive-linguistics-outperforms-translation-exposed-pvs",
+          "+"
+        ],
+        [
+          "cognitive-linguistics-transfer-unexposed-pvs",
+          "+"
+        ],
+        [
+          "cl-core-sense-preposition-instruction-improves-use",
+          "~"
+        ],
+        [
+          "cg-based-voice-instruction-significant-gains",
+          "~"
+        ],
+        [
+          "traditional-instruction-superior-oral-spontaneous",
+          "-"
+        ],
+        [
+          "cg-instruction-effective-explicit-grammar-knowledge",
+          "-"
+        ],
+        [
+          "cg-gains-kept-increasing-delayed-posttest",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "skill-specificity-l2-grammar-practice",
+      "question": "Does second-language practice carry over to skills and tasks other than the one practised?",
+      "members": [
+        [
+          "task-repetition-fluency-complexity-same-task-only",
+          "+"
+        ],
+        [
+          "structured-repetition-fluency-task-specific",
+          "+"
+        ],
+        [
+          "immediate-repetition-benefits-oral-performance",
+          "~"
+        ],
+        [
+          "carousel-task-immediate-repetition-benefits",
+          "~"
+        ],
+        [
+          "attention-shift-meaning-to-form-over-cycles",
+          "~"
+        ],
+        [
+          "automatization-requires-practice-consistent-environment",
+          "+"
+        ],
+        [
+          "traditional-instruction-gains-production-only",
+          "+"
+        ],
+        [
+          "processing-instruction-gains-comprehension-and-production",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "explicit-outperforms-implicit-refusal-instruction",
+      "question": "Does teaching requests, refusals and apologies explicitly work better than teaching them implicitly or not at all?",
+      "members": [
+        [
+          "explicit-teaching-beats-implicit-for-pragmatic-routines",
+          "~"
+        ],
+        [
+          "explicit-metapragmatic-instruction-improves-request-awareness",
+          "+"
+        ],
+        [
+          "explicit-apology-instruction-improves-pragmatic-appropriateness",
+          "+"
+        ],
+        [
+          "both-treatments-beat-control-ajt",
+          "~"
+        ],
+        [
+          "instruction-type-comparison-inconclusive-implicit-slight-edge",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "iegi-outperforms-degi-oral-production",
+      "question": "Do learners learn a rule better by working it out from examples than by being told it first?",
+      "members": [
+        [
+          "iegi-outperforms-degi-rule-analysis",
+          "+"
+        ],
+        [
+          "iegi-degi-no-difference-predefined-context",
+          "-"
+        ],
+        [
+          "inductive-beats-deductive-grammar-university-jordan",
+          "+"
+        ],
+        [
+          "inductive-beats-deductive-grammar-elementary-jordan",
+          "+"
+        ],
+        [
+          "gcr-activities-significant-posttest-advantage-young-efl",
+          "+"
+        ],
+        [
+          "inductive-drill-superior-validity-decisions",
+          "+"
+        ],
+        [
+          "review-inductive-effective-most-cases",
+          "+"
+        ],
+        [
+          "task-type-moderates-induction-error-usefulness",
+          "~"
+        ],
+        [
+          "rule-example-sequence-efficient-rule-introduction",
+          "-"
         ]
       ]
     }

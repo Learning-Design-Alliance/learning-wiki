@@ -48,7 +48,7 @@ Regression on the correctness boost in the Active section (Table 4) of the pilot
 
 ## Related Claims
 - [AI-assisted guided active reading lowers comprehension accuracy by 12% on average relative to manual writing, with the most variable (bimodal) outcomes across participants](ai-assisted-reading-accuracy-decline-bimodal.md) — related
-- [Complete reliance on generative AI for summary-writing tasks reduces reading-comprehension accuracy by 25.1% relative to manual writing, after adjusting for background knowledge and demographics](ai-writing-reliance-reduces-comprehension-accuracy.md) — related
+- [In a pilot with 32 college-educated adults, reading-comprehension accuracy was lower when AI wrote the summary than when participants wrote it themselves (25.1% lower after adjustment)](ai-writing-reliance-reduces-comprehension-accuracy.md) — related
 - [Baseline capability moderates AI productivity benefits non-monotonically across AI's capability frontier](baseline-capability-nonmonotonic-ai-benefit.md) — a broader claim this one bears on
 - [AI Interaction Competence, not GPA or prior knowledge, is the decisive moderator of LLM-assisted learning gains](aic-moderates-llm-learning-gains.md) — reports the opposite
 - [AI access raises immediate unaided test scores by 7.2 percentage points (0.28 SD) after a timed learning phase](genai-access-raises-immediate-test-scores.md) — related

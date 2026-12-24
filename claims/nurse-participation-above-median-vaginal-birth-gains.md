@@ -62,7 +62,8 @@ Subgroup of the same GEE analysis for hospitals at or below the median nurse par
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Simulation-based CRM training may translate to improved patient outcomes, including decreased mortality, based on a small number of studies](simulation-crm-training-patient-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Physician training participation above the median was not associated with a significant change during the training period, with significance emerging only in the post-intervention period](physician-participation-delayed-vaginal-birth-gains.md) — related
 - [After the training, the estimated median duration of active labor until vaginal delivery was longer (330 to 435 minutes)](longer-active-labor-duration-post-training.md) — related

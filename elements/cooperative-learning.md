@@ -13,7 +13,7 @@ generated:
 # Cooperative Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 44 claims (29 for, 13 mixed, 2 against) · 35 studies (20 causal, 10 quant-synthesis, 2 review, 2 associational, 1 qualitative), `q1`–`q3` · 11 of 35 report an effect size · 42 claims rest on one study
+> **Evidence** · 44 claims (29 for, 13 mixed, 2 against) · 35 studies (20 causal, 10 quant-synthesis, 2 review, 2 associational, 1 qualitative), `q1`–`q3` · 12 of 35 report an effect size · 42 claims rest on one study
 
 ## Description
 Cooperative learning organizes instruction so that small groups of learners work interdependently toward a shared goal, with each member responsible for both their own learning and their teammates' learning. It is distinguished from mere group work by deliberate structuring: positive interdependence, individual accountability, promotive interaction, social skills, and group processing (Johnson & Johnson's five elements).
@@ -76,7 +76,7 @@ Cooperative learning reliably improves achievement when group goals and individu
 - [In a small quasi-experiment, STAD cooperative learning alone did not raise first-year undergraduates' electrochemical cells scores significantly above traditional teaching](../claims/stad-alone-equals-traditional-teaching-electrochemical-cells.md) [-W]
 - [Scaffolded Think-Group-Share learning produced significantly higher learner satisfaction than Group Investigation and Learning Together in Indonesian elementary EFL classes](../claims/stgs-higher-satisfaction-than-gi-lt.md) [+W] — attached 2026-11-01 from Octavia Mantik (2017), which proposed "Scaffolded Think-Group-Share learning: a three-step cooperative method with an individual hard-scaffolding worksheet before group work".
 - [Scaffolded Think-Group-Share students significantly outperformed Group Investigation and Learning Together students on all three comprehension tests, with the smallest margin against Group Investigation on the third test](../claims/stgs-outperformed-on-comprehension-tests.md) [+W] — attached 2026-11-01 from Octavia Mantik (2017), which proposed "Scaffolded Think-Group-Share learning: a three-step cooperative method with an individual hard-scaffolding worksheet before group work".
-- [Descriptive post-test means showed cooperative learning students scoring substantially higher than control students](../claims/posttest-descriptive-means-cooperative-vs-control.md) [+W]
+- [Descriptive post-test means showed cooperative learning students scoring substantially higher than control students](../claims/cooperative-learning-improves-financial-accounting-achievement.md) [+W]
 - [No significant difference in interest between male and female students taught electrochemistry with Round-robin](../claims/round-robin-electrochemistry-interest-no-gender-difference.md) [~W]
 - [In a comparison of two college mathematics classes, the class taught with STAD cooperative learning scored slightly higher on mathematics achievement after the course than the class taught with problem-based learning](../claims/stad-cooperative-learning-higher-math-achievement-than-pbl.md) [+W]
 - [In one small study, a class using buzz-group pre-writing gained more in writing scores than a conventionally taught class](../claims/buzz-group-improves-descriptive-writing-scores.md) [~W]

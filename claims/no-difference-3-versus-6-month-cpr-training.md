@@ -43,8 +43,11 @@ Comparison of the randomized groups (23 in the 3-month group, 20 in the 6-month 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Spaced CPR training is associated with improved skill retention compared with single-session massed instruction](spaced-cpr-training-improves-retention.md) — the general claim this finding bears on, with the studies behind it
+
+- [The optimal interstudy interval increases as the retention interval increases](optimal-isi-increases-with-retention-interval.md) — the general claim this finding bears on, with the studies behind it
 - [LP skill retention at 3 months is comparable between VR-supplemented and conventional training groups, with skills declining in both groups](lp-skill-retention-comparable-three-months.md) — related
 - [The largest 12-month between-group difference in ALS performance is in non-technical skills, favouring low-dose high-frequency training](ldhf-als-largest-gain-non-technical-skills.md) — related
 - [Low-dose, high-frequency ALS training yields higher overall simulation-based resuscitation performance scores at 12 months than annual full-day training](ldhf-als-higher-overall-performance-12-months.md) — related

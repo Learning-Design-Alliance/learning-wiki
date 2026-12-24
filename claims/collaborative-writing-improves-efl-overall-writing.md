@@ -43,7 +43,8 @@ Quasi-experiment with 35 low-intermediate Iranian EFL students (experimental N=1
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Collaborative Writing Improves Text Quality](collaborative-writing-improves-text-quality.md) — the general claim this finding bears on, with the studies behind it
 - [Collaborative writing improves each of the five writing components (content, organization, grammar, vocabulary, mechanics) in low-intermediate EFL students](collaborative-writing-improves-all-writing-components.md) — related
 - [Integrated reading and writing instruction significantly improved integrated writing test scores for intermediate and advanced students but not beginning students](integrated-instruction-improved-writing-intermediate-advanced.md) — related

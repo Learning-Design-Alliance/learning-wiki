@@ -61,8 +61,9 @@ The non-parametric median test on the same data found "no statistically signific
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Blind versus open grading shows no significant ethnic bias in university exam grades](no-ethnic-bias-blind-grading-quasi-experiment.md) — the general claim this finding bears on, with the studies behind it
 - [OSCE global scores did not differ significantly between videos with and without a non-native (Indian) English accent, in a pilot too small to rule out a difference](nnea-no-significant-effect-osce-global-scores.md) — related
 - [The pattern of checklist score change from first to second video differed between examiner groups, suggesting viewing order as a possible confound](osce-video-order-effect-checklist-scores.md) — related
 - [Inter-rater reliability of OSCE scores was fair and similar for accented and non-accented videos](osce-fleiss-kappa-fair-reliability-both-accents.md) — related

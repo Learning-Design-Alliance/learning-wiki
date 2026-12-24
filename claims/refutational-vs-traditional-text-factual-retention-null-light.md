@@ -44,11 +44,12 @@ In the repeated measures ANCOVA on retention questions, after the reading compre
 
 ## Discussion
 
-
 ## Learner Variables
 - [Epistemic Beliefs](../learner-variables/epistemic-beliefs.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Students who see scientific knowledge as evolving score higher on science knowledge tests in grades 5, 8 and 11](development-epistemic-beliefs-predict-science-knowledge.md) — the general claim this finding bears on, with the studies behind it
 - [Refutational Text Light Conceptual Change Fifth Grade](refutational-text-light-conceptual-change-fifth-grade.md)
 - [Fifth graders with higher interest in the topic of light show more conceptual change after reading about it than those with lower interest](high-topic-interest-more-conceptual-change-light.md) — related
 - [Fifth graders’ reading comprehension skill is related to both retention and conceptual change from a science text about light](reading-comprehension-related-conceptual-change-light-text.md) — related

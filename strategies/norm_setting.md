@@ -69,7 +69,7 @@ Two bodies of evidence bear on the practice. Norm setting is a standard componen
 - Least useful as a remedy once a group's informal norms have hardened; setting norms in week eight after a term of drift rarely works without a broader reset
 
 ### Target Learning Goals
-- A predictable, psychologically safe environment in which uncertainty and error can be shown [Belonging Interventions Improve Outcomes](../claims/belonging-interventions-improve-outcomes.md) [+M]
+- A predictable, psychologically safe environment in which uncertainty and error can be shown [Brief belonging interventions raise grades or first-year completion among college students from groups that have historically progressed at lower rates, where the college gives them opportunities to belong](../claims/belonging-interventions-improve-outcomes.md) [+M]
 - Social-emotional competencies: self-management, social awareness, relationship skills [SEL programs improve social emotional skills](../claims/sel-programs-improve-social-emotional-skills.md) [+S]
 - Discussion quality — the precondition for talk-based learning to work at all [Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them](../claims/structured-discussion-methods-improve-comprehension.md) [+M]
 - Reduced instructional time lost to low-level disruption

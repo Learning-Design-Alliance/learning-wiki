@@ -49,6 +49,94 @@
         [
           "collaborative-writing-improves-text-quality",
           "+"
+        ],
+        [
+          "cooperative-learning-cscl-and-digital-games-probably-improve-learning",
+          "+"
+        ],
+        [
+          "individualized-instruction-low-effects-versus-collaborative",
+          "+"
+        ],
+        [
+          "learning-together-higher-achievement-posttest",
+          "+"
+        ],
+        [
+          "cooperative-learning-improves-financial-accounting-achievement",
+          "+"
+        ],
+        [
+          "computer-assisted-stad-beats-ici-physics-achievement",
+          "+"
+        ],
+        [
+          "cl-posttest-higher-than-traditional-listening",
+          "+"
+        ],
+        [
+          "cl-raised-grade10-biology-achievement-bhutan",
+          "+"
+        ],
+        [
+          "cooperative-group-pretest-posttest-gain",
+          "+"
+        ],
+        [
+          "sgl-higher-final-exam-averages-biology",
+          "+"
+        ],
+        [
+          "cooperative-learning-asian-context-mixed-evidence",
+          "~"
+        ],
+        [
+          "no-posttest-difference-between-instructional-approaches",
+          "-"
+        ],
+        [
+          "cooperative-learning-no-language-effect",
+          "-"
+        ],
+        [
+          "stad-alone-equals-traditional-teaching-electrochemical-cells",
+          "-"
+        ],
+        [
+          "johnson-johnson-controversy-meta-analysis-076",
+          "+"
+        ],
+        [
+          "cooperative-learning-medium-positive-effect-math-achievement",
+          "+"
+        ],
+        [
+          "cooperative-learning-medium-positive-math-effect-turkey",
+          "+"
+        ],
+        [
+          "cl-achievement-review-evidence",
+          "+"
+        ],
+        [
+          "cooperative-groups-outperform-individual-on-essay-questions",
+          "~"
+        ],
+        [
+          "tgt-improves-mathematics-understanding",
+          "+"
+        ],
+        [
+          "cooperative-group-higher-final-exam-chemistry-lab",
+          "+"
+        ],
+        [
+          "cle-blind-students-significant-thai-language",
+          "~"
+        ],
+        [
+          "structured-cooperative-intervention-no-main-effect-posttest",
+          "-"
         ]
       ]
     },
@@ -114,6 +202,10 @@
         ],
         [
           "role-design-facilitates-higher-order-behavior-transitions",
+          "~"
+        ],
+        [
+          "mcscl-individual-rewards-significant",
           "~"
         ]
       ]
@@ -196,6 +288,18 @@
         ],
         [
           "structured-peer-tutoring-outperforms-unstructured",
+          "~"
+        ],
+        [
+          "dyadic-domination-unequal-engagement",
+          "+"
+        ],
+        [
+          "low-exclusion-reports-competency-predicts",
+          "~"
+        ],
+        [
+          "group-size-three-or-four-avoid-freeloading",
           "~"
         ]
       ]

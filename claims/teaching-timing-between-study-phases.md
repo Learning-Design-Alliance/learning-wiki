@@ -47,6 +47,6 @@ The review's timing boundary-condition section describes Lachner et al. (2020), 
 ## Related Claims
 - [Metacognitive strategy instruction, which includes comprehension monitoring, improves academic performance by a medium amount, and in one non-randomised study comprehension-monitoring training raised low achievers' reading scores](self-monitoring-comprehension-improves-learning.md) — a broader claim this one bears on
 - [Self-reported metacognitive regulation of reading contributes to expository digital text comprehension in a home e-learning environment](metacognitive-regulation-digital-text-comprehension-elearning.md) — related
-- [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — related
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](metacognitive-prompts-improve-learning.md) — related
 - [Preparing with a worked example led to more elaboration during the following learning phase than inventing did](worked-example-preparation-more-elaboration-future-learning.md) — related
 - [In-between explaining enhanced university students' conceptual knowledge more than after-study explaining (Experiment 1)](in-between-explaining-beats-after-study-explaining-conceptual-knowledge.md) — related

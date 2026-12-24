@@ -14,7 +14,7 @@ grain_size: unit
 # Dialogic Deliberation of Authentic Controversial Issues
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 26 claims (16 for, 7 mixed, 3 against) · 18 studies (10 causal, 3 review, 3 qualitative, 1 quant-synthesis, 1 theoretical), `q1`–`q3` · 5 of 18 report an effect size · 25 claims rest on one study
+> **Evidence** · 29 claims (19 for, 7 mixed, 3 against) · 21 studies (12 causal, 4 review, 3 qualitative, 1 quant-synthesis, 1 theoretical), `q1`–`q3` · 5 of 21 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -93,6 +93,16 @@ Ask for three facts when the brief omits them: **what the unit is for** (content
 | Only one or two sessions are available | Keep the individual position, a brief grounding task and one short deliberation; use a short written reflection in place of a debrief | untested proposal |
 | The unit is graded | Grade each learner's own reasoning and reflection, not the position taken or what the group concluded, and do not name winners | untested proposal |
 | Some participants may feel they lack the right to speak | Add a written route into the dialogue, structured turns and norms about whose arguments get weighed, and check participation against individual written positions | [Critique of deliberative pedagogies](../claims/deliberative-discourse-pedagogies-critique.md) [-M] |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does practising argument with peers get learners to deal with the opposing view?* [Dialogic argumentation practice increases overall counterargument usage in sixth graders on both the intervention topic and the nonintervention topic across domains](../claims/im-dialogue-raises-counterargument-usage-both-domains.md) [+M]
+- *Does structured argument with peers improve learners' individual argument and content learning?* [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](../claims/argumentation-improves-reasoning.md) [+S]
+- *Does teaching science through socio-scientific issues improve science learning and decision-making over usual teaching?* [The SSI-context-based SOIE strategy significantly improves university students' chemical literacy compared with expository teaching](../claims/soie-ssi-improves-chemical-literacy.md) [+M]
+- *Does debating or discussing controversial issues build critical thinking more than lectures or ordinary lessons?* [Instructing critical thinking through debate significantly improves EFL learners' critical thinking skills compared to lecturing](../claims/debate-improves-efl-critical-thinking-skills.md) [+M]
+- *Does a class where learners can discuss political views freely build civic knowledge and readiness to take part?* [An open and democratic classroom climate with discussion and dialogue appears to effectively promote citizenship development among secondary school students](../claims/open-democratic-classroom-climate-promotes-citizenship.md) [+M]
 
 ## Elements and limits
 

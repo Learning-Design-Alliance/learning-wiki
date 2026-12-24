@@ -46,4 +46,4 @@ Theoretical argument grounded in Thompson's (2009) metacognitive framework of re
 
 ## Related Claims
 - [The TSMS model assumes the motivationally informed judgement of solvability (MJOS) predicts the probability that students engage in physics-specific reasoning, with engagement most likely at intermediate MJOS values](mjos-predicts-engagement-probability.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — related

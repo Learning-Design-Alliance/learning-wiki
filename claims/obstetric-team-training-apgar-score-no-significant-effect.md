@@ -43,8 +43,9 @@ Meta-analysis of five studies reporting Apgar scores less than 7 at 5 minutes. T
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Simulation-based CRM training may translate to improved patient outcomes, including decreased mortality, based on a small number of studies](simulation-crm-training-patient-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [The effect of obstetric team training on umbilical cord prolapse outcomes is inconclusive, with very low certainty evidence](obstetric-team-training-cord-prolapse-inconclusive.md) — related
 - [The effect of obstetric team training on neonatal hypoxic ischemic encephalopathy is uncertain, with conflicting RCT and cohort results](obstetric-team-training-hie-effect-uncertain.md) — related
 - [The effect of obstetric team training on severe postpartum hemorrhage and transfusion remains unclear, with conflicting RCT and cohort results](obstetric-team-training-postpartum-hemorrhage-unclear.md) — related

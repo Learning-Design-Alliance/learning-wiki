@@ -43,8 +43,9 @@ Randomized clinical trial at Boston Children's Hospital: 153 trainees (83 contro
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Video-based coaching produces significantly higher final surgical technical performance scores than control feedback methods](vbc-higher-final-performance-scores.md) — the general claim this finding bears on, with the studies behind it
 - [Just-in-time coaching accelerated competency: success-rate advantages emerged by intubation rounds two and three, then narrowed as controls improved](jit-coaching-competency-acceleration-rounds.md) — a narrower finding that bears on this claim
 - [The first attempt success benefit of just-in-time coaching was significant among residents but not among fellows or student registered nurse anesthetists](jit-coaching-resident-subgroup-benefit.md) — a narrower finding that bears on this claim
 - [Just-in-time simulation training immediately before the procedure improves first-attempt intubation success and reduces attempt duration](jitt-improves-first-attempt-intubation-success.md) — possibly the same claim (merge candidate)
@@ -52,4 +53,4 @@ Randomized clinical trial at Boston Children's Hospital: 153 trainees (83 contro
 - [The just-in-time coaching benefit on first attempt success was significant with video laryngoscopy but not with direct laryngoscopy](jit-coaching-video-laryngoscopy-subgroup.md) — a narrower finding that bears on this claim
 - [Just-in-time coaching significantly lowered trainee cognitive load on the mental demand, temporal demand, effort, and frustration NASA-TLX domains](jit-coaching-lowers-cognitive-load-nasa-tlx.md) — related
 - [In one uncontrolled pre-post study, median LP completion time among EM interns fell from 12.9 to 10.3 minutes after viewing a brief just-in-time instructional video](jit-video-reduced-lp-completion-time.md) — related
-- [Just-in-time training videos before procedures yield faster learning and more successful performance than reading textbooks (Level 1b, Grade B)](jitt-videos-faster-learning-procedural-skills.md) — related
+- [A brief video just before splinting beats textbook reading in one study, while results of just-in-time training for infant intubation and lumbar puncture conflict](jitt-videos-faster-learning-procedural-skills.md) — related

@@ -47,6 +47,6 @@ Narrative review statement about STC findings in L-LTP research. The review repo
 ## Related Claims
 - [Integrating spatially or temporally separated but related elements of instructional information produces a large average learning benefit for novices](integration-of-related-elements-large-mean-effect.md) — related
 - [Spatial and temporal contiguity effects do not differ significantly in mean magnitude](spatial-temporal-contiguity-equivalent-magnitudes.md) — related
-- [The learning benefit of increasing integration is substantially larger for high element interactivity (complex) materials than for low element interactivity materials](element-interactivity-moderates-contiguity-effect.md) — related
+- [A meta-analysis finds integration helps more with high than low element interactivity materials, but one classroom experiment found a benefit only for low interactivity tasks](element-interactivity-moderates-contiguity-effect.md) — related
 - [Contiguity effects show no statistically reliable difference between static and dynamic presentation of visual information](static-dynamic-presentation-no-moderation.md) — related
 - [The timing rule of fear conditioning contradicts the Hebbian coincidence rule because simultaneous CS–US pairing is less efficient than CS onset preceding the US with co-termination tens of seconds later](hebbian-rule-incompatible-with-fear-conditioning-timing.md) — a narrower finding that bears on this claim

@@ -43,8 +43,9 @@ HLM analysis of the cluster-randomized field trial (children nested in classroom
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The ISI intervention produced greater reading comprehension growth than control, about a two-month grade-equivalent difference (d = .25)](isi-treatment-effect-reading-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [The precision with which students received the A2i recommended amounts of instruction (smaller DFR) significantly predicted greater spring word reading scores, with d = 2.3 for TCM code-focused DFR and d = .5 for CM meaning-focused DFR.](dfr-predicts-word-reading.md) — related
 - [Total amounts of instruction did not predict literacy growth, with the exception of teacher/child-managed meaning-focused instruction](total-instruction-amounts-not-predictive.md) — related
 - [Intervention teachers provided A2i-recommended amounts of instruction more precisely than comparison teachers](isi-teachers-more-precise-than-comparison.md) — related

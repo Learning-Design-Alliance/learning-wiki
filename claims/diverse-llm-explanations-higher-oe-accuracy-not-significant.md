@@ -45,7 +45,7 @@ Between-subjects randomized study of 971 first-year computing students assigned 
 
 ## Related Claims
 
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Residual analysis of perception themes showed DD students more likely to report Engaged Understanding and less likely to report Overload/Frustration, though chi-square tests were not significant](engaged-understanding-residuals-diverse-explanations.md) — related
 - [MCQ accuracy was high (above 87%) across all conditions with no significant difference between diverse and generic explanations](mcq-accuracy-no-significant-condition-difference.md) — related
 - [DD students were less likely to dismiss explanations while GG students were more likely to dismiss them, with no statistically significant differences in use themes](dd-students-less-likely-dismiss-explanations.md) — related

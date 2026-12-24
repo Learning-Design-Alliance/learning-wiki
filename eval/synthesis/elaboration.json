@@ -45,6 +45,14 @@
         [
           "elaborative-interrogation-improves-misbelief-items-pretest-posttest",
           "+"
+        ],
+        [
+          "read-twice-beats-questioning-pretest-incorrect",
+          "-"
+        ],
+        [
+          "poor-question-answer-quality-elaborative-interrogation-correlation",
+          "~"
         ]
       ]
     },
@@ -111,6 +119,14 @@
         [
           "generative-strategies-boundary-conditions",
           "~"
+        ],
+        [
+          "self-generated-beat-provided-examples-retention-transfer",
+          "+"
+        ],
+        [
+          "classifying-examples-beats-reading-generating-relational-categories",
+          "-"
         ]
       ]
     },

@@ -64,6 +64,8 @@ Same three-group comparison; the pairwise contrast found "no significant differe
 Problems in the article itself, found on checking this page against it: The printed F values (7.62, 9.18, 8.36) do not match the printed means and SDs with n = 30 per group, which give F of roughly 30 or more; the year of the cohort is also given as both 2020 and 2023.
 
 ## Related Claims
+
+- [PBL+LBL significantly increases knowledge scores compared with LBL alone in Chinese medical education](pbl-lbl-increases-knowledge-scores-china.md) — the general claim this finding bears on, with the studies behind it
 - [Both experimental groups outperformed the lecture-only control group in overall scores combining theoretical and clinical skills assessments](combined-mode-overall-score-superiority.md) — related
 - [Ward-based CBL with online PBL and CTTM (experimental group 2) outperformed experimental group 1 and the control group in clinical skills, while experimental group 1 showed no significant advantage over the control](cttm-ward-cbl-clinical-skills-superiority.md) — related
 - [Undergraduate medical students taught acute coronary syndrome with combined PBL, MDT, and flipped classroom methods scored higher on a theoretical exam than students taught by traditional didactic lectures](pbl-mdt-flipped-higher-theoretical-exam-scores-acs.md) — related

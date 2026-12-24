@@ -61,6 +61,8 @@ Descriptive retention analysis of the same quasi-experiment's delayed post-test.
 Problems in the article itself, found on checking this page against it: The printed reaction-time results do not fit together: group means of 942 vs 1,520 ms and 1,055 vs 1,710 ms with SDs of 88 to 142 and n = 51 per group imply a Group×Time F above about 240 if the three occasions are uncorrelated or positively correlated (recomputed), not the printed F(2, 200) = 84.30. Raw data should be checked before the RT effect size is used.
 
 ## Related Claims
+
+- [Keyword instruction improved final test performance across testing conditions (Experiments 2 and 3)](keyword-instruction-main-effect-final-test.md) — the general claim this finding bears on, with the studies behind it
 - [Subjective confidence rose more and declined less in the digital mnemonic group, converging descriptively with behavioral speed and accuracy measures](confidence-converges-with-retrieval-behavior.md) — related
 - [Four weeks later, without scheduled rehearsal, classes that used the digital mnemonic package had lost less of their vocabulary accuracy (7.9 points) than paper-based rote classes (22.1 points)](four-week-unrehearsed-retention-gains.md) — possibly the same claim (merge candidate)
 - [Adolescent EFL learners using an interactive adaptive digital mnemonic package showed significantly larger reductions in lexical retrieval time than paper-based rote learners across three assessment phases](digital-mnemonic-package-faster-lexical-retrieval.md) — related

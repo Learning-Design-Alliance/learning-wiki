@@ -62,8 +62,9 @@ Subgroup analysis of follow-up interviews by participant type. Professional coun
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching evidence-based practice to postgraduate health professionals has small to moderate effects on skills, behavior and attitudes measured separately](ebp-teaching-small-moderate-effects-skills-behavior-attitudes.md) — the general claim this finding bears on, with the studies behind it
 - [A one-week EBM training course for patient and consumer representatives is feasible and accepted, with 156 of 161 participants finishing](ebm-course-feasible-patient-representatives.md) — related
 - [About a third of therapists implemented BeST in practice within six months, with no difference by training method](best-implementation-one-third-no-mode-difference.md) — related
 - [Participants report that knowledge and behaviour gains from SBTT decline without frequent training, describing learning as fresh produce](sbtt-frequency-needed-for-sustained-transfer.md) — related

@@ -77,6 +77,8 @@ This systematic review searched for studies (1977–2020) comparing guided play 
 
 ## Related Claims
 
+- [Three studies in a 20-article review reported higher achievement with problem-based learning, guided inquiry or cooperative learning than with traditional teaching or control groups](student-centred-methods-outperform-teacher-centred.md) — the general claim this finding bears on, with the studies behind it
+
 - [Active learning improves exam performance.](active-learning-improves-exam-performance.md) — active engagement underlies both play-based and active-learning effects
 - [Autonomy supports intrinsic motivation.](autonomy-supports-intrinsic-motivation.md) — play's motivational benefit plausibly runs through autonomy
 - [Block play predicts math achievement.](block-play-predicts-math-achievement.md) — a specific play modality linked to spatial/mathematical outcomes

@@ -43,8 +43,9 @@ Retention assessment on day three in the same randomised trial, conducted in a s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Across trials of community nurse training, hybrid programmes show a larger effect on nurses' skills than onsite programmes, each compared with its own control group](hybrid-training-larger-skill-effects-than-onsite.md) — the general claim this finding bears on, with the studies behind it
 - [The blended approach needed significantly less face-to-face teaching time than the traditional 4-step approach for pelvic binder application](blended-approach-shorter-face-to-face-teaching-time.md) — related
 - [A blended modification of the 4-step technique is non-inferior to the traditional 4-step approach for immediate pelvic binder application skill performance](blended-approach-non-inferior-pelvic-binder-performance.md) — related
 - [Modified Peyton’s four-step approach yields better one-month skill retention than traditional Peyton](modified-peyton-one-month-retention.md) — related

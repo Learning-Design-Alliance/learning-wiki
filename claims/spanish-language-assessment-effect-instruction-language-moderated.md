@@ -62,8 +62,9 @@ Within the same single study, "a positive effect size for Spanish language accom
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Greater linguistic complexity increases the difficulty of English-language math items for ELLs compared to non-ELLs of equivalent math proficiency](linguistic-complexity-increases-ell-math-item-difficulty.md) — the general claim this finding bears on, with the studies behind it
 - [Test accommodations for ELLs do not threaten the validity of inferences based on native English speakers' scores](accommodations-ell-validity-native-speakers-null.md) — related
 - [Test accommodations for ELLs show no statistically significant overall effect on performance across large-scale assessments](ell-test-accommodations-overall-ineffective.md) — related
 - [Extra time accommodation shows no statistically significant effect on ELLs' test performance](extra-time-accommodation-null-effect-ells.md) — related

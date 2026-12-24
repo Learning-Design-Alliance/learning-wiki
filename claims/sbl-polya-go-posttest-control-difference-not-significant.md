@@ -45,6 +45,8 @@ Between-group comparison in the same quasi-experiment comparing an experimental 
 Problems in the article itself, found on checking this page against it: Not retracted. Table 3 is inconsistent: adjusted means of 15.13 and 15.15 with standard errors near 0.33 cannot give F = 0.500 (it would be about 0.002). The conclusion of no significant difference holds either way.
 
 ## Related Claims
+
+- [Teaching problem-solving strategies shows positive effects, with larger ranges for reflection on problem solving than for multiple-strategy instruction](problem-solving-strategies-positive-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Undergraduate students taught with the scenario-based, Polya-integrated Go instructional approach showed higher problem-solving competency after the intervention than before](sbl-polya-go-improved-problem-solving-within-group.md) — related
 - [Across all four measured HOTS skills, the experimental group's posttest means exceeded the control group's, and pretest-posttest values were significantly linear](experiment-group-higher-means-all-skills.md) — related
 - [Computer-Based Problem Solving produced significantly higher HOTS post-test scores than expository learning among prospective primary teachers](cbps-significant-hots-gain-prospective-teachers.md) — reports the opposite

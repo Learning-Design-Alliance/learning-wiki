@@ -43,8 +43,9 @@ Controlled within-subject experiment with 24 first-grade-age children, each lear
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Dialogic reading styles significantly increase children's word learning from shared storybook reading relative to non-dialogic styles](dialogic-reading-style-moderates-word-learning.md) — the general claim this finding bears on, with the studies behind it
 - [The scaffolding word-learning advantage disappears in remote (online) learning sessions](scaffolding-advantage-disappears-remote.md) — related
 - [The scaffolding word-learning advantage was not driven by greater stimulus exposure or child speech production](scaffolding-advantage-not-exposure-or-speech-production.md) — related
 - [Child-instructor neural synchrony during interaction is higher in scaffolding storytelling than in passive story-listening](higher-child-instructor-synchrony-scaffolding.md) — related

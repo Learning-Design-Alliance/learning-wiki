@@ -88,6 +88,16 @@ Ask for three facts when the brief omits them: **what the learner-valued and des
 | `online-self-paced`, no live teacher | Use auto-scored items for the pre- and post-assessments and a written summary with feedback in place of the discussion | untested proposal |
 | Learners or subject outside the health-professions settings in the evidence | Treat the design as a hypothesis, pilot it with a local post-assessment, and compare with the current format | untested proposal |
 
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do classes taught with BOPPPS score higher on knowledge examinations than lecture classes?* [BOPPPS teaching significantly improves final knowledge examination scores compared with LBL with a large effect (SMD 1.56)](../claims/boppps-improves-knowledge-examination-scores-vs-lbl.md) [+M]
+- *Do learners taught with BOPPPS perform practical and clinical skills better than learners taught by lecture?* [BOPPPS teaching significantly improves skill scores compared with lecture-based learning in Chinese medical education (SMD 1.15)](../claims/boppps-improves-skill-scores-vs-lbl.md) [+M]
+- *Does BOPPPS improve problem solving, clinical reasoning or critical thinking?* [BOPPPS shows no significant improvement in problem-solving or critical thinking skills compared with traditional teaching](../claims/boppps-no-gain-problem-solving-critical-thinking.md) [-W]
+- *Do learners taught with BOPPPS rate their own engagement, confidence and independent learning higher?* [Chinese medical students taught with blended BOPPPS rate their autonomous learning, teamwork and problem-solving higher than students in lecture-based classes](../claims/blended-boppps-favorable-subjective-outcomes.md) [+W]
+- *Are learners more satisfied with BOPPPS teaching than with lectures?* [BOPPPS teaching yields significantly higher teaching satisfaction than LBL (OR 3.64)](../claims/boppps-higher-teaching-satisfaction-vs-lbl.md) [+M]
+
 ## Elements and limits
 
 Elements used: [Check In](../elements/check-in.md), [Learning Objectives](../elements/learning-objectives.md), [Formative Assessment](../elements/formative-assessment.md), [In-Class Activities](../elements/in-class-activities.md), [Practice Testing](../elements/practice-testing.md) and [Review](../elements/review.md). Alternatives for the participatory slot include [Case Study](../elements/case-study.md), [Peer Teaching](../elements/peer-teaching.md) and [Reciprocal Teaching](../elements/reciprocal-teaching.md). Principles drawn on: [Formative Assessment](../principles/formative-assessment.md), [Active Learning](../principles/active-learning.md), [Flipped Learning](../principles/flipped-learning.md), [Peer Discussion](../principles/peer-discussion.md) and [Educators as mediators, not content disseminators](../principles/teacher-as-mediator-not-content-disseminator.md).

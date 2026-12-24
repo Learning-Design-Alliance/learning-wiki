@@ -42,6 +42,18 @@ Preregistered intention-to-treat OLS analysis pooling 5,653 sessions from 899 tu
 
 > "Pooling both bootcamps, treated tutors elicited learner ideas 1.41 more times per hour than control tutors, an 8% increase over the control mean of 17.16 (𝑝 = .005). They built on learner contributions 0.52 more times per hour, a 9% increase (𝑝 = .004)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does giving teachers and tutors feedback on their own lessons change how they teach?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (3 causal), `q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Dorottya Demszky 2026 | q3 · causal · r3 | i0 | this claim; [Automated feedback to tutors did not change tutor talk time, which averaged 91.5% in the c](tutor-feedback-no-talk-time-change.md) (qualifies) |
+| Demszky et al. 2023 | q3 · causal · r2 | i? | [Feedback-driven uptake gains are driven by increased questioning, not repetition or reduce](uptake-gains-driven-by-questioning-not-repetition.md) (supports) |
+| [Blazar 2018](https://doi.org/10.18404/ijemst.408935) | q3 · causal · r2 | i? | [In a randomized trial, MQI video-based coaching improved teachers' instruction on three MQ](mqi-coaching-randomized-trial-improved-instruction.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
@@ -49,7 +61,7 @@ Preregistered intention-to-treat OLS analysis pooling 5,653 sessions from 899 tu
 - [Automated feedback to tutors did not change tutor talk time, which averaged 91.5% in the control group, across any condition](tutor-feedback-no-talk-time-change.md) — related
 - [Feedback-driven uptake gains are driven by increased questioning, not repetition or reduced talk time](uptake-gains-driven-by-questioning-not-repetition.md) — related
 - [Response to automated feedback is heterogeneous: returning and non-U.S. instructors increase uptake roughly three to four times more than their counterparts](heterogeneous-response-automated-teacher-feedback.md) — related
-- [Checking automated feedback improves instructors’ uptake of student contributions by about 13% (TOT) with a 7% intent-to-treat effect](automated-feedback-improves-teacher-uptake.md) — related
+- [Automated feedback emails raise instructors' uptake of student contributions slightly, by about 7% of the control mean](automated-feedback-improves-teacher-uptake.md) — related
 - [Instructional changes from automated feedback emerge with delay, peaking in week 3 of the five-week course](feedback-effects-emerge-by-week-three.md) — related
 - [Automated feedback changed discourse without changing attendance, practice-test performance, session ratings, or net promoter scores over four weeks](feedback-discourse-gains-not-learner-outcomes.md) — related
 - [Adding learner-facing participation feedback to tutor feedback did not further change discourse, though learners marginally rated their sessions better](learner-facing-feedback-no-discourse-change.md) — related

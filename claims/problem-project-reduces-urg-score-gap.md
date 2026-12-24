@@ -43,8 +43,9 @@ Table 2 subgroup comparison for 48 URG and 197 non-URG students in one online ph
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Some studies find women score lower than men on examinations but not on other assessment, while others find no such gap](high-stakes-exams-disadvantage-marginalised-groups.md) — the general claim this finding bears on, with the studies behind it
 - [The first-generation student score gap shows a small, statistically non-significant reduction on the student-created problem assessment](problem-project-first-gen-gap-not-significant.md) — related
 - [No reduction in the EOP/non-EOP score gap is observed on the student-created problem assessment](problem-project-no-eop-gap-reduction.md) — related
 - [The gender gap in scores between female and male students is significantly reduced on a student-created problem assessment compared to traditional exams](problem-project-reduces-gender-score-gap.md) — related

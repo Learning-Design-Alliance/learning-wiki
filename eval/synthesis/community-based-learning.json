@@ -25,6 +25,78 @@
         [
           "bds-null-self-esteem-general-responsibility",
           "-"
+        ],
+        [
+          "service-learning-civic-gains-celio",
+          "+"
+        ],
+        [
+          "sl-pathways-attitudes-competences-wellbeing",
+          "+"
+        ],
+        [
+          "sl-improves-trait-ei-wleis-dimensions",
+          "+"
+        ],
+        [
+          "sl-eg-higher-social-participation-posttest",
+          "+"
+        ],
+        [
+          "sl-with-ells-heightens-pst-awareness",
+          "+"
+        ],
+        [
+          "conociendonos-intragroup-attitude-gains",
+          "+"
+        ],
+        [
+          "service-learning-empathy-increase-dental-students",
+          "+"
+        ],
+        [
+          "service-learning-increases-socioeducational-commitment",
+          "+"
+        ],
+        [
+          "sl-social-self-realisation-improvement",
+          "+"
+        ],
+        [
+          "service-learning-reduces-negative-attitudes-short-term",
+          "~"
+        ],
+        [
+          "sl-teamwork-gain-eg-only-leadership-both-groups",
+          "~"
+        ],
+        [
+          "sl-null-results-help-collaboration-social-responsibility",
+          "-"
+        ],
+        [
+          "seven-csas-subscales-no-change-ceiling",
+          "-"
+        ],
+        [
+          "sl-self-esteem-no-significant-change",
+          "-"
+        ],
+        [
+          "service-learning-improves-attitudes-willingness",
+          "+"
+        ],
+        [
+          "service-learning-increases-self-efficacy-asd-oral-health",
+          "+"
+        ],
+        [
+          "sl-project-improves-asd-all-dimensions",
+          "+"
+        ],
+        [
+          "sl-academic-self-efficacy-no-significant-change",
+          "-"
         ]
       ]
     },
@@ -73,6 +145,62 @@
         [
           "planetary-health-course-three-key-lessons",
           "~"
+        ]
+      ]
+    },
+    {
+      "hub": "service-learning-positive-effect-learning-outcomes",
+      "question": "Do students in service-learning courses learn the course content better than students taught without it?",
+      "members": [
+        [
+          "service-learning-civic-gains-celio",
+          "+"
+        ],
+        [
+          "service-learning-increases-knowledge-of-aging",
+          "+"
+        ],
+        [
+          "project-service-learning-general-pedagogical-knowledge-student-teachers",
+          "+"
+        ],
+        [
+          "treatment-location-interaction-environmental-knowledge",
+          "~"
+        ],
+        [
+          "project-service-learning-no-difference-classroom-management-knowledge",
+          "-"
+        ],
+        [
+          "service-learning-null-effects-subscale",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "sl-with-ells-heightens-pst-awareness",
+      "question": "Does working directly with a community change how students see the people they serve?",
+      "members": [
+        [
+          "sl-changed-stereotype-perceptions-half",
+          "~"
+        ],
+        [
+          "csl-one-on-one-partner-contact-disrupts-stereotypes",
+          "+"
+        ],
+        [
+          "service-learning-reduces-negative-attitudes-short-term",
+          "~"
+        ],
+        [
+          "service-learning-null-effects-subscale",
+          "-"
+        ],
+        [
+          "conociendonos-intragroup-attitude-gains",
+          "+"
         ]
       ]
     }

@@ -64,5 +64,5 @@ Component-level paired t-tests on rubric scores for claim-ground, warrant, backi
 
 
 ## Related Claims
-- [VA strategy does not enhance teacher candidates' SHOM; scores slightly and non-significantly decrease](va-strategy-fails-to-enhance-shom.md) — related
+- [VA strategy does not enhance teacher candidates' SHOM; scores slightly and non-significantly decrease](suspension-of-belief-enhanced.md) — related
 - [Middle school students with the lowest baseline argumentative-writing scores showed the largest growth across essay attempts on an AES platform, while mid- and high-baseline students showed limited or no significant change](aes-lowest-baseline-students-gain-most.md) — related

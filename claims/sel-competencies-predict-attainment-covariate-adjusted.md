@@ -43,8 +43,9 @@ Multivariate two-level random-intercept MSEMs (Model 2) accounting for Year 5 NA
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Social competence is positively and externalizing problems negatively prospectively related to academic achievement](social-competence-positive-externalizing-negative-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Students' self-reported Social Awareness, Relationship Skills and Responsible Decision-Making in Year 6 show no practically meaningful association with Year 7 reading or numeracy](interpersonal-sel-competencies-no-meaningful-association.md) — related
 - [SEL competency associations with reading are invariant by sex, but associations of Self-Awareness and Self-Management with numeracy are significantly stronger for boys than girls](sel-numeracy-associations-stronger-boys.md) — related
 - [Self-Awareness and Self-Management explain largely shared (overlapping) variance in Year 7 reading and numeracy](self-awareness-self-management-shared-variance.md) — related

@@ -37,7 +37,7 @@ The article frames grouping composition (homogeneous vs. heterogeneous) as a man
 - Social skills development
 
 ### Claims
-- [Ability Grouping Affects Individual Achievement Rt](../claims/ability-grouping-affects-individual-achievement-rt.md) [+M]
+- [Ability Grouping Affects Individual Achievement Rt](../claims/heterogeneous-group-second-rank-gains.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

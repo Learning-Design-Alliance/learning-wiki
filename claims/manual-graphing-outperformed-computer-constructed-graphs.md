@@ -44,10 +44,11 @@ Within a systematic review of 50 studies, two compared manual graphing with grap
 
 ## Discussion
 
-
 ## Learner Variables
 - [Statistical Reasoning](../learner-variables/statistical-reasoning.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Embodied learning environments using students' own motion immediately linked to its graphical representation are most effective in terms of learning outcomes for graphing motion](immediate-own-motion-most-effective-graphing-motion.md) — the general claim this finding bears on, with the studies behind it
 - [Instruction that includes graphing was reported to improve K-12 students' graphing skills in six studies and their graph interpretation in three, but few studies had a comparison group](graphing-instruction-improves-construction-and-interpretation.md) — a broader claim this one bears on
 - [One physics laboratory instructor argues that when a graph is meant for data analysis, plotting it by hand is slow and error-prone and adds little to understanding, so the time is better spent discussing its meaning](manual-graphing-time-consuming-error-prone.md) — related

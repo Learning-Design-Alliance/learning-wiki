@@ -44,7 +44,8 @@ Linear contrasts from the same multilevel model of the N = 190 RCT found no stat
 
 ## Discussion
 
-
 ## Related Claims
+
+- [When provided directly after reading, elaborate and knowledge-of-correct-response feedback outperform knowledge-of-response feedback](feedback-type-after-reading-ef-kcr-beat-kor.md) — the general claim this finding bears on, with the studies behind it
 - [Conceptual and procedural elaborated feedback do not differ significantly in effectiveness](conceptual-vs-procedural-feedback-no-difference.md) — related
 - [Elaborated conceptual and procedural feedback lead to higher achievement than no feedback, but not to significantly higher achievement than knowledge-of-result feedback](elaborated-feedback-beats-no-feedback-kr-not-significant.md) — related

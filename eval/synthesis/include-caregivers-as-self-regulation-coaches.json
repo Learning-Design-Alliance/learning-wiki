@@ -21,6 +21,58 @@
         [
           "parent-involvement-improves-achievement",
           "~"
+        ],
+        [
+          "kits-direct-effect-kindergarten-self-regulation",
+          "+"
+        ],
+        [
+          "kits-no-effect-t2-self-regulation",
+          "-"
+        ],
+        [
+          "parental-talk-improves-toddler-metacognition",
+          "+"
+        ],
+        [
+          "family-based-interventions-improved-sr-5-of-9",
+          "~"
+        ],
+        [
+          "bebs-child-language-gains",
+          "+"
+        ],
+        [
+          "caregiver-emt-improves-receptive-language-toddlers",
+          "+"
+        ],
+        [
+          "caregiver-emt-no-broad-expressive-language-effect",
+          "-"
+        ],
+        [
+          "crain-thoreson-dale-1999-parent-led-null-effects",
+          "-"
+        ],
+        [
+          "parent-home-numeracy-intervention-gains-vs-control",
+          "+"
+        ],
+        [
+          "ready4k-texts-improve-preschool-literacy",
+          "+"
+        ],
+        [
+          "tips-by-text-no-reading-improvement",
+          "-"
+        ],
+        [
+          "implementer-moderates-intervention-effect",
+          "~"
+        ],
+        [
+          "parental-engagement-offer-null-effect",
+          "-"
         ]
       ]
     },
@@ -35,6 +87,70 @@
         [
           "srae-co-regulation-training-increases-self-regulation-knowledge",
           "~"
+        ]
+      ]
+    },
+    {
+      "hub": "behavioral-parent-training-parenting-behaviors-smd-070",
+      "question": "Does training parents change the parents' own skills, confidence and stress?",
+      "members": [
+        [
+          "pcmc-a-parent-outcome-changes",
+          "+"
+        ],
+        [
+          "rct-parent-training-increases-metacognitive-talk",
+          "+"
+        ],
+        [
+          "kits-reduces-ineffective-parenting-pre-entry",
+          "+"
+        ],
+        [
+          "caregivers-acquire-maintain-strategies",
+          "~"
+        ],
+        [
+          "playshop-improves-parent-knowledge-confidence",
+          "+"
+        ],
+        [
+          "koppouders-improved-parenting-skills-pilot",
+          "+"
+        ],
+        [
+          "pei-reduces-child-domain-parenting-stress",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "universal-sr-interventions-improve-sr-pooled-d-042",
+      "question": "Do programmes that teach self-regulation, mindfulness included, improve young people's self-regulation?",
+      "members": [
+        [
+          "sr-interventions-improve-cognitive-regulation-young-adults",
+          "~"
+        ],
+        [
+          "mindfulness-programs-benefit-adolescent-regulation",
+          "+"
+        ],
+        [
+          "mbis-small-positive-effects-all-rcts-youth",
+          "+"
+        ],
+        [
+          "active-control-rcts-benefits-restricted",
+          "~"
+        ],
+        [
+          "mindfulness-yoga-interventions-improved-sr-4-of-8",
+          "~"
+        ],
+        [
+          "teacher-led-srl-reading-intervention-no-reported-srl-gain",
+          "-"
         ]
       ]
     }

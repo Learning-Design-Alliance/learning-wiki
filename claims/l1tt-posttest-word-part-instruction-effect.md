@@ -64,8 +64,11 @@ Independent-samples t-test on the L1 Translation Test: no significant pretest gr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Morphological Instruction Improves Vocabulary](morphological-instruction-improves-vocabulary.md) — the general claim this finding bears on, with the studies behind it
+
+- [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](morphological-instruction-improves-literacy.md) — the general claim this finding bears on, with the studies behind it
 - [In a quasi-experiment with one class per condition, Thai sixth graders given word part strategy instruction scored higher on the Test of Word Part use posttest than a class at another school that was not](twp-posttest-word-part-instruction-effect.md) — related
 - [In a quasi-experiment with one class per condition, Thai sixth graders given 16 hours of word part strategy instruction scored higher on the Word Segmentation Test posttest than a class at another school that was not](wst-posttest-word-part-instruction-effect.md) — related
 - [Thai primary school students scored highest on the word segmentation test, followed by the L1 translation test and the test of word part use](vocabulary-aspect-ordering-wst-l1tt-twp.md) — related

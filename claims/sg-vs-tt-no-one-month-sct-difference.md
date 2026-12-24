@@ -45,7 +45,7 @@ Retention assessment of the same randomized trial: 119 of 146 students retook th
 
 
 ## Related Claims
-- [Adding instructor-standardized debriefing to a serious-game session did not improve learning efficacy beyond traditional teaching in this trial](sg-debriefing-no-added-efficacy.md) — possibly the same claim (merge candidate)
+- [A serious-game session followed by a debriefing gave nursing students learning results similar to traditional teaching; the trial did not test the debriefing separately](sg-debriefing-no-added-efficacy.md) — possibly the same claim (merge candidate)
 - [Nursing students report significantly greater satisfaction and motivation after serious-game simulation than after traditional teaching](sg-greater-satisfaction-motivation.md) — related
 - [Both serious-game and traditional-teaching groups similarly expect positive professional impact, with no significant difference between groups](sg-tt-no-professional-impact-difference.md) — related
 - [Serious-game simulation and traditional teaching produce no significant immediate difference in script concordance test scores for detecting patient deterioration in nursing students](sg-vs-tt-no-immediate-sct-difference.md) — related

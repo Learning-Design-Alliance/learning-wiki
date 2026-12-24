@@ -43,7 +43,8 @@ Repeated measures ANOVA on the simulation pilot data: case as within-subject and
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A systematic review of 15 healthcare simulation studies compares what active participants and observers learn](observer-vs-active-role-mostly-no-difference-kirkpatrick-1-2.md) — the general claim this finding bears on, with the studies behind it
 - [Team leaders report significantly higher post-simulation shame than team members in team-based medical simulations](team-leaders-higher-post-simulation-shame.md) — related
 - [Learners' self-assessed ability to contribute to TTCA-24 teamwork domains improved after the simulation event, as team member and as team leader](ttca24-self-assessment-improved.md) — related

@@ -33,6 +33,54 @@
         [
           "graphic-organizers-support-novice-comprehension",
           "~"
+        ],
+        [
+          "generative-processing-principles-mayer-2008",
+          "+"
+        ],
+        [
+          "congruent-pictures-with-text-facilitate-comprehension",
+          "+"
+        ],
+        [
+          "diagrams-with-text-improved-mental-models",
+          "+"
+        ],
+        [
+          "dual-coding-elucidation-improves-lexical-error-awareness",
+          "+"
+        ],
+        [
+          "labeled-illustrations-transfer-not-recognition-exp1",
+          "~"
+        ],
+        [
+          "visualizing-support-facilitates-explaining",
+          "+"
+        ],
+        [
+          "sketching-animation-best-understanding-photograph-worst",
+          "~"
+        ],
+        [
+          "instructional-visuals-no-effect-test-performance-or-test-explain-accuracy",
+          "-"
+        ],
+        [
+          "provided-visuals-crutch-no-transfer-advantage",
+          "~"
+        ],
+        [
+          "no-diagram-effect-inference-questions-exp1",
+          "-"
+        ],
+        [
+          "genai-inline-images-slight-gain-high-variability",
+          "~"
+        ],
+        [
+          "graphic-novels-improve-literary-device-comprehension",
+          "~"
         ]
       ]
     },
@@ -79,6 +127,220 @@
         [
           "teacher-initiated-and-student-mediated-mapping-no-difference",
           "~"
+        ],
+        [
+          "concept-maps-moderate-overall-science-achievement-effect",
+          "+"
+        ],
+        [
+          "concept-map-effects-vary-by-science-subject",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "drawing-improves-learning",
+      "question": "Do learners understand a text better when they draw what it describes?",
+      "members": [
+        [
+          "drawing-beats-text-focused-strategies",
+          "+"
+        ],
+        [
+          "visualizing-support-facilitates-explaining",
+          "~"
+        ],
+        [
+          "sketching-animation-best-understanding-photograph-worst",
+          "+"
+        ],
+        [
+          "drawing-outperforms-control-transfer",
+          "~"
+        ],
+        [
+          "drawing-beats-text-loses-to-premade-visuals",
+          "~"
+        ],
+        [
+          "inconsistent-drawing-evidence-organized-by-hypotheses",
+          "~"
+        ],
+        [
+          "drawing-ineffective-elementary",
+          "~"
+        ],
+        [
+          "drawing-no-recognition-benefit-local-worse",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "drawing-support-no-overall-effect",
+      "question": "When learners draw, does giving them parts, prompts or a finished picture to compare with help?",
+      "members": [
+        [
+          "drawing-outperforms-control-transfer",
+          "+"
+        ],
+        [
+          "drawing-no-recognition-benefit-local-worse",
+          "+"
+        ],
+        [
+          "integration-facilitation-significant-moderator",
+          "~"
+        ],
+        [
+          "drawing-ineffective-elementary",
+          "~"
+        ],
+        [
+          "sixth-grade-supported-drawing-problem-solving-advantage",
+          "-"
+        ],
+        [
+          "drawing-before-provided-visual-improves-transfer",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "learner-constructed-graphic-organizers-outperform-provided",
+      "question": "Should learners construct the map themselves, study a provided one, or build it with the teacher or a peer?",
+      "members": [
+        [
+          "concept-mapping-improves-learning",
+          "~"
+        ],
+        [
+          "drawing-improves-learning",
+          "~"
+        ],
+        [
+          "teacher-initiated-and-student-mediated-mapping-no-difference",
+          "+"
+        ],
+        [
+          "interactive-semantic-mapping-outperforms-teacher-initiated-and-student-mediated",
+          "~"
+        ],
+        [
+          "interactive-beats-constructive-concept-mapping",
+          "~"
+        ],
+        [
+          "drawing-beats-text-loses-to-premade-visuals",
+          "~"
+        ],
+        [
+          "concept-mapping-support-age-interaction",
+          "~"
+        ],
+        [
+          "drawing-ineffective-elementary",
+          "~"
+        ],
+        [
+          "self-constructed-beats-provided-representations",
+          "-"
+        ],
+        [
+          "design-your-own-organiser-group-outperformed",
+          "-"
+        ],
+        [
+          "partial-diagram-intervention-worse-quiz-performance",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "representational-pictures-help-simple-word-problems",
+      "question": "Do pictures or graphs printed beside a problem or test item help learners solve it?",
+      "members": [
+        [
+          "representational-pictures-null-demanding-tasks",
+          "+"
+        ],
+        [
+          "informative-pictures-negative-effects",
+          "~"
+        ],
+        [
+          "cognitive-skills-moderate-picture-effects",
+          "~"
+        ],
+        [
+          "no-overall-multimedia-effect-vector-calculus",
+          "+"
+        ],
+        [
+          "graph-helpful-harmful-contrasting-cases",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "provided-diagrams-worse-electrostatics-quizzes",
+      "question": "In physics, does handing students a ready-made diagram with the problem help them solve it?",
+      "members": [
+        [
+          "partial-diagram-intervention-worse-quiz-performance",
+          "+"
+        ],
+        [
+          "fbds-in-problem-statements-impede-problem-solving",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "relevant-diagram-detail-corresponds-to-better-performance",
+      "question": "Do students who draw a detailed diagram of their own solve physics problems better?",
+      "members": [
+        [
+          "expert-like-diagrams-better-physics-scores",
+          "+"
+        ],
+        [
+          "self-constructed-fbd-correlates-with-performance",
+          "+"
+        ],
+        [
+          "interviews-diagram-sense-making",
+          "+"
+        ],
+        [
+          "diagram-detail-not-strongly-correlated-correctness",
+          "~"
+        ],
+        [
+          "diagram-vector-correctness-no-score-effect",
+          "-"
+        ],
+        [
+          "drawing-diagrams-null-difference-comparison-group",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "diagramming-improves-relative-metacomprehension-accuracy",
+      "question": "Do learners judge their own understanding of a text better after drawing or diagramming it?",
+      "members": [
+        [
+          "delayed-diagram-completion-improves-relative-monitoring-accuracy",
+          "~"
+        ],
+        [
+          "drawing-after-learning-improves-absolute-monitoring-accuracy",
+          "+"
+        ],
+        [
+          "sketching-most-accurate-monitoring-absolute-error",
+          "+"
         ]
       ]
     }

@@ -62,8 +62,9 @@ Johnson-Neyman probing of the Mean Accuracy moderation showed the CR-versus-cont
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Making JOLs is not a neutral act: metacognitive ratings reactively affect subsequent learning, so experiments need judgment-free conditions](jol-reactivity-requires-judgment-free-control-condition.md) — the general claim this finding bears on, with the studies behind it
 - [Eliciting confidence ratings leads to poorer metacognitive monitoring in older adults](cr-poorer-metacognitive-monitoring-miscalibration.md) — related
 - [Confidence ratings shift time allocation on a timed task in opposite directions for high- versus low-confidence older adults](cr-response-time-moderated-by-prospective-confidence.md) — related
 - [Eliciting confidence ratings produces no significant difference in overall accuracy on a timed reasoning task in older adults](cr-no-overall-accuracy-effect-older-adults.md) — related

@@ -43,8 +43,9 @@ Prospective randomized comparative trial with two parallel arms (46 randomized; 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-regulated versus instructor-guided feedback in competency-based simulation shows a negligible, non-significant pooled difference](self-regulated-vs-instructor-feedback-negligible.md) — the general claim this finding bears on, with the studies behind it
 - [Both CIRT and HSRT groups improved significantly in hand–eye and bimanual coordination from pretest to posttest](both-groups-pretest-posttest-improvement-laparoscopy.md) — related
 - [Laparoscopic skill gains were retained at 6 months in both groups, and bimanual coordination improved further from posttest to retention test](six-month-retention-bimanual-further-improvement.md) — related
 - [Passing rates before the posttest did not differ significantly between CIRT (87%) and HSRT (95%)](passing-rates-cirt-hsrt-not-significant.md) — related

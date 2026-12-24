@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Productive collaboration norms in mathematics PLC fall into three categories, with trust norms acting as prerequisites for critical inquiry, and develop over time
-description: Productive collaboration norms in mathematics PLC fall into three categories, with trust norms acting as prerequisites for critical inquiry, and develop over time
+title: "A review of teacher collaboration finds that productive norms take time to develop and that critical inquiry needs trust"
+description: "A review of teacher collaboration finds that productive norms take time to develop and that critical inquiry needs trust"
 id: plc-norms-three-categories-trust-prerequisite
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Productive collaboration norms in mathematics PLC fall into three categories, with trust norms acting as prerequisites for critical inquiry, and develop over time
+# A review of teacher collaboration finds that productive norms take time to develop and that critical inquiry needs trust
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
@@ -63,7 +63,7 @@ Cross-study synthesis of norm development. The review states that "productive no
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*What conditions make a community productive: norms, trust, leadership, active participation?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **6 distinct studies** (3 qualitative, 1 review, 1 associational, 1 design), `q1`–`q2`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*What conditions make a community productive: norms, trust, leadership, active participation?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **9 distinct studies** (5 qualitative, 2 review, 1 associational, 1 design), `q1`–`q2`, 0 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -71,18 +71,21 @@ Cross-study synthesis of norm development. The review states that "productive no
 | [Prytula 2012](https://doi.org/10.5539/ies.v5n4p112) | q2 · qualitative · r3 | i? | [One of three interviewed PLC leaders believed that disagreements in the group catalyze tea](plc-disagreements-catalyze-learning.md) (supports) |
 | [Irving 2013](https://doi.org/10.48550/arxiv.1312.1953) | q2 · qualitative · r3 | i? | [The quality of inter-group interactions shifted from brief, superficial exchanges to long,](adlab-interaction-quality-shifted-from-superficial-to-collaborative.md) (supports) |
 | [Wabike 2021](https://doi.org/10.5296/jei.v7i2.18814) | q2 · associational · r1 | i? | [From a survey of 28 honours students' perceptions, one author concludes that active partic](active-participation-beats-mere-membership-for-learning.md) (supports); [Honours community members perceive a safe and supportive environment that facilitates expl](honours-community-safe-supportive-learning-environment.md) (supports) |
-| [Pittaway 2014](https://doi.org/10.14221/ajte.2014v39n7.10) | q1 / q2 · design · r2 | i? | [Online learning communities do not simply emerge; they must be designed for and scaffolded](online-communities-must-be-designed-and-scaffolded.md) (supports); [Teachers of one redesigned online unit judged that fortnightly web conferences with open-e](web-conferences-support-online-community.md) (supports) |
+| [Pittaway 2014](https://doi.org/10.14221/ajte.2014v39n7.10) | q1 / q2 · design · r2 | i? | [Authors of one case study argue that online learning communities need to be designed for a](online-communities-must-be-designed-and-scaffolded.md) (supports); [Teachers of one redesigned online unit judged that fortnightly web conferences with open-e](web-conferences-support-online-community.md) (supports) |
 | [Murphy 2009](https://doi.org/10.19173/irrodl.v10i3.579) | q2 · qualitative · r2 | i? | [Creating community and interacting with students online required deliberate, planned effor](online-community-requires-conscious-effort.md) (supports) |
+| [Richard E. West 2017](https://doi.org/10.1007/s11423-017-9535-0) | q2 · review · r2 | i? | [Trust is a key enabler of knowledge sharing in online learning communities](trust-enables-knowledge-sharing-online.md) (supports) |
+| Bugler 2021 | q1 · qualitative · r2 | i? | [District teams reported that meeting the same peers across many convenings built trust and](repeated-convenings-trust-enables-critique.md) (supports) |
+| [Dionyssopoulos A 2014](https://doi.org/10.1186/s12909-014-0278-x) | q2 · qualitative · r2 | i? | [In learner-centred CME workshops, a friendly collaborative context emerges as the core cat](friendly-collaborative-context-core-category-cme.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
 
 ## Related Claims
 
-- [Collaborative situations often fail to be productive in practice, so orchestrating collaboration is not simple](collaborative-situations-often-fail-productive.md) — the general claim this finding bears on, with the studies behind it
+- [One presentation asserts, without data, that collaborative situations often fail to be productive](collaborative-situations-often-fail-productive.md) — the general claim this finding bears on, with the studies behind it
 - [One of three interviewed PLC leaders believed that disagreements in the group catalyze teacher learning, while another adjourned unproductive discussions](plc-disagreements-catalyze-learning.md) — related
 - [PLC in mathematics in prior research pursue three distinct objects, with developing teachers' repertoire of teaching actions the most common](plc-mathematics-three-objects-repertoire-most-common.md) — related
-- [Studies of mathematics PLC describe participating teachers as changing their collaboration norms, their understanding of mathematics and its teaching, and their ability to design and carry out teaching](plc-participation-changes-teacher-norms-understanding-practice.md) — related
+- [Reviewed studies describe teachers in mathematics learning communities giving students more of the talk and gaining insight into students' mathematical thinking](plc-participation-changes-teacher-norms-understanding-practice.md) — related
 - [A preschool teacher's professional growth in guiding children's mathematical learning was identified in three areas: recognizing demonstrated understanding, using mathematical language, and systematic assessment](teacher-growth-three-areas-guiding-preschool-math.md) — related
 - [Teacher resistance as an exercise of teacher agency is a fundamental challenge to current PLC formulations](teacher-resistance-agency-challenges-plc.md) — related
 - [Key officials describe a shift from a punitive top-down accountability approach to a collaborative, improvement-focused model that fostered trust and communication](ri-charter-shift-punitive-to-collaborative-culture.md) — related

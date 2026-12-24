@@ -1,0 +1,756 @@
+# Beege & Ploetzner (2025): self-explanation prompts and navigation features in an instructional video, with
+# learning time held constant. One 2 x 2 between-subjects experiment, 128 university students in Germany.
+#
+# The main result is a null on learning, with Bayes factors, so the learning contrasts are `measure_type: other`
+# with their printed statistics: no standardised effect is printed for them. The means and SDs of the four groups are
+# recorded from Table 1. The group sizes are not printed.
+#
+# Table 1 says self-explanation ratings run from 0 to 9, but its percentages (2.70 = 45%) fit a maximum of 6; those
+# ratings are not recorded.
+
+schema_version: 2
+study:
+  key: beege-2025
+  citation: 'Beege, M., & Ploetzner, R. (2025). Learning from interactive video: the influence of self-explanations,
+    navigation, and cognitive load. Instructional Science, 53, 99–119.'
+  doi: 10.1007/s11251-024-09693-5
+  design:
+    family: randomized-controlled-trial
+    design_detail: 'Single-session experiment, 2 x 2 between subjects: self-explanation prompts (no, yes) by navigation
+      features (no, yes), students randomly assigned to one of four conditions, learning time held constant. The
+      article calls it an experiment, not a trial.'
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: generative-processing-improves-learning
+  bearing: contradicts
+  anchor: beege-ploetzner-2025
+- claim: navigation-features-no-learning-benefit-controlled-time
+  bearing: supports
+  anchor: beege-2025
+- claim: no-interaction-navigation-prompts-learning
+  bearing: supports
+  anchor: beege-2025
+- claim: self-explanation-prompts-increase-intrinsic-extraneous-load
+  bearing: supports
+  anchor: beege-2025
+- claim: self-explanation-prompts-no-learning-benefit-controlled-time
+  bearing: supports
+  anchor: beege-2025
+evidence_base:
+  unit: participants
+  size:
+    value: 128
+    unit: participants
+  population:
+    description: Student volunteers at a university in Germany, paid for taking part; 80.5% female; low prior knowledge
+      of thunderstorms (group means 1.90 to 2.28 out of 5).
+    age_or_stage: University students
+    age:
+      unit: years
+      mean: 22.03
+      sd: 3.4
+  context:
+    setting: Laboratory-style sessions of about 45 minutes in groups of up to eight, each student alone at a computer
+      with headphones. Animated video with narration on cloud formation and lightning.
+  arms:
+  - id: prompts-navigation
+    description: Video with six self-explanation prompts (open question plus a sentence opener) and with pause,
+      10-second jumps and a scrub bar; instruction on both.
+    elements:
+    - term: self-explanation prompts
+      anchors:
+      - elements/self-explanation
+      - principles/prompted-self-explanation
+    - term: navigation features (learner pacing)
+      anchors:
+      - elements/personalized-pacing
+    dose:
+      amount: 12
+      unit: minutes
+      detail: Learning time limited to 12 minutes in every group; the video lasts 4 minutes 9 seconds
+    delivery:
+      grouping: individual
+      role: other
+      basis: stated
+  - id: prompts-only
+    description: Video with the six self-explanation prompts and instruction on self-explaining; no navigation except
+      restarting at the end.
+    elements:
+    - term: self-explanation prompts
+      anchors:
+      - elements/self-explanation
+      - principles/prompted-self-explanation
+    dose:
+      amount: 12
+      unit: minutes
+      detail: Learning time limited to 12 minutes in every group; the video lasts 4 minutes 9 seconds
+    delivery:
+      grouping: individual
+      role: other
+      basis: stated
+  - id: navigation-only
+    description: Video with pause, 10-second jumps and a scrub bar, and instruction on using them; no prompts.
+    elements:
+    - term: navigation features (learner pacing)
+      anchors:
+      - elements/personalized-pacing
+    dose:
+      amount: 12
+      unit: minutes
+      detail: Learning time limited to 12 minutes in every group; the video lasts 4 minutes 9 seconds
+    delivery:
+      grouping: individual
+      role: other
+      basis: stated
+  - id: neither
+    description: Video without prompts or navigation; could be restarted at the end and watched again.
+    elements:
+    - term: instructional video
+      anchors:
+      - elements/video-viewing
+    dose:
+      amount: 12
+      unit: minutes
+      detail: Learning time limited to 12 minutes in every group; the video lasts 4 minutes 9 seconds
+    delivery:
+      grouping: individual
+      role: other
+      basis: stated
+comparisons:
+- id: prompts-vs-none
+  kind: between-groups
+  index_arm:
+  - prompts-navigation
+  - prompts-only
+  reference_arm:
+  - navigation-only
+  - neither
+  description: Main effect of self-explanation prompts, over both levels of navigation.
+- id: navigation-vs-none
+  kind: between-groups
+  index_arm:
+  - prompts-navigation
+  - navigation-only
+  reference_arm:
+  - prompts-only
+  - neither
+  description: Main effect of navigation features, over both levels of prompts.
+- id: prompts-by-navigation
+  kind: other
+  index_arm:
+  - prompts-navigation
+  - neither
+  reference_arm:
+  - prompts-only
+  - navigation-only
+  description: Interaction of the two factors.
+- id: within-prompts
+  kind: none
+  index_arm:
+  - prompts-navigation
+  - prompts-only
+  description: Associations and ratings within the two groups given prompts; no contrast between configurations.
+observations:
+- id: prompts-learning
+  sample:
+    value: 128
+    unit: participants
+  comparison_ref: prompts-vs-none
+  outcome:
+    construct: Retention and comprehension of video content
+    source_language: learning performance
+    measure: Retention and comprehension scores analysed together
+    scale: two scores of 0 to 10
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after learning, same session
+  result:
+    measure_type: other
+    statistic: Wilk’s Λ = 0.999, F(2, 123) = 0.08
+    p_value: '.926'
+    model: MANOVA, 2 x 2 between subjects
+    descriptives: Bayes factors BF10 = 0.20 for retention and BF10 = 0.20 for comprehension
+    interpretation: No significant main effect; the authors read a BF10 below 0.33 as substantial evidence for the
+      null hypothesis.
+    note: No standardised effect is printed. Comprehension questions close to the prompts showed no effect either
+      (BF10 = 0.20), nor did those not close (BF10 = 0.27).
+  moderators:
+    reported: []
+    candidate:
+    - Learning time held at 12 minutes in every group
+    - Low quality of the self-explanations written
+    - Prompts too demanding for learners with little prior knowledge
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "significant main effect for self-explanation prompts (Wilk’s Λ = 0.999, F(2, 123) = 0.08, \np =\
+    \ .926). Bayes factors indicated support for the null-hypothesis regarding retention \n(BF10 = 0.20) and comprehension\
+    \ (BF10 = 0.20)."
+  source_location: Results, Hypothesis 2
+- id: navigation-learning
+  sample:
+    value: 128
+    unit: participants
+  comparison_ref: navigation-vs-none
+  outcome:
+    construct: Retention and comprehension of video content
+    source_language: learning performance
+    measure: Retention and comprehension scores analysed together
+    scale: two scores of 0 to 10
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after learning, same session
+  result:
+    measure_type: other
+    statistic: Wilk’s Λ = 1.00, F(2, 123) = 0.04
+    p_value: '.962'
+    model: MANOVA, 2 x 2 between subjects
+    descriptives: Bayes factors BF10 = 0.19 for retention and BF10 = 0.19 for comprehension
+    interpretation: No significant main effect; Bayes factors read by the authors as support for the null hypothesis.
+    note: No standardised effect is printed.
+  moderators:
+    reported: []
+    candidate:
+    - Use of the controls was not recorded; learners may have used them little or inefficiently
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "significant main effect for navigation features (Wilk’s Λ = 1.00, F(2, 123) = 0.04, p = .962).\
+    \ \nBayes factors indicated support for the null-hypothesis regarding retention (BF10 = 0.19) \nand comprehension\
+    \ (BF10 = 0.19)."
+  source_location: Results, Hypothesis 1
+- id: interaction-learning
+  sample:
+    value: 128
+    unit: participants
+  comparison_ref: prompts-by-navigation
+  outcome:
+    construct: Retention and comprehension of video content
+    source_language: learning performance
+    measure: Retention and comprehension scores analysed together
+    scale: two scores of 0 to 10
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after learning, same session
+  result:
+    measure_type: other
+    statistic: Wilk’s Λ = 0.98, F(2, 123) = 1.27
+    p_value: '.283'
+    model: MANOVA, 2 x 2 between subjects
+    descriptives: Bayes factors BF10 = 0.04 for retention and BF10 = 0.04 for comprehension
+    interpretation: No interaction effect.
+    note: No standardised effect is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "interaction effect (Wilk’s Λ = 0.98, F(2, 123) = 1.27, p = .283). Bayes factors indicated support\
+    \ \nfor the null-hypothesis regarding retention (BF10 = 0.04) and comprehension (BF10 = 0.04)."
+  source_location: Results, Hypothesis 3
+- id: mean-retention-prompts-navigation
+  arm_ref: prompts-navigation
+  outcome:
+    construct: Retention of video content
+    source_language: retention
+    measure: 12 single-choice questions on information given in the video, 10 kept after item analysis
+    scale: 0 to 10, guessing probability 25%
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after learning, same session
+  result:
+    measure_type: mean
+    estimate: 6.65
+    sd: 1.94
+    unit: points out of 10
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The number of students in each of the four groups is not printed.
+  source_quote: Retention 6.65 (67%) 1.94 6.47 (65%) 1.98 6.16 (62%) 2.21 6.75 (68%) 1.88
+  source_location: Table 1
+- id: mean-retention-prompts-only
+  arm_ref: prompts-only
+  outcome:
+    construct: Retention of video content
+    source_language: retention
+    measure: 12 single-choice questions on information given in the video, 10 kept after item analysis
+    scale: 0 to 10, guessing probability 25%
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after learning, same session
+  result:
+    measure_type: mean
+    estimate: 6.47
+    sd: 1.98
+    unit: points out of 10
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The number of students in each of the four groups is not printed.
+  source_quote: Retention 6.65 (67%) 1.94 6.47 (65%) 1.98 6.16 (62%) 2.21 6.75 (68%) 1.88
+  source_location: Table 1
+- id: mean-retention-navigation-only
+  arm_ref: navigation-only
+  outcome:
+    construct: Retention of video content
+    source_language: retention
+    measure: 12 single-choice questions on information given in the video, 10 kept after item analysis
+    scale: 0 to 10, guessing probability 25%
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after learning, same session
+  result:
+    measure_type: mean
+    estimate: 6.16
+    sd: 2.21
+    unit: points out of 10
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The number of students in each of the four groups is not printed.
+  source_quote: Retention 6.65 (67%) 1.94 6.47 (65%) 1.98 6.16 (62%) 2.21 6.75 (68%) 1.88
+  source_location: Table 1
+- id: mean-retention-neither
+  arm_ref: neither
+  outcome:
+    construct: Retention of video content
+    source_language: retention
+    measure: 12 single-choice questions on information given in the video, 10 kept after item analysis
+    scale: 0 to 10, guessing probability 25%
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after learning, same session
+  result:
+    measure_type: mean
+    estimate: 6.75
+    sd: 1.88
+    unit: points out of 10
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The number of students in each of the four groups is not printed.
+  source_quote: Retention 6.65 (67%) 1.94 6.47 (65%) 1.98 6.16 (62%) 2.21 6.75 (68%) 1.88
+  source_location: Table 1
+- id: mean-comprehension-prompts-navigation
+  arm_ref: prompts-navigation
+  outcome:
+    construct: Comprehension of video content
+    source_language: comprehension
+    measure: 12 single-choice questions needing several pieces of information combined and inferences, 10 kept after
+      item analysis
+    scale: 0 to 10, guessing probability 25%
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after learning, same session
+  result:
+    measure_type: mean
+    estimate: 5.45
+    sd: 1.77
+    unit: points out of 10
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The number of students in each of the four groups is not printed.
+  source_quote: Comprehension 5.45 (55%) 1.77 5.00 (50%) 1.88 5.03 (50%) 1.74 5.63 (56%) 2.01
+  source_location: Table 1
+- id: mean-comprehension-prompts-only
+  arm_ref: prompts-only
+  outcome:
+    construct: Comprehension of video content
+    source_language: comprehension
+    measure: 12 single-choice questions needing several pieces of information combined and inferences, 10 kept after
+      item analysis
+    scale: 0 to 10, guessing probability 25%
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after learning, same session
+  result:
+    measure_type: mean
+    estimate: 5.0
+    sd: 1.88
+    unit: points out of 10
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The number of students in each of the four groups is not printed.
+  source_quote: Comprehension 5.45 (55%) 1.77 5.00 (50%) 1.88 5.03 (50%) 1.74 5.63 (56%) 2.01
+  source_location: Table 1
+- id: mean-comprehension-navigation-only
+  arm_ref: navigation-only
+  outcome:
+    construct: Comprehension of video content
+    source_language: comprehension
+    measure: 12 single-choice questions needing several pieces of information combined and inferences, 10 kept after
+      item analysis
+    scale: 0 to 10, guessing probability 25%
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after learning, same session
+  result:
+    measure_type: mean
+    estimate: 5.03
+    sd: 1.74
+    unit: points out of 10
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The number of students in each of the four groups is not printed.
+  source_quote: Comprehension 5.45 (55%) 1.77 5.00 (50%) 1.88 5.03 (50%) 1.74 5.63 (56%) 2.01
+  source_location: Table 1
+- id: mean-comprehension-neither
+  arm_ref: neither
+  outcome:
+    construct: Comprehension of video content
+    source_language: comprehension
+    measure: 12 single-choice questions needing several pieces of information combined and inferences, 10 kept after
+      item analysis
+    scale: 0 to 10, guessing probability 25%
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after learning, same session
+  result:
+    measure_type: mean
+    estimate: 5.63
+    sd: 2.01
+    unit: points out of 10
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The number of students in each of the four groups is not printed.
+  source_quote: Comprehension 5.45 (55%) 1.77 5.00 (50%) 1.88 5.03 (50%) 1.74 5.63 (56%) 2.01
+  source_location: Table 1
+- id: prompts-intrinsic-load
+  sample:
+    value: 128
+    unit: participants
+  comparison_ref: prompts-vs-none
+  outcome:
+    construct: Intrinsic cognitive load
+    source_language: intrinsic load
+    measure: Two self-rated items selected from Krieglstein et al. (2023); alpha 0.52
+    scale: Likert rating 1 to 9
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the video, before the learning test
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.06
+    statistic: F(1, 124) = 8.40
+    p_value: '.004'
+    model: ANOVA following a significant MANOVA for prompts (Wilk’s Λ = 0.88, F(3, 122) = 5.49, p = .001)
+    descriptives: With prompts 4.76 (SD 1.57) with navigation, 4.63 (1.64) without; no prompts 4.00 (1.31) with
+      navigation, 3.84 (1.48) without
+    interpretation: Higher with prompts.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: "significant effect regarding intrinsic load \n(F(1, 124) = 8.40, p = .004, ηp 2 = 0.06)"
+  source_location: Results, Hypothesis 5; means from Table 1
+- id: prompts-extraneous-load
+  sample:
+    value: 128
+    unit: participants
+  comparison_ref: prompts-vs-none
+  outcome:
+    construct: Extraneous cognitive load
+    source_language: extraneous load
+    measure: Four self-rated items selected from Krieglstein et al. (2023); alpha 0.77
+    scale: Likert rating 1 to 9
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the video, before the learning test
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.09
+    statistic: F(1, 124) = 11.93
+    p_value: <.001
+    model: ANOVA following a significant MANOVA for prompts (Wilk’s Λ = 0.88, F(3, 122) = 5.49, p = .001)
+    descriptives: With prompts 3.29 (SD 1.62) with navigation, 3.81 (1.61) without; no prompts 2.58 (1.47) with
+      navigation, 2.65 (1.40) without
+    interpretation: Higher with prompts.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: "significant effect regarding extraneous load (F(1, \n124) = 11.93, p < .001, ηp 2 = 0.09)"
+  source_location: Results, Hypothesis 5; means from Table 1
+- id: prompts-germane-load
+  sample:
+    value: 128
+    unit: participants
+  comparison_ref: prompts-vs-none
+  outcome:
+    construct: Germane cognitive load
+    source_language: germane load
+    measure: Three self-rated items selected from Krieglstein et al. (2023); alpha 0.70
+    scale: Likert rating 1 to 9
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the video, before the learning test
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.003
+    statistic: F(1, 124) = 0.33
+    p_value: '.564'
+    model: ANOVA following a significant MANOVA for prompts (Wilk’s Λ = 0.88, F(3, 122) = 5.49, p = .001)
+    descriptives: With prompts 7.93 (SD 1.02) with navigation, 7.95 (0.94) without; no prompts 8.18 (0.69) with
+      navigation, 7.88 (0.93) without; BF10 = 0.22
+    interpretation: No significant effect; the authors had predicted an increase.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: "no effect regarding germane load (F(1, 124) = 0.33, \np = .564, ηp 2 = 0.003)"
+  source_location: Results, Hypothesis 5; means from Table 1
+- id: navigation-load
+  sample:
+    value: 128
+    unit: participants
+  comparison_ref: navigation-vs-none
+  outcome:
+    construct: Cognitive load, three types together
+    source_language: intrinsic load, extraneous load, and germane load
+    measure: Nine self-rated items
+    scale: Likert rating 1 to 9
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the video, before the learning test
+  result:
+    measure_type: other
+    statistic: Wilk’s Λ = 0.98, F(3, 122) = 0.77
+    p_value: '.514'
+    model: MANOVA, 2 x 2 between subjects
+    interpretation: No significant main effect of navigation features on cognitive load.
+    note: 'The interaction with prompts was not significant either: Wilk’s Λ = 0.98, F(3, 122) = 0.66, p = .577.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: but not for navigation features (Wilk’s Λ = 0.98, F(3, 122) = 0.77,
+  source_location: Results, Hypothesis 5
+- id: explanation-quality-comprehension
+  comparison_ref: within-prompts
+  outcome:
+    construct: Comprehension of video content
+    source_language: comprehension
+    measure: 12 single-choice questions needing several pieces of information combined and inferences, 10 kept after
+      item analysis
+    scale: 0 to 10, guessing probability 25%
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after learning, same session
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.29
+    p_value: '.031'
+    statistic: R2 = 0.09
+    unit: standardised beta
+    model: Regression of the test score on the rated quality of self-explanations
+    interpretation: Better self-explanations went with higher comprehension; not significant within either subset
+      of the comprehension questions.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The number of students in this regression is not printed.
+  source_quote: explanations showed improved comprehension performance (R2 = 0.09, β = 0.29, p = .031).
+  source_location: Results, Hypothesis 4
+- id: explanation-quality-retention
+  comparison_ref: within-prompts
+  outcome:
+    construct: Retention of video content
+    source_language: retention
+    measure: 12 single-choice questions on information given in the video, 10 kept after item analysis
+    scale: 0 to 10, guessing probability 25%
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after learning, same session
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.19
+    p_value: '.180'
+    statistic: R2 = 0.03
+    unit: standardised beta
+    model: Regression of the test score on the rated quality of self-explanations
+    interpretation: No significant association.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The number of students in this regression is not printed.
+  source_quote: performance (R2 = 0.03, β = 0.19, p = .180).
+  source_location: Results, Hypothesis 4
+- id: explanation-rating-icc
+  comparison_ref: within-prompts
+  outcome:
+    construct: Agreement of two raters on self-explanation quality
+    source_language: Inter-rater reliability
+    measure: Ratings of responses to the six prompts by two independent raters
+    scale: ICC
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: responses written during learning
+  result:
+    measure_type: reliability
+    estimate_range:
+      lower: 0.77
+      upper: 0.98
+      over:
+        value: 6
+        unit: items
+    reliability:
+      statistic: icc
+      over: raters
+      form: ICC (3, k), two-way-mixed, absolute agreement
+    statistic: F(62, 62) = [8.21 ˗ 99.61]
+    p_value: <.001
+    note: The article prints a range and does not say what it runs over; it is taken to be the six prompts.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "rater reliability (two-way-mixed, absolute agreement) was sufficient (ICC (3, k) = [0.77 \n˗ 0.98]"
+  source_location: Results, Hypothesis 4
+not_yet_extracted:
+- Comprehension scores split by closeness to the prompts (Table 1)
+- 'Rated quality of self-explanations by navigation: t(52) = 1.04, p = .301, d = 0.28, BF10 = 0.43'
+- 'Mediation by cognitive load: no significant indirect effects'
+- Prior knowledge means and item response parameters

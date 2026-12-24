@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students from low income, English learner, special education, and several racial/ethnic groups are more likely to be repeatedly identified as significantly below benchmark, with low income students 2.5 times as likely
-description: Students from low income, English learner, special education, and several racial/ethnic groups are more likely to be repeatedly identified as significantly below benchmark, with low income students 2.5 times as likely
+title: "In one statewide analysis, students from low-income backgrounds were 2.5 times as likely as others to be repeatedly flagged as at significant risk"
+description: "In one statewide analysis, students from low-income backgrounds were 2.5 times as likely as others to be repeatedly flagged as at significant risk"
 id: massachusetts-k3-risk-inequities-student-groups
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-24
 recheck_by: 2030
 sources:
   - id: lemke-2025
@@ -22,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# Students from low income, English learner, special education, and several racial/ethnic groups are more likely to be repeatedly identified as significantly below benchmark, with low income students 2.5 times as likely
+# In one statewide analysis, students from low-income backgrounds were 2.5 times as likely as others to be repeatedly flagged as at significant risk
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2030: baselines and conditions change
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2030: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Students from low income backgrounds were 2.5 times as likely to be repeatedly classified as at significant risk as students without low income backgrounds, and, among students not from low income backgrounds, Hispanic White students were about 1.8 times as likely to be at significant risk as non-Hispanic White students. [→ Lemke 2025](#lemke-2025)
@@ -46,7 +45,7 @@ Report's key findings summary of statewide screening benchmark analysis by stude
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Which groups of students does universal screening flag most often, and does that pattern hold across years and school contexts?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **6 distinct studies** (6 associational), `q2`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Which groups of students does universal screening flag most often, and does that pattern hold across years and school contexts?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **6 distinct studies** (6 associational), `q2`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -55,7 +54,7 @@ Report's key findings summary of statewide screening benchmark analysis by stude
 | Early Literacy Performance in Massachusetts: Key Findings From 2023/24 School Year Data 2025 | q2 · associational · r2 | i? | [Students from low income backgrounds, English learners, students receiving special educati](disparities-in-early-literacy-risk-identification-massachusetts.md) (supports); [School-level concentration of low income students and racial isolation are associated with](school-segregation-associated-higher-literacy-risk.md) (qualifies) |
 | Lemke 2023 | q2 · associational · r2 | i? | [Economically disadvantaged, English learner, special education, Black, and Hispanic studen](student-group-early-literacy-disparities.md) (supports); [Most students below benchmark at the beginning of the year remained below at the end, with](early-literacy-persistence-below-benchmark.md) (supports) |
 | Mariann Lemke 2023 | q2 · associational · r2 | i? | [Risk identification varies by grade and student group: kindergarten and grade 3 students w](risk-varies-by-grade-and-student-group.md) (supports); [English learner students were more often identified at risk overall, but those with low En](el-low-access-proficiency-not-always-below-benchmark.md) (qualifies) |
-| Lemke 2024 | q2 · associational · r2 | i? | [The likelihood of being identified as significantly below benchmark in early literacy scre](intersecting-backgrounds-increase-literacy-risk.md) (supports); [Formal early childhood experience reduces the likelihood of being identified as significan](formal-early-childhood-experience-reduces-risk.md) (qualifies) |
+| Lemke 2024 | q2 · associational · r2 | i? | [The likelihood of being identified as significantly below benchmark in early literacy scre](intersecting-backgrounds-increase-literacy-risk.md) (supports); [Formal early childhood experience reduces the likelihood of being identified as significan](formal-early-childhood-experience-reduces-risk.md) (qualifies); [School characteristics—percentage of low income students, teacher retention, and attendanc](school-characteristics-affect-literacy-risk.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

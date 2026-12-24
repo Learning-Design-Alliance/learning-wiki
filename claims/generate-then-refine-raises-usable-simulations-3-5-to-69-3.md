@@ -42,6 +42,21 @@ Numerical result of the generate-then-refine UI generation phase, given validate
 
 > "the percentage of usable simulations rises from a mere3.5%after the first generation to a69.3%after 10 generation improvement rounds."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does having an AI critique and rework its own output make the materials better?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (4 design, 2 causal), `q1`–`q2`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Alisa Kovshov 2026](https://doi.org/10.48550/arxiv.2609.20738) | q2 · design · r2 | i? | this claim |
+| Kia Karbasi 2026 | q2 · design · r2 | i? | [Multi-agent workflows with a curation step scored slightly higher than single-prompt basel](multi-agent-workflows-improve-generated-math-question-quality.md) (qualifies) |
+| [Kunal Handa 2023](https://doi.org/10.18653/v1/2023.emnlp-main.549) | q2 · causal · r2 | i? | [One round of self-critique raised ratings of GPT-4's growth-mindset reframings only slight](self-critique-improves-gmsl-reframings.md) (qualifies) |
+| [Tao Wu 2025](https://doi.org/10.48550/arxiv.2505.19997) | q2 · design · r2 | i? | [Self-refinement gains depend on model strength and on behavior-prediction quality](self-refinement-gains-depend-on-model-and-prediction-quality.md) (qualifies) |
+| [Tahreem Yasir 2026](https://doi.org/10.48550/arxiv.2605.16207) | q2 · causal · r2 | i? | [Judge-condition verification did not consistently improve LLM feedback quality and often p](judge-verification-propagates-peer-errors.md) (counts against) |
+| [Jana Gonnermann-Müller 2026](https://doi.org/10.1080/13511610.2026.2727110) | q1 · design · r2 | i? | [The developers of FACET, a multi-agent worksheet generator, report that extra refinement i](facet-single-iteration-sufficient.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

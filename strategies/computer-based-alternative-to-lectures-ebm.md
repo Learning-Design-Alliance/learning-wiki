@@ -41,7 +41,7 @@ The article recommends replacing or supplementing postgraduate lecture-based EBM
 
 - [Attitudinal gains from computer-based EBM teaching are similar to those from lectures](../claims/attitudinal-gains-similar-computer-versus-lecture.md) [+W]
 - [Both computer-based and lecture-based EBM sessions significantly improve postgraduate knowledge scores immediately after teaching](../claims/both-formats-improve-ebm-knowledge-scores.md) [+W]
-- [Computer-based EBM teaching produces knowledge gains equivalent to lecture-based teaching in postgraduate doctors](../claims/computer-based-ebm-teaching-equivalent-knowledge-gains.md) [+W]
+- [A small trial found no significant difference in knowledge gains between computer-based and lecture-based teaching of evidence-based medicine for foundation year one doctors](../claims/computer-based-ebm-teaching-equivalent-knowledge-gains.md) [+W]
 - [A clinically integrated e-learning EBM course produces knowledge gains not statistically different from an equivalent lecture-based course among postgraduate trainees](../claims/elearning-ebm-knowledge-gain-not-significant-vs-lectures.md) [+W]
 
 ## Related Strategies

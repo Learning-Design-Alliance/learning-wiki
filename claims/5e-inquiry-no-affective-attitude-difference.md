@@ -43,8 +43,11 @@ Independent samples t-test on ASCI affective post-test scores in the same five-w
 
 ## Discussion
 
-
 ## Related Claims
+
+- [IBSE has a demonstrably positive impact on the affective dimensions of learning (systematic review of studies published 2015–2025)](review-ibse-positive-impact-affective-dimensions.md) — the general claim this finding bears on, with the studies behind it
+
+- [The 5E and related models significantly improve student motivation outcomes (g = 0.24)](5e-model-improves-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [5E inquiry learning activities did not change cognitive attitude toward chemistry relative to lecture-based teaching](5e-inquiry-no-cognitive-attitude-gain-difference.md) — related
 - [Seventh graders' attitudes toward Turkish lessons changed significantly over a unit taught with animation-supported 5E lessons but not over a unit taught with the usual programme](animation-5e-attitude-change-experimental-only.md) — related
 - [PBL instruction produced no significant difference in students' motivation or attitudes towards chemistry compared with the control group](pbl-no-motivation-attitude-difference.md) — related

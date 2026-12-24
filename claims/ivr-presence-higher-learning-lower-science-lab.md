@@ -49,6 +49,10 @@ Problems in the article itself, found on checking this page against it: The abst
 
 ## Related Claims
 
+- [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — the general claim this finding bears on, with the studies behind it
+
+- [VR induces higher extraneous cognitive load than video, and extraneous load is negatively associated with self-efficacy](vr-higher-extraneous-cognitive-load-than-video.md) — the general claim this finding bears on, with the studies behind it
+
 - [Immersive lessons show a small effect size advantage over less immersive technology, but increased presence does not necessarily lead to more learning](immersive-lessons-small-advantage-presence-not-sufficient.md) — a broader claim this one bears on
 - [Two science studies found I-VR produced significantly poorer test scores than non-immersive alternatives, attributed to increased cognitive load](ivr-detrimental-cognitive-load-studies.md) — a broader claim this one bears on
 - [Learning in IVR leads to higher extraneous cognitive load than less immersive media, and presence and agency can increase extraneous load](ivr-higher-extraneous-cognitive-load.md) — a broader claim this one bears on

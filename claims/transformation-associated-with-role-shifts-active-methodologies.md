@@ -43,8 +43,9 @@ Analysis of teachers' self-reports; the article observes that "reports of transf
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teachers perceive their role shifting from knowledge transmitters to facilitators, co-investigators, and ethical supervisors of AI use](teacher-role-shift-facilitator-ethical-supervisor.md) — the general claim this finding bears on, with the studies behind it
 - [Of the 116 teachers, 66.4% registered a free-text experience in which ICTs redefined their teaching practice](66-percent-registered-redefinition-experience.md) — related
 - [Reviewed AI literature portrays AI as having transformative capacity to reshape educational methodologies, with a need for balancing guidelines](ai-transformative-capacity-guidelines.md) — related
 - [Many ITS applications augment existing mathematics teaching practices and fewer transform instruction, suggesting technological sophistication does not independently determine pedagogical value](its-applications-augment-not-transform.md) — related

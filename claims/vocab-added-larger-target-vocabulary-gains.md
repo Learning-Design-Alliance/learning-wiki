@@ -44,8 +44,9 @@ ANCOVA on posttest target vocabulary (VOC) with pretest VOC as covariate across 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Academic vocabulary instruction improves linguistically diverse sixth graders' knowledge of the academic words taught](alias-academic-vocabulary-improves-word-level-vocabulary.md) — the general claim this finding bears on, with the studies behind it
 - [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](morphological-instruction-improves-literacy.md) — a broader claim this one bears on
 - [Morphological Instruction Improves Vocabulary](morphological-instruction-improves-vocabulary.md) — a broader claim this one bears on
 - [Phonemic Awareness Training Improves Reading](phonemic-awareness-training-improves-reading.md) — related

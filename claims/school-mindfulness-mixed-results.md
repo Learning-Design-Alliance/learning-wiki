@@ -62,8 +62,9 @@ The review reports that meta-analyses and cluster RCTs of adolescent school mind
 
 ## Discussion
 
-
 ## Related Claims
+
+- [School mindfulness programmes share common practices but vary a lot in how they are carried out, for example in length](mbi-evidence-base-variability-limitation.md) — the general claim this finding bears on, with the studies behind it
 - [A universal school mindfulness intervention (MYRIAD trial) was ineffective for most students and detrimental for those with pre-existing higher internalising symptoms](myriad-mindfulness-null-and-harmful-subgroup.md) — possibly the same claim (merge candidate)
 - [School meditation programmes foster small improvements in well-being, more consistently reducing negative outcomes than promoting positive ones](meditation-small-wellbeing-gains-negative-outcomes.md) — reports the opposite
 - [A practice brief reports, without printed effects, that self-regulation programmes improve cognitive regulation in high school students and young adults](sr-interventions-improve-cognitive-regulation-young-adults.md) — reports the opposite

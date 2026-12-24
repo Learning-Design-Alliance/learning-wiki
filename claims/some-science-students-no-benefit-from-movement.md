@@ -37,14 +37,15 @@ Baljon, A.R.C., Alter, J., & Bresciani Ludvik, M. (2021). Embodied engagement wi
 
 `q2 · i?` · `qualitative · r2`
 
-In the same qualitative focus-group data, dissenting science students stated there was "any sort of net gain" absent, that movement was not beneficial for reinforcing concepts, and that everything communicated was abstract rather than concrete. No effect size is reported.
+In the same qualitative focus-group data, dissenting science students said they did not think there was "any sort of net gain", that movement was not beneficial for reinforcing concepts, and that everything communicated was abstract rather than concrete. No effect size is reported.
 
 > "I do not think there was any sort of net gain: beneficial or not beneficial for us from teaching the concepts."
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that role-playing exercises significantly enhanced students' 21st-century skills including communication, collaboration, and critical thinking](role-play-enhances-21st-century-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Embodied dance improvisation supports physics engagement and sense-making](embodied-dance-improvisation-supports-physics-engagement-and-sensemaking.md) — related
 - [Science and dance students lacked a common disciplinary language but successfully bridged the gap using visuals](visuals-bridged-disciplinary-language-gap.md) — related
 - [Science students tended to translate scientific concepts literally into choreography while dance students sought creative exploration, creating a disconnect](literal-translation-versus-choreographic-exploration-disconnect.md) — related

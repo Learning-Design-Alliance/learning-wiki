@@ -43,8 +43,9 @@ The review reports this as a synthesis of secondary research, citing Assouline e
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Culturally and linguistically diverse students, except Asian students, are underrepresented in gifted identification nationwide](gifted-underrepresentation-diverse-students.md) — the general claim this finding bears on, with the studies behind it
 - [Adults with ASD without intellectual disability show a large deficit in composite processing speed versus IQ-matched controls on standardized measures](asd-adults-processing-speed-composite-deficit.md) — related
 - [The processing speed deficit in adults with ASD appears on each of the three standardized subtests: Trail Making A, Symbol Coding, and Category Fluency](asd-processing-speed-deficit-all-three-subtests.md) — related
 - [Slower processing speed in adults with ASD is associated with greater impairment on ADOS Communication and Reciprocal Social Interaction scores](processing-speed-associated-with-ados-social-communication.md) — related

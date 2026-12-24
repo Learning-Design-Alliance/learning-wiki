@@ -45,6 +45,10 @@ The review calls the results of this category contradictory. Its summary counts 
 Problems in the article itself, found on checking this page against it: The article contradicts itself: its summary says four studies in physics with one positive result, but its table and descriptions give five studies (three physics, two mathematics) with two significant results.
 
 ## Related Claims
+
+- [Learning with intelligent tutoring systems yields a moderate, statistically significant overall advantage in achievement over non-ITS modes of instruction](its-meta-analysis-overall-effect-0-41.md) — the general claim this finding bears on, with the studies behind it
+
+- [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Pedagogical augmentations of ITSs show inconsistent effects: self-assessment helped in some studies but not others, while personalization and matched test-practice format showed benefits](its-modified-its-mixed-pedagogical-effects.md) — related
 - [Most ITS-versus-teacher studies in K-12 report a positive effect of ITSs on student performance, with medium-to-large effect sizes](its-vs-teacher-k12-positive-effects.md) — related
 - [The introduction reports that the VCR tutor produced statistically significant performance gains in using the VCR, a rare result for ITSs at the time](vcr-tutor-significant-performance-gains.md) — related

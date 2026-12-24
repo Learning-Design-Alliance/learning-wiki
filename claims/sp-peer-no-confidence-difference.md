@@ -43,8 +43,9 @@ Repeated-measures MANOVA on the 9-item self-confidence scale (t1 α = .94; t2 α
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Post-intervention OSCE scores and smoking-knowledge scores do not differ significantly between the SP module and the peer role-play module](no-difference-between-sp-and-role-play-osce-knowledge.md) — the general claim this finding bears on, with the studies behind it
 - [Studies of simulated patient-based CST report positive effects on trainee confidence and communication performance](sp-cst-positive-effects-confidence-performance.md) — a broader claim this one bears on
 - [Speech pathology students rated their communication skill, knowledge and confidence higher after a single conversational placement of up to 30 minutes, whether the partner was a nursing home resident, an actor or a virtual patient](single-conversational-placement-raises-communication-self-efficacy.md) — related
 - [Two direct comparisons found no significant difference between simulated and real patients in communication skills training outcomes](sp-equivalent-to-real-patients-cst.md) — related

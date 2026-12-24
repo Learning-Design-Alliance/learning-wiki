@@ -43,8 +43,9 @@ Tukey HSD comparisons among the four subgroups of the randomized controlled stud
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Field-independent students show higher problem-solving ability than field-dependent students in junior high social studies](field-independent-higher-problem-solving-than-field-dependent.md) — the general claim this finding bears on, with the studies behind it
 - [Field-dependent learners are more sensitive to task type: they perform best of all subgroups under dynamic instruction and worst under static instruction](field-dependent-learners-sensitive-to-task-type.md) — related
 - [Field-independent learners show no significant vocabulary difference between static and dynamic task-type instruction, with only a marginal trend favouring static](field-independent-learners-insensitive-to-task-type.md) — related
 - [Dynamic task-type vocabulary instruction produces significantly better vocabulary gains than static task-type instruction among intermediate EFL learners](dynamic-task-type-better-vocabulary-gains.md) — related

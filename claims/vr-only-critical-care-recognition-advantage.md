@@ -45,5 +45,7 @@ Binomial test within the four-arm pilot (n=32): participants completing "only 1 
 Problems in the article itself, found on checking this page against it: The critical care result is printed as 3/5 vs 1/7 in the text, but Table 2 gives group sizes of 6 and 10 for the same counts (3 and 1). The binomial test compares two very small groups as if one rate were known, so P=.01 overstates the evidence.
 
 ## Related Claims
+
+- [Virtual simulations and mannequins or real persons show no significant difference in fostering clinical reasoning, but the evidence is inconclusive](vs-mannequin-rp-no-difference-clinical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [No statistically significant differences in mQSAT simulation performance scores between VR and IP simulation groups across any domain](vr-ip-sepsis-mqsat-no-differences.md) — related
 - [Qualitative findings indicate SVVR immersion enhanced engagement, concentration, perceived realism, patient assessment, clinical decision-making, and interdisciplinary collaboration](qualitative-immersion-enhanced-engagement-realism.md) — related

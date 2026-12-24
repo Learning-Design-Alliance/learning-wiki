@@ -47,4 +47,4 @@ Tukey post-hoc comparison in the same quasi-experiment: mean score 19.1111 for t
 ## Related Claims
 - [Low-motivation students taught with TGT show learning outcomes not significantly lower than conventional students, though the two cells differ significantly](tgt-low-motivation-not-significantly-lower.md) — related
 - [Students taught with the TGT cooperative learning model scored higher on a physics test overall than students taught conventionally, but only those with high motivation showed the advantage](tgt-higher-physics-outcomes-than-conventional.md) — a broader claim this one bears on
-- [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics understanding than a conventionally taught group, but not five weeks after it stopped](tgt-improves-mathematics-understanding.md) — related
+- [In one trial, Grade 11 students taught with Teams-Games-Tournament score higher in mathematics understanding after five weeks than a conventionally taught group](tgt-improves-mathematics-understanding.md) — related

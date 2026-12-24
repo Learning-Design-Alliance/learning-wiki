@@ -41,7 +41,7 @@ Social-belonging interventions, informed by attributional theory, give students 
 
 ## Claims
 
-- [Belonging Interventions Improve Outcomes](../claims/belonging-interventions-improve-outcomes.md) [+M]
+- [Brief belonging interventions raise grades or first-year completion among college students from groups that have historically progressed at lower rates, where the college gives them opportunities to belong](../claims/belonging-interventions-improve-outcomes.md) [+M]
 
 ## Related Patterns
 - [Belief-Reframing Intervention (Wise Psychological Intervention)](../patterns/belief-reframing-intervention.md): carries out Reframe

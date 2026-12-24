@@ -43,8 +43,11 @@ Pre-post evaluation of an online EBM course (six online didactic modules and ses
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a randomised experiment with 90 undergraduates, post-test scores on library searching differed among a tutorial, a screencast and a no-instruction control group](online-tutorials-outperform-control-database-searching.md) — the general claim this finding bears on, with the studies behind it
+
+- [Some courses in evidence-based practice show large effects on total test scores that combine knowledge and skills](ebp-teaching-large-effects-total-test-scores-some-studies.md) — the general claim this finding bears on, with the studies behind it
 - [Exposure to a 14-session EBM intervention was associated with higher confidence in critical appraisal skills among medical students (M5 EBM 17.1 vs. M5 non-EBM 8.4, P<0.001)](ebm-exposure-higher-appraisal-confidence.md) — related
 - [An interactive forum organized in six 120-minute sessions produced a median pre-post overall score difference of 13% (P<0.001) among medical students](interactive-forum-score-improvement.md) — related
 - [A multifaceted EBM course for medical students produced a mean pre-post Fresno test difference of 92.8 points (P<0.001)](barghouti-fresno-mean-difference-92-8.md) — related
@@ -63,7 +66,7 @@ Pre-post evaluation of an online EBM course (six online didactic modules and ses
 - [Nurses' critical appraisal knowledge scores increased significantly after the online InfoCritique course, from a mean of 70.5 to 86.6 out of 100.](elearning-critical-appraisal-knowledge-gain-nurses.md) — related
 - [A document review found the online EBM module covered most EBM competencies, though critical appraisal focused only on randomised controlled trials and guidelines](online-ebm-module-covers-most-ebm-competencies.md) — related
 - [Tutors found explaining difficult EBM concepts and practical skills via the online platform challenging and saw a need for more advanced technology](tutors-found-explaining-concepts-online-challenging.md) — related
-- [Searching and appraisal skills show only modest gains compared with calculation skills after the course](modest-search-appraisal-gains.md) — related
+- [After an evidence-based practice course, scores for searching, choosing sources and judging internal validity rise but stay low](modest-search-appraisal-gains.md) — related
 - [Postgraduate trainees' knowledge scores rose from pre- to post-course across all five modules after a multilingual e-learning EBM course, in one uncontrolled pre-post study](e-ebm-course-knowledge-gain-all-modules.md) — related
 - [A clinically integrated e-learning EBM course produces knowledge gains not statistically different from an equivalent lecture-based course among postgraduate trainees](elearning-ebm-knowledge-gain-not-significant-vs-lectures.md) — related
 - [After reading a meta-analysis, only 2% of second-year medical students correctly identified its main purpose, though 96% identified the comparison group and 86% the funding source](ars-appraisal-question-performance-gaps.md) — related

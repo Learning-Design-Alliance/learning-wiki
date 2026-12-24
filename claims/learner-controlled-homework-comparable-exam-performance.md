@@ -44,7 +44,8 @@ Null comparison on the unchanged final exam between the modified section (24 stu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](learner-paced-beats-system-paced-complex-material.md) — the general claim this finding bears on, with the studies behind it
 - [A learner-controlled homework section showed a statistically significant larger FCI normalized gain than prior sections with required weekly problem sets (0.57 vs 0.45).](learner-controlled-homework-larger-fci-gain.md) — related
 - [Students who modified exam problems significantly outperformed non-modifiers on the student-sourced exam, with no pre-existing difference between the groups](problem-modders-outperform-on-student-sourced-exam.md) — related

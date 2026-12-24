@@ -81,8 +81,9 @@ Same interaction model, exam grade outcome: 'only Teacher 1 had a significant an
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped classroom has a moderately positive effect on college students' academic performance (SMD = 0.66)](flipped-classroom-moderate-positive-effect-college.md) — the general claim this finding bears on, with the studies behind it
 - [With attendance held constant, flipped classroom was associated with higher exam scores (0.163 SDs, p = 0.023), and the path through attendance was negative](fc-attendance-mediation-direct-effect-0-163-sd.md) — related
 - [In a randomized controlled trial, flipped-classroom students scored 0.102 SDs higher on the final exam than control students, an effect that does not differ significantly from zero](fc-rct-null-achievement-effect-macroeconomics.md) — related
 - [Flipped classroom tutorials produced a positive but statistically insignificant average effect on both pass rate and final exam grades in undergraduate macroeconomics](flipped-classroom-null-average-effect-macroeconomics.md) — related

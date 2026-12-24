@@ -43,8 +43,9 @@ The article's narrative review of prior studies (Parker 2004; Barbour, Clesson, 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students taught with digital stories scored higher on achievement measures than students taught with other methods, by an average of 0.75 standard deviations across 45 studies](digital-story-high-positive-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Students creating homemade PowerPoint games in an environmental chemistry class wrote primarily knowledge-level questions](ppt-games-primarily-knowledge-questions.md) — related
 - [Students who created games twice did not write significantly more higher-order questions than students who created games once](repeat-game-design-no-significant-question-gain.md) — related
 - [Third graders taught nutrition with computer games rated their food and drink habits slightly higher than a class taught with PowerPoint](game-based-instruction-improves-food-drink-habits.md) — related

@@ -62,8 +62,9 @@ Paired t-tests in the same study: supported students rose from 42.00 to 48.38 an
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Peer Tutoring Improves Achievement](peer-tutoring-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Underachieving college students given Readers' Theater in remedial English read aloud more fluently after 15 weeks than students given regular remedial lessons](rt-remedial-oral-fluency-greater-than-control.md) — related
 - [Peer teaching produced significantly higher mathematics achievement than no peer teaching among low-scoring undergraduate female students in Oman](peer-teaching-improves-math-achievement-undergraduate-oman.md) — related
 - [Peer support significantly improves oral production in both reading aloud and speaking among low English achievers](peer-support-gains-low-achievers.md) — related

@@ -43,8 +43,9 @@ Quasi‐experimental pre‐test–posttest study of 46 third-year nursing studen
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that role-playing exercises significantly enhanced students' 21st-century skills including communication, collaboration, and critical thinking](role-play-enhances-21st-century-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Both role playing and lecture significantly increased nursing students' knowledge and attitude within their own groups](both-methods-increase-triage-knowledge-attitude-within-group.md) — related
 - [Nursing students taught triage (KTAS) through role-playing gained more on a written case-based test of triage level decisions than a non-equivalent control group taught by lecture](role-playing-improves-triage-performance-ability.md) — possibly the same claim (merge candidate)
 - [Role playing outperformed lecture on START triage priority, positioning and consciousness level components](role-playing-start-component-gains-significant.md) — a narrower finding that bears on this claim

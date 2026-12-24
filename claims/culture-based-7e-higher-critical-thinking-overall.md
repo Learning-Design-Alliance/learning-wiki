@@ -44,8 +44,9 @@ Post-test only control group experiment with 111 eleventh-grade students (57 exp
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A 1993 case-study paper on culturally aware teachers asserts, without data of its own, that instruction incorporating students' life experiences, language and skills improves academic performance](incorporating-home-culture-improves-academic-performance.md) — the general claim this finding bears on, with the studies behind it
 - [In the high-level school (SMAN 1 Singaraja), students taught with the local culture-based 7E learning cycle scored higher in critical thinking than discovery-learning students (70.0 vs 58.4).](culture-based-7e-higher-critical-thinking-high-level-school.md) — a narrower finding that bears on this claim
 - [In the low-level school (SMAN 3 Singaraja), students taught with the local culture-based 7E learning cycle scored higher in critical thinking than discovery-learning students (58.7 vs 50.8).](culture-based-7e-higher-critical-thinking-low-level-school.md) — a narrower finding that bears on this claim
 - [The article reports four obstacles that limited implementation of the local culture-based 7E learning cycle model.](culture-based-7e-implementation-obstacles.md) — related

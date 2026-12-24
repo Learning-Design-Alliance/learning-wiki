@@ -44,7 +44,7 @@ Repeated-measures ANOVA with time as the within-subject factor and section as th
 
 
 ## Related Claims
-- [Content knowledge increased significantly across the semester in both classroom types, with the Traditional section showing greater gains](content-knowledge-gains-both-sections.md) — reports the opposite
+- [Content knowledge rose significantly across the semester in both a traditional and a SCALE-UP active-learning classroom, with no significant difference in gains between them](content-knowledge-gains-both-sections.md) — reports the opposite
 - [Within both lab conditions, scores rose from pre-test to post-test on all five constructs, with the largest Cohen's d for self-efficacy (d > 0.8)](prepost-gains-all-constructs-both-labs.md) — related
 - [CURE students showed significantly greater Pre-to-Post gains in statistical reasoning on the SRBCI than matched traditional students](cure-srbci-statistical-reasoning-gains.md) — related
 - [ESL learners' self-reported Willingness to Communicate scores rose from pre-test to post-test within the Debate and Philosophy Inquiry groups over a semester](debate-and-pi-increase-esl-wtc.md) — related

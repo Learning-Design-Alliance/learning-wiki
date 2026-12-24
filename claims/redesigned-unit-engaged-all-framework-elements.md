@@ -64,7 +64,7 @@ Formal University Student Evaluation of Teaching and Learning for the redesigned
 
 
 ## Related Claims
-- [Online learning communities do not simply emerge; they must be designed for and scaffolded through teaching and assessment activities](online-communities-must-be-designed-and-scaffolded.md) — possibly the same claim (merge candidate)
+- [Authors of one case study argue that online learning communities need to be designed for and scaffolded through teaching and assessment activities](online-communities-must-be-designed-and-scaffolded.md) — possibly the same claim (merge candidate)
 - [Teachers of one redesigned online unit judged that fortnightly web conferences with open-ended discussion engaged students in the content and helped form their learning community](web-conferences-support-online-community.md) — a narrower finding that bears on this claim
 - [Participants identified assessment redesign approaches for helping all students feel successful, centering relevance, lowered stakes, choice, emotional support, and preparation](assessment-redesign-insights-tlc-convening.md) — related
 - [Students were more engaged in SDL when it was an assessed activity with anticipated outcomes and relevance to their future profession](assessment-relevance-engage-sdl.md) — related

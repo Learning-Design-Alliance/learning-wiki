@@ -38,7 +38,7 @@ The article recommends using the simulator so that, while the plot is obtained, 
 
 ## Claims
 
-- [Multiple representations improve learning](../claims/multiple-representations-improve-learning.md) [+M]
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](../claims/multiple-representations-improve-learning.md) [+M]
 
 ## Related Strategies
 

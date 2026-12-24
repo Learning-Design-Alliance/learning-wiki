@@ -44,8 +44,9 @@ Differential item functioning analysis (Chapter 8) comparing items across langua
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Only eight of 2773 questions (0.29%) in a high-stakes postgraduate medical examination showed notable DIF after multiple-comparison correction, seven with medium and one with large effects](eight-of-2773-questions-notable-dif-mrcpuk.md) — the general claim this finding bears on, with the studies behind it
 - [English and Spanish MAP Growth Reading scales were statistically linked via a bilingual group design despite measuring similar but not identical constructs](spanish-english-reading-scale-linking-bilingual-group-design.md) — related
 - [Most Spanish test items show negligible differential item functioning across gender and Hispanic–White comparisons](spanish-dif-negligible-most-items.md) — related
 - [Goodness-of-fit results indicate Spanish MAP Growth Reading constructs are at least tau-equivalent across language background groups](spanish-map-reading-tau-equivalent-constructs.md) — related

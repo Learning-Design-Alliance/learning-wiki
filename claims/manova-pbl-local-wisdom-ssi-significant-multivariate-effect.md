@@ -63,8 +63,9 @@ The multivariate test section reports Hotelling's Trace for the group effect and
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The SSI-context-based SOIE strategy significantly improves university students' chemical literacy compared with expository teaching](soie-ssi-improves-chemical-literacy.md) — the general claim this finding bears on, with the studies behind it
 - [Senior high students taught with PBL with local wisdom oriented to SSI obtained higher mean scores in environmental literacy (83.5556) and conceptual knowledge (84.5556) than control students (74.0370 and 74.1111)](pbl-local-wisdom-ssi-higher-posttest-means-both-outcomes.md) — possibly the same claim (merge candidate)
 - [PBSL based on the local wisdom of gugur gunung produced significantly higher environmental concern scores than conventional learning](pbsl-gugur-gunung-environmental-concern-effect.md) — related
 - [Students taught by inquiry with socio-scientific issues differed significantly from a scientific-approach class on habits of mind and chemical literacy taken together (MANOVA p = 0.000, 32.3% effective contribution)](ssi-inquiry-manova-omnibus-significant.md) — related

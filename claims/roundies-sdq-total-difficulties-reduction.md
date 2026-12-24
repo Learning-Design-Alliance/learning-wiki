@@ -43,8 +43,9 @@ Multilevel modeling of teacher-rated SDQ total difficulties in the quasi-experim
 
 ## Discussion
 
-
 ## Related Claims
+
+- [SEL programs reduce conduct problems and emotional distress by small amounts](sel-programs-reduce-behavior-problems-distress.md) — the general claim this finding bears on, with the studies behind it
 - [Roundies intervention effects did not differ according to children's initial prosocial or difficulty levels](roundies-effect-independent-of-initial-level.md) — related
 - [The Roundies program increased teacher-rated prosocial behaviors in children compared to a control group](roundies-prosocial-increase.md) — related
 - [The karate intervention produced no significant benefits on total psychosocial difficulties or most SDQ subscales](karate-intervention-no-psychosocial-benefits.md) — related

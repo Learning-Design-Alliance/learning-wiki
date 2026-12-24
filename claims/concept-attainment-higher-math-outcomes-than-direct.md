@@ -60,6 +60,18 @@ Dunnett post-hoc test following the ANOVA in the same quasi-experiment: the arti
 
 > "These results mean that the mathematics learning outcomes of stud ents taught with concept attainment learning models are higher than direct learning."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching with the concept attainment model raise learning over the usual teaching?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **3 distinct studies** (3 causal), `q2`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Sukardjo 2020](https://doi.org/10.29333/iji.2020.13319a) | q2 · causal · r2 | i? | this claim; [High-SDL students taught with the concept attainment model outperform high-SDL students ta](concept-attainment-high-sdl-outperform-direct.md) (supports); [Low-SDL students taught with the concept attainment model score lower than low-SDL student](concept-attainment-low-sdl-underperform-direct.md) (qualifies) |
+| [Kumar 2013](https://doi.org/10.13189/ujer.2013.010304) | q2 · causal · r1 | i? | [Concept attainment model instruction yields higher adjusted physics concept understanding ](cam-superior-physics-concept-understanding.md) (supports) |
+| [Angraini 2021](https://doi.org/10.29333/iji.2021.14144a) | q2 · causal · r2 | i? | [University students taught with the concept attainment model showed a better increase in m](cam-higher-critical-thinking-gain-than-conventional.md) (supports); [Low-initial-ability students gained more in mathematical critical thinking under the conce](cam-low-ability-gain-advantage.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

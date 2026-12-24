@@ -33,6 +33,18 @@
         [
           "contextualized-teaching-facilitates-transfer",
           "+"
+        ],
+        [
+          "4cid-digital-environment-better-transfer-than-conventional",
+          "+"
+        ],
+        [
+          "cbl-4cid-improves-case1-performance-kazakhstan",
+          "+"
+        ],
+        [
+          "hdpe-whole-task-higher-intrinsic-load-better-diagnostic-reasoning",
+          "+"
         ]
       ]
     },
@@ -175,6 +187,10 @@
         [
           "agent-enacted-conflict-shifts-design-thinking",
           "-"
+        ],
+        [
+          "diy-digital-learning-hits-wall",
+          "+"
         ]
       ]
     },

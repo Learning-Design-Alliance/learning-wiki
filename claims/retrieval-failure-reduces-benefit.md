@@ -105,7 +105,7 @@ In seven sessions of a university psychology lecture, students reviewed key poin
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How much should retrieval succeed during practice, and how much support should it get?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **10 distinct studies** (7 causal, 2 quant-synthesis, 1 review), `q2`–`q4`, 4 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*How much should retrieval succeed during practice, and how much support should it get?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **14 distinct studies** (9 causal, 2 quant-synthesis, 1 review, 1 kind not coded, 1 theoretical), `q2`–`q4`, 5 of 14 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -119,6 +119,10 @@ In seven sessions of a university psychology lecture, students reviewed key poin
 | [Ariel 2018](https://doi.org/10.1037/xap0000133) | q3 · causal · r2 | i2; i1 | [Items retrieved successfully more often during learning were more likely to be recalled on](repeated-retrieval-success-predicts-final-recall.md) (supports) |
 | [Ludwig Sascha 2018](https://doi.org/10.1186/s12916-018-1090-y) | q3 · causal · r2 | i? | [Items retrieved successfully more often during learning were more likely to be recalled on](repeated-retrieval-success-predicts-final-recall.md) (supports) |
 | Maass 2016 | q3 · causal · r2 | i? | [In a model of retrieval practice, earlier unsuccessful attempts predicted later success le](unsuccessful-retrieval-smaller-benefit-than-successful.md) (supports) |
+| [Liu 2016](https://doi.org/10.1002/brb3.476) | q3 · causal · r2 | i3; i? | [Conditionalized on initial retrieval success, testing beats restudy at 24 hours, but a sec](testing-effect-conditional-on-retrieval-success.md) (supports) |
+| [Carpenter 2006](https://doi.org/10.3758/bf03193405) | q3 | i? | [Items retrieved with fewer retrieval cues on intervening tests are better retained on a fi](fewer-cues-better-retention-exp2.md) (qualifies) |
+| [Zheng 2024](https://doi.org/10.1038/s41539-024-00268-0) | q2 · theoretical · r3 | i? | [Retrieval practice success is not causally linked to the magnitude of the testing effect](retrieval-success-not-causal-for-testing-effect.md) (counts against) |
+| [Luke G. Eglington and Philip I. Pavlik Jr 2020](https://doi.org/10.1038/s41539-020-00074-4) | q3 · causal · r2 | i? | [The relationship between OET and final-test recall followed a skewed inverted-U, with perf](inverted-u-oet-recall.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -143,7 +147,7 @@ Three later studies, two in the laboratory or online and one in a lecture course
 - [Cognitive load management.](../principles/cognitive-load-management.md) — the theoretical framework for calibrating task difficulty to learner capacity
 - [Retrieval practice and spaced retrieval improve achievement and retention by medium amounts, while interleaving helps category learning only for some materials and blocking beats it for words](desirable-difficulties-enhance-learning.md) — related
 - [Pre-tests reduced adult learners' persistence in a MOOC, though they improved post-test scores among those who completed it](pretesting-can-harm-motivation.md) — related
-- [Pretesting enhances learning](pretesting-enhances-learning.md) — related
+- [Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong](pretesting-enhances-learning.md) — related
 - [Items retrieved successfully more often during learning were more likely to be recalled on a final test, in two experiments and in a medical-student cross-over study](repeated-retrieval-success-predicts-final-recall.md) — related
 - [Retrieval practice improves long-term retention](retrieval-practice-improves-retention.md) — a broader claim this one bears on
 - [A review reports that retrieval practice effects grow more robust as initial retrieval success rises, especially above 75%, and separately that giving more retrieval cues yields smaller effects](retrieval-practice-effects-more-robust-when-initial-retrieval-success-exceeds-75-percent.md) — possibly the same claim (merge candidate)

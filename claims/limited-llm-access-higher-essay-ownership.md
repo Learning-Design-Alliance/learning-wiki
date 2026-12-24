@@ -43,8 +43,9 @@ Post-interaction survey responses from the randomized three-group pilot. The lim
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Any AI writing support decreases feelings of ownership compared to no AI support, with ownership following a gradient by stage (highest with no AI, then planning, revision, and AI-generated draft lowest).](ai-support-any-stage-decreases-ownership.md) — the general claim this finding bears on, with the studies behind it
 - [Unlimited-access essays show higher cosine similarity to LLM output (0.552 vs. 0.444) than limited-access essays, though the difference is not statistically significant.](unlimited-llm-higher-ai-similarity.md) — related
 - [Essay quality was highest for AI-generated drafts and lowest with no AI, negatively correlated with ownership, suggesting an ownership-quality tradeoff.](ai-draft-quality-ownership-tradeoff.md) — related
 - [Overall essay quality is statistically indistinguishable across no, limited, and unlimited LLM access groups.](essay-quality-indistinguishable-across-llm-access.md) — related

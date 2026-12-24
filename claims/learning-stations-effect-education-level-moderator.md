@@ -43,8 +43,9 @@ Subgroup analysis of the 16 measurements divided by primary, secondary, and univ
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The learning stations technique has a large positive effect on academic achievement compared to traditional teaching](learning-stations-large-effect-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [The achievement effect of cooperative learning differs significantly across student grade levels, largest at university level (d+ = 1.33)](cooperative-learning-achievement-grade-moderator.md) — related
 - [Effect of learning stations differs significantly by course type, highest in science and technology](learning-stations-course-type-moderator.md) — related
 - [The effect of digital technology-assisted STEM education on academic achievement differs significantly by education level, largest at high school and smallest at primary school](stem-digital-effect-varies-by-education-level.md) — related

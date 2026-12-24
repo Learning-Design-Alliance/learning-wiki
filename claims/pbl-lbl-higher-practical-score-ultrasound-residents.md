@@ -45,6 +45,8 @@ Proctored practical test graded with a revised Objective Structured Assessment o
 Problems in the article itself, found on checking this page against it: Satisfaction counts of 24/25 and 20/25 give P of about .08 (chi-square) or .19 (Fisher), not P < 0.05; the three-category table gives about .13.
 
 ## Related Claims
+
+- [PBL+LBL significantly increases knowledge scores compared with LBL alone in Chinese medical education](pbl-lbl-increases-knowledge-scores-china.md) — the general claim this finding bears on, with the studies behind it
 - [Ultrasound residents trained with PBL combined with LBL scored significantly higher on the posttest theory examination than residents trained with LBL alone during pandemic-era online training](pbl-lbl-higher-posttest-theory-ultrasound-residents.md) — related
 - [Hybrid PBL+LBL pedagogy yields significantly better clinical theoretical knowledge assessment scores than LBL alone in Chinese medical students](pbl-lbl-hybrid-better-theory-scores-china.md) — related
 - [CBL with 3D reconstruction improves basic liver ultrasound scanning scores versus traditional teaching](cbl-3d-reconstruction-improves-scanning-scores.md) — related

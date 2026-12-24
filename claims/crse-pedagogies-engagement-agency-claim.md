@@ -45,7 +45,7 @@ In its CRSE section, the paper attributes this finding to prior research, citing
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does building tasks and formative checks from learners' own cultural and community practices raise their engagement and let them show competence?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (2 qualitative, 1 theoretical, 1 review, 1 design), `q2`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does building tasks and formative checks from learners' own cultural and community practices raise their engagement and let them show competence?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **9 distinct studies** (3 qualitative, 2 design, 2 causal, 1 theoretical, 1 review), `q1`–`q3`, 0 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -54,6 +54,10 @@ In its CRSE section, the paper attributes this finding to prior research, citing
 | [Champion, Solomon & Lammey 2025](https://doi.org/10.1080/10508406.2025.2569583) | q2 · qualitative · r2 | i? | [Multimodal, culturally grounded formative assessment supports engagement and agency](multimodal-culturally-grounded-assessment-supports-engagement-and-agency.md) (supports) |
 | [Solomon et al. 2022](https://doi.org/10.1080/10508406.2021.2023543) | q2 · qualitative · r2 | i? | [Embodied dance improvisation supports physics engagement and sense-making](embodied-dance-improvisation-supports-physics-engagement-and-sensemaking.md) (supports) |
 | [Randall et al. 2025](https://doi.org/10.1080/10508406.2025.2574311) | q2 · design · r2 | i? | [Assessment tasks built on family-identified funds of knowledge elicited computational thin](funds-of-knowledge-tasks-reveal-computational-thinking.md) (supports) |
+| [Yanghee Kim 2021](https://doi.org/10.1007/s11423-021-10051-2) | q1 · qualitative · r3 | i? | [In a kindergarten robot activity, replacing an imaginary school with photos of the childre](familiar-contexts-boost-engagement.md) (supports) |
+| [Simon Ntumi 2026](https://doi.org/10.1038/s41598-026-35864-0) | q3 · causal · r2 | i? | [Culturally familiar word problems predict higher self-reported engagement, lower self-repo](cultural-familiarity-predicts-engagement-anxiety-relevance.md) (supports) |
+| [Gian Viray 2024](https://doi.org/10.48550/arxiv.2406.17625) | q2 · design · r1 | i? | [The article reports that prior studies have demonstrated specific ways to enact culturally](crp-k12-physics-interest-attitude.md) (supports) |
+| [Jeffrey Basoah 2023](https://doi.org/10.48550/arxiv.2307.11755) | q1 · causal · r1 | i? | [Students in a small focus group said a familiar basketball scenario helped them make conne](sport-c-relevancy-quicker-connections.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

@@ -44,8 +44,9 @@ Paired t-test on the two-item empathy subscale of the shared rubric for the same
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students' self-assessments vary widely in accuracy, and studying modeled examples of self-assessment makes them more accurate](self-assessment-accuracy-is-low-without-training.md) — the general claim this finding bears on, with the studies behind it
 - [Third-year medical students rate their own SDM skills lower than standardized patients rate them](students-rate-sdm-lower-than-sps.md) — related
 - [AI-SP training was associated with higher simulated clinical interview scores in information collection, communication, and diagnostic reasoning, but not empathy](ai-sp-interview-performance-empathy-null.md) — related
 - [Final-year medical students self-rated their communication and interpersonal skills significantly higher than simulated patients rated them](students-self-ratings-exceed-simulated-patient-ratings-comcare.md) — related

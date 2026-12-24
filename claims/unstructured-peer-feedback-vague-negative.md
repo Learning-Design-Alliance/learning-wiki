@@ -43,8 +43,9 @@ Analysis of the first spell, in which a group of 10 students observed presentati
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Coached peer review improves the specificity of reviewer comments and receivers' uptake of feedback](coached-peer-review-improves-comment-quality-and-uptake.md) — the general claim this finding bears on, with the studies behind it
 - [Peer observation and feedback increased student participation, interest and sense of responsibility in technical seminar presentations](peer-observation-increases-participation.md) — reports the opposite
 - [Students reported feeling more comfortable giving technical seminars before peers than before teachers](students-more-comfortable-presenting-to-peers.md) — related
 - [A structured feedback format enabled peer observers to observe systematically and helped presenters identify areas to improve](structured-peer-feedback-format-improves-presentations.md) — related

@@ -44,12 +44,13 @@ Mixed-design ANOVA on PPVT receptive vocabulary standard scores; only a time eff
 
 ## Discussion
 
-
 ## Learner Variables
 - [Oral Language](../learner-variables/oral-language.md) — outcome: measured as an outcome of the instruction studied
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Linguistic comprehension programs raise children's general vocabulary only slightly (g = 0.13), probably too little to close the vocabulary gap](vocabulary-programs-insufficient-to-close-vocabulary-gap.md) — the general claim this finding bears on, with the studies behind it
 - [Intervention children showed greater fall-to-spring gains in emergent reading (TERA) than control children](intervention-greater-emergent-reading-gains-tera.md) — related
 - [Story Friends produced no group differences on distal standardized language measures (PPVT-IV, CELF-P)](no-distal-language-effects-ppvt-celf.md) — related
 - [Bilingual children's English and Spanish receptive vocabulary and oral comprehension both increased across two years of Head Start, with group advantages in the language of prior exposure](receptive-language-growth-head-start-both-languages.md) — related

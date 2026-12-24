@@ -62,6 +62,26 @@ The synthesis reports, citing Liang et al. (2023), that "GPT detectors can be bi
 
 > "GPT detectors can be biased against non-native English writers, raising equity and due-process concerns for multilingual and international students"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Can an AI-text detector be trusted as evidence that a learner did not write the work?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **11 distinct studies** (5 design, 2 review, 2 associational, 1 qualitative, 1 causal), `q1`–`q3`, 0 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Sangwa 2025](https://doi.org/10.35542/osf.io/kj4vt_v1) | q2 · review · r2 | i? | this claim |
+| [Muhammad Sajjad Akbar 2026](https://doi.org/10.48550/arxiv.2609.27842) | q1 · qualitative · r2 | i? | [Computing instructors at an online workshop reported moving learning outcomes compromised ](conditional-ai-free-assessment-detector-false-positives.md) (supports) |
+| [Victor Angelier 2026](https://doi.org/10.1007/s43681-026-01376-w) | q2 / q3 · review · r3 | i? | [In a documented exploratory audit, one human-authored manuscript received materially diffe](multi-tool-audit-cross-tool-inconsistency.md) (supports); [AI-text detectors misclassify authentic TOEFL essays by non-native English speakers at a m](detector-61-3-percent-false-positives-non-native-toefl.md) (supports); [Independent evaluation found commercial AI-text detectors neither sufficiently accurate no](detectors-insufficient-accuracy-high-stakes.md) (supports) |
+| [Liang Weixin 2023](https://doi.org/10.1016/j.patter.2023.100779) | q3 · associational · r1 | i? | [AI-text detectors misclassify authentic TOEFL essays by non-native English speakers at a m](detector-61-3-percent-false-positives-non-native-toefl.md) (supports) |
+| [Weber-Wulff 2023](https://doi.org/10.1007/s40979-023-00146-z) | q2 · design · r2 | i? | [Detection tools for AI-generated text are neither accurate nor reliable, with all tested t](ai-text-detectors-below-80-percent-accuracy.md) (supports); [False accusation risk varies widely across AI-text detection tools: eight of fourteen flag](ai-detector-false-accusation-risk.md) (qualifies) |
+| [Selin Dik 2025](https://doi.org/10.48550/arxiv.2506.23517) | q2 · design · r2 | i? | [GPTZero misclassified 8 of 50 human-written essays as AI, a 16% false positive rate](gptzero-false-positives-human-essays-16-percent.md) (supports) |
+| [Željana Bašić 2023](https://doi.org/10.35542/osf.io/n5m7s) | q2 · causal · r1 | i? | [The AI text classifier flagged more ChatGPT-group essays as likely AI-generated, but also ](ai-classifier-flags-more-gpt-essays-false-positives.md) (supports) |
+| [Juho Leinonen 2026](https://doi.org/10.48550/arxiv.2607.20446) | q2 · associational · r1 | i? | [An LLM asked to detect LLM-written work separated it from student work better for programm](llm-self-detection-task-dependent.md) (qualifies) |
+| [Marijke Van Vlasselaer 2026](https://doi.org/10.1007/s40979-026-00226-w) | q2 · design · r2 | i? | [All four detection tools classified 100% of fully human-written papers as true negatives, ](all-tools-accurate-on-human-written-papers.md) (counts against) |
+| [Will Yeadon 2024](https://doi.org/10.1088/1361-6404/ad669d) | q2 · design · r2 | i? | [Among five AI-detection tools, ZeroGPT was most accurate at 98% with precision 1.00 on bin](zerogpt-best-ai-detector-98-accuracy.md) (qualifies) |
+| Shengran Guo 2026 | q2 · design · r2 | i? | [The Gen-AI detector classifies assisted responses robustly within and across semesters and](gen-ai-detector-detection-rates.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

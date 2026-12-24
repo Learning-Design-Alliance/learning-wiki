@@ -43,8 +43,9 @@ Randomized controlled trial of 1282 medical students from 9 specialties randomly
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A narrative review reports that combining real and virtual experiments beats real experiments alone, with one study of 202 secondary students as its quoted example](combined-real-virtual-labs-outperform-single-modes.md) — the general claim this finding bears on, with the studies behind it
 - [Medical students who used a virtual simulation system before hands-on experiments were rated higher on operational skills than students taught by traditional laboratory methods](vse-higher-operational-skill-scores.md) — related
 - [Dental technology students randomised to extra preclass 3D digital modelling before hands-on carving scored higher on a practical carving test than students given traditional instruction only](3d-simulation-preclass-improves-carving-test-scores.md) — related
 - [VSO blended teaching significantly improves comprehensive practical performance in a clinical microbiology laboratory course compared with traditional video-based teaching](vso-improves-comprehensive-practical-performance.md) — related

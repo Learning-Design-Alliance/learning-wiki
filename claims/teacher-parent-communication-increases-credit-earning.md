@@ -41,6 +41,20 @@ Blocked randomized field trial with 435 recruited students in a summer credit re
 
 > "students whose parents were assigned to receive either form of additional information were 6.5 percentage points (p=.048) more likely to earn a course credit for classes they enrolled in compared to the control group"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do messages or calls from school to parents raise how well students do?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 review), `q2`–`q4`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Kraft and Rogers 2013 | q3 · causal · r2 | i? | this claim; [Weekly messages telling parents what their child needed to improve raised course-credit ea](needs-improvement-messages-drive-credit-effect.md) (qualifies) |
+| Bennett-Conroy 2012 | q3 · causal · r1 | i? | [Eighth graders whose teachers also contacted their parents submitted more parent–child hom](outreach-increases-homework-submissions.md) (supports) |
+| Adam M. Lavecchia 2014 | q2 · review · r2 | i? | [Text-message alerts to parents about incomplete middle-school homework raise student perfo](parent-text-alerts-incomplete-homework-raise-performance.md) (supports) |
+| Miller 2016 | q4 · causal · r2 | i0 | [The Texting Parents programme, which texted parents about tests, missing homework and less](pep-texting-small-maths-attainment-gain.md) (qualifies); [No reliable difference in science attainment was detected for the Texting Parents programm](pep-no-science-attainment-impact.md) (counts against) |
+| [Sharon Wolf and Guilherme Lichand 2023](https://doi.org/10.1038/s41539-023-00180-z) | q3 · causal · r3 | i? | [Teacher-only and combined parent-teacher nudges showed no statistically significant impact](teacher-and-combined-nudge-arms-no-learning-impacts.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

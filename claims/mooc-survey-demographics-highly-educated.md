@@ -44,8 +44,9 @@ Descriptive demographics from the final survey of the author's own MOOC, printed
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Open access does not equalize benefit: MOOCs are disproportionately used by high-SES students, but social-belonging and value-affirmation interventions increased persistence and completion for students from less developed countries](mooc-ses-gap-belonging-intervention.md) — the general claim this finding bears on, with the studies behind it
 - [US anatomy teachers are predominantly white, slightly more often female, and mostly hold academic doctoral degrees](us-anatomy-teacher-demographics-2025-survey.md) — related
 - [The professional profile of the sampled teachers is dominated by recent entrants holding specialization (lato-sensu) degrees rather than masters or doctorates](teacher-profile-specialization-degrees.md) — related
 - [CFQT proficiency levels are aligned with the EQF, linking level B2 to bachelor, C1 to master and C2 to doctoral programs, though the mapping is not one-to-one](cfqt-eqf-alignment-levels-to-degree-cycles.md) — related

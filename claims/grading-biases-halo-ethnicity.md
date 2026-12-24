@@ -62,11 +62,14 @@ The review reports, citing Bonefeld and Dickhäuser (2018), that "despite identi
 
 ## Discussion
 
-
 ## Learner Variables
 - [Identity](../learner-variables/identity.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Blind versus open grading shows no significant ethnic bias in university exam grades](no-ethnic-bias-blind-grading-quasi-experiment.md) — the general claim this finding bears on, with the studies behind it
+
+- [Simply inserting a name indicating Turkish-origin background produced less favorable judgments of otherwise identical student descriptions](name-activates-ethnic-stereotyping-judgments.md) — the general claim this finding bears on, with the studies behind it
 - [Systematic racial, ethnic and gender differences in grades persist among students with the same test scores, attendance, courses and teachers](race-gender-grade-differences-persist.md) — related
 - [Among students with the same high grades, ACT scores differ substantially by race/ethnicity, a pattern the report flags as possible racial bias](act-score-gaps-by-race-at-same-gpa.md) — related
 - [Global rating scales are more susceptible to the halo effect than checklists, which may artificially inflate internal consistency](grs-halo-effect-inflates-internal-consistency.md) — related

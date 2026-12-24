@@ -43,8 +43,9 @@ The commentary reports, citing a statewide surgical coaching program study (ref 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Video-based coaching produces significantly higher final surgical technical performance scores than control feedback methods](vbc-higher-final-performance-scores.md) — the general claim this finding bears on, with the studies behind it
 - [84% of surgeons surveyed internationally are interested in peer-surgical coaching, specifically in the operating room](84-percent-surgeons-interested-peer-coaching.md) — related
 - [For one trainee, surgical time in laparoscopic distal gastrectomy was significantly reduced after DST introduction despite longer intervals between operations](dsts1-significant-surgical-time-reduction-p3.md) — related
 - [Total operation time is significantly longer for trainee surgeons than trainers in TLDG](trainee-tldg-longer-operation-time.md) — related

@@ -82,8 +82,9 @@ The article reports the intervention's 'effect sizes on course credits are small
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Goal setting improves performance](goal-setting-improves-performance.md) — the general claim this finding bears on, with the studies behind it
 - [The intervention's effect on course credits was not moderated by gender, ethnicity, or previous education](no-gender-ethnicity-moderation-goal-setting-effect.md) — related
 - [One-year persistence favored Single Stop students but college-level credits earned after two semesters showed only a marginal, statistically non-significant difference](single-stop-daugherty-outcome-specific-effects.md) — related
 - [Performance-based scholarships increased first-year credits earned at most sites, but not in Florida or New Mexico](pbs-increase-first-year-credits-most-sites.md) — related

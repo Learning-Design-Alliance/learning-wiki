@@ -43,8 +43,9 @@ Aptitude–treatment interaction analysis regressing posttest on pretest scores 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [For writing quality, SRSD outperformed transcription instruction (β = 1.32) and effects were larger for weak writers (β = 0.92), both significant](srsd-vs-transcription-moderation-writing-quality.md) — the general claim this finding bears on, with the studies behind it
 - [The effect of Tekster does not depend on student gender](tekster-effect-not-gender-dependent.md) — related
 - [Effectiveness of pedagogical tools depends on learners' initial grasp of the object of learning (aptitude–treatment interaction)](tool-effectiveness-depends-initial-grasp.md) — a broader claim this one bears on
 - [Empirical patterns of the expertise reversal effect fit those found in Aptitude Treatment Interaction studies initiated in the mid-60s](expertise-reversal-fits-ati-patterns.md) — related

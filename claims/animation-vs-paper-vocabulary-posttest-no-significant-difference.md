@@ -43,5 +43,6 @@ Small-scale quasi-experiment with two pre-intermediate classes (experimental n=1
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Replacing existing teaching with video produces small improvements in student learning in higher education (g = 0.28)](video-replacement-small-learning-benefit.md) — the general claim this finding bears on, with the studies behind it

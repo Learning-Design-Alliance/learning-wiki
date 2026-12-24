@@ -43,8 +43,9 @@ Follow-up interview with David, a physics-department instructor at a public R1 i
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Pre-experimental availability of prerequisite material improved routine and transfer problem solving, persisting despite repeated re-introduction of criterion material](prelearned-prerequisite-availability-improves-problem-solving.md) — the general claim this finding bears on, with the studies behind it
 - [No canonical introductory QIS course emerges: instructors craft each course differently, balancing accessibility against academic rigor, with learning goals ranging from fundamental physics to quantum programming](no-canonical-intro-qis-course.md) — related
 - [Students in introductory QIS courses vary substantially in disciplinary background within and across courses, with 25% of surveyed courses cross-listed in two or more departments](qis-intro-student-background-heterogeneity.md) — related
 - [Scaffolded play in Quantum Odyssey enables learners to intuitively work with established QIS topics without prior mathematics or physics exposure](visual-intuition-without-mathematics-quantum-concepts.md) — related

@@ -17,7 +17,7 @@ sources:
 # Deliver self-affirmation as multi-session, subtly presented classroom writing exercises with trained teachers
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 2 studies (1 causal, 1 review), `q1`–`q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (3 for, 2 mixed) · 2 studies (1 causal, 1 review), `q2`–`q3` · 0 of 2 report an effect size · 5 claims rest on one study
 
 ## Description
 The review's implementation recommendations specify that effective delivery uses "Multi-session formats distributed across time" rather than single sessions, presents activities as standard classroom tasks rather than remedial programmes to avoid reactance or stigmatization, and relies on teachers trained in the underlying psychological principles. Sessions typically last 10-20 minutes and involve brief value-reflection writing; emotionally expressive writing predicts effect magnitude, so fostering authentic engagement matters more than mechanical participation.
@@ -45,7 +45,7 @@ The review's implementation recommendations specify that effective delivery uses
 - [Self-affirmation interventions improve academic performance, with GPA gains of 0.24-0.34 points and achievement-gap reductions of 45-50% in positive studies](../claims/affirmation-gpa-gains-gap-reductions.md) [+W]
 - [Self-affirmation effects persist over time, with cumulative GPA advantages of 0.52 points by Year 9 and higher graduation and college-entry rates up to seven to nine years later](../claims/affirmation-long-term-persistence.md) [+W]
 - [Self-affirmation effects are mixed in some contexts: Dee (2015) found positive outcomes for Hispanic 8th graders but negative effects for female 8th graders, and four studies found no attendance improvement](../claims/affirmation-mixed-null-subgroup-effects.md) [~W]
-- [Student and teacher engagement with the values-affirmation exercise declined notably by the fourth administration](../claims/engagement-declines-by-fourth-exercise.md) [~W]
+- [Student and teacher engagement with the values-affirmation exercise declined notably by the fourth administration](../claims/high-fidelity-to-treatment-student-engagement-varies.md) [~W]
 
 ## Related Strategies
 

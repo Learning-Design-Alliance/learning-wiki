@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Strategy Instruction Improves Academic Performance
+title: "Training school students in self-regulated learning has a medium average effect across performance, strategy use and motivation combined"
 status: review
 generated:
   by: claude/unspecified
@@ -29,7 +29,7 @@ sources:
     rigour: "?"
 ---
 
-# Strategy Instruction Improves Academic Performance
+# Training school students in self-regulated learning has a medium average effect across performance, strategy use and motivation combined
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 quant-synthesis `r?` · `q3`–`q4` · `i1`–`i2`
@@ -64,7 +64,7 @@ Two meta-analyses of elementary and secondary school students related achievemen
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does explicitly teaching learners cognitive and self-regulatory strategies (elaboration, organisation, monitoring) improve their achievement, and what kind of training works best?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **13 distinct studies** (6 quant-synthesis, 3 review, 3 causal, 1 theoretical), `q1`–`q4`, 5 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does explicitly teaching learners cognitive and self-regulatory strategies (elaboration, organisation, monitoring) improve their achievement, and what kind of training works best?* This table gathers the studies behind this claim and the 14 narrower claims that bear on it: **16 distinct studies** (6 quant-synthesis, 5 causal, 4 review, 1 theoretical), `q1`–`q4`, 5 of 16 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -81,6 +81,9 @@ Two meta-analyses of elementary and secondary school students related achievemen
 | [Duffy et al. 1987](https://doi.org/10.2307/747973) | q2 · causal · r? | i? | [Strategy Instruction Needs Conditional Knowledge](strategy-instruction-needs-conditional-knowledge.md) (qualifies) |
 | [Paris et al. 1983](<https://doi.org/10.1016/0361-476x(83)90018-8>) | q1 · theoretical · r? | i? | [Strategy Instruction Needs Conditional Knowledge](strategy-instruction-needs-conditional-knowledge.md) (qualifies) |
 | [Ueno et al. 2025](https://doi.org/10.64152/10125/67505) | q4 · quant-synthesis · r? | i2 · medium effect, g=0.72 | [Reading Strategy Instruction Improves Comprehension](reading-strategy-instruction-improves-comprehension.md) (supports) |
+| [Charlotte Dignath & Marcel V. J. Veenman 2021](https://doi.org/10.1007/s10648-020-09534-0) | q2 · review · r2 | i? | [Explicit strategy instruction, unlike implicit strategy instruction, is associated with a ](explicit-strategy-instruction-associated-with-performance-gain.md) (qualifies) |
+| [Türkben 2019](https://doi.org/10.29329/ijpe.2019.203.3) | q3 · causal · r1 | i? | [Self-regulation based strategic reading education produces significantly higher reading co](srl-reading-education-improves-comprehension.md) (supports) |
+| [Hock Michael F. 2011](https://doi.org/10.1080/19345747.2011.555291) | q3 · causal · r2 | i? | [Strategic instruction in four learning strategies produced no significantly different read](learning-strategies-instruction-no-comprehension-gains-ae.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -106,7 +109,7 @@ Two meta-analyses of elementary and secondary school students related achievemen
 - [Self-Regulated Learning](../theories/self-regulated-learning.md) — the broader construct of which strategy instruction is the most trainable component.
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — possibly the same claim (merge candidate)
 - [Strategy Instruction Improves Learning](strategy-instruction-improves-learning.md) — possibly the same claim (merge candidate)
-- [Metacognitive Strategies Improve Learning](metacognitive-strategies-improve-learning.md) — related
+- [Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement](metacognitive-strategies-improve-learning.md) — related
 - [All types of regulation can be explicitly taught and improved with time, effort, and effective feedback](regulation-skills-can-be-taught.md) — related
 - [SRL training effects vary by outcome category, largest for metacognitive strategies (g = .40) and smallest for cognitive strategies (g = .32)](srl-training-effects-by-outcome-category.md) — related
 - [Extended SRL training programs enhance university students' academic performance, self-reported SRL strategies, and motivation (overall g = .38)](srl-training-university-students-overall-g38.md) — related

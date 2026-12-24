@@ -62,12 +62,13 @@ The objective-errors outcome (0–20 estimated errors on the same writing sample
 
 ## Discussion
 
-
 ## Learner Variables
 - [Identity](../learner-variables/identity.md) — predictor: learners who differ on it differ in outcomes
 - [Race and Ethnicity](../learner-variables/race-and-ethnicity.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
+
+- [Simply inserting a name indicating Turkish-origin background produced less favorable judgments of otherwise identical student descriptions](name-activates-ethnic-stereotyping-judgments.md) — the general claim this finding bears on, with the studies behind it
 - [Teachers grade an identical piece of work more harshly when it is attributed to a lower-SES student](ses-bias-teacher-grading-experiment.md) — related
 - [Teachers allocate lower-SES students to lower ability sets and judge them to be working at a lower level than higher-SES students](ses-bias-set-allocation-and-level.md) — related
 - [Belief in school meritocracy moderates set allocation in a three-way interaction with student SES and ethnicity, contrary to predictions](bsm-three-way-interaction-set-allocation.md) — related

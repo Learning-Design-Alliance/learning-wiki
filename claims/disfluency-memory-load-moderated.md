@@ -58,8 +58,9 @@ Review reports Meier and Muhmenthaler (2021), true/false geographic statements u
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The learning benefits of perceptual disfluency reported by Diemand-Yauman et al. (2011) do not replicate in any general way](disfluency-benefits-do-not-replicate.md) — the general claim this finding bears on, with the studies behind it
 - [The attentional boost effect: detecting an unrelated target transiently enhances memory for concurrently presented scenes, and the effect vanishes under high cognitive load](attentional-boost-effect-target-detection.md) — related
 - [All 13 special-issue studies failed to show overall better performance due to disfluency](thirteen-studies-null-disfluency-performance.md) — reports the opposite
 - [Working memory capacity moderated disfluency effects in one study but not another](wmc-moderates-disfluency-mixed.md) — related

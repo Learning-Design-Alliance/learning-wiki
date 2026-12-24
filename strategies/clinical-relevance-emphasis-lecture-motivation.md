@@ -40,7 +40,7 @@ The article proposes that connecting lecture content to future professional prac
 ## Claims
 
 - [Physicians engage in SDL programs more when they perceive the content as useful and relevant to their clinical practice](../claims/perceived-content-relevance-drives-sdl-engagement.md) [+W]
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](../claims/task-value-increases-motivation-and-engagement.md) [+W]
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](../claims/task-value-increases-motivation-and-engagement.md) [+W]
 
 ## Related Strategies
 

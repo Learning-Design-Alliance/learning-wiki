@@ -43,13 +43,14 @@ Pre-post skill assessment of the 90-student cohort showed search strategy compet
 
 ## Discussion
 
-
 ## Related Claims
+
+- [An analytical strategy training program embedded in a digital literacy course improved university students' performance on online search and evaluation tasks, though to varying extent.](analytical-strategy-training-improves-online-reading-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Students' ability to apply search and meta-search engines rose from pre-test to post-test after training, in one uncontrolled pre-post study](training-improves-search-engine-application.md) — related
 - [Medical students scored higher on question development, sources of evidence, and search strategies after an online EBM course run alongside clinical clerkships than before it](online-ebm-course-domain-gains.md) — a broader claim this one bears on
 - [Medical students scored higher on search-related tasks after a multifaceted information-skills course than before it, including assessing reliability/validity of web information (2.59 to 3.77)](information-skills-elective-task-gains.md) — a broader claim this one bears on
 - [A multifaceted EBM course for pharmacy students significantly improved overall EBM test scores (11.4 vs. 12.6, P<0.0001)](pharmacy-ebm-workshop-test-score-gain.md) — related
 - [The IPS evidence base predominantly addresses information search and selection, with library and ecological-validity biases limiting generalizability to broader IPS competence](ips-evidence-base-search-selection-bias.md) — related
 - [A newly developed 19-item EBM competence test had student scores that rose from 4.8 (SD 1.2) before to 13.5 (SD 3.7) after a comparable EBM course in one uncontrolled pre-post study, and had high interrater reliability](ebm-competence-test-validated.md) — related
-- [Searching and appraisal skills show only modest gains compared with calculation skills after the course](modest-search-appraisal-gains.md) — related
+- [After an evidence-based practice course, scores for searching, choosing sources and judging internal validity rise but stay low](modest-search-appraisal-gains.md) — related
 - [Navigation, search and filtering of information received the highest posttest score among the three mini-competencies, rising from 2.84 to 3.67](navigation-search-filtering-highest-posttest-score.md) — related

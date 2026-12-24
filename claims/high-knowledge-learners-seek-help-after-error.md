@@ -43,8 +43,9 @@ Error-then-help analysis of the QUADRATIC logs (§3.6). The Low group made twice
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Math achievement is negatively related to avoidance of help seeking, suggesting students who need help most are least likely to ask for it](math-achievement-negatively-related-avoidance-help-seeking.md) — the general claim this finding bears on, with the studies behind it
 - [Participants seek AI advice less frequently when accuracy carries monetary stakes](stakes-reduce-ai-advice-seeking.md) — related
 - [Participants sought help less often than they withheld answers in three of four question-answering experiments](help-seeking-less-frequent-than-withholding.md) — related
 - [Markov transition analysis of tutor logs showed Buggy examples produced error-loop struggle patterns while Guided examples redirected errors toward hint-seeking](markov-behavior-patterns-logic-tutor.md) — related

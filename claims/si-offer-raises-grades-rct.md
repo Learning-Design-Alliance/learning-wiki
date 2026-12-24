@@ -63,11 +63,27 @@ Pre-registered randomized field experiment with 493 Dutch first-year students ac
 
 > "When we controlled for demographic covariates (age, gender, previous education) the treatment explained 1.62% of the variance (r2 = 0.02, p = 0.008), which equals a Cohen's d of 0.26, and a difference of 0.45 grade points (Table 5, model 4)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does a study-support course or group session attached to a content course raise grades in that course?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (5 causal), `q2`–`q4`, 2 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Dekker 2022](https://doi.org/10.31219/osf.io/nw8j9) | q4 · causal · r3 | i1 | this claim |
+| Izaak Dekker 2022 | q4 · causal · r3 | i1 | this claim |
+| [Arendale 2014](https://doi.org/10.5430/ijhe.v3n4p1) | q2 · causal · r1 | i? | [TRIO students enrolled in the IL course linked to introductory psychology earned higher fi](il-course-higher-psychology-final-grades.md) (qualifies); [Students concurrently enrolled in the IL and introductory biology courses outperformed bio](il-biology-outperformed-biology-only.md) (supports) |
+| [Hoskins Tyler D. 2017](https://doi.org/10.1187/cbe.17-01-0004) | q2 · causal · r1 | i? | [Students who volunteered for a graduate student–led study-skills course gained on non-enro](supplemental-course-focal-students-improve-exam1-to-exam2.md) (qualifies) |
+| [Beemer 2018](https://doi.org/10.1007/s40593-017-0148-x) | q2 · causal · r1 | i? | [Underrepresented minority students in the course showed significantly positive individuali](si-urm-subgroup-positive-ite.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
-
 ## Related Claims
+
+- [Face-to-face peer-led learning is associated with higher achievement in college courses than comparison conditions without it, with an average effect of g = 0.36 across 28 studies](pll-moderate-positive-effect-cognitive-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [Drop-in one-to-one tutorial attendees improved P1X-to-P1Y marks while the class average declined](drop-in-tutorials-improve-p1y-marks.md) — the general claim this finding bears on, with the studies behind it
 
 - [Being offered Supplemental Instruction shows no significant effect on first-year students' mental well-being](si-offer-no-effect-mental-wellbeing.md) — related
 - [Being offered Supplemental Instruction shows no significant effect on sense of belonging, measured with a low-reliability scale](si-offer-no-effect-belonging.md) — related

@@ -89,5 +89,5 @@ Recall of the randomized positions in the same Memory task abolished the skill d
 - [EPAM simulation with about 1,000 patterns recalls chess positions about as well as the Class A player but significantly poorer than the Master](epam-simulation-matches-human-chunk-recall.md) — related
 - [Beginner, but not Class A, chess players recall real board positions better than pictorial diagrams](beginner-recall-boards-beat-pictorial-diagrams.md) — related
 - [Better chess players recall both larger and more chunks, disconfirming the hypothesis of an equal memory span across skill levels](chess-experts-larger-and-more-chunks.md) — related
-- [Chess masters show a small recall advantage over novices even for random positions when studies are pooled](chess-random-positions-masters-slight-advantage.md) — reports the opposite
+- [A computer model of chess memory (CHREST) showed a small but robust increase in recall of random chess positions as its chunks grew in number and size](chess-random-positions-masters-slight-advantage.md) — reports the opposite
 - [Expert performance rests on a large base of domain-specific patterns accessed by recognition, not on general reasoning alone](expertise-depends-on-domain-specific-pattern-base.md) — a broader claim this one bears on

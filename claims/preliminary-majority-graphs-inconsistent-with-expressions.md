@@ -45,8 +45,9 @@ The authors' previous preliminary research in a different introductory calculus-
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students answered questions requiring coordination of two or more representations less accurately than questions answerable from a single representation](coordination-of-two-representations-correctless.md) — the general claim this finding bears on, with the studies behind it
 - [Evaluating the electric field at beginning, mid and end points of each region adversely affected students' graphing performance despite being intended to help](explicit-point-evaluation-scaffold-adverse-effect.md) — related
 - [Group 1 students outperformed comparison-group students on the electric-field expression in regions a<r<b and b<r<c](plot-each-region-first-boosted-expressions-versus-comparison.md) — a narrower finding that bears on this claim
 - [Group 1 students outperformed Group 2 students on the electric-field expression in regions r<a and b<r<c](plot-each-region-first-boosted-expressions-versus-evaluation-intervention.md) — related

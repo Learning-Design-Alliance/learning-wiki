@@ -43,8 +43,9 @@ An experiment with 815 University of California students exposed to a debate com
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Prior belief significantly biased argument evaluations, with a mean standardized prior-belief beta weight of .151 significantly different from zero](prior-belief-bias-aet.md) — the general claim this finding bears on, with the studies behind it
 - [Male and female subjects responded differently, confounding interpretation](sex-differences-confound-attitude-change.md) — related
 - [Disguised attitude measures can detect propaganda effects](disguised-attitude-measures-propaganda-effects.md) — related
 - [Impartial presentation of both sides moderates attitudinal position](impartial-presentation-moderates-attitudes.md) — related

@@ -43,8 +43,9 @@ Randomized trial with 8 trainees per randomized arm and 6 controls; two masked g
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — the general claim this finding bears on, with the studies behind it
 - [Incremental cost-effectiveness ratios per ICO OSCAR phaco score gained were highest for the VR-plus-wetlab combination on capital cost but lowest on recurring cost](icer-capital-versus-recurring-cost-pattern.md) — related
 - [Simulation training strategy showed no significant effect on intraoperative complication rates or total operation time in trainees' first three phacoemulsification surgeries](simulation-no-effect-complications-operation-time.md) — related
 - [Cost-effectiveness acceptability curves identify willingness-to-pay thresholds above which combined VR and wet laboratory training has the highest probability of cost-effectiveness](wtp-thresholds-combined-training-cost-effective.md) — related

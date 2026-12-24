@@ -41,6 +41,22 @@ The review reports a single-group observational study of beginner CFL learners u
 
 > "Fang et al. (2025) critically found that positive LLM tutor perceptions do not necessarily translate to learning gains, with content-relevant AI responses associated with more superficial engagement (the over-reliance risk)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Is learners' liking for a tutor a sign that they learned more from it?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (5 causal, 1 associational, 1 review), `q2`–`q3`, 1 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Kaşarcı İsmail 2026](https://doi.org/10.3390/bs16071050) | q2 · associational · r1 | i? | this claim |
+| [Jérôme Brender 2026](https://doi.org/10.1007/978-3-032-29763-1_37) | q3 · causal · r2 | i2 | [Students perceived the PR tutor as more effective than the SG tutor despite its weaker lea](pr-tutor-perceived-more-favorable.md) (supports) |
+| [Rachel Love 2025](https://doi.org/10.1007/s40593-025-00461-1) | q2 · causal · r1 | i? | [Teaching via paraphrased natural language is perceived as more helpful for learning than s](nl-perceived-helpful-not-reflected-in-gains.md) (supports) |
+| [Matthias Lehmann 2024](https://doi.org/10.48550/arxiv.2409.09047) | q2 · causal · r2 | i? | [LLM access increases perceived learning beyond what actual learning differences explain](llms-inflate-perceived-learning.md) (supports) |
+| [Bastani Hamsa 2025](https://doi.org/10.1073/pnas.2422633122) | q2 · causal · r3 | i? | [Students do not perceive the learning harm from copying GPT solutions and overestimate the](students-unaware-of-ai-learning-harm.md) (supports) |
+| [Vassileva 2015](https://doi.org/10.1007/s40593-015-0073-9) | q2 · review · r2 | i? | [Emotional feedback from an animated pedagogical agent produced no significant learning per](emotional-feedback-engaging-not-performance.md) (supports) |
+| [Matsuda 2013](https://doi.org/10.1007/s40593-013-0009-1) | q2 · causal · r2 | i? | [No correlation between motivation or engagement measures and tutor learning gains](no-correlation-motivation-learning-gain.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 ## Related Claims

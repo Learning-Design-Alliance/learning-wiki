@@ -62,8 +62,9 @@ The review reports Flook et al.'s (2010) RCT of Mindfulness Awareness Practices 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [School mindfulness programmes share common practices but vary a lot in how they are carried out, for example in length](mbi-evidence-base-variability-limitation.md) — the general claim this finding bears on, with the studies behind it
 - [Evidence on meditation and academic achievement is scant: only three published studies, with the strongest from TM programmes on standardised test scores](meditation-academic-achievement-insufficient-evidence.md) — related
 - [Embedded cognitive flexibility practice showed no overall advantage over phonics alone on growth in decoding, encoding, or cognitive flexibility](embedded-cognitive-flexibility-no-overall-advantage-winter-kindergarten.md) — related
 - [Kindergarteners with higher pretest cognitive flexibility made greater decoding gains in phonics tutoring, with the advantage apparent among those with lower alphabet knowledge](pretest-cognitive-flexibility-predicts-decoding-gains-compensates-alphabet.md) — related

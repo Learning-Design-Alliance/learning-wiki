@@ -13,6 +13,134 @@
         [
           "students-perceive-statistics-as-neutral-subject",
           "~"
+        ],
+        [
+          "equity-visualizations-prompt-equity-reflections",
+          "+"
+        ],
+        [
+          "disaggregated-data-dives-surface-equity-gaps",
+          "+"
+        ],
+        [
+          "colorblind-racism-argument-for-inclusion-contested",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "building-empathy-improves-intergroup-attitudes",
+      "question": "Does structured perspective-taking or contact improve learners' attitudes towards another person or group, and does it reach behaviour?",
+      "members": [
+        [
+          "diverse-schools-social-and-civic-benefits",
+          "+"
+        ],
+        [
+          "csl-one-on-one-partner-contact-disrupts-stereotypes",
+          "+"
+        ],
+        [
+          "students-interaction-empathy-perspective-taking",
+          "+"
+        ],
+        [
+          "game-based-learning-empathy-sec",
+          "+"
+        ],
+        [
+          "label-condition-moderates-empathy-predictors",
+          "~"
+        ],
+        [
+          "canvassing-perspective-taking-durably-reduces-transphobia",
+          "+"
+        ],
+        [
+          "reconciliation-radio-did-not-change-personal-beliefs",
+          "-"
+        ],
+        [
+          "dlg-overcome-stereotypes-cultural-barriers",
+          "+"
+        ],
+        [
+          "reconciliation-radio-increased-empathy-for-real-life-rwandans",
+          "+"
+        ],
+        [
+          "item-level-shifts-prejudice-and-discomfort-items",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "incorporating-home-culture-improves-academic-performance",
+      "question": "Does connecting problems and instruction to learners' own lives raise achievement compared with the same content without that connection?",
+      "members": [
+        [
+          "crse-math-enhances-learning-and-success",
+          "+"
+        ],
+        [
+          "personalized-problem-contexts-boost-engagement-grades-4-8",
+          "+"
+        ],
+        [
+          "personalization-improves-hard-kc-accuracy-algebra-its",
+          "+"
+        ],
+        [
+          "localized-names-personalization-subgroup-performance",
+          "~"
+        ],
+        [
+          "home-related-science-activities-improve-basic-science-performance",
+          "+"
+        ],
+        [
+          "cultural-resources-improve-chemistry-achievement",
+          "+"
+        ],
+        [
+          "culture-based-7e-higher-critical-thinking-overall",
+          "+"
+        ],
+        [
+          "culturally-familiar-word-problems-higher-math-performance",
+          "+"
+        ],
+        [
+          "contextually-relevant-social-studies-literacy-unit-predicts-vocabulary-recognition-first-grade",
+          "+"
+        ],
+        [
+          "anova-significant-difference-multicultural-textbook-scientific-writing",
+          "+"
+        ],
+        [
+          "tee-materials-simultaneous-manova-effect",
+          "+"
+        ],
+        [
+          "android-local-culture-media-improves-representation-competence",
+          "~"
+        ],
+        [
+          "local-wisdom-materials-higher-knowledge-ttest",
+          "+"
+        ],
+        [
+          "medium-level-personalization-superficial-null",
+          "~"
+        ],
+        [
+          "ethnic-studies-pilot-gains-attendance-grades",
+          "+"
+        ],
+        [
+          "culturally-relevant-approaches-science-gains-escolar",
+          "+"
         ]
       ]
     }

@@ -64,4 +64,6 @@ Secondary analysis of article types in Table 3 of the randomized study found the
 Problems in the article itself, found on checking this page against it: Table 2's P values do not fit its own means and SDs with 115 per group: papers 0.7 ± 0.32 vs 1.3 ± 0.27 (P = 0.017) and OSCE 90 ± 1.15 vs 93 ± 1.71 (P = 0.029) would each give t of about 15, P far below 0.001.
 
 ## Related Claims
+
+- [Student research in the course led to publications in journals, with participating medical students as first authors](student-research-course-publication-output.md) — the general claim this finding bears on, with the studies behind it
 - [Eight-year medical program students taught with RTCi had a significantly higher on-schedule graduation rate than those taught with OSBC](rtci-higher-on-schedule-graduation-than-osbc.md) — related

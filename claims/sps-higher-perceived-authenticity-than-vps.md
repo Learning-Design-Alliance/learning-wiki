@@ -41,6 +41,21 @@ Repeated-measures experiment in which 86 medical students each solved three case
 
 > "A paired sample t test demonstrated that in line with hypothesis H1.1, perceived authenticity was considered higher for SPs than VPs in terms of the combined score (1-tailed t81=11.12; P<.001; Cohen d=1.23)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners find a person playing the patient more realistic than a virtual or AI patient?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (4 causal, 2 associational), `q2`–`q3`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Fink Maximilian C 2021](https://doi.org/10.2196/21196) | q3 · causal · r2 | i3 | this claim |
+| [Quail Michelle 2016](https://doi.org/10.1186/s12909-016-0577-5) | q3 · causal · r2 | i? | [The virtual patient placement was rated less realistic, natural, engaging and enjoyable th](vle-rated-less-realistic-engaging-more-anxiety.md) (supports) |
+| [Gao Xiaoxing 2026](https://doi.org/10.2196/95578) | q2 · associational · r2 | i? | [Students valued VSP convenience but rated realism and feedback value below human standardi](vsp-student-feedback-convenience-high-realism-low.md) (supports) |
+| [Graf Linda 2026](https://doi.org/10.1186/s12909-026-08760-4) | q2 · causal · r2 | i? | [A majority of students (81.4%) preferred the standardized patient unit, most often citing ](students-prefer-standardized-patient-unit.md) (supports) |
+| [Jiang Juming 2026](https://doi.org/10.2196/82756) | q2 · causal · r3 | i? | [In a paired crossover study, medical students rated the AIPatient GenAI system higher than](aipatient-matches-or-exceeds-human-simulated-patients.md) (counts against) |
+| [Bucher A 2026](https://doi.org/10.2196/95225) | q2 · associational · r1 | i? | [Mann-Whitney U tests found no significant difference between human SP and AI chatbot group](no-significant-difference-human-vs-ai-sp-acceptability.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

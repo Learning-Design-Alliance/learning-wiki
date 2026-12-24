@@ -62,8 +62,9 @@ Descriptive experiment data (Table 5) from the same study: Group A averaged 67% 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — the general claim this finding bears on, with the studies behind it
 - [Among users who completed the exploration, the VR group achieved the highest correct rate](vr-best-among-completed-users.md) — related
 - [A plot-based VR COVID-19 education system produces significantly higher public-health knowledge scores than no media (control)](vr-covid-education-beats-control-knowledge.md) — related
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on

@@ -44,7 +44,8 @@ Randomised comparison (students allocated by sorting their student numbers with 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Virtual simulations and mannequins or real persons show no significant difference in fostering clinical reasoning, but the evidence is inconclusive](vs-mannequin-rp-no-difference-clinical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [The bronchoscopic lung segment recognition station showed the largest group gap, with the metaverse group scoring 75.00 ± 13.04 versus the control group's 52.33 ± 14.07 (t = 6.221, P < 0.001)](bronchoscopy-station-largest-metaverse-advantage.md) — a narrower finding that bears on this claim
 - [Healthcare trainees in a metaverse-based training group scored higher on OSCE clinical competency stations than a traditional-training group, in a quasi-experimental comparison](metaverse-training-higher-osce-scores-than-traditional.md) — possibly the same claim (merge candidate)

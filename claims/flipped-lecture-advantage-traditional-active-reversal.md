@@ -60,7 +60,7 @@ Same Table 6 comparison of activities in flipped versus control classes: with la
 
 
 ## Related Claims
-- [The presence of active learning in the in-class sessions of flipped classrooms did not add to the effect on learning outcomes](active-learning-in-class-no-added-benefit.md) — related
+- [The presence of active learning in the in-class sessions of flipped classrooms did not add to the effect on learning outcomes](active-learning-in-class-no-added-flipped-effect.md) — related
 - [Flipped learning benefits were greatest when the flipped class included a lecture, while labs, case studies, and regular quizzes favored traditional control classes](flipped-lecture-in-class-advantage-over-control.md) — possibly the same claim (merge candidate)
 - [Flipped classroom design features — start-of-class quizzes, patient case discussion, and short pre-class videos — are each associated with advantages over traditional teaching](flipped-pharmacy-design-features-subgroups.md) — related
 - [Flipped classroom effects are larger when instructors use quizzes at the start of in-class sessions](in-class-quiz-moderator-flipped-classroom-effect.md) — related

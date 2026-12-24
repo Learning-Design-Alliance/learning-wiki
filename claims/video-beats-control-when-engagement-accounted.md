@@ -45,7 +45,8 @@ Pairs of students in grades 9 to 11 (N = 239) were randomised to written materia
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Video benefits learning only when its interactivity matches or exceeds the comparison condition](video-benefit-depends-on-relative-interactivity.md) — the general claim this finding bears on, with the studies behind it
 - [The advantage of interactive videos over written materials grew with students' use of the prompts, and average prompt use was 55% with written materials, 68% with moderately and 77% with highly structured video prompts](engagement-treatment-interaction-predicts-posttest.md) — related
 - [Presence versus absence of individual scaffolding types did not support the added-value hypothesis, but scaffolding combinations partly did](scaffolding-added-value-partly-supported.md) — related

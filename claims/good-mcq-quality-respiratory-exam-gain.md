@@ -43,8 +43,9 @@ Quality-stratified comparison in the Results (Table 5): 6 students with good Blo
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student-generated MCQ writing shows mostly positive effects on medical students' learning in terms of both perception and performance, with some countervailing results](mcq-writing-positive-learning-medical-students.md) — the general claim this finding bears on, with the studies behind it
 - [Assigning third-year students to write MCQ on Blood versus Respiratory pathophysiology did not significantly change exam performance on the four topics](mcq-topic-assignment-pathophysiology-null.md) — related
 - [Second-year medical students who wrote MCQ on Immunopathology scored significantly better on that exam section than students who wrote MCQ on the other section](mcq-writing-immunopathology-exam-gain.md) — related
 - [Students who wrote MCQ obtained better exam results than students who did not, but participants also outperformed non-participants on other topics, suggesting self-selection](mcq-writers-outperform-non-writers.md) — related

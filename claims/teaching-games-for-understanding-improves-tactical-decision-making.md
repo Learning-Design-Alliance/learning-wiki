@@ -51,6 +51,19 @@ Guo, J., Yu, Q., & Malik, Z. bin A. (2026). A network meta-analysis of pedagogic
 
 A Bayesian random-effects network meta-analysis of 65 pre/post studies from 16 countries, K-12 through higher education, with middle-school students the largest group. It compared five pedagogical models (Sport Education, TGfU, [Cooperative Learning](../principles/cooperative-learning.md), Teaching Personal and Social Responsibility, and hybrids of these) with traditional [direct instruction](../elements/direct-instruction.md) of physical education. The authors describe all 65 as quasi-experimental pre/post studies, although the search admitted randomised trials and at least one included study is titled a group-randomised controlled trial (Viciana et al., 2020); study quality was rated with MINORS, a tool for non-randomised studies: 35 high, 26 medium, 4 low. The structured record of the study is `observations/guo-2026.yaml`.
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching through modified games improve tactical decisions over traditional physical education?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (2 causal, 1 quant-synthesis, 1 review), `q1`–`q3`, 3 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Guo et al. 2026](https://doi.org/10.3389/fpsyg.2026.1766890) | q3 · quant-synthesis · r3 | i3 · SMD 0.83 on decision-making | this claim |
+| [Barba-Martín Raúl A. 2020](https://doi.org/10.3390/ijerph17093330) | q3 · review · r3 | i? | [TGfU studies generally report positive results for game performance and understanding, but](tgfu-positive-results-with-social-domain-weakness.md) (supports) |
+| [Galeano-Rojas D 2026](https://doi.org/10.3389/feduc.2026.1901352) | q2 · causal · r2 | i2 | [After a TGfU football unit that also taught gender equality, students reported higher intr](tgfu-posttest-outperforms-control-psychosocial-game-performance.md) (supports) |
+| [Práxedes A 2018](https://doi.org/10.1371/journal.pone.0190157) | q1 · causal · r1 | i3 | [Passing decisions and execution changed across four phases that included games-based train](omnibus-multivariate-change-both-groups.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 **Why TGfU and not the model that ranked highest.** Hybrid models ranked first for tactical

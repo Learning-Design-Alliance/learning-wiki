@@ -21,7 +21,7 @@ sources:
 # Elaboration Theory
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 12 claims (3 for, 9 mixed) · 30 studies (15 causal, 5 quant-synthesis, 4 review, 4 associational, 2 theoretical), `q2`–`q4` · 6 of 30 report an effect size
+> **Evidence** · 15 claims (4 for, 11 mixed) · 36 studies (19 causal, 6 quant-synthesis, 5 review, 4 associational, 2 theoretical), `q2`–`q4` · 9 of 36 report an effect size · 1 claim rests on one study
 
 ## Description and scope
 
@@ -102,6 +102,11 @@ Do not combine these into a predicted effect for the pattern. They differ in lea
 Each question below links a general claim that gathers the studies behind it into one table, one row per distinct study, with each study's design and effect as recorded and no averaged verdict.
 
 - *Do organizers given before or alongside the material help, and for whom?* [Advance organizers produce a small average learning benefit, larger for high-ability than for low-ability learners](../claims/advance-organizers-improve-learning.md) [~M]
+- *Does giving learners the content as an organised whole, general ideas above details, improve performance over the same details without that organisation, and on which tasks and for whom?* [In one physics experiment, learners trained on a hierarchical organization of the content did better on complex recall and problem-solving tasks than learners trained on a single-level organization](../claims/hierarchical-organization-improves-complex-task-performance.md) [+M]
+- *Does practising or studying a task as a whole beat taking it in parts first?* [Part-task training produced an overall transfer cost relative to whole-task training](../claims/ptt-overall-transfer-cost.md) [~W]
+- *Does organising training around whole tasks (4C/ID) produce better learning and transfer than lectures or part- and topic-centred instruction?* [Courses built around whole tasks with the 4C/ID model went with higher performance on average in one meta-analysis of mostly quasi-experiments, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [~M]
+- *Should component knowledge come before the whole task?* [Pretraining learners on a system's key parts and terms before the main lesson improved knowledge and real-world transfer in one VR experiment, and is reported second-hand to improve learning in multimedia studies](../claims/pretraining-improves-transfer.md) [~M]
+- *Does teaching the steps of a skill in developmental or prerequisite order beat skipping steps or reversing them?* [In two randomized trials, young children taught each level of a mathematics learning trajectory in turn outscored children taught at the target level from the start](../claims/teaching-each-trajectory-level-beats-skipping-to-target.md) [+M]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -191,7 +196,7 @@ Elaboration Theory is the short-form canonical target for Reigeluth's elaboratio
 - [Whole-task performance improves transfer of complex skills to real-world settings.](../claims/whole-task-performance-improves-transfer.md) [~M]
 
 ### Claims
-- [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](../claims/part-task-practice-reduces-load-for-novices.md) [~M]
+- [Learners new to a complex task tend to rate its load or complexity lower when they study its parts before the whole, with mixed results on tests](../claims/part-task-practice-reduces-load-for-novices.md) [~M]
 -->
 
 <!-- merged 2026-10-02 from patterns/reigeluths-elaboration-theory ("Reigeluth's Elaboration Theory"), a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
@@ -248,7 +253,7 @@ It is especially useful for curriculum-scale design where content complexity is 
 - [Self-explanation improves conceptual understanding and problem-solving performance.](../claims/self-explanation-improves-conceptual-understanding.md) [~S]
 - [Whole-task performance improves transfer of complex skills to real-world settings.](../claims/whole-task-performance-improves-transfer.md) [~M]
 #### Contradicting
-- [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](../claims/part-task-practice-reduces-load-for-novices.md) [~M]
+- [Learners new to a complex task tend to rate its load or complexity lower when they study its parts before the whole, with mixed results on tests](../claims/part-task-practice-reduces-load-for-novices.md) [~M]
 
 ## Design
 

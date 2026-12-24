@@ -47,7 +47,7 @@ Survey question "Did the programming lab help you understand vectors better?" (F
 ## Related Claims
 - [Most surveyed students said they actively worked to fix coding errors using automarker feedback](automarker-feedback-active-error-resolution-37.md) — related
 - [Periodic in-class surveys showed improved self-confidence in all identified skills, with lab and class activities cited far more often than the blog](in-class-surveys-confidence-improved-lab-and-activities-cited.md) — related
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — related
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — related
 - [Open-ended lab exercises that rely on students to determine which features are of physical interest provide insight into how experimental research is conducted and build experimental skills like note-taking](open-ended-unguided-analysis-builds-experimental-skills.md) — related
 - [Students report that the first game-like programming exercise (Planetoids) is at an appropriate difficulty level for classes with many weak or absolute beginner programmers](planetoids-exercise-appropriate-difficulty-survey.md) — related
 - [Many students in beginner-programmer introductory physics classes report that the game-like programming exercise was enjoyable or fun](planetoids-exercise-enjoyment-survey.md) — related

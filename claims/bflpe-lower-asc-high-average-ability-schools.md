@@ -42,6 +42,23 @@ Review of secondary analyses of the PISA 2003 international assessment across 41
 
 > "In a subsequent analysis of PISA 2003 that included an even more diverse set of 41 countries than the 26 countries in PISA 2000 considered by Marsh and Hau ( 2003), Seaton ( 2007 also see Seaton et al. 2008a, b) replicated support for the cross-cultural generalizability of the BFLPE"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners think less of their own ability when they are grouped with higher-achieving classmates?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **8 distinct studies** (7 associational, 1 review), `q2`–`q3`, 2 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Marsh 2008](https://doi.org/10.1007/s10648-008-9075-6) | q2 / q3 · review · r2 | i2; i? | this claim; [Class-average achievement and chosen upward comparisons each make substantial, unique nega](bflpe-generalized-and-specific-others-unique-effects.md) (supports) |
+| [Marsh 2018](https://doi.org/10.1037/dev0000393) | q2 · associational · r3 | i? | [Negative effects of school-average achievement on math self-concept (BFLPE)](bflpe-school-average-achievement-negative-msc.md) (supports) |
+| [Dumont 2017](https://doi.org/10.1037/edu0000175) | q3 · associational · r2 | i? | [Schoolmates' achievement (big-fish-little-pond effect) relates only to academic self-conce](big-fish-little-pond-only-self-concepts-end-of-schooling.md) (qualifies) |
+| [Marsh 2003](https://doi.org/10.1037/0003-066x.58.5.364) | q3 · associational · r3 | i? | [School-average achievement negatively affects academic self-concept (the BFLPE) in all 26 ](bflpe-negative-school-average-achievement-26-countries.md) (supports) |
+| [Televantou 2023](https://doi.org/10.1007/s10648-023-09816-3) | q3 · associational · r3 | i2 | [The Big-Fish-Little-Pond effect on mathematics self-concept is negative and statistically ](bflpe-negative-significant-all-countries.md) (supports) |
+| [Becker 2016](https://doi.org/10.1016/j.learninstruc.2016.06.003) | q3 · associational · r? | i? | [Equally able students report lower academic self-concepts in high-achieving classrooms tha](bflpe-lower-asc-high-achieving-classrooms.md) (supports) |
+| [Huguet et al. 2009](https://doi.org/10.1037/a0015558) | q3 · associational · r3 | i? | [Class-average ability has a negative effect on academic self-concept (the BFLPE) in both M](bflpe-negative-class-average-ability-effect.md) (supports) |
+| [Tanja Auer 2025](https://doi.org/10.1016/j.learninstruc.2024.101997) | q3 · associational · r2 | i? | [Clique-average mathematics achievement negatively predicts the development of adolescents'](clique-achievement-negative-bflpe-asc-change.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

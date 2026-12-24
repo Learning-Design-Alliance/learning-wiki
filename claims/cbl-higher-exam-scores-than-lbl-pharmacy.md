@@ -44,8 +44,9 @@ Meta-analysis of nine RCTs involving 1,127 pharmacy students (514 CBL, 613 LBL) 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one college biology class, students scored higher on exam questions about topics taught with case studies than about topics taught with lectures and reading](case-based-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Case-based learning and combined emerging methods show non-significant pooled advantages over lecture-based learning](cbl-combined-methods-nonsignificant-dental.md) — related
 - [CBL significantly enhances clinical practice skills compared with LBL (RR = 2.39)](cbl-enhances-clinical-practice-skills.md) — related
 - [CBL significantly enhances communication and collaboration skills compared with LBL (RR = 2.49)](cbl-enhances-communication-collaboration-skills.md) — related

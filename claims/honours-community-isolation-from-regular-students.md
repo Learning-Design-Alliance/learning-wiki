@@ -51,6 +51,6 @@ Open-ended survey responses from 28 honours students were categorised into theme
 - [Attending to affect in co-design supports community formation and cross-scale transfer](attending-to-affect-in-co-design-supports-community-and-cross-scale-transfer.md) — related
 - [Extra honours workload causes stress, less free time and reported grade decreases in the main phase](honours-extra-workload-stress-and-grade-decreases.md) — related
 - [From a survey of 28 honours students' perceptions, one author concludes that active participation in a community matters more for learning than mere membership](active-participation-beats-mere-membership-for-learning.md) — related
-- [Building Empathy Improves Intergroup Attitudes](building-empathy-improves-intergroup-attitudes.md) — related
+- [Inducing empathy or teaching perspective-taking improves self-reported attitudes toward outgroups in several experiments, though publication bias and mostly light-touch tests leave the usual size of the effect uncertain](building-empathy-improves-intergroup-attitudes.md) — related
 - [Some hybrid students felt isolated in live-streamed lectures when lecturers seemed unaware that they were attending online](hybrid-student-social-isolation.md) — related
 - [Closed membership restricted by invitation, together with inclusive social activities, was credited by participants with building a friendly collaborative atmosphere that extends beyond the meetings](closed-membership-social-activities-atmosphere-cme.md) — related

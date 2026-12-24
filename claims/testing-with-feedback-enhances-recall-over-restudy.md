@@ -81,8 +81,9 @@ Experiment 3 (44 subjects) used Swahili–English word pairs with three test/stu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Retrieval practice improves long-term retention](retrieval-practice-improves-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Tested items are better retained on a final free recall test than studied items](tested-items-better-retained-than-studied.md) — related
 - [Testing reduces the rate of forgetting more than restudying according to power-function fits in two of three experiments, but ANOVA interactions were significant only in Experiment 2](testing-reduces-forgetting-rate-mixed-methods.md) — related
 - [Cued recall testing with correct-answer feedback significantly enhances vocabulary learning across three consecutive tests](feedback-enhances-vocabulary-learning-across-consecutive-tests.md) — related

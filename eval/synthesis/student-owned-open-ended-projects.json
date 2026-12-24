@@ -1,0 +1,128 @@
+{
+  "principle": "patterns/student-owned-open-ended-projects",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "open-ended-labs-higher-post-eclass",
+      "question": "Do students in open-ended or inquiry labs end up thinking about experiments more as experts do than students in guided labs?",
+      "members": [
+        [
+          "open-project-students-emphasize-experimental-process",
+          "+"
+        ],
+        [
+          "mixed-inquiry-cookbook-labs-no-gain-over-national-norms",
+          "-"
+        ],
+        [
+          "rtp-inquiry-lab-no-e-class-difference",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "choice-increases-autonomy-triggered-situational-interest",
+      "question": "Does giving learners a choice of activities raise their interest and motivation?",
+      "members": [
+        [
+          "layered-curriculum-student-activity-choice-motivation",
+          "+"
+        ],
+        [
+          "majority-vote-choice-raises-intrinsic-motivation-biology",
+          "+"
+        ],
+        [
+          "choice-raises-emotional-valence-learning-experience",
+          "+"
+        ],
+        [
+          "autonomy-support-choice-engagement-motivation",
+          "+"
+        ],
+        [
+          "montessori-free-choice-benefits-learning",
+          "+"
+        ],
+        [
+          "meaningful-choice-increases-interest-limited",
+          "~"
+        ],
+        [
+          "student-chosen-scenario-increases-motivation-responsibility",
+          "+"
+        ],
+        [
+          "cordova-lepper-1996-choice-liking",
+          "+"
+        ],
+        [
+          "cordova-lepper-1996-choice-willingness-free-time",
+          "+"
+        ],
+        [
+          "robot-adaptiveness-mixed-autonomy-effects",
+          "~"
+        ],
+        [
+          "rsa-free-book-choice-motivates",
+          "+"
+        ],
+        [
+          "storybook-enjoyment-interest-and-choice",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "cures-develop-skills-inclusive-environment",
+      "question": "Does doing real research inside a course build scientific skills more than a traditional lab course?",
+      "members": [
+        [
+          "cure-eedat-experimental-design-gains",
+          "~"
+        ],
+        [
+          "ccure-edat-experimental-design-advantage",
+          "~"
+        ],
+        [
+          "ec-cure-edat-experimental-design-gains",
+          "~"
+        ],
+        [
+          "ec-cure-tosls-no-difference",
+          "-"
+        ],
+        [
+          "cure-duration-null-learning-outcomes",
+          "-"
+        ],
+        [
+          "pepper-salt-no-significant-outcome-differences",
+          "-"
+        ],
+        [
+          "similar-lab-skill-confidence-gains-cure-traditional-lab",
+          "-"
+        ],
+        [
+          "cdbrc-better-research-skills-self-assessed",
+          "~"
+        ],
+        [
+          "igem-acbl-research-ability-gains",
+          "+"
+        ],
+        [
+          "phage-discovery-pilot-survey-advantage",
+          "+"
+        ],
+        [
+          "cure-reflections-engagement-difficulty",
+          "+"
+        ]
+      ]
+    }
+  ]
+}

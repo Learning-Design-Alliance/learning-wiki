@@ -44,8 +44,9 @@ Interview finding from the 25-player subset: participants perceived difficulty a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Difficult math exercises impair elementary children's motivational, cognitive and affective task experiences relative to easier exercises](difficult-math-tasks-impair-motivation-engagement.md) — the general claim this finding bears on, with the studies behind it
 
 - [The authors concluded transfer of motivational engagement from entertainment gaming to educational contexts was unlikely](gaming-engagement-transfer-to-classroom-unlikely.md)
 - [Players decided to engage in gaming primarily for escapism and fun, social connectivity, and achievement of task-related goals through control](gaming-engagement-decision-factors.md)

@@ -61,6 +61,114 @@
         [
           "pf-greater-representation-flexibility-graphical",
           "+"
+        ],
+        [
+          "generating-solutions-beats-studying-peer-failures",
+          "~"
+        ],
+        [
+          "exp2-explicit-first-superior-similar-and-transfer",
+          "-"
+        ],
+        [
+          "no-posttest-differences-mvc-convergence",
+          "-"
+        ],
+        [
+          "di-ps-outperforms-ps-di-supplier-reasoning-criteria",
+          "-"
+        ],
+        [
+          "overall-problem-solving-performance-no-significant-difference",
+          "~"
+        ],
+        [
+          "pf-outperformed-di-variance-conceptual-transfer",
+          "+"
+        ],
+        [
+          "solution-rate-moderates-ps-i-benefits",
+          "~"
+        ],
+        [
+          "pf-effect-not-replicated-non-stem-research-methods",
+          "-"
+        ],
+        [
+          "micro-productive-failure-improves-isomorphic-procedural-problems",
+          "~"
+        ],
+        [
+          "input-timing-no-effect-knowledge-case-comparison",
+          "-"
+        ],
+        [
+          "pf-no-advantage-young-students-conceptual-knowledge",
+          "-"
+        ],
+        [
+          "exploration-first-versus-instruction-first-sequencing-mixed",
+          "~"
+        ],
+        [
+          "icc-greater-ratio-transfer",
+          "+"
+        ],
+        [
+          "telling-first-reduces-deep-structure-recall",
+          "+"
+        ],
+        [
+          "equal-word-problem-proficiency",
+          "~"
+        ],
+        [
+          "invention-vs-tell-and-practice-learning-performance",
+          "~"
+        ],
+        [
+          "procedural-knowledge-unaffected-by-order",
+          "~"
+        ],
+        [
+          "solve-before-instruct-better-conceptual-knowledge",
+          "+"
+        ],
+        [
+          "pf-beats-di-complex-systems-explanatory-knowledge",
+          "+"
+        ],
+        [
+          "ps-i-beats-i-ps-near-transfer-low-prior-knowledge",
+          "+"
+        ],
+        [
+          "exploration-first-transfer-mvc-reasoning",
+          "+"
+        ],
+        [
+          "instruction-order-no-effect-math-equivalence-second-grade",
+          "-"
+        ],
+        [
+          "ps-i-no-effect-conceptual-bayesian-replication",
+          "-"
+        ],
+        [
+          "i-ps-beats-ps-i-near-transfer-higher-prior-knowledge",
+          "-"
+        ],
+        [
+          "exp1-explicit-first-superior-similar-questions",
+          "-"
+        ],
+        [
+          "practice-problems-favor-ps-i-first-worksheets",
+          "~"
+        ],
+        [
+          "worked-example-preparation-higher-transfer-than-inventing",
+          "-"
         ]
       ]
     },
@@ -111,6 +219,42 @@
         [
           "interleaving-larger-in-university-student-samples",
           "~"
+        ],
+        [
+          "interleaving-effect-category-learning-paintings",
+          "+"
+        ],
+        [
+          "interleaved-practice-better-auscultation-than-blocked",
+          "+"
+        ],
+        [
+          "interleaving-memory-benefit-meta-analysis",
+          "+"
+        ],
+        [
+          "spacing-interleaving-subadditive-interaction",
+          "~"
+        ],
+        [
+          "interleaving-outcome-benefit-nonsignificant-exp2",
+          "~"
+        ],
+        [
+          "interleaving-fraction-operations-beats-blocked-order",
+          "+"
+        ],
+        [
+          "interleaved-representations-better-learning",
+          "~"
+        ],
+        [
+          "increasing-practice-no-advantage",
+          "~"
+        ],
+        [
+          "blocked-interleaved-representations-fractions-its",
+          "-"
         ]
       ]
     },
@@ -137,6 +281,140 @@
         [
           "skill-develops-through-engagement-not-drill",
           "-"
+        ],
+        [
+          "pretraining-transfer-benefit-brakes-experiments-1-2",
+          "+"
+        ],
+        [
+          "pretraining-order-effect-pump-transfer",
+          "+"
+        ],
+        [
+          "exp1-part-whole-transfer-advantage",
+          "+"
+        ],
+        [
+          "pretraining-retention-benefit-mixed-across-experiments",
+          "~"
+        ],
+        [
+          "exp1-high-element-interactivity-superiority",
+          "+"
+        ],
+        [
+          "exp3-conceptual-material-phase2-superiority",
+          "~"
+        ],
+        [
+          "exp2-no-performance-benefit-experienced-learners",
+          "~"
+        ],
+        [
+          "exp4-no-benefit-expert-learners",
+          "~"
+        ],
+        [
+          "educational-video-raises-robotic-simulation-overall-score",
+          "+"
+        ],
+        [
+          "web-course-improves-theoretical-knowledge",
+          "+"
+        ],
+        [
+          "web-course-before-cpr-no-skill-gain",
+          "-"
+        ],
+        [
+          "game-preparation-advantage-disappears-after-training",
+          "~"
+        ],
+        [
+          "zone0-iv-cpr-competence-retention-6-months",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "teaching-each-trajectory-level-beats-skipping-to-target",
+      "question": "Should learners work up through easier versions of a task, or start at full complexity?",
+      "members": [
+        [
+          "trajectory-order-beats-reverse-order-length-kindergarten",
+          "+"
+        ],
+        [
+          "progressive-learning-improves-endoscopy-simulation-skills",
+          "+"
+        ],
+        [
+          "model-progression-complexity-boundary",
+          "~"
+        ],
+        [
+          "high-complexity-faster-immediate-performance",
+          "-"
+        ],
+        [
+          "constantly-high-complexity-improves-posttest-performance",
+          "-"
+        ],
+        [
+          "prerequisite-practice-helps-only-pc-order",
+          "~"
+        ],
+        [
+          "rigorous-sequence-studies-support-hierarchies",
+          "+"
+        ],
+        [
+          "prerequisite-before-criterion-order-advantage",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "concreteness-fading-best-transfer-undergraduates",
+      "question": "Does moving from concrete to abstract representations beat using only one kind, or the reverse order?",
+      "members": [
+        [
+          "fading-order-more-idealized-better-transfer",
+          "+"
+        ],
+        [
+          "fading-progression-beats-single-representation",
+          "~"
+        ],
+        [
+          "math-concreteness-fading-mixed-transfer-results",
+          "~"
+        ],
+        [
+          "physics-concreteness-fading-no-clear-advantage",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "rl-sequencing-policies-beat-baselines-in-constrained-tasks",
+      "question": "Does letting an algorithm choose the order of problems beat a fixed, random or rule-of-thumb order?",
+      "members": [
+        [
+          "adaptive-problem-sequencing-exam-gain-0-15sd",
+          "+"
+        ],
+        [
+          "rl-sequencing-beats-fixed-oral-curriculum",
+          "+"
+        ],
+        [
+          "select-algorithm-lower-forgetting-rate-rct",
+          "+"
+        ],
+        [
+          "linucb-rct-higher-completion-lower-skip",
+          "~"
         ]
       ]
     }

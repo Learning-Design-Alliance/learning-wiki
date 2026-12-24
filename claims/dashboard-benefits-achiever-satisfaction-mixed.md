@@ -45,5 +45,5 @@ The review reports, citing Kim et al. (2016), an experiment in which "students w
 
 
 ## Related Claims
-- [Formative assessment shows gains in student self-efficacy and motivation and particular benefits for disadvantaged and low-achieving students](formative-assessment-self-efficacy-low-achievers.md) — related
+- [A review chapter reports, citing a few studies, that formative assessment can raise students' self-efficacy and motivation](formative-assessment-self-efficacy-low-achievers.md) — related
 - [Comparative dashboard features found less support among online students than recommendations and contact features](comparative-features-less-support-online-students.md) — related

@@ -51,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 4 causal `r1`–`r2` · `q3` · `i1`–`i3`
-> **Currency** · newest study 2025 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 Asking learners to invent solutions to problems before receiving canonical instruction prepares them to learn better from that subsequent instruction, even when their invented solutions are incorrect.
 
@@ -98,7 +98,7 @@ Saba, J., Kapur, M., & Roll, I. (2025). Learning about multivariable causality w
 
 `q3 · randomised laboratory experiment` · `i1 · partial eta squared = 0.057 (efficiency) and 0.077 (reasoning) on the transfer task` · `n=71 undergraduates analysed of 87` · `causal · r2`
 
-Undergraduates explored a virus-spread simulation either before or after a lesson on how several variables act together, then did a second task and a new simulation on predators and prey. On the second task the groups did not differ. On the new simulation the exploration-first group experimented more efficiently, F(1, 69) = 4.096, p = 0.047, partial eta squared = 0.057, and reasoned better, partial eta squared = 0.077. Of 87 students, 71 were analysed; the others were dropped because they ran few experiments on that last task. The first activity was guided exploration, not inventing a method.
+Undergraduates explored a virus-spread simulation either before or after a lesson on how several variables act together, then did a second task and a new simulation on predators and prey. On the second task the groups did not differ. On the new simulation the exploration-first group experimented more efficiently, F(1, 69) = 4.096, p = 0.047, partial eta squared = 0.057, and its reasoning scores were higher over the predator-prey pretest and that task taken together, partial eta squared = 0.077; no test on that task alone is printed. Of 87 students, 71 were analysed; the others were dropped because they ran few experiments on that last task. The first activity was guided exploration, not inventing a method.
 
 > "Students from Exploration-first condition significantly improved their MVC reasoning compared to students from Instruction-first condition."
 

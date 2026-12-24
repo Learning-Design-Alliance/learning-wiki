@@ -43,8 +43,9 @@ Self-directed learning measured after training with a Shanxi University of Tradi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped classroom teaching raises nursing students' self-rated self-directed learning compared with traditional teaching](fc-improves-self-directed-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Nurses in the flipped classroom group reported substantially higher satisfaction with the teaching method, its effectiveness, and the overall educational experience than the lecture-based group](fc-higher-satisfaction-hemodialysis-training.md) — related
 - [Flipped classroom residents report higher perceived teaching effectiveness in clinical skills, learning interest, self-learning, problem-solving, and team collaboration, but not theoretical knowledge](fc-higher-perceived-effectiveness-domains.md) — related
 - [PBL-FC teaching raises all five self-directed learning sub-dimensions (learning awareness, strategies, behavior, evaluation, interpersonal relationships) relative to traditional teaching](pbl-fc-raises-all-sdl-subdimensions.md) — related

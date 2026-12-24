@@ -49,6 +49,34 @@
         [
           "feedback-determines-whether-short-answer-retrieval-outperforms-multiple-choice",
           "~"
+        ],
+        [
+          "no-format-effect-experiments-1-2",
+          "+"
+        ],
+        [
+          "no-practice-format-effect-on-retention-vsaq-mcq",
+          "+"
+        ],
+        [
+          "vsaq-practice-effects-mixed-inconclusive",
+          "+"
+        ],
+        [
+          "no-posttest-differences-between-practice-conditions",
+          "+"
+        ],
+        [
+          "short-answer-quizzing-beats-multiple-choice-in-course",
+          "~"
+        ],
+        [
+          "exp1-mc-test-beats-sa-test-without-feedback",
+          "~"
+        ],
+        [
+          "exp2-feedback-sa-test-best-final-retention",
+          "~"
         ]
       ]
     },
@@ -79,6 +107,42 @@
         [
           "rubrics-improve-peer-feedback-quality",
           "~"
+        ],
+        [
+          "examiner-cohort-stringency-global-score-osce",
+          "+"
+        ],
+        [
+          "low-inter-rater-reliability-grading-cs1",
+          "+"
+        ],
+        [
+          "starch-wide-variation-school-grades",
+          "+"
+        ],
+        [
+          "rater-variability-37-percent-residual-variance",
+          "+"
+        ],
+        [
+          "lenient-stringent-rater-difference-t2-t13",
+          "+"
+        ],
+        [
+          "d7-human-rater-agreement-qwk-060",
+          "~"
+        ],
+        [
+          "reach-evaluator-consistency-and-severity",
+          "~"
+        ],
+        [
+          "pt-osce-icc-assessors-substantial",
+          "~"
+        ],
+        [
+          "expert-triad-high-inter-rater-reliability-bash-grading",
+          "-"
         ]
       ]
     },
@@ -99,7 +163,7 @@
           "+"
         ],
         [
-          "llm-grading-moderate-human-agreement-icc",
+          "moderate-human-ai-grading-agreement",
           "+"
         ],
         [
@@ -148,6 +212,46 @@
         ],
         [
           "chatgpt-grading-within-10-percent-human",
+          "~"
+        ],
+        [
+          "gpt-4-score-calculation-errors-highest-on-dosage-item",
+          "~"
+        ],
+        [
+          "chatgpt-feedback-aligns-with-human-scoring-but-weak-on-rhetorical-structure",
+          "+"
+        ],
+        [
+          "meaning-dependence-lowers-llm-scoring-agreement",
+          "+"
+        ],
+        [
+          "llm-vsp-scoring-moderate-agreement-faculty",
+          "+"
+        ],
+        [
+          "llm-ospe-rank-agreement-paradox",
+          "+"
+        ],
+        [
+          "ai-batch-grading-weak-agreement-instructor-scores",
+          "~"
+        ],
+        [
+          "llm-scoring-spanish-writing-60-80-accuracy-below-human-agreement",
+          "+"
+        ],
+        [
+          "ai-ssp-score-agreement-with-human-ratings-mixed",
+          "+"
+        ],
+        [
+          "scaffolded-cot-human-level-agreement-gpt35-grading",
+          "~"
+        ],
+        [
+          "cross-prompt-finetuning-8b-human-level",
           "~"
         ]
       ]

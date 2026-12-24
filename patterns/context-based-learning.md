@@ -14,7 +14,7 @@ grain_size: lesson
 # Context-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (14 for, 13 mixed, 2 against) · 29 studies (12 causal, 5 review, 4 qualitative, 3 design, 3 theoretical, 1 quant-synthesis), `q1`–`q3` · 9 of 29 report an effect size · 28 claims rest on one study
+> **Evidence** · 32 claims (16 for, 13 mixed, 3 against) · 32 studies (15 causal, 5 review, 4 qualitative, 3 design, 3 theoretical, 1 quant-synthesis), `q1`–`q3` · 9 of 32 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 
@@ -80,6 +80,15 @@ Ask for three facts when the brief omits them: **whether the context is familiar
 | `workplace` or professional training | Use cases or scenarios from learners' own practice as the anchor, and measure individual outcomes on a task from a different work situation | untested proposal; no claim in this wiki tests this pattern in those settings |
 | Time is one short session | Compress Experience into a teacher-led demonstration and keep the individual transfer question | untested proposal |
 | The brief is a curriculum or project plan with no outcome data | Build in the individual outcome measures from the Inputs table before scaling up | untested here |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does teaching a topic through real-life contexts raise achievement over the usual teaching?* [In controlled studies from Turkish theses, students taught through context-based learning achieve more than control groups (g = 0.97)](../claims/cbl-positive-overall-effect-academic-achievement.md) [+M]
+- *Do learners reason better, or with less effort, when a problem is set in a familiar context than in an unfamiliar or abstract one?* [Framing formal logical problems in primary knowledge contexts makes learners more efficient, more motivated, more confident and lowers cognitive load compared with secondary knowledge framing](../claims/primary-knowledge-framing-efficiency-motivation.md) [+W]
+- *Do learners carry what they learned in one context over to a similar problem in a different context on their own?* [Introductory students can reproduce a just-studied solved isomorphic problem yet still fail to transfer that learning to a three-step isomorphic quiz problem](../claims/reproduction-does-not-imply-transfer.md) [-M]
+- *Does learning across varied contexts or varied tasks of a type, rather than repeating one, produce transfer to new cases?* [Encoding variability across varied example contexts produces decontextualization supporting transfer (review reports DiVesta and Peverly)](../claims/encoding-variability-decontextualization-transfer.md) [+M]
 
 ## Elements and limits
 

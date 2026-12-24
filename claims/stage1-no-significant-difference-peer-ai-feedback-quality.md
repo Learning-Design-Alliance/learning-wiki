@@ -45,6 +45,8 @@ Mixed methods study in which 39 undergraduates rated anonymised feedback from an
 Problems in the article itself, found on checking this page against it: The article gives 13 groups in the abstract and 12 groups in the methods.
 
 ## Related Claims
+
+- [In one study, students often described AI feedback as generic and peer feedback as more specific, contextual and supportive](ai-and-peer-feedback-complementary.md) — the general claim this finding bears on, with the studies behind it
 - [In the second assessment stage, ChatGPT-4o feedback was significantly higher than peer group feedback in constructiveness, accuracy and concreteness](stage2-chatgpt-feedback-higher-constructiveness-accuracy-concreteness.md) — related
 - [Students perceived peer group feedback as contextually rich but sometimes subjective, and ChatGPT-4o feedback as more objective and well structured but occasionally lacking contextual sensitivity](student-perceptions-human-contextual-ai-objective-structured.md) — related
 - [GPT-4o-mini natural language feedback was overwhelmingly helpful and never harmful in quality annotation](nl-feedback-quality-92-percent-helpful.md) — related

@@ -44,11 +44,12 @@ Longitudinal analysis of ASSISTments tutor log-data with automated affect detect
 
 ## Discussion
 
-
 ## Learner Variables
 - [Achievement Emotions](../learner-variables/achievement-emotions.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Overall student engagement is positively correlated with academic achievement (r = .269)](overall-engagement-achievement-r269.md) — the general claim this finding bears on, with the studies behind it
 - [Student affect and behavioural engagement during the school year can be linked to end-of-year outcomes in a longitudinal and fine-grained manner](longitudinal-fine-grained-affect-outcome-correspondence.md) — a broader claim this one bears on
 - [Affective states shifted over tutor usage: confusion decreased while engaged concentration and boredom increased](affect-shifts-over-tutor-usage.md) — related
 - [During the course, curiosity, enjoyment, confusion and anxiety decreased over time, boredom increased, and surprise and frustration remained stationary.](time-trends-epistemic-emotions-decline-course.md) — related

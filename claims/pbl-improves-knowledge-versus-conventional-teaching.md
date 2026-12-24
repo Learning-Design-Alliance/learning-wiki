@@ -45,6 +45,8 @@ The trial reported significant improvements in total knowledge, academic self-ef
 Problems in the article itself, found on checking this page against it: Post hoc knowledge differences (8.10, 23.14, 15.04) do not match the means they compare (77.30, 72.22, 59.98 give 5.08, 17.32, 12.24), and the baseline p values in Table 9 are copied from Table 7. The direction of the results is unaffected.
 
 ## Related Claims
+
+- [Four meta-analyses, all carried out in China, found PBL more effective than lecture-based learning for knowledge and other skills](chinese-meta-analyses-favor-pbl.md) — the general claim this finding bears on, with the studies behind it
 - [Baseline comparability across study groups](baseline-comparability-three-groups.md) — related
 - [Video-assisted PBL yields higher pediatric nursing knowledge than traditional PBL and conventional teaching](video-assisted-pbl-higher-pediatric-knowledge.md) — a narrower finding that bears on this claim
 - [AI-powered PBL/CBL significantly improves students' knowledge acquisition compared with PBL/CBL without AI or traditional lectures](ai-pbl-cbl-improves-knowledge-acquisition.md) — related

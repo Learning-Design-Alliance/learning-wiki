@@ -43,8 +43,9 @@ A randomized experiment with N = 83 student teachers assigned to reading (n = 25
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Prompting learners to self-explain, one generative strategy, improves learning by a moderate average amount; other generative activities are not tested by the evidence recorded here](generative-processing-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Reading provided examples is not more effective than generating examples for learning relational categories](reading-not-superior-to-generating-examples.md) — related
 - [Correctness of generated and classified examples during learning correlates selectively with posttest task performance](example-correctness-correlations-posttest.md) — related
 - [Generating examples produces overconfident judgments of learning, especially for principles and procedures](example-generation-overconfidence-judgment-bias.md) — related

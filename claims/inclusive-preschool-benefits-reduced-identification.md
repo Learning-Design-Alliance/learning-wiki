@@ -52,6 +52,8 @@ The report's research review, citing Diamond (2001), Odom et al. (2004), Kwon et
 
 ## Related Claims
 
+- [Reviews of inclusion disagree about its outcomes compared with segregated settings: some find no significant difference and one reports a large positive effect](inclusion-peers-not-harmed-sen-outcomes-inconsistent.md) — the general claim this finding bears on, with the studies behind it
+
 - [Inclusion in general is very unlikely to increase or decrease learning and psychosocial adjustment of children with special needs](inclusion-general-no-increase-or-decrease-learning-psychosocial.md) — the general claim this finding bears on, with the studies behind it
 - [Formal early childhood experience reduces the likelihood of being identified as significantly below benchmark, most pronounced among English learner students and Black English learner students](formal-early-childhood-experience-reduces-risk.md) — related
 - [Multidistrict SELPAs without a large district received higher per pupil special education funding and had higher preK and K–12 inclusion rates than those with a large district](multidistrict-selpas-without-large-district-higher-funding-inclusion.md) — related

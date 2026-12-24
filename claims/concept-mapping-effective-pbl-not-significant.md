@@ -60,13 +60,29 @@ Subgroup meta-analysis by educational method. PBL (three studies) was "not signi
 
 > "However, PBL (SMD: 0.34, 95 % CI: −0.03–0.70, p = 0.07, I2 = 62 %) was not significantly effective in improving critical thinking."
 
-## Discussion
+## Studies bearing on this claim
 
+<!-- synthesis:start -->
+*Does concept or mind mapping improve students' critical thinking?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (4 causal, 1 quant-synthesis, 1 review), `q2`–`q3`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Lee JuHee 2016](https://doi.org/10.1186/s12909-016-0761-7) | q3 · quant-synthesis · r2 | i2; i? | this claim |
+| [Khodadady 2011](https://doi.org/10.5539/elt.v4n4p49) | q3 · causal · r2 | i? | [Concept mapping as a post-reading strategy significantly improves EFL learners' critical t](concept-mapping-improves-efl-critical-thinking.md) (supports) |
+| Ghafar 2023 | q2 · review · r1 | i? | [Concept mapping outperformed lecture instruction for first-year nursing students' critical](concept-mapping-versus-lecture-critical-review-mixed.md) (qualifies) |
+| [Wu Hang-Zhou; Wu Qiu-Ting 2020](https://doi.org/10.1177/0300060519893225) | q2 · causal · r1 | i? | [Four CTDI-CV dimensions (open-mindedness, inquisitiveness, cognitive maturity, systematici](mind-mapping-improved-four-ctdi-dimensions.md) (qualifies) |
+| [D'Antoni AV 2010](https://doi.org/10.1186/1472-6920-10-61) | q3 · causal · r2 | i? | [Mind mapping produced no significant changes in critical thinking as measured by HSRT tota](mind-mapping-no-hsrt-critical-thinking-change.md) (counts against) |
+| [Silva 2022](https://doi.org/10.29333/iji.2022.15144a) | q2 · causal · r1 | i? | [Adding concept mapping to cooperative learning yielded no statistically significant differ](no-total-cct-difference-cl-vs-cl-cm.md) (counts against) |
+<!-- synthesis:end -->
+
+## Discussion
 
 ## Learner Variables
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [PBL intervention has a moderate overall positive effect on critical thinking in higher education (SMD = 0.640, p < 0.001)](pbl-overall-positive-effect-critical-thinking.md) — the general claim this finding bears on, with the studies behind it
 - [PBL shows significant advantages in critical thinking compared with traditional education or team-based learning in nursing and clinical student populations](pbl-improves-critical-thinking-versus-traditional-teaching.md) — reports the opposite
 - [Non-traditional teaching methods significantly improve critical thinking dispositions in nursing students compared to control groups](non-traditional-methods-improve-ct-dispositions.md) — reports the opposite
 - [BOPPPS shows no significant improvement in problem-solving or critical thinking skills compared with traditional teaching](boppps-no-gain-problem-solving-critical-thinking.md) — related

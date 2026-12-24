@@ -44,8 +44,9 @@ Quasi-experimental study with a pre-test and post-test control group design at S
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement](metacognitive-strategies-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Fifth graders receiving metacognitive instruction significantly outperformed control peers on post-test math word problem solving](metacognitive-instruction-fifth-grade-posttest-advantage.md) — a broader claim this one bears on
 - [Metacognitive teaching-learning produced higher MLTA post-test scores and N-gain than conventional teaching among medium-MPK students, but not among low-MPK students or the total sample](mtl-better-mlta-medium-mpk-only.md) — related
 - [Self-regulated learning ability significantly moderates Gen-AI's effect on HOT: high-SRL students show ES = 0.863 versus ES = 0.284 for low-SRL students](genai-srl-moderator.md) — related

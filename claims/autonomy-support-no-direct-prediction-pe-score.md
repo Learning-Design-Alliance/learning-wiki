@@ -43,8 +43,9 @@ A regression-based mediation analysis in the cross-sectional sample of 748 Mexic
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interpersonal need supports are strongly positively related to subjective well-being and show small to moderate positive associations with performance](need-supports-wellbeing-and-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Perceived autonomy support correlates positively with PE enjoyment and PE score and negatively with boredom](autonomy-support-correlations-pe-enjoyment-score-boredom.md) — related
 - [Autonomy support predicts enjoyment but not boredom, and enjoyment predicts PE grades, in the mediation model](mediation-model-paths-enjoyment-boredom-pe-grades.md) — related
 - [Satisfaction/enjoyment with PE mediates the relation between perceived autonomy support and PE academic performance](enjoyment-mediation-autonomy-support-pe-performance.md) — possibly the same claim (merge candidate)

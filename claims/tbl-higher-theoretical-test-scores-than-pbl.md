@@ -41,6 +41,19 @@ Meta-analysis of ten randomized controlled trials (944 participants reported for
 
 > "The meta-analysis showed that the theoretical test scores were significantly higher in the TBL group than in the PBL group (standardized mean difference [SMD] = 0.37, 95% CI: 0.02–0.73)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do medical students learn more from team-based learning than from PBL?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **4 distinct studies** (2 causal, 1 quant-synthesis, 1 design), `q2`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Zhang Weilin 2024](https://doi.org/10.1186/s12909-024-05107-9) | q3 · quant-synthesis · r2 | i1 | this claim |
+| [Drovandi Aaron 2026](https://doi.org/10.1111/tct.70470) | q3 · design · r2 | i? | [The TBL cohort performed significantly better than both previous PBL cohorts on both progr](tbl-cohort-better-progress-tests-than-pbl.md) (supports); [The TBL cohort performed significantly better in having CCA stations marked as 'excellent'](tbl-cohort-better-cca-excellent-stations.md) (qualifies); [The TBL cohort scored significantly lower than both previous PBL cohorts on the Semester 2](tbl-cohort-worse-semester-tests-than-pbl.md) (counts against) |
+| [Runyi Tao 2026](https://doi.org/10.1186/s12909-026-08569-1) | q3 · causal · r2 | i? | [MDTBL, PBL, and LBL groups all improved in pulmonary nodule diagnostic competence, with MD](mdtbl-higher-gains-than-pbl-lbl-pulmonary-nodule-course.md) (supports) |
+| [Donkin Rebecca 2026](https://doi.org/10.1186/s12909-026-10391-8) | q2 · causal · r1 | i? | [Final exam knowledge scores do not differ significantly between students completing PBL on](tbl-pbl-comparable-exam-scores-pilot.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -62,8 +62,11 @@ In its summary section, the review cites studies including Ploetzner and Fillisc
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Drawing improves STEM learning by a small-to-moderate amount over not drawing and over other active study strategies, in one meta-analysis](drawing-improves-learning.md) — the general claim this finding bears on, with the studies behind it
+
+- [Learner-constructed graphic organizers are not shown to outperform provided ones: the one direct test, with college readers, favoured provided organizers on transfer](learner-constructed-graphic-organizers-outperform-provided.md) — the general claim this finding bears on, with the studies behind it
 - [Evidence on whether underlining a text yourself beats reading a pre-underlined one is mixed: one college experiment found no significant difference, and one high school study found an advantage on an immediate test only](experimenter-underlining-effective-as-student-underlining.md) — related
 - [Sketching during reading yielded the most accurate comprehension monitoring, with significantly less absolute error than photograph, no-image, and animation conditions](sketching-most-accurate-monitoring-absolute-error.md) — related
 - [Among students who reported using visual cues for draw judgments, text-only students cited internal mental images while image-condition students cited remembered external visuals](internal-vs-external-visual-cue-use-draw-judgments.md) — related

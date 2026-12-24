@@ -40,7 +40,7 @@ The article recommends building on log-file analytics to design guidance for inq
 ## Claims
 
 - [Meta-analysis of 164 studies found assisted inquiry more effective than explicit instruction](../claims/alfieri-meta-analysis-assisted-inquiry-beats-explicit-instruction.md) [+W]
-- [Well-controlled comparison studies show clear advantages of inquiry-based instruction over direct instruction for science conceptual learning](../claims/controlled-studies-advantage-guided-inquiry-over-direct-instruction.md) [+W]
+- [In one research synthesis, 55% of 42 science studies comparing levels of inquiry found a significant advantage for more inquiry-based instruction, and one (2%) favoured less](../claims/controlled-studies-advantage-guided-inquiry-over-direct-instruction.md) [+W]
 - [Generative instructional conditions (inquiry and explanation) outperformed receptive conditions on far transfer, with inquiry best on far transfer problems](../claims/eysink-four-methods-inquiry-far-transfer-advantage.md) [+W]
 - [Guided play outperformed direct instruction for executive functioning and numeracy in early childhood, but not for literacy or socioemotional outcomes](../claims/guided-play-versus-direct-instruction-early-childhood.md) [~W]
 - [Large randomized evaluations of project-based learning programs show advantages over traditional science teaching of about 0.2 standard deviations](../claims/project-based-learning-rct-advantage-traditional-instruction.md) [+W]

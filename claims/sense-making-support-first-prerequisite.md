@@ -45,11 +45,12 @@ students’ benefit from subsequent connectional fluency-building support."
 
 ## Discussion
 
-
 ## Learner Variables
 - [Arithmetic Fact Retrieval](../learner-variables/arithmetic-fact-retrieval.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Learning with more than two representations raised performance over two representations when instructional support was given, but not without it](mer-benefits-depend-on-instructional-support.md) — the general claim this finding bears on, with the studies behind it
 - [Sense-making-first preparation supports learning more strongly than fluency-first because conceptual intermediate knowledge alters second-phase learning processes](sense-making-first-preparation-alters-second-phase-processes.md) — a narrower finding that bears on this claim
 - [Struggling with a challenging task before receiving instruction prepares learners to benefit from explicit connections](struggle-before-instruction-prepares-for-learning.md) — related
 - [Invention Tasks Prepare Future Learning](invention-tasks-prepare-future-learning.md) — related

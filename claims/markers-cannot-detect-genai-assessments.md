@@ -42,6 +42,19 @@ The review reports, citing Kofinas et al., that markers could not reliably disti
 
 > "A critical finding in recent research is that markers struggle to reliably distinguish AI-produced work from student-authored work, even when authentic assessment formats are used [ 37]."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Can the people who mark work tell which of it was written by AI?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (2 review, 2 causal), `q2`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Rodríguez-Montoya 2026](https://doi.org/10.1007/s44217-026-02175-5) | q2 · review · r3 | i? | this claim |
+| [Will Yeadon 2024](https://doi.org/10.1088/1361-6404/ad669d) | q3 · causal · r1 | i? | [Human markers identified AI versus human authorship only marginally better than random cha](human-judgment-ai-authorship-near-chance.md) (supports) |
+| [Newton P. M. 2025](https://doi.org/10.3389/bjbs.2024.14049) | q2 · review · r2 | i? | [ChatGPT writes essays of comparable quality to human authors, which markers rarely flag as](chatgpt-essay-quality-equivalent-human.md) (supports) |
+| [Calvin Isley 2026](https://doi.org/10.48550/arxiv.2609.22549) | q2 · causal · r2 | i? | [Admissions officers can often discriminate AI-written from human-written essays, achieving](admissions-officers-detect-ai-essays-auc-070.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

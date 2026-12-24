@@ -43,11 +43,12 @@ Three-level longitudinal growth model analysis of Prosocial Behavior Rating Syst
 
 ## Discussion
 
-
 ## Related Claims
+
+- [SEL programs reduce conduct problems and emotional distress by small amounts](sel-programs-reduce-behavior-problems-distress.md) — the general claim this finding bears on, with the studies behind it
 - [Grade averages rose slightly faster over four semesters in Texas charter middle-grade schools that used the Second Step social-emotional curriculum than in schools of the same system that did not](second-step-improves-gpa-growth.md) — related
 - [Teacher-recorded problem behavior fell faster over four semesters in Texas charter schools that used the Second Step social-emotional curriculum than in schools of the same system that did not, though it had started higher](second-step-reduces-problem-behaviors-longitudinal.md) — related
 - [A growth-mindset-of-personality workshop reduced retaliatory aggression and increased prosocial behavior among urban high school students](personality-mindset-workshop-reduced-aggression.md) — related
 - [Treatment students significantly increased in prosocial behaviors and social responsibility, and were less excluded by peers, while control students decreased in these behaviors.](rd-program-improved-prosocial-behavior-and-social-responsibility.md) — reports the opposite
-- [Training and coaching K-3 teachers in Incredible Years classroom management slightly improved teacher-rated student social competence and prosocial behavior compared with a wait-list](iytcm-improves-social-competence.md) — related
-- [No reliable difference was detected in teacher-rated disruptive behavior or concentration problems when K-3 teachers were trained and coached in Incredible Years classroom management](iytcm-no-effect-disruptive-concentration.md) — related
+- [Training and coaching K-3 teachers in Incredible Years classroom management slightly improved teacher-rated student social competence and prosocial behavior compared with a wait-list](iy-tcm-increased-prosocial-and-social-competence.md) — related
+- [No reliable difference was detected in teacher-rated disruptive behavior or concentration problems when K-3 teachers were trained and coached in Incredible Years classroom management](iy-tcm-no-effect-disruptive-concentration.md) — related

@@ -57,6 +57,21 @@ The authors call the study quasi-experimental: 18 fourth and fifth grade classes
 > "For the three way interactions, there were a significant interactions for both the pretest/posttest, grade, and collaborative/mixed conditions, t(301) = 4.57, p < .05, r = .25"
 -->
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does mixing individual with collaborative work teach more than either alone, and does the order matter?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (4 causal, 1 theoretical, 1 review), `q2`–`q3`, 3 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Olsen 2017 | q3 · causal · r2 | i1 | this claim |
+| [Olsen 2019](https://doi.org/10.1007/s11412-019-09307-0) | q3 · causal · r? | i? | [The combined condition had higher learning gains than individual-only and collaborative-on](combined-condition-higher-gains-grade-four-restricted.md) (supports) |
+| [du Boulay 2021](https://doi.org/10.1007/s40593-020-00198-z) | q2 · theoretical · r2 | i? | [The combined condition had higher learning gains than individual-only and collaborative-on](combined-condition-higher-gains-grade-four-restricted.md) (supports) |
+| [Amante 2026](https://doi.org/10.1007/s11251-025-09764-1) | q3 · causal · r2 | i2 | [An individual-then-collaborative activity structure (I+C) yields better delayed recall tha](ic-structure-better-recall-than-ci-and-individual.md) (supports) |
+| [Kurtz 2025](https://doi.org/10.1007/s11412-025-09454-7) | q2 · review · r2 | i? | [In one reviewed study, students who first collaborate and then complete an activity indivi](collaborate-first-then-individual-more-successful-vrl.md) (qualifies) |
+| [Esther Tan 2021](https://doi.org/10.1007/s11423-021-09963-w) | q2 · causal · r2 | i3; i? | [An individual preparation phase yields significantly more types of cross-links in collabor](wip-significant-types-of-cross-links.md) (qualifies); [An individual preparation phase shows no significant difference on concepts, domains or cr](wip-no-difference-concepts-domains-crosslinks.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
@@ -64,7 +79,6 @@ The authors call the study quasi-experimental: 18 fourth and fifth grade classes
 ## Related Claims
 
 - [The combined condition had higher learning gains than individual-only and collaborative-only conditions, but only among 4th grade students](combined-condition-higher-gains-grade-four-restricted.md) — related
-- [Students learning fractions with an AIED system achieved the best outcomes in a condition mixing individual and collaborative work rather than wholly either mode](combined-individual-collaborative-its-best-outcomes.md) — possibly the same claim (merge candidate)
 - [4th and 5th grade students learning fractions with an ITS show significant learning gains in individual, collaborative, and combined conditions](all-conditions-significant-fractions-its-gains.md) — related
 - [Students in the combined condition tended to make fewer errors and request fewer hints over time than students in individual-only or collaborative-only conditions](combined-condition-fewer-errors-and-hints.md) — related
 - [Elementary students using a collaborative ITS and those using it individually show equivalent learning gains on conceptual fraction test items](collaborative-its-equal-conceptual-gains-elementary.md) — related

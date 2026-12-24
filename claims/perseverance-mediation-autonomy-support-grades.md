@@ -43,8 +43,9 @@ SEM specific indirect-path analysis (Table 3) in the same sample; indirect effec
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interpersonal need supports are strongly positively related to subjective well-being and show small to moderate positive associations with performance](need-supports-wellbeing-and-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Basic psychological needs satisfaction positively predicts intrinsic motivation, which predicts perseverance more strongly than passion](bpn-satisfaction-predicts-intrinsic-motivation.md) — related
 - [Perseverance shows the highest bivariate correlation with academic performance, while autonomy support is not correlated with grades](perseverance-highest-correlation-grades.md) — related
 - [Perceived teacher autonomy support positively predicts students' basic psychological needs satisfaction in college classes](autonomy-support-predicts-bpn-satisfaction-college.md) — related

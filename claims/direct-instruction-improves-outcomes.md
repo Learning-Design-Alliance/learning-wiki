@@ -46,7 +46,7 @@ Quantitative mixed models pooled literature from 1966–2016 on curricula built 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does adopting a scripted Direct Instruction programme raise achievement in schools, and what does it depend on?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (1 quant-synthesis, 1 causal, 1 qualitative, 1 review), `q2`–`q4`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does adopting a scripted Direct Instruction programme raise achievement in schools, and what does it depend on?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **8 distinct studies** (3 causal, 2 review, 1 quant-synthesis, 1 qualitative, 1 associational), `q2`–`q4`, 1 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -54,6 +54,10 @@ Quantitative mixed models pooled literature from 1966–2016 on curricula built 
 | Bruce Thompson 2006 | q2 · causal · r1 | i? | [Milwaukee schools with fully supported Direct Instruction programs (training and coaching)](direct-instruction-gains-depend-on-implementation-support.md) (qualifies) |
 | [Zucker 2021](https://doi.org/10.1080/10409289.2020.1839288) | q2 · qualitative · r? | i? | [Teachers adhered less to scaffolding than to fully scripted curriculum components in two o](scaffolding-lower-adherence-than-scripted-components.md) (qualifies) |
 | Gall 1994 | q2 · review · r2 | i? | [Widely implemented staff development (Madeline Hunter's ITIP) lacks empirical evidence of ](itip-lacks-empirical-evidence-achievement.md) (qualifies) |
+| [Al-Makahleh 2011](https://doi.org/10.5539/ies.v4n4p199) | q2 · causal · r2 | i? | [Prior meta-analytic evidence reported by the article indicates direct instruction succeeds](kinder-meta-analysis-direct-instruction-special-needs.md) (supports) |
+| Lowe 2012 | q2 · causal · r1 | i? | [Year 7 classes given 10 minutes of Direct Instruction at the start of each music lesson ga](di-music-literacy-significant-improvement-year7.md) (qualifies) |
+| [Denton Carolyn A 2012](https://doi.org/10.1177/0022219412442155) | q2 · review · r3 | i? | [Both a scripted direct-instruction program and a more flexible small-group first-grade int](flexible-and-scripted-first-grade-interventions-both-effective.md) (qualifies) |
+| Clarke 2014 | q2 · associational · r2 | i? | [Across nine small groups in a scripted first-grade maths intervention, observed fidelity a](fidelity-quality-null-associations-gains.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

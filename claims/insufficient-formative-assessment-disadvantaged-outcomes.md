@@ -45,4 +45,4 @@ The review reports, citing Rahman et al. (2021), a study working with Year 8 mat
 
 
 ## Related Claims
-- [Effective implementation of formative assessment is hindered by its complexity, summative-assessment pressure, and teachers' negative early experiences](formative-assessment-implementation-barriers.md) — related
+- [Formative assessment is demanding to carry out, and adjusting later teaching from its information is very difficult, one article on secondary mathematics reports](formative-assessment-implementation-barriers.md) — related

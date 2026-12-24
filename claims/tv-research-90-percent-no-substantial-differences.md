@@ -43,8 +43,9 @@ Holmes's doctoral thesis analyzed trends in television research relating to the 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Live and video lectures produce statistically indistinguishable exam performance across the complete clinical medical-exam content](video-live-lectures-equal-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [One biology test showed televised instruction significantly more effective than conventional instruction, with effects uniform across ability groups](tv-biology-test-significantly-more-effective.md) — reports the opposite
 - [In telecast mathematics, high-ability pupils did better with conventional instruction while average-ability pupils did better watching television](tv-math-ability-interaction.md) — a narrower finding that bears on this claim
 - [Live television and television recordings were superior to local instructors in teaching Naval Air Reservists.](tv-instruction-superior-to-local-instructors-naval-reservists.md) — a narrower finding that bears on this claim

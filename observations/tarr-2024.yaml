@@ -1,0 +1,658 @@
+# Tarr & Alicea-Muñoz (2024): a physics senior seminar in which students watched peers'
+# presentations and answered a quiz on them. Read from the arXiv copy (2409.09145v1).
+# 
+# Three designs sit in one short paper, so `family: other` is used: randomised peer-evaluation
+# forms (reflection or control), observational groupings of the same quiz answers by whether
+# the presentation followed each of seven multimedia principles, and a comparison of two
+# semesters. The wiki claim rests on the observational part.
+# 
+# The unit is the graded quiz response (1033 of them, `unit: other`), not the student. Responses
+# from one student or about one presentation are not independent, and the source describes no
+# adjustment for that. The source's "±" beside each d is never defined, so it is not recorded
+# as a standard error.
+
+schema_version: 2
+
+study:
+  key: tarr-2024
+  citation: Tarr, S. W., & Alicea-Muñoz, E. (2024). Reflecting to learn in a physics multimedia communication
+    course. 2024 Physics Education Research Conference Proceedings, 432-437.
+  doi: 10.1119/perc.2024.pr.tarr
+  design:
+    family: other
+    design_detail: Study of two offerings of one course. The peer-evaluation forms (reflection or control)
+      were shuffled and so randomised per student and presentation, which the authors call a randomized
+      control trial. The comparisons by multimedia principle and by prior exposure are observational groupings
+      of the same quiz answers, and the comparison of instruction is between two semesters. The authors
+      name the "observational student data" as a limitation.
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-arxiv-fulltext
+  verification: unverified
+
+appears_in:
+- claim: multimedia-design-principles-improve-learning-overall
+  bearing: qualifies
+  anchor: tarr-alicea-muñoz-2024
+
+evidence_base:
+  unit: other
+  size:
+    value: 1033
+    unit: other
+  additional_sizes:
+  - value: 32
+    unit: participants
+    note: students in the Fall 2023 offering
+  - value: 17
+    unit: participants
+    note: students in the Spring 2024 offering
+  - value: 47
+    unit: items
+    note: quiz questions, one per presentation, behind the 1033 graded responses
+  population:
+    description: Upper-division physics majors at the Georgia Institute of Technology with varied classroom
+      and minimal professional science-communication experience.
+    age: unreported
+  context:
+    setting: A required one-credit senior seminar in oral communication, one 50-minute period a week.
+      Each student gave one 8-minute multimedia presentation and answered questions on classmates’ presentations.
+    counting_unit: The size of 1033 counts graded quiz responses; each student contributes many.
+  arms:
+  - id: reflection-form
+    description: 'After a presentation, the audience member filled in the treatment peer-evaluation form,
+      which prompts critical reflection: evaluate the content and quality, list two content items learned
+      or presented well and two techniques that added to the quality.'
+    elements:
+    - term: critical reflection prompt in a peer evaluation
+      anchors:
+      - elements/peer-assessment
+    delivery:
+      grouping: individual
+      basis: stated
+  - id: control-form
+    description: 'After a presentation, the audience member filled in the control form: rate audibility
+      and legibility, and briefly describe past experience and engagement with the topic. Designed to
+      avoid reflection on the content.'
+    delivery:
+      grouping: individual
+      basis: stated
+  - id: prior-exposure
+    description: Quiz answers by students who said they had met the presentation topic before (for example
+      a college course, internship or self study).
+  - id: no-prior-exposure
+    description: Quiz answers by students who reported no earlier exposure to the topic.
+  - id: coherence-followed
+    description: 'Quiz answers about presentations judged to follow the Coherence principle: the presentation
+      omits extraneous, seductive details.'
+    size:
+      value: 362
+      unit: other
+    elements:
+    - term: Coherence principle
+      anchors:
+      - principles/coherence
+  - id: coherence-not-followed
+    description: Quiz answers about presentations judged not to follow the Coherence principle.
+    size:
+      value: 671
+      unit: other
+  - id: signaling-followed
+    description: 'Quiz answers about presentations judged to follow the Signaling principle: the presentation
+      visually guides learners through the content organization.'
+    size:
+      value: 251
+      unit: other
+    elements:
+    - term: Signaling principle
+      anchors:
+      - principles/signaling
+  - id: signaling-not-followed
+    description: Quiz answers about presentations judged not to follow the Signaling principle.
+    size:
+      value: 782
+      unit: other
+  - id: redundancy-followed
+    description: 'Quiz answers about presentations judged to follow the Redundancy principle: the presentation
+      avoids text that is redundant with narration or images.'
+    size:
+      value: 376
+      unit: other
+    elements:
+    - term: Redundancy principle
+      anchors:
+      - principles/redundancy
+  - id: redundancy-not-followed
+    description: Quiz answers about presentations judged not to follow the Redundancy principle.
+    size:
+      value: 657
+      unit: other
+  - id: spatial-contiguity-followed
+    description: 'Quiz answers about presentations judged to follow the Spatial Contiguity principle:
+      the presentation places corresponding slide contents near each other.'
+    size:
+      value: 811
+      unit: other
+    elements:
+    - term: Spatial Contiguity principle
+      anchors:
+      - principles/contiguity
+  - id: spatial-contiguity-not-followed
+    description: Quiz answers about presentations judged not to follow the Spatial Contiguity principle.
+    size:
+      value: 222
+      unit: other
+  - id: modality-followed
+    description: 'Quiz answers about presentations judged to follow the Modality principle: the presentation
+      complements graphics with narration, not blocks of text.'
+    size:
+      value: 580
+      unit: other
+    elements:
+    - term: Modality principle
+      anchors:
+      - principles/modality
+  - id: modality-not-followed
+    description: Quiz answers about presentations judged not to follow the Modality principle.
+    size:
+      value: 453
+      unit: other
+  - id: personalization-followed
+    description: 'Quiz answers about presentations judged to follow the Personalization principle: the
+      presentation uses a conversational, informal style.'
+    size:
+      value: 618
+      unit: other
+    elements:
+    - term: Personalization principle
+      anchors:
+      - principles/personalization
+  - id: personalization-not-followed
+    description: Quiz answers about presentations judged not to follow the Personalization principle.
+    size:
+      value: 415
+      unit: other
+  - id: embodiment-followed
+    description: 'Quiz answers about presentations judged to follow the Embodiment principle: the presentation
+      augments instruction with dynamic, physical expression.'
+    size:
+      value: 638
+      unit: other
+  - id: embodiment-not-followed
+    description: Quiz answers about presentations judged not to follow the Embodiment principle.
+    size:
+      value: 395
+      unit: other
+  - id: spring-2024-instruction
+    description: 'Spring 2024 class: brief instruction in weeks 1 to 4 (a discussion of presentation skills,
+      then three weeks of in-class workshops with checkpoint assignments) before presentations began.'
+    size:
+      value: 17
+      unit: participants
+    dose:
+      amount: 4
+      unit: weeks
+  - id: fall-2023-no-instruction
+    description: 'Fall 2023 class: no presentation instruction; taught by a different instructor.'
+    size:
+      value: 32
+      unit: participants
+
+comparisons:
+- id: reflection-vs-control-form
+  kind: between-groups
+  index_arm: reflection-form
+  reference_arm: control-form
+  description: Forms were shuffled before being handed out, so each student got one or the other at random
+    for each presentation. The unit is the quiz answer.
+- id: prior-exposure-vs-none
+  kind: between-groups
+  index_arm: prior-exposure
+  reference_arm: no-prior-exposure
+  description: 'Observational: answers grouped by self-reported exposure to the topic.'
+- id: coherence-followed-vs-not
+  kind: between-groups
+  index_arm: coherence-followed
+  reference_arm: coherence-not-followed
+  description: 'Observational: answers grouped by whether the presentation followed the Coherence principle.
+    Presenters chose how to present and were not told about the principles.'
+- id: signaling-followed-vs-not
+  kind: between-groups
+  index_arm: signaling-followed
+  reference_arm: signaling-not-followed
+  description: 'Observational: answers grouped by whether the presentation followed the Signaling principle.
+    Presenters chose how to present and were not told about the principles.'
+- id: redundancy-followed-vs-not
+  kind: between-groups
+  index_arm: redundancy-followed
+  reference_arm: redundancy-not-followed
+  description: 'Observational: answers grouped by whether the presentation followed the Redundancy principle.
+    Presenters chose how to present and were not told about the principles.'
+- id: spatial-contiguity-followed-vs-not
+  kind: between-groups
+  index_arm: spatial-contiguity-followed
+  reference_arm: spatial-contiguity-not-followed
+  description: 'Observational: answers grouped by whether the presentation followed the Spatial Contiguity
+    principle. Presenters chose how to present and were not told about the principles.'
+- id: modality-followed-vs-not
+  kind: between-groups
+  index_arm: modality-followed
+  reference_arm: modality-not-followed
+  description: 'Observational: answers grouped by whether the presentation followed the Modality principle.
+    Presenters chose how to present and were not told about the principles.'
+- id: personalization-followed-vs-not
+  kind: between-groups
+  index_arm: personalization-followed
+  reference_arm: personalization-not-followed
+  description: 'Observational: answers grouped by whether the presentation followed the Personalization
+    principle. Presenters chose how to present and were not told about the principles.'
+- id: embodiment-followed-vs-not
+  kind: between-groups
+  index_arm: embodiment-followed
+  reference_arm: embodiment-not-followed
+  description: 'Observational: answers grouped by whether the presentation followed the Embodiment principle.
+    Presenters chose how to present and were not told about the principles.'
+- id: instruction-vs-none
+  kind: historical
+  index_arm: spring-2024-instruction
+  reference_arm: fall-2023-no-instruction
+  description: Two consecutive semesters with different instructors; students were not assigned to them.
+
+observations:
+- id: reflection-quiz-d
+  sample:
+    value: 1033
+    unit: other
+  comparison_ref: reflection-vs-control-form
+  outcome:
+    construct: Retention and transfer of the content of peers’ presentations
+    source_language: quiz performance
+    measure: One question per presentation on a short end-of-class quiz, written by the presenter and
+      vetted by the instructor, answered by audience members
+    scale: each answer scored 0, 0.5 or 1
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the same class period as the presentation
+  result:
+    measure_type: cohens_d
+    estimate: 0.003
+    p_value: '0.47'
+    descriptives: d = 0.003 ± 0.062 as printed
+    interpretation: No detectable effect of the reflection prompt.
+    note: The source prints a "±" figure beside each d and does not say what it is, so it is kept in descriptives
+      and not recorded as a standard error.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: We did not observe a statistically significant effect due to the critical reflection ac-
+    tivity (Cohen’s d = 0.003 ± 0.062, p = 0.47).
+  source_location: Section III.B
+- id: prior-exposure-quiz-d
+  sample:
+    value: 1033
+    unit: other
+  comparison_ref: prior-exposure-vs-none
+  outcome:
+    construct: Retention and transfer of the content of peers’ presentations
+    source_language: quiz performance
+    measure: One question per presentation on a short end-of-class quiz, written by the presenter and
+      vetted by the instructor, answered by audience members
+    scale: each answer scored 0, 0.5 or 1
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the same class period as the presentation
+  result:
+    measure_type: cohens_d
+    estimate: 0.31
+    p_value: <0.001
+    descriptives: d = 0.31 ± 0.06 as printed
+    note: The source prints a "±" figure beside each d and does not say what it is, so it is kept in descriptives
+      and not recorded as a standard error.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: moderately outperformed students who indicated none, with high statistical significance
+    (d = 0.31 ± 0.06, p < 0.001).
+  source_location: Section III.B
+- id: coherence-quiz-d
+  sample:
+    value: 1033
+    unit: other
+  comparison_ref: coherence-followed-vs-not
+  outcome:
+    construct: Retention and transfer of the content of peers’ presentations
+    source_language: quiz performance
+    measure: One question per presentation on a short end-of-class quiz, written by the presenter and
+      vetted by the instructor, answered by audience members
+    scale: each answer scored 0, 0.5 or 1
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the same class period as the presentation
+  result:
+    measure_type: cohens_d
+    estimate: 0.14
+    p_value: <0.05
+    descriptives: 362 answers on presentations that followed the principle, 671 on ones that did not;
+      d = 0.14 ± 0.07 as printed; median from the established literature 0.86
+    note: The source prints a "±" figure beside each d and does not say what it is, so it is kept in descriptives
+      and not recorded as a standard error.
+  moderators:
+    reported: []
+    candidate:
+    - Presentations were not assigned to follow a principle, so topic and presenter could explain the
+      difference.
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Adherence was rated by the authors; no interrater agreement is reported yet.
+  source_quote: 'Coherence (Co): Omit extraneous, seductive details. 671 362 0.14∗ ± 0.07 0.86'
+  source_location: Table I
+- id: signaling-quiz-d
+  sample:
+    value: 1033
+    unit: other
+  comparison_ref: signaling-followed-vs-not
+  outcome:
+    construct: Retention and transfer of the content of peers’ presentations
+    source_language: quiz performance
+    measure: One question per presentation on a short end-of-class quiz, written by the presenter and
+      vetted by the instructor, answered by audience members
+    scale: each answer scored 0, 0.5 or 1
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the same class period as the presentation
+  result:
+    measure_type: cohens_d
+    estimate: 0.13
+    descriptives: 251 answers on presentations that followed the principle, 782 on ones that did not;
+      d = 0.13 ± 0.07 as printed; median from the established literature 0.70
+    note: The source prints a "±" figure beside each d and does not say what it is, so it is kept in descriptives
+      and not recorded as a standard error.
+    interpretation: Printed without a significance mark (p < 0.05 or below is starred).
+  moderators:
+    reported: []
+    candidate:
+    - Presentations were not assigned to follow a principle, so topic and presenter could explain the
+      difference.
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Adherence was rated by the authors; no interrater agreement is reported yet.
+  source_quote: 'Signaling (Sg): Visually guide learners through content organization. 782 251 0.13 ±
+    0.07 0.70'
+  source_location: Table I
+- id: redundancy-quiz-d
+  sample:
+    value: 1033
+    unit: other
+  comparison_ref: redundancy-followed-vs-not
+  outcome:
+    construct: Retention and transfer of the content of peers’ presentations
+    source_language: quiz performance
+    measure: One question per presentation on a short end-of-class quiz, written by the presenter and
+      vetted by the instructor, answered by audience members
+    scale: each answer scored 0, 0.5 or 1
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the same class period as the presentation
+  result:
+    measure_type: cohens_d
+    estimate: -0.25
+    p_value: <0.001
+    descriptives: 376 answers on presentations that followed the principle, 657 on ones that did not;
+      d = −0.25 ± 0.06 as printed; median from the established literature 0.72
+    note: The source prints a "±" figure beside each d and does not say what it is, so it is kept in descriptives
+      and not recorded as a standard error.
+    interpretation: Answers were worse on presentations that followed the principle.
+  moderators:
+    reported: []
+    candidate:
+    - Presentations were not assigned to follow a principle, so topic and presenter could explain the
+      difference.
+    - The authors suggest the unfamiliar, high-load topics may make redundant on-screen text helpful.
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Adherence was rated by the authors; no interrater agreement is reported yet.
+  source_quote: 'Redundancy (Re): Avoid text that is redundant with narration or images. 657 376 −0.25∗∗∗
+    ± 0.06 0.72'
+  source_location: Table I
+- id: spatial-contiguity-quiz-d
+  sample:
+    value: 1033
+    unit: other
+  comparison_ref: spatial-contiguity-followed-vs-not
+  outcome:
+    construct: Retention and transfer of the content of peers’ presentations
+    source_language: quiz performance
+    measure: One question per presentation on a short end-of-class quiz, written by the presenter and
+      vetted by the instructor, answered by audience members
+    scale: each answer scored 0, 0.5 or 1
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the same class period as the presentation
+  result:
+    measure_type: cohens_d
+    estimate: -0.22
+    p_value: <0.01
+    descriptives: 811 answers on presentations that followed the principle, 222 on ones that did not;
+      d = −0.22 ± 0.08 as printed; median from the established literature 0.82
+    note: The source prints a "±" figure beside each d and does not say what it is, so it is kept in descriptives
+      and not recorded as a standard error.
+    interpretation: Answers were worse on presentations that followed the principle.
+  moderators:
+    reported: []
+    candidate:
+    - Presentations were not assigned to follow a principle, so topic and presenter could explain the
+      difference.
+    - The authors suggest the large lecture-hall screen, or the ambiguous definition of the principle.
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Adherence was rated by the authors; no interrater agreement is reported yet.
+  source_quote: 'Spatial Contiguity (SpCt): Place corresponding slide contents near each other. 222 811
+    −0.22∗∗ ± 0.08 0.82'
+  source_location: Table I
+- id: modality-quiz-d
+  sample:
+    value: 1033
+    unit: other
+  comparison_ref: modality-followed-vs-not
+  outcome:
+    construct: Retention and transfer of the content of peers’ presentations
+    source_language: quiz performance
+    measure: One question per presentation on a short end-of-class quiz, written by the presenter and
+      vetted by the instructor, answered by audience members
+    scale: each answer scored 0, 0.5 or 1
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the same class period as the presentation
+  result:
+    measure_type: cohens_d
+    estimate: 0.03
+    descriptives: 580 answers on presentations that followed the principle, 453 on ones that did not;
+      d = 0.030 ± 0.063 as printed; median from the established literature 1.00
+    note: The source prints a "±" figure beside each d and does not say what it is, so it is kept in descriptives
+      and not recorded as a standard error.
+    interpretation: Printed without a significance mark (p < 0.05 or below is starred).
+  moderators:
+    reported: []
+    candidate:
+    - Presentations were not assigned to follow a principle, so topic and presenter could explain the
+      difference.
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Adherence was rated by the authors; no interrater agreement is reported yet.
+  source_quote: 'Modality (Md): Complement graphics with narration, not blocks of text. 453 580 0.030
+    ± 0.063 1.00'
+  source_location: Table I
+- id: personalization-quiz-d
+  sample:
+    value: 1033
+    unit: other
+  comparison_ref: personalization-followed-vs-not
+  outcome:
+    construct: Retention and transfer of the content of peers’ presentations
+    source_language: quiz performance
+    measure: One question per presentation on a short end-of-class quiz, written by the presenter and
+      vetted by the instructor, answered by audience members
+    scale: each answer scored 0, 0.5 or 1
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the same class period as the presentation
+  result:
+    measure_type: cohens_d
+    estimate: 0.53
+    p_value: <0.001
+    descriptives: 618 answers on presentations that followed the principle, 415 on ones that did not;
+      d = 0.53 ± 0.06 as printed; median from the established literature 1.00
+    note: The source prints a "±" figure beside each d and does not say what it is, so it is kept in descriptives
+      and not recorded as a standard error.
+  moderators:
+    reported: []
+    candidate:
+    - Presentations were not assigned to follow a principle, so topic and presenter could explain the
+      difference.
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Adherence was rated by the authors; no interrater agreement is reported yet.
+  source_quote: 'Personalization (Pn): Use a conversational, informal style. 415 618 0.53∗∗∗ ± 0.06 1.00'
+  source_location: Table I
+- id: embodiment-quiz-d
+  sample:
+    value: 1033
+    unit: other
+  comparison_ref: embodiment-followed-vs-not
+  outcome:
+    construct: Retention and transfer of the content of peers’ presentations
+    source_language: quiz performance
+    measure: One question per presentation on a short end-of-class quiz, written by the presenter and
+      vetted by the instructor, answered by audience members
+    scale: each answer scored 0, 0.5 or 1
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the same class period as the presentation
+  result:
+    measure_type: cohens_d
+    estimate: 0.014
+    descriptives: 638 answers on presentations that followed the principle, 395 on ones that did not;
+      d = 0.014 ± 0.064 as printed; median from the established literature 0.58
+    note: The source prints a "±" figure beside each d and does not say what it is, so it is kept in descriptives
+      and not recorded as a standard error.
+    interpretation: Printed without a significance mark (p < 0.05 or below is starred).
+  moderators:
+    reported: []
+    candidate:
+    - Presentations were not assigned to follow a principle, so topic and presenter could explain the
+      difference.
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Adherence was rated by the authors; no interrater agreement is reported yet.
+  source_quote: 'Embodiment (Em): Augment instruction with dynamic, physical expression. 395 638 0.014
+    ± 0.064 0.58'
+  source_location: Table I
+- id: instruction-presentation-quality-d
+  comparison_ref: instruction-vs-none
+  outcome:
+    construct: Quality of the student’s own multimedia presentation
+    source_language: presentation quality
+    measure: Number of the seven accessible multimedia principles the 8-minute presentation followed,
+      rated by the authors
+    scale: 0-7 principles
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: at the student’s one presentation during the semester
+  result:
+    measure_type: cohens_d
+    estimate: 0.11
+    p_value: '0.38'
+    statistic: one-sided Mann-Whitney U, z = −0.30
+    descriptives: Fall 2023 mean 3.5 (SD 1.7), Spring 2024 mean 3.6 (SD 1.5); d = 0.11 ± 0.30 as printed
+    interpretation: The authors call the effect inconclusive.
+    note: The p-value is from the Mann-Whitney test, not from d. The source prints a "±" figure beside
+      each d and does not say what it is, so it is kept in descriptives and not recorded as a standard
+      error.
+  moderators:
+    reported: []
+    candidate:
+    - The classes had different instructors and may have differed at the start.
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The combined number of presentations analysed is not printed; the class sizes are
+    32 and 17.
+  source_quote: we found the instruction to have an inconclusive effect on presentation quality (d = 0.11
+    ± 0.30).
+  source_location: Section III.A
+
+not_yet_extracted:
+- 'Spearman correlations between presentation quality and the number of forms completed before presenting:
+  Fall 2023 control −0.10 (p = 0.60) and treatment −0.26 (p = 0.15); Spring 2024 control −0.51 (p = 0.04)
+  and treatment −0.52 (p = 0.03).'
+- 'Spearman correlation between the number of principles followed and the mean question score: 0.17 ±
+  0.14, p = 0.24.'
+- Per-principle effect of instruction on principle use (Figure 2), shown only in a figure.

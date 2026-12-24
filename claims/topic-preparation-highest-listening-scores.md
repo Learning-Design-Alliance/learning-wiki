@@ -48,5 +48,7 @@ Problems in the article itself, found on checking this page against it: The arti
 - [Oral Language](../learner-variables/oral-language.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Advance organizers aided learning in a 1980 meta-analysis, but activating prior topic knowledge did not improve primary pupils' text comprehension in one experiment](activation-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Hearing a listening text twice, with question preview, gave higher comprehension scores than previewing questions alone, though the article is inconsistent on whether the difference was significant](repetition-versus-previewing-listening.md) — related
 - [High school English learners understood listening texts better after first-language topic preparation or a second hearing than after one unsupported hearing, while previewing the questions alone made no reliable difference](listening-support-omnibus-anova-significant.md) — possibly the same claim (merge candidate)

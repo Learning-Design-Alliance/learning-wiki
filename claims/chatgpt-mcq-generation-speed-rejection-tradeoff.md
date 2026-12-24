@@ -44,8 +44,9 @@ Blinded panel assessment of ChatGPT 4.0 output across three sessions (~30 min to
 
 ## Discussion
 
-
 ## Related Claims
+
+- [AI-generated assessment items frequently need faculty correction, supporting AI as a draft generator within quality assurance](genai-assessment-items-draft-generator-quality-assurance.md) — the general claim this finding bears on, with the studies behind it
 - [ChatGPT-generated and educator-generated MCQs show no statistically significant difference in difficulty index in a real dental exam](chatgpt-educator-mcq-no-difficulty-difference.md) — related
 - [ChatGPT-generated and educator-generated MCQs show no statistically significant difference in discriminative index in a real dental exam](chatgpt-educator-mcq-no-discrimination-difference.md) — related
 - [In the one human-versus-LLM comparison a review found, human-written MCQs scored higher overall than ChatGPT-generated ones (30 versus 20 of 50), while the AI was far faster](humans-outperform-chatgpt-mcq-quality.md) — possibly the same claim (merge candidate)

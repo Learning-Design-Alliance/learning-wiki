@@ -43,8 +43,9 @@ Isomorphic-pair comparison in the large-N assessment of generalized structural r
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Framing formal logical problems in primary knowledge contexts makes learners more efficient, more motivated, more confident and lowers cognitive load compared with secondary knowledge framing](primary-knowledge-framing-efficiency-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Students interpret an unfamiliar ratio more successfully in a familiar paint context than in an abstract electric-charge doorknob context](quantification-context-abstraction-paint-doorknob.md) — reports the opposite
 - [Decimal and fractional values reduce correct ratio reasoning compared with whole numbers on otherwise identical items](numerical-complexity-decimals-impair-ratio-reasoning.md) — related
 - [The presence of even a single symbolic variable presents a significant obstacle to engineering students' algebraic reasoning, and symbolizing of proportional verbal statements shows no improvement after one semester of mechanics](single-variable-symbolizing-obstacle-introductory-physics.md) — related

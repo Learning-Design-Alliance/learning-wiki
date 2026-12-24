@@ -43,7 +43,8 @@ Single RCT (Walsh et al., colonoscopy simulation, 30 medical students) contribut
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback timing and frequency do not significantly affect CPR skill retention: overall follow-up scores did not differ among concurrent-100%, concurrent-50%, terminal-100%, and terminal-50% groups](feedback-timing-frequency-no-effect-cpr-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Mental practice shows no effect on movement duration, and feedback timing shows no significant effect on post-acquisition or retention performance, though one small trial favoured terminal feedback on a transfer test](movement-duration-and-feedback-null-findings.md) — related
 - [During practice sessions, concurrent feedback produced significantly higher CPR performance than terminal feedback, but this advantage did not carry over to retention tests](concurrent-feedback-superior-during-practice-only.md) — reports the opposite

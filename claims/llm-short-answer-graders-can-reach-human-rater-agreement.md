@@ -63,7 +63,7 @@ A shipped LLM grading prompt scored public, teacher-graded corpora, and its agre
 - [Pooling repeated LLM grades does not improve agreement on short answers.](pooling-repeated-llm-grades-does-not-improve-agreement.md) — one of the four attempts that detected no change in the residual gap
 - [Graded exemplars shift an LLM grader by the level they are marked at.](graded-exemplars-shift-an-llm-grader-by-the-level-they-are-marked-at.md) — another, and the one that separates calibration from agreement
 - [Peer feedback accuracy depends on expertise.](peer-feedback-accuracy-depends-on-expertise.md) — the same question about human raters
-- [LLM grading performance relative to human graders is mixed: comparable in 12 reviewed cases, worse in 11, with the strongest alignment on short, straightforward tasks](llm-grading-mixed-against-human-raters.md) — related
+- [In a review of 42 studies, generative AI graded comparably to humans in 12 comparisons and worse in 11](llm-grading-mixed-against-human-raters.md) — related
 - [Out-of-the-box LLMs agree with human essay grades far less than human raters agree with each other](llm-essay-scoring-weak-human-agreement.md) — a narrower finding that bears on this claim
 - [In a simulation with six synthetic learners, an LLM tutor's per-answer mastery evidence correlated with set mastery at r = 0.68 pooled, but only r ≈ 0.15 within the weak tier, making it least reliable for low-ability learners](collearn-observation-function-within-tier-reliability.md) — related
 - [Held-out grading criteria create an informational asymmetry between the LLM evaluator and the student](freetext-held-out-criteria-informational-asymmetry.md) — related

@@ -43,8 +43,9 @@ Quasi-experiment at two Banda Aceh elementary schools: 51 students taught with P
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In controlled studies from Turkish theses, students taught through context-based learning achieve more than control groups (g = 0.97)](cbl-positive-overall-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [For students with intermediate and low initial mathematics ability, PMRI and conventional learning showed no significant difference in achievement of mathematics reasoning ability](pmri-no-difference-intermediate-low-ability.md) — related
 - [Metacognitive teaching-learning produced higher MLTA post-test scores and N-gain than conventional teaching among medium-MPK students, but not among low-MPK students or the total sample](mtl-better-mlta-medium-mpk-only.md) — related
 - [Students' answers to a shaded-region fraction problem improved in quality after PMRI-based learning with concrete objects](pmri-qualitative-answer-improvement-shaded-region.md) — a narrower finding that bears on this claim

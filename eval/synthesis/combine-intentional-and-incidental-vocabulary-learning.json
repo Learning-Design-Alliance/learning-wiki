@@ -63,6 +63,38 @@
         [
           "involvement-load-tasks-improve-word-retention",
           "+"
+        ],
+        [
+          "marginal-l1-glosses-improve-fill-in-blank-vocabulary",
+          "+"
+        ],
+        [
+          "marginal-l1-glosses-translation-test-effects",
+          "+"
+        ],
+        [
+          "marginal-glosses-most-beneficial-task",
+          "+"
+        ],
+        [
+          "multimedia-glosses-improve-efl-vocabulary-acquisition",
+          "+"
+        ],
+        [
+          "multimedia-glosses-improve-efl-vocabulary-retention",
+          "+"
+        ],
+        [
+          "gloss-gains-not-maintained-three-weeks",
+          "~"
+        ],
+        [
+          "giver-group-best-fill-in-blank-posttests",
+          "~"
+        ],
+        [
+          "multimodal-glosses-improve-incidental-vocabulary-learning",
+          "+"
         ]
       ]
     },
@@ -136,6 +168,168 @@
         ],
         [
           "task-essentialness-goal-directed-vocabulary-retention",
+          "~"
+        ],
+        [
+          "recurrence-frequency-aids-vocabulary-learning",
+          "+"
+        ],
+        [
+          "five-encounters-threshold-collocation-form",
+          "+"
+        ],
+        [
+          "exposure-frequency-strongest-predictor-vocabulary-learning",
+          "+"
+        ],
+        [
+          "eight-encounters-form-meaning-recognition-exceed-recall",
+          "~"
+        ],
+        [
+          "per-exposure-gains-decrease",
+          "~"
+        ],
+        [
+          "no-linear-trend-two-versus-eight-exposures",
+          "~"
+        ],
+        [
+          "diverse-contexts-speed-word-identification",
+          "+"
+        ],
+        [
+          "svas-spaced-listening-outperforms-comparison-end-of-experiment",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "intentional-beats-incidental-vocabulary-gains",
+      "question": "In a second language, does teaching words directly give more words than leaving learners to pick them up in context?",
+      "members": [
+        [
+          "intentional-immediate-retention-advantage-hypertext-gloss",
+          "+"
+        ],
+        [
+          "delayed-retention-no-significant-difference-incidental-ahead",
+          "~"
+        ],
+        [
+          "intentional-learning-retention-collocations",
+          "+"
+        ],
+        [
+          "intentional-learning-new-collocations",
+          "+"
+        ],
+        [
+          "incidental-vocabulary-retained-intentional-forgotten",
+          "~"
+        ],
+        [
+          "incidental-reading-enables-productive-word-use",
+          "-"
+        ],
+        [
+          "explicit-fs-teaching-beats-coursebook-only",
+          "+"
+        ],
+        [
+          "explicit-instruction-intentional-learning-improve-vocabulary-reception",
+          "+"
+        ],
+        [
+          "structural-method-outperforms-contextual-posttest-vocabulary",
+          "~"
+        ],
+        [
+          "fom-outperforms-fofs-vocabulary-posttest",
+          "-"
+        ],
+        [
+          "incidental-vocabulary-acquisition-more-powerful-than-intentional",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "incidental-vocabulary-exposure-limited",
+      "question": "Do learners acquire second-language vocabulary from reading and other meaning-focused input without deliberate study, and how much?",
+      "members": [
+        [
+          "vocabulary-knowledge-grows-incrementally-with-repeated-encounters-in-varied-contexts",
+          "+"
+        ],
+        [
+          "exposure-frequency-predicts-incidental-gains",
+          "+"
+        ],
+        [
+          "incidental-acquisition-rate-3-of-20-words",
+          "+"
+        ],
+        [
+          "incidental-reading-vocabulary-acquisition-slow-unpredictable",
+          "+"
+        ],
+        [
+          "l2-extensive-reading-beats-decontextualized-vocabulary-exercises",
+          "+"
+        ],
+        [
+          "extensive-reading-produces-vocabulary-gains-efl",
+          "+"
+        ],
+        [
+          "little-decay-three-month-delayed-posttest-extensive-reading",
+          "+"
+        ],
+        [
+          "incidental-vocabulary-learning-through-reading-for-meaning",
+          "+"
+        ],
+        [
+          "extensive-reading-large-effect-vocabulary-group-contrasts",
+          "~"
+        ],
+        [
+          "single-novel-reading-incidental-vocabulary-gains",
+          "+"
+        ],
+        [
+          "incidental-vocabulary-gains-all-three-modes-most-not-learned",
+          "+"
+        ],
+        [
+          "one-exposure-context-learning-probability-extrapolation",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "reading-versus-listening-incidental-vocabulary-gains",
+      "question": "Does a learner who listens to a text, or reads while listening, lose anything against reading it?",
+      "members": [
+        [
+          "spoken-input-incidental-l2-word-learning-large-gains",
+          "+"
+        ],
+        [
+          "spoken-written-beats-spoken-only-not-written-only",
+          "~"
+        ],
+        [
+          "repeated-listening-improves-oral-reading-fluency",
+          "~"
+        ],
+        [
+          "listening-only-harder-than-reading-modes",
+          "-"
+        ],
+        [
+          "reading-while-listening-beats-reading-only-collocations",
           "~"
         ]
       ]

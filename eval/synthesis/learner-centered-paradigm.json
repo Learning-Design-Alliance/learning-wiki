@@ -89,6 +89,46 @@
         [
           "pacing-calendars-standardized-assessments-impediments",
           "+"
+        ],
+        [
+          "learner-controlled-homework-comparable-exam-performance",
+          "~"
+        ],
+        [
+          "learner-control-improves-transfer-animated-instruction",
+          "+"
+        ],
+        [
+          "pacing-control-video-model-understanding",
+          "+"
+        ],
+        [
+          "learner-control-no-retention-benefit",
+          "~"
+        ],
+        [
+          "learner-control-pace-versus-pedagogical",
+          "~"
+        ],
+        [
+          "participant-computer-controller-no-recall-difference",
+          "~"
+        ],
+        [
+          "design-moderators-unadjusted-only-hypothesis-generating",
+          "~"
+        ],
+        [
+          "guiding-questions-and-video-control-improve-learning",
+          "+"
+        ],
+        [
+          "system-pacing-beats-self-pacing-with-narration",
+          "-"
+        ],
+        [
+          "navigation-features-no-learning-benefit-controlled-time",
+          "~"
         ]
       ]
     },
@@ -214,6 +254,38 @@
         ],
         [
           "conscientiousness-moderates-difficulty-enjoyment-adaptive-its",
+          "~"
+        ],
+        [
+          "adaptive-tutorial-dialogues-effect-size-069",
+          "+"
+        ],
+        [
+          "its-vs-non-intelligent-ts-mitigated",
+          "~"
+        ],
+        [
+          "learner-adapted-format-higher-gains",
+          "+"
+        ],
+        [
+          "arts-outperforms-standard-instruction-multiplication",
+          "+"
+        ],
+        [
+          "aee-knowledge-effect-not-significant",
+          "~"
+        ],
+        [
+          "adaptive-teaching-delayed-learning-benefit",
+          "~"
+        ],
+        [
+          "adaptive-system-small-nonsignificant-algebra-posttest-effect",
+          "-"
+        ],
+        [
+          "system-control-not-superior-transfer",
           "~"
         ]
       ]

@@ -45,5 +45,5 @@ Editorial exposition of the tau-equivalent model grounding. The article states t
 Problems in the article itself, found on checking this page against it: The article's worked example (reliability 0.80 squared, giving 0.36 error variance) cannot be right: a reliability coefficient is not squared, so error variance is 0.20. The claim resting on it is marked remove although it quotes the article correctly.
 
 ## Related Claims
-- [Cronbach's alpha does not generally indicate the reliability of knowledge tests because knowledge is a heterogeneous construct](alpha-not-reliability-knowledge-tests.md) — related
+- [A commentary argues that a low Cronbach's alpha on a test of heterogeneous knowledge need not mean high measurement error](alpha-not-reliability-knowledge-tests.md) — related
 - [A low alpha does not necessarily indicate high content validity, because reliability and validity can both be high](low-alpha-not-evidence-of-content-validity.md) — related

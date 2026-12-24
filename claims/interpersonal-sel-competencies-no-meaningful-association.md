@@ -43,11 +43,12 @@ Bivariate MSEMs (Model 1) tested all five CASEL competencies against Year 7 read
 
 ## Discussion
 
-
 ## Learner Variables
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Social competence is positively and externalizing problems negatively prospectively related to academic achievement](social-competence-positive-externalizing-negative-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Self-Awareness and Self-Management explain largely shared (overlapping) variance in Year 7 reading and numeracy](self-awareness-self-management-shared-variance.md) — related
 - [Positive preschool interpersonal relationships predict kindergarten academic achievement controlling for initial achievement](preschool-relationships-predict-kindergarten-achievement.md) — reports the opposite
 - [Self-reported Self-Awareness and Self-Management in Year 6 remain significantly and positively associated with Year 7 reading and numeracy after controlling for Year 5 achievement and sociodemographic covariates](sel-competencies-predict-attainment-covariate-adjusted.md) — related

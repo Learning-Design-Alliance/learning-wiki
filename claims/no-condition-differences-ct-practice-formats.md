@@ -62,8 +62,13 @@ Mixed ANOVA on transfer items (N = 155, immediate to 3-week delayed posttest) pr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Worked examples show positive average effects on learning, but findings about their effects on transfer are mixed and depend on specific instructional practices](worked-example-transfer-effects-inconclusive.md) — the general claim this finding bears on, with the studies behind it
+
+- [Comparing incorrect with correct examples can improve understanding more than studying correct examples only, as in one experiment on decimals](erroneous-examples-build-conceptual-knowledge.md) — the general claim this finding bears on, with the studies behind it
+
+- [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](worked-examples-with-practice-improve-transfer.md) — the general claim this finding bears on, with the studies behind it
 
 - [Explicit CT instruction combined with practice improves students' unbiased reasoning on instructed and practiced heuristics-and-biases items from pretest to immediate posttest](ct-instruction-practice-improves-unbiased-reasoning.md)
 - [Students who solved practice problems reported less mental effort than students who studied contrasting or erroneous examples, contrary to the worked-example effect](practice-problems-lower-mental-effort.md)

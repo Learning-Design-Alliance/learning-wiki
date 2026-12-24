@@ -44,8 +44,9 @@ Random-effects meta-analysis (Hedges g) of studies coded for task progression; T
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Increasing-difficulty training benefited transfer when difficulty increased adaptively but cost transfer when increased in fixed steps](id-adaptive-benefit-fixed-cost.md) — the general claim this finding bears on, with the studies behind it
 - [For learners with low prior knowledge, adaptable scaffolding shows the worst effects, while non-personalized scaffolding with adaptable task progression is descriptively most beneficial](low-prior-knowledge-personalization-patterns.md) — related
 - [Most simulation-based learning studies that describe their support do not personalize scaffolding or task progression](most-studies-lack-personalization.md) — related
 - [Fully adaptable learning environments are significantly less beneficial than non-personalized environments](fully-adaptable-environments-less-beneficial.md) — related

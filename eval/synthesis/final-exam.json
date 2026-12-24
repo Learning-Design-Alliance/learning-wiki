@@ -63,6 +63,14 @@
         [
           "closed-book-versions-of-quizzes-and-concept-maps-outperform-open-book-versions",
           "~"
+        ],
+        [
+          "student-prepared-aids-beat-instructor-aids-and-open-textbook",
+          "~"
+        ],
+        [
+          "student-prepared-aids-not-significantly-better-than-no-aids",
+          "~"
         ]
       ]
     }

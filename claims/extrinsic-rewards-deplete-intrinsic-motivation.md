@@ -64,4 +64,4 @@ The review reports, citing Deci et al. (1999), that "using extrinsic rewards dep
 - [Overreliance on extrinsic rewards may diminish intrinsic interest, known as the overjustification effect](overreliance-extrinsic-rewards-undermines-intrinsic-motivation.md) — possibly the same claim (merge candidate)
 - [Detrimental effects of extrinsic rewards on strategy use persist after rewards are removed](reward-induced-strategy-effects-persist-without-rewards.md) — related
 - [Functionally superfluous extrinsic incentives undermine later interest in activities of initial intrinsic interest](superfluous-extrinsic-incentives-undermine-later-interest.md) — possibly the same claim (merge candidate)
-- [The novelty effect produces short-term motivational gains from gamification that decline with further exposure](gamification-novelty-effect-short-term-gains.md) — a narrower finding that bears on this claim
+- [In longitudinal studies, activity in gamified settings is high at first and drops once the novelty wears off](gamification-novelty-effect-short-term-gains.md) — a narrower finding that bears on this claim

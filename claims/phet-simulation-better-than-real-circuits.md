@@ -43,8 +43,9 @@ The article reports, citing Finkelstein et al. (2005), a large-scale college int
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](physical-experience-enhances-science-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Simulations can supplement experiential learning where hands-on activities are absent](simulations-supplement-hands-on-physics.md) — a broader claim this one bears on
 - [A curriculum combining interactive lectures and homework using the PhET Photoelectric Effect simulation produced much greater learning than traditional or tutorial-supplemented instruction](phet-photoelectric-curriculum-exam-gains.md) — related
 - [Students spontaneously set their own challenges and take ownership when exploring PhET simulations](students-self-challenges-phet-sims-ownership.md) — related

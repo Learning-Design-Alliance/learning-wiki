@@ -25,7 +25,7 @@ grain_size: unit
 # Self-Regulated Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 92 claims (38 for, 50 mixed, 4 against) · 85 studies (37 causal, 14 review, 11 associational, 9 quant-synthesis, 8 theoretical, 5 design, 1 qualitative), `q1`–`q4` · 25 of 85 report an effect size · 81 claims rest on one study
+> **Evidence** · 95 claims (40 for, 51 mixed, 4 against) · 88 studies (38 causal, 15 review, 11 quant-synthesis, 11 associational, 8 theoretical, 4 design, 1 qualitative), `q1`–`q4` · 28 of 88 report an effect size · 83 claims rest on one study
 
 ## Description and scope
 
@@ -95,11 +95,17 @@ Ask for three facts when the brief omits them: **the setting** (taught classroom
 ## The evidence by question
 
 - *Does teaching and prompting self-regulation improve achievement over ordinary instruction?* [Self-regulated learning improves achievement](../claims/self-regulated-learning-improves-achievement.md) [+M]
-- *Do planning, monitoring and evaluation prompts help, and which ones?* [Metacognitive prompts improve learning](../claims/metacognitive-prompts-improve-learning.md) [+M]
-- *Can learners' own monitoring be trusted, and can it be trained?* [Self Assessment Accuracy Is Low Without Training](../claims/self-assessment-accuracy-is-low-without-training.md) [~M]; [Self-scoring improves regulation accuracy](../claims/self-scoring-regulation-accuracy-limited-division.md) [~W]
+- *Do planning, monitoring and evaluation prompts help, and which ones?* [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](../claims/metacognitive-prompts-improve-learning.md) [+M]
+- *Can learners' own monitoring be trusted, and can it be trained?* [Students' self-assessments vary widely in accuracy, and studying modeled examples of self-assessment makes them more accurate](../claims/self-assessment-accuracy-is-low-without-training.md) [~M]; [Self-scoring improves regulation accuracy](../claims/self-scoring-regulation-accuracy-limited-division.md) [~W]
 - *Why make monitoring explicit at all?* The theoretical account: [self-monitoring is the process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [+M] (a review and a theoretical synthesis, no effect size); and, second-hand, [learners often fail to regulate in computer-based environments](../claims/learners-fail-self-regulation-in-cbles.md) [~W].
 - *Does monitoring help without a way to act on it?* [Monitoring with a regulation strategy raised exam scores; monitoring alone did not](../claims/mrs-strategy-increased-exam-scores.md) [+W]
 - *Does it survive delivery by ordinary classroom teachers?* Not tested directly in the wiki; [teachers provide little explicit SRL support](../claims/teachers-provide-little-explicit-srl-support.md) [+W], so fidelity has to be observed.
+- *Does building self-regulation support (planning, if-then plans, self-checks) into an online course improve learning and completion?* [In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning outcomes in online and blended environments](../claims/srl-interventions-moderate-effect-online-blended.md) [+M]
+- *Do self-regulation programmes and prompts change how learners actually regulate their studying?* [Self-regulated learning (SRL) interventions have medium-sized positive effects on both SRL activity and achievement in higher education](../claims/srl-interventions-improve-activity-achievement.md) [+W]
+- *Does training teachers lead them to teach learning strategies more explicitly?* [Primary teachers who participated in the iSELF professional development program showed significantly higher explicit SRL strategy instruction at post-test than control teachers](../claims/iself-pdp-increases-explicit-srl-instruction.md) [+W]
+- *Do teachers already teach self-regulation strategies explicitly in ordinary lessons?* [Explicit instruction of SRL strategies is rare among primary teachers in both an iSELF-trained group and an untrained control group](../claims/explicit-srl-instruction-rare-primary-teachers-both-conditions.md) [~W]
+- *Do learners who know little about the topic need more help to regulate their learning?* [Students with lower cognitive abilities and prior knowledge are less capable of self-regulating their learning and require more instructional support, known as the expertise-reversal effect](../claims/expertise-reversal-effect-self-regulation-support.md) [~W]
+- *For whom, at which school level and in which subjects?* [One meta-analysis reports that the effect of self-regulated learning does not differ by course type, strategy type, school level or learning context, but its printed statistics contradict this for all but strategy type](../claims/srl-effect-no-significant-moderator-differences.md) [~W]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -160,7 +166,6 @@ This pattern is scoped to regulation attached to subject-matter tasks over a uni
 - [University students in a class using self-regulated learning with chatbot-guided feedback reported higher learning motivation than a class using conventional self-regulated learning](../claims/srl-cgf-improves-learning-motivation.md) [~W]
 - [University students given meta-learning tasks increased their use of self-regulatory strategies when studying (review-reported)](../claims/meta-learning-tasks-increased-self-regulatory-strategies.md) [+W]
 - [Self-regulation training programs have a positive effect on university students' academic performance, strongest when underpinned by metacognitive theory (review-reported)](../claims/self-regulation-training-positive-effect-university.md) [+W]
-- [94% of students used pattern adaptations beyond setting options, with 80% deleting situations, 84% replacing actions/definitions, and 50% adding actions/definitions.](../claims/pattern-adaptation-skill-percentages.md) [~W]
 - [Adding goal-monitoring prompts to a scripted conversational agent's weekly goal-setting raised undergraduates' self-reported goal attainment over reflection-only and goal-setting-only conditions](../claims/scripted-agent-delivers-srl-support.md) [+W]
 - [Residents in mentor-guided SRL approaches became progressively more independent in goal setting and improved in the tasks they practised, in two studies (review-reported)](../claims/mentor-guided-srl-positive-resident-practice.md) [+W]
 - [Identified SRL interventions all focused on goal setting and monitoring and none on supporting self-evaluation](../claims/srl-interventions-neglect-self-evaluation.md) [~W]

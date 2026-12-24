@@ -43,7 +43,8 @@ Review synthesis of five studies comparing student-teacher outcomes with control
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning By Teaching Improves Tutor Learning](learning-by-teaching-improves-tutor-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Medical students who attend a student-led peer teaching society report improved knowledge, confidence, motivation and sense of community](meded-attendance-reported-academic-and-community-benefits.md) — related
 - [Peer-taught and faculty-taught groups showed no difference in patient-centred interview skills (Nestel & Kidd 2003)](peer-tutors-no-difference-interview-skills.md) — a narrower finding that bears on this claim

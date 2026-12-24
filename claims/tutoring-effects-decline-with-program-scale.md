@@ -60,6 +60,22 @@ Synthetic review of quasi-experimental evaluations of large-scale programs (21st
 
 > "These small to medium effects (frequently ≤ 0.10 SD) may be fully explained by poor attendance at these off-site afterschool programs and their design features such as large student-tutor ratios and rotating tutors"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does tutoring keep its effect when it is run for thousands of learners?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (4 causal, 2 quant-synthesis, 1 review), `q2`–`q4`, 4 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Kraft 2024](https://doi.org/10.3102/00346543261446660) | q2 / q4 · quant-synthesis · r3 | i? | this claim |
+| Hashim 2024 | q2 · review · r? | i? | [High dosage tutoring can raise test scores for academically at-risk students, but its effe](high-dosage-tutoring-accelerated-growth-at-risk.md) (qualifies) |
+| BookNook: Evidence Rating Strong 2023 | q3 · causal · r2 | i1 | [Assignment to BookNook tutoring produces a small but statistically significant increase in](booknook-small-positive-map-reading-growth.md) (supports) |
+| Fong 2026 | q3 · causal · r2 | i0 | [One year after tutoring, full-sample Air Tutors participation shows no statistically signi](air-tutors-full-sample-no-long-term-impact.md) (supports) |
+| Number Rockets 2020 | q3 · causal · r? | i1 | [Number Rockets tutoring significantly improves first graders' math performance on TEMA-3 w](number-rockets-tema3-effect-034.md) (counts against) |
+| Rolfhus 2013 | q2 / q3 · causal · r2 | i1 | [Number Rockets tutoring significantly improves first graders' math performance on TEMA-3 w](number-rockets-tema3-effect-034.md) (counts against); [Number Rockets effects under real-world effectiveness conditions are smaller than in the o](effectiveness-smaller-than-efficacy-fidelity.md) (supports) |
+| Nickow et al. 2020 | q3 · quant-synthesis · r2 | i? | [Pooled tutoring effect sizes remain broadly consistent for sample sizes up to around 400 a](effect-sizes-plateau-above-400-sample.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

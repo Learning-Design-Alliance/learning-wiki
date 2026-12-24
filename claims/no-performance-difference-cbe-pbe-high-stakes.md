@@ -41,6 +41,19 @@ Randomized field experiment in a Biopsychology course: students were randomly as
 
 > "Table 3 shows that there was no significant difference in the mean-number of questions answered correctly between the computer-based and paper-based mode for both the midterm and final exam."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners score the same on a test taken on a computer as on paper?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 review), `q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Boevé A.J. 2015](https://doi.org/10.1371/journal.pone.0143616) | q3 · causal · r2 | i? | this claim |
+| Öz 2018 | q3 · causal · r2 | i? | [No reliable difference in scores was detected between student teachers randomly assigned t](no-score-difference-cbt-pbt-achievement.md) (supports) |
+| [Ben Van Dusen 2021](https://doi.org/10.1119/10.0002888) | q3 · review · r2 | i? | [Student performance on online RBAs is equivalent to performance on the same tests administ](online-rba-scores-equivalent-to-paper.md) (supports) |
+| [Mitra Nilesh Kumar 2015](https://doi.org/10.1186/s12909-015-0318-1) | q3 · causal · r1 | i? | [Mean formative test scores were significantly higher in the online group than the paper-ba](formative-scores-higher-online-group.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -1,0 +1,847 @@
+# Gupta & Zheng (2020): worked-example type, task difficulty and prior knowledge in
+# algebra. One 2 x 2 x 2 factorial experiment, 160 college students, 115 analysed.
+#
+# SAME STUDY AS observations/gupta-2020.yaml, which the ingest pipeline wrote on
+# 2026-09-24 without a DOI. The key ends in -b only because that one is taken. The two
+# must not both be kept: use this one to replace or correct that one. What differs here:
+# all eight posttest cell means of Table 4 are recorded; ŋ2 is recorded as eta squared, as
+# printed, where the older record says partial eta squared; and the higher prior knowledge
+# means 11.19 and 10.00 are placed in the difficult-task cells, where Table 4 prints them,
+# not in cells pooled over easy and difficult tasks.
+#
+# Prior knowledge was measured by the pretest, not assigned; the middle group (n = 45) was
+# dropped. The article describes the split both as a tri-split and as one standard
+# deviation above and below the mean. Cell sizes are not printed. In the PDF text, Table 4
+# runs its Difficult and Easy rows together on one line; each value was read in the
+# column order of the heading.
+
+schema_version: 2
+
+study:
+  key: gupta-2020-b
+  citation: 'Gupta, U., & Zheng, R. Z. (2020). Cognitive load in solving mathematics problems: Validating
+    the role of motivation and the interaction among prior knowledge, worked examples, and task difficulty.
+    European Journal of STEM Education, 5(1), 05.'
+  doi: 10.20897/ejsteme/9252
+  design:
+    family: other
+    design_detail: '2 x 2 x 2 factorial design: worked example (full or completion) and task difficulty
+      (easy or difficult), with prior knowledge (higher or lower) formed from the pretest and the
+      middle group dropped. The article says participants were randomly assigned to one of eight
+      learning conditions; prior knowledge itself was measured, not assigned.'
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: extraneous-cognitive-load-correlates-negatively-with-germane-load-and-probability-of-success
+    bearing: supports
+    anchor: gupta-2020
+  - claim: extraneous-cognitive-load-correlates-negatively-with-germane-load-and-probability-of-success
+    bearing: supports
+    anchor: gupta-2020-2
+  - claim: germane-cognitive-load-correlates-positively-with-interest
+    bearing: supports
+    anchor: gupta-2020
+  - claim: lower-prior-knowledge-learners-score-higher-with-full-than-completion-worked-examples
+    bearing: supports
+    anchor: gupta-2020
+  - claim: lower-prior-knowledge-learners-score-higher-with-full-than-completion-worked-examples
+    bearing: supports
+    anchor: gupta-2020-2
+  - claim: prior-knowledge-by-worked-example-type-interaction-on-germane-load
+    bearing: supports
+    anchor: gupta-2020
+  - claim: prior-knowledge-by-worked-example-type-interaction-on-germane-load
+    bearing: supports
+    anchor: gupta-2020-2
+  - claim: prior-knowledge-worked-example-task-difficulty-three-way-interaction-on-algebra-posttest
+    bearing: supports
+    anchor: gupta-2020
+
+evidence_base:
+  unit: participants
+  size:
+    value: 160
+    unit: participants
+  additional_sizes:
+    - value: 55
+      unit: participants
+      note: higher prior knowledge learners kept for analysis (pretest M 10.564)
+    - value: 60
+      unit: participants
+      note: lower prior knowledge learners kept for analysis (pretest M 3.458)
+    - value: 45
+      unit: participants
+      note: middle prior knowledge learners, dropped before the final analysis
+  population:
+    description: Non-science major college students at a Research I university in the western United
+      States; about 117 female and 43 male; 114 took part for course credit and 46 for payment.
+    age_or_stage: College students
+    age:
+      unit: years
+      mean: 23.25
+      sd: 6.01
+      note: All 160 participants, before the middle group was dropped
+  context:
+    setting: 'One session: motivation questionnaire, 15-minute pretest, self-paced study of worked
+      examples on a computer with a practice booklet (at most one hour), cognitive load questionnaire,
+      posttest, motivation questionnaire.'
+    geography: Western United States
+    delivery_mode: computer and paper booklet
+  arms:
+    - id: low-pk-difficult-completion
+      description: Lower prior knowledge learners studying difficult simultaneous-equation problems
+        with completion-worked examples (partial solution steps, learner fills in the rest).
+      elements:
+        - term: completion-worked examples
+          anchors:
+            - elements/worked-examples
+      delivery:
+        grouping: self-paced
+        basis: stated
+    - id: low-pk-easy-completion
+      description: Lower prior knowledge learners studying easy simultaneous-equation problems with
+        completion-worked examples (partial solution steps, learner fills in the rest).
+      elements:
+        - term: completion-worked examples
+          anchors:
+            - elements/worked-examples
+      delivery:
+        grouping: self-paced
+        basis: stated
+    - id: high-pk-difficult-completion
+      description: Higher prior knowledge learners studying difficult simultaneous-equation problems
+        with completion-worked examples (partial solution steps, learner fills in the rest).
+      elements:
+        - term: completion-worked examples
+          anchors:
+            - elements/worked-examples
+      delivery:
+        grouping: self-paced
+        basis: stated
+    - id: high-pk-easy-completion
+      description: Higher prior knowledge learners studying easy simultaneous-equation problems with
+        completion-worked examples (partial solution steps, learner fills in the rest).
+      elements:
+        - term: completion-worked examples
+          anchors:
+            - elements/worked-examples
+      delivery:
+        grouping: self-paced
+        basis: stated
+    - id: low-pk-difficult-full
+      description: Lower prior knowledge learners studying difficult simultaneous-equation problems
+        with full-worked examples (every solution step shown).
+      elements:
+        - term: full-worked examples
+          anchors:
+            - elements/worked-examples
+      delivery:
+        grouping: self-paced
+        basis: stated
+    - id: low-pk-easy-full
+      description: Lower prior knowledge learners studying easy simultaneous-equation problems with
+        full-worked examples (every solution step shown).
+      elements:
+        - term: full-worked examples
+          anchors:
+            - elements/worked-examples
+      delivery:
+        grouping: self-paced
+        basis: stated
+    - id: high-pk-difficult-full
+      description: Higher prior knowledge learners studying difficult simultaneous-equation problems
+        with full-worked examples (every solution step shown).
+      elements:
+        - term: full-worked examples
+          anchors:
+            - elements/worked-examples
+      delivery:
+        grouping: self-paced
+        basis: stated
+    - id: high-pk-easy-full
+      description: Higher prior knowledge learners studying easy simultaneous-equation problems with
+        full-worked examples (every solution step shown).
+      elements:
+        - term: full-worked examples
+          anchors:
+            - elements/worked-examples
+      delivery:
+        grouping: self-paced
+        basis: stated
+
+comparisons:
+  - id: three-way
+    kind: other
+    index_arm:
+      - low-pk-difficult-full
+      - low-pk-easy-full
+      - high-pk-difficult-full
+      - high-pk-easy-full
+    reference_arm:
+      - low-pk-difficult-completion
+      - low-pk-easy-completion
+      - high-pk-difficult-completion
+      - high-pk-easy-completion
+    description: Three-way interaction of worked-example type, prior knowledge and task difficulty.
+  - id: pk-by-we
+    kind: other
+    index_arm:
+      - low-pk-difficult-full
+      - low-pk-easy-full
+      - high-pk-difficult-full
+      - high-pk-easy-full
+    reference_arm:
+      - low-pk-difficult-completion
+      - low-pk-easy-completion
+      - high-pk-difficult-completion
+      - high-pk-easy-completion
+    description: Interaction of worked-example type with prior knowledge, over both difficulty levels.
+  - id: low-pk-full-vs-completion
+    kind: between-groups
+    index_arm:
+      - low-pk-difficult-full
+      - low-pk-easy-full
+    reference_arm:
+      - low-pk-difficult-completion
+      - low-pk-easy-completion
+    description: Follow-up within lower prior knowledge learners. The article does not say whether
+      it covers both difficulty levels; all lower prior knowledge cells are named for that reason.
+  - id: high-pk-completion-vs-full
+    kind: between-groups
+    index_arm: high-pk-difficult-completion
+    reference_arm: high-pk-difficult-full
+    description: Follow-up within higher prior knowledge learners; the means quoted are the difficult-task
+      cells of Table 4.
+  - id: high-vs-low-pk
+    kind: between-groups
+    index_arm:
+      - high-pk-difficult-completion
+      - high-pk-easy-completion
+      - high-pk-difficult-full
+      - high-pk-easy-full
+    reference_arm:
+      - low-pk-difficult-completion
+      - low-pk-easy-completion
+      - low-pk-difficult-full
+      - low-pk-easy-full
+    description: Higher against lower prior knowledge learners; a measured difference, not an assigned
+      one.
+  - id: correlations
+    kind: none
+    description: Correlations between self-reported cognitive load and motivation subscales; no contrast
+      between arms.
+
+observations:
+  - id: three-way-posttest
+    comparison_ref: three-way
+    outcome:
+      construct: Algebra problem solving, simultaneous equations
+      source_language: posttest
+      measure: Ten simultaneous-equation problems, easy to difficult, 2.5 points each, graded by
+        two graduate students
+      scale: 0 to 25 points
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the learning phase, same session
+    result:
+      measure_type: eta_squared
+      estimate: 0.04
+      statistic: F(1, 107) = 4.61
+      p_value: < .05
+      model: 2 x 2 x 2 ANOVA
+      note: Printed as ŋ2, not labelled partial.
+    moderators:
+      reported:
+        - variable: Prior knowledge and task difficulty
+          relationship: The effect of worked-example type on the posttest depended on prior knowledge
+            and task difficulty together
+          source_quote: There was a significant three-way between-subjects effects by posttest (F1,
+            107 = 4.61, p < .05, ŋ2 = .04)
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The article prints no analysed n for this test; the error degrees of freedom
+      are 107 and 115 learners were kept for analysis.
+    source_quote: There was a significant three-way between-subjects effects by posttest (F1, 107
+      = 4.61, p < .05, ŋ2 = .04) (Figure 2), but no significant three-way interaction for types of
+      cognitive load was detected.
+    source_location: Results, research question 1
+  - id: three-way-cognitive-load
+    comparison_ref: three-way
+    outcome:
+      construct: Intrinsic, extraneous and germane cognitive load
+      source_language: types of cognitive load
+      measure: Cognitive Load Measurement (Leppink et al., 2013), three subscales
+      scale: self-report, 0 to 10 per item
+      direction: contextual
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the learning phase and practice booklet
+    result:
+      measure_type: other
+      interpretation: Not significant for any of the three types; no statistic is printed.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: There was a significant three-way between-subjects effects by posttest (F1, 107
+      = 4.61, p < .05, ŋ2 = .04) (Figure 2), but no significant three-way interaction for types of
+      cognitive load was detected.
+    source_location: Results, research question 1
+  - id: posttest-mean-low-pk-difficult-completion
+    arm_ref: low-pk-difficult-completion
+    outcome:
+      construct: Algebra problem solving, simultaneous equations
+      source_language: posttest
+      measure: Ten simultaneous-equation problems, easy to difficult, 2.5 points each, graded by
+        two graduate students
+      scale: 0 to 25 points
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the learning phase, same session
+    result:
+      measure_type: mean
+      estimate: 4.79
+      sd: 2.09
+      unit: posttest points (maximum 25)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The number of learners in each cell is not printed.
+    source_quote: Completion WE Lower PK Difficult 4.79(2.09) ... Easy 5.94(2.70)
+    source_location: Table 4, Posttest column
+  - id: posttest-mean-low-pk-easy-completion
+    arm_ref: low-pk-easy-completion
+    outcome:
+      construct: Algebra problem solving, simultaneous equations
+      source_language: posttest
+      measure: Ten simultaneous-equation problems, easy to difficult, 2.5 points each, graded by
+        two graduate students
+      scale: 0 to 25 points
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the learning phase, same session
+    result:
+      measure_type: mean
+      estimate: 5.94
+      sd: 2.7
+      unit: posttest points (maximum 25)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The number of learners in each cell is not printed.
+    source_quote: Completion WE Lower PK Difficult 4.79(2.09) ... Easy 5.94(2.70)
+    source_location: Table 4, Posttest column
+  - id: posttest-mean-high-pk-difficult-completion
+    arm_ref: high-pk-difficult-completion
+    outcome:
+      construct: Algebra problem solving, simultaneous equations
+      source_language: posttest
+      measure: Ten simultaneous-equation problems, easy to difficult, 2.5 points each, graded by
+        two graduate students
+      scale: 0 to 25 points
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the learning phase, same session
+    result:
+      measure_type: mean
+      estimate: 11.19
+      sd: 2.06
+      unit: posttest points (maximum 25)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The number of learners in each cell is not printed.
+    source_quote: Higher PK Difficult 11.19(2.06) ... Easy 10.87(2.49)
+    source_location: Table 4, Posttest column
+  - id: posttest-mean-high-pk-easy-completion
+    arm_ref: high-pk-easy-completion
+    outcome:
+      construct: Algebra problem solving, simultaneous equations
+      source_language: posttest
+      measure: Ten simultaneous-equation problems, easy to difficult, 2.5 points each, graded by
+        two graduate students
+      scale: 0 to 25 points
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the learning phase, same session
+    result:
+      measure_type: mean
+      estimate: 10.87
+      sd: 2.49
+      unit: posttest points (maximum 25)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The number of learners in each cell is not printed.
+    source_quote: Higher PK Difficult 11.19(2.06) ... Easy 10.87(2.49)
+    source_location: Table 4, Posttest column
+  - id: posttest-mean-low-pk-difficult-full
+    arm_ref: low-pk-difficult-full
+    outcome:
+      construct: Algebra problem solving, simultaneous equations
+      source_language: posttest
+      measure: Ten simultaneous-equation problems, easy to difficult, 2.5 points each, graded by
+        two graduate students
+      scale: 0 to 25 points
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the learning phase, same session
+    result:
+      measure_type: mean
+      estimate: 6.68
+      sd: 2.95
+      unit: posttest points (maximum 25)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The number of learners in each cell is not printed.
+    source_quote: Full WE Lower PK Difficult 6.68(2.95) ... Easy 6.16(1.91)
+    source_location: Table 4, Posttest column
+  - id: posttest-mean-low-pk-easy-full
+    arm_ref: low-pk-easy-full
+    outcome:
+      construct: Algebra problem solving, simultaneous equations
+      source_language: posttest
+      measure: Ten simultaneous-equation problems, easy to difficult, 2.5 points each, graded by
+        two graduate students
+      scale: 0 to 25 points
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the learning phase, same session
+    result:
+      measure_type: mean
+      estimate: 6.16
+      sd: 1.91
+      unit: posttest points (maximum 25)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The number of learners in each cell is not printed.
+    source_quote: Full WE Lower PK Difficult 6.68(2.95) ... Easy 6.16(1.91)
+    source_location: Table 4, Posttest column
+  - id: posttest-mean-high-pk-difficult-full
+    arm_ref: high-pk-difficult-full
+    outcome:
+      construct: Algebra problem solving, simultaneous equations
+      source_language: posttest
+      measure: Ten simultaneous-equation problems, easy to difficult, 2.5 points each, graded by
+        two graduate students
+      scale: 0 to 25 points
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the learning phase, same session
+    result:
+      measure_type: mean
+      estimate: 10.0
+      sd: 2.78
+      unit: posttest points (maximum 25)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The number of learners in each cell is not printed.
+    source_quote: Higher PK Difficult 10.00(2.78) ... Easy 12.00(2.38)
+    source_location: Table 4, Posttest column
+  - id: posttest-mean-high-pk-easy-full
+    arm_ref: high-pk-easy-full
+    outcome:
+      construct: Algebra problem solving, simultaneous equations
+      source_language: posttest
+      measure: Ten simultaneous-equation problems, easy to difficult, 2.5 points each, graded by
+        two graduate students
+      scale: 0 to 25 points
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the learning phase, same session
+    result:
+      measure_type: mean
+      estimate: 12.0
+      sd: 2.38
+      unit: posttest points (maximum 25)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The number of learners in each cell is not printed.
+    source_quote: Higher PK Difficult 10.00(2.78) ... Easy 12.00(2.38)
+    source_location: Table 4, Posttest column
+  - id: low-pk-full-vs-completion
+    comparison_ref: low-pk-full-vs-completion
+    outcome:
+      construct: Algebra problem solving, simultaneous equations
+      source_language: posttest
+      measure: Ten simultaneous-equation problems, easy to difficult, 2.5 points each, graded by
+        two graduate students
+      scale: 0 to 25 points
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the learning phase, same session
+    result:
+      measure_type: other
+      statistic: t(1,26) = 1.98
+      p_value: = .05 (2-tailed)
+      descriptives: The text gives no means here. In Table 4 the difficult-task cells are full 6.68
+        (SD 2.95) and completion 4.79 (SD 2.09); the easy-task cells are 6.16 and 5.94.
+      note: The degrees of freedom are as printed. The article does not say which cells were compared.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: Whether the follow-up used the difficult-task cells only or both is not
+      stated.
+    source_quote: Lower-prior knowledge learners performed better on the posttest with full-worked
+      examples than completion-worked examples (t(1,26) = 1.98, p = .05, 2-tailed).
+    source_location: Results, research question 2
+  - id: high-pk-completion-vs-full
+    comparison_ref: high-pk-completion-vs-full
+    outcome:
+      construct: Algebra problem solving, simultaneous equations
+      source_language: posttest
+      measure: Ten simultaneous-equation problems, easy to difficult, 2.5 points each, graded by
+        two graduate students
+      scale: 0 to 25 points
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the learning phase, same session
+    result:
+      measure_type: other
+      p_value: = .22
+      descriptives: completion M = 11.19 (SD 2.06), full M = 10.00 (SD 2.78)
+      interpretation: Not significant, although the abstract states the higher mean as a finding.
+      note: The two means are the difficult-task cells of Table 4. On easy tasks the full-worked
+        cell is the higher one (12.00 against 10.87).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: higher-prior knowledge learners demonstrated higher performance mean in completion-worked
+      examples (M = 11.19, SD = 2.06) than full-worked examples (M = 10.00, SD = 2.78). However,
+      the difference did not reach significant level (p = .22, ns.).
+    source_location: Results, research question 2
+  - id: pk-by-we-posttest
+    comparison_ref: pk-by-we
+    outcome:
+      construct: Algebra problem solving, simultaneous equations
+      source_language: posttest
+      measure: Ten simultaneous-equation problems, easy to difficult, 2.5 points each, graded by
+        two graduate students
+      scale: 0 to 25 points
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the learning phase, same session
+    result:
+      measure_type: other
+      interpretation: Not significant; no statistic is printed.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: There was no significant interaction between prior knowledge and worked example
+      by posttest.
+    source_location: Results, research question 2
+  - id: pk-by-we-germane
+    comparison_ref: pk-by-we
+    outcome:
+      construct: Germane cognitive load
+      source_language: germane cognitive load
+      measure: Cognitive Load Measurement (Leppink et al., 2013), items 7-10, self-report 0 to 10
+      scale: sum of items
+      direction: contextual
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the learning phase and practice booklet
+    result:
+      measure_type: eta_squared
+      estimate: 0.04
+      statistic: F(1, 107) = 4.72
+      p_value: < .05
+      model: 2 x 2 x 2 ANOVA
+      note: Printed as ŋ2, not labelled partial.
+    moderators:
+      reported:
+        - variable: Prior knowledge
+          relationship: The effect of worked-example type on germane load differed between higher
+            and lower prior knowledge learners
+          source_quote: a significant interaction by germane cognitive load (F1, 107 = 4.72, p <
+            .05, ŋ2 = .04) was found between prior knowledge and worked example
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The article prints no analysed n for this test; the error degrees of freedom
+      are 107 and 115 learners were kept for analysis.
+    source_quote: a significant interaction by germane cognitive load (F1, 107 = 4.72, p < .05, ŋ2
+      = .04) was found between prior knowledge and worked example
+    source_location: Results, research question 2
+  - id: pk-by-we-intrinsic-extraneous
+    comparison_ref: pk-by-we
+    outcome:
+      construct: Intrinsic and extraneous cognitive load
+      source_language: intrinsic or extraneous cognitive load
+      measure: Cognitive Load Measurement (Leppink et al., 2013), items 1-6
+      scale: self-report, 0 to 10 per item
+      direction: contextual
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the learning phase and practice booklet
+    result:
+      measure_type: other
+      interpretation: Not significant; no statistic is printed.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: No significant differences were observed between prior knowledge and worked example
+      as measured by intrinsic or extraneous cognitive load.
+    source_location: Results, research question 2
+  - id: prior-knowledge-posttest
+    comparison_ref: high-vs-low-pk
+    outcome:
+      construct: Algebra problem solving, simultaneous equations
+      source_language: posttest
+      measure: Ten simultaneous-equation problems, easy to difficult, 2.5 points each, graded by
+        two graduate students
+      scale: 0 to 25 points
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the learning phase, same session
+    result:
+      measure_type: eta_squared
+      estimate: 0.53
+      statistic: F(1, 107) = 121.64
+      p_value: < .001
+      model: 2 x 2 x 2 ANOVA
+      note: Printed as ŋ2, not labelled partial.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The article prints no analysed n for this test; the error degrees of freedom
+      are 107 and 115 learners were kept for analysis.
+    source_quote: significant main effects for high- and low-prior knowledge learners by posttest
+      (F1, 107 = 121.64, p < .001, ŋ2 = .53)
+    source_location: Results, research question 2
+  - id: germane-interest-correlation
+    comparison_ref: correlations
+    outcome:
+      construct: Germane cognitive load
+      source_language: germane cognitive load
+      measure: Cognitive Load Measurement (Leppink et al., 2013), items 7-10, self-report 0 to 10
+      scale: sum of items
+      direction: contextual
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the learning phase and practice booklet
+    result:
+      measure_type: correlation
+      estimate: 0.264
+      p_value: < .01
+      interpretation: Germane load with the interest subscale of the Questionnaire on Current Motivation.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The article does not print the n of the correlations, nor whether the middle
+      prior-knowledge group was included.
+    source_quote: germane cognitive load was significantly positively correlated with interest (r
+      = .264, p < .01)
+    source_location: Results, research question 3; Table 5
+  - id: extraneous-germane-correlation
+    comparison_ref: correlations
+    outcome:
+      construct: Extraneous cognitive load
+      source_language: extraneous cognitive load
+      measure: Cognitive Load Measurement (Leppink et al., 2013), items 4-6, self-report 0 to 10
+      scale: sum of items
+      direction: lower-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the learning phase and practice booklet
+    result:
+      measure_type: correlation
+      estimate: -0.264
+      p_value: < .01
+      interpretation: Extraneous with germane load.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The article does not print the n of the correlations, nor whether the middle
+      prior-knowledge group was included.
+    source_quote: A negative correlation between extraneous cognitive load and germane cognitive
+      load (r = -.264, p < .01) was detected
+    source_location: Results, research question 3; Table 5
+  - id: extraneous-success-correlation
+    comparison_ref: correlations
+    outcome:
+      construct: Extraneous cognitive load
+      source_language: extraneous cognitive load
+      measure: Cognitive Load Measurement (Leppink et al., 2013), items 4-6, self-report 0 to 10
+      scale: sum of items
+      direction: lower-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the learning phase and practice booklet
+    result:
+      measure_type: correlation
+      estimate: -0.191
+      p_value: < .05
+      interpretation: Extraneous load with the self-rated probability-of-success subscale, not with
+        posttest performance.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The article does not print the n of the correlations, nor whether the middle
+      prior-knowledge group was included.
+    source_quote: extraneous cognitive load was found to correlate negatively with the probability
+      of success (r = -.191, p < .05) in QCM.
+    source_location: Results, research question 3; Table 5
+
+not_yet_extracted:
+  - Main effects of prior knowledge on intrinsic (ŋ2 = .17) and germane load (ŋ2 = .15), and of task
+    difficulty on intrinsic (ŋ2 = .07) and extraneous load (ŋ2 = .09)
+  - Cognitive load and motivation means per cell (Table 4)
+  - Remaining correlations of Table 5, among them intrinsic load with anxiety (.324), challenge (.221)
+    and probability of success (-.299)
+  - 'Reliabilities: grader agreement .993 (pretest) and .969 (posttest); load subscales .81, .75,
+    .82'

@@ -43,8 +43,9 @@ Qualitative field study of students' search and assessment practices in two high
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Computing students at one university report judging trustworthiness by cues such as professional look, https and platform reputation, which no longer guarantee it](persistent-incorrect-trust-cue-beliefs.md) — the general claim this finding bears on, with the studies behind it
 - [High school students used problem-solving heuristics in everyday life but did not necessarily assess their solutions afterwards](youth-skip-assess-phase-free-choice-heuristics.md) — related
 - [Students often adopt AI-generated solutions quickly, bypassing the effortful meaning-making that constructivist learning requires](ai-answers-bypass-effortful-meaning-making.md) — a broader claim this one bears on
 - [Changing the default order in which schools are presented induces meaningful changes in the types of schools low-income parents choose](default-order-changes-school-choice.md) — related

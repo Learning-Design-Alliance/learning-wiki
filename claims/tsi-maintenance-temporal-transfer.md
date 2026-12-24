@@ -64,6 +64,8 @@ Sensitivity analysis for RQ2a creating new effect sizes by subtracting posttest 
 Problems in the article itself, found on checking this page against it: The untaught-structure transfer result is called non-significant in the text, but Table 8 prints p = .048 with a 95% CI of 0.007 to 1.23, and the abstract calls it effective. The text also gives 45 studies for a pooled estimate that Table 5 bases on 40.
 
 ## Related Claims
+
+- [Direct instruction is neither necessary nor sufficient for lasting learning, and problem-based learning does better on long-term retention, in the studies one article reports](direct-instruction-advantages-vanish-long-term.md) — the general claim this finding bears on, with the studies behind it
 - [Effects of text structure instruction are significantly smaller when compared to competing comprehension instruction than to business-as-usual](tsi-effects-tempered-competing-treatments.md) — related
 - [Text structure instruction improves students' expository reading comprehension on proximal measures (average weighted g = 0.57)](tsi-improves-proximal-expository-comprehension.md) — related
 - [Text structure instruction has a large effect for students with or at-risk for learning disabilities (g = 0.96)](tsi-large-effect-students-disabilities.md) — related

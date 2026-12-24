@@ -43,8 +43,9 @@ Skill competency evaluated by two evaluators using a standardised OSCE checklist
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Meta-analysis of seven dental-education trials finds psychomotor skills scores significantly improved following video demonstrations compared to live demonstrations (Cohen's d = 0.68), with high heterogeneity driven by one study](video-demonstration-psychomotor-skills-dental-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
 - [Interactive educational video is as effective as traditional demonstration for nursing students' knowledge of oral medication administration](interactive-video-as-effective-as-demonstration-knowledge.md) — related
 - [Video-assisted instruction improved CVC psychomotor skill performance one week after training, with large effect sizes](video-assisted-instruction-cvc-psychomotor-skills.md) — related
 - [Personalized video feedback does not produce a significant difference in BCLS knowledge scores compared with in-person feedback alone](pvf-no-significant-bcls-knowledge-difference.md) — related

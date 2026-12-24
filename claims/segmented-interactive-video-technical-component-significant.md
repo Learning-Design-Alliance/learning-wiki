@@ -44,11 +44,12 @@ Between-group Mann-Whitney U analysis of IPPI technical components (preparation,
 
 ## Discussion
 
-
 ## Learner Variables
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Segmenting Improves Multimedia Learning](segmenting-improves-multimedia-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Students learning venipuncture with a segmented-interactive video scored significantly higher on the communication component than students using a continuous video](segmented-interactive-video-communication-component-significant.md) — related
 - [More students in the segmented-interactive video group reached the competence level after the intervention (70.3% vs 55.6% with a continuous video), but the group difference in competency was not statistically significant](segmented-interactive-video-competence-level-descriptive-advantage.md) — related
 - [First-semester medical students taught with simulation completed venipuncture and arterial blood gas sampling faster at post-test than students taught with traditional practicals](simulation-reduces-procedure-completion-time.md) — related

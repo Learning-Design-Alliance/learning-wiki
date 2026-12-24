@@ -43,8 +43,9 @@ Quasi-experiment in which 40 children at risk for DCD (mean age 8.57 ± 1.05) we
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one small experiment, learners who could decide after a trial whether to receive knowledge of results were more accurate a day later than learners who decided before it and than yoked partners; later comparisons with yoked partners gave mixed results](self-controlled-kr-decided-after-trial-improves-motor-retention.md) — the general claim this finding bears on, with the studies behind it
 - [During the practice phase, no significant differences in golf-putting accuracy emerged among the four illusion/practice groups of children at risk for DCD](no-practice-phase-group-differences-dcd-putting.md) — related
 - [In a cognitive dual-task transfer test, no significant differences in golf-putting accuracy were found among the four groups of children at risk for DCD](no-transfer-dual-task-group-differences-dcd-putting.md) — related
 - [VR golf putting practice produced no group difference in improvement compared with real putting practice, and equivalence was not established](vr-vs-real-practice-null-group-difference.md) — related

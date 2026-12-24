@@ -43,8 +43,9 @@ Sensitivity analysis using the FAT-PET-PEESE meta-regression correction method, 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Targeted school-based interventions have positive short-term effects on standardised reading and mathematics tests for K-6 students with or at risk of academic difficulties](targeted-k6-interventions-positive-short-term-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Interventions providing more than 15 total hours significantly moderate mathematics outcomes for students with MD in grades 4–12](more-than-15-hours-moderates-math-outcomes.md) — related
 - [Remediating mathematics difficulty for older students appears more challenging than for younger students, with lower adjusted effects than prior elementary-focused reviews](older-students-remediation-more-challenging.md) — related
 - [Mathematics interventions for students with mathematics difficulty in grades 4–12 show a statistically significant pooled treatment effect of 0.85 under a random-effects model](math-interventions-grades-4-12-rve-effect-085.md) — related

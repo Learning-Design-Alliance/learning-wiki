@@ -51,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r2`, 1 review `r2` · `q2`–`q3` · `i2` medium
-> **Currency** · newest study 2026 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i2` In 5 of 5 experiments, people who received animation and narration performed better on transfer tests than people who received animation, narration, and on-screen text, median d = 0.72. [→ Richard E. Mayer 2008](#richard-e-mayer-2008)
@@ -77,7 +77,7 @@ Candido, V., Lam, F., Petko, D., & Cattaneo, A. (2026). No News Is Good News Tes
 
 `q3 · randomised experiment` · `i? · no effect size reported` · `n=104 male vocational students across three conditions` · `causal · r2`
 
-Male vocational students in Switzerland (104 in three groups) learned to fold a T-shirt from animations in an augmented reality headset, with spoken instructions, written ones, or both. Folding accuracy straight afterwards was close for the spoken-only and the spoken-plus-text groups (medians 85.4 and 84.4), and three transfer tasks showed no reliable difference either. Bayes factors gave weak to moderate support for no difference (3.00 for retention; 1.14, 3.37 and 2.62 for transfer). The outcome was a physical procedure, not verbal knowledge.
+Male vocational students in Switzerland (104 in three groups) learned to fold a T-shirt from animations in an augmented reality headset, with spoken instructions, written ones, or both. Folding accuracy after a 10-minute break was close for the 26 spoken-only and 30 spoken-plus-text students for whom it was scored (medians 85.4 and 84.4), and three transfer tasks showed no reliable difference either. Bayes factors gave weak to moderate support for no difference (3.00 for retention; 1.14, 3.37 and 2.62 for transfer). The outcome was a physical procedure, not verbal knowledge.
 
 > "The null hypothesis was supported by comparing audio- only and text- and- audio conditions for both cognitive load and learning outcomes."
 

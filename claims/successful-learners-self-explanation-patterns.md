@@ -43,7 +43,8 @@ Correlational and regression analyses of think-aloud protocols from 36 universit
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning gains from worked-out examples are substantially predicted by qualitative differences in self-explanation characteristics even when time-on-task is controlled](self-explanation-quality-predicts-learning-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Most self-explanation characteristics can be regarded as relatively stable person characteristics generalizable across examples](self-explanation-characteristics-stable.md) — related
 - [Two types of effective learners can be identified: anticipative reasoners and principle-based explorers](two-types-effective-learners.md) — a narrower finding that bears on this claim

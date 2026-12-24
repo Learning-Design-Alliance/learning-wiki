@@ -82,4 +82,4 @@ Single-group pre-post quasi-experiment with 186 fourth-year nursing students; pa
 - [Within the TBL group, both terminal test scores were significantly higher than the individual baseline readiness test score](tbl-terminal-tests-exceed-irat-baseline.md) — related
 - [Team readiness assurance test scores significantly exceed individual readiness assurance test scores within TBL sessions](trat-significantly-higher-than-irat.md) — possibly the same claim (merge candidate)
 - [Individual Readiness Assurance Test and Application Exercise scores did not differ significantly between gamified and traditional GRAT formats in either physiology module](no-irat-ae-difference-grat-format.md) — related
-- [Team composition shows no relevant effect on iRAT or tRAT correctness or on iRAT-to-tRAT gain](team-composition-no-effect-irat-trat-correctness.md) — related
+- [Team composition shows no relevant effect on iRAT or tRAT correctness or on iRAT-to-tRAT gain](assembly-bonus-effect-in-unfamiliar-teams.md) — related

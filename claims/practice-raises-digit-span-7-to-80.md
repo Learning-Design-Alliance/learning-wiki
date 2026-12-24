@@ -43,7 +43,8 @@ The review reports, citing Chase & Ericsson (1982) and Staszewski (1988a), studi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Normal adults typically can keep in mind only about 3 or 4 items, a limit replicated across many methods](adult-working-memory-limit-3-4-chunks.md) — the general claim this finding bears on, with the studies behind it
 - [With appropriate retrieval cues, selective retrieval from LTM after brief presentation can reach speeds comparable to retrieval from STM](ltm-retrieval-speed-comparable-to-stm.md) — related
 - [A dissertation retells Ericsson's digit-recall experiment, in which deliberate practice let a subject recall far more than seven digits](deliberate-practice-expands-memory-capacity.md) — a broader claim this one bears on

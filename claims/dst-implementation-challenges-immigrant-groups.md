@@ -43,8 +43,9 @@ The review's abstract synthesizes challenges across the nine included studies: "
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students reported difficulties with time management, material access, and indecision over subject and material selection during SGLM](sglm-difficulties-time-material-indecision.md) — the general claim this finding bears on, with the studies behind it
 - [Web-SPs and telesimulation face constraints in technological accessibility, internet stability, user confidence, and digital literacy](web-sp-technical-and-literacy-constraints.md) — related
 - [In interviews, a few of ten AI-trained primary teachers raised concerns about infrastructure, reliability, age appropriateness, teacher competence, and students' over-reliance on AI](teacher-constraints-responsible-ai-integration.md) — related
 - [Technical difficulties were the most frequently reported implementation limitation, mentioned in ten of the thirteen studies](pepper-technical-difficulties-most-reported-limitation.md) — related

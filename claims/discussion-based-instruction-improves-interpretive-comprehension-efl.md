@@ -47,6 +47,8 @@ One-way ANOVA on post-treatment interpretive comprehension scores across four co
 Problems in the article itself, found on checking this page against it: Table 7's basal mean of 18.17 contradicts Table 8 and the text; every Table 8 difference implies 15.17, so it is probably a misprint.
 
 ## Related Claims
+
+- [Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them](structured-discussion-methods-improve-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [In one EFL study, students taught with discussion-based approaches scored higher than basal-instruction students on comprehension of texts beyond the lessons, though the printed basal mean appears to be a misprint](discussion-based-instruction-improves-beyond-lesson-transfer-efl.md) — related
 - [Discussion-based instruction improves theme-related essay performance over basal instruction](discussion-based-instruction-improves-theme-essays-efl.md) — related
 - [Discussion-based instruction does not improve factual comprehension relative to basal instruction](discussion-based-instruction-no-factual-comprehension-advantage.md) — related

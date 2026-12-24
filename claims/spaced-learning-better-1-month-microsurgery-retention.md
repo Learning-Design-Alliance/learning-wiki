@@ -43,8 +43,9 @@ Randomized controlled trial of 42 medical students randomized 1:1 (39 analyzed a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Distributed (spaced) practice retains surgical skills better than massed practice, though no optimal gap has been identified](distributed-practice-retains-surgical-skills-better-than-massed.md) — the general claim this finding bears on, with the studies behind it
 - [Mass and spaced groups had comparable baseline demographics and suturing skills before training](comparable-baseline-mass-spaced-groups.md) — related
 - [Mass and spaced learning groups show no significant difference in time taken to complete the 1-month test strip](no-difference-test-strip-time-mass-vs-spaced.md) — related
 - [No overall difference in training-session scores between mass and spaced learning groups](no-group-difference-during-training-sessions.md) — related

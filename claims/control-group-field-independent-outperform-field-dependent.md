@@ -43,9 +43,10 @@ A complementary ANOVA within the no-scaffolding group (n = 34) found a significa
 
 ## Discussion
 
-
 ## Related Claims
-- [With motivational scaffolding, students of different FDI cognitive styles achieve equivalent learning](scaffolding-equalizes-achievement-across-cognitive-styles.md) — related
+
+- [Field-independent students show higher problem-solving ability than field-dependent students in junior high social studies](field-independent-higher-problem-solving-than-field-dependent.md) — the general claim this finding bears on, with the studies behind it
+- [Among 31 students who received motivational scaffolding, no significant difference in learning achievement was found between field-dependent, intermediate and field-independent students](scaffolding-equalizes-achievement-across-cognitive-styles.md) — related
 - [Cognitive style in the FDI dimension shows no significant main effect on self-efficacy or achievement when the scaffolding condition is pooled](fdi-cognitive-style-no-main-effect-pooled.md) — related
 - [Field-dependent and field-independent pupils differed significantly in numeracy performance, with cognitive style accounting for 12% of variation](cognitive-style-field-dependence-numeracy-variation.md) — related
 - [Under dynamic task-type instruction, field-dependent learners significantly outperform field-independent learners, while within the static group FI learners significantly outperform FD learners](fd-outperforms-fi-under-dynamic-instruction.md) — related

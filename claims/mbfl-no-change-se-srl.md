@@ -43,8 +43,9 @@ Paired-samples t-test comparing pre-test and post-test questionnaire scores of t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped classroom teaching raises nursing students' self-rated self-directed learning compared with traditional teaching](fc-improves-self-directed-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Self-efficacy and knowledge rose from pre-test to post-test within the full sample, with the knowledge change significant and self-efficacy change also significant overall](full-sample-pre-post-increases-haematology.md) — related
 - [In a 10-week haematology course, the flipped learning group showed a significantly greater increase in self-efficacy than the traditional lecture group](flipped-learning-self-efficacy-increase-haematology.md) — related
 - [Personalized SRL email interventions produced higher self-reported self-regulation after a MOOC than control, while the general intervention did not](personalized-srl-interventions-raised-srl-scores-mooc.md) — related

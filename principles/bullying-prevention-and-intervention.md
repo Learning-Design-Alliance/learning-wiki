@@ -13,7 +13,7 @@ generated:
 # Bullying Prevention and Intervention
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 34 claims (23 for, 9 mixed, 2 against) · 20 studies (7 causal, 5 review, 5 associational, 2 design, 1 theoretical), `q1`–`q3` · 4 of 20 report an effect size · 34 claims rest on one study
+> **Evidence** · 38 claims (27 for, 9 mixed, 2 against) · 24 studies (7 causal, 6 associational, 5 review, 3 quant-synthesis, 2 design, 1 theoretical), `q1`–`q4` · 7 of 24 report an effect size · 38 claims rest on one study
 
 ## Conditional relationship
 
@@ -104,6 +104,11 @@ Learners, outcomes and reporters differ across these claims (teacher ratings in 
 ## The evidence by question
 
 - *Do schoolwide programmes (a positive behaviour framework, organised recess, a restorative whole-school approach) reduce bullying compared with schools without them?* [SWPBIS reduces the rate of increase in teacher-reported bullying perpetration over elementary school](../claims/swpbis-reduces-growth-teacher-reported-bullying.md) [+M]
+- *Do school programmes designed to stop bullying reduce it?* [School-based anti-bullying programs reduce bullying perpetration and victimization globally](../claims/anti-bullying-programs-reduce-perpetration-and-victimization-globally.md) [+M]
+- *Does teaching pupils to step in when they see bullying make them more confident or willing to do it?* [Junior high students given brief bystander bullying training gained no reliably more in self-rated knowledge and confidence to intervene than wait-list students at the same school, as both groups rose](../claims/stac-knowledge-confidence-increase-both-groups-carryover.md) [~W]
+- *Which teachers say they would step in when they see bullying: do their attitudes, empathy and sense of how serious it is matter?* [Teachers' antibullying attitudes are positively associated with intervention likelihood in hypothetical bullying scenarios (r = 0.48)](../claims/antibullying-attitudes-intervention-likelihood-positive.md) [+M]
+- *Is there less bullying where school climate and relationships with teachers are better?* [Poorer school climate is associated with greater self-reported bullying behaviour, independently of child- and school-level demographics](../claims/school-climate-predicts-bullying.md) [+W]
+- *Do pupils caught up in bullying do worse at school?* [Bullying involvement is associated with lower academic achievement (pooled OR = 0.61)](../claims/bullying-involvement-lower-academic-achievement.md) [+M]
 
 ## Further evidence, not yet read against this model
 

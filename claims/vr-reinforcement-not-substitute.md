@@ -45,7 +45,7 @@ Discussion-level interpretation (attributed by the review to Hamilton et al., 20
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Should a simulation or virtual-reality module sit beside hands-on practice or replace it?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **8 distinct studies** (4 causal, 3 review, 1 qualitative), `q1`–`q3`, 1 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Should a simulation or virtual-reality module sit beside hands-on practice or replace it?* This table gathers the studies behind this claim and the 17 narrower claims that bear on it: **17 distinct studies** (7 causal, 5 review, 4 qualitative, 1 associational), `q1`–`q3`, 2 of 17 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -55,8 +55,17 @@ Discussion-level interpretation (attributed by the review to Hamilton et al., 20
 | [Kelly McNeil 2026](https://doi.org/10.51388/20.500.12265/284) | q2 · review · r2 | i? | [The review reports that real-world experiential simulations offer affordances beyond virtu](real-world-simulations-embodiment-affordances.md) (supports) |
 | [Malikova Z 2026](https://doi.org/10.3389/feduc.2026.1964629) | q2 · review · r3 | i? | [Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptua](simulation-advantage-immediate-not-sustained.md) (qualifies) |
 | [Yossi Ben-Zion 2026](https://doi.org/10.1103/s8dy-kqy5) | q2 · causal · r1 | i? | [Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptua](simulation-advantage-immediate-not-sustained.md) (qualifies) |
-| [Kontra et al. 2015](https://doi.org/10.1177/0956797615569355) | q3 · causal · r? | i? | [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) (qualifies) |
-| [Zacharia & Olympiou 2011](https://doi.org/10.1016/j.learninstruc.2010.03.001) | q2 · causal · r? | i? | [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) (qualifies) |
+| [Kontra et al. 2015](https://doi.org/10.1177/0956797615569355) | q3 · causal · r? | i? | [Brief physical experience improves physics quiz scores in one set of experiments, while ph](physical-experience-enhances-science-learning.md) (qualifies) |
+| [Zacharia & Olympiou 2011](https://doi.org/10.1016/j.learninstruc.2010.03.001) | q2 · causal · r? | i? | [Brief physical experience improves physics quiz scores in one set of experiments, while ph](physical-experience-enhances-science-learning.md) (qualifies) |
+| [Telecan Teodora 2025](https://doi.org/10.1186/s12909-025-07946-6) | q2 · review · r2 | i? | [Students overwhelmingly favored a hybrid approach combining VDTs with cadaveric dissection](students-favor-hybrid-vdt-cadaver-approach.md) (supports) |
+| [Sandipan Chatterjee 2026](https://doi.org/10.2196/79343) | q2 · causal · r2 | i? | [Residents strongly prefer VR as an adjunct to conventional training rather than a replacem](residents-prefer-vr-as-adjunct.md) (supports) |
+| [Nebu P. 2023](https://doi.org/10.3390/ijerph20054226) | q2 · causal · r1 | i? | [An overwhelming majority of dental students (86%) disagreed that HVRS can replace conventi](hvrs-adjunct-not-replacement-student-perceptions.md) (supports) |
+| [Sohlin AM 2025](https://doi.org/10.1111/medu.15748) | q2 · qualitative · r3 | i? | [Simulation leaders perceive IVR as a supplement rather than a replacement for other simula](ivr-perceived-as-supplement-not-replacement.md) (supports) |
+| [Bork F 2019](https://doi.org/10.1002/ase.1864) | q2 · causal · r2 | i2; i1 | [In the gross anatomy course survey (N = 749), Anatomage received significantly higher rati](gross-anatomy-survey-anatomage-preferred-tutorial.md) (supports) |
+| [Lin Joseph 2026](https://doi.org/10.1186/s12909-026-09881-6) | q1 · qualitative · r3 | i? | [Students perceived benefits for review and recall with HoloLens, but not as a stand-alone ](hololens-review-recall-supplementary.md) (supports) |
+| [Owolabi Joshua O. 2025](https://doi.org/10.1186/s12909-025-07819-y) | q2 · review · r2 | i? | [Medical students reported familiarity and confidence after virtual labs, but the labs did ](virtual-labs-cannot-replace-hands-on-learning.md) (supports) |
+| [Sohail Fadieleh A 2025](https://doi.org/10.1136/bmjopen-2025-103139) | q2 · qualitative · r3 | i? | [Faculty and students view simulation as a valuable structured, risk-free precursor to real](simulation-valued-but-insufficient-lmic-clinical-skills.md) (supports) |
+| [Hammouda Sana Ben 2025](https://doi.org/10.1186/s12909-025-07402-5) | q1 · associational · r1 | i? | [In a survey, 93% of medical students supported adding VR anatomy scenarios to the curricul](students-support-vr-supplement-not-replacement.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

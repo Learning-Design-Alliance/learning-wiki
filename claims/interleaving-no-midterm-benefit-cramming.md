@@ -44,8 +44,9 @@ Analysis of two midterm exams in the same experiment, completed in individual an
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interleaved practice outperformed blocked practice across eight STEM classrooms](interleaving-beats-blocking-across-stem-classes.md) — the general claim this finding bears on, with the studies behind it
 - [Undergraduate physics students given interleaved homework scored higher on surprise criterial tests than those given blocked homework, with a larger difference in Stage 2](interleaving-criterial-test-benefit-physics.md) — related
 - [Interleaving improves both long-term memory for formulas and exact answer correctness on criterial tests, with a smaller benefit for correctness](interleaving-memory-and-correctness-submeasures.md) — related
 - [Students given interleaved and blocked physics homework reported similar study time, so more studying is an unlikely explanation for the interleaving advantage on surprise tests](interleaving-benefit-not-study-time.md) — related

@@ -44,8 +44,9 @@ Random-effects meta-analysis of studies with NEE or non-e-learning comparators a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 
 - [GRADE quality of evidence is very low for knowledge and low for skills](aee-grade-quality-very-low-knowledge-low-skills.md)
 - [Adaptive e-learning environments produce a large, statistically significant improvement in skills in health professionals and students compared with other educational interventions](aee-large-significant-skills-effect.md)

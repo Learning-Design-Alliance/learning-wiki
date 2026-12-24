@@ -43,6 +43,7 @@ Same within-subject study with 22 children; teacher-scored written summaries (ac
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Technology-enhanced stories yield a small but significant additional benefit over traditional story presentations for story comprehension and expressive vocabulary in young children](technology-enhanced-stories-small-benefit-comprehension-expressive-vocabulary.md) — the general claim this finding bears on, with the studies behind it
 - [AR 3D books significantly increase children's interest compared with paper books](ar-3d-books-increase-children-interest.md) — related

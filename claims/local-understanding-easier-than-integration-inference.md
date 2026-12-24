@@ -48,4 +48,4 @@ Descriptive statistics per task demand (Table 2): local understanding means were
 ## Related Claims
 - [Heritage learners scored only slightly higher than non-heritage learners on listening tasks, with no statistically significant group difference](hll-nhll-listening-scores-not-significant.md) — related
 - [Heritage learners showed broader attention to the passage and selective second-listening attention, while non-heritage learners focused on local information](hlls-broader-and-selective-listening-attention.md) — related
-- [Successful and unsuccessful listening performance in this study is associated with learners' strategic behaviour rather than with heritage or non-heritage status](strategy-use-not-group-status-explains-listening-success.md) — related
+- [The authors of a study of Portuguese learners interpret success in listening as linked mainly to strategy use while listening rather than to heritage or non-heritage status, an association they did not test](strategy-use-not-group-status-explains-listening-success.md) — related

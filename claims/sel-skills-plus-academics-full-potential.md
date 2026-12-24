@@ -52,7 +52,7 @@ The consensus statement enumerates social, emotional, and academic capacities to
 ## Related Claims
 - [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — related
 - [Praise for intelligence, rather than for effort, after success undermines children's motivation and performance after a later failure](feedback-praise-reduces-learning.md) — related
-- [Belonging Interventions Improve Outcomes](belonging-interventions-improve-outcomes.md) — related
+- [Brief belonging interventions raise grades or first-year completion among college students from groups that have historically progressed at lower rates, where the college gives them opportunities to belong](belonging-interventions-improve-outcomes.md) — related
 - [Students with a stronger sense of belonging tend to show more academic self-confidence, motivation, engagement and achievement (review reports Pedler et al.)](stronger-belonging-linked-engagement-achievement.md) — related
 - [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](sel-programs-improve-behavior-and-achievement.md) — related
 - [In schools where students experience peer support for academic work, student learning is more likely](peer-support-academic-work-learning-more-likely.md) — related
@@ -70,6 +70,6 @@ The consensus statement enumerates social, emotional, and academic capacities to
 - [Pokémon Go play is associated with improved social well-being, belonging, and connection, and reduced anxiety about leaving the house](pokemon-go-social-wellbeing-benefits.md) — a narrower finding that bears on this claim
 - [Belonging is a prerequisite for effective collaborative learning, not merely a positive outcome](belonging-prerequisite-for-collaborative-learning.md) — a narrower finding that bears on this claim
 - [The review proposes that embodied language learning engages learners holistically while promoting language skills and adding emotional and motivational benefits](embodied-language-learning-holistic-engagement-emotional-benefits.md) — a narrower finding that bears on this claim
-- [Goal-setting interventions with action plans and public commitment improved academic performance (review-reported)](goal-setting-intervention-academic-performance-gains.md) — a narrower finding that bears on this claim
+- [Goal-setting interventions with action plans and public commitment improved academic performance (review-reported)](goal-setting-intervention-boosts-ects-credits.md) — a narrower finding that bears on this claim
 - [All five academic identity dimensions significantly predict academic performance, led by academic commitment (β = 0.648)](identity-dimensions-predict-performance-jiroft.md) — related
 - [Student well-being and self-worth are linked to academic achievement and engagement](well-being-linked-achievement.md) — related

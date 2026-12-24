@@ -81,8 +81,9 @@ Pairwise comparisons on the Experiment 1 final MC test: the read statements cond
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Evidence on whether initial short-answer questions produce more learning than initial multiple-choice questions is mixed, with recent studies finding little or no difference](short-answer-versus-multiple-choice-retrieval-practice-evidence-is-mixed.md) — the general claim this finding bears on, with the studies behind it
 - [Effectiveness-score analyses indicated successful retrieval on MC and SA tests was equally effective without feedback, while SA retrieval yielded higher a scores with feedback (tentative)](effectiveness-score-mc-sa-retrieval-equivalence.md) — reports the opposite
 - [Corrective feedback during intervening tests improved final retention for short-answer tests but not for multiple-choice tests](feedback-benefits-sa-tests-not-mc-tests.md) — related
 - [Wrong responses on intervening multiple-choice tests propagated to the final test, and corrective feedback diminished this negative effect of MC lures](mc-lures-propagate-false-answers-feedback-diminishes.md) — related

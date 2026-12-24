@@ -44,8 +44,9 @@ Paired-samples t-test analysis (n = 14) of think-aloud interview utterances befo
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Automated feedback emails raise instructors' uptake of student contributions slightly, by about 7% of the control mean](automated-feedback-improves-teacher-uptake.md) — the general claim this finding bears on, with the studies behind it
 
 - [The increase in noticing dialogue was accompanied by a decrease in noticing mathematical activity, described as attentional tunneling — a design consideration for integrated dialogue-plus-content noticing training](attentional-tunneling-dialogue-over-mathematics.md) — a narrower finding that bears on this claim
 - [Dialogic noticing gains occurred in nearly all episodes — with significant increases in episodes 2, 3, 5, 7, and 9 — except episode 6, which did not change](episode-level-noticing-increases.md) — related

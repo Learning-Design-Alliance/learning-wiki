@@ -63,8 +63,9 @@ Same analysis for relevance, coded as components of the target concept. The arti
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Diversity of student-generated representations and solution methods is significantly correlated with learning from PF](rsm-diversity-correlates-with-pf-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Asking for a method instead of an answer does not significantly change how many solution attempts students generate before instruction](goal-type-does-not-change-number-of-solution-attempts.md) — related
 - [Instruction before problem solving leads students to generate fewer but higher-quality solution attempts than problem solving before instruction](instruction-first-fewer-better-solution-attempts.md) — related
 - [Number of canonical components in students' PF solutions correlates with conceptual knowledge, but the range of distinct components does not](canonical-components-correlate-conceptual-knowledge.md) — related

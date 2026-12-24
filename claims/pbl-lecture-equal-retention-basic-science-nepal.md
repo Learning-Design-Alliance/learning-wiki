@@ -43,8 +43,9 @@ Cross-sectional study of PAHS medical students; 99 of 107 completed a 50-item vi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL is superior to conventional instruction for long-term retention, according to a meta-synthesis of meta-analyses](pbl-superior-long-term-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Within one group with no comparison group, MCQ score gains during the lecture phase (midtest–pretest) did not differ significantly from gains during the PBL phase (posttest–midtest)](pbl-phase-no-additional-mcq-effect.md) — related
 - [Four weeks after instruction, medical students taught by self-directed learning scored higher on retention MCQs than students taught by didactic lecture](sdl-four-week-retention-exceeds-didactic-lecture.md) — reports the opposite
 - [First-year medical students scored higher on an immediate MCQ after self-directed learning than after a lecture on radial nerve injury, with a much smaller difference on median nerve injury](sdl-posttest-scores-exceed-didactic-lecture-clinical-anatomy.md) — reports the opposite

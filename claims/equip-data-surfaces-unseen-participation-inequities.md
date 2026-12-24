@@ -62,8 +62,9 @@ Interview statement by Haley McNamara, a researcher in the PIRT study, describin
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Video-based self-reflection helped some medical students identify mistakes in communication and technical skills of which they were previously unaware](video-self-reflection-reveals-unnoticed-mistakes.md) — the general claim this finding bears on, with the studies behind it
 - [Two gendered classroom cultures coexisted: rule-following vocal girls and disruptive boys receiving disproportionate time and space](two-gendered-classroom-cultures.md) — related
 - [ICT-enabled learning improves schoolgirls' practice and participation in learning, with girls sometimes scoring better than boys](ict-improves-girls-participation.md) — reports the opposite
 - [Random call users are motivated primarily by improving equity and diversity of voices heard in class, a benefit they weigh above anxiety costs](random-call-diversity-of-voices-motivation.md) — related

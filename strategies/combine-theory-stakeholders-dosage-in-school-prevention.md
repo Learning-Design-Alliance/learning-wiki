@@ -44,7 +44,7 @@ The review's stated implication for practitioners and policymakers is to design 
 - [School-only substance use interventions such as HeadOn and SUPEP improved knowledge and attitudes without corresponding behavioural change](../claims/school-only-interventions-knowledge-attitude-no-behaviour-change.md) [+W]
 - [No school-based intervention model for students already using substances was found: all examined models were preventive or protective in approach](../claims/no-corrective-school-substance-model-exists.md) [+W]
 - [The combined Climate and Preventure (CAP) trial showed no significant difference in cannabis use or cannabis-related harms between groups at any follow-up, despite greater cannabis-knowledge gains](../claims/cap-climate-preventure-no-cannabis-use-effect.md) [-W]
-- [Parent Implemented Intervention Improves Outcomes](../claims/parent-implemented-intervention-improves-outcomes.md) [+W]
+- [Parent-delivered interventions improve outcomes for children with autism spectrum disorder, by small amounts in the early years and more in group studies at school age](../claims/parent-implemented-intervention-improves-outcomes.md) [+W]
 
 ## Related Strategies
 

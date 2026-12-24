@@ -43,6 +43,7 @@ Difference-in-differences linear regression (STATA 15) on 88 test-score data poi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](physical-experience-enhances-science-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Mobile application simulator revision produced score improvements not significantly different from traditional gold-standard revision resources or no-revision control in undergraduate catheterisation training](mas-comparable-to-traditional-revision-resources.md) — related

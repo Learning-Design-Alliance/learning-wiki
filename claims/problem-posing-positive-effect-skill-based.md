@@ -41,6 +41,20 @@ Meta-analysis of five skill-based weighted effect sizes from experimental and qu
 
 > "The results showed that the problem posing intervention had a positive and statistically significant impact on the student learning outcomes, specifically knowledge-based, skill-based, ability-based, and attitude-beliefs."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does having learners make or change problems themselves improve their problem solving?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 quant-synthesis), `q2`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Roslinda Rosli 2014](https://doi.org/10.5539/ies.v7n13p227) | q3 · quant-synthesis · r2 | i3 | this claim |
+| [Suarsana 2019](https://doi.org/10.29333/iji.2019.12152a) | q3 · causal · r2 | i? | [Students taught with problem posing achieved better problem-solving ability than students ](problem-posing-better-than-conventional.md) (supports) |
+| [Yan Ping Xin 2025](https://doi.org/10.3390/educsci15121664) | q2 · causal · r? | i? | [A review reports that middle school students with learning disabilities improve at both so](comps-problem-posing-improves-solving-and-posing-learning-disabilities.md) (supports) |
+| [Ameya S. Kolarkar and Aimee A. Callender 2016](https://doi.org/10.48550/arxiv.1609.03517) | q2 · causal · r1 | i? | [Students who modified exam problems significantly outperformed non-modifiers on the studen](problem-modders-outperform-on-student-sourced-exam.md) (qualifies) |
+| [Christidamayani 2020](https://doi.org/10.23917/ijolae.v2i2.9981) | q2 · causal · r2 | i? | [The problem posing learning model did not significantly raise students' learning achieveme](pp-model-no-significant-achievement-effect.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

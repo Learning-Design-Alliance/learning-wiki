@@ -62,8 +62,9 @@ In the same 2 × 3 ANOVA on final SA test performance in Experiment 3, neither f
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback Enhances Retrieval Practice](feedback-enhances-retrieval-practice.md) — the general claim this finding bears on, with the studies behind it
 - [The multiple-choice practice advantage over true—false practice on comprehension outcomes was consistently observed across Experiments 2, 3, and 4](mc-over-tf-advantage-consistent-across-experiments.md) — a broader claim this one bears on
 - [Practice tests with closed-ended inference questions in either multiple-choice or true—false format improve essay-based comprehension over rereading (Experiment 1)](closed-ended-inference-practice-tests-improve-essay-comprehension.md) — related
 - [Making the text available during practice improves later comprehension, but the multiple-choice advantage over true—false remains regardless of text availability (Experiment 4)](text-availability-improves-comprehension-mc-advantage-remains.md) — related

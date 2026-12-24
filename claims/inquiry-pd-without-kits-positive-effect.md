@@ -48,7 +48,7 @@ Pooled result from the review's Results section (Table 1 category) covering ten 
 - [Inquiry-oriented elementary science programs providing science kits show effectively zero effects on achievement (weighted ES=+0.02 in 7 studies)](science-kit-programs-zero-effect.md) — related
 - [Best-evidence syntheses find inquiry-oriented approaches with teacher professional development most effective in primary science, and professional development, technology and support most effective in secondary science](best-evidence-synthesis-effective-school-science-programs.md) — a broader claim this one bears on
 - [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](cooperative-learning-group-rewards-and-individual-accountability.md) — related
-- [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — related
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](collaborative-learning-improves-outcomes.md) — related
 - [TAIA produced higher adjusted post-test scientific achievement than worksheet-supported inquiry, controlling for pre-test and ICT competency](taia-higher-posttest-achievement-rural.md) — related
 - [Science IDEAS, a science-reading integration program with daily blocks and extensive professional development, improved science achievement (ES=+0.66)](science-ideas-improves-science-achievement.md) — a narrower finding that bears on this claim
 - [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) — related

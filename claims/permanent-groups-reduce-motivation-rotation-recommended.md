@@ -44,8 +44,9 @@ A student quote (Subject 32) from the open-ended survey illustrating the 7.5% of
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students also reported disadvantages of the jigsaw technique, most often that it is time consuming and boring](student-reported-jigsaw-disadvantages-time-consuming.md) — the general claim this finding bears on, with the studies behind it
 - [Asian students in a Confucian-heritage learning culture can adapt to cooperative learning within six weeks of instruction.](asian-students-adapt-cooperative-learning-six-weeks.md) — related
 - [Role rotation created opportunities for perspective-taking and collaborative accountability, but also produced difficulty adapting to unfamiliar roles and uneven participation](role-rotation-perspective-taking-and-challenges.md) — related
 - [Systematic role rotation structured pre-service educational psychologists' engagement in AI-supported case-based learning by distributing problem-framing, analytical, intervention-oriented, and reflective responsibilities](role-rotation-distributes-professional-engagement-ai-cases.md) — related

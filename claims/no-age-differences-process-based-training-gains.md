@@ -43,8 +43,9 @@ Meta-analytic moderator analysis restricted to studies including both age groups
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning ability does not decline with age in healthy older adults](learning-ability-does-not-decline-with-age.md) — the general claim this finding bears on, with the studies behind it
 - [Process-based EF and WM training produces large improvements on trained tasks in older adults, exceeding both active and passive control treatments](process-based-training-large-target-gains-older-adults.md) — related
 - [Process-based EF and WM training yields significant near-transfer effects and smaller, mostly significant far-transfer effects in older adults](near-far-transfer-process-based-training-older-adults.md) — related
 - [Working-memory and executive-function training do not differ reliably in their effects, and gains do not vary with training time, adaptivity, or control type](no-moderator-effects-training-type-time-adaptivity.md) — related

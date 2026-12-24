@@ -14,7 +14,7 @@ grain_size: unit
 # Declared-Use Process Assessment
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 27 claims (11 for, 16 mixed) · 23 studies (7 qualitative, 7 design, 4 causal, 2 review, 2 theoretical, 1 associational), `q1`–`q4` · 0 of 23 report an effect size · 25 claims rest on one study
+> **Evidence** · 31 claims (12 for, 17 mixed, 2 against) · 27 studies (7 qualitative, 7 design, 5 review, 4 causal, 2 associational, 2 theoretical), `q1`–`q4` · 0 of 27 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 
@@ -88,6 +88,17 @@ Ask for three facts when the brief omits them: **which AI functions the task can
 | High stakes, and an outcome that AI use would compromise | Keep an AI-free controlled component for that outcome alongside the open declared-use work | [Dual AI-free and AI-allowed assessment](../claims/dual-assessment-ai-free-and-ai-allowed.md) [+W] |
 | Learners fear that declaring use will be penalised, or the rules differ across their courses | State what permitted use costs nothing, set a stated procedure for use outside the terms, and say that detection is not the basis for judgement | [Validity is a deeper problem than detection](../claims/assessment-validity-over-detection.md) [+M] |
 | A low-stakes formative cycle | Keep declaration and critique, and make the checkpoint a sampled conversation focused on feedback | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do students examine what an AI gives them, rather than take it as it comes?* [Students' critical examination of AI-generated outputs increased across learning cycles, though unevenly, with some participants continuing to seek confirmation from AI](../claims/critical-evaluation-of-ai-outputs-increased-unevenly.md) [~M]
+- *Do people who use AI say so openly?* [Survey figures cited in one review say 70% of students use AI for brainstorming but only 12% of them tell their teachers](../claims/covert-ai-use-disclosure-gap-undergraduates.md) [-W]
+- *Does asking for a record of AI use let a marker see how the student worked?* [The X1-X2-X3 structure made GenAI use visible and assessable as part of the assessed performance itself](../claims/x123-made-ai-use-visible-assessable.md) [+W]
+- *Are students and staff clear about which uses of AI are allowed?* [Awareness of institutional GenAI regulations does not automatically translate into clarity about rule-compliant use](../claims/awareness-does-not-yield-rule-compliance-clarity.md) [~W]
+- *Can an AI-text detector be trusted as evidence that a learner did not write the work?* [Detection-centered academic integrity regimes are unreliable and potentially biased, making sole reliance on AI detectors unsuitable for high-stakes decisions](../claims/ai-detection-unreliable-biased-high-stakes.md) [-W]
+- *Can the people who mark work tell which of it was written by AI?* [Markers cannot reliably distinguish AI-produced student work from student-authored work, even with authentic assessment formats](../claims/markers-cannot-detect-genai-assessments.md) [+W]
 
 ## Elements and limits
 

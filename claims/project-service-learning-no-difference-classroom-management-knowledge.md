@@ -43,8 +43,9 @@ Randomly divided groups, knowledge test: "The domain covering classroom manageme
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Undergraduates in service-learning courses had better learning outcomes than comparison students across 11 quasi-experimental studies (d = .332)](service-learning-positive-effect-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Project Service Learning General Pedagogical Knowledge Student Teachers](project-service-learning-general-pedagogical-knowledge-student-teachers.md)
 - [Student-teachers in a school-based service-learning project report lower self-efficacy for instruction and student engagement than peers in the standard programme](project-service-learning-lower-self-efficacy-instruction-engagement.md) — related
 - [Groups did not differ significantly in general pedagogical knowledge, classroom management knowledge items, self-efficacy, or practical experience](group-comparability-null-gpk-cm-knowledge.md) — related

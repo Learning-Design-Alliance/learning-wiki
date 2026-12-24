@@ -43,8 +43,9 @@ Between-arm comparisons in Table 3 of the randomized controlled trial (12 low-fi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In neonatal resuscitation training, high-fidelity simulation gives moderately better skill and slightly better knowledge than low-fidelity simulation, with three trials behind each result](hf-vs-lf-small-moderate-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [Skills acquired through simulation training were retained at 6–9 months, and intubation duration did not differ significantly between or within arms](skills-retained-6-9-months-duration-null.md) — related
 - [In separate one-group pre-test-to-post-test comparisons, a greater number of junior pediatric residents achieved the required neonatal intubation skills immediately after simulation-based training than at baseline in both the high- and low-fidelity mannequin arms](simulation-training-improves-neonatal-intubation-skills-both-fidelities.md) — related
 - [Overall ratings of intubation performance rose significantly from baseline to post-training and 6–9-month follow-up within each training arm](overall-intubation-score-gains-within-arms.md) — related

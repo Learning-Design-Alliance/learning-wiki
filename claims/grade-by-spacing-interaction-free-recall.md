@@ -43,8 +43,9 @@ A reported footnote analysis of Experiment 2 data found the grade-level by spaci
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one laboratory word-recall experiment, presenting words in a few long clusters gave no detectable advantage over massing them](distributed-beats-clustered-and-massed.md) — the general claim this finding bears on, with the studies behind it
 - [First-grade children show the typical spacing effect in free recall with the same picture procedures](first-graders-spacing-effect-free-recall.md) — related
 - [Preschool children do not exhibit a spacing effect in free recall, although they benefit from repetition](preschoolers-no-spacing-effect-free-recall.md) — related
 - [Preschool children benefit from repetition in free recall, recalling repeated pictures better than once-presented ones](preschoolers-benefit-from-repetition-free-recall.md) — related

@@ -62,7 +62,8 @@ The same models tested whether the result differed by length of enrollment (2 ye
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher coaching raises student achievement on standardized tests by a pooled 0.18 SD across 31 causal studies](coaching-pooled-achievement-effect-0-18-sd.md) — the general claim this finding bears on, with the studies behind it
 - [Job-embedded professional development for early education leaders and teachers produced no reliable difference in observed preschool classroom quality in a comparison of very few centers](ece-pdi-class-impacts-non-significant.md) — related
 - [Children enrolled for two years in centers whose leaders and teachers received job-embedded professional development grew faster in teacher-rated social-emotional development than comparison children, with no reliable difference in language, cognitive, literacy or mathematics growth](ece-pdi-two-year-sel-growth-effect.md) — related

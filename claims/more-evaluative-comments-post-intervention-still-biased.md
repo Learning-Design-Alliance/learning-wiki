@@ -63,11 +63,14 @@ Thematic analysis of evaluative comments following Braun and Clarke (2006) found
 
 ## Discussion
 
-
 ## Learner Variables
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Dialogic argumentation practice increases overall counterargument usage in sixth graders on both the intervention topic and the nonintervention topic across domains](im-dialogue-raises-counterargument-usage-both-domains.md) — the general claim this finding bears on, with the studies behind it
+
+- [Prior belief significantly biased argument evaluations, with a mean standardized prior-belief beta weight of .151 significantly different from zero](prior-belief-bias-aet.md) — the general claim this finding bears on, with the studies behind it
 - [Reading the own-side account elicited more valid elaborative inferences, relevant associations, consequences-for-present statements and evaluative comments, while the other-side account elicited more invalid inferences](own-side-text-deeper-processing-other-side-invalid-inferences.md) — related
 - [After an argumentation programme, some pupils moved from one-sided to two-sided comments on a contested history, but the changes in comment counts were small and not significant](shift-to-two-sided-reasoning-after-intervention.md) — related
 - [Participants' engagement (think-aloud word counts) did not differ significantly between texts or assessment points](engagement-word-counts-no-difference.md) — related

@@ -46,6 +46,6 @@ Informal discussions with ten instructors prompted by study 1 results; the autho
 
 ## Related Claims
 - [All seven surveyed physics faculty incorrectly predicted that students given diagrams would perform best](faculty-mispredict-diagram-benefit.md) — related
-- [Students given an instructor-drawn diagram scored significantly worse on two physics problems involving initial and final conditions, with averages lower by roughly 20% than other groups](given-diagram-worse-initial-final-conditions-problems.md) — related
-- [Across ten quiz problems in a semester, providing a diagram never improved performance and was detrimental on three](providing-diagrams-never-beneficial.md) — related
+- [Students given an instructor-drawn diagram scored significantly worse on two physics problems involving initial and final conditions, with averages lower by roughly 20% than other groups](provided-diagrams-worse-electrostatics-quizzes.md) — related
+- [In one physics course, giving students a diagram makes no reliable difference on a late quiz problem or on midterm and final exam scores](providing-diagrams-never-beneficial.md) — related
 - [A significantly larger percentage of diagram-given students scored below 5 out of 10 on the two problems than in the other groups](diagram-group-more-very-poor-performers.md) — related

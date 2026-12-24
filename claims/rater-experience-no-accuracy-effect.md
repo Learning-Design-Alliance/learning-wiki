@@ -46,5 +46,5 @@ Secondary GEE analysis of the randomised trial data on experience as a factor fo
 
 ## Related Claims
 - [Reviewer experience does not directly affect rating scale accuracy and does not interact with training condition](reviewer-experience-no-accuracy-effect.md) — possibly the same claim (merge candidate)
-- [Frame-of-reference rater training has no measurable effect on individual rating accuracy in a real-life standardized physical examination assessment](rater-training-no-accuracy-effect-real-exams.md) — related
+- [Frame-of-reference rater training has no measurable effect on individual rating accuracy in a real-life standardized physical examination assessment](rater-training-increases-stringency-toward-observers.md) — related
 - [Facilitator experience moderates scoring: novices rated mixed and negative videos higher than intermediate and experienced raters, qualified by a two-way interaction (F(4200) = 2.43, p = 0.049)](fbat-experience-interaction-scoring.md) — related

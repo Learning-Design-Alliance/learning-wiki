@@ -62,7 +62,8 @@ Senior students critiqued the 'one shot approach' of presenting all major and mi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [First-year spiral-curriculum students, who had more hours of concussion teaching, identified long-term consequences of repetitive concussive injury (dementia, second impact syndrome, Parkinsonism, CTE) more often than block-curriculum students in years 2–4](spiral-curriculum-better-long-term-sequelae-knowledge.md) — the general claim this finding bears on, with the studies behind it
 - [Junior students' perceived relevance of anatomy is dissociated from the importance they give it, and they call for stricter assessment as an incentive to study](anatomy-relevance-dissociated-from-importance.md) — related
 - [Repetitive delivery of similar teaching sessions consolidated peer teachers' anatomical knowledge](anatomy-ems-repetition-consolidates-knowledge.md) — related

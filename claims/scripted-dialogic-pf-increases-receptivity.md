@@ -43,7 +43,8 @@ Quasi-experimental comparison of a scripted PF dialogue condition (Role Assignme
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback provision support improves quality of feedback provision (g = 0.72) and quality of feedback reception (g = 0.69) but not subject-matter-related knowledge](provision-support-improves-both-process-qualities.md) — the general claim this finding bears on, with the studies behind it
 - [AI-GFCA students report better peer interaction, collaboration, form of interaction and provision of peer feedback, but reception of peer feedback does not differ](ai-gfca-interaction-mindset.md) — related
 - [In iteration 3, students in the scripted condition rated Thinq Tank easier to use, more helpful for giving feedback and easier to recover from errors in than students in the non-scripted condition](scripting-ease-of-use-differences-thinq-tank.md) — related

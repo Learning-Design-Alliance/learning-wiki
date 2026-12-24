@@ -44,7 +44,8 @@ Propensity score matching (1-to-2 nearest neighbor) matched 49 tutored Grade 6 s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Randomized trials of tutoring programs yield a pooled effect of 0.42 SD on student achievement across the full meta-analytic sample](tutoring-pooled-effect-042sd-full-sample.md) — the general claim this finding bears on, with the studies behind it
 - [Mathematics achievement scores rose significantly from pre-test to post-test among low-achieving middle school students receiving synchronous online mathematics tutoring in two rural schools, in single-group pre-post studies](online-tutoring-significant-within-group-gains.md) — related
 - [The RMEP Project had no statistically detectable impact on students' mathematics achievement as measured by SOL exams](rmep-no-impact-student-achievement.md) — related

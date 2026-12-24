@@ -66,13 +66,21 @@ Following an earlier successful large-scale replication in the same Midwestern s
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does a brief values-affirmation writing exercise before a threatening evaluation protect threatened learners' grades, compared with writing about an unimportant value?* This table gathers the studies behind this claim and the 1 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 review), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does a brief values-affirmation writing exercise before a threatening evaluation protect threatened learners' grades, compared with writing about an unimportant value?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **11 distinct studies** (7 causal, 3 review, 1 theoretical), `q2`–`q3`, 2 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Cohen et al. 2006](https://doi.org/10.1126/science.1128317) | q3 · causal · r2 | i? | this claim |
 | [Hanselman et al. 2017](https://doi.org/10.1037/edu0000141) | q3 · causal · r3 | i0 · negligible effect, d=-0.07 (95% CI -0.19 to 0.05); the interval excludes the size of the earlier benefit | this claim |
 | [Hernández 2022](https://doi.org/10.54300/165.102) | q2 · review · r1 | i? | [A policy report's narrative review states that values affirmation reduced stereotype-threa](values-affirmation-long-term-benefits-black-students.md) (supports) |
+| Bradley 2015 | q3 · causal · r3 | i? | [A district-wide randomized trial of values affirmation in 7th grade produced significant b](values-affirmation-district-trial-modest-impacts.md) (supports) |
+| Borman 2013 | q3 · causal · r2 | i? | [Hispanic seventh graders scored lower in reading and mathematics in the comparison group, ](self-affirmation-erased-hispanic-test-score-gap.md) (qualifies); [Self-affirmation writing showed no detectable reduction in the Black-White test score gap ](self-affirmation-no-black-white-gap-reduction.md) (qualifies) |
+| [Han 2026](https://doi.org/10.4236/jss.2026.144014) | q2 · review · r2 | i? | [Self-affirmation effects are mixed in some contexts: Dee (2015) found positive outcomes fo](affirmation-mixed-null-subgroup-effects.md) (qualifies); [Self-affirmation interventions improve academic performance, with GPA gains of 0.24-0.34 p](affirmation-gpa-gains-gap-reductions.md) (supports) |
+| [Harackiewicz 2014](https://doi.org/10.1037/a0034679) | q3 · causal · r3 | i1 | [Values affirmation significantly improved final course grades for first-generation student](values-affirmation-improves-fg-biology-grades.md) (qualifies) |
+| [Harackiewicz 2016](https://doi.org/10.1037/pspp0000075) | q3 · causal · r3 | i? | [The VA (values-affirmation) intervention showed no significant effects on course grades, a](va-intervention-no-effects-nonreplication.md) (qualifies) |
+| [Harackiewicz Judith M. 2018](https://doi.org/10.1146/annurev-psych-122216-011725) | q3 · review · r2 | i? | [Values affirmation integrated into college science courses reduces gender and social class](values-affirmation-college-gaps.md) (qualifies) |
+| [Traxler 2015](https://doi.org/10.48550/arxiv.1507.05107) | q2 · theoretical · r3 | i? | [Reformed pedagogies and a values-affirmation exercise reduced or eliminated gender gaps in](reformed-pedagogy-gender-gap-reduction-mixed-replication.md) (qualifies) |
+| [Katherine Woolf 2009](https://doi.org/10.1186/1472-6920-9-35) | q3 · causal · r2 | i? | [The self-affirmation intervention significantly improved OSCE performance for both white a](self-affirmation-osce-both-groups-improved.md) (qualifies); [A brief written self-affirmation intervention produced a significant ethnicity by interven](self-affirmation-written-interaction-reversed-direction.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -108,7 +116,7 @@ Following an earlier successful large-scale replication in the same Midwestern s
 - [The review reports that a brief values-affirmation writing assignment raised Black students' semester grades, narrowing the Black-White achievement gap](values-affirmation-grade-gains-reported.md) — related
 - [Utility-value interventions improve grades, with the largest gains for first-generation and underrepresented minority students, and can improve STEM persistence years later](utility-value-interventions-improve-grades-and-persistence.md) — related
 - [Self-efficacy motivational feedback messages yielded the best learning gains among three theory-based motivational interventions in Experiment 2](self-efficacy-messages-best-learning-gains.md) — related
-- [Student and teacher engagement with the values-affirmation exercise declined notably by the fourth administration](engagement-declines-by-fourth-exercise.md) — related
+- [Student and teacher engagement with the values-affirmation exercise declined notably by the fourth administration](high-fidelity-to-treatment-student-engagement-varies.md) — related
 - [A district-wide randomized trial of values affirmation in 7th grade produced significant but relatively modest impacts compared to prior studies](values-affirmation-district-trial-modest-impacts.md) — related
 - [In the first of two cohorts, African American and Hispanic students assigned to self-affirmation writing in grade 7 earned slightly higher grade 8 grades (d=0.152)](cohort-1-grade8-persistent-benefit.md) — a narrower finding that bears on this claim
 - [A large-scale replication of self-affirmation writing exercises found no evidence of treatment benefits for potentially threatened students in the new cohort 2 study.](cohort-2-self-affirmation-null-replication.md) — related

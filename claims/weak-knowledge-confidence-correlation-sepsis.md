@@ -43,8 +43,9 @@ Pearson product-moment correlation in the 355-nurse survey found "a weak yet sta
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student self-assessments correlate moderately with expert ratings, with correlations varying widely across educational contexts](self-assessment-accuracy-correlations-vary-context.md) — the general claim this finding bears on, with the studies behind it
 - [Registered nurses show moderate sepsis knowledge with major gaps in early clinical sign recognition and septic shock management](nurse-sepsis-knowledge-gaps-eastern-china.md) — related
 - [Recent sepsis training was associated with higher confidence but not higher knowledge scores](recent-training-confidence-not-knowledge.md) — related
 - [Presence of a sepsis screening tool showed no significant association with nurses' knowledge or confidence](screening-tool-no-knowledge-confidence-link.md) — related

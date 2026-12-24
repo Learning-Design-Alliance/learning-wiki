@@ -45,6 +45,8 @@ Quasi-experimental comparison in three classes of an Anatolian Vocational High S
 Problems in the article itself, found on checking this page against it: Tables 3 to 6 swap the group sizes and labels (experimental n is 49 in the text and Table 6 but 32 in Tables 3 and 4), and df is printed as 80 for 81 students.
 
 ## Related Claims
+
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](collaborative-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Descriptively, experimental-group students showed fewer Newton's-law misconceptions than control-group students despite the null test result](group-work-descriptive-fewer-misconceptions.md) — related
 - [Argumentation-based learning activities did not produce a statistically significant difference in 7th graders' conceptual understanding of Force and Motion compared with regular instruction](argumentation-no-significant-conceptual-understanding-gain-force-motion.md) — related
 - [Ninth-grade students taught Newton's Laws through project-based learning game techniques scored significantly higher on a concept achievement post-test than students taught by traditional methods](pbl-game-techniques-higher-physics-posttest.md) — related

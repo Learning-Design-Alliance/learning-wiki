@@ -44,6 +44,7 @@ Independent-samples t-test comparison of unified final theoretical examination s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [The cohort taught with a four-stage Kolb-BOPPPS laboratory model had a significantly lower failure rate on the final examination (15.5% vs. 55.0%) than the previous year's cohort, and more excellent grades (14.8% vs. 1.3%)](four-stage-model-grade-distribution-shift.md) — related

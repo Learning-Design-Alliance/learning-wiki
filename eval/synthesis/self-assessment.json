@@ -49,6 +49,10 @@
         [
           "workflow-condition-self-assessment-confidence-effect",
           "~"
+        ],
+        [
+          "self-assessment-feedback-reduced-learning-phase-task-selection",
+          "~"
         ]
       ]
     },
@@ -154,6 +158,18 @@
         ],
         [
           "exp2-signed-metacognitive-bias-not-replicated",
+          "~"
+        ],
+        [
+          "overconfidence-evaluating-self-generated-examples",
+          "+"
+        ],
+        [
+          "poor-correlation-self-perceived-objective-ebm-searching",
+          "+"
+        ],
+        [
+          "students-rate-empathy-higher-than-sps",
           "~"
         ]
       ]

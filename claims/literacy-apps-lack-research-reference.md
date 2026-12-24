@@ -69,7 +69,7 @@ The report cites, without reproducing the study's design, a 2015 Joan Ganz Coone
 
 ## Related Claims
 
-- [No readily accessible sources of rigorous evidence exist for most ed-tech products](no-rigorous-evidence-ed-tech-products.md) — the general claim this finding bears on, with the studies behind it
+- [School district staff report having no readily accessible source of rigorous evidence on ed-tech products and rely largely on peers' and their own educators' recommendations](no-rigorous-evidence-ed-tech-products.md) — the general claim this finding bears on, with the studies behind it
 
 - [Dinosaurs was the most popular chatbot topic, especially among first graders, with sneakers and shoes second](ama-topic-popularity-dinosaurs.md) — related
 - [Most popular EdTech products lack research evidence of positive learning impact](edtech-products-lack-evidence-base.md) — related

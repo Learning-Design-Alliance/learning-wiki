@@ -43,8 +43,9 @@ In this single-center parallel-group RCT, 20 medical interns were randomized 1:1
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Dry lab training is associated with higher post-test technical performance than virtual reality robotic training in the pooled meta-analysis](dl-higher-posttest-technical-performance-pooled.md) — the general claim this finding bears on, with the studies behind it
 - [By week 3 the VR group caught up with the control group with no significant difference in thoracentesis scores](vr-catches-up-by-week-3.md) — related
 - [VR simulation training produces higher DOPS procedural skill scores than real-patient or mannequin training for ECG lead placement](vr-training-higher-dops-ecg-lead-placement.md) — related
 - [Interns trained in VR outscored mannequin-trained interns on thoracentesis, but the VR group's unlimited individual practice may explain the difference rather than VR itself](vr-training-intensity-confound.md) — related
@@ -52,7 +53,7 @@ In this single-center parallel-group RCT, 20 medical interns were randomized 1:1
 - [Students trained via VR report significantly greater satisfaction than students trained on real patients or a mannequin](vr-training-greater-satisfaction-ecg-training.md) — related
 - [The VR group scored significantly lower than controls at week 2, reflecting an initial learning curve with the VR system](vr-initial-learning-curve-week-2.md) — related
 - [Virtual simulations and mannequins or real persons show no significant difference in improving knowledge in medical and nursing education](vs-mannequin-rp-no-difference-knowledge.md) — related
-- [Virtual patients more effectively improve skills than traditional education (pooled SMD=0.90)](vp-traditional-skills-advantage.md) — a broader claim this one bears on
+- [Virtual patients improve clinical skills more than traditional education on average (pooled SMD 0.90), but results vary widely and some trials find no difference](vp-traditional-skills-advantage.md) — a broader claim this one bears on
 - [VR group showed numerically greater ATLS performance gains than the mannequin group in exploratory comparison](vr-eye-tracking-greater-atls-gains-pilot.md) — related
 - [The mannequin simulator received significantly higher total feedback scores than the VR simulator, and higher scores in all six domains except knowledge](mannequin-higher-feedback-scores-than-vr.md) — related
 - [Medical students trained with the VR NVD simulator achieved significantly higher post-simulation knowledge scores than those trained with the mannequin simulator](vr-simulator-higher-post-simulation-knowledge-scores.md) — related

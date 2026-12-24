@@ -41,6 +41,26 @@ Review's domain-level synthesis across outcome domains (Fig. 2). The review repo
 
 > "Looking across outcome domains (Fig. 2), the strongest support was seen for clinical reasoning and history-taking performance, with 7 of 8 studies (88%) favoring AI."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does practising with a generative-AI patient improve interviewing and history-taking on an assessment afterwards?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **11 distinct studies** (9 causal, 2 review), `q2`–`q4`, 5 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Mofidi Seyed Ali 2026](https://doi.org/10.1186/s12909-026-10242-6) | q2 · review · r3 | i? | this claim; [Some active-comparator studies did not show AI-VP superiority: overall OSCE differences we](ai-chatbot-not-superior-peer-role-play-osce.md) (counts against) |
+| [Yang 2026](https://doi.org/10.48550/arxiv.2609.10939) | q3 · causal · r2 | i3; i?; i0 | [In one randomised trial, multi-agent AI standardized patient training gave higher final OS](ma-scaffolding-improves-osce-exam-score.md) (supports); [AI-SP training was associated with higher simulated clinical interview scores in informati](ai-sp-interview-performance-empathy-null.md) (supports) |
+| [Luo et al. 2025](https://doi.org/10.1038/s41746-025-01841-6) | q4 · causal · r2 | i? | [In one randomised trial, multi-agent AI standardized patient training gave higher final OS](ma-scaffolding-improves-osce-exam-score.md) (supports) |
+| [Wu et al. 2026](https://doi.org/10.1038/s41746-026-03372-0) | q3 · causal · r2 | i?; i1 · small and not significant, d = 0.38 for AI against human patients | [In one randomised trial, multi-agent AI standardized patient training gave higher final OS](ma-scaffolding-improves-osce-exam-score.md) (supports); [Controlled GenAI virtual-patient and communication studies reported short-term skill gains](genai-virtual-patient-short-term-gains-mixed.md) (qualifies) |
+| [Stone Alicia 2026](https://doi.org/10.2196/92486) | q3 · causal · r2 | i2 | [LLM-VSP self-practice improves medical history-taking performance in matched comparison (C](llm-vsp-improves-history-taking-matched.md) (supports) |
+| [Wang et al. 2025](https://doi.org/10.1186/s12909-025-07614-9) | q3 · causal · r2 | i3 | [GPT-simulated patient training produced significantly higher post-training structured clin](gpt-simulation-higher-post-training-osce-history-taking.md) (supports) |
+| [Gao Lingling 2026](https://doi.org/10.1186/s12909-026-09219-2) | q3 · causal · r2 | i3 | [AI-simulated patients improve gynecological history-taking checklist completion and reduce](ai-simulated-patient-checklist-completion-gynecology.md) (supports) |
+| [Zhao J 2026](https://doi.org/10.3389/feduc.2026.1907589) | q2 · review · r3 | i? | [Controlled GenAI virtual-patient and communication studies reported short-term skill gains](genai-virtual-patient-short-term-gains-mixed.md) (qualifies) |
+| [Haut et al. 2026](https://doi.org/10.2196/93034) | q3 · causal · r2 | i? | [Controlled GenAI virtual-patient and communication studies reported short-term skill gains](genai-virtual-patient-short-term-gains-mixed.md) (qualifies) |
+| [Dang et al. 2026](https://doi.org/10.1186/s12909-026-09305-5) | q3 · causal · r2 | i? | [Controlled GenAI virtual-patient and communication studies reported short-term skill gains](genai-virtual-patient-short-term-gains-mixed.md) (qualifies) |
+| [Gilbert Valentin 2026](https://doi.org/10.1186/s12909-026-08804-9) | q2 · causal · r1 | i? | [Evidence of transfer from AI-VP training to real clinical practice is scarce, and one coho](ai-vp-transfer-to-practice-scarce.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

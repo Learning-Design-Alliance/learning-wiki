@@ -1,0 +1,662 @@
+# Fink, Heitzmann, Siebeck, Fischer & Fischer (2021): reflection phases added to
+# virtual patients, medical students learning to diagnose. One experiment with random
+# assignment to three groups. The main result is null; the improvements are changes within
+# the learning phase, not gains over the control group, which improved too. The claim on
+# case format and channels reports the authors' explanation of the null, which this
+# experiment does not test: the record supports it only as the null result being explained.
+# The text extraction prints Greek letters as LaTeX, so partial eta squared reads
+# "p2 = 0.02". The article's degrees of freedom imply some missing cases it does not count.
+
+schema_version: 2
+study:
+  key: fink-2021
+  citation: 'Fink, M. C., Heitzmann, N., Siebeck, M., Fischer, F., & Fischer, M. R. (2021). Learning to
+    diagnose accurately through virtual patients: do reflection phases have an added benefit? BMC Medical
+    Education, 21, 523.'
+  doi: 10.1186/s12909-021-02937-9
+  design:
+    family: randomized-controlled-trial
+    design_detail: Pretest-posttest experiment with participants randomly assigned to concluding reflection,
+      accompanying reflection or a control group. The article calls it a three-group experiment, not a
+      trial. Data collection moved from the lab to the web midway because of COVID-19, in similar proportions
+      across groups.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext (PMC copy)
+  verification: unverified
+appears_in:
+  - claim: case-format-and-channel-explanations-reflection-effectiveness
+    bearing: supports
+    anchor: fink-maximilian-c-2021
+  - claim: case-format-and-channel-explanations-reflection-effectiveness
+    bearing: supports
+    anchor: fink-maximilian-c-2021-2
+  - claim: hypotheses-improve-during-reflection-phases
+    bearing: supports
+    anchor: fink-maximilian-c-2021
+  - claim: hypotheses-improve-during-reflection-phases
+    bearing: supports
+    anchor: fink-maximilian-c-2021-2
+evidence_base:
+  unit: participants
+  size:
+    value: 121
+    unit: participants
+  population:
+    description: Medical students in their third to fifth year at LMU Munich with high German proficiency;
+      82 female, 10 male, 29 gave no answer.
+    age_or_stage: Third to fifth year of medical school, mean age 24.90 years
+    age:
+      unit: years
+      mean: 24.9
+      sd: 4.01
+  context:
+    setting: A computer room at the university hospital, or online with an experimenter on video chat;
+      October 2019 to February 2021. Virtual patients in the CASUS learning environment.
+  arms:
+    - id: concluding-reflection
+      description: Three virtual patients on dyspnoea (history-taking by choosing from 69 questions answered
+        on video, 5 to 10 min each), each followed by a video expert solution; nine reflection questions
+        after completing each case, before the final diagnosis.
+      size:
+        value: 42
+        unit: participants
+      dose:
+        amount: 3
+        unit: virtual patients
+        detail: learning phase; 4 min 20 s of reflection within each case
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+    - id: accompanying-reflection
+      description: Three virtual patients on dyspnoea (history-taking by choosing from 69 questions answered
+        on video, 5 to 10 min each), each followed by a video expert solution; the reflection phase came
+        halfway through each case, after 5 min.
+      size:
+        value: 39
+        unit: participants
+      dose:
+        amount: 3
+        unit: virtual patients
+        detail: learning phase; 4 min 20 s of reflection within each case
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+    - id: control
+      description: Three virtual patients on dyspnoea (history-taking by choosing from 69 questions answered
+        on video, 5 to 10 min each), each followed by a video expert solution; no reflection phase.
+      size:
+        value: 40
+        unit: participants
+      dose:
+        amount: 3
+        unit: virtual patients
+        detail: learning phase
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+comparisons:
+  - id: three-conditions
+    kind: between-groups
+    index_arm:
+      - concluding-reflection
+      - accompanying-reflection
+    reference_arm: control
+    description: Overall test of the three conditions (two kinds of reflection and the control group),
+      not a contrast of reflection pooled against control.
+  - id: accompanying-vs-concluding
+    kind: between-groups
+    index_arm: accompanying-reflection
+    reference_arm: concluding-reflection
+    description: Reflection halfway through a case against reflection after completing it.
+  - id: reflection-phase-change
+    kind: within-subject-baseline
+    index_arm:
+      - concluding-reflection
+      - accompanying-reflection
+    description: 'Both reflection groups together: hypothesis at the end of the reflection phase against
+      the start of it.'
+  - id: reflection-encounter-change
+    kind: within-subject-baseline
+    index_arm:
+      - concluding-reflection
+      - accompanying-reflection
+    description: 'Both reflection groups together: final diagnosis against the hypothesis at the start
+      of the encounter.'
+  - id: control-encounter-change
+    kind: within-subject-baseline
+    index_arm: control
+    description: 'Control group: final diagnosis against the hypothesis at the start of the encounter.'
+  - id: reflection-groups-association
+    kind: none
+    description: Association with prior knowledge across both reflection groups; no contrast.
+observations:
+  - id: posttest-accuracy-ancova
+    comparison_ref: three-conditions
+    outcome:
+      construct: Diagnostic accuracy
+      source_language: diagnostic accuracy
+      measure: Diagnosis chosen from a menu of 180 for each virtual patient, scored 1, 0.5 or 0 against
+        an expert solution; mean over the posttest patients, one dropped for a floor effect
+      scale: 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediate posttest, after the learning phase
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.02
+      statistic: F(2, 114) = 0.93
+      p_value: '.398'
+      model: ANCOVA on posttest accuracy, adjusted for pretest accuracy
+      interpretation: No added benefit of reflection phases.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: 121 were randomised; the n analysed is not printed.
+    source_quote: there was no statistically significant difference in posttest diagnostic accuracy between
+      the conditions, F(2, 114) = 0.93, p = .398, ... p2 = 0.02.
+    source_location: Results, RQ1
+  - id: posttest-accuracy-accompanying-vs-concluding
+    comparison_ref: accompanying-vs-concluding
+    outcome:
+      construct: Diagnostic accuracy
+      source_language: diagnostic accuracy
+      measure: Diagnosis chosen from a menu of 180 for each virtual patient, scored 1, 0.5 or 0 against
+        an expert solution; mean over the posttest patients, one dropped for a floor effect
+      scale: 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediate posttest, after the learning phase
+    result:
+      measure_type: other
+      statistic: t(114) = 0.93
+      p_value: '.356'
+      model: Pairwise comparison after the ANCOVA
+      interpretation: The two kinds of reflection did not differ.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: accompanying reflection and concluding reflection did not differ from each other, t(114)
+      = 0.93, p = .356.
+    source_location: Results, RQ1
+  - id: posttest-accuracy-mean-concluding-reflection
+    arm_ref: concluding-reflection
+    outcome:
+      construct: Diagnostic accuracy
+      source_language: diagnostic accuracy
+      measure: Diagnosis chosen from a menu of 180 for each virtual patient, scored 1, 0.5 or 0 against
+        an expert solution; mean over the posttest patients, one dropped for a floor effect
+      scale: 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediate posttest, after the learning phase
+    result:
+      measure_type: mean
+      estimate: 0.44
+      sd: 0.33
+      unit: mean accuracy, 0 to 1
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The article prints group sizes of 42, 39 and 40 at assignment; its tests imply
+      one or more cases missing, and no n is printed for this figure.
+    source_quote: Diagnostic accuracy in VPs - posttest 0.44 (0.33) 0.37 (0.31) 0.34 (0.33) 1.03 2, 117
+      0.360
+    source_location: 'Table 1 (columns: concluding, accompanying, control)'
+  - id: posttest-accuracy-mean-accompanying-reflection
+    arm_ref: accompanying-reflection
+    outcome:
+      construct: Diagnostic accuracy
+      source_language: diagnostic accuracy
+      measure: Diagnosis chosen from a menu of 180 for each virtual patient, scored 1, 0.5 or 0 against
+        an expert solution; mean over the posttest patients, one dropped for a floor effect
+      scale: 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediate posttest, after the learning phase
+    result:
+      measure_type: mean
+      estimate: 0.37
+      sd: 0.31
+      unit: mean accuracy, 0 to 1
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The article prints group sizes of 42, 39 and 40 at assignment; its tests imply
+      one or more cases missing, and no n is printed for this figure.
+    source_quote: Diagnostic accuracy in VPs - posttest 0.44 (0.33) 0.37 (0.31) 0.34 (0.33) 1.03 2, 117
+      0.360
+    source_location: 'Table 1 (columns: concluding, accompanying, control)'
+  - id: posttest-accuracy-mean-control
+    arm_ref: control
+    outcome:
+      construct: Diagnostic accuracy
+      source_language: diagnostic accuracy
+      measure: Diagnosis chosen from a menu of 180 for each virtual patient, scored 1, 0.5 or 0 against
+        an expert solution; mean over the posttest patients, one dropped for a floor effect
+      scale: 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediate posttest, after the learning phase
+    result:
+      measure_type: mean
+      estimate: 0.34
+      sd: 0.33
+      unit: mean accuracy, 0 to 1
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The article prints group sizes of 42, 39 and 40 at assignment; its tests imply
+      one or more cases missing, and no n is printed for this figure.
+    source_quote: Diagnostic accuracy in VPs - posttest 0.44 (0.33) 0.37 (0.31) 0.34 (0.33) 1.03 2, 117
+      0.360
+    source_location: 'Table 1 (columns: concluding, accompanying, control)'
+  - id: gain-by-conceptual-knowledge
+    comparison_ref: reflection-groups-association
+    outcome:
+      construct: Gain in diagnostic accuracy, pretest to posttest
+      source_language: the gain in diagnostic accuracy from pretest to posttest
+      measure: Virtual patients at pretest and posttest
+      scale: 0 to 1 at each test
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediate posttest, after the learning phase
+    result:
+      measure_type: correlation
+      estimate: 0.12
+      statistic: Pearson r, one-tailed
+      p_value: '.139'
+      note: With pretest conceptual knowledge.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The number of participants in this analysis is not printed.
+    source_quote: Across both reflection groups, the gain in diagnostic accuracy from pretest to posttest
+      was not correlated with either pretest conceptual knowledge (r = .12, p = .139) or strategic knowledge
+      (r = .10, p = .207).
+    source_location: Results, RQ2
+  - id: gain-by-strategic-knowledge
+    comparison_ref: reflection-groups-association
+    outcome:
+      construct: Gain in diagnostic accuracy, pretest to posttest
+      source_language: the gain in diagnostic accuracy from pretest to posttest
+      measure: Virtual patients at pretest and posttest
+      scale: 0 to 1 at each test
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediate posttest, after the learning phase
+    result:
+      measure_type: correlation
+      estimate: 0.1
+      statistic: Pearson r, one-tailed
+      p_value: '.207'
+      note: With pretest strategic knowledge.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The number of participants in this analysis is not printed.
+    source_quote: Across both reflection groups, the gain in diagnostic accuracy from pretest to posttest
+      was not correlated with either pretest conceptual knowledge (r = .12, p = .139) or strategic knowledge
+      (r = .10, p = .207).
+    source_location: Results, RQ2
+  - id: hypothesis-change-over-reflection
+    comparison_ref: reflection-phase-change
+    outcome:
+      construct: Correctness of the current diagnosis
+      source_language: current hypothesis and diagnostic accuracy
+      measure: Hypothesis or final diagnosis chosen from the same menu of 180, scored against an expert
+        solution
+      scale: 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the learning phase (three virtual patients)
+    result:
+      measure_type: other
+      statistic: t(73) = 2.73
+      p_value: '.004'
+      model: Paired samples t test, one-tailed
+      descriptives: start of reflection 0.50 (SD 0.21), end 0.57 (0.25); hypothesis unchanged 90.1%, improved
+        7.0%, worse 2.9%
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The number of participants in this analysis is not printed.
+    source_quote: A paired samples t-test showed that participants improved their current hypothesis from
+      the start to the end of reflection phases (t(73) = 2.73, p = .004).
+    source_location: Results, RQ3; Table 2
+  - id: encounter-change-reflection-groups
+    comparison_ref: reflection-encounter-change
+    outcome:
+      construct: Correctness of the current diagnosis
+      source_language: current hypothesis and diagnostic accuracy
+      measure: Hypothesis or final diagnosis chosen from the same menu of 180, scored against an expert
+        solution
+      scale: 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the learning phase (three virtual patients)
+    result:
+      measure_type: other
+      statistic: t(79) = 7.91
+      p_value: < .001
+      model: Paired samples t test, exploratory
+      descriptives: start of encounter 0.39 (SD 0.21), final diagnosis 0.58 (0.21); unchanged 66.6%, improved
+        29.7%, worse 3.7%
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The number of participants in this analysis is not printed.
+    source_quote: diagnostic accuracy at the end of the virtual patient encounter was significantly higher
+      than their current hypothesis at the start of the virtual patient encounter (t(79) = 7.91, p < .001).
+    source_location: Results, RQ3; Table 2
+  - id: encounter-change-control
+    sample:
+      value: 40
+      unit: participants
+    comparison_ref: control-encounter-change
+    outcome:
+      construct: Correctness of the current diagnosis
+      source_language: current hypothesis and diagnostic accuracy
+      measure: Hypothesis or final diagnosis chosen from the same menu of 180, scored against an expert
+        solution
+      scale: 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the learning phase (three virtual patients)
+    result:
+      measure_type: other
+      statistic: t(39) = 3.08
+      p_value: '.002'
+      model: Paired samples t test, one-tailed
+      descriptives: start of encounter 0.45 (SD 0.21), final diagnosis 0.55 (0.19); unchanged 71.6%, improved
+        22.0%, worse 6.4%
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: significantly higher than their current hypothesis at the start of the virtual patient
+      encounters (t(39) = 3.08, p = .002).
+    source_location: Results, RQ3; Table 2
+  - id: process-mean-reflection-groups-encounter-start
+    arm_ref:
+      - concluding-reflection
+      - accompanying-reflection
+    outcome:
+      construct: Correctness of the current diagnosis
+      source_language: current hypothesis and diagnostic accuracy
+      measure: Hypothesis or final diagnosis chosen from the same menu of 180, scored against an expert
+        solution
+      scale: 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Start of the virtual patient encounter, learning phase
+    result:
+      measure_type: mean
+      estimate: 0.39
+      sd: 0.21
+      unit: mean score, 0 to 1
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The number of participants in this analysis is not printed.
+    source_quote: Reflection conditions 0.39 (0.21) 0.50 (0.21) 0.57 (0.25) 0.58 (0.21)
+    source_location: Table 2
+  - id: process-mean-reflection-groups-reflection-start
+    arm_ref:
+      - concluding-reflection
+      - accompanying-reflection
+    outcome:
+      construct: Correctness of the current diagnosis
+      source_language: current hypothesis and diagnostic accuracy
+      measure: Hypothesis or final diagnosis chosen from the same menu of 180, scored against an expert
+        solution
+      scale: 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Start of the reflection phase, learning phase
+    result:
+      measure_type: mean
+      estimate: 0.5
+      sd: 0.21
+      unit: mean score, 0 to 1
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The number of participants in this analysis is not printed.
+    source_quote: Reflection conditions 0.39 (0.21) 0.50 (0.21) 0.57 (0.25) 0.58 (0.21)
+    source_location: Table 2
+  - id: process-mean-reflection-groups-reflection-end
+    arm_ref:
+      - concluding-reflection
+      - accompanying-reflection
+    outcome:
+      construct: Correctness of the current diagnosis
+      source_language: current hypothesis and diagnostic accuracy
+      measure: Hypothesis or final diagnosis chosen from the same menu of 180, scored against an expert
+        solution
+      scale: 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: End of the reflection phase, learning phase
+    result:
+      measure_type: mean
+      estimate: 0.57
+      sd: 0.25
+      unit: mean score, 0 to 1
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The number of participants in this analysis is not printed.
+    source_quote: Reflection conditions 0.39 (0.21) 0.50 (0.21) 0.57 (0.25) 0.58 (0.21)
+    source_location: Table 2
+  - id: process-mean-reflection-groups-encounter-end
+    arm_ref:
+      - concluding-reflection
+      - accompanying-reflection
+    outcome:
+      construct: Correctness of the current diagnosis
+      source_language: current hypothesis and diagnostic accuracy
+      measure: Hypothesis or final diagnosis chosen from the same menu of 180, scored against an expert
+        solution
+      scale: 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Final diagnosis at the end of the encounter, learning phase
+    result:
+      measure_type: mean
+      estimate: 0.58
+      sd: 0.21
+      unit: mean score, 0 to 1
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The number of participants in this analysis is not printed.
+    source_quote: Reflection conditions 0.39 (0.21) 0.50 (0.21) 0.57 (0.25) 0.58 (0.21)
+    source_location: Table 2
+  - id: process-mean-control-encounter-start
+    sample:
+      value: 40
+      unit: participants
+    arm_ref: control
+    outcome:
+      construct: Correctness of the current diagnosis
+      source_language: current hypothesis and diagnostic accuracy
+      measure: Hypothesis or final diagnosis chosen from the same menu of 180, scored against an expert
+        solution
+      scale: 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Start of the virtual patient encounter, learning phase
+    result:
+      measure_type: mean
+      estimate: 0.45
+      sd: 0.21
+      unit: mean score, 0 to 1
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Control group 0.45 (0.21) - - 0.55 (0.19)
+    source_location: Table 2
+  - id: process-mean-control-encounter-end
+    sample:
+      value: 40
+      unit: participants
+    arm_ref: control
+    outcome:
+      construct: Correctness of the current diagnosis
+      source_language: current hypothesis and diagnostic accuracy
+      measure: Hypothesis or final diagnosis chosen from the same menu of 180, scored against an expert
+        solution
+      scale: 0 to 1
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Final diagnosis at the end of the encounter, learning phase
+    result:
+      measure_type: mean
+      estimate: 0.55
+      sd: 0.19
+      unit: mean score, 0 to 1
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Control group 0.45 (0.21) - - 0.55 (0.19)
+    source_location: Table 2
+not_yet_extracted:
+  - 'Accuracy at pretest and in the learning phase, knowledge tests and cognitive load by group (Table
+    1): no differences.'
+  - Correlation of conceptual with strategic knowledge (r = .55).
+  - Reliability of the knowledge tests (alpha 0.61 and 0.65).

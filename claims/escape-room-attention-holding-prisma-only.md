@@ -43,8 +43,8 @@ IMI item results from the same quasi-experimental study, reported by program in 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The combined escape room significantly improved learning motivation overall and in the affect and executive volition dimensions, but not in value and expectation](escape-room-improves-learning-motivation-affect-volition.md) — the general claim this finding bears on, with the studies behind it
 - [Residents at Prisma reported higher enjoyment of the escape room than the lecture, while UCI residents' enjoyment ratings did not differ significantly](escape-room-motivation-program-difference.md) — related
-- [EM residents' knowledge rose after a virtual escape room but not significantly after a lecture on the same topics, and motivation favoured the escape room at only one of two sites](virtual-escape-room-versus-lecture-resident-knowledge.md) — related
-- [Emergency medicine residents showed significant pre-to-post quiz gains on escape-room content but not on lecture content at both programs](virtual-escape-room-knowledge-gains-over-lecture.md) — related
+- [EM residents' knowledge rose after a virtual escape room but not significantly after a lecture on the same topics, and motivation favoured the escape room at only one of two sites](virtual-escape-room-knowledge-gains-over-lecture.md) — related

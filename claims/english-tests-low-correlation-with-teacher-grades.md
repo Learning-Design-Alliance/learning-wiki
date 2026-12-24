@@ -44,6 +44,7 @@ High School English study with 94 seniors: teachers' grades in English for the p
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review reports that teachers' grades correlate moderately with test scores, at about r = .30 to .60](grades-correlate-external-measures-review.md) — the general claim this finding bears on, with the studies behind it
 - [Teacher judgment ratings diverged from standardized test results for individual pupils](teacher-judgment-diverges-from-tests.md) — related

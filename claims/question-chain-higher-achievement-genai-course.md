@@ -65,6 +65,8 @@ LSD post hoc comparison of the two chain groups' grades (Table 6): mean differen
 Problems in the article itself, found on checking this page against it: The printed achievement ANOVA (F = 3.807, p = .035) does not fit 83 students (df 2, 80 gives p = .026); it fits about 30 graded units (df 2, 27), so grades were probably analysed per film group. The SDs printed for regulation of cognition (0.07-0.10) cannot be SDs given F = 3.323 and are probably standard errors.
 
 ## Related Claims
+
+- [Across the reviewed corpus, explanation-first and solution-withholding designs, graduated hints, and test- and rubric-grounded assessment are consistently associated with more positive reported outcomes than unconstrained chat interfaces](genai-design-patterns-outcome-valence.md) — the general claim this finding bears on, with the studies behind it
 - [GenAI logs of both question-chain groups contained more learning-strategy and learning-monitoring behaviors than a free-form questioning group's, and the mix of the two differed significantly across groups](question-chain-increases-srl-behaviors-genai-logs.md) — related
 - [Question-chain groups rated their own knowledge of cognition significantly higher than the control group did, with no significant difference between the two chain forms](question-chain-knowledge-of-cognition.md) — related
 - [Question-chain groups rated their own regulation of cognition significantly higher than the control group did, with no significant difference between the two chain forms](question-chain-regulation-of-cognition.md) — related

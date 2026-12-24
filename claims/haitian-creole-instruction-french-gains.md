@@ -43,8 +43,11 @@ Analysis of ToTAL trial outcomes in Haitian Creole and French. The article descr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [L1 orthographic, phonological, and morphological awareness each significantly predict the corresponding L2 skill (construct-level transfer facilitation), with PA showing the largest path coefficient](construct-level-transfer-metalinguistic-awareness.md) — the general claim this finding bears on, with the studies behind it
+
+- [Teaching students in a language they understand benefits both language learning and broader learning](cl-teaching-in-language-students-understand-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Reviews and clinical guidance recommend supporting a bilingual student's heritage language alongside English; no study cited here tests whether doing so aids English acquisition](heritage-language-preservation-supports-english-acquisition.md) — a broader claim this one bears on
 - [A literature review states, citing Dutcher (2004), that not teaching in the mother tongue in the fundamental years does lasting harm to students' cognitive competence and emotional stability](mother-tongue-fundamental-years-detrimental-impact.md) — related
 - [Language of instruction is a barrier in Nepal, with basic-education textbooks published in only 24 of 123 identified languages](language-barrier-textbooks-24-languages-nepal.md) — related

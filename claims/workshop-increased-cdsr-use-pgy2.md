@@ -44,6 +44,7 @@ Mann-Whitney U comparisons of self-reported resource usage found median CDSR use
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching evidence-based practice to postgraduate health professionals has small to moderate effects on skills, behavior and attitudes measured separately](ebp-teaching-small-moderate-effects-skills-behavior-attitudes.md) — the general claim this finding bears on, with the studies behind it
 - [Residents' literature searching and use of evidence-based resources increased significantly from PGY-1 to PGY-3](literature-searches-resources-increase-residency.md) — related

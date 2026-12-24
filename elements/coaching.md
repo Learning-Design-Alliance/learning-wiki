@@ -61,7 +61,7 @@ Coaching accelerates skill development by keeping learners in a productive strug
 - [Coaching and expert support appeared in 30 of 35 studies, with coached classrooms showing larger gains in a randomized trial](../claims/pd-coaching-expert-support-gains.md) [+W]
 - [Real-time in-session feedback remains rare among presentation-coaching systems](../claims/real-time-feedback-rare-in-coaching-systems.md) [~W]
 - [No significant differences in learning measures across teacher-coached, researcher-coached, and BioWorld-alone conditions](../claims/bioworld-coaching-condition-null-manova.md) [-W]
-- [Expert modeling, feedback, hints, and multiple strategies improve cognitive outcomes, but question prompts show no evident difference from control](../claims/scaffolding-strategy-moderator-question-prompts-null.md) [+W]
+- [In a meta-analysis of scaffolding, expert modeling and feedback had close to medium effects, while question prompts had a negligible effect](../claims/scaffolding-strategy-moderator-question-prompts-null.md) [+W]
 - [Coaching and pretest effects on PISA performance were studied separately for each content domain (reading and mathematics)](../claims/pisa-coaching-effects-studied-per-content-domain.md) [~W]
 - [Student ratings of hint and feedback content trend negatively at 60% cultural density, likely linked to informal dialect](../claims/negative-ratings-60-percent-density-hints-feedback.md) [~W]
 - [In surgical training trials using a previously validated coaching model, video-based coaching gave significantly higher change scores than control but not significantly higher final performance scores](../claims/validated-coaching-model-change-scores-only.md) [~W]
@@ -81,7 +81,7 @@ Coaching accelerates skill development by keeping learners in a productive strug
 - [In the Perry Beeches Coaching Programme, more coaching time was associated with higher reading and writing scores, but time was tangled up with which school pupils attended](../claims/perry-beeches-coaching-dosage-outcome-relationship.md) [~W]
 
 ## The evidence by question
-- *Must support be contingent on the learner's last response, rather than fixed?* [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+S]
+- *Must support be contingent on the learner's last response, rather than fixed?* [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [+S]
 - *Does coaching teachers on their classroom practice change their observed instruction?* [Teacher coaching programs improve teachers' instructional practice by a pooled 0.49 SD across 43 causal studies](../claims/coaching-pooled-instruction-effect-0-49-sd.md) [+S]
 - *Does coaching or sustained professional development raise the achievement of the teachers' students?* [Teacher coaching raises student achievement on standardized tests by a pooled 0.18 SD across 31 causal studies](../claims/coaching-pooled-achievement-effect-0-18-sd.md) [+M]
 - *Which features of a coaching programme go with larger effects: what it is paired with, its dose, its scale, its target or its mode?* [Pairing coaching with group trainings is associated with larger effects on instruction and achievement; instructional materials with larger, and video libraries with smaller, effects on instruction](../claims/coaching-complementary-elements-moderators.md) [+M]

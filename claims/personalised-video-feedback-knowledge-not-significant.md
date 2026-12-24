@@ -46,6 +46,10 @@ In the same parallel RCT (n = 58), between-group comparison of the Knowledge Ass
 Problems in the article itself, found on checking this page against it: The Communication sub-dimension is printed as U = 327.0, p = 0.57 in the text and U = 331.5, p = 0.164 in Table 3; both are non-significant. The abstract concludes that feedback improves knowledge, although the knowledge difference was not significant (p = 0.118).
 
 ## Related Claims
+
+- [In a six-teacher exploratory study, teachers of children with autism who reviewed videos of their own teaching with a mentor improved more in teaching accuracy than teachers who reviewed theirs alone](mentored-vsm-training-greatest-improvement.md) — the general claim this finding bears on, with the studies behind it
+
+- [Neonatal resuscitation scores rose across three simulated scenarios with either oral or video-assisted debriefing, and neither type was superior](oral-versus-video-debriefing-no-superiority-neonatal-resuscitation.md) — the general claim this finding bears on, with the studies behind it
 - [Personalised video-assisted feedback after simulation raises students' self-confidence in learning, but not their satisfaction, compared with structured self-debriefing](personalised-video-feedback-raises-satisfaction-self-confidence.md) — related
 - [Personalised video-assisted feedback raises confidence in learning but not satisfaction with current learning](personalised-video-feedback-confidence-not-satisfaction-subdimension.md) — related
 - [Midwifery students given personalised video-assisted feedback after simulation rated their learning higher on nursing process, patient safety and reflective behaviour than students who self-debriefed](personalised-video-feedback-improves-nursing-process-safety-reflection.md) — related

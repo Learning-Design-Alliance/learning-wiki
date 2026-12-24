@@ -43,8 +43,11 @@ Simple main effects testing after the significant interaction in Experiment 1 co
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Undergraduates understand lecture clips with slides and the instructor's image better than audio-only clips](audio-visual-outperforms-audio-only-at-speed.md) — the general claim this finding bears on, with the studies behind it
+
+- [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](expertise-reversal-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Transfer scores in Experiment 1 showed a significant disordinal Year by Instruction interaction, with format effects reversing between Year 5 novices and Year 6 students with prior knowledge](exp1-year-instruction-transfer-interaction.md) — a broader claim this one bears on
 - [Experiment 2 replicated the expertise reversal pattern with the Light topic: Year 6 students were disadvantaged by the dual-mode presentation on transfer questions](exp2-light-year6-auditory-advantage-replication.md) — related
 - [Year 5 novices showed no significant difference between auditory-only and audiovisual presentations on transfer questions in Experiment 1](year5-no-format-difference-magnetism.md) — related

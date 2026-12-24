@@ -63,8 +63,9 @@ Same field experiment: the main effect of condition on LASSI-reported strategy u
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A refutation-plus-metacognitive-prompt intervention significantly increases students' use of interleaved practice in self-organized study tasks, including after a delay](refutation-prompt-intervention-increases-self-organized-interleaving.md) — the general claim this finding bears on, with the studies behind it
 - [Online strategic mindset intervention increases intentions to use effective learning strategies in college students](strategic-mindset-intervention-increases-strategy-intentions.md) — related
 - [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](growth-mindset-improves-achievement.md) — related
 - [Growth mindset interventions improve math outcomes, particularly for disadvantaged and high-risk students, but effects depend on a supportive teacher-mindset context](growth-mindset-interventions-conditional-teacher-context.md) — related

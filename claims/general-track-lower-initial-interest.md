@@ -51,4 +51,4 @@ Multilevel Model 1 results for interest in science. The General Track coefficien
 - [The VR application did not increase students' interest in biodiversity, and only the academic-track control group showed a significant interest increase](vr-did-not-increase-interest.md) — related
 - [Girls started with lower interest in science than boys but gained significantly more, resulting in equal post-intervention interest](girls-lower-initial-interest-higher-gain.md) — related
 - [Web-based collaborative inquiry produces a small but significant improvement in students' interest in science](small-significant-interest-gain-web-inquiry.md) — related
-- [A Web-based collaborative inquiry project produces significant overall learning gains in science knowledge in secondary classrooms](web-based-collaborative-inquiry-significant-knowledge-gains.md) — related
+- [Secondary students' science knowledge scores rise from before to after a web-based collaborative inquiry project](web-based-collaborative-inquiry-significant-knowledge-gains.md) — related

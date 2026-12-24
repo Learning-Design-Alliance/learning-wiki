@@ -45,6 +45,10 @@ Sidak post hoc analysis of mean performance scores in the same 85-student quasi-
 Problems in the article itself, found on checking this page against it: The article is inconsistent: the text gives the main effect as F(1, 81) = 10.641 while Table 3 prints F = 8.508 with 2 df, and the abstract says 30 students and a Scheffe test where the study reports 85 students and a Sidak test.
 
 ## Related Claims
+
+- [Online training and taught lectures showed no significant difference in knowledge or practical skills among licensed health professionals, on very low quality evidence](online-vs-lecture-no-difference-hcp.md) — the general claim this finding bears on, with the studies behind it
+
+- [Blended learning shows an upper-medium positive effect on student performance compared to online learning (SMD = 0.611)](bl-outperforms-ol-meta-analytic-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Undergraduates taught with blended learning significantly outperformed those taught with traditional teaching in an educational technology course](blended-learning-outperformed-traditional-teaching-nigerian-undergraduates.md) — related
 - [Both the Traditional and Reversed algorithm groups significantly outperform a single-tone Control group in soundscape recognition accuracy, without differing from each other](traditional-and-reversed-outperform-control-accuracy.md) — related
 - [Students taught with a hands-on active method scored higher on problem solving than classes taught with traditional or heuristic methods, which did not differ from each other, in a three-class quasi-experiment](active-training-best-for-problem-solving.md) — related

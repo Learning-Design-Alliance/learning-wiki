@@ -47,7 +47,7 @@ The review reports the Ma et al. (2014) meta-analysis of ITS learning outcomes, 
 ## Related Claims
 - [Learning with intelligent tutoring systems yields a moderate, statistically significant overall advantage in achievement over non-ITS modes of instruction](its-meta-analysis-overall-effect-0-41.md) — possibly the same claim (merge candidate)
 - [Ma et al. (2014) meta-analysis: step-based ITSs outperformed no tutoring and large-group teacher-led instruction, but showed no differences against small-group or one-to-one human tutoring](ma-2014-its-beats-no-tutoring-large-group-not-small-or-one-to-one.md) — a narrower finding that bears on this claim
-- [Intelligent tutoring systems show moderate learning benefits but are less effective than human tutoring](its-moderate-effect-less-than-human-tutoring.md) — related
+- [A review reports a 2014 meta-analysis in which intelligent tutoring systems had a moderate effect on learning, smaller than human tutoring but larger than other instruction](its-moderate-effect-less-than-human-tutoring.md) — related
 - [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — a narrower finding that bears on this claim
 - [Meta-analytic evidence indicates intelligent tutoring systems yield positive learning outcomes compared with non-ITS conditions](its-meta-analytic-positive-outcomes.md) — related
 - [Classroom teaching plus sessions with GURU, a tutor modelled on expert teachers, gave learning gains similar to classroom teaching plus small-group human teaching, and better than classroom teaching alone](guru-evaluation-similar-gains-to-human-augmentation.md) — a narrower finding that bears on this claim

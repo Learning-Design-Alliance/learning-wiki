@@ -43,12 +43,13 @@ Eighty general physicians in Iran, recruited by convenience sampling, were rando
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a meta-analysis of 14 studies, medical students taught with self-directed learning had slightly higher mean exam scores than those taught didactically, with results varying widely between studies](sdl-outperforms-tdl-exam-scores-medical-education.md) — the general claim this finding bears on, with the studies behind it
 - [Physicians learning via the model-based e-learning program scored significantly higher on the posttest than physicians receiving lecture-based teaching](ecme-posttest-higher-than-lecture.md) — related
 - [VR module matched a textbook on anatomy knowledge at pre-, post- and retention testing while being rated more engaging and motivating (Stepan et al.)](stepan-vr-equal-knowledge-higher-motivation.md) — related
 - [Training gains did not differ significantly by physician gender across the assessed knowledge domains.](pmh-training-gains-no-gender-difference.md) — related
 - [Self-directed learning and instruction-based learning produce equal knowledge and performance outcomes at the end of year two in physical therapy education](sdl-ibl-equal-study-outcomes-pt.md) — related
 - [Physicians who studied a self-paced multimedia program on acute respiratory failure took about 2 hours, against a 6-hour lecture day, and scored higher on the immediate posttest](ecme-less-learning-time.md) — reports the opposite
 - [An 8-hour BLSD training course raised the proportion of newly licensed physicians performing effective, quality CPR from 15.8% to 92.5%](blsd-course-raises-effective-cpr-to-92-5-percent.md) — related
-- [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — related
+- [A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed](cpr-skills-decay-3-6-months.md) — related

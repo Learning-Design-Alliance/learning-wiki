@@ -60,5 +60,9 @@ The review attributes this null result to Walkington et al. (2016), describing t
 Problems in the article itself, found on checking this page against it: Table 8 prints the phonological working memory coefficient as B = 0.300* with SE 0.194 (t about 1.5), which is not significant; the coefficient or its SE is probably misprinted.
 
 ## Related Claims
+
+- [An IES practice-guide presentation recommends personalized problem contexts, asserting without cited studies that students engage more actively and perform better in them](personalized-problem-contexts-boost-engagement-grades-4-8.md) — the general claim this finding bears on, with the studies behind it
+
+- [A 1993 case-study paper on culturally aware teachers asserts, without data of its own, that instruction incorporating students' life experiences, language and skills improves academic performance](incorporating-home-culture-improves-academic-performance.md) — the general claim this finding bears on, with the studies behind it
 - [This issue's peer-review study is reported to find fine-grained matching by prior performance is needed to yield a significant effect of pairing, unlike coarse-grained matching](fine-grained-skill-matching-needed-peer-review.md) — related
 - [A systematic review of 67 papers indicates current online learning analytics remains at a macro, coarse-grained level that cannot pinpoint concept-level comprehension barriers](online-learning-analytics-macro-coarse-grained-limitation.md) — related

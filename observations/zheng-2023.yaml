@@ -1,0 +1,858 @@
+# Zheng, Ganotice, Lin & Tipoe (2023): how teaching, social and cognitive presence,
+# self-regulation and co-regulation go together in an online interprofessional
+# course. One self-report survey, 110 undergraduates in Hong Kong.
+#
+# Path coefficients are the ones in Table 3. For cognitive presence the text gives
+# larger "direct" effects (.70 on perceived progress, .84 on satisfaction) than the
+# table (.46 and .54) and does not explain why; the table's values are recorded and
+# the text's noted. Table p-values printed as ".000" are kept that way. The article
+# writes of effects and impact, but the data are associations from one survey.
+
+schema_version: 2
+
+study:
+  key: zheng-2023
+  citation: 'Zheng, B., Ganotice, F. A., Lin, C.-H., & Tipoe, G. L. (2023). From self-regulation to co-regulation:
+    refining learning presence in a community of inquiry in interprofessional education. Medical Education
+    Online, 28(1), 2217549.'
+  doi: 10.1080/10872981.2023.2217549
+  design:
+    family: observational
+    design_detail: One online self-report survey of learners in an interprofessional course, analysed
+      with Pearson correlations and path analysis. No comparison group; the direction of each path is
+      the authors' model, not tested by the design.
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: social-presence-strongest-metacognition-association-cbi
+    bearing: supports
+    anchor: zheng-et-al-2023
+
+evidence_base:
+  unit: participants
+  size:
+    value: 110
+    unit: participants
+  additional_sizes:
+    - value: 300
+      unit: participants
+      note: learners who attended the morning large-group session and were sent the survey
+    - value: 600
+      unit: participants
+      note: undergraduates enrolled in the course
+  population:
+    description: Undergraduates in medicine, nursing, pharmacy, social work and law at a university in
+      Hong Kong; the article prints no breakdown of the 110 who answered.
+    age_or_stage: Undergraduate
+    age: unreported
+  context:
+    setting: 'Two-week online interprofessional simulation course on COVID-19 infection control, fall
+      2021: 60 mixed-discipline groups of 10, two facilitated synchronous sessions, group work without
+      a facilitator and a closing large-group session'
+    subject: Interprofessional health education
+  arms: []
+
+comparisons:
+  - id: survey-associations
+    kind: none
+    description: Pearson correlations between survey scales; no contrast between configurations.
+  - id: path-model
+    kind: none
+    description: Path model of the three presences, self-regulation, co-regulation, perceived progress
+      and satisfaction; no contrast between configurations.
+
+observations:
+
+  - id: r-social-presence-self-regulation
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: survey-associations
+    outcome:
+      construct: Social presence and self-regulation
+      source_language: social presence; online self-regulation
+      measure: Community of inquiry questionnaire (22 items); Online self-regulated learning questionnaire
+        (22 items, adapted)
+      scale: mean of 7-point agreement items
+      direction: contextual
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: one survey sent after the closing session of the two-week course
+    result:
+      measure_type: correlation
+      estimate: 0.796
+      p_value: <.001
+      statistic: Pearson r
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: (4) Social presence 0.796***
+    source_location: Table 2
+
+  - id: r-teaching-presence-self-regulation
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: survey-associations
+    outcome:
+      construct: Teaching presence and self-regulation
+      source_language: teaching presence; online self-regulation
+      measure: Community of inquiry questionnaire (22 items); Online self-regulated learning questionnaire
+        (22 items, adapted)
+      scale: mean of 7-point agreement items
+      direction: contextual
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: one survey sent after the closing session of the two-week course
+    result:
+      measure_type: correlation
+      estimate: 0.713
+      p_value: <.001
+      statistic: Pearson r
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: (3) Teaching presence 0.713***
+    source_location: Table 2
+
+  - id: r-cognitive-presence-self-regulation
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: survey-associations
+    outcome:
+      construct: Cognitive presence and self-regulation
+      source_language: cognitive presence; online self-regulation
+      measure: Community of inquiry questionnaire (22 items); Online self-regulated learning questionnaire
+        (22 items, adapted)
+      scale: mean of 7-point agreement items
+      direction: contextual
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: one survey sent after the closing session of the two-week course
+    result:
+      measure_type: correlation
+      estimate: 0.832
+      p_value: <.001
+      statistic: Pearson r
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: (5) Cognitive presence 0.832***
+    source_location: Table 2
+
+  - id: r-social-presence-co-regulation
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: survey-associations
+    outcome:
+      construct: Social presence and co-regulation
+      source_language: social presence; co-regulation
+      measure: Community of inquiry questionnaire (22 items); Co-regulation scale of Garrison and Akyol
+        (13 items)
+      scale: mean of 7-point agreement items
+      direction: contextual
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: one survey sent after the closing session of the two-week course
+    result:
+      measure_type: correlation
+      estimate: 0.646
+      p_value: <.001
+      statistic: Pearson r
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: (4) Social presence 0.796*** 0.646***
+    source_location: Table 2
+
+  - id: r-teaching-presence-co-regulation
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: survey-associations
+    outcome:
+      construct: Teaching presence and co-regulation
+      source_language: teaching presence; co-regulation
+      measure: Community of inquiry questionnaire (22 items); Co-regulation scale of Garrison and Akyol
+        (13 items)
+      scale: mean of 7-point agreement items
+      direction: contextual
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: one survey sent after the closing session of the two-week course
+    result:
+      measure_type: correlation
+      estimate: 0.634
+      p_value: <.001
+      statistic: Pearson r
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: (3) Teaching presence 0.713*** 0.634***
+    source_location: Table 2
+
+  - id: r-cognitive-presence-co-regulation
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: survey-associations
+    outcome:
+      construct: Cognitive presence and co-regulation
+      source_language: cognitive presence; co-regulation
+      measure: Community of inquiry questionnaire (22 items); Co-regulation scale of Garrison and Akyol
+        (13 items)
+      scale: mean of 7-point agreement items
+      direction: contextual
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: one survey sent after the closing session of the two-week course
+    result:
+      measure_type: correlation
+      estimate: 0.707
+      p_value: <.001
+      statistic: Pearson r
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: (5) Cognitive presence 0.832*** 0.707***
+    source_location: Table 2
+
+  - id: r-self-regulation-co-regulation
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: survey-associations
+    outcome:
+      construct: Self-regulation and co-regulation
+      source_language: self-regulation; co-regulation
+      measure: Online self-regulated learning questionnaire (22 items, adapted); Co-regulation scale of
+        Garrison and Akyol (13 items)
+      scale: mean of 7-point agreement items
+      direction: contextual
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: one survey sent after the closing session of the two-week course
+    result:
+      measure_type: correlation
+      estimate: 0.694
+      p_value: <.001
+      statistic: Pearson r
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: (2) Co-regulation 0.694***
+    source_location: Table 2
+
+  - id: path-sp-sr
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: path-model
+    outcome:
+      construct: Self-regulation, predicted from social presence
+      source_language: self-regulation
+      measure: Community of inquiry questionnaire (22 items); Online self-regulated learning questionnaire
+        (22 items, adapted)
+      scale: mean of 7-point agreement items
+      direction: higher-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: one survey sent after the closing session of the two-week course
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.6
+      standard_error: 0.063
+      p_value: '.000'
+      statistic: z = 9.39
+      model: Path analysis (Stata 17.0), chi-square(6) = 3.86, p = .70, SRMR = .010, CFI = 1.000, RMSEA
+        = .000
+      note: Path coefficient, printed as β in the text.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    observability_notes: Predictor and outcome are self-reports from one survey. The article writes of
+      effects, but nothing was assigned or varied.
+    source_quote: SP had a significantly positive effect on both SR (β=.60, p < .001) ... SP .60 .063
+      9.39 .000
+    source_location: Findings; Table 3
+
+  - id: path-sp-cr
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: path-model
+    outcome:
+      construct: Co-regulation, predicted from social presence
+      source_language: co-regulation
+      measure: Community of inquiry questionnaire (22 items); Co-regulation scale of Garrison and Akyol
+        (13 items)
+      scale: mean of 7-point agreement items
+      direction: higher-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: one survey sent after the closing session of the two-week course
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.39
+      standard_error: 0.139
+      p_value: '.005'
+      statistic: z = 2.78
+      model: Path analysis (Stata 17.0), chi-square(6) = 3.86, p = .70, SRMR = .010, CFI = 1.000, RMSEA
+        = .000
+      note: Path coefficient, printed as β in the text.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: and CR (β=.39, p < .01) ... SP .39 .139 2.78 .005
+    source_location: Findings; Table 3
+
+  - id: path-tp-cr
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: path-model
+    outcome:
+      construct: Co-regulation, predicted from teaching presence
+      source_language: co-regulation
+      measure: Community of inquiry questionnaire (22 items); Co-regulation scale of Garrison and Akyol
+        (13 items)
+      scale: mean of 7-point agreement items
+      direction: higher-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: one survey sent after the closing session of the two-week course
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.3
+      standard_error: 0.14
+      p_value: '.033'
+      statistic: z = 2.14
+      model: Path analysis (Stata 17.0), chi-square(6) = 3.86, p = .70, SRMR = .010, CFI = 1.000, RMSEA
+        = .000
+      note: Path coefficient, printed as β in the text.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: while TP only had a significant positive effect on CR (β=.30, p < .05) ... TP .30 .140
+      2.14 .033
+    source_location: Findings; Table 3
+
+  - id: path-cr-sr
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: path-model
+    outcome:
+      construct: Self-regulation, predicted from co-regulation
+      source_language: self-regulation
+      measure: Co-regulation scale of Garrison and Akyol (13 items); Online self-regulated learning questionnaire
+        (22 items, adapted)
+      scale: mean of 7-point agreement items
+      direction: higher-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: one survey sent after the closing session of the two-week course
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.31
+      standard_error: 0.069
+      p_value: '.000'
+      statistic: z = 4.47
+      model: Path analysis (Stata 17.0), chi-square(6) = 3.86, p = .70, SRMR = .010, CFI = 1.000, RMSEA
+        = .000
+      note: Path coefficient, printed as β in the text.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: CR had a significant positive effect on SR (β=.31, p < .001) ... CR .31 .069 4.47 .000
+    source_location: Findings; Table 3
+
+  - id: path-tp-cp
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: path-model
+    outcome:
+      construct: Cognitive presence, predicted from teaching presence
+      source_language: cognitive presence
+      measure: Community of inquiry questionnaire (22 items)
+      scale: mean of 7-point agreement items
+      direction: higher-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: one survey sent after the closing session of the two-week course
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.23
+      standard_error: 0.069
+      p_value: '.001'
+      statistic: z = 3.29
+      model: Path analysis (Stata 17.0), chi-square(6) = 3.86, p = .70, SRMR = .010, CFI = 1.000, RMSEA
+        = .000
+      note: Path coefficient, printed as β in the text.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: TP .23 .069 3.29 .001
+    source_location: Findings; Table 3
+
+  - id: path-sp-cp
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: path-model
+    outcome:
+      construct: Cognitive presence, predicted from social presence
+      source_language: cognitive presence
+      measure: Community of inquiry questionnaire (22 items)
+      scale: mean of 7-point agreement items
+      direction: higher-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: one survey sent after the closing session of the two-week course
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.44
+      standard_error: 0.078
+      p_value: '.000'
+      statistic: z = 5.71
+      model: Path analysis (Stata 17.0), chi-square(6) = 3.86, p = .70, SRMR = .010, CFI = 1.000, RMSEA
+        = .000
+      note: Path coefficient, printed as β in the text.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: SP .44 .078 5.71 .000
+    source_location: Findings; Table 3
+
+  - id: path-sr-cp
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: path-model
+    outcome:
+      construct: Cognitive presence, predicted from self-regulation
+      source_language: cognitive presence
+      measure: Online self-regulated learning questionnaire (22 items, adapted); Community of inquiry
+        questionnaire (22 items)
+      scale: mean of 7-point agreement items
+      direction: higher-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: one survey sent after the closing session of the two-week course
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.24
+      standard_error: 0.061
+      p_value: '.000'
+      statistic: z = 3.92
+      model: Path analysis (Stata 17.0), chi-square(6) = 3.86, p = .70, SRMR = .010, CFI = 1.000, RMSEA
+        = .000
+      note: Path coefficient, printed as β in the text.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: Both SR (β=.24, p < .01) ... SR .24 .061 3.92 .000
+    source_location: Findings; Table 3
+
+  - id: path-cr-cp
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: path-model
+    outcome:
+      construct: Cognitive presence, predicted from co-regulation
+      source_language: cognitive presence
+      measure: Co-regulation scale of Garrison and Akyol (13 items); Community of inquiry questionnaire
+        (22 items)
+      scale: mean of 7-point agreement items
+      direction: higher-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: one survey sent after the closing session of the two-week course
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.11
+      standard_error: 0.05
+      p_value: '.031'
+      statistic: z = 2.16
+      model: Path analysis (Stata 17.0), chi-square(6) = 3.86, p = .70, SRMR = .010, CFI = 1.000, RMSEA
+        = .000
+      note: Path coefficient, printed as β in the text.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: CR .11 .050 2.16 .031
+    source_location: Findings; Table 3
+
+  - id: path-cp-pp
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: path-model
+    outcome:
+      construct: Perceived progress, predicted from cognitive presence
+      source_language: perceived progress
+      measure: Community of inquiry questionnaire (22 items); Four self-report items on perceived learning
+        progress
+      scale: mean of 7-point agreement items
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: one survey sent after the closing session of the two-week course
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.46
+      standard_error: 0.117
+      p_value: '.000'
+      statistic: z = 3.94
+      model: Path analysis (Stata 17.0), chi-square(6) = 3.86, p = .70, SRMR = .010, CFI = 1.000, RMSEA
+        = .000
+      note: Path coefficient, printed as β in the text. Table 3 is recorded. The text calls the direct
+        effect β = .70, which does not match it; the article does not explain the difference.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: CP .46 .117 3.94 .000
+    source_location: Findings; Table 3
+
+  - id: path-sp-pp
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: path-model
+    outcome:
+      construct: Perceived progress, predicted from social presence
+      source_language: perceived progress
+      measure: Community of inquiry questionnaire (22 items); Four self-report items on perceived learning
+        progress
+      scale: mean of 7-point agreement items
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: one survey sent after the closing session of the two-week course
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.27
+      standard_error: 0.114
+      p_value: '.020'
+      statistic: z = 2.33
+      model: Path analysis (Stata 17.0), chi-square(6) = 3.86, p = .70, SRMR = .010, CFI = 1.000, RMSEA
+        = .000
+      note: Path coefficient, printed as β in the text.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: SP .27 .114 2.33 .020
+    source_location: Findings; Table 3
+
+  - id: path-cr-pp
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: path-model
+    outcome:
+      construct: Perceived progress, predicted from co-regulation
+      source_language: perceived progress
+      measure: Co-regulation scale of Garrison and Akyol (13 items); Four self-report items on perceived
+        learning progress
+      scale: mean of 7-point agreement items
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: one survey sent after the closing session of the two-week course
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.19
+      standard_error: 0.057
+      p_value: '.001'
+      statistic: z = 3.30
+      model: Path analysis (Stata 17.0), chi-square(6) = 3.86, p = .70, SRMR = .010, CFI = 1.000, RMSEA
+        = .000
+      note: Path coefficient, printed as β in the text.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: CR .19 .057 3.30 .001
+    source_location: Findings; Table 3
+
+  - id: path-cp-sat
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: path-model
+    outcome:
+      construct: Satisfaction, predicted from cognitive presence
+      source_language: satisfaction
+      measure: Community of inquiry questionnaire (22 items); Four self-report items on satisfaction
+      scale: mean of 7-point agreement items
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: one survey sent after the closing session of the two-week course
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.54
+      standard_error: 0.112
+      p_value: '.000'
+      statistic: z = 4.82
+      model: Path analysis (Stata 17.0), chi-square(6) = 3.86, p = .70, SRMR = .010, CFI = 1.000, RMSEA
+        = .000
+      note: Path coefficient, printed as β in the text. Table 3 is recorded. The text calls the direct
+        effect β = .84, which does not match it; the article does not explain the difference.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: CP .54 .112 4.82 .000
+    source_location: Findings; Table 3
+
+  - id: path-sp-sat
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: path-model
+    outcome:
+      construct: Satisfaction, predicted from social presence
+      source_language: satisfaction
+      measure: Community of inquiry questionnaire (22 items); Four self-report items on satisfaction
+      scale: mean of 7-point agreement items
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: one survey sent after the closing session of the two-week course
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.33
+      standard_error: 0.114
+      p_value: '.004'
+      statistic: z = 2.91
+      model: Path analysis (Stata 17.0), chi-square(6) = 3.86, p = .70, SRMR = .010, CFI = 1.000, RMSEA
+        = .000
+      note: Path coefficient, printed as β in the text.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: SP .33 .114 2.91 .004
+    source_location: Findings; Table 3
+
+  - id: path-tp-outcomes-direct-null
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: path-model
+    outcome:
+      construct: Perceived progress and satisfaction, predicted from teaching presence
+      source_language: learning outcomes
+      measure: Community of inquiry questionnaire (22 items); Four self-report items on perceived learning
+        progress; Four self-report items on satisfaction
+      scale: mean of 7-point agreement items
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: one survey sent after the closing session of the two-week course
+    result:
+      measure_type: other
+      model: Path analysis (Stata 17.0), chi-square(6) = 3.86, p = .70, SRMR = .010, CFI = 1.000, RMSEA
+        = .000
+      interpretation: No significant direct path from teaching presence to perceived progress or satisfaction;
+        no coefficient is printed
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    source_quote: TP, in contrast, did not have any significant and direct impact on either outcome.
+    source_location: Findings
+
+  - id: path-tp-pp-total
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: path-model
+    outcome:
+      construct: Perceived progress, predicted from teaching presence through co-regulation
+      source_language: perceived progress
+      measure: Community of inquiry questionnaire (22 items); Co-regulation scale of Garrison and Akyol
+        (13 items); Four self-report items on perceived learning progress
+      scale: mean of 7-point agreement items
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: one survey sent after the closing session of the two-week course
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.19
+      p_value: < .05
+      model: Path analysis (Stata 17.0), chi-square(6) = 3.86, p = .70, SRMR = .010, CFI = 1.000, RMSEA
+        = .000
+      note: Printed as the total effect of teaching presence on perceived progress, through co-regulation.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: 'TP did have an indirect effect on PP through CR (total effect of TP on PP: β = .19,
+      p < .05).'
+    source_location: Findings
+
+not_yet_extracted:
+  - 'Table 1: means and SDs of every scale and subscale'
+  - 'Table 2: correlations among the three presences and with perceived progress and satisfaction'

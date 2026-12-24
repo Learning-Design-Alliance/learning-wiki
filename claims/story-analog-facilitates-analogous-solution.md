@@ -43,8 +43,11 @@ Experiment 1, a booklet-based two-part study with 69 high school students in ana
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning from a solved isomorphic problem with scaffolding significantly improves introductory students' quiz-problem scores in the algebra-based course (all three interventions) and for the struggle-first intervention in the calculus-based course](isomorphic-solved-problem-scaffolding-improves-quiz-scores.md) — the general claim this finding bears on, with the studies behind it
+
+- [In Gick and Holyoak's radiation-problem studies, most trained participants did not transfer a solution without a hint, but virtually all solved the problem once told to use the earlier one](hinted-analogical-transfer-spontaneous-failure.md) — the general claim this finding bears on, with the studies behind it
 - [Diagrams paired with a story analog do not aid spontaneous transfer, and diagram information presented alone is applied only after a hint](diagrams-alone-never-spontaneously-noticed.md) — related
 - [Spontaneous noticing of a disparate-domain analogy is rare even when the analog is available and applicable](spontaneous-analogy-noticing-gap.md) — related
 - [Adding an explicit verbal principle to a single story analog does not increase analogical transfer, though the principle alone supports solution generation](verbal-principle-added-to-analog-no-transfer-benefit.md) — related

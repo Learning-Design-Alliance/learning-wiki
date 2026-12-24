@@ -83,11 +83,23 @@ Experiment 1 randomly assigned 127 introductory psychology students across five 
 
 > "It yielded a significant effect of instruction condition, F(4, 121) = 2.97, p \< .03. Further analyses revealed that learners in the full-questions–vicarious condition significantly outperformed those in each of the other four conditions."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Can watching or hearing a dialogue built around deep questions teach as much as taking part in one?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 review), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Gholson 2006](https://doi.org/10.1007/s10648-006-9006-3) | q2 · review · r2 | i? | this claim; [A deep-level reasoning questions condition outperformed interactive AutoTutor in computer ](deep-level-questions-vicarious-beats-interactive-computer-literacy.md) (supports) |
+| [Craig et al. 2006](https://doi.org/10.1207/s1532690xci2404_4) | q3 · causal · r2 | i? | this claim; [Both deep-level-reasoning-questions conditions (dialogue and monologue) significantly outp](exp2-dlrq-conditions-outperformed-interactive-yoked.md) (supports); [Interactive AutoTutor learning did not significantly outperform yoked vicarious learning i](exp1-interactive-yoked-vicarious-no-difference.md) (qualifies) |
+| Craig 2004 | q3 · causal · r2 | i?; i2; i1 | [College students with low domain knowledge learn more from conversing with AutoTutor than ](autotutor-interactive-beats-individual-vicarious-observation.md) (qualifies); [Pairs of students watching a recorded tutoring session together show gains between those o](paired-vicarious-observation-intermediate-gains-autotutor.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
-
 ## Related Claims
+
+- [Questions interpolated between video lecture segments improve subsequent test performance and reduce mind wandering](interpolated-questions-improve-video-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [A deep-level reasoning questions condition outperformed interactive AutoTutor in computer literacy, with preliminary physics results showing comparable gains](deep-level-questions-vicarious-beats-interactive-computer-literacy.md) — possibly the same claim (merge candidate)
 - [Interactive AutoTutor learning did not significantly outperform yoked vicarious learning in Experiment 1, failing to replicate earlier findings](exp1-interactive-yoked-vicarious-no-difference.md) — related

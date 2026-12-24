@@ -81,7 +81,8 @@ The authors' own interpretation of the four regression models: variables remaini
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Grade 7 students' sorting of history terms, done one month after the unit exam, overlapped more with an expert's network when their earlier lesson and unit test scores were higher](sorting-overlap-correlates-classroom-test-scores.md) — the general claim this finding bears on, with the studies behind it
 - [Quality of outlines and concept maps rose on seven of nine metrics in Fall, while outline scores rose and concept map scores did not change in Spring, in single-group pre-post studies with no comparison groups](outline-concept-map-quality-gains-semester-dependent.md) — related
 - [Students improved on some but not all emphasized study habits, with gains differing across semesters](study-habit-gains-differ-across-semesters.md) — related

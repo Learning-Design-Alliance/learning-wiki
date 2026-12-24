@@ -46,6 +46,6 @@ The digest reports that "people offered a reward generally choose the easiest po
 
 ## Related Claims
 - [Extrinsic rewards deplete intrinsic motivation for already-motivated activities once the rewards are removed](extrinsic-rewards-deplete-intrinsic-motivation.md) — related
-- [People expecting a reward for a task perform worse than those expecting nothing, especially on tasks requiring cognitive sophistication and open-ended thinking](rewards-reduce-task-performance.md) — related
+- [A review reports that people who expect a reward for completing a task perform it less well than people who expect nothing](rewards-reduce-task-performance.md) — related
 - [Participants rewarded for choosing hard tasks learn the reward contingencies and choose the hard task more than performance- and neutral-rewarded participants on rewarded trials](effort-reward-increases-hard-task-choice-rewarded-trials.md) — reports the opposite
 - [Rewarding effort produced weaker, mixed far-transfer: increased hard-task choice on an unrewarded updating task versus performance rewards, with only anecdotal evidence versus neutral](far-transfer-updating-task-mixed.md) — related

@@ -44,8 +44,9 @@ The abstract reports a study of MCAS fourth-grade math word problems that "were 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Only eight of 2773 questions (0.29%) in a high-stakes postgraduate medical examination showed notable DIF after multiple-comparison correction, seven with medium and one with large effects](eight-of-2773-questions-notable-dif-mrcpuk.md) — the general claim this finding bears on, with the studies behind it
 - [Greater linguistic complexity increases the difficulty of English-language math items for ELLs compared to non-ELLs of equivalent math proficiency](linguistic-complexity-increases-ell-math-item-difficulty.md) — related
 - [Textual analysis identifies specific linguistic features of MCAS word problems that posed disproportionate difficulty for ELLs](linguistic-features-of-dif-mcas-word-problems.md) — related
 - [The ICC and LDF methods identify substantially different sets of items as exhibiting DIF on a state science performance assessment](icc-and-ldf-methods-identify-different-dif-items.md) — related

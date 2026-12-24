@@ -43,8 +43,9 @@ Randomized controlled trial of 242 fourth-year medical students allocated to sta
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Studies of simulated patient-based CST report positive effects on trainee confidence and communication performance](sp-cst-positive-effects-confidence-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Written examination scores did not differ significantly between medical students taught emergencies with standardized patients and those taught in traditional seminars](standardized-patients-no-written-exam-difference.md) — related
 - [Facilitated interactive video and simulation-based training produce no statistically significant difference in 3-week BLS OSCE performance when both follow the same standardized lecture](bls-video-vs-simulation-osce-no-difference.md) — related
 - [Medical students at sites with simulation training scored higher on OSCE stations than those at sites with didactic lectures, in two year groups](simulation-higher-osce-scores-zhang.md) — related

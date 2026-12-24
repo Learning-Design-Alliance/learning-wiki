@@ -62,8 +62,9 @@ Simple-effects follow-up of the interaction (F(1, 186) = 5.19, p = 0.024, ηp2 =
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A refutation-plus-metacognitive-prompt intervention significantly increases students' use of interleaved practice in self-organized study tasks, including after a delay](refutation-prompt-intervention-increases-self-organized-interleaving.md) — the general claim this finding bears on, with the studies behind it
 - [In Experiment 1, differences-matter instruction shifted learners' self-reported effort allocation toward detecting differences and away from detecting commonalities](differences-matter-instruction-shifts-effort-allocation.md) — related
 - [In Experiment 1, metacognitive preference for interleaving showed main effects of utility value and differences-matter instruction without an interaction](metacognitive-preference-main-effects-exp1.md) — related
 - [Even when motivated to distinguish and informed that differences matter, learners in Experiment 1 blocked 68% of their study sequence choices](blocking-persists-despite-motivation-and-instruction.md) — related

@@ -41,8 +41,9 @@ Meta-analysis of 12 RCTs (1,417 BOPPPS vs 1,478 traditional students) using a ra
 
 ## Discussion
 
-
 ## Related Claims
+
+- [BOPPPS teaching significantly improves final knowledge examination scores compared with LBL with a large effect (SMD 1.56)](boppps-improves-knowledge-examination-scores-vs-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [BOPPPS teaching model improves practice scores in Fundamentals of Nursing compared with traditional teaching](boppps-improves-practice-scores-fundamentals-nursing.md) — related
 - [BOPPPS teaching model improves self-learning ability scores in Fundamentals of Nursing compared with traditional teaching](boppps-improves-self-learning-ability-scores.md) — related
 - [The PBL-CBL group achieved significantly higher total post-course test scores than the traditional LBL group in fundamental nursing](pbl-cbl-higher-total-test-scores-anaphylactic-shock.md) — related

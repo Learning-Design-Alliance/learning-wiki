@@ -45,6 +45,14 @@
         [
           "teacher-initiated-and-student-mediated-mapping-no-difference",
           "~"
+        ],
+        [
+          "concept-maps-moderate-overall-science-achievement-effect",
+          "+"
+        ],
+        [
+          "concept-map-effects-vary-by-science-subject",
+          "~"
         ]
       ]
     },
@@ -71,6 +79,30 @@
         [
           "interactive-beats-constructive-concept-mapping",
           "~"
+        ],
+        [
+          "drawing-beats-text-loses-to-premade-visuals",
+          "~"
+        ],
+        [
+          "concept-mapping-support-age-interaction",
+          "~"
+        ],
+        [
+          "drawing-ineffective-elementary",
+          "~"
+        ],
+        [
+          "self-constructed-beats-provided-representations",
+          "-"
+        ],
+        [
+          "design-your-own-organiser-group-outperformed",
+          "-"
+        ],
+        [
+          "partial-diagram-intervention-worse-quiz-performance",
+          "-"
         ]
       ]
     }

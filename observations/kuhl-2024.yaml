@@ -1,0 +1,888 @@
+# Kühl, Teske, Merkt & Sondermann (2024): showing the instructor on lecture slides
+# throughout, only on slides with little content, or never. Two pre-registered online
+# experiments with random assignment, both in this one record; arms and comparisons
+# carry an exp1- or exp2- prefix. The article prints no total over the two samples, so
+# the evidence base gives Experiment 2 (219) and lists Experiment 1 (126) beside it.
+# Experiment 2's learning results are printed only as limits (partial eta squared
+# < 0.003), recorded as bounds. Experiment 1's transfer ANOVA was significant overall
+# though no pairwise test was; Experiment 2 did not replicate it. Slips in the article: the
+# sentence on the Experiment 1 post-hoc tests names "temporarily present" twice, and
+# Experiment 2's power analysis gives Experiment 1's effect as 0.063, the figure
+# printed for prior knowledge, not the 0.053 printed for transfer.
+
+schema_version: 2
+study:
+  key: kuhl-2024
+  citation: Kühl, T., Teske, F., Merkt, M., & Sondermann, C. (2024). Temporary instructor presence in
+    lecture slides does not enhance online learning. Educational Technology Research and Development,
+    73, 717–739.
+  doi: 10.1007/s11423-024-10435-0
+  design:
+    family: randomized-controlled-trial
+    design_detail: Two online experiments, each randomly assigning individuals to one of three conditions
+      of one factor, instructor presence. The article calls them experiments, not trials. Analysed by
+      one-way ANOVA with Tukey post-hoc tests after a significant overall effect.
+    preregistration:
+      status: preregistered
+      registry: AsPredicted
+      id: DZ6_5T8 (Experiment 1); JYK_2HG (Experiment 2)
+      source_quote: Experiment 1 was preregistered. ... Experiment 2 was preregistered and can be accessed
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+  - claim: human-embodiment-video-presence-effects
+    bearing: supports
+    anchor: kühl-et-al-2024
+evidence_base:
+  unit: participants
+  size:
+    value: 219
+    unit: participants
+  additional_sizes:
+    - value: 126
+      unit: participants
+      note: Experiment 1, a separate sample; the 219 is Experiment 2
+    - value: 181
+      unit: participants
+      note: consented in Experiment 1; 35 abandoned and 20 were excluded by criteria
+    - value: 270
+      unit: participants
+      note: completed Experiment 2; 51 were excluded by criteria
+  population:
+    description: 'Experiment 1: 126 university students (88 women, 38 men), mostly in educational sciences
+      or psychology, for course credit. Experiment 2: 219 German-speaking adults with various levels of
+      education (110 female, 102 male, 7 diverse), recruited and paid through Prolific.'
+    age_or_stage: University students, mean age 22.37 years (SD 3.92), in Experiment 1; adults, mean 28.96
+      (SD 10.04), in Experiment 2
+    age:
+      unit: years
+      mean: 28.96
+      sd: 10.04
+      note: Experiment 2; Experiment 1 is M = 22.37, SD = 3.92
+  context:
+    setting: Online, at a place of the participant's choosing, during the COVID-19 pandemic; about 50
+      min in all. The topic was the Boston Consulting Group matrix (business studies), 16 narrated slides;
+      the video could not be paused or replayed.
+  arms:
+    - id: exp1-permanent
+      description: Experiment 1. Narrated lecture slides with the instructor (talking head, top right,
+        under 10% of the picture) shown on all 16 slides.
+      size:
+        value: 42
+        unit: participants
+      dose:
+        amount: 15
+        unit: minutes
+        detail: one system-paced video, about 15 min, watched once
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+    - id: exp1-temporary
+      description: Experiment 1. The same slides with the instructor shown only on the 10 slides with
+        hardly any content (introductory and transitional), about three minutes in total.
+      size:
+        value: 39
+        unit: participants
+      dose:
+        amount: 15
+        unit: minutes
+        detail: one system-paced video, about 15 min, watched once
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+    - id: exp1-never
+      description: Experiment 1. The same narrated slides with the instructor never shown.
+      size:
+        value: 45
+        unit: participants
+      dose:
+        amount: 15
+        unit: minutes
+        detail: one system-paced video, about 15 min, watched once
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+    - id: exp2-permanent
+      description: Experiment 2. Narrated lecture slides with the instructor (talking head, top right,
+        under 10% of the picture) shown on all 16 slides.
+      size:
+        value: 74
+        unit: participants
+      dose:
+        amount: 15
+        unit: minutes
+        detail: one system-paced video, about 15 min, watched once
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+    - id: exp2-temporary
+      description: Experiment 2. The same slides with the instructor shown only on the 10 slides with
+        hardly any content (introductory and transitional), about three minutes in total.
+      size:
+        value: 73
+        unit: participants
+      dose:
+        amount: 15
+        unit: minutes
+        detail: one system-paced video, about 15 min, watched once
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+    - id: exp2-never
+      description: Experiment 2. The same narrated slides with the instructor never shown.
+      size:
+        value: 72
+        unit: participants
+      dose:
+        amount: 15
+        unit: minutes
+        detail: one system-paced video, about 15 min, watched once
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+comparisons:
+  - id: exp1-omnibus
+    kind: between-groups
+    index_arm: exp1-temporary
+    reference_arm:
+      - exp1-permanent
+      - exp1-never
+    description: 'Experiment 1: overall test of the three instructor-presence conditions (temporary, permanent,
+      never), not a contrast of one against the other two.'
+  - id: exp2-omnibus
+    kind: between-groups
+    index_arm: exp2-temporary
+    reference_arm:
+      - exp2-permanent
+      - exp2-never
+    description: 'Experiment 2: overall test of the three instructor-presence conditions (temporary, permanent,
+      never), not a contrast of one against the other two.'
+  - id: exp1-temporary-vs-never
+    kind: between-groups
+    index_arm: exp1-temporary
+    reference_arm: exp1-never
+    description: 'Experiment 1: instructor temporarily present against never present.'
+  - id: exp1-temporary-vs-permanent
+    kind: between-groups
+    index_arm: exp1-temporary
+    reference_arm: exp1-permanent
+    description: 'Experiment 1: instructor temporarily present against permanently present.'
+  - id: exp1-permanent-vs-never
+    kind: between-groups
+    index_arm: exp1-permanent
+    reference_arm: exp1-never
+    description: 'Experiment 1: instructor permanently present against never present.'
+observations:
+  - id: exp1-retention-anova
+    sample:
+      value: 126
+      unit: participants
+    comparison_ref: exp1-omnibus
+    outcome:
+      construct: Retention of the lecture content
+      source_language: retention
+      measure: Four free-recall questions on the BCG matrix, half a point per correct idea unit, scored
+        by two independent raters
+      scale: 0 to 16.5 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the video, same online session
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.006
+      statistic: F < 1
+      p_value: '0.674'
+      model: One-way ANOVA over three conditions
+      interpretation: No difference between conditions.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: For retention, a one-factorial ANOVA showed no differences between conditions, F < 1,
+      p = 0.674, η2 p = 0.006.
+    source_location: Experiment 1, Results, Learning outcomes
+  - id: exp1-retention-mean-permanent
+    sample:
+      value: 42
+      unit: participants
+    arm_ref: exp1-permanent
+    outcome:
+      construct: Retention of the lecture content
+      source_language: retention
+      measure: Four free-recall questions on the BCG matrix, half a point per correct idea unit, scored
+        by two independent raters
+      scale: 0 to 16.5 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the video, same online session
+    result:
+      measure_type: mean
+      estimate: 7.55
+      sd: 2.3
+      unit: points of 16.5
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Retention 7.55 (2.30) 7.99 (2.73) 7.56 (2.53)
+    source_location: 'Table 1 (columns: permanently, temporary, never present)'
+  - id: exp1-retention-mean-temporary
+    sample:
+      value: 39
+      unit: participants
+    arm_ref: exp1-temporary
+    outcome:
+      construct: Retention of the lecture content
+      source_language: retention
+      measure: Four free-recall questions on the BCG matrix, half a point per correct idea unit, scored
+        by two independent raters
+      scale: 0 to 16.5 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the video, same online session
+    result:
+      measure_type: mean
+      estimate: 7.99
+      sd: 2.73
+      unit: points of 16.5
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Retention 7.55 (2.30) 7.99 (2.73) 7.56 (2.53)
+    source_location: 'Table 1 (columns: permanently, temporary, never present)'
+  - id: exp1-retention-mean-never
+    sample:
+      value: 45
+      unit: participants
+    arm_ref: exp1-never
+    outcome:
+      construct: Retention of the lecture content
+      source_language: retention
+      measure: Four free-recall questions on the BCG matrix, half a point per correct idea unit, scored
+        by two independent raters
+      scale: 0 to 16.5 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the video, same online session
+    result:
+      measure_type: mean
+      estimate: 7.56
+      sd: 2.53
+      unit: points of 16.5
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Retention 7.55 (2.30) 7.99 (2.73) 7.56 (2.53)
+    source_location: 'Table 1 (columns: permanently, temporary, never present)'
+  - id: exp1-transfer-anova
+    sample:
+      value: 126
+      unit: participants
+    comparison_ref: exp1-omnibus
+    outcome:
+      construct: Transfer of the lecture content
+      source_language: transfer
+      measure: Five questions applying the BCG matrix to new problems or scenarios, scored by two independent
+        raters
+      scale: 0 to 16 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the video, same online session
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.053
+      statistic: F(2, 123) = 3.42
+      p_value: '0.036'
+      model: One-way ANOVA over three conditions
+      interpretation: Significant overall, but no Tukey pairwise contrast reached p < .05.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: Self-rated prior knowledge, asked after the test, was also highest in the temporarily
+      present group (F(2, 123) = 4.16, p = 0.018); the authors say the transfer result cannot be separated
+      from prior knowledge or hindsight bias.
+    source_quote: the one-factorial ANOVA was significant, F(2, 123) = 3.42, p = 0.036, η2 p = 0.053.
+    source_location: Experiment 1, Results, Learning outcomes
+  - id: exp1-transfer-temporary-vs-never
+    comparison_ref: exp1-temporary-vs-never
+    outcome:
+      construct: Transfer of the lecture content
+      source_language: transfer
+      measure: Five questions applying the BCG matrix to new problems or scenarios, scored by two independent
+        raters
+      scale: 0 to 16 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the video, same online session
+    result:
+      measure_type: other
+      p_value: '0.053'
+      model: Tukey post-hoc test
+      interpretation: Marginal, favouring temporary presence; not significant at .05.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The article prints only the p value for this contrast.
+    source_quote: marginal differences between the conditions “temporarily present” and “never present”,
+      p = 0.053
+    source_location: Experiment 1, Results, Learning outcomes
+  - id: exp1-transfer-temporary-vs-permanent
+    comparison_ref: exp1-temporary-vs-permanent
+    outcome:
+      construct: Transfer of the lecture content
+      source_language: transfer
+      measure: Five questions applying the BCG matrix to new problems or scenarios, scored by two independent
+        raters
+      scale: 0 to 16 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the video, same online session
+    result:
+      measure_type: other
+      p_value: '0.073'
+      model: Tukey post-hoc test
+      interpretation: Marginal, favouring temporary presence; not significant at .05.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The article prints only the p value for this contrast.
+    source_quote: marginal differences between the conditions “temporarily present” and “permanently present”,
+      p = 0.073
+    source_location: Experiment 1, Results, Learning outcomes
+  - id: exp1-transfer-permanent-vs-never
+    comparison_ref: exp1-permanent-vs-never
+    outcome:
+      construct: Transfer of the lecture content
+      source_language: transfer
+      measure: Five questions applying the BCG matrix to new problems or scenarios, scored by two independent
+        raters
+      scale: 0 to 16 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the video, same online session
+    result:
+      measure_type: other
+      p_value: '0.995'
+      model: Tukey post-hoc test
+      interpretation: No significant difference.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The article prints only the p value for this contrast.
+    source_quote: significant differences between the condition “permanently present” and “never present”,
+      p = 0.995
+    source_location: Experiment 1, Results, Learning outcomes
+  - id: exp1-transfer-mean-permanent
+    sample:
+      value: 42
+      unit: participants
+    arm_ref: exp1-permanent
+    outcome:
+      construct: Transfer of the lecture content
+      source_language: transfer
+      measure: Five questions applying the BCG matrix to new problems or scenarios, scored by two independent
+        raters
+      scale: 0 to 16 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the video, same online session
+    result:
+      measure_type: mean
+      estimate: 8.9
+      sd: 3.87
+      unit: points of 16
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Transfer 8.90 (3.87) 10.68 (2.80) 8.82 (3.98)
+    source_location: 'Table 1 (columns: permanently, temporary, never present)'
+  - id: exp1-transfer-mean-temporary
+    sample:
+      value: 39
+      unit: participants
+    arm_ref: exp1-temporary
+    outcome:
+      construct: Transfer of the lecture content
+      source_language: transfer
+      measure: Five questions applying the BCG matrix to new problems or scenarios, scored by two independent
+        raters
+      scale: 0 to 16 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the video, same online session
+    result:
+      measure_type: mean
+      estimate: 10.68
+      sd: 2.8
+      unit: points of 16
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Transfer 8.90 (3.87) 10.68 (2.80) 8.82 (3.98)
+    source_location: 'Table 1 (columns: permanently, temporary, never present)'
+  - id: exp1-transfer-mean-never
+    sample:
+      value: 45
+      unit: participants
+    arm_ref: exp1-never
+    outcome:
+      construct: Transfer of the lecture content
+      source_language: transfer
+      measure: Five questions applying the BCG matrix to new problems or scenarios, scored by two independent
+        raters
+      scale: 0 to 16 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the video, same online session
+    result:
+      measure_type: mean
+      estimate: 8.82
+      sd: 3.98
+      unit: points of 16
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Transfer 8.90 (3.87) 10.68 (2.80) 8.82 (3.98)
+    source_location: 'Table 1 (columns: permanently, temporary, never present)'
+  - id: exp1-social-presence-anova
+    sample:
+      value: 126
+      unit: participants
+    comparison_ref: exp1-omnibus
+    outcome:
+      construct: Perceived social presence of the instructor
+      source_language: social presence
+      measure: Self-constructed scale, four items (alpha 0.83)
+      scale: 1 to 7
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: After the video, before the knowledge test
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.018
+      statistic: F(2, 123) = 1.12
+      p_value: '0.329'
+      descriptives: permanent 4.70 (SD 1.25), temporary 4.25 (1.46), never 4.54 (1.37)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: there also were no differences between conditions, F(2, 123) = 1.12, p = 0.329, η2 p
+      = 0.018.
+    source_location: Experiment 1, Results; Table 1
+  - id: exp2-retention-anova
+    sample:
+      value: 219
+      unit: participants
+    comparison_ref: exp2-omnibus
+    outcome:
+      construct: Retention of the lecture content
+      source_language: retention
+      measure: Four free-recall questions on the BCG matrix, half a point per correct idea unit, scored
+        by two independent raters
+      scale: 0 to 16.5 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the video, same online session
+    result:
+      measure_type: partial_eta_squared
+      bound:
+        operator: <
+        value: 0.003
+      statistic: F < 1
+      p_value: '> 0.729'
+      model: One-way ANOVA over three conditions
+      note: Retention and transfer are reported together, as limits only.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: Groups differed at baseline in self-rated prior knowledge, gender and education;
+      the article says adjusting for these did not essentially change the results and prints no adjusted
+      figures.
+    source_quote: Concerning retention as well as transfer, one-factorial ANOVAs showed no differences
+      between conditions, both Fs < 1, both ps > 0.729, both η2 p < 0.003.
+    source_location: Experiment 2, Results, Learning outcomes
+  - id: exp2-retention-mean-permanent
+    sample:
+      value: 74
+      unit: participants
+    arm_ref: exp2-permanent
+    outcome:
+      construct: Retention of the lecture content
+      source_language: retention
+      measure: Four free-recall questions on the BCG matrix, half a point per correct idea unit, scored
+        by two independent raters
+      scale: 0 to 16.5 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the video, same online session
+    result:
+      measure_type: mean
+      estimate: 7.4
+      sd: 2.12
+      unit: points of 16.5
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Retention 7.40 (2.12) 7.37 (2.67) 7.57 (2.30)
+    source_location: 'Table 2 (columns: permanently, temporary, never present)'
+  - id: exp2-retention-mean-temporary
+    sample:
+      value: 73
+      unit: participants
+    arm_ref: exp2-temporary
+    outcome:
+      construct: Retention of the lecture content
+      source_language: retention
+      measure: Four free-recall questions on the BCG matrix, half a point per correct idea unit, scored
+        by two independent raters
+      scale: 0 to 16.5 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the video, same online session
+    result:
+      measure_type: mean
+      estimate: 7.37
+      sd: 2.67
+      unit: points of 16.5
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Retention 7.40 (2.12) 7.37 (2.67) 7.57 (2.30)
+    source_location: 'Table 2 (columns: permanently, temporary, never present)'
+  - id: exp2-retention-mean-never
+    sample:
+      value: 72
+      unit: participants
+    arm_ref: exp2-never
+    outcome:
+      construct: Retention of the lecture content
+      source_language: retention
+      measure: Four free-recall questions on the BCG matrix, half a point per correct idea unit, scored
+        by two independent raters
+      scale: 0 to 16.5 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the video, same online session
+    result:
+      measure_type: mean
+      estimate: 7.57
+      sd: 2.3
+      unit: points of 16.5
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Retention 7.40 (2.12) 7.37 (2.67) 7.57 (2.30)
+    source_location: 'Table 2 (columns: permanently, temporary, never present)'
+  - id: exp2-transfer-anova
+    sample:
+      value: 219
+      unit: participants
+    comparison_ref: exp2-omnibus
+    outcome:
+      construct: Transfer of the lecture content
+      source_language: transfer
+      measure: Five questions applying the BCG matrix to new problems or scenarios, scored by two independent
+        raters
+      scale: 0 to 16 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the video, same online session
+    result:
+      measure_type: partial_eta_squared
+      bound:
+        operator: <
+        value: 0.003
+      statistic: F < 1
+      p_value: '> 0.729'
+      model: One-way ANOVA over three conditions
+      note: Retention and transfer are reported together, as limits only.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: Groups differed at baseline in self-rated prior knowledge, gender and education;
+      the article says adjusting for these did not essentially change the results and prints no adjusted
+      figures.
+    source_quote: Concerning retention as well as transfer, one-factorial ANOVAs showed no differences
+      between conditions, both Fs < 1, both ps > 0.729, both η2 p < 0.003.
+    source_location: Experiment 2, Results, Learning outcomes
+  - id: exp2-transfer-mean-permanent
+    sample:
+      value: 74
+      unit: participants
+    arm_ref: exp2-permanent
+    outcome:
+      construct: Transfer of the lecture content
+      source_language: transfer
+      measure: Five questions applying the BCG matrix to new problems or scenarios, scored by two independent
+        raters
+      scale: 0 to 16 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the video, same online session
+    result:
+      measure_type: mean
+      estimate: 10.36
+      sd: 2.82
+      unit: points of 16
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Transfer 10.36 (2.82) 10.45 (3.29) 10.05 (3.46)
+    source_location: 'Table 2 (columns: permanently, temporary, never present)'
+  - id: exp2-transfer-mean-temporary
+    sample:
+      value: 73
+      unit: participants
+    arm_ref: exp2-temporary
+    outcome:
+      construct: Transfer of the lecture content
+      source_language: transfer
+      measure: Five questions applying the BCG matrix to new problems or scenarios, scored by two independent
+        raters
+      scale: 0 to 16 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the video, same online session
+    result:
+      measure_type: mean
+      estimate: 10.45
+      sd: 3.29
+      unit: points of 16
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Transfer 10.36 (2.82) 10.45 (3.29) 10.05 (3.46)
+    source_location: 'Table 2 (columns: permanently, temporary, never present)'
+  - id: exp2-transfer-mean-never
+    sample:
+      value: 72
+      unit: participants
+    arm_ref: exp2-never
+    outcome:
+      construct: Transfer of the lecture content
+      source_language: transfer
+      measure: Five questions applying the BCG matrix to new problems or scenarios, scored by two independent
+        raters
+      scale: 0 to 16 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the video, same online session
+    result:
+      measure_type: mean
+      estimate: 10.05
+      sd: 3.46
+      unit: points of 16
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Transfer 10.36 (2.82) 10.45 (3.29) 10.05 (3.46)
+    source_location: 'Table 2 (columns: permanently, temporary, never present)'
+  - id: exp2-social-presence-anova
+    sample:
+      value: 219
+      unit: participants
+    comparison_ref: exp2-omnibus
+    outcome:
+      construct: Perceived social presence of the instructor
+      source_language: social presence
+      measure: Three items from Sondermann & Merkt (2023a) (alpha 0.83)
+      scale: 1 to 7
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: After the video, before the knowledge test
+    result:
+      measure_type: partial_eta_squared
+      bound:
+        operator: <
+        value: 0.007
+      statistic: F < 1
+      p_value: '> 0.478'
+      descriptives: permanent 3.55 (SD 1.53), temporary 3.25 (1.46), never 3.34 (1.65)
+      note: Reported together with perceived learning, as limits only.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: there were neither differences for the social presence scale nor for perceived learning
+      observable, both Fs < 1, both ps > 0.478, both η2 p < 0.007.
+    source_location: Experiment 2, Results; Table 2
+not_yet_extracted:
+  - 'Extraneous and germane cognitive load: no differences in either experiment (partial eta squared 0.006
+    and 0.005; 0.014 and 0.002).'
+  - 'Experiment 2 perceived learning: no difference (reported with social presence).'
+  - Baseline and control variables, including self-rated prior knowledge.

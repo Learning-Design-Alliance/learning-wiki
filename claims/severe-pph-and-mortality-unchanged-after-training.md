@@ -43,8 +43,9 @@ Null findings from the same before-after observational study: severe PPH was 0.4
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Simulation-based CRM training may translate to improved patient outcomes, including decreased mortality, based on a small number of studies](simulation-crm-training-patient-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Use of oxytocin 10 IU as part of management of postpartum haemorrhage rose significantly from 43.0% to 61.2% after training in one uncontrolled pre-post study](oxytocin-treatment-of-pph-increased-after-training.md) — related
 - [Maternal deaths related to PPH fell from seven to four after training, a non-significant reduction the authors interpret cautiously](pph-maternal-deaths-nonsignificant-reduction.md) — related
 - [Incidence of postpartum haemorrhage (500–1000 ml) fell from 2.1% to 1.3% after half-day simulation-based PPH training in one uncontrolled pre-post study, with a small effect size](simulation-training-reduced-pph-incidence-500-1000ml.md) — related

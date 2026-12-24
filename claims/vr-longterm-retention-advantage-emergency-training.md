@@ -81,8 +81,9 @@ Scenario-level analysis within the same trial: "the difference in the 30-day ret
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Immersive virtual reality environments had a positive, medium effect (d = 0.526) on students' academic achievement](immersive-vr-medium-positive-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Students rated the VR format as significantly more effective for learning than the video seminar](vr-higher-estimated-learning-success-ratings.md) — related
 - [Short-term knowledge gains after VR-based emergency training with automated feedback were comparable to those after a video seminar](vr-shortterm-gains-comparable-video.md) — related
 - [Students who experienced the virtual field trip via a 3D HMD scored higher on a delayed posttest roughly three weeks later than 2D-video students](hmd-virtual-field-trip-better-delayed-retention.md) — related

@@ -43,8 +43,9 @@ Pre/post written explanations in the Electron Sink group were coded for agent-ag
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Agent-based computing enables learners to build multi-level explanations of complex phenomena by connecting agent-level intuitions to emergent aggregate behaviors](agent-based-computing-connects-agent-intuitions-to-emergent-phenomena.md) — the general claim this finding bears on, with the studies behind it
 - [After using the Electron Sink model, significantly more students correctly explained that current is the same everywhere in a closed circuit](electron-sink-model-increases-closed-circuit-explanations.md) — related
 - [After interacting with the NIELS Electron Sink model, the percentage of 5th and 7th graders giving the incorrect 'current decays' (Type A) explanation dropped significantly](electron-sink-model-reduces-current-decay-explanations.md) — related
 - [Fifth and 7th graders using the Electron Sink model developed mental models relating electron speed to accumulation time, including number-speed compensation](students-develop-number-speed-compensation-mental-models.md) — related

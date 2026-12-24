@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Well-controlled comparison studies show clear advantages of inquiry-based instruction over direct instruction for science conceptual learning
-description: Well-controlled comparison studies show clear advantages of inquiry-based instruction over direct instruction for science conceptual learning
+title: "In one research synthesis, 55% of 42 science studies comparing levels of inquiry found a significant advantage for more inquiry-based instruction, and one (2%) favoured less"
+description: "In one research synthesis, 55% of 42 science studies comparing levels of inquiry found a significant advantage for more inquiry-based instruction, and one (2%) favoured less"
 id: controlled-studies-advantage-guided-inquiry-over-direct-instruction
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Well-controlled comparison studies show clear advantages of inquiry-based instruction over direct instruction for science conceptual learning
+# In one research synthesis, 55% of 42 science studies comparing levels of inquiry found a significant advantage for more inquiry-based instruction, and one (2%) favoured less
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r1` · `q3`

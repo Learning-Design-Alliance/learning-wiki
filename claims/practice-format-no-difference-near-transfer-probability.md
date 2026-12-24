@@ -43,7 +43,10 @@ The 2x2 experiment (source of solutions by source of explanations) with near tra
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Worked examples show positive average effects on learning, but findings about their effects on transfer are mixed and depend on specific instructional practices](worked-example-transfer-effects-inconclusive.md) — the general claim this finding bears on, with the studies behind it
+
+- [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](worked-examples-with-practice-improve-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Matched Source Solutions Explanations Better Far Transfer Probability](matched-source-solutions-explanations-better-far-transfer-probability.md)
 - [Learners who solve practice problems themselves do marginally better on the step that far transfer changes than learners given the solutions](self-solved-practice-marginal-advantage-critical-far-transfer-step.md) — related

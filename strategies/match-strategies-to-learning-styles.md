@@ -41,7 +41,7 @@ The authors recommend deliberately combining instructional modes within a course
 
 ## Claims
 
-- [Learning Styles Matching Does Not Improve Learning](../claims/learning-styles-matching-does-not-improve-learning.md) [-S]
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](../claims/learning-styles-matching-does-not-improve-learning.md) [-S]
 - [An experiment on teaching presentation mode (sensing vs intuitive) and engineering students' learning styles in problem-solving courses is reported as evidence that the intuitive/sensing dimension separates abstract from practical learners](../claims/rosati-presentation-mode-learning-styles.md) [+W]
 
 ## Related Strategies

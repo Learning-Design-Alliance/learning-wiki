@@ -62,8 +62,9 @@ Subgroup analysis of the skill-score meta-analysis by participant distribution; 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL effect sizes do not differ significantly by grade, intervention duration, session length, or weekly frequency.](pbl-moderators-no-significant-differences.md) — the general claim this finding bears on, with the studies behind it
 
 - [PBL's examination-score advantage holds across student majors, publication years, and class sizes, but heterogeneity remains high in all subgroups](pbl-exam-subgroup-analyses-heterogeneity.md)
 - [In the clinical medicine subgroup, PBL students' total examination scores were significantly higher than controls (Hedges' g = 2.086)](pbl-clinical-medicine-subgroup-scores.md)

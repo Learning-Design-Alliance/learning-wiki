@@ -47,6 +47,6 @@ Qualitative analysis of post-task written self-reports on strategies used per qu
 
 ## Related Claims
 - [Heritage learners scored only slightly higher than non-heritage learners on listening tasks, with no statistically significant group difference](hll-nhll-listening-scores-not-significant.md) — related
-- [Successful and unsuccessful listening performance in this study is associated with learners' strategic behaviour rather than with heritage or non-heritage status](strategy-use-not-group-status-explains-listening-success.md) — related
+- [The authors of a study of Portuguese learners interpret success in listening as linked mainly to strategy use while listening rather than to heritage or non-heritage status, an association they did not test](strategy-use-not-group-status-explains-listening-success.md) — related
 - [Both learner groups were more successful on listening tasks requiring local understanding than on tasks requiring integration of information or inference](local-understanding-easier-than-integration-inference.md) — related
 - [All participants believed heritage learners perform differently in classroom listening, generally better or faster, but some heritage learners reported trouble with unfamiliar dialects that non-heritage learners did not seem to notice](perceived-hll-advantage-and-dialect-difficulty.md) — related

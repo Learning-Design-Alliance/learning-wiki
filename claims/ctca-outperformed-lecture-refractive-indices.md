@@ -45,8 +45,9 @@ Quasi-experiment in two Nigerian schools with intact SS1 classes, analyzed by on
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In controlled studies from Turkish theses, students taught through context-based learning achieve more than control groups (g = 0.97)](cbl-positive-overall-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Students taught the mole concept with a mastery learning strategy gained more (mean gain 15.50) than controls taught conventionally (mean gain 7.04) in a quasi-experimental Nigerian study.](mastery-learning-better-mole-concept-achievement-nigeria.md) — related
 - [Senior secondary students taught organic chemistry naming by discussion gained more on an achievement test than students in lecture classes](discussion-method-beats-lecture-chemistry-achievement.md) — related
 - [Undergraduates taught with blended learning significantly outperformed those taught with traditional teaching in an educational technology course](blended-learning-outperformed-traditional-teaching-nigerian-undergraduates.md) — related

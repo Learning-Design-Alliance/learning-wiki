@@ -45,6 +45,6 @@ Within-group paired comparisons in the same trial showed significant pre-to-post
 ## Related Claims
 - [The integrated Teach-Back + KWL + loose-leaf retraining program yields significantly higher post-training theoretical knowledge scores than conventional lecture-based instruction (both p < 0.05)](teach-back-kwl-higher-theoretical-knowledge.md) — related
 - [The integrated Teach-Back + KWL + loose-leaf retraining program yields significantly higher post-training operational skill scores than conventional lecture-based instruction (p < 0.05)](teach-back-kwl-higher-operational-skills.md) — related
-- [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — related
+- [A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed](cpr-skills-decay-3-6-months.md) — related
 - [Gains in patient-centered communication competence are retained at 6-week follow-up regardless of teaching method](pcc-gains-retained-six-week-follow-up.md) — related
 - [Self-assessed medical caregiver competence improves more with the integrated Teach-Back + KWL + loose-leaf program than with lecture-based instruction on four of five dimensions, with no significant difference on the personal traits dimension](teach-back-kwl-competence-gains.md) — related

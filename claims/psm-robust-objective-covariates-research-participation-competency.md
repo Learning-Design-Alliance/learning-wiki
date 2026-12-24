@@ -46,5 +46,5 @@ Robustness PSM model restricted to objective pre-treatment covariates (gender, a
 
 ## Related Claims
 - [Research participation is significantly positively associated with job competency among public health students after propensity score matching](research-participation-associated-with-job-competency-public-health-students.md) — related
-- [KSX participation is associated with substantially higher MOOC completion rates (64.9% vs 6.4%), persisting after propensity score matching](ksx-participation-higher-mooc-completion.md) — related
+- [In one management MOOC, students who chose to join the KSX completed far more often than others (64.9% against 6.4%), a gap that may reflect who joined](ksx-participation-higher-mooc-completion.md) — related
 - [The intervention association was robust to excluding the COVID-disrupted 2024 cohort and to restriction to the propensity-score-matched balanced sample](robustness-covid-exclusion-psm-matched-sample.md) — related

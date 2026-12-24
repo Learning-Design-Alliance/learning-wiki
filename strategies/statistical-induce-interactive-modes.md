@@ -39,7 +39,7 @@ The article distinguishes five versions of interactive mode: passive mode (rheto
 
 ## Claims
 
-- [Peer Discussion Improves Conceptual Understanding](../claims/peer-discussion-improves-conceptual-understanding.md) [+M]
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](../claims/peer-discussion-improves-conceptual-understanding.md) [+M]
 - [Clicker questions in Peer Discussion class sessions tend to be more challenging for students than those in the other two modes.](../claims/peer-discussion-sessions-more-challenging-questions.md) [+W]
 
 ## Related Strategies

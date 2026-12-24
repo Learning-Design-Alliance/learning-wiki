@@ -43,8 +43,9 @@ Retention analysis excluding paediatric residents compared post-baseline (n=67) 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Skills decay over time: twelve level-3 studies fail to find lasting effects and reviewed studies show a predominant decrease in skills](procedural-skills-decay-after-cbe.md) — the general claim this finding bears on, with the studies behind it
 - [Overall score and scores in all subtopics except clinical application of knowledge rose significantly from pre-test to post-test after baseline training, among PICU staff in one single-group pre-post study](highflow-baseline-knowledge-acquisition.md) — related
 - [Poor knowledge retention and infrequent high flow use were observed during the study period in one uncontrolled pre-post study](highflow-poor-retention-low-clinical-use.md) — related
 - [Overall knowledge scores rose from baseline to 3 and 12 months after refresher training sessions, in a single-group pre-post study, reaching minimum competency at 3 and 12 months](highflow-refresher-training-incremental-gains.md) — related

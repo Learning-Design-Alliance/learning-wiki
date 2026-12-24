@@ -44,7 +44,8 @@ Exploratory item-level analysis with two-sided exact McNemar tests on paired res
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reviewed studies, most of them single-group, report higher engagement, motivation, knowledge and confidence among medical students after educational escape rooms](er-engagement-motivation-knowledge-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Knowledge scores of nursing students increased significantly after the ToddMed® digital escape room, with a large effect size but only a one-point median change on a low-reliability 10-item test](toddmed-escape-room-knowledge-increase.md) — related
 - [Statistically significant pre-post knowledge gains were concentrated on the questions with the most pre-course errors, while items on sensitivity and specificity remained very low (14.9% correct).](knowledge-gains-concentrated-initially-hard-items.md) — related

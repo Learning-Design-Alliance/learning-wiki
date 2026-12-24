@@ -83,6 +83,29 @@ In eight sections of a college biology course, 144 students worked all semester 
 
 > "Low-reasoning students made significantly greater reasoning gains within inquiry instruction when grouped with other low reasoners than when grouped with either medium or high reasoners."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Should groups mix learners of different ability or put similar learners together?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **14 distinct studies** (7 causal, 2 review, 2 associational, 1 theoretical, 1 quant-synthesis, 1 qualitative), `q1`–`q3`, 0 of 14 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Kluge 1999 | q1 · review · r1 | i? | this claim |
+| [Donovan et al. 2018](https://doi.org/10.1187/cbe.17-12-0283) | q3 · causal · r2 | i? | this claim |
+| [Jensen & Lawson 2011](https://doi.org/10.1187/cbe.10-07-0089) | q2 · causal · r2 | i? | this claim |
+| [Jeroen Janssen 2020](https://doi.org/10.1007/s11423-019-09729-5) | q2 · theoretical · r3 | i? | [Heterogeneous groups show greater learning achievements than homogeneous groups, most pron](heterogeneous-groups-greater-achievement.md) (qualifies) |
+| [Deunk 2018](https://doi.org/10.1016/j.edurev.2018.02.002) | q3 · quant-synthesis · r? | i? | [Between- or within-class homogeneous ability grouping has a small negative effect on low-a](homogeneous-ability-grouping-negative-low-ability.md) (qualifies) |
+| Sumadi 2017 | q2 · causal · r1 | i? | [In reciprocal teaching, mixed-ability groups gained less in individual achievement than hi](heterogeneous-group-second-rank-gains.md) (qualifies) |
+| [H. Ulrich Hoppe 2021](https://doi.org/10.1007/s40593-020-00229-9) | q2 · associational · r1 | i? | [Homogeneous-high groups showed the highest productivity; heterogeneous groups outperformed](group-composition-productivity-effects.md) (qualifies) |
+| [Sanna Järvelä 2023](https://doi.org/10.1007/s11412-023-09415-y) | q2 · associational · r1 | i? | [Students in homogeneous prior-knowledge groups made greater learning gains and showed more](homogeneous-groups-greater-learning-gains-than-heterogeneous.md) (counts against) |
+| Pishghadam 2011 | q2 · causal · r1 | i? | [Asymmetrical scaffolding produced higher EFL reading comprehension post-test scores than s](asymmetrical-scaffolding-outperforms-symmetrical-reading-comprehension.md) (qualifies) |
+| Tudge 1986 | q2 · causal · r1 | i? | [In unequal-rule pairs, lower partners improved almost one rule on average while higher par](unequal-rule-lower-improve-higher-decline.md) (qualifies) |
+| [Carolyn P. Rosé 2023](https://doi.org/10.1007/s11412-023-09408-x) | q2 · review · r2 | i? | [Fine-grained matching by ability level is reported to be optimal except in pairs where bot](fine-matching-optimal-except-very-low-pairs.md) (counts against) |
+| [Tong Wu 2025](https://doi.org/10.1145/3641554.3701973) | q2 · causal · r2 | i? | [In a large CS1 course, random versus expertise-balanced grouping did not significantly aff](grouping-method-no-significant-improvement-difference-cs1.md) (supports) |
+| [Annelies Raes 2013](https://doi.org/10.1080/10508406.2013.836656) | q3 · causal · r1 | i? | [Dyad composition by gender and achievement level is not a confounding variable for knowled](dyad-composition-not-confounding-knowledge.md) (supports) |
+| McNally et al. 2016 | q2 · qualitative · r? | i? | [Teaching assistants delivering a small-group reading programme felt that groups of similar](abra-similar-ability-grouping-suggestion.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 Two controlled studies in college biology do not support a general advantage for mixed groups. In one, only the lowest-scoring students learned more in mixed groups, although all students liked them better. In the other, mixed groups had an advantage in lecture-based sections, none in inquiry sections, and low-reasoning students there gained more when grouped together, a result that rests on very few students. Both concern undergraduates and mix by prior ability, not by gender, ethnicity or other traits. The main meta-analysis of grouping within school classes (Lou et al., 1996) could not be read.

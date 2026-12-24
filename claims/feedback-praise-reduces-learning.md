@@ -88,7 +88,7 @@ Small randomized experimental studies (Mueller and Dweck 1998) cited under Recom
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Should the positive comment and the assurance speak to the learner's ability, or to their work and effort?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **6 distinct studies** (3 review, 2 causal, 1 theoretical), `q2`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Should the positive comment and the assurance speak to the learner's ability, or to their work and effort?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **9 distinct studies** (4 review, 3 causal, 1 theoretical, 1 associational), `q2`–`q3`, 0 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -98,6 +98,9 @@ Small randomized experimental studies (Mueller and Dweck 1998) cited under Recom
 | Schunk 1996 | q2 · review · r2 | i? | [Proximal goals and ability attributional feedback for early learning raise self-efficacy m](proximal-goals-feedback-peer-models-build-learning-efficacy.md) (qualifies) |
 | Jain et al. 2007 | q3 · causal · r2 | i? | [Proximal goals and ability attributional feedback for early learning raise self-efficacy m](proximal-goals-feedback-peer-models-build-learning-efficacy.md) (qualifies) |
 | Walker 1989 | q2 · theoretical · r2 | i? | [Fifth-grade poor readers credited success to luck or task ease more, and to ability less, ](reading-failure-fixed-ability-attribution.md) (supports) |
+| [Cheng-Hong Liu 2026](https://doi.org/10.1007/s11251-026-09789-0) | q3 · causal · r2 | i? | [Under task-involving feedback, pre-task person praise reduces motivation and indirectly lo](person-praise-indirect-performance-via-motivation.md) (qualifies); [Students generally attempted fewer items under ego-involving than task-involving feedback,](feedback-manner-main-effect-motivation-gap-closes-with-praise.md) (qualifies) |
+| [Gunderson 2018](https://doi.org/10.1037/dev0000444) | q2 · associational · r2 | i? | [Process praise to toddlers predicts fourth grade math and reading comprehension achievemen](process-praise-toddlers-predicts-achievement-via-incremental-frameworks.md) (supports) |
+| [Dweck 2019](https://doi.org/10.1177/1745691618804166) | q3 · review · r2 | i? | [Praise for intelligence (person praise) induces a fixed mindset and helpless reactions com](person-praise-induces-fixed-mindset.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

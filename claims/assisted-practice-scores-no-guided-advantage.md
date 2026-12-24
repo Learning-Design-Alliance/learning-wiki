@@ -43,8 +43,9 @@ In a four-week summer statistics programme at the University of Tehran, 50 under
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Across the reviewed corpus, explanation-first and solution-withholding designs, graduated hints, and test- and rubric-grounded assessment are consistently associated with more positive reported outcomes than unconstrained chat interfaces](genai-design-patterns-outcome-valence.md) — the general claim this finding bears on, with the studies behind it
 - [Undergraduates who used an LLM in a guided, reasoning-first way during statistics practice scored higher than those without an LLM on the last of three no-help quizzes, but not reliably on the first two](guided-llm-no-help-quiz-advantage-exploratory.md) — related
 - [No reliable difference was detected on a statistics exam two weeks after the course between undergraduates who had practised with guided LLM use, unrestricted LLM use or no LLM](delayed-final-exam-directional-nonconfirmatory.md) — related
 - [After the last of four statistics topics, undergraduates who practised without an LLM overrated their understanding, unrestricted LLM users underrated it, and guided LLM users were close to their quiz scores on average](guided-llm-self-assessment-calibration-alignment.md) — related

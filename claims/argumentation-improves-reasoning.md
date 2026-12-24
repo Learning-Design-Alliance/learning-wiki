@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Argumentation Improves Reasoning
+title: "Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding"
 status: review
 generated:
   by: claude/unspecified
@@ -29,7 +29,7 @@ sources:
     rigour: "?"
 ---
 
-# Argumentation Improves Reasoning
+# Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r?`, 1 quant-synthesis `r?` · `q2`–`q3` · `i2` medium
@@ -64,7 +64,7 @@ Over several years, two cohorts of young adolescents argued about social issues 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does structured argument with peers improve learners' individual argument and content learning?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (2 quant-synthesis, 2 causal, 1 review, 1 design, 1 associational), `q1`–`q4`, 3 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does structured argument with peers improve learners' individual argument and content learning?* This table gathers the studies behind this claim and the 17 narrower claims that bear on it: **16 distinct studies** (11 causal, 2 quant-synthesis, 1 review, 1 design, 1 associational), `q1`–`q4`, 5 of 16 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -75,6 +75,15 @@ Over several years, two cohorts of young adolescents argued about social issues 
 | [Murphy et al. 2018](https://doi.org/10.3102/0002831218771303) | q1 · causal · r1 | i3 · large effect on basic comprehension, d=1.25; small-to-medium on high-level comprehension, d=0.35 | [Some classroom discussion approaches improve text comprehension, but gains are not uniform](structured-discussion-methods-improve-comprehension.md) (qualifies) |
 | [Squire 2007](https://doi.org/10.1007/s10956-006-9037-z) | q1 / q2 · design · r? | i? | [The authors of three case studies (roughly 28 students) argue that a place-based augmented](mad-city-mystery-ar-argumentation-cases.md) (supports); [Specific game features scaffold scientific thinking in ways the authors claim are non-exis](ar-game-features-scaffold-argumentation.md) (supports) |
 | [Omarchevska et al. 2022](https://doi.org/10.1080/10508406.2021.1966633) | q2 · associational · r1 | i2 | [Argumentation quality is associated with denser co-occurrence of scientific reasoning and ](argumentation-quality-associated-with-reasoning-self-regulation-co-occurrence.md) (qualifies) |
+| [Meschi M 2024](https://doi.org/10.1186/s12909-024-05286-5) | q2 · causal · r1 | i? | [Dental students' knowledge of their assigned controversial topics rose from pre-test to po](debate-increased-dental-students-topic-knowledge.md) (qualifies) |
+| [Aarar 2025](https://doi.org/10.3390/educsci15091204) | q2 · causal · r1 | i? | [Students in classes that debated via Zoom scored higher than non-randomised comparison cla](dvz-improves-argumentation-writing.md) (supports) |
+| [Winnie-Karen Giera 2025](https://doi.org/10.3390/educsci15111471) | q2 · causal · r2 | i? | [Combined debating and SRSD lessons show no significant advantage over regular lessons in t](debate-plus-srsd-no-significant-group-by-time-effect-on-writing.md) (counts against) |
+| Craig F. Santicola 2015 | q2 · causal · r1 | i? | [Students taught with academic controversy lessons significantly outperformed students taug](academic-controversy-outperforms-lecture-tuce-macroeconomics.md) (supports) |
+| [Larrain 2018](https://doi.org/10.1002/cad.20263) | q3 · causal · r1 | i2; i3; i? | [The formulation of claims and counter-arguments during group work each predicted delayed c](claims-counterarguments-predict-delayed-dck.md) (qualifies); [Peer-group argumentative dialogue produces delayed gains in scientific content knowledge: ](delayed-dck-gains-argumentation-intervention.md) (qualifies) |
+| [Casado-Ledesma 2023](https://doi.org/10.1007/s11145-021-10191-0) | q2 · causal · r2 | i? | [Secondary students progressed in socio-scientific content knowledge from pre-test to post-](socio-scientific-content-knowledge-gains-pre-post.md) (qualifies) |
+| Song 2023 | q2 · causal · r? | i? | [Both partnered and comparison groups advanced in individual dialogic argument skills, demo](dialogic-practice-social-to-individual-gains.md) (qualifies) |
+| [Iordanou 2010](https://doi.org/10.1080/15248372.2010.485335) | q3 · causal · r1 | i3 | [Dialogic argumentation practice increases overall counterargument usage in sixth graders o](im-dialogue-raises-counterargument-usage-both-domains.md) (supports) |
+| [Sapp 2014](https://doi.org/10.5032/jae.2014.05093) | q2 · causal · r2 | i? | [Both module types increased content knowledge and argumentation skill with no significant ](cde-modules-increase-content-knowledge-and-argumentation-skill-regardless-of-infusion.md) (counts against); [Students taught with argumentation-infused modules scored significantly lower on content k](argumentation-infusion-lower-content-knowledge-achievement.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

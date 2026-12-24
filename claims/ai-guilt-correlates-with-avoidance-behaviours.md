@@ -62,8 +62,9 @@ The same correlation analysis found formal disclosure in academic outputs showed
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Survey figures cited in one review say 70% of students use AI for brainstorming but only 12% of them tell their teachers](covert-ai-use-disclosure-gap-undergraduates.md) — the general claim this finding bears on, with the studies behind it
 - [Shame and guilt coexist with continued AI use, creating self-reinforcing cycles of reliance, concealment, and self-critique rather than behavior change](shame-guilt-cycles-continued-ai-use.md) — related
 - [Shame and guilt regulate the visibility of AI use: students engage in hiding behaviors and selective disclosure rather than open disclosure](shame-guilt-regulate-ai-use-visibility.md) — related
 - [Cluster analysis identifies four tentative moral response profiles: Comfortable Adopters, Guilty Non-Users, Cautious Users, and Morally Distressed Avoiders](four-ai-moral-response-profiles.md) — related

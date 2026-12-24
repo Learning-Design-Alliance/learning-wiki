@@ -43,8 +43,9 @@ Main-effects analysis of the CSRP cluster-randomized trial follow-up (n = 430, 7
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — the general claim this finding bears on, with the studies behind it
 - [The adolescent 2-dose mindset intervention administered during the CSRP follow-up produced largely null effects on student outcomes](csrp-mindset-re-randomization-null.md) — related
 - [CSRP assignment produced a marginally significant long-term improvement in adolescent executive function (H&F mixed-trial accuracy) once baseline covariates were included](csrp-long-term-executive-function-gain.md) — reports the opposite
 - [The CSRP intervention improved low-income preschoolers' attention/impulse control and executive function from fall to spring of the Head Start year, but not effortful control](csrp-improved-attention-impulse-control-and-ef-not-ec.md) — related

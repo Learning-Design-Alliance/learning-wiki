@@ -69,7 +69,7 @@ Second, and just as important: **treat students' existing beliefs with respect**
 - [Both truth sandwich and bottom-loaded refutation corrections reduced belief in cancer misinformation relative to no correction](../claims/corrections-reduce-belief-in-cancer-misinformation.md) [+W]
 - [Belief reduction depended on correction condition in Experiment 1 (pre/post × condition interaction)](../claims/belief-reduction-depends-on-correction-condition-exp1.md) [~W]
 - [No belief difference between truth sandwich and bottom-loaded refutation immediately or after a two-week delay](../claims/no-format-difference-belief-after-delay.md) [~W]
-- [Truth sandwich and bottom-loaded refutation produced equivalent belief reduction immediately after correction](../claims/no-belief-difference-truth-sandwich-vs-refutation-immediate.md) [+W]
+- [Belief immediately after correction did not differ between truth sandwiches and bottom-loaded refutations, with Bayesian evidence supporting no difference](../claims/no-belief-difference-truth-sandwich-vs-refutation-immediate.md) [+W]
 - [Naive science ideas are extremely persistent and probably never disappear even after extensive training such as a Ph.D. in physics, so conceptual change as replacement may never truly be achieved](../claims/naive-ideas-persist-phd-conceptual-change-replacement-questioned.md) [~W]
 - [Reading standard, positive, or negative refutation texts yields significantly higher open-ended explanation scores than reading non-refutation texts in adults](../claims/refutation-texts-explanation-knowledge-revision-adults.md) [+W]
 - [Refutation text type shows no significant effect on binary True/False posttest scores](../claims/refutation-texts-no-tf-effect.md) [-M]

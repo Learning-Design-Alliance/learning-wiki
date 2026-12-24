@@ -47,13 +47,17 @@ Observed in the Sim 1 results (Figure 2 and Table 7), where the lowest DC estima
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How far can a pass/fail or grade decision near a cut score be trusted, and how should its consistency be reported?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (1 design, 1 theoretical, 1 review), `q1`–`q2`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*How far can a pass/fail or grade decision near a cut score be trusted, and how should its consistency be reported?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **7 distinct studies** (3 design, 2 theoretical, 1 review, 1 associational), `q1`–`q2`, 0 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | Wolkowitz 2024 | q1 / q2 · design · r2 | i? | this claim; [Cohen's kappa can be low even when observed agreement is high, one reason it is not common](cohens-kappa-paradox-decision-consistency.md) (qualifies) |
 | Gentile 1971 | q1 · theoretical · r1 | i? | [Grade cutoffs are arbitrary because adjacent scores receiving different grades are not sig](grade-cutoffs-arbitrary-adjacent-scores.md) (supports) |
 | May 2009 | q2 · review · r2 | i? | [Reliability of state test scores tends to be highest near cut-scores or the mean and can b](conditional-reliability-low-at-score-tails.md) (qualifies) |
+| [Matayoshi 2021](https://doi.org/10.1007/s40593-021-00240-8) | q2 · design · r2 | i? | [Misclassified assessments cluster near placement cut scores](misclassifications-cluster-near-cut-scores.md) (supports) |
+| Cronbach 1997 | q2 · theoretical · r3 | i? | [Pupils whose true scores lie just above a classification boundary are misclassified downwa](misclassification-frequent-near-cut-scores.md) (supports) |
+| Stephen Rhead 2016 | q2 · associational · r2 | i? | [Probability of receiving the definitive grade dips near grade boundaries, and wider grade ](grade-boundary-probability-dips.md) (supports) |
+| [Loukas 2026](https://doi.org/10.1002/rcs.70215) | q2 · design · r2 | i? | [A deep-learning classifier of surgical skill is less accurate for scores near the median t](accuracy-declines-near-median-threshold.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

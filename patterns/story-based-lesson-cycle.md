@@ -14,7 +14,7 @@ grain_size: lesson
 # Story-Based Lesson Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (16 for, 11 mixed, 1 against) · 19 studies (17 causal, 1 quant-synthesis, 1 design), `q1`–`q3` · 5 of 19 report an effect size · 27 claims rest on one study
+> **Evidence** · 31 claims (19 for, 11 mixed, 1 against) · 22 studies (17 causal, 4 quant-synthesis, 1 design), `q1`–`q4` · 7 of 22 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 
@@ -77,6 +77,17 @@ Ask for three facts when the brief omits them: **what the target skill is** (voc
 | `online-self-paced`, with recorded or digital stories | Use a recording or digital story for the read-aloud, place pause questions inside it, and add a retell and a check that the learner answers alone | untested proposal |
 | Adults delivering the cycle report scheduling pressure or difficulty with repeated listening | Reduce repeats and fix a stable listening slot | untested proposal |
 | Class is large, or the lesson is under 30 minutes, or the stakes are high | Run the retell as pairs with individual spot checks, compress the prepare phase to key words and pictures, and add a separate individual check before any consequential decision | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does teaching content through stories raise test scores over other ways of teaching it?* [Students taught with digital stories scored higher on achievement measures than students taught with other methods, by an average of 0.75 standard deviations across 45 studies](../claims/digital-story-high-positive-effect-academic-achievement.md) [+M]
+- *Is material written as a story understood and remembered better than material written as explanation?* [Narrative texts are better recalled and comprehended than expository texts, with an average advantage of just over half a standard deviation](../claims/narrative-advantage-over-expository-meta-analysis.md) [+M]
+- *Do children learn more words when word teaching and talk are built into a story than from the story alone?* [Dialogic reading styles significantly increase children's word learning from shared storybook reading relative to non-dialogic styles](../claims/dialogic-reading-style-moderates-word-learning.md) [+M]
+- *Do questions and lessons built into a story improve young children's understanding of stories?* [Repeated read-aloud combined with vocabulary teaching and embedded Q&A or EF activities improved preschoolers' oral comprehension more than repeated read-aloud alone](../claims/embedded-read-aloud-improves-oral-comprehension.md) [+M]
+- *Does teaching how a story is built improve understanding, retelling and writing of stories?* [In two small studies, third- and fourth-graders answered comprehension questions or identified story elements more accurately after story-map instruction](../claims/story-mapping-improves-comprehension.md) [+M]
+- *Do digital or animated storybooks teach more than the same story in print?* [Technology-enhanced stories yield a small but significant additional benefit over traditional story presentations for story comprehension and expressive vocabulary in young children](../claims/technology-enhanced-stories-small-benefit-comprehension-expressive-vocabulary.md) [~M]
 
 ## Elements and limits
 

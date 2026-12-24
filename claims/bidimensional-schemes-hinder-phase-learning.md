@@ -66,7 +66,7 @@ The authors argue, citing Karaseur (2012), that common locational phrases about 
 ## Related Claims
 - [Documented student difficulties included moon-phase diagrams, Kepler's second law triangle areas, parallax math, and celestial-sphere visualization](astronomy-student-difficulty-areas-documented.md) — related
 - [Students frequently explain lunar phases as the Earth's shadow falling on the Moon (the eclipse theory)](eclipse-theory-alternative-conception.md) — related
-- [Students remain confused when changes of referential are needed to understand astronomical phenomena such as moon phases, seasons, eclipses and orbital motion around a common centre of mass](referential-change-difficulty-astronomy-students.md) — related
+- [One article, citing earlier literature, names frames of reference as a main cause of students' difficulty interpreting motions in astronomy](referential-change-difficulty-astronomy-students.md) — related
 - [Students present serious difficulties and alternative conceptions in learning astronomical subjects, partly linked to traditional teaching distanced from observational and experiential experience](alternative-conceptions-astronomy-traditional-teaching-fragmented-knowledge.md) — a broader claim this one bears on
 - [Only 7% of Indian grade 9 students identify all five lunar-phase images correctly, with intermediate phases showing widespread shape confusion](india-grade9-lunar-phase-recognition-low.md) — related
 - [Indian class IX students are highly interested in astronomy but a minority show proficiency in celestial sizes, distances and lunar phases](class-ix-high-interest-low-proficiency-astronomy-concepts.md) — related

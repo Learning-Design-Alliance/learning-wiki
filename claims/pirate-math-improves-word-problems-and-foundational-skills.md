@@ -45,12 +45,13 @@ A randomized control trial with 133 third graders with mathematics difficulties 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Arithmetic Fact Retrieval](../learner-variables/arithmetic-fact-retrieval.md) — outcome: measured as an outcome of the instruction studied
 - [Operations and Place Value](../learner-variables/operations-and-place-value.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Schema-based instruction significantly improves seventh-grade students' proportional problem solving at posttest compared with business-as-usual instruction](sbi-improves-proportional-problem-solving-posttest.md) — the general claim this finding bears on, with the studies behind it
 - [Both Math Flash (NC) tutoring and Pirate Math (WP) tutoring outperform no tutoring on number-combination fluency, and the two tutoring groups do not differ](nc-and-wp-tutoring-improve-nc-fluency.md) — related
 - [Both tutoring conditions improve procedural calculation relative to no tutoring, with no difference between them](tutoring-improves-procedural-calculation.md) — related
 - [Arithmetic and algebra fundamentals must be over-learned to automaticity for well-structured science problem solving, and calculator-free computational fluency predicts general chemistry success](computation-automaticity-overlearning-required-science-problem-solving.md) — a broader claim this one bears on

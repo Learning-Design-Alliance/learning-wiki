@@ -43,12 +43,13 @@ Comparison of post-implementation regression coefficients across assessment mode
 
 ## Discussion
 
-
 ## Learner Variables
 - [Belonging](../learner-variables/belonging.md) — moderator: an instructional effect differs with it
 - [Stereotype Threat](../learner-variables/stereotype-threat.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Some studies find women score lower than men on examinations but not on other assessment, while others find no such gap](high-stakes-exams-disadvantage-marginalised-groups.md) — the general claim this finding bears on, with the studies behind it
 - [Anonymous marking produced only negligible reductions in ethnic group mean mark differences in written examinations and coursework](anonymous-marking-negligible-reduction-ethnic-differences.md) — related
 - [Gender differences in examination and coursework marks narrowed only slightly after anonymous marking, favoring female students](anonymous-marking-small-gender-difference-reduction.md) — related
 - [Stereotype threat compromises the test performance of learners whose group is the target of a negative stereotype](stereotype-threat-compromises-performance.md) — a broader claim this one bears on

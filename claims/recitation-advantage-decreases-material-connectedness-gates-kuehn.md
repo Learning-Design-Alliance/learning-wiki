@@ -43,9 +43,10 @@ The review attributes to Gates (1917), elaborately describing Kühn's (1914) stu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The argument that retrieval practice effects do not occur with materials high in element interactivity is contested, and the chapter judges its research base not convincing](whether-element-interactivity-limits-retrieval-practice-effects-is-contested.md) — the general claim this finding bears on, with the studies behind it
 - [Rereading is less effective than retrieval practice](rereading-less-effective-than-retrieval-practice.md) — related
 - [Summarization, highlighting, the keyword mnemonic, imagery for text, and rereading receive low utility assessments](five-techniques-low-utility.md) — related
 - [Rereading Is A Low Utility Study Strategy](rereading-is-a-low-utility-study-strategy.md) — related
-- [Well-organized texts following rhetorical schemata are better remembered than disorganized texts, and high-structure information is more likely to be recalled](organized-text-high-structure-recall-advantage.md) — related
+- [Organized texts are better remembered when readers are aware of their structure, and high-level information is more likely to be recalled than details](organized-text-high-structure-recall-advantage.md) — related

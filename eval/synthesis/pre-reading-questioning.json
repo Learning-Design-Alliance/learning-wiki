@@ -49,6 +49,34 @@
         [
           "condition-multivariate-effect-posttest-effort",
           "+"
+        ],
+        [
+          "pre-testing-effect-trained-questions-latimier",
+          "+"
+        ],
+        [
+          "prequestions-postquestions-beat-restudy-children-exp1",
+          "+"
+        ],
+        [
+          "prequestioning-effect-environmental-chemistry",
+          "+"
+        ],
+        [
+          "prequestioning-null-climate-change-topic",
+          "~"
+        ],
+        [
+          "errorful-learning-no-benefit-equated-time-trivia",
+          "-"
+        ],
+        [
+          "related-question-guessing-no-benefit-over-short-reading",
+          "~"
+        ],
+        [
+          "pretesting-enhances-learning-mc-beats-cued-recall",
+          "+"
         ]
       ]
     },
@@ -73,6 +101,78 @@
         [
           "confusion-amplifies-negative-effect-of-incorrect-trials",
           "~"
+        ]
+      ]
+    },
+    {
+      "hub": "prior-knowledge-questions-improve-reading-comprehension",
+      "question": "Do questions or other activities before reading improve how well learners understand the text?",
+      "members": [
+        [
+          "anticipatory-reading-guides-improve-third-grade-comprehension",
+          "+"
+        ],
+        [
+          "prereading-activities-enhance-comprehension-empirical-support",
+          "+"
+        ],
+        [
+          "pre-reading-meaning-focus-related-to-growth",
+          "+"
+        ],
+        [
+          "no-strategy-effect-reading-achievement-nigerian-undergraduates",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "activation-improves-learning",
+      "question": "Does an activity that surfaces prior knowledge before instruction improve learning compared with starting directly?",
+      "members": [
+        [
+          "prior-knowledge-activation-little-effect-on-retention",
+          "-"
+        ],
+        [
+          "ai-warmups-activate-prior-knowledge-solution-generation",
+          "~"
+        ],
+        [
+          "prior-knowledge-questions-improve-reading-comprehension",
+          "+"
+        ],
+        [
+          "prior-knowledge-activation-raises-english-achievement",
+          "+"
+        ],
+        [
+          "knowledge-relevance-and-level-moderate-activation-effects",
+          "~"
+        ],
+        [
+          "pbl-discussion-prior-to-text-increases-free-recall",
+          "+"
+        ],
+        [
+          "topic-preparation-highest-listening-scores",
+          "~"
+        ],
+        [
+          "activation-techniques-outcome-distribution-88-instances",
+          "~"
+        ],
+        [
+          "openers-benefit-partial-understanding-students",
+          "~"
+        ],
+        [
+          "problem-analysis-facilitates-text-recall",
+          "+"
+        ],
+        [
+          "prior-knowledge-text-connections-related-to-growth",
+          "+"
         ]
       ]
     }

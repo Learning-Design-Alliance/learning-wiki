@@ -41,6 +41,50 @@
         [
           "signalled-and-cued-object-change-most-detected",
           "+"
+        ],
+        [
+          "labeling-improves-posterior-probability-learning",
+          "+"
+        ],
+        [
+          "signalling-integrated-pictures-and-pedagogical-agents-probably-improve-learning",
+          "+"
+        ],
+        [
+          "signaling-segmenting-positive-effects",
+          "+"
+        ],
+        [
+          "color-coding-no-learning-benefit-simple-table",
+          "-"
+        ],
+        [
+          "emme-guided-videos-improve-design-performance",
+          "+"
+        ],
+        [
+          "cl-enriched-static-arrows-better-than-static",
+          "+"
+        ],
+        [
+          "cued-action-observation-improves-working-memory-accuracy-novices",
+          "+"
+        ],
+        [
+          "instructor-signaling-knowledge-high-difficulty",
+          "~"
+        ],
+        [
+          "structural-signals-aid-problem-solving-not-recall",
+          "~"
+        ],
+        [
+          "ivr-signaling-no-main-effect",
+          "-"
+        ],
+        [
+          "real-time-emme-no-learning-impact",
+          "-"
         ]
       ]
     },
@@ -195,6 +239,34 @@
         [
           "audience-prior-knowledge-determines-information-density",
           "+"
+        ],
+        [
+          "high-prior-knowledge-learners-benefit-from-low-assistance",
+          "+"
+        ],
+        [
+          "expertise-reversal-redundancy-retention",
+          "+"
+        ],
+        [
+          "year6-auditory-only-transfer-advantage-magnetism",
+          "+"
+        ],
+        [
+          "no-expertise-reversal-context",
+          "-"
+        ],
+        [
+          "ivr-signaling-prior-knowledge-cognitive-load-interaction",
+          "+"
+        ],
+        [
+          "full-width-spaces-stronger-facilitation-low-proficiency-readers",
+          "~"
+        ],
+        [
+          "ivr-signaling-interaction-null-motivation-performance",
+          "-"
         ]
       ]
     },
@@ -241,6 +313,24 @@
         [
           "children-underline-subordinate-details-not-superordinate-material",
           "~"
+        ]
+      ]
+    },
+    {
+      "hub": "textual-input-enhancement-highest-collocation-gains",
+      "question": "Does making target words or forms stand out (bold type, louder audio) help second-language learners pick them up?",
+      "members": [
+        [
+          "audio-input-enhancement-improves-intensifier-posttest",
+          "+"
+        ],
+        [
+          "input-enhancement-improves-efl-vocabulary-knowledge",
+          "~"
+        ],
+        [
+          "input-enhancement-no-differential-cloze-improvement",
+          "-"
         ]
       ]
     }

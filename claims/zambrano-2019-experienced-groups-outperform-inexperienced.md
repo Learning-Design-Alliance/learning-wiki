@@ -61,6 +61,20 @@ Analysis of the delayed retention test taken seven days after the learning phase
 
 > "For performance (Table 4), the analysis revealed that experienced groups (M = .46, SD = .30) outperformed inexperienced groups (M = .29, SD = .26)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do groups that have already practised, or been taught, how to work together get more out of group work?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **5 distinct studies** (3 causal, 1 review, 1 theoretical), `q1`–`q3`, 2 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Jimmy Zambrano 2019](https://doi.org/10.1007/s11251-019-09495-0) | q3 · causal · r2 | i3 · large effect, ηp² = .26; i2 · medium effect, ηp² = .09; i1; i2 | this claim; [The efficiency advantage of prior collaborative experience emerges under high information ](zambrano-2019-efficiency-advantage-only-high-density.md) (qualifies) |
+| [Deiglmayr 2011](https://doi.org/10.1016/j.learninstruc.2010.06.004) | q3 · causal · r2 | i3 | [Training in collaboration strategies increases the frequency with which student dyads draw](collaboration-training-increases-inference-drawing-at-transfer.md) (supports) |
+| [Gillies 2014](https://doi.org/10.6018/analesps.30.3.201191) | q2 · review · r1 | i? | [Exploratory Talk training improves reasoning skills, including non-verbal reasoning, and r](exploratory-talk-improves-reasoning-achievement.md) (supports) |
+| [Kirschner 2018](https://doi.org/10.1007/s11412-018-9277-y) | q1 · theoretical · r2 | i? | [Unrecognised prior-knowledge asymmetry and absent prior group experience negatively affect](knowledge-asymmetry-prior-experience-harm-collaboration.md) (supports) |
+| [Carolyn P. Rosé 2019](https://doi.org/10.1007/s11412-019-09297-z) | q2 · causal · r? | i? | [Instruction about collaboration rules alone has limited utility; explicit scaffolding via ](instruction-alone-limited-joint-reflection-tool-values.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

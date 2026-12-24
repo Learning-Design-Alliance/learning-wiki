@@ -43,8 +43,11 @@ Comparative cohort study at the Podiatric School of the Universidad Europea de M
 
 ## Discussion
 
-
 ## Related Claims
+
+- [An article on STEAM teaching cites, through another paper, a meta-analysis of 30 studies (Hartzler, 2000) as evidence that integrated instruction raises student achievement, and gives no effect size](hartzler-2000-meta-analysis-integrated-instruction-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [Multidisciplinary integration of basic science courses improved pharmacology understanding, retention and performance](multidisciplinary-integration-pharmacology-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [The score difference between attending students and their absent peers was maximal in the non-traditional group compared with the control group across exams and the final score](cl-attendance-performance-gap-larger-active-teaching.md) — related
 - [Poor attendees showed no significant exam-score improvement across exams under non-traditional teaching, in contrast to significant evolution in the control group](cl-poor-attendees-no-improvement-active-group.md) — related
 - [Final examination performance did not differ between conditions, placing a boundary at the pathway from prompting skill to achievement](final-exam-null-difference.md) — a broader claim this one bears on

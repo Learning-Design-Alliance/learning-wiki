@@ -61,6 +61,20 @@ Table 1 entry for Booth et al. (2015a, b), a Con-ErrEx vs PS comparison on calcu
 
 > "LPK students profit from Con-ErrEx for conceptual knowledge. For procedural knowledge, both LKP and HPK benefitted, no significant interaction of PK and condition"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does it depend on what learners already know whether wrong examples help them?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (3 causal, 2 review), `q2`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Sonja Dieterich 2025](https://doi.org/10.1007/s10648-025-10071-x) | q2 · review · r3 | i? | this claim |
+| [Tamara van Gog & Nikol Rummel 2010](https://doi.org/10.1007/s10648-010-9134-7) | q2 · review · r3 | i? | [Erroneous examples benefit learners with more prior knowledge, while correct-only solution](erroneous-examples-prior-knowledge-interaction.md) (supports) |
+| [Große 2007](https://doi.org/10.1016/j.learninstruc.2007.09.008) | q3 · causal · r2 | i2; i? | [Erroneous examples benefit learners with more prior knowledge, while correct-only solution](erroneous-examples-prior-knowledge-interaction.md) (supports); [Highlighting the specific error enhanced near transfer for low-prior-knowledge learners bu](error-highlighting-helps-low-prior-knowledge-near-transfer.md) (qualifies) |
+| [Barbieri 2016](https://doi.org/10.1016/j.lindif.2016.04.001) | q3 · causal · r2 | i? | [Prior knowledge moderated the effect of incorrect worked examples: students with low prior](prior-knowledge-moderates-incorrect-examples.md) (supports) |
+| [Bruce M. McLaren & Deanne M. Adams & Richard E. Mayer 2015](https://doi.org/10.1007/s40593-015-0064-x) | q3 · causal · r2 | i? | [The delayed erroneous-examples benefit holds for both low and high prior knowledge student](erroneous-examples-benefit-both-prior-knowledge-levels.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
@@ -71,7 +85,7 @@ Table 1 entry for Booth et al. (2015a, b), a Con-ErrEx vs PS comparison on calcu
 - [Contrasting erroneous examples were more often effective than correct examples and problem-solving, sometimes equally or more effective than erroneous examples](con-errex-more-often-effective.md) — related
 - [Erroneous examples outperformed correct examples in 9 of 21 comparisons and did not differ in 11, with advantages for outcomes such as negative knowledge](errexs-vs-correx-mixed-benefit.md) — related
 - [In the acquisition of negative knowledge, erroneous examples outperformed correct examples](errex-negative-knowledge-advantage.md) — related
-- [Erroneous examples improve conceptual understanding by forcing comparison with correct models.](erroneous-examples-build-conceptual-knowledge.md) — related
+- [Comparing incorrect with correct examples can improve understanding more than studying correct examples only, as in one experiment on decimals](erroneous-examples-build-conceptual-knowledge.md) — related
 - [Erroneous examples benefit learners with more prior knowledge, while correct-only solutions better serve low-prior-knowledge learners](erroneous-examples-prior-knowledge-interaction.md) — possibly the same claim (merge candidate)
 - [Animation-based teaching benefits high prior knowledge learners (weighted mean effect size 0.49) but not low prior knowledge learners (-0.16)](animations-effective-only-high-prior-knowledge.md) — related
 - [Highlighting the specific error enhanced near transfer for low-prior-knowledge learners but not for high-prior-knowledge learners, and did not foster far transfer](error-highlighting-helps-low-prior-knowledge-near-transfer.md) — related

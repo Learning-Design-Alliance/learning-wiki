@@ -46,7 +46,7 @@ Two paired-samples t-tests on within-group progress for 30 learners per group; t
 Problems in the article itself, found on checking this page against it: The article says both that classes were randomly assigned and that subjects were; it does not give the number of classes.
 
 ## Related Claims
-- [Corpus-based collocation instruction produced significantly higher collocation post-test scores than traditional single-item vocabulary instruction in Iranian EFL learners](corpus-collocation-instruction-posttest-advantage.md) — related
+- [Iranian EFL learners taught collocations with corpus-based materials scored higher on a collocation post-test than learners who were not taught collocations](corpus-collocation-instruction-posttest-advantage.md) — related
 - [Corpus-tool instruction produces no statistically significant advantage over traditional instruction on EFL student teachers' verb-noun collocation knowledge](corpus-tools-no-significant-collocation-knowledge-gain.md) — related
 - [A statistically significant rise in overall writing scores was observed from pre-test to post-test after a 16-week scaffolded corpus-based high-frequency word intervention, in one group of Grade 11 EFL learners with no comparison group](corpus-high-frequency-scaffolding-overall-writing-gain.md) — related
 - [Corpus-tool instruction significantly improves EFL student teachers' production of verb-noun collocations in writing, with a medium-to-large effect](corpus-tools-improve-collocation-production-writing.md) — related

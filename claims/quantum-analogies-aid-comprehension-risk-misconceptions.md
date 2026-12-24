@@ -42,6 +42,22 @@ The review attributes both findings to cited research in its methodology section
 
 > "Research indicates that analogical reasoning aids in initial comprehension, especially for young students and non-specialists [54]. However, misconceptions may arise when classical intuition is over-applied to quantum phenomena [55]."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Can an analogy leave learners with a wrong idea?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (2 review, 2 design, 1 associational, 1 theoretical, 1 causal), `q1`–`q2`, 0 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Metwalli 2026](https://doi.org/10.48550/arxiv.2604.06293) | q2 · review · r2 | i? | this claim |
+| [Richland et al. 2007](https://doi.org/10.1126/science.1142103) | q1 · associational · r1 | i? | [Unsuccessful analogies may produce misunderstandings that lead to harmful misconceptions](unsuccessful-analogies-harmful-misconceptions.md) (supports) |
+| [C Zahn and U Kraus 2014](https://doi.org/10.1088/0143-0807/35/5/055020) | q1 · design · r1 | i? | [Using analogies to teach general relativity entails a considerable risk of misconception f](gr-analogies-misconception-risk.md) (supports) |
+| [Gerald Tembrevilla 2019](https://doi.org/10.48550/arxiv.1910.02762) | q1 · theoretical · r2 | i? | [The water-flow analogy fails to support the current–energy (voltage) distinction because s](water-flow-analogy-fails-voltage-distinction.md) (supports) |
+| [James Day and Simone Williamson 2026](https://doi.org/10.48550/arxiv.2605.08361) | q1 · design · r1 | i? | [Classical analogies are reported to hinder learning of quantum topics such as wave–particl](classical-analogies-hinder-quantum-topics.md) (supports) |
+| Dincer 2011 | q1 · causal · r2 | i? | [Most students taught with detailed analogies rated the technique very good, but average-sc](students-view-detailed-analogies-positively.md) (qualifies) |
+| [Kaur 2017](https://doi.org/10.1088/1361-6552/aa83dd) | q2 · review · r1 | i? | [Similar models and analogies were effective for teaching Einsteinian physics across ages 1](models-analogies-effective-ages-11-16.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

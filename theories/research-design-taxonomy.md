@@ -41,7 +41,7 @@ People also perceive relationships between variables that don't actually exist a
 
 ## Claims
 
-- [Illusory correlations, like the belief that a full moon affects behavior, persist through confirmation bias despite having no basis in evidence](../claims/illusory-correlations-persist-through-confirmation-bias.md) [X]
+- [A meta-analysis of nearly 40 studies found no relationship between the phase of the moon and human behaviour, although many people believe there is one](../claims/illusory-correlations-persist-through-confirmation-bias.md) [X]
 - [At baseline, mechanics-specific AI use was inversely related to course performance, but the direction of causation is indistinguishable](../claims/baseline-mechanics-ai-use-inversely-related-performance.md) [+W]
 - [Temporal direction between PNT and LOU could not be identified: the reversed specification was observationally equivalent](../claims/pnt-lou-temporal-direction-not-identified.md) [~W]
 - [Correlational meta-analyses of learning styles and achievement average r = 0.24 but do not test or support the matching hypothesis](../claims/learning-style-achievement-correlations-r24.md) [+M] — attached 2026-10-21 from John Hattie (2025), which proposed "Two-stories framework: matching-hypothesis (d) studies versus correlational (r) studies of learning styles"; tests this page's relationship.

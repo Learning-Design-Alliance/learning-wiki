@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students remain confused when changes of referential are needed to understand astronomical phenomena such as moon phases, seasons, eclipses and orbital motion around a common centre of mass
-description: Students remain confused when changes of referential are needed to understand astronomical phenomena such as moon phases, seasons, eclipses and orbital motion around a common centre of mass
+title: "One article, citing earlier literature, names frames of reference as a main cause of students' difficulty interpreting motions in astronomy"
+description: "One article, citing earlier literature, names frames of reference as a main cause of students' difficulty interpreting motions in astronomy"
 id: referential-change-difficulty-astronomy-students
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# Students remain confused when changes of referential are needed to understand astronomical phenomena such as moon phases, seasons, eclipses and orbital motion around a common centre of mass
+# One article, citing earlier literature, names frames of reference as a main cause of students' difficulty interpreting motions in astronomy
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q2`
@@ -41,6 +41,22 @@ Guerra A G C and Simeão Carvalho P. (2016). Orbital motions of astronomical bod
 The article's introduction states, citing prior literature on formal-thinking demands, that "the notion of referential is one of the main causes why students have difficulties interpreting motions in astronomy". No empirical data of its own are reported for this point.
 
 > "The notion of referential is one of the main causes why students have difficulties interpreting motions in astronomy. This is not completely surprising, since the change of referential involves abstract reasoning, which is usually not completely developed in all population, especially young students"
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do students struggle to switch viewpoint, or to build a three-dimensional picture from a flat one?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **7 distinct studies** (3 design, 2 causal, 1 qualitative, 1 theoretical), `q1`–`q2`, 1 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Guerra A G C and Simeão Carvalho P 2016](https://doi.org/10.1088/0031-9120/51/5/055012) | q2 · design · r1 | i? | this claim |
+| [Urban Eriksson 2017](https://doi.org/10.48550/arxiv.1705.05096) | q2 · qualitative · r? | i? | [Students have great difficulty extrapolating three dimensions from one- and two-dimensiona](difficulty-extrapolating-3d-from-2d-astronomy-representations.md) (supports) |
+| [Gangui 2018](https://doi.org/10.48550/arxiv.1810.02666) | q2 · theoretical · r? | i? | [Las fases de la Luna y el movimiento de Sol-Tierra-Luna son el tópico con mayores dificult](lunar-phases-most-difficult-topic-spatial-vision.md) (supports) |
+| [Juan M. Aguirregabiria 2015](https://doi.org/10.48550/arxiv.1511.06527) | q1 · design · r1 | i? | [Many students are perplexed about how each body's orbit looks in the center-of-mass system](two-body-3d-projection-center-of-mass-confusion.md) (supports) |
+| [Sissi L. Li 2014](https://doi.org/10.48550/arxiv.1411.5738) | q1 · design · r2 | i? | [Documented student difficulties included moon-phase diagrams, Kepler's second law triangle](astronomy-student-difficulty-areas-documented.md) (supports) |
+| [Bekaert 2025](https://doi.org/10.32374/2025.5.1.084ra) | q2 · causal · r1 | i? | [Neither treatment produces clear learning gains on questions about the observer's position](no-gain-observer-position-questions.md) (supports) |
+| [S. Küchemann 2020](https://doi.org/10.1103/physrevphyseducres.16.010112) | q2 · causal · r1 | i?; i2; i3 | [Physics students' ability to report the trajectory of a sphere in stationary and rotating ](demonstration-observation-no-score-effect-rotating-frames.md) (supports); [In one uncontrolled study of 21 physics students, answer errors about rotating frames fell](distractor-analysis-hidden-conceptual-learning.md) (qualifies) |
+<!-- synthesis:end -->
 
 ## Discussion
 

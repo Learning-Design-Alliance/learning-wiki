@@ -41,6 +41,21 @@ Multivariate logistic regression in a six-group partially randomized trial of 53
 
 > "Compared with formative assessments, summative assessments increased the odds of correctly identifying at least three out of five ECG diagnoses (OR 5.14; 95% CI 3.26 to 8.09)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners study more and perform better when an assessment counts towards their result?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (5 causal, 1 associational), `q1`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Raupach Tobias 2013](https://doi.org/10.1186/1741-7015-11-61) | q2 · causal · r2 | i? | this claim |
+| [Palmer Edward 2014](https://doi.org/10.1186/1472-6920-14-8) | q2 · causal · r1 | i? | [A student cohort whose online formative cases came with mandatory graded mini-tests improv](summative-component-doubles-improvement-scores.md) (supports) |
+| [Waechter Jason 2019](https://doi.org/10.3205/zma001248) | q1 · associational · r2 | i? | [Introducing a mandatory practice module and a dedicated summative rhythm strip exam was as](mandatory-module-summative-exam-ninefold-practice-increase.md) (supports) |
+| [Koh Ying Yun Juliana 2019](https://doi.org/10.1007/s10459-019-09878-5) | q2 · causal · r2 | i? | [Grading the iRAT improves iRAT performance in team-based learning, even after controlling ](graded-irat-improves-irat-performance.md) (supports) |
+| [Freeman S. 2007](https://doi.org/10.1187/cbe.06-09-0194) | q3 · causal · r2 | i? | [Students whose clicker questions were graded for right/wrong answers did better on those q](right-wrong-grading-clicker-questions-no-exam-carryover.md) (qualifies) |
+| [Cynthia J. Miller 2015](https://doi.org/10.5430/wje.v5n4p1) | q2 · causal · r1 | i? | [Dental students in a revised low-stress TBL format scored higher on the individual summati](low-stress-tbl-higher-isat-scores.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

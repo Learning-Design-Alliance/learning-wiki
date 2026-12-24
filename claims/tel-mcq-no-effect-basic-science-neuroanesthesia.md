@@ -43,8 +43,9 @@ Randomized controlled trial: 40 first-year anesthesiology residents, 20 per grou
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom testing (quizzing) significantly boosts student academic achievement to a medium extent (g = 0.499).](classroom-quizzing-medium-effect-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Residents who took the intervention MCQ tests reported a perceived educational benefit from testing](residents-perceived-benefit-from-mcq-testing.md) — related
 - [Repeated MCQ test-enhanced learning produced no significant difference in delayed clinical-science assessment scores among first-year anesthesiology residents](tel-mcq-no-effect-clinical-science-neuroanesthesia.md) — related
 - [Test-enhanced learning produced no significant difference on the end-of-year neuroanesthesia exam of first-year residents](tel-no-effect-end-of-year-neuroanesthesia-exam.md) — related

@@ -43,10 +43,11 @@ Cross-sectional HLM in a sample that was 52% African American and 33% White chil
 
 ## Discussion
 
-
 ## Learner Variables
 - [Race and Ethnicity](../learner-variables/race-and-ethnicity.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
+
+- [Simply inserting a name indicating Turkish-origin background produced less favorable judgments of otherwise identical student descriptions](name-activates-ethnic-stereotyping-judgments.md) — the general claim this finding bears on, with the studies behind it
 - [Even controlling for actual skill, older children, children with stronger social skills, and children with fewer inattentive symptoms were perceived as more academically able by preschool teachers](child-characteristics-bias-teacher-perceptions.md) — related
 - [Preschool teachers both over- and underestimate children's pre-academic abilities relative to objective assessment, with substantial numbers of children discrepant in each direction](preschool-teacher-perception-discrepancies-both-directions.md) — related

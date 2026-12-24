@@ -46,5 +46,5 @@ GEE analysis of d2 scores in the pilot detected a practice effect: "Condition se
 
 ## Related Claims
 - [Cognitive performance on the d2 test does not differ between natural and classroom environments in children](no-cognitive-performance-difference-natural-classroom-d2.md) — related
-- [Classroom Design Affects Learning Progress](classroom-design-affects-learning-progress.md) — related
+- [In English primary schools, pupils' yearly progress is associated with the physical features of their classrooms](classroom-design-affects-learning-progress.md) — related
 - [Tonic vagal tone during rest is higher in a natural environment than in the classroom among children accustomed to education outside the classroom](tonic-vagal-tone-higher-natural-environment-rest-children.md) — related

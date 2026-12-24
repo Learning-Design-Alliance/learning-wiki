@@ -42,11 +42,12 @@ Multivariate hypothesis test (Table 6) in the same 64-student quasi-experiment; 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Academic and Critical Literacy](../learner-variables/academic-and-critical-literacy.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [A 1993 case-study paper on culturally aware teachers asserts, without data of its own, that instruction incorporating students' life experiences, language and skills improves academic performance](incorporating-home-culture-improves-academic-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Secondary students taught with culturally integrated TEE-model Pancasila and Civic Education materials reported higher cultural literacy than students taught with conventional materials](tee-cultural-materials-improve-cultural-literacy.md) — related
 - [Junior secondary students taught with culturally integrated TEE-model Pancasila and Civic Education materials scored higher on critical thinking than students taught with conventional materials](tee-cultural-materials-improve-critical-thinking.md) — a narrower finding that bears on this claim
 - [One-way MANOVA shows the integrated instructional approach has a simultaneous, statistically significant effect on both critical thinking and literary appreciation](manova-joint-effect-reflective-collaborative.md) — related

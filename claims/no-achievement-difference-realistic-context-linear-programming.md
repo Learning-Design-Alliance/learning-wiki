@@ -63,7 +63,8 @@ Chi-square test comparing the frequency of experimental and control students acr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In controlled studies from Turkish theses, students taught through context-based learning achieve more than control groups (g = 0.97)](cbl-positive-overall-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Eighth graders perceived the realistic-context material as lifelike and easier to comprehend and valued the cooperative group work](8th-graders-perceived-realistic-context-material-lifelike-easier.md) — related
 - [Eighth graders' mathematics learning attitude scores were significantly higher in the experimental group at post-test than at pre-test following realistic context instruction](realistic-context-instruction-improved-math-attitude.md) — related

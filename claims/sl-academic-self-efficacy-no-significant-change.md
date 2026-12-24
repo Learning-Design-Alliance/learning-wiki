@@ -43,8 +43,9 @@ Wilcoxon pretest–posttest comparison of the experimental group (n = 98) on the
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Service-learning is reported to improve students' self-efficacy, self-esteem and social responsibility, but controlled school studies give mixed and often unreliable results](service-learning-improves-civic-and-personal-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Service-learning produces a small-effect improvement in PETE students' resolutive self-efficacy](sl-resolutive-self-efficacy-improvement.md) — related
 - [Service-learning does not produce statistically significant changes in PETE students' self-esteem](sl-self-esteem-no-significant-change.md) — related
 - [Physical education student teachers' self-rated social self-realisation rose over a service-learning course (d=0.51), while a non-randomised traditional-teaching group showed no significant change](sl-social-self-realisation-improvement.md) — related

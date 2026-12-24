@@ -121,8 +121,8 @@ Collaboration supports learning when it forces learners to articulate reasoning 
 
 ## The evidence by question
 
-- *Does working jointly on a task raise achievement over working alone or instruction without group work?* [Collaborative Learning Improves Outcomes](../claims/collaborative-learning-improves-outcomes.md) [+S]
-- *What makes joint work fail: the task, group size and composition, or how members take part?* [Collaborative situations often fail to be productive in practice, so orchestrating collaboration is not simple](../claims/collaborative-situations-often-fail-productive.md) [~W]
+- *Does working jointly on a task raise achievement over working alone or instruction without group work?* [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](../claims/collaborative-learning-improves-outcomes.md) [+S]
+- *What makes joint work fail: the task, group size and composition, or how members take part?* [One presentation asserts, without data, that collaborative situations often fail to be productive](../claims/collaborative-situations-often-fail-productive.md) [~W]
 
 ## Related Elements
 - [Collaboration](collaboration.md) — the broader element; peer collaboration specifies the peer-to-peer (rather than learner–instructor) configuration

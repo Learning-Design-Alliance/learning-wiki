@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Program and delivery characteristics moderate SEL effects: implementation quality, duration, skill practice, and delivery agent"
-description: "Program and delivery characteristics moderate SEL effects: implementation quality, duration, skill practice, and delivery agent"
+title: "In a meta-analysis of secondary-school SEL programmes, duration, insight building, practice and whole-staff involvement are associated with larger effects"
+description: "In a meta-analysis of secondary-school SEL programmes, duration, insight building, practice and whole-staff involvement are associated with larger effects"
 id: sel-effects-moderators-implementation-delivery
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-24
 sources:
   - id: greenberg-2023
     resource: "https://doi.org/10.54300/928.269"
@@ -29,11 +28,11 @@ sources:
     rigour: 2
 ---
 
-# Program and delivery characteristics moderate SEL effects: implementation quality, duration, skill practice, and delivery agent
+# In a meta-analysis of secondary-school SEL programmes, duration, insight building, practice and whole-staff involvement are associated with larger effects
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Moderation analyses indicate higher implementation quality relates to more significant outcomes, and the most effective secondary programs were longer, included insight building and problem-solving, provided in-session skill practice, and involved the entire school staff. [→ Greenberg 2023](#greenberg-2023)
@@ -60,6 +59,23 @@ Greenberg, M. T. (2023). Evidence for social and emotional learning in schools. 
 Narrative summary of the Luo et al. meta-analysis of 33 preschool studies (ages 3–5, through 2018); the report also notes stronger experimental designs yielded somewhat lower effect sizes.
 
 > "Like Murano's findings, the effects were stronger when they involved family and school interventions, and the effects were weaker when provided by a classroom teacher."
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do SEL programmes work better when they are delivered fully, well and by the right people?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **8 distinct studies** (3 review, 3 causal, 2 associational), `q2`–`q3`, 1 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Greenberg 2023](https://doi.org/10.54300/928.269) | q2 · review · r2 | i? | this claim |
+| Downer 2013 | q2 · associational · r1 | i? | [Implementation fidelity in SEL programs is closely linked to positive program outcomes for](sel-fidelity-linked-outcomes.md) (supports) |
+| [Elin Førde 2026](https://doi.org/10.3390/educsci16091440) | q3 · review · r3 | i? | [Social-emotional learning and behaviour programmes in Nordic ECEC tend to yield small to m](sel-programmes-small-moderate-benefits-contingent.md) (supports) |
+| [Kiviruusu O 2016](https://doi.org/10.1186/s40359-016-0133-4) | q2 · causal · r2 | i? | [In classes where teachers delivered Together at School at the intended intensity, teacher-](together-at-school-dosage-cooperation-girls.md) (qualifies); [Classes that delivered Together at School below the intended intensity did not differ sign](together-at-school-below-intended-intensity-null.md) (supports) |
+| [Frey 2015](https://doi.org/10.1016/j.ecresq.2014.05.002) | q2 · causal · r1 | i? | [Higher school-component dosage is associated with better teacher-reported social skills an](tertiary-first-step-dose-response-school-outcomes.md) (supports) |
+| [Andy J. Frey 2023](https://doi.org/10.1177/07419325211068145) | q3 · review · r2 | i? | [FSN's impact was less robust when delivered by school personnel than by research staff](fsn-efficacy-versus-effectiveness-delivery.md) (supports) |
+| Alexandra Barlow 2015 | q2 · associational · r2 | i2; i1; i? | [In PATHS schools, moderate rather than low teaching quality went with higher Year 6 Englis](paths-implementation-quality-outcomes.md) (qualifies); [Classes with 90–99% of pupils present at PATHS lessons had better academic outcomes than c](paths-reach-associated-outcomes.md) (qualifies); [Implementation fidelity and dosage of PATHS were unrelated to academic outcomes in this tr](paths-fidelity-dosage-unrelated.md) (counts against) |
+| Biggart 2015 | q2 · causal · r2 | i? | [In the Quest trial, pupils in low-fidelity schools scored higher in reading comprehension ](quest-fidelity-rating-inconsistent-outcome-pattern.md) (counts against) |
+<!-- synthesis:end -->
 
 ## Discussion
 

@@ -41,6 +41,18 @@ Hierarchical regression on the 2015 cohort (n = 444) with Stage 4 score predicte
 
 > "the only significant variable was mean answer (t = 3.751, p < .001), with mean reputation not a significant predictor (t = 0.407, p = .684)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do students who answer more of their classmates' questions do better on the exam?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **3 distinct studies** (3 associational), `q2`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Guilding C 2021](https://doi.org/10.1002/prp2.833) | q2 · associational · r2 | i? | this claim; [The positive predictive relationship between answering PeerWise questions and exam perform](peerwise-answering-multiyear-replication.md) (supports); [PeerWise answering benefits were significant only for students in the higher two Stage 3 a](peerwise-benefit-limited-to-upper-ability-quartiles.md) (qualifies) |
+| [Walsh Jason L 2018](https://doi.org/10.1136/postgradmedj-2017-135018) | q2 · associational · r2 | i? | [Summative score rose stepwise with writing and commenting frequency, while answering showe](peerwise-frequency-group-threshold-answering.md) (qualifies) |
+| [Hilton 2022](https://doi.org/10.1187/cbe.19-11-0249) | q2 · associational · r2 | i? | [Self-testing via answering PeerWise questions showed no significant effect on the molecula](no-significant-self-testing-effect-mcq-section.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

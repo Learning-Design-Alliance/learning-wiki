@@ -62,8 +62,9 @@ Descriptive summary in the conclusions (Sect. 5) of final-exam results across th
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A discussion article on music education asserts that MOOC completion is typically under 10% and that embodied musical learning resists short video lectures and self-graded quizzes](moocs-low-completion-embodied-music-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Retention in 8.02x shows massive attrition from enrollment to final exam, with most MOOCs certifying less than 10% of initial enrollees](802x-retention-massive-attrition.md) — related
 - [In a large psychiatry MOOC on CBT, average weekly test scores rose slightly from the first to the final week, and 26% of enrolled participants completed the course](psychiatry-mooc-cbt-score-gains-low-completion.md) — related
-- [KSX participation is associated with substantially higher MOOC completion rates (64.9% vs 6.4%), persisting after propensity score matching](ksx-participation-higher-mooc-completion.md) — related
+- [In one management MOOC, students who chose to join the KSX completed far more often than others (64.9% against 6.4%), a gap that may reflect who joined](ksx-participation-higher-mooc-completion.md) — related

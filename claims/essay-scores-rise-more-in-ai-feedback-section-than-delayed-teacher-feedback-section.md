@@ -44,8 +44,9 @@ Parallel essay tasks scored on a 100-point rubric in the quasi-experiment: "t(85
 
 ## Discussion
 
-
 ## Related Claims
+
+- [AI-generated feedback was statistically equivalent to teacher feedback on revised-essay quality within a prespecified ±0.35 SD margin](ai-feedback-equivalent-to-teacher-on-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Intrinsic Motivation Gains Larger In Ai Feedback Section Than Teacher Feedback Section Writing](intrinsic-motivation-gains-larger-in-ai-feedback-section-than-teacher-feedback-section-writing.md)
 - [The ChatGPT group achieves significantly greater essay score improvement than the other three groups](chatgpt-greater-essay-score-improvement.md) — possibly the same claim (merge candidate)
 - [Feedback source does not significantly affect revised essay quality once initial draft quality is controlled](feedback-source-no-effect-on-revision-outcomes.md) — reports the opposite

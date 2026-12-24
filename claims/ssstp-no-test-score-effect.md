@@ -43,6 +43,7 @@ Wave 4 ANCOVA of Illinois Standards Achievement Test reading and math scale scor
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](sel-programs-improve-behavior-and-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Schools assigned to use ASSISTments in grade 7 scored slightly higher in grade 8 math (g = 0.10), but their average stayed 8 points below the proficiency cut score](assistments-baseline-equivalence-proficiency-gap.md) — related

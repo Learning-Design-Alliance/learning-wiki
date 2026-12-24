@@ -42,10 +42,24 @@ Correlational analysis of paired checklist and GRS scores from 36 students acros
 
 > "Pearson correlation also showed overall correlations of 0.924 between the checklist and GRS."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do a checklist and an overall rating of the same performance give the same picture?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (2 causal, 1 associational, 1 design), `q1`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Ibrahim Olayinka Rasheed 2026](https://doi.org/10.1186/s12909-026-08809-4) | q1 / q3 · associational · r1 | i3; i? | this claim; [In one 15-station OSCE, examiners' global ratings recorded six station failures where chec](grs-discriminates-station-failures-checklists-miss.md) (qualifies) |
+| [Gianotto-Oliveira R 2026](https://doi.org/10.2196/84367) | q3 · causal · r2 | i? | [Rater reliability was good for the adapted checklist, and objective and subjective scores ](adapted-checklist-irr-and-score-coherence.md) (supports) |
+| [Haas D 2026](https://doi.org/10.5811/westjem.50778) | q1 · causal · r1 | i? | [After an awake fiberoptic intubation course, global ratings rose but checklist scores did ](checklist-grs-correlation-afio.md) (qualifies) |
+| [Moore Malcolm 2017](https://doi.org/10.1186/s12909-017-1067-0) | q2 · design · r2 | i? | [The checklist sub-total outperforms the global score for measuring individual call quality](checklist-versus-global-score-differential-performance.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [Global rating scales by expert practitioners are as reliable as item-specific checklists and less labour intensive to devise](global-rating-scales-as-reliable-as-checklists.md) — the general claim this finding bears on, with the studies behind it
 - [GRS scores are significantly higher than checklist scores in a high-stakes undergraduate exit OSCE](grs-scores-higher-than-checklist-osce.md) — related
 - [Checklist scores significantly predict GRS scores in a high-stakes exit OSCE](checklist-predicts-grs-regression-osce.md) — related
 - [Bland-Altman analysis shows a systematic positive bias of about 10 percentage points in favor of GRS over checklists](bland-altman-grs-positive-bias-osce.md) — related

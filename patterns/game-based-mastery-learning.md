@@ -16,7 +16,7 @@ grain_size: lesson
 # Game-Based Mastery Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 33 claims (18 for, 14 mixed, 1 against) · 45 studies (19 causal, 11 review, 8 quant-synthesis, 3 theoretical, 2 qualitative, 2 design), `q1`–`q4` · 10 of 45 report an effect size · 23 claims rest on one study
+> **Evidence** · 35 claims (19 for, 15 mixed, 1 against) · 47 studies (20 causal, 12 review, 8 quant-synthesis, 3 theoretical, 2 qualitative, 2 design), `q1`–`q4` · 10 of 47 report an effect size · 25 claims rest on one study
 
 ## Description and scope
 
@@ -120,6 +120,9 @@ Do not rank this pattern against an ungamified mastery course or a conventional 
 - *In a gamified mastery app, does working through a lesson's levels raise practice and later accuracy?* [Completing more skill levels is associated with higher Checkpoint Quiz post-test accuracy](../claims/leveling-up-associated-checkpoint-quiz-accuracy.md) [+W] gathers the narrower claims from the same app study (one study, in-app measures).
 - *Does adding a game layer to instruction raise outcomes, and which outcomes?* [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](../claims/gamification-has-small-positive-effects-on-learning-outcomes.md) [+M] gathers the narrower claims on gamified practice and engagement.
 - For the gate itself (whether it raises examination performance, which variant, at what cost), use the questions on the [Mastery Learning principle](../principles/mastery-learning.md), starting from [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](../claims/mastery-learning-improves-outcomes.md) [+M] (7 distinct studies in its table).
+- *Does learning through a full game raise capability on a measure outside the game more than non-game instruction?* [The review reports that students learning with serious games often perform better on content knowledge assessments than those in traditional settings](../claims/serious-games-better-content-knowledge-than-traditional.md) [+W]
+- *Do more students drop out or fail to finish when they must reach mastery before moving on?* [Self-paced mastery programs (PSI) tend to have lower college course completion than conventional classes, a gap that did not explain their examination advantage in a meta-analysis](../claims/self-paced-mastery-programs-reduce-college-course-completion.md) [-M]
+- *Does the rule that decides when a skill is mastered change how much practice learners are given?* [With simulated learners in a fraction tutor, Bayesian Knowledge Tracing assigns the fewest problems but sometimes stops too early, while three correct in a row assigns somewhat more than needed](../claims/simulated-students-evaluate-online-knowledge-tracing.md) [~W]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -141,7 +144,7 @@ Claims found while converting this page that bear on it but are not part of the 
 - [Reviewed literature identifies personalisation, adaptive support, rapid feedback, and teacher-facing automation as recurring pedagogical opportunities of AI in mathematics education](../claims/ai-math-pedagogical-opportunities-personalisation-feedback.md) [+W]
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [+M]
 - [Specific, difficult goals lead to higher performance than easy or vague "do your best" goals.](../claims/specific-difficult-goals-lead-to-higher-performance.md) [~M]
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M]
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M]
 - [Worked examples can become redundant or counterproductive for advanced learners.](../claims/worked-examples-less-effective-with-expertise.md) [~M]
 - [Five of eleven interviewed students said the points-and-rank system motivated them](../claims/points-rank-system-increased-motivation.md) [+W] — attached 2026-11-17 from Ian D. Beatty et al. (2014), which proposed "Game-inspired course pattern: levels, minions, bosses, mastery retries, points-and-rank grades, self-test feedback, and self-pacing".
 - [Students credited infinite retries under a mastery standard with increased content learning](../claims/infinite-retries-increased-content-learning.md) [+W] — attached 2026-11-17 from Ian D. Beatty et al. (2014), which proposed "Game-inspired course pattern: levels, minions, bosses, mastery retries, points-and-rank grades, self-test feedback, and self-pacing"; tests this page's relationship.
@@ -294,7 +297,7 @@ This pattern can be highly effective for incremental skill development, especial
 #### Supporting
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [+M]
 - [Specific, difficult goals lead to higher performance than easy or vague "do your best" goals.](../claims/specific-difficult-goals-lead-to-higher-performance.md) [~M]
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M]
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M]
 #### Contradicting
 - [Worked examples can become redundant or counterproductive for advanced learners.](../claims/worked-examples-less-effective-with-expertise.md) [~M]
 

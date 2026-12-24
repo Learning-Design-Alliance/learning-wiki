@@ -45,11 +45,12 @@ Mixed model repeated measures ANOVA in a large-scale RCT (analysed n = 5585; Yea
 
 ## Discussion
 
-
 ## Learner Variables
 - [Emotional Intelligence](../learner-variables/emotional-intelligence.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [SEL programs improve social emotional skills](sel-programs-improve-social-emotional-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Socio-emotional task accuracy varies by task type, face type and year group, with real faces easier than cartoon faces especially for theory of mind](face-type-task-year-interactions-socio-emotional.md) — related
 - [SEE+ shows no benefit on the cognitive and affective theory of mind vignette task](see-plus-no-benefit-vignette-task.md) — reports the opposite
 - [Curriculum add-ons PATHS and CSRP improve children's EFs and related outcomes in regular classrooms, with CSRP's academic gains mediated largely via EF improvement](paths-csrp-addon-ef-improvement.md) — related

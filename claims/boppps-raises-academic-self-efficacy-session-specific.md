@@ -43,7 +43,8 @@ Session-wise between-group comparisons of the Academic Self-Efficacy Scale after
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Chinese medical students taught with blended BOPPPS rate their autonomous learning, teamwork and problem-solving higher than students in lecture-based classes](blended-boppps-favorable-subjective-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [BOPPPS teaching showed no significant difference in assignment and practical examination scores at any session](boppps-no-performance-advantage-any-session.md) — related
 - [BOPPPS advantages were expressed through psychological and engagement processes rather than immediate assessed performance, with session-specific rather than sustained effects](boppps-session-specific-psychological-effects-thesis.md) — related

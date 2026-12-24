@@ -62,8 +62,9 @@ Combined-semester E-EDAT descriptive comparison between matched groups: CURE Pre
 
 ## Discussion
 
-
 ## Related Claims
+
+- [CUREs develop students' critical thinking, experimental design, and quantitative analysis skills and provide a more inclusive research environment](cures-develop-skills-inclusive-environment.md) — the general claim this finding bears on, with the studies behind it
 - [CURE students shifted toward more expert-like scientific mindsets on the CLASS-Bio relative to traditional students, significantly in Spring 2018 and combined semesters but not Fall 2017](cure-classbio-expert-mindset-shifts.md) — related
 - [Freshmen in the CREATE Cornerstone course had significantly higher experimental design ability scores on the EDAT post-test than pre-test in one uncontrolled pre-post study, with a large reported effect size (0.91)](create-cornerstone-edat-gains.md) — related
 - [CURE students showed significantly greater Pre-to-Post gains in statistical reasoning on the SRBCI than matched traditional students](cure-srbci-statistical-reasoning-gains.md) — related

@@ -39,7 +39,7 @@ sources:
 # Teacher professional development should include ongoing activities like study teams and peer coaching rather than only occasional large-group sessions
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 74 claims (48 for, 20 mixed, 6 against) · 58 studies (17 causal, 11 review, 10 design, 9 qualitative, 6 associational, 4 quant-synthesis, 1 theoretical), `q1`–`q4` · 13 of 58 report an effect size · 66 claims rest on one study
+> **Evidence** · 76 claims (50 for, 20 mixed, 6 against) · 60 studies (17 causal, 12 review, 10 qualitative, 10 design, 6 associational, 4 quant-synthesis, 1 theoretical), `q1`–`q4` · 13 of 60 report an effect size · 68 claims rest on one study
 
 ## Conditional relationship
 
@@ -141,6 +141,13 @@ Learners, settings and outcomes differ across these claims (pre-kindergarten to 
 - *Does participation that is voluntary and kept apart from evaluation go with more change in practice?* [Teachers who report coaching as a partnership report more improvement in classroom challenges and higher technology-use confidence; voluntary participation and non-evaluative support correlate with improvement in classroom challenges](../claims/coaching-partnership-voluntary-non-evaluative.md) [+M]
 - *Do teachers in a standing network across schools credit it with changing their instruction?* [20 of 24 interviewed teachers in a math teaching network said networking opportunities played the greatest role in changing their instruction](../claims/networking-opportunities-greatest-instructional-influence.md) [+W]
 - *Do gains from a piloted PD hold when later adopters get less of it?* [Students in ePortfolio-based Personal Development Plan sections had significantly higher first-year GPAs and retention than non-ePDP peers, but gains were not sustained without intensive professional development](../claims/epdp-pilot-gpa-retention-gains-not-sustained.md) [+W]
+- *Does coaching or sustained professional development raise the achievement of the teachers' students?* [Teacher coaching raises student achievement on standardized tests by a pooled 0.18 SD across 31 causal studies](../claims/coaching-pooled-achievement-effect-0-18-sd.md) [+M]
+- *Does taking part in a professional learning community, study group or lesson study change teachers' knowledge and practice?* [Reviewed studies describe teachers in mathematics learning communities giving students more of the talk and gaining insight into students' mathematical thinking](../claims/plc-participation-changes-teacher-norms-understanding-practice.md) [+W]
+- *Does professional development with follow-up over time change teaching more than a single session or short course?* [CPD programs extending beyond short-term interventions, with follow-up sessions and embedded support, are more likely to impact teaching practices](../claims/cpd-long-term-engagement-impact.md) [+W]
+- *Does coaching or mentoring at a distance work as well as in person?* [Coaching effects do not differ significantly across school levels, and in-person versus virtual delivery shows no significant difference](../claims/coaching-no-school-level-or-mode-differences.md) [~M]
+- *Does coaching make teachers more confident in their own teaching?* [Preschool teachers receiving coaching and communities of practice report faster growth in classroom management self-efficacy than waitlist teachers](../claims/pyramid-model-coaching-teacher-self-reported-efficacy-growth.md) [+W]
+- *Do teachers value learning with colleagues more than formal training days?* [Teachers prefer professional learning led by their colleagues over training from outside consultants](../claims/teachers-prefer-colleague-led-professional-learning.md) [+W]
+- *Is lack of time what keeps teachers from ongoing professional learning?* [Time constraints are among the most frequently cited barriers to CPD implementation](../claims/cpd-time-constraints-barrier.md) [~W]
 
 ## Further evidence, not yet read against this model
 

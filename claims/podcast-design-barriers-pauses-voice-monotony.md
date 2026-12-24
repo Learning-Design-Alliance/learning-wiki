@@ -46,6 +46,8 @@ Qualitative Framework Analysis of four FGDs (three at Centre 1, one at Centre 2;
 Problems in the article itself, found on checking this page against it: Table 7 prints the adjusted Centre 2 coefficient (5.22, SE 1.82, 95% CI 1.62 to 8.82) with p = 0.005, but the text and discussion give p = 0.485 for it and build the mediation finding on that; the text's p value cannot be right.
 
 ## Related Claims
+
+- [Student satisfaction is similarly high for AI voice cloning and traditional audio recording](ai-voice-cloning-similar-satisfaction.md) — the general claim this finding bears on, with the studies behind it
 - [Medical students' MCQ scores rose significantly from pre-test to immediate post-test at both study centres after AI-generated revision podcasts, in a one-group pre-post study](ai-revision-podcasts-immediate-learning-gains-medical-students.md) — related
 - [Topic-wise gains were heterogeneous, with some topics showing no meaningful change](podcast-topic-wise-gain-heterogeneity.md) — related
 - [Reviewer free-text comments identified synthetic voice, slide–narration reveal timing, and slide layout as the main remaining quality issues](bespoke-free-text-voice-reveal-layout-issues.md) — related

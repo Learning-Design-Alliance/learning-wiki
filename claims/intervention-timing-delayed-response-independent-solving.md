@@ -49,7 +49,7 @@ The review reports, citing Cohn et al. (2025), that the moment of difficulty and
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md) — related
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](contingent-scaffolding-improves-learning.md) — related
 - [Immersive learning tools should surface misconceptions and track learner difficulties so instructors can adapt teaching and assessment](tools-should-surface-misconceptions-track-difficulties.md) — related
 - [In a one-time survey, metacognitive self-regulation statistically accounts for a small part of the links between three ways of using AI and self-rated critical thinking and problem-solving](msr-mediation-ai-interaction-outcomes.md) — related
 - [Online participants who had practised fractions with an AI assistant solved fewer unaided test problems than a control group in two randomised experiments by one team, and skipped more in the first; another team's experiment detected no reliable difference in solving](ai-assistance-impairs-unassisted-fraction-performance-exp1.md) — related

@@ -25,6 +25,114 @@
         [
           "student-reflections-buggy-genai-learning-benefits",
           "~"
+        ],
+        [
+          "correct-exemplars-improve-pst-fraction-explanations",
+          "-"
+        ],
+        [
+          "errexs-vs-correx-mixed-benefit",
+          "~"
+        ],
+        [
+          "incorrect-solutions-no-near-transfer-effect",
+          "-"
+        ],
+        [
+          "con-errex-more-often-effective",
+          "+"
+        ],
+        [
+          "errex-negative-knowledge-advantage",
+          "+"
+        ],
+        [
+          "errex-beneficial-only-with-elaborated-feedback",
+          "~"
+        ],
+        [
+          "prior-knowledge-moderates-errex-effectiveness",
+          "~"
+        ],
+        [
+          "erroneous-examples-prior-knowledge-interaction",
+          "~"
+        ],
+        [
+          "error-highlighting-helps-low-prior-knowledge-near-transfer",
+          "~"
+        ],
+        [
+          "incorrect-examples-no-overall-learning-effect",
+          "-"
+        ],
+        [
+          "error-analysis-proportional-reasoning-gain",
+          "+"
+        ],
+        [
+          "derring-far-transfer-facorial-design-advantage",
+          "~"
+        ],
+        [
+          "no-condition-differences-ct-practice-formats",
+          "-"
+        ],
+        [
+          "erroneous-examples-delayed-learning-gain-decimals",
+          "+"
+        ],
+        [
+          "erroneous-examples-no-immediate-difference",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "prior-knowledge-moderates-errex-effectiveness",
+      "question": "Does it depend on what learners already know whether wrong examples help them?",
+      "members": [
+        [
+          "erroneous-examples-prior-knowledge-interaction",
+          "+"
+        ],
+        [
+          "prior-knowledge-moderates-incorrect-examples",
+          "+"
+        ],
+        [
+          "error-highlighting-helps-low-prior-knowledge-near-transfer",
+          "~"
+        ],
+        [
+          "erroneous-examples-benefit-both-prior-knowledge-levels",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "concept-attainment-higher-math-outcomes-than-direct",
+      "question": "Does teaching with the concept attainment model raise learning over the usual teaching?",
+      "members": [
+        [
+          "cam-superior-physics-concept-understanding",
+          "+"
+        ],
+        [
+          "cam-higher-critical-thinking-gain-than-conventional",
+          "+"
+        ],
+        [
+          "concept-attainment-high-sdl-outperform-direct",
+          "+"
+        ],
+        [
+          "concept-attainment-low-sdl-underperform-direct",
+          "~"
+        ],
+        [
+          "cam-low-ability-gain-advantage",
+          "+"
         ]
       ]
     }

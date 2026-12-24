@@ -106,15 +106,14 @@ Paired t-tests on live scenario-based skill assessments rated by assessors blind
 
 ## Discussion
 
-
-
 ## Related Claims
 
-- [Adaptive scaffolding did not significantly predict gameplay learning performance, cognitive load, or self-regulation compared with nonadaptive scaffolding in a medical emergency game](adaptive-scaffolding-no-gameplay-differences-yoked-rct.md) — related
+- [Theoretically augmented game designs produce better learning outcomes than standard game versions (g = 0.34), with enhanced scaffolding designs showing g = 0.41](value-added-augmented-designs-benefit-learning.md) — the general claim this finding bears on, with the studies behind it
+
+- [Adaptive scaffolding did not significantly predict gameplay learning performance, cognitive load, or self-regulation compared with nonadaptive scaffolding in a medical emergency game](adaptive-vs-nonadaptive-scaffolding-no-differences-gbl.md) — related
 - [Coincidental tailored scaffolding occurred in 64.9% of nonadaptive-group scenarios, attenuating the yoked-control comparison](coincidental-tailored-scaffolding-64-9-percent.md) — related
 - [System-controlled adaptive instruction does not necessarily yield higher transfer than nonadaptive static approaches](system-control-not-superior-transfer.md) — a broader claim this one bears on
 - [Serious-game preparation shows no effect on communication competencies or global performance before training](no-game-effect-communication-global-performance.md) — related
 - [Tailored supportive information significantly lowered cognitive load in exploratory analyses within the nonadaptive group](tailored-supportive-information-lowered-cognitive-load.md) — related
 - [Exploratory analyses suggest tailored scaffolding shortened scenario completion time and time to vital interventions, with mixed effects by scaffolding type](tailored-scaffolding-speed-exploratory.md) — related
 - [Dynamic tailoring produced no differences on subjective game engagement, competence, or narrative involvement measures](no-geq-engagement-differences-tailoring.md) — related
-- [Adaptive scaffolding did not significantly change accuracy, scenario completion time, systematicity, cognitive load, self-monitoring, or help-seeking during gameplay](adaptive-vs-nonadaptive-scaffolding-no-differences-gbl.md) — related

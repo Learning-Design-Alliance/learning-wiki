@@ -1,0 +1,529 @@
+# Schmidt et al. (2025): does designing lecture videos on multimedia principles improve learning?
+# A preregistered online within-subjects experiment; three 10-minute perception lectures.
+#
+# The three formats are within subject, so every contrast is `kind: other` and every sample is the
+# same 65 people. `family: other` because the article calls it a within-subjects experiment and
+# uses no trial label. The omnibus test is recorded against a two-arm reference side.
+# The article prints no effect size for any pair of formats on the knowledge test.
+# Bearing on the claim is `qualifies`: this is one null result for the principles as a package,
+# not a re-estimate of the pooled average the claim states.
+
+schema_version: 2
+study:
+  key: schmidt-2025
+  citation: 'Schmidt, K. J., Dukewich, K. R., Symonds, C. I., & Thrasher, A. V. (2025). When more isn''t
+    better: evidence for an instructional equivalence hypothesis in multimedia design. Frontiers in Psychology,
+    16, 1718397.'
+  doi: 10.3389/fpsyg.2025.1718397
+  design:
+    family: other
+    design_detail: Within-subjects online experiment with three conditions (rich, sparse and no multimedia)
+      and one measured covariate (Need for Cognition). Each participant saw all three; the video topic
+      for each condition was randomly assigned across participants and the order of the conditions was
+      randomized.
+    preregistration:
+      status: preregistered
+      registry: Open Science Framework
+      id: https://osf.io/8wf7y
+      source_quote: The study design, hypotheses, and analysis plan were preregistered prior to data collection
+        on the Open Science Framework (OSF; https://osf.io/8wf7y).
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext (PMC12675150)
+  verification: unverified
+appears_in:
+- claim: multimedia-design-principles-improve-learning-overall
+  bearing: qualifies
+  anchor: schmidt-et-al-2025
+evidence_base:
+  unit: participants
+  size:
+    value: 65
+    unit: participants
+  additional_sizes:
+  - value: 66
+    unit: participants
+    note: needed by the a-priori power analysis for a small-to-medium effect
+  population:
+    description: Adults and older adolescents recruited online through Prolific and paid £8.00; 63.1%
+      female; drawn from the general population, not from psychology courses.
+    age_or_stage: At least 16 years of age
+    age:
+      unit: years
+      mean: 33.4
+      note: Minimum age for recruitment was 16; no SD or observed range is printed in the article
+  context:
+    setting: Online study run in Qualtrics, one session. The narration was the same in every format, by
+      one instructor, and the scripts were written separately from the visuals.
+  arms:
+  - id: rich-mm
+    description: 'Rich multimedia: narrated lecture video with text and graphics organized as per the
+      principles of multimedia design for learning.'
+    elements:
+    - term: principles of multimedia design for learning
+      anchors:
+      - principles/multimedia-learning
+      - strategies/apply-evidence-based-multimedia-design-principles
+    dose:
+      amount: 1
+      unit: video
+      detail: About 10 minutes; topic (color, depth or sound perception) randomly assigned to the condition
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+  - id: sparse-mm
+    description: 'Sparse multimedia: the same narration with bullet-point text on a basic PowerPoint template
+      and no images, violating the multimedia, modality, redundancy, embodiment and emotional design principles.'
+    dose:
+      amount: 1
+      unit: video
+      detail: About 10 minutes; topic (color, depth or sound perception) randomly assigned to the condition
+  - id: no-mm
+    description: 'No multimedia: the same narration over a static image of the title slide.'
+    dose:
+      amount: 1
+      unit: video
+      detail: About 10 minutes; topic (color, depth or sound perception) randomly assigned to the condition
+comparisons:
+- id: across-formats
+  kind: other
+  index_arm: rich-mm
+  reference_arm:
+  - sparse-mm
+  - no-mm
+  description: Omnibus within-subject test across the three formats; the hypothesis was that rich multimedia
+    would be superior to both others.
+- id: rich-vs-no
+  kind: other
+  index_arm: rich-mm
+  reference_arm: no-mm
+  description: Within-subject pairwise contrast, rich against no multimedia.
+- id: rich-vs-sparse
+  kind: other
+  index_arm: rich-mm
+  reference_arm: sparse-mm
+  description: Within-subject pairwise contrast, rich against sparse multimedia.
+- id: sparse-vs-no
+  kind: other
+  index_arm: sparse-mm
+  reference_arm: no-mm
+  description: Within-subject pairwise contrast, sparse against no multimedia.
+- id: none-nfc
+  kind: none
+  description: Association of a measured learner characteristic with the outcome across conditions; no
+    contrast of configurations.
+observations:
+- id: knowledge-condition-effect
+  sample:
+    value: 65
+    unit: participants
+  comparison_ref: across-formats
+  outcome:
+    construct: Knowledge of perception topics
+    source_language: learning performance
+    measure: Knowledge test, 10 multiple-choice questions per lecture (30 in all; 14 factual, 16 transfer)
+    scale: number correct, 0-10 per lecture
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the third video, its LEQ and the Need for Cognition scale, in the same session
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.008
+    statistic: F(2, 126) = 0.52
+    p_value: '0.60'
+    model: One-way repeated-measures ANCOVA, multimedia condition within subjects, Need for Cognition
+      as covariate
+    interpretation: 'Not significant. A Bayesian repeated-measures ANOVA favoured the null: P(M|data)
+      = 0.588 for the null model, and the data were 5.57-12.31 times more likely under it than under models
+      with Multimedia or Multimedia x NFC effects.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: No pairwise effect sizes are printed for the knowledge test.
+  source_quote: The main effect of multimedia condition was not significant, F(2, 126) = 0.52, p = 0.60,
+    ηp2 = 0.008.
+  source_location: 'Results, Learning performance: knowledge test'
+- id: knowledge-mean-rich
+  sample:
+    value: 65
+    unit: participants
+  arm_ref: rich-mm
+  outcome:
+    construct: Knowledge of perception topics
+    source_language: learning performance
+    measure: Knowledge test, 10 multiple-choice questions per lecture (30 in all; 14 factual, 16 transfer)
+    scale: number correct, 0-10 per lecture
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the third video, its LEQ and the Need for Cognition scale, in the same session
+  result:
+    measure_type: mean
+    estimate: 7.0
+    sd: 2.47
+    unit: questions correct of 10
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: On average, participants scored highest in the rich MM condition (M = 7.00, SD = 2.47),
+    followed by the sparse MM condition (M = 6.78, SD = 2.64), and lowest in the no MM condition (M =
+    6.63, SD = 2.88).
+  source_location: Results, Table 1
+- id: knowledge-mean-sparse
+  sample:
+    value: 65
+    unit: participants
+  arm_ref: sparse-mm
+  outcome:
+    construct: Knowledge of perception topics
+    source_language: learning performance
+    measure: Knowledge test, 10 multiple-choice questions per lecture (30 in all; 14 factual, 16 transfer)
+    scale: number correct, 0-10 per lecture
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the third video, its LEQ and the Need for Cognition scale, in the same session
+  result:
+    measure_type: mean
+    estimate: 6.78
+    sd: 2.64
+    unit: questions correct of 10
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: On average, participants scored highest in the rich MM condition (M = 7.00, SD = 2.47),
+    followed by the sparse MM condition (M = 6.78, SD = 2.64), and lowest in the no MM condition (M =
+    6.63, SD = 2.88).
+  source_location: Results, Table 1
+- id: knowledge-mean-none
+  sample:
+    value: 65
+    unit: participants
+  arm_ref: no-mm
+  outcome:
+    construct: Knowledge of perception topics
+    source_language: learning performance
+    measure: Knowledge test, 10 multiple-choice questions per lecture (30 in all; 14 factual, 16 transfer)
+    scale: number correct, 0-10 per lecture
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the third video, its LEQ and the Need for Cognition scale, in the same session
+  result:
+    measure_type: mean
+    estimate: 6.63
+    sd: 2.88
+    unit: questions correct of 10
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: On average, participants scored highest in the rich MM condition (M = 7.00, SD = 2.47),
+    followed by the sparse MM condition (M = 6.78, SD = 2.64), and lowest in the no MM condition (M =
+    6.63, SD = 2.88).
+  source_location: Results, Table 1
+- id: knowledge-need-for-cognition
+  sample:
+    value: 65
+    unit: participants
+  comparison_ref: none-nfc
+  outcome:
+    construct: Knowledge of perception topics
+    source_language: learning performance
+    measure: Knowledge test, 10 multiple-choice questions per lecture (30 in all; 14 factual, 16 transfer)
+    scale: number correct, 0-10 per lecture
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+    anchors:
+    - learner-variables/need-for-cognition
+  time:
+    label: after the third video, its LEQ and the Need for Cognition scale, in the same session
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.004
+    statistic: F(1, 63) = 0.25
+    p_value: '0.62'
+    model: Need for Cognition as covariate in the same ANCOVA
+    interpretation: 'Not significant: NFC did not predict knowledge scores after controlling for condition'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: NFC was not significant as a covariate, F(1, 63) = 0.25, p = 0.62, ηp2 = 0.004
+  source_location: 'Results, Learning performance: knowledge test'
+- id: engagement-condition-effect
+  sample:
+    value: 65
+    unit: participants
+  comparison_ref: across-formats
+  outcome:
+    construct: Learner-rated lecture engagement
+    source_language: subjective ratings of the videos
+    measure: Lecture Engagement Questionnaire (LEQ; Stull et al., 2018), average of all items
+    scale: 1-6 Likert
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: directly after each video
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.062
+    statistic: F(2, 126) = 4.15
+    p_value: '0.025'
+    model: One-way repeated-measures ANCOVA, Need for Cognition as covariate, Greenhouse-Geisser correction
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The main effect of multimedia condition was significant, F(2, 126) = 4.15, p = 0.025,
+    ηp2 = 0.062.
+  source_location: 'Results, Subjective ratings: LEQ'
+- id: engagement-rich-vs-none
+  sample:
+    value: 65
+    unit: participants
+  comparison_ref: rich-vs-no
+  outcome:
+    construct: Learner-rated lecture engagement
+    source_language: subjective ratings of the videos
+    measure: Lecture Engagement Questionnaire (LEQ; Stull et al., 2018), average of all items
+    scale: 1-6 Likert
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: directly after each video
+  result:
+    measure_type: cohens_d
+    estimate: 0.5
+    p_value: <0.001
+    note: The article does not say how d was computed for these repeated measures, and prints no interval.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: participants in the rich MM condition reported significantly higher engagement than those
+    in the no MM condition (p < 0.001; d = 0.50) and those in the sparse MM condition (p = 0.007; d =
+    0.39). The difference between the sparse and no MM conditions was marginal (p = 0.053; d = 0.30).
+  source_location: 'Results, Subjective ratings: LEQ'
+- id: engagement-rich-vs-sparse
+  sample:
+    value: 65
+    unit: participants
+  comparison_ref: rich-vs-sparse
+  outcome:
+    construct: Learner-rated lecture engagement
+    source_language: subjective ratings of the videos
+    measure: Lecture Engagement Questionnaire (LEQ; Stull et al., 2018), average of all items
+    scale: 1-6 Likert
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: directly after each video
+  result:
+    measure_type: cohens_d
+    estimate: 0.39
+    p_value: '0.007'
+    note: The article does not say how d was computed for these repeated measures, and prints no interval.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: participants in the rich MM condition reported significantly higher engagement than those
+    in the no MM condition (p < 0.001; d = 0.50) and those in the sparse MM condition (p = 0.007; d =
+    0.39). The difference between the sparse and no MM conditions was marginal (p = 0.053; d = 0.30).
+  source_location: 'Results, Subjective ratings: LEQ'
+- id: engagement-sparse-vs-none
+  sample:
+    value: 65
+    unit: participants
+  comparison_ref: sparse-vs-no
+  outcome:
+    construct: Learner-rated lecture engagement
+    source_language: subjective ratings of the videos
+    measure: Lecture Engagement Questionnaire (LEQ; Stull et al., 2018), average of all items
+    scale: 1-6 Likert
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: directly after each video
+  result:
+    measure_type: cohens_d
+    estimate: 0.3
+    p_value: '0.053'
+    note: The article does not say how d was computed for these repeated measures, and prints no interval.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: participants in the rich MM condition reported significantly higher engagement than those
+    in the no MM condition (p < 0.001; d = 0.50) and those in the sparse MM condition (p = 0.007; d =
+    0.39). The difference between the sparse and no MM conditions was marginal (p = 0.053; d = 0.30).
+  source_location: 'Results, Subjective ratings: LEQ'
+- id: engagement-mean-rich
+  sample:
+    value: 65
+    unit: participants
+  arm_ref: rich-mm
+  outcome:
+    construct: Learner-rated lecture engagement
+    source_language: subjective ratings of the videos
+    measure: Lecture Engagement Questionnaire (LEQ; Stull et al., 2018), average of all items
+    scale: 1-6 Likert
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: directly after each video
+  result:
+    measure_type: mean
+    estimate: 4.95
+    sd: 0.6
+    unit: LEQ scale points, 1-6
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: On average, participants reported the highest engagement in the rich MM condition (M =
+    4.95, SD = 0.60), followed by the sparse MM condition (M = 4.72, SD = 0.78), and lowest in the no
+    MM condition (M = 4.50, SD = 1.02).
+  source_location: Results, Table 1
+- id: engagement-mean-sparse
+  sample:
+    value: 65
+    unit: participants
+  arm_ref: sparse-mm
+  outcome:
+    construct: Learner-rated lecture engagement
+    source_language: subjective ratings of the videos
+    measure: Lecture Engagement Questionnaire (LEQ; Stull et al., 2018), average of all items
+    scale: 1-6 Likert
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: directly after each video
+  result:
+    measure_type: mean
+    estimate: 4.72
+    sd: 0.78
+    unit: LEQ scale points, 1-6
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: On average, participants reported the highest engagement in the rich MM condition (M =
+    4.95, SD = 0.60), followed by the sparse MM condition (M = 4.72, SD = 0.78), and lowest in the no
+    MM condition (M = 4.50, SD = 1.02).
+  source_location: Results, Table 1
+- id: engagement-mean-none
+  sample:
+    value: 65
+    unit: participants
+  arm_ref: no-mm
+  outcome:
+    construct: Learner-rated lecture engagement
+    source_language: subjective ratings of the videos
+    measure: Lecture Engagement Questionnaire (LEQ; Stull et al., 2018), average of all items
+    scale: 1-6 Likert
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: directly after each video
+  result:
+    measure_type: mean
+    estimate: 4.5
+    sd: 1.02
+    unit: LEQ scale points, 1-6
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: On average, participants reported the highest engagement in the rich MM condition (M =
+    4.95, SD = 0.60), followed by the sparse MM condition (M = 4.72, SD = 0.78), and lowest in the no
+    MM condition (M = 4.50, SD = 1.02).
+  source_location: Results, Table 1
+not_yet_extracted:
+- 'Need for Cognition as a covariate for engagement: F(1, 63) = 2.24, p = 0.14, partial eta squared 0.034
+  (not significant).'
+- Self-reported time off task (89.2% did not leave the computer; 92.3% did not switch websites; 90.8%
+  used no other device).
+- 'Reliabilities: LEQ alpha 0.88 (none), 0.86 (sparse), 0.78 (rich); Need for Cognition alpha 0.78; pilot
+  knowledge-test alphas 0.67-0.77.'
+- Adjusted means and the full Bayesian table are in the supplement, which was not read.

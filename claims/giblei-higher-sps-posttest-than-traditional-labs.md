@@ -47,6 +47,8 @@ Quasi-experimental post-test comparison of two intact Grade 10 classes from two 
 Problems in the article itself, found on checking this page against it: Statistics do not agree: eta squared is printed as 0.82 but t = 4.54 with 75 students gives about 0.22. Table 4 also swaps the control mean with an SD (control 1.69, SD 4.78 in the text; Tables 7 and 8 give a control mean of 1.79, SD 1.70, and the experimental SDs are near 4.8).
 
 ## Related Claims
+
+- [In a meta-analysis of six Turkish studies, students taught with the 5E learning model scored much higher on science process skills than students taught traditionally](5e-model-large-effect-science-process-skills.md) — the general claim this finding bears on, with the studies behind it
 - [ANCOVA controlling for pretest scores confirmed a significant intervention effect of GIBLEI on science process skills post-test scores](ancova-confirms-giblei-effect-on-sps.md) — possibly the same claim (merge candidate)
 - [Science process skills scores rose significantly from pre-test to post-test among students taught with GIBLEI, in one uncontrolled pre-post study](giblei-within-group-sps-gain-wilcoxon.md) — related
 - [Science process skills scores fell from pretest to posttest within the control group under traditional laboratory instruction, without a significant change](traditional-lab-instruction-no-sps-improvement.md) — related

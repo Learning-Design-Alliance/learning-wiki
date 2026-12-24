@@ -43,8 +43,9 @@ Within-group repeated measures mixed-model ANOVA in the randomized cohort of 49 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Questions interpolated between video lecture segments improve subsequent test performance and reduce mind wandering](interpolated-questions-improve-video-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Interspersed short answer questions or logic puzzles during video viewing produced no significant difference in immediate knowledge gain compared with uninterrupted viewing among pediatric residents](no-between-group-difference-immediate-knowledge-gain-video-elearning.md) — related
 - [Second-year residents in the short answer questions group showed greater percent improvement in posttest scores than first-year residents in that group](pgy2-short-answer-group-greater-posttest-improvement.md) — related
 - [All three instructional groups showed significant pre- to post-class quiz improvements with no statistically significant between-group difference in knowledge gains](equal-quiz-gains-across-srp-teaching-groups.md) — related

@@ -1,0 +1,917 @@
+# Maier, Schwabe, Schneider & Feuerriegel (2026): metacognitive feedback and an
+# effort-based reward to reduce answer offloading to an LLM assistant. One
+# preregistered online experiment, five randomised conditions, UK adults.
+#
+# Read from the arXiv preprint (v1, 17 September 2026). Its text layer writes
+# symbols in mathematical italics; the source_quotes keep them.
+#
+# The confirmatory p-values are one-sided and the intervals two-sided, so an
+# effect can be called supported while its interval reaches or crosses 1. Both are
+# recorded as printed. The feedback and reward effects are factorial main
+# effects, so each side of those comparisons names two arms.
+#
+# `family` is the schema's nearest term: the article says "experiment" with
+# random assignment and never "randomised controlled trial".
+
+schema_version: 2
+
+study:
+  key: maier-2026
+  citation: 'Maier, S., Schwabe, K., Schneider, M., & Feuerriegel, S. (2026). Designing Against Deskilling:
+    Metacognitive Feedback Reduces Cognitive Offloading to LLM Assistants. arXiv:2609.20143.'
+  doi: 10.48550/arxiv.2609.20143
+  design:
+    family: randomized-controlled-trial
+    design_detail: 'Described by the authors as a preregistered online experiment. Participants were
+      randomly assigned to one of five between-subjects conditions: a 2 x 2 factorial (metacognitive
+      feedback, effort-based reward), all four cells with an LLM assistant, plus a no-AI control.
+      Confirmatory tests were one-sided at alpha .05 with two-sided 95% intervals; exploratory analyses
+      were two-sided.'
+    preregistration:
+      status: preregistered
+      registry: AsPredicted
+      id: https://aspredicted.org/gx2fa8.pdf
+      source_quote: The hypotheses and analysis plan were preregistered on AsPredicted
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-author-manuscript
+  verification: unverified
+
+appears_in:
+  - claim: ai-assistance-impairs-unassisted-fraction-performance-exp1
+    bearing: qualifies
+    anchor: maier-et-al-2026
+  - claim: answer-offloading-associated-lower-unaided-performance-exploratory
+    bearing: supports
+    anchor: sebastian-maier-2026
+  - claim: effort-based-reward-no-effect-offloading-or-unaided-performance
+    bearing: supports
+    anchor: sebastian-maier-2026
+  - claim: llm-access-no-significant-lower-unaided-performance
+    bearing: supports
+    anchor: sebastian-maier-2026
+  - claim: metacognitive-feedback-disrupts-repeated-answer-offloading
+    bearing: supports
+    anchor: sebastian-maier-2026
+  - claim: metacognitive-feedback-reduces-llm-answer-offloading-improves-unaided-performance
+    bearing: supports
+    anchor: sebastian-maier-2026
+
+evidence_base:
+  unit: participants
+  size:
+    value: 704
+    unit: participants
+  additional_sizes:
+    - value: 720
+      unit: participants
+      note: recruited; five did not complete the study and 11 were excluded by the honesty check
+    - value: 558
+      unit: participants
+      note: in the four conditions with the LLM assistant, the sample for the feedback and reward
+        tests
+  population:
+    description: Adults on Prolific living in the UK with English as first language, at least 50
+      previous submissions and an approval rate of at least 99%; 375 (53.3%) male, 326 (46.3%) female,
+      3 (0.4%) another gender.
+    age:
+      unit: years
+      min: 18
+      max: 80
+      mean: 39.1
+      sd: 12.8
+  context:
+    setting: One online session in August 2026 on a custom web platform, desktop devices only, payment
+      independent of performance
+    task: Fraction arithmetic of one to three steps; the correct solution was shown after each learning
+      item
+  arms:
+    - id: no-ai-control
+      description: The same 10 learning items with no LLM assistant.
+      size:
+        value: 146
+        unit: participants
+      dose:
+        amount: 10
+        unit: learning items
+        detail: followed by six unaided test items
+    - id: ai-only
+      description: Learning items with an LLM assistant (GPT-OSS-120B) that gave guidance by default
+        and complete answers only on explicit request; no intervention.
+      size:
+        value: 137
+        unit: participants
+      elements:
+        - term: LLM assistant giving complete answers only on request
+    - id: metacognitive-feedback
+      description: The assistant plus LLM-generated feedback after each learning item.
+      size:
+        value: 144
+        unit: participants
+      elements:
+        - term: metacognitive feedback on the learner's own LLM use
+      implementation_notes:
+        - 'Three parts: how the participant used the assistant, what that meant for their practice,
+          and a cue to monitor understanding on upcoming items'
+        - 'Informational: it did not tell participants how much help to ask for next'
+    - id: effort-reward
+      description: 'The assistant plus points that fell with the help requested: 10 for a correct
+        item with no AI or only guidance, 5 after an intermediate result, 1 after the complete answer.'
+      size:
+        value: 138
+        unit: participants
+      elements:
+        - term: effort-based reward (non-monetary points)
+      implementation_notes:
+        - Outside the reward conditions every correct answer earned 10 points whatever help was used
+    - id: combined
+      description: The assistant with both the metacognitive feedback and the effort-based reward.
+      size:
+        value: 139
+        unit: participants
+
+comparisons:
+  - id: ai-only-vs-control
+    kind: between-groups
+    index_arm: ai-only
+    reference_arm: no-ai-control
+    description: LLM assistant without interventions against no assistant.
+  - id: feedback-vs-no-feedback
+    kind: between-groups
+    index_arm:
+      - metacognitive-feedback
+      - combined
+    reference_arm:
+      - ai-only
+      - effort-reward
+    description: Main effect of metacognitive feedback in the 2 x 2 factorial; every arm has the
+      assistant.
+  - id: reward-vs-no-reward
+    kind: between-groups
+    index_arm:
+      - effort-reward
+      - combined
+    reference_arm:
+      - ai-only
+      - metacognitive-feedback
+    description: Main effect of the effort-based reward in the 2 x 2 factorial; every arm has the
+      assistant.
+  - id: feedback-by-reward
+    kind: other
+    index_arm:
+      - combined
+      - ai-only
+    reference_arm:
+      - metacognitive-feedback
+      - effort-reward
+    description: Interaction of the two interventions in the 2 x 2 factorial.
+  - id: offloading-association
+    kind: none
+    description: Association across the four assistant conditions between a participant's answer-offloading
+      rate and unaided correctness; offloading was not assigned.
+
+observations:
+  - id: ai-access-unaided-performance
+    sample:
+      value: 283
+      unit: participants
+    comparison_ref: ai-only-vs-control
+    outcome:
+      construct: Unaided fraction arithmetic
+      source_language: unaided performance
+      measure: Six new fraction items solved without the assistant, using the operations practised
+      scale: proportion of the six final-test items correct; odds of a correct item in the models
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: unaided test immediately after the learning block, same session
+    result:
+      measure_type: odds_ratio
+      estimate: 0.8
+      ci_lower: 0.42
+      ci_upper: 1.51
+      interval_type: confidence
+      p_value: .244 one-sided in the preregistered direction, interval two-sided
+      statistic: b = -0.22, SE = 0.32, z = -0.69
+      model: Item-level mixed-effects logistic regression, participant random intercept, item fixed
+        effects; 1,698 item responses (H1, confirmatory)
+      interpretation: Not significant; the interval does not exclude a loss. The authors write that
+        there is no evidence that access impaired performance; equivalence was not tested.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: AI-only participants did not have significantly lower odds of answering a final
+      test item correctly than control participants (𝑏 =−0.22, 𝑆𝐸 = 0.32, 𝑂𝑅 = 0.80, 95% CI [0.42,
+      1.51], 𝑧 =−0.69,𝑝 =.244)
+    source_location: Section 5.1.1; Table 3
+  - id: feedback-answer-offloading
+    sample:
+      value: 558
+      unit: participants
+    comparison_ref: feedback-vs-no-feedback
+    outcome:
+      construct: Requesting the complete answer from the AI assistant
+      source_language: answer offloading
+      measure: Nine learning items (the practice item excluded), highest level of support requested
+        on each classified by an LLM classifier
+      scale: proportion of nine learning items on which the complete answer was requested; odds per
+        item in the models
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the learning phase (items 2 to 10)
+    result:
+      measure_type: odds_ratio
+      estimate: 0.47
+      ci_lower: 0.22
+      ci_upper: 1.0
+      interval_type: confidence
+      p_value: .026 one-sided in the preregistered direction, interval two-sided
+      statistic: b = -0.75, SE = 0.39, z = -1.95
+      model: Item-level mixed-effects logistic regression, participant random intercept, item fixed
+        effects; 5,022 item responses (H2a, confirmatory)
+      interpretation: Supported on the one-sided test; the upper limit of the two-sided 95% interval
+        is printed as 1.00.
+    moderators:
+      reported:
+        - variable: Perceived confidence, trust in AI and need for cognition (three separate models)
+          relationship: No significant interaction with either intervention on either outcome
+          source_quote: None of the interactions for the potential moderators was significant for
+            either metacognitive feedback (all 𝑝≥.336) or effort-based reward (all 𝑝≥ .137)
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: participants who received metacognitive feedback had lower odds of answer offloading
+      than those who did not (𝑏 =−0.75, 𝑆𝐸 = 0.39, 𝑂𝑅 = 0.47, 95% CI [0.22, 1.00], 𝑧 =−1.95, 𝑝 =.026)
+    source_location: Section 5.1.2; Table 3
+  - id: feedback-unaided-performance
+    sample:
+      value: 558
+      unit: participants
+    comparison_ref: feedback-vs-no-feedback
+    outcome:
+      construct: Unaided fraction arithmetic
+      source_language: unaided performance
+      measure: Six new fraction items solved without the assistant, using the operations practised
+      scale: proportion of the six final-test items correct; odds of a correct item in the models
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: unaided test immediately after the learning block, same session
+    result:
+      measure_type: odds_ratio
+      estimate: 1.51
+      ci_lower: 0.98
+      ci_upper: 2.33
+      interval_type: confidence
+      p_value: .030 one-sided in the preregistered direction, interval two-sided
+      statistic: b = 0.42, SE = 0.22, z = 1.88
+      model: Item-level mixed-effects logistic regression, participant random intercept, item fixed
+        effects; 3,348 item responses (H2b, confirmatory)
+      interpretation: Supported on the one-sided test; the two-sided 95% interval includes 1.
+    moderators:
+      reported:
+        - variable: Perceived confidence, trust in AI and need for cognition (three separate models)
+          relationship: No significant interaction with either intervention on either outcome
+          source_quote: None of the interactions for the potential moderators was significant for
+            either metacognitive feedback (all 𝑝≥.336) or effort-based reward (all 𝑝≥ .137)
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: they had higher odds of answering a subsequent unaided test item correctly (𝑏 =
+      0.42, 𝑆𝐸 = 0.22, 𝑂𝑅 = 1.51, 95% CI [0.98, 2.33], 𝑧 = 1.88, 𝑝 =.030)
+    source_location: Section 5.1.2; Table 3
+  - id: reward-answer-offloading
+    sample:
+      value: 558
+      unit: participants
+    comparison_ref: reward-vs-no-reward
+    outcome:
+      construct: Requesting the complete answer from the AI assistant
+      source_language: answer offloading
+      measure: Nine learning items (the practice item excluded), highest level of support requested
+        on each classified by an LLM classifier
+      scale: proportion of nine learning items on which the complete answer was requested; odds per
+        item in the models
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the learning phase (items 2 to 10)
+    result:
+      measure_type: odds_ratio
+      estimate: 0.66
+      ci_lower: 0.31
+      ci_upper: 1.4
+      interval_type: confidence
+      p_value: .139 one-sided in the preregistered direction, interval two-sided
+      statistic: b = -0.42, SE = 0.39, z = -1.08
+      model: Item-level mixed-effects logistic regression, participant random intercept, item fixed
+        effects; 5,022 item responses (H3a, confirmatory)
+      interpretation: Not significant.
+    moderators:
+      reported:
+        - variable: Perceived confidence, trust in AI and need for cognition (three separate models)
+          relationship: No significant interaction with either intervention on either outcome
+          source_quote: None of the interactions for the potential moderators was significant for
+            either metacognitive feedback (all 𝑝≥.336) or effort-based reward (all 𝑝≥ .137)
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: The reward was associated with lower odds of answer offloading, but this effect
+      was not significant (𝑏 =−0.42, SE = 0.39, 𝑂𝑅 = 0.66, 95% CI [0.31, 1.40], 𝑧 =−1.08, 𝑝 =.139)
+    source_location: Section 5.1.3; Table 3
+  - id: reward-unaided-performance
+    sample:
+      value: 558
+      unit: participants
+    comparison_ref: reward-vs-no-reward
+    outcome:
+      construct: Unaided fraction arithmetic
+      source_language: unaided performance
+      measure: Six new fraction items solved without the assistant, using the operations practised
+      scale: proportion of the six final-test items correct; odds of a correct item in the models
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: unaided test immediately after the learning block, same session
+    result:
+      measure_type: odds_ratio
+      estimate: 0.76
+      ci_lower: 0.5
+      ci_upper: 1.18
+      interval_type: confidence
+      p_value: .890 one-sided in the preregistered direction, interval two-sided
+      statistic: b = -0.27, SE = 0.22, z = -1.23
+      model: Item-level mixed-effects logistic regression, participant random intercept, item fixed
+        effects; 3,348 item responses (H3b, confirmatory)
+      interpretation: Not significant, and in the opposite direction to the prediction.
+    moderators:
+      reported:
+        - variable: Perceived confidence, trust in AI and need for cognition (three separate models)
+          relationship: No significant interaction with either intervention on either outcome
+          source_quote: None of the interactions for the potential moderators was significant for
+            either metacognitive feedback (all 𝑝≥.336) or effort-based reward (all 𝑝≥ .137)
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Participants who received the reward also did not have higher odds of answering
+      an unaided final test item correctly (𝑏 =−0.27, SE = 0.22, 𝑂𝑅 = 0.76, 95% CI [0.50, 1.18],
+      𝑧 =−1.23, 𝑝 =.890)
+    source_location: Section 5.1.3; Table 3
+  - id: interaction-answer-offloading
+    sample:
+      value: 558
+      unit: participants
+    comparison_ref: feedback-by-reward
+    outcome:
+      construct: Requesting the complete answer from the AI assistant
+      source_language: answer offloading
+      measure: Nine learning items (the practice item excluded), highest level of support requested
+        on each classified by an LLM classifier
+      scale: proportion of nine learning items on which the complete answer was requested; odds per
+        item in the models
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the learning phase (items 2 to 10)
+    result:
+      measure_type: odds_ratio
+      estimate: 0.69
+      ci_lower: 0.15
+      ci_upper: 3.12
+      interval_type: confidence
+      p_value: .625, two-sided
+      model: Item-level mixed-effects logistic regression, metacognitive feedback by effort-based
+        reward interaction
+      interpretation: Not significant; a very wide interval.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: The metacognitive feedback × effort-based reward interaction was not significant
+      for answer offloading (𝑂𝑅 = 0.69 [0.15, 3.12], 𝑝 =.625)
+    source_location: Table 3, note
+  - id: interaction-unaided-performance
+    sample:
+      value: 558
+      unit: participants
+    comparison_ref: feedback-by-reward
+    outcome:
+      construct: Unaided fraction arithmetic
+      source_language: unaided performance
+      measure: Six new fraction items solved without the assistant, using the operations practised
+      scale: proportion of the six final-test items correct; odds of a correct item in the models
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: unaided test immediately after the learning block, same session
+    result:
+      measure_type: odds_ratio
+      estimate: 1.19
+      ci_lower: 0.5
+      ci_upper: 2.82
+      interval_type: confidence
+      p_value: .698, two-sided
+      model: Item-level mixed-effects logistic regression, metacognitive feedback by effort-based
+        reward interaction
+      interpretation: Not significant.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: unaided performance (𝑂𝑅 = 1.19[0.50, 2.82],𝑝 =.698
+    source_location: Table 3, note
+  - id: offloading-rate-predicts-performance
+    sample:
+      value: 558
+      unit: participants
+    comparison_ref: offloading-association
+    outcome:
+      construct: Unaided fraction arithmetic
+      source_language: unaided performance
+      measure: Six new fraction items solved without the assistant, using the operations practised
+      scale: proportion of the six final-test items correct; odds of a correct item in the models
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: unaided test immediately after the learning block, same session
+    result:
+      measure_type: odds_ratio
+      estimate: 0.68
+      ci_lower: 0.62
+      ci_upper: 0.74
+      interval_type: confidence
+      p_value: <.001
+      statistic: z = -8.75
+      model: Item-level mixed-effects logistic regression, participant random intercept, item fixed
+        effects; adjusted for condition and perceived confidence; 3,348 item responses; odds ratio
+        per 10 percentage point increase in answer offloading (exploratory)
+      interpretation: 'An association: offloading was not randomised, and the authors name prior
+        ability as one factor that may partly account for it.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: A 10 percentage point increase in answer offloading was associated with 32% lower
+      odds of answering a test item correctly (OR = 0.68, 95% CI [0.62, 0.74], 𝑧 =−8.75, 𝑝 < .001)
+    source_location: Section 5.2
+  - id: feedback-repeat-offloading
+    comparison_ref: feedback-vs-no-feedback
+    outcome:
+      construct: Repeating answer offloading on the next item
+      source_language: the tendency to repeat answer offloading across consecutive items
+      measure: 'Pairs of consecutive learning items: offloading on item t+1 given offloading on item
+        t'
+      scale: ratio of odds ratios (offloading on item t by feedback interaction)
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the learning phase (items 2 to 10)
+    result:
+      measure_type: odds_ratio
+      estimate: 0.54
+      ci_lower: 0.3
+      ci_upper: 0.97
+      interval_type: confidence
+      p_value: '.040'
+      statistic: z = -2.05
+      model: Mixed-effects logistic regression of offloading on item t+1 on offloading on item t,
+        feedback and their interaction, adjusted for reward and item position, participant random
+        intercept (exploratory)
+      descriptives: After offloading an item, the next was offloaded in 69.7% of cases without feedback
+        and 55.9% with it
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The number of item pairs analysed is not printed.
+    source_quote: After offloading an item, participants offloaded the subsequent item in 69.7% of
+      the cases without metacognitive feedback and 55.9% with metacognitive feedback. The interaction
+      was significant (OR = 0.54, 95% CI[0.30, 0.97], 𝑧 =−2.05, 𝑝 =.040)
+    source_location: Section 5.3
+  - id: reward-any-assistant-use
+    sample:
+      value: 558
+      unit: participants
+    comparison_ref: reward-vs-no-reward
+    outcome:
+      construct: Any use of the AI assistant on a learning item
+      source_language: any assistant use
+      measure: Nine learning items, whether any assistance was requested
+      scale: odds of requesting any assistance on an item
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the learning phase (items 2 to 10)
+    result:
+      measure_type: odds_ratio
+      estimate: 0.39
+      ci_lower: 0.23
+      ci_upper: 0.66
+      interval_type: confidence
+      p_value: <.001
+      statistic: z = -3.53
+      model: Item-level mixed-effects logistic regression, item position fixed effects, participant
+        random intercept; 5,022 item responses (exploratory)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: The reward condition reduced the odds of requesting any form of assistance on a
+      given item (𝑂𝑅 = 0.39, 95% CI [0.23, 0.66], 𝑝 < .001)
+    source_location: Section 5.4; Appendix I.1, Table 9
+  - id: feedback-any-assistant-use
+    sample:
+      value: 558
+      unit: participants
+    comparison_ref: feedback-vs-no-feedback
+    outcome:
+      construct: Any use of the AI assistant on a learning item
+      source_language: any assistant use
+      measure: Nine learning items, whether any assistance was requested
+      scale: odds of requesting any assistance on an item
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the learning phase (items 2 to 10)
+    result:
+      measure_type: odds_ratio
+      estimate: 0.6
+      ci_lower: 0.36
+      ci_upper: 1.0
+      interval_type: confidence
+      p_value: '.052'
+      statistic: z = -1.94
+      model: Item-level mixed-effects logistic regression, item position fixed effects, participant
+        random intercept; 5,022 item responses (exploratory)
+      interpretation: Not significant. Descriptively, 66.7% (feedback) and 68.6% (AI only) used the
+        assistant at least once.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: the reduction under metacognitive feedback was smaller and was not significant
+      (𝑂𝑅 = 0.60, 95% CI [0.36, 1.00], 𝑝 =.052)
+    source_location: Section 5.4; Appendix I.1, Table 9
+  - id: mean-performance-no-ai-control
+    sample:
+      value: 146
+      unit: participants
+    arm_ref: no-ai-control
+    outcome:
+      construct: Unaided fraction arithmetic
+      source_language: unaided performance
+      measure: Six new fraction items solved without the assistant, using the operations practised
+      scale: proportion of the six final-test items correct; odds of a correct item in the models
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: unaided test immediately after the learning block, same session
+    result:
+      measure_type: mean
+      estimate: 0.65
+      sd: 0.32
+      unit: proportion of the six final-test items correct
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: No-AI control 146 — a — 0.65 0.32
+    source_location: Table 2, No-AI control row
+  - id: mean-performance-ai-only
+    sample:
+      value: 137
+      unit: participants
+    arm_ref: ai-only
+    outcome:
+      construct: Unaided fraction arithmetic
+      source_language: unaided performance
+      measure: Six new fraction items solved without the assistant, using the operations practised
+      scale: proportion of the six final-test items correct; odds of a correct item in the models
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: unaided test immediately after the learning block, same session
+    result:
+      measure_type: mean
+      estimate: 0.62
+      sd: 0.34
+      unit: proportion of the six final-test items correct
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: AI-only 137 0.18 0.30 0.62 0.34
+    source_location: Table 2, AI-only row
+  - id: mean-performance-metacognitive-feedback
+    sample:
+      value: 144
+      unit: participants
+    arm_ref: metacognitive-feedback
+    outcome:
+      construct: Unaided fraction arithmetic
+      source_language: unaided performance
+      measure: Six new fraction items solved without the assistant, using the operations practised
+      scale: proportion of the six final-test items correct; odds of a correct item in the models
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: unaided test immediately after the learning block, same session
+    result:
+      measure_type: mean
+      estimate: 0.67
+      sd: 0.3
+      unit: proportion of the six final-test items correct
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: M. feedback 144 0.13 0.22 0.67 0.30
+    source_location: Table 2, M. feedback row
+  - id: mean-performance-effort-reward
+    sample:
+      value: 138
+      unit: participants
+    arm_ref: effort-reward
+    outcome:
+      construct: Unaided fraction arithmetic
+      source_language: unaided performance
+      measure: Six new fraction items solved without the assistant, using the operations practised
+      scale: proportion of the six final-test items correct; odds of a correct item in the models
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: unaided test immediately after the learning block, same session
+    result:
+      measure_type: mean
+      estimate: 0.58
+      sd: 0.32
+      unit: proportion of the six final-test items correct
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Effort reward 138 0.15 0.24 0.58 0.32
+    source_location: Table 2, Effort reward row
+  - id: mean-performance-combined
+    sample:
+      value: 139
+      unit: participants
+    arm_ref: combined
+    outcome:
+      construct: Unaided fraction arithmetic
+      source_language: unaided performance
+      measure: Six new fraction items solved without the assistant, using the operations practised
+      scale: proportion of the six final-test items correct; odds of a correct item in the models
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: unaided test immediately after the learning block, same session
+    result:
+      measure_type: mean
+      estimate: 0.64
+      sd: 0.34
+      unit: proportion of the six final-test items correct
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Combined 139 0.10 0.18 0.64 0.34
+    source_location: Table 2, Combined row
+  - id: mean-offloading-ai-only
+    sample:
+      value: 137
+      unit: participants
+    arm_ref: ai-only
+    outcome:
+      construct: Requesting the complete answer from the AI assistant
+      source_language: answer offloading
+      measure: Nine learning items (the practice item excluded), highest level of support requested
+        on each classified by an LLM classifier
+      scale: proportion of nine learning items on which the complete answer was requested; odds per
+        item in the models
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the learning phase (items 2 to 10)
+    result:
+      measure_type: mean
+      estimate: 0.18
+      sd: 0.3
+      unit: proportion of the nine learning items on which the complete answer was requested
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: AI-only 137 0.18 0.30 0.62 0.34
+    source_location: Table 2, AI-only row
+  - id: mean-offloading-metacognitive-feedback
+    sample:
+      value: 144
+      unit: participants
+    arm_ref: metacognitive-feedback
+    outcome:
+      construct: Requesting the complete answer from the AI assistant
+      source_language: answer offloading
+      measure: Nine learning items (the practice item excluded), highest level of support requested
+        on each classified by an LLM classifier
+      scale: proportion of nine learning items on which the complete answer was requested; odds per
+        item in the models
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the learning phase (items 2 to 10)
+    result:
+      measure_type: mean
+      estimate: 0.13
+      sd: 0.22
+      unit: proportion of the nine learning items on which the complete answer was requested
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: M. feedback 144 0.13 0.22 0.67 0.30
+    source_location: Table 2, M. feedback row
+  - id: mean-offloading-effort-reward
+    sample:
+      value: 138
+      unit: participants
+    arm_ref: effort-reward
+    outcome:
+      construct: Requesting the complete answer from the AI assistant
+      source_language: answer offloading
+      measure: Nine learning items (the practice item excluded), highest level of support requested
+        on each classified by an LLM classifier
+      scale: proportion of nine learning items on which the complete answer was requested; odds per
+        item in the models
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the learning phase (items 2 to 10)
+    result:
+      measure_type: mean
+      estimate: 0.15
+      sd: 0.24
+      unit: proportion of the nine learning items on which the complete answer was requested
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Effort reward 138 0.15 0.24 0.58 0.32
+    source_location: Table 2, Effort reward row
+  - id: mean-offloading-combined
+    sample:
+      value: 139
+      unit: participants
+    arm_ref: combined
+    outcome:
+      construct: Requesting the complete answer from the AI assistant
+      source_language: answer offloading
+      measure: Nine learning items (the practice item excluded), highest level of support requested
+        on each classified by an LLM classifier
+      scale: proportion of nine learning items on which the complete answer was requested; odds per
+        item in the models
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the learning phase (items 2 to 10)
+    result:
+      measure_type: mean
+      estimate: 0.1
+      sd: 0.18
+      unit: proportion of the nine learning items on which the complete answer was requested
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Combined 139 0.10 0.18 0.64 0.34
+    source_location: Table 2, Combined row
+
+not_yet_extracted:
+  - 'Table 4: trust in AI, need for cognition and perceived confidence as predictors of offloading
+    and unaided performance'
+  - 'Table 8: participant-level robustness tests in percentage points, same conclusions'
+  - 'Tables 10 to 12: perceived mental effort, metacognitive accuracy and metacognitive sensitivity
+    by condition'
+  - 'Table 13: each moderator interaction as a ratio of odds ratios'
+  - Learning-phase performance by condition (Table 2)

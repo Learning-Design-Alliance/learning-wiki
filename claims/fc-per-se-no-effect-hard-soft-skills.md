@@ -43,8 +43,9 @@ Quasi-experiment with 63 third-year Dual Degree IR and BA students split alphabe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [When both versions of a biology course use active learning, a flipped class gives no higher learning gains than a nonflipped one](active-learning-not-flipping-drives-gains.md) — the general claim this finding bears on, with the studies behind it
 - [The only significant canonical correlation between hard and soft skills occurred in the semi-traditional group after the experiment](significant-cca-control-after.md) — related
 - [Flipped learning reduces but does not eradicate writer's block in ESP business students relative to traditional teaching](flipped-learning-reduces-writers-block-not-eradicated.md) — related
 - [Flipped classroom implementation improves grade 9 students' critical thinking skills relative to traditional instruction](fc-improves-grade9-critical-thinking.md) — reports the opposite

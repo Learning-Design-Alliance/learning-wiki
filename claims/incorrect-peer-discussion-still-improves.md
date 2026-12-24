@@ -43,8 +43,9 @@ Peer-influence analysis of pre-to-post answer changes in the PI dyads of the ran
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Peer pairs co-constructed correct responses in 29% of eligible cases, at a frequency roughly ten times higher than predicted by random guessing.](peer-co-construction-correct-group-response.md) — the general claim this finding bears on, with the studies behind it
 - [Dyad composition shifts toward both-correct after peer instruction, including among initially both-incorrect dyads](dyad-composition-shifts-toward-correct.md) — related
 - [Peer discussion substantially increases the number of students answering a ConcepTest correctly when the initial percentage correct is between 35% and 70%, and students rarely change from correct to incorrect (6%)](pi-discussion-increases-conceptest-correct-answers.md) — a broader claim this one bears on
 - [Co-construction of knowledge is rare in unguided peer groups: correct consensus when neither member was correct individually occurred in only 19% of eligible cases](co-construction-rare-19-percent-graduate-csem.md) — related

@@ -43,7 +43,8 @@ Author interpretation in the discussion section, drawing on the staff focus grou
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Faculty experience an initial workload increase with TBL but generally hold positive attitudes, while faculty development is limited](tbl-faculty-workload-development-limited.md) — the general claim this finding bears on, with the studies behind it
 - [Staff focus groups compare integrated TBL to PBL across facilitator interactions, facilitator teamworking, effort and reward, and overall student learning impacts.](staff-compare-tbl-to-pbl-four-subthemes.md) — related
 - [Staff report improved student engagement and teamworking in TBL compared with PBL, including higher-quality discussion during TRAT and application exercises.](staff-report-improved-engagement-teamworking-tbl.md) — possibly the same claim (merge candidate)

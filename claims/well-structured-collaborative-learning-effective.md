@@ -47,5 +47,5 @@ The presentation asserts, as a framing statement in its CSCL grand challenge sli
 ## Related Claims
 - [The learning cycle is reported as an effective means for learning science concepts and processes](learning-cycle-effective-science-learning.md) — related
 - [Students taught by teachers using variation theory showed extremely better mastery of the supply-and-demand price concept than students taught without the theory](variation-theory-teaching-extreme-learning-gain-economics.md) — related
-- [Collaborative situations often fail to be productive in practice, so orchestrating collaboration is not simple](collaborative-situations-often-fail-productive.md) — reports the opposite
+- [One presentation asserts, without data, that collaborative situations often fail to be productive](collaborative-situations-often-fail-productive.md) — reports the opposite
 - [Productive failure students significantly outperformed lecture-practice and facilitated complex problem solving students on well-structured and higher-order application post-test problems](pf-outperformed-lp-fcps-post-test-problems.md) — related

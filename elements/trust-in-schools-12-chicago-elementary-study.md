@@ -42,7 +42,7 @@ This is the research base behind the book: "Over the course of three years, Bryk
 ## Claims
 
 - [In schools characterized by high relational trust, educators were more likely to experiment with new practices and work together with parents to advance improvements](../claims/high-relational-trust-educators-experiment-and-partner-with-parents.md) [+M]
-- [Schools with high relational trust showed marked gains in student learning while schools with weak trust relations saw virtually no improvement in reading or mathematics scores](../claims/relational-trust-predicts-learning-gains-chicago-elementary.md) [+M]
+- [In a study of 12 Chicago elementary schools, those with high relational trust are more likely to show marked gains in student learning than those with weak trust](../claims/relational-trust-predicts-learning-gains-chicago-elementary.md) [+M]
 - [High-trust schools are hypothesized to show greater teacher commitment, orientation to innovation, parent outreach, and collective responsibility](../claims/trust-linked-to-teacher-commitment-innovation-outreach.md) [+M]
 - [Relational trust varies substantially between schools, supporting its treatment as an organizational property](../claims/relational-trust-varies-between-schools-organizational-property.md) [+M]
 

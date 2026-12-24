@@ -64,6 +64,8 @@ Same motivational-dimension comparison; the availability of learning materials d
 Problems in the article itself, found on checking this page against it: The article compares two separate classes with paired-samples t-tests, which do not suit independent groups, so its p values are doubtful.
 
 ## Related Claims
+
+- [Game-based learning in primary and early secondary STEM education shows moderate positive effects on cognition, motivation, and behaviour compared to traditional classrooms](games-stem-moderate-positive-effects-cognition-motivation-behaviour.md) — the general claim this finding bears on, with the studies behind it
 - [Boys are significantly more motivated than girls by computer game-based instruction in both the CGBI and NCGBI classes](boys-more-motivated-than-girls.md) — related
 - [A senior high school class taught World History with a computer game scored slightly higher on the posttest than a class taught without it (18.22 vs 16.92)](cgbi-greater-world-history-achievement.md) — related
 - [No significant differences between CGBI and NCGBI in the motivational dimensions of overall appeal and educational value](no-difference-appeal-educational-value.md) — reports the opposite

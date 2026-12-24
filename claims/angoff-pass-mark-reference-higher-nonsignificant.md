@@ -43,7 +43,8 @@ Cohort comparison of final pass marks per exam set by the two panels. The refere
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Angoff and Modified Angoff standard-setting show good inter-rater reliability in dental education, with reported coefficients ranging from 0.65 to 0.94](angoff-good-inter-rater-reliability-dental.md) — the general claim this finding bears on, with the studies behind it
 - [Two independent Angoff panels from different Swedish universities rate licensure exam items consistently (ρ ≥ 0.70) with no significant differences](angoff-inter-panel-consistency-across-institutions.md) — related
 - [Panel ratings track item difficulty strongly in five dental disciplines but weakly in prosthodontics and moderately in orofacial medicine](angoff-rating-item-difficulty-discipline-variation.md) — related

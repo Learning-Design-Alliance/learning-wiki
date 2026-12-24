@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Score reliability of performance assessments tends to be lower, often markedly lower, than rater reliability
-description: Score reliability of performance assessments tends to be lower, often markedly lower, than rater reliability
+title: "In direct writing assessments, score reliability tends to be lower, often markedly lower, than rater reliability"
+description: "In direct writing assessments, score reliability tends to be lower, often markedly lower, than rater reliability"
 id: claim-score-reliability-lower-than-rater-reliability
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Score reliability of performance assessments tends to be lower, often markedly lower, than rater reliability
+# In direct writing assessments, score reliability tends to be lower, often markedly lower, than rater reliability
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -41,6 +41,21 @@ Dunbar, S. B., Koretz, D. M., & Hoover, H. D. (1991). Quality Control in the Dev
 Narrative synthesis of reliability studies of direct writing assessments (Table 1), with coefficients adjusted to one rater and one task; the authors report score reliability "tends to be lower-often markedly lower-than rater reliability" across the studies.
 
 > "the studies in Table 1 provide clear evidence that score reliability tends to be lower-often markedly lower-than rater reliability"
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do scores from performance tasks hold up from one task or occasion to the next, and not only between raters?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (3 quant-synthesis, 2 review, 1 associational), `q2`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Dunbar 1991 | q2 · review · r2 | i? | this claim |
+| [Linn 1994](https://doi.org/10.1111/j.1745-3992.1994.tb00778.x) | q2 · review · r2 | i? | [Performance assessments need a relatively large number of tasks to meet traditional genera](many-tasks-needed-performance-assessment-generalizability.md) (supports) |
+| Maria Araceli Ruiz-Primo 1993 | q2 · associational · r2 | i? | [Generalizability of single hands-on science investigation scores across occasions 5 months](performance-assessment-moderate-occasion-generalizability.md) (supports) |
+| [Bobos Pavlos 2021](https://doi.org/10.1371/journal.pone.0255696) | q3 · quant-synthesis · r1 | i? | [Correlations between different OSCE station scores are weak, with a pooled Pearson correla](pt-osce-station-station-correlation-weak.md) (supports) |
+| [Brannick et al. 2011](https://doi.org/10.1111/j.1365-2923.2011.04075.x) | q3 · quant-synthesis · r2 | i? | [Mean reliability of overall OSCE scores is modest: alpha 0.66 across stations and 0.78 wit](osce-mean-alpha-across-stations-0-66.md) (supports); [OSCE reliability tends to increase as the number of stations increases](osce-reliability-increases-with-station-count.md) (qualifies) |
+| [Peng Qiyun 2025](https://doi.org/10.1186/s12909-025-06691-0) | q3 · quant-synthesis · r3 | i? | [Pooled Cronbach's alpha was higher for OSCEs with 5-10 stations (0.83) than for those with](osce-5-10-stations-optimal-reliability.md) (qualifies) |
+<!-- synthesis:end -->
 
 ## Discussion
 

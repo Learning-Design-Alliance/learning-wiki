@@ -44,7 +44,8 @@ Weighted-regression moderator analysis of across-stations alpha (Table 1) in the
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adding tasks raises score reliability markedly and regularly, while adding raters yields irregular gains depending on the rater-to-score reliability ratio](claim-adding-tasks-raises-score-reliability-more-than-raters.md) — the general claim this finding bears on, with the studies behind it
 - [Across items within stations, Likert scales show higher mean alpha than checklist scales](osce-likert-higher-alpha-across-items.md) — related
 - [In a pilot with 13 surgical trainees, an eight-station simulation assessment had good internal consistency (alpha 0.81), but an estimated 14 stations would be needed to judge reliably whether a trainee is competent](sim-assessment-reliability-alpha-icc-generalizability.md) — related

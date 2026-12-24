@@ -43,8 +43,9 @@ The Key Findings list names this pre-reading practice among those most consisten
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Primary pupils taught reading comprehension with prior knowledge questions scored higher on a comprehension post-test than pupils at another school given their usual lessons](prior-knowledge-questions-improve-reading-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Engaging students in defining new words during or after reading a text is among the practices most consistently related to student growth in language and comprehension](word-defining-during-after-reading-related-to-growth.md) — related
 - [Helping students make connections between prior knowledge and the texts they read is among the practices most consistently related to student growth](prior-knowledge-text-connections-related-to-growth.md) — related
 - [Promoting higher-order thinking through questions requiring analysis, explanation, and idea development is among the practices most consistently related to student growth](higher-order-thinking-questions-related-to-growth.md) — related

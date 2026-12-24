@@ -43,8 +43,11 @@ Randomized controlled trial of 80 undergraduates in four groups (n = 20 each); o
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students trained with simulated patients before bedside teaching scored significantly better on the final practical examination than students trained in reverse order](simulation-first-better-final-exam-pain-medicine.md) — the general claim this finding bears on, with the studies behind it
+
+- [A narrative review reports that combining real and virtual experiments beats real experiments alone, with one study of 202 secondary students as its quoted example](combined-real-virtual-labs-outperform-single-modes.md) — the general claim this finding bears on, with the studies behind it
 - [Within-group theoretical scores rose from pre-test to post-test after operation training in the combined V-J and J-V groups, but did not change in single-method groups](operation-training-improves-theory-only-in-combined-groups.md) — related
 - [Combined virtual-simulation and jaw-model training yields higher second theoretical examination scores than either method alone, with Group V-J best](combined-training-higher-second-theoretical-scores.md) — possibly the same claim (merge candidate)
 - [Combining virtual simulation with jaw-model training improves second theoretical examination scores in undergraduate periodontal training compared with either method alone](combined-vr-jaw-training-improves-theoretical-scores.md) — reports the opposite

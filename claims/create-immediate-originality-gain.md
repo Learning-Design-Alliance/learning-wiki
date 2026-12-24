@@ -47,6 +47,8 @@ Problems in the article itself, found on checking this page against it: One prin
 
 ## Related Claims
 
+- [A 50-minute metacognitive strategy lesson raised secondary students' fluency, flexibility and originality of ideas more than a regular brainstorm lesson in both cohorts](strategy-instruction-improves-divergent-thinking.md) — the general claim this finding bears on, with the studies behind it
+
 - [CREATE benefits transfer to a new task on all three creativity components: fluency, flexibility, and originality](create-transfer-effects-all-components.md)
 - [CREATE improves students' fluency immediately after the intervention relative to control](create-immediate-fluency-gain.md) — related
 - [CREATE meta-creative pedagogy raised sixth-graders' fluency and originality on the immediate post-test, but not their flexibility](create-omnibus-immediate-effect-creative-thinking.md) — a broader claim this one bears on

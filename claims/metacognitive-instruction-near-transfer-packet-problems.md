@@ -43,8 +43,9 @@ In the randomized experiment (23 students per condition), a 2 x 2 mixed-design A
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement](metacognitive-strategies-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Metacognitive instruction increased students' declarative knowledge of the taught metacognitive skills](metacognitive-instruction-declarative-knowledge-gains.md) — related
 - [Fifth graders receiving metacognitive instruction significantly outperformed control peers on post-test math word problem solving](metacognitive-instruction-fifth-grade-posttest-advantage.md) — related
 - [Eighth graders in a CPS group outperformed those in an IPS group on physics problem solving, with CPS narrowing high–low achievement gaps](cps-outperformed-ips-problem-solving-gap.md) — related

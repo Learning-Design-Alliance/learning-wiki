@@ -43,8 +43,9 @@ Meta-analytic synthesis of seven qualifying tutoring studies, all conducted in E
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Randomized trials of tutoring programs yield a pooled effect of 0.42 SD on student achievement across the full meta-analytic sample](tutoring-pooled-effect-042sd-full-sample.md) — the general claim this finding bears on, with the studies behind it
 - [Reading interventions for struggling readers in Grades 4–12 yield a smaller mean effect of 0.21 on standardized, norm-referenced measures](standardized-measures-mean-effect-0-21.md) — a broader claim this one bears on
 - [Minimally trained, non-education-major college tutors implemented the structured program with high fidelity (average 96.3%)](minimally-trained-tutors-high-fidelity.md) — related
 - [Reading interventions improve comprehension with a mean effect of 0.45 on all comprehension measures and 0.24 on standardized comprehension measures](comprehension-outcomes-mean-effects.md) — related

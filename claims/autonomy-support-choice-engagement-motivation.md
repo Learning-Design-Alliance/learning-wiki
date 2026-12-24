@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Autonomy-supportive practices, including homework choice, increase engagement, intrinsic motivation, and test performance
-description: Autonomy-supportive practices, including homework choice, increase engagement, intrinsic motivation, and test performance
+title: "Students given a choice of homework were more motivated to do it and scored better on unit tests, and students of teachers trained to support autonomy were more engaged in class"
+description: "Students given a choice of homework were more motivated to do it and scored better on unit tests, and students of teachers trained to support autonomy were more engaged in class"
 id: autonomy-support-choice-engagement-motivation
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Autonomy-supportive practices, including homework choice, increase engagement, intrinsic motivation, and test performance
+# Students given a choice of homework were more motivated to do it and scored better on unit tests, and students of teachers trained to support autonomy were more engaged in class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q3`
@@ -62,8 +62,9 @@ The review reports a teacher-training intervention study comparing trained and u
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Providing meaningful choice during a lesson increases perceived autonomy and triggered situational interest in undergraduates learning statistics](choice-increases-autonomy-triggered-situational-interest.md) — the general claim this finding bears on, with the studies behind it
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — a broader claim this one bears on
 - [Autonomy, meaningful purpose, and interest improve intrinsic motivation and deeper processing](interest-autonomy-purpose-boost-motivation.md) — a broader claim this one bears on
 - [Other-made choices produce similar or better motivation and performance than self-made choices for East Asian youth, contrary to Western choice findings](other-made-choices-beneficial-east-asian-youth.md) — reports the opposite

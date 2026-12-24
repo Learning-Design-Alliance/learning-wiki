@@ -43,7 +43,8 @@ Repeated measures ANOVA in a quasi-experimental pre/post study with 85 seventh g
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interpersonal need supports are strongly positively related to subjective well-being and show small to moderate positive associations with performance](need-supports-wellbeing-and-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Seventh graders taught biology in an autonomy supportive or a controlling style did not differ significantly in rote learning](teacher-style-no-effect-rote-learning.md) — related
 - [Teacher autonomy support did not produce significantly higher post-test scores than the controlling style in a single simulated 20-minute teaching session](autonomy-support-no-posttest-score-effect.md) — reports the opposite

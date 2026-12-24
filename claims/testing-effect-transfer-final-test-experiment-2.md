@@ -43,8 +43,9 @@ Experiment 2: 28 fourth- and fifth-graders learned city locations on maps of Ira
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Retrieval Practice Improves Transfer](retrieval-practice-improves-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [In Experiment 1, retrieval practice enhanced children's performance on a transfer final test more than study alone (26% vs. 11%)](testing-effect-transfer-final-test-experiment-1.md) — related
 - [The benefits of retrieval practice do not depend on an exact match between initial retrieval practice conditions and the final test format](retrieval-practice-benefits-do-not-require-matching-initial-and-final-test-formats.md) — a broader claim this one bears on
 - [No interaction between practice and final test question format: matching formats does not enhance the retrieval effect, challenging transfer-appropriate processing](no-format-interaction-challenges-tap.md) — related

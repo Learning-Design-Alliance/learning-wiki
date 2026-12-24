@@ -43,7 +43,8 @@ Randomized controlled course study with 75 participants divided 1:1:1 into MDTBL
 
 ## Discussion
 
-
 ## Related Claims
+
+- [TBL produces significantly higher theoretical test scores than PBL in medical education (SMD = 0.37)](tbl-higher-theoretical-test-scores-than-pbl.md) — the general claim this finding bears on, with the studies behind it
 - [MDTBL continued to show significant case-analysis improvement between midterm and final, whereas PBL and LBL did not](mdtbl-continued-case-analysis-improvement-midterm-final.md) — related
 - [Instructor-rated learning performance differed among the three groups in course engagement, teamwork collaboration, problem-solving ability, and overall performance](mdtbl-instructor-rated-engagement-teamwork-problem-solving-differences.md) — related

@@ -46,6 +46,8 @@ Non-equivalent pretest-posttest control quasi-experiment with 118 SSII students 
 Problems in the article itself, found on checking this page against it: Prints statistics that cannot be right: Table 2 has a negative sum of squares (-70.54) and mean squares that do not follow from the sums, and the boys' and girls' post-test means in Table 3 (29.98 and 25.58) cannot average to the discussion group's 25.78 in Table 1.
 
 ## Related Claims
+
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Undergraduate students taught organic chemistry with an analogy instructional strategy achieved significantly higher post-test scores than students taught by traditional lecture methods](analogy-strategy-improves-organic-chemistry-achievement.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [Descriptive post-test means show the demonstration group (M = 58.57) scored higher than the control group (M = 48.13)](descriptive-posttest-means-demonstration-versus-control.md) — related

@@ -62,8 +62,9 @@ Follow-up t-tests within Experiment 2 conditions: the restudy condition showed a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Retention interval moderates the testing effect: effects are larger after a day or more than at shorter intervals, where individual studies vary from reliable to null or reversed](retention-interval-moderates-testing-effect.md) — the general claim this finding bears on, with the studies behind it
 - [For a highly coherent text, taking a fill-in-the-blank practice test yields no retention benefit and does not slow forgetting compared to restudy](coherent-text-no-testing-benefit-fill-in-blank.md) — related
 - [Testing effect disappears for a coherent complex text but reappears, as reduced forgetting, when the same sentences are scrambled](testing-effect-disappears-coherent-text-reappears-scrambled.md) — related
 - [Scrambling sentence order successfully disrupted text coherence as measured by latent semantic analysis](scrambling-disrupted-text-coherence-lsa.md) — related

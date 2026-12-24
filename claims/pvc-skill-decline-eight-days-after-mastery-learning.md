@@ -43,8 +43,9 @@ Unannounced voluntary follow-up test taken by 106 of the 109 students eight days
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Skills decay over time: twelve level-3 studies fail to find lasting effects and reviewed studies show a predominant decrease in skills](procedural-skills-decay-after-cbe.md) — the general claim this finding bears on, with the studies behind it
 - [The study's medical-student skills scores rose from pre-test to post-test in one uncontrolled pre-post study; its post-test effect size (2.79) exceeded the mastery SBME effect sizes Cook's review reports for skills overall and for its medical-student subgroup](effect-size-exceeds-cook-review-benchmark.md) — related
 - [Third-year medical students' peripheral venous catheter insertion test scores rose from pre-test to post-test after a one-hour simulation-based mastery learning intervention, in one uncontrolled pre-post study](mastery-learning-increases-pvc-insertion-skills.md) — related
 - [Skill gains after mastery learning hold across all four PVC insertion subunits, but the post-to-follow-up decline is significant only for fixation of the PVC](pvc-subunit-decline-limited-to-fixation.md) — related

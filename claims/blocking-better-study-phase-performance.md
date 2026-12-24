@@ -43,8 +43,9 @@ Mixed ANOVA on Experiment 1 study-phase accuracy found a significant schedule ef
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interleaved practice produced lower practice-phase performance than blocked practice, replicating prior findings](interleaved-practice-lower-practice-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Direct comparison shows blocked study beats interleaved study for low-similarity categories under both successive and simultaneous presentation](blocked-beats-interleaved-low-similarity-both-modes.md) — related
 - [Interleaved study yields better generalization for high-similarity categories, whereas blocked study yields better generalization for low-similarity categories in successive presentation](category-structure-moderates-interleaving-benefit.md) — related
 - [With the previous item kept on screen, interleaved study was better for high-similarity categories and study order made no difference for low-similarity ones in one experiment, though a follow-up again favoured blocking for low-similarity categories](simultaneous-presentation-eliminates-blocking-advantage-low-similarity.md) — related

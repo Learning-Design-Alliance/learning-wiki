@@ -45,8 +45,9 @@ Chi-square comparison of incident-report proportions for the year before (May 20
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review of simulation-based laparoscopic training argues it has the potential to increase patient safety, citing fewer operating-room errors by trained residents](simulation-training-contributes-to-patient-safety.md) — the general claim this finding bears on, with the studies behind it
 - [In situ simulations identified latent safety threats on the unit, which were reviewed with leadership and addressed through mitigation strategies](in-situ-simulation-latent-safety-threats.md) — a broader claim this one bears on
 - [Total incident and accident reports increased after program implementation, which the authors interpret as a possible indicator of enhanced safety culture](incident-reporting-increased-safety-culture.md) — related
 - [Preparation, administration, follow-up, and recording error rates all decreased significantly from pre-test to post-test in one group with no comparison group after the DECP intervention](decp-reduced-four-error-subcategory-rates.md) — related

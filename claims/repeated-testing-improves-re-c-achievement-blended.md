@@ -64,6 +64,8 @@ Same RCT, ANCOVA-adjusted post-training means with non-parametric bootstrapped 9
 Problems in the article itself, found on checking this page against it: The printed statistics do not agree: F(1, 106) = 12.72 and the adjusted means with their intervals imply d of about 0.7, not the printed .94, and the control group's post-test SD of 3.71 (mean 6.98 on a 0-9 scale) does not fit its own confidence interval of 6.60-7.47. The direction and significance are not affected; quote the size with caution.
 
 ## Related Claims
+
+- [Classroom testing (quizzing) significantly boosts student academic achievement to a medium extent (g = 0.499).](classroom-quizzing-medium-effect-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Risk competence scores rose from pre-test to post-test among students in the blended learning program (Cohen's d = 2.61)](blended-re-c-program-large-overall-gain.md) — related
 - [Blended learning raises medical students' communication knowledge by roughly 17 points over a face-to-face lecture alone](blended-learning-raises-communication-knowledge-rct.md) — related
 - [Adding simulation to online patient-safety training improved nursing students' patient safety competency, but adding classroom teaching to clinical simulation did not further improve teamwork attitudes](blended-simulation-versus-simulation-alone-mixed.md) — related

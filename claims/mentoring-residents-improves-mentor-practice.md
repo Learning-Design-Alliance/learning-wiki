@@ -41,6 +41,20 @@ The report cites survey data from NCTR network mentors in 2014-15, in which the 
 
 > "94% of NCTR mentors participating in 2014–15 reported that mentoring residents made them a more effective teacher"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do mentors themselves gain from mentoring?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **5 distinct studies** (3 review, 1 causal, 1 qualitative), `q1`–`q2`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Guha 2016 | q1 · review · r2 | i? | this claim |
+| [Blumer 2020](https://doi.org/10.1119/10.0000032) | q1 · causal · r1 | i3 | [Undergraduate mentors rated their self-efficacy toward research skills (d = 1.5) and resea](psc-mentor-research-self-efficacy-increase.md) (supports); [Undergraduate mentors rated their leadership (d = 1.0) and communication (d = 1.3) skills ](psc-mentor-leadership-communication-improvement.md) (supports) |
+| [AlKahtani Rawan N 2026](https://doi.org/10.1136/bmjopen-2026-126228) | q2 · review · r2 | i? | [All four included studies demonstrated reciprocal learning for both mentors and mentees, e](reverse-mentoring-reciprocal-learning-both-parties.md) (supports) |
+| [Talafian 2025](https://doi.org/10.1016/j.tate.2024.104812) | q2 · qualitative · r3 | i? | [Mentorship in the responsive PD community was bidirectional: both novice and veteran teach](bidirectional-mentorship-in-responsive-cop.md) (supports) |
+| [Bertiola-Flores Claudio 2026](https://doi.org/10.1186/s12909-026-09582-0) | q2 · review · r2 | i? | [Peer tutoring benefits extend to the tutors themselves, including confidence, autonomy, le](peer-tutor-role-benefits-to-tutors.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

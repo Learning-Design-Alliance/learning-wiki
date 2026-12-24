@@ -44,8 +44,9 @@ Cross-sectional comparison of first-year cohorts at BMS-UNESP on the same pretes
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Multidisciplinary integration of basic science courses improved pharmacology understanding, retention and performance](multidisciplinary-integration-pharmacology-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [First-year students under the new curriculum showed superior pooled performance in public health, driven by a large epidemiology-item difference](new-curriculum-public-health-pooled-superiority.md) — related
 - [No pooled performance differences between curricula in internal medicine, pediatrics, surgery, or obstetrics and gynecology](no-pooled-differences-clinical-areas.md) — related
 - [Item-level results across content areas showed moderate to high heterogeneity (I2 from 44.47% to 80.26%)](high-heterogeneity-pooled-item-analysis.md) — related

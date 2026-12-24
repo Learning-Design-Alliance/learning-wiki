@@ -62,11 +62,12 @@ The article's interpretation of the freshman SAAB epistemological results, chara
 
 ## Discussion
 
-
 ## Learner Variables
 - [Epistemic Beliefs](../learner-variables/epistemic-beliefs.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Quasi-experimental and experimental interventions can positively change epistemic cognition, but the theory-of-change remains unidentified](interventions-change-epistemic-cognition.md) — the general claim this finding bears on, with the studies behind it
 - [Freshmen in the CREATE Cornerstone course had significantly higher experimental design ability scores on the EDAT post-test than pre-test in one uncontrolled pre-post study, with a large reported effect size (0.91)](create-cornerstone-edat-gains.md) — related
 - [CREATE Cornerstone freshmen reported significant gains in all six self-rated skills and attitudes categories, with large effect sizes in five](create-cornerstone-saab-skills-gains.md) — related
 - [Students in a mid-level non-CREATE physiology course did not shift significantly in any SAAB category over a semester](non-create-physiology-no-saab-shifts.md) — related

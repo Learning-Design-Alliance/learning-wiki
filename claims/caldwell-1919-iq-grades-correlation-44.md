@@ -44,8 +44,9 @@ Correlational study of 24 Sophomores and 24 Juniors at Randolph-Macon Woman's Co
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review reports that teachers' grades correlate moderately with test scores, at about r = .30 to .60](grades-correlate-external-measures-review.md) — the general claim this finding bears on, with the studies behind it
 - [Test results correlate more highly with estimated intelligence than with grades, including Starch's .75 versus .30 at Wisconsin](caldwell-1919-estimated-intelligence-correlations.md) — related
 - [IQ-grade correlation differs sharply by class standing: .69 for Juniors versus .17 for Sophomores, rising to .48 when three discrepant records are omitted](caldwell-1919-junior-sophomore-correlation-difference.md) — related
 - [Prior studies show low and variable correlations between mental tests and college grades, averaging from .09 to .44](caldwell-1919-prior-test-grade-correlations-low.md) — related

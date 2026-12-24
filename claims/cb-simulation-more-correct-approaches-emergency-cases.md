@@ -47,6 +47,8 @@ Comparison of 24 final-year students given at least 4 hours of simulation in add
 Problems in the article itself, found on checking this page against it: Table 1 has misprints: case 5 is given as 24 [100%] for the simulation group where the text gives 21 (87.5%), and the case 4 odds ratio (1.19) does not match its counts (13 of 24 against 9 of 24).
 
 ## Related Claims
+
+- [Virtual patients improve clinical skills more than traditional education on average (pooled SMD 0.90), but results vary widely and some trials find no difference](vp-traditional-skills-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [No statistically significant difference between simulation-trained and traditionally trained students on the deep vein thrombosis, drug allergy, or gastric perforation cases](no-significant-difference-dvt-allergy-gastric-cases.md) — related
 - [Simulation-trained students were significantly more successful in approaching stab wound injury and potential great vessel injury complications](simulation-success-stab-wound-great-vessel-case.md) — related
 - [Integrated simulation-and-clinical-practice teaching produced no statistically significant difference in clinical basic skills or theory exam scores compared with traditional teaching](integrated-simulation-clinical-practice-no-score-difference.md) — related

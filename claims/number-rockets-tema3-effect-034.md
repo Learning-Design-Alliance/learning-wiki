@@ -65,9 +65,13 @@ School-level matched-pair randomized effectiveness trial in 76 schools across 4 
 
 ## Discussion
 
-
-
 ## Related Claims
+
+- [Randomized trials of tutoring programs yield a pooled effect of 0.42 SD on student achievement across the full meta-analytic sample](tutoring-pooled-effect-042sd-full-sample.md) — the general claim this finding bears on, with the studies behind it
+
+- [Targeted school-based interventions have positive short-term effects on standardised reading and mathematics tests for K-6 students with or at risk of academic difficulties](targeted-k6-interventions-positive-short-term-effects.md) — the general claim this finding bears on, with the studies behind it
+
+- [Pooled tutoring effects are smaller in larger programs, from 0.55 SD for programs under 100 students to 0.25 SD at 400-999 and a non-significant 0.14 SD at 1,000 or more](tutoring-effects-decline-with-program-scale.md) — the general claim this finding bears on, with the studies behind it
 
 - [An earlier Number Rockets study showed positive effects but was excluded from evidence ratings because its tutors were the authors' graduate students](number-rockets-earlier-study-excluded.md) — related
 - [Number Rockets shows no differential impact by baseline mathematics proficiency](no-differential-impact-baseline-proficiency.md) — related

@@ -42,6 +42,21 @@ Jiang, Z., Dickey, E., White, A., McBroom, E., Sorto, M. A., & Rosenwasser, A. (
 
 > "The results of the model indicated that the DG effect was strongly significant (p = .002). Comparing the means, the DG group was higher than the control group in each level of Geometry and the effect size (.45) was substantially larger at the Regular Geometry level."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching mathematics with dynamic software that students can drag and explore raise achievement over usual teaching?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (6 causal), `q2`–`q3`, 5 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Jiang et al. 2015 | q3 · causal · r2 | i2 | this claim |
+| [Ardabayeva A 2026](https://doi.org/10.3389/feduc.2026.1910681) | q3 · causal · r2 | i1 | [Students in intact classes taught with GeoGebra-supported instruction scored higher in geo](geogebra-instruction-higher-geometry-achievement.md) (supports) |
+| [Gül Kaleli Yılmaz 2015](https://doi.org/10.12738/estp.2015.5.2610) | q3 · causal · r2 | i3 | [DGS (Cabri II Plus) instruction produced the highest overall transformational geometry ach](dgs-outperforms-manipulatives-traditional-total-test.md) (supports) |
+| [Innocent Akpage 2026](https://doi.org/10.3389/feduc.2026.1930147) | q2 · causal · r2 | i3 | [Students taught with GeoGebra®-based dynamic visualization achieved significantly higher p](geogebra-dynamic-visualization-higher-circle-theorem-posttest.md) (supports) |
+| [Sebsibe AS and Abdella NM 2025](https://doi.org/10.12688/f1000research.163113.1) | q2 · causal · r2 | i?; i3 | [GeoGebra-integrated instruction produced significantly higher Grade 9 post-test achievemen](geogebra-instruction-improves-quadratic-achievement.md) (supports) |
+| [Ocal 2017](https://doi.org/10.5539/hes.v7n2p67) | q3 · causal · r2 | i? | [Geogebra-assisted instruction shows no significant effect on procedural knowledge of appli](geogebra-no-effect-procedural-knowledge.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

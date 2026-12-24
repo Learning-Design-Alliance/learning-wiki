@@ -43,8 +43,9 @@ Quasi-experimental randomized comparison of 60 phase 2 MBBS students (30 per gro
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Educated peers or non-physicians teach most basic practical skills as effectively as physicians, with exceptions for full-time faculty and expert teaching of bladder catheterization](peer-and-non-physician-instructors-equally-effective.md) — the general claim this finding bears on, with the studies behind it
 - [Students trained by peer tutors reported significantly higher confidence in performing suturing in the skill lab and on real patients than faculty-trained students](pal-higher-confidence-suturing.md) — related
 - [Both PAL and FAL groups reported high satisfaction with skill lab training, with no significant difference between groups](pal-fal-similar-satisfaction.md) — related
 - [Overall skill lab experience was rated excellent by most students in both groups, with no significant difference](overall-experience-excellent-both-groups.md) — related

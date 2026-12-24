@@ -47,5 +47,5 @@ Pooled analysis across studies and time periods (N = 645) testing the moderating
 
 ## Related Claims
 - [The eight prominent user acceptance models each explained individual acceptance, with variance in intention explained ranging from 17 percent to 42 percent in the longitudinal comparison](eight-models-variance-intention-17-42-percent.md) — related
-- [Teachers' technology acceptance follows the TAM: perceived usefulness, perceived ease of use, and attitude toward technology predict technology integration, moderated by organizational, technological, and individual factors](tam-predicts-teacher-technology-integration.md) — related
+- [Reviews of teachers' technology acceptance name attitude towards technology most often, and perceived usefulness and ease of use less often](tam-predicts-teacher-technology-integration.md) — related
 - [Perceived usefulness and perceived ease of use predicted attitudes toward IRS whereas prior technological experience did not](tam-predictors-irs-attitudes-efl.md) — related

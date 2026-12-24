@@ -45,6 +45,8 @@ Quasi-experimental pre-test/post-test non-equivalent group study in ten Kenyan s
 Problems in the article itself, found on checking this page against it: Printed statistics do not agree: means of 53.0 and 29.5 with SDs 7.9 and 9.5 in groups of 235 and 215 give t of about 28, not 3.14; the ANOVA lists 43 between-group df for two groups and 218 total df for 450 students.
 
 ## Related Claims
+
+- [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [Ninth-grade students taught Newton's Laws through project-based learning game techniques scored significantly higher on a concept achievement post-test than students taught by traditional methods](pbl-game-techniques-higher-physics-posttest.md) — related
 - [Undergraduate students taught organic chemistry with an analogy instructional strategy achieved significantly higher post-test scores than students taught by traditional lecture methods](analogy-strategy-improves-organic-chemistry-achievement.md) — related

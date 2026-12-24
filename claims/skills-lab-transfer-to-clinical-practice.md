@@ -60,6 +60,29 @@ The review reports Lynagh et al.'s 2007 systematic review: of twelve studies exa
 
 > "However, of the twelve studies that actually examined the transference of procedural skills to clinical reality, eleven studies found that participants who had received a simulation-based training intervention significantly improved in performance compared to the control group."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does practising a procedure in a skills lab or simulator carry over to doing it on real patients?* This table gathers the studies behind this claim and the 13 narrower claims that bear on it: **14 distinct studies** (7 review, 6 causal, 1 quant-synthesis), `q2`–`q4`, 0 of 14 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Bugaj T. J. 2016](https://doi.org/10.3205/zma001062) | q2 · review · r2 | i? | this claim |
+| [Gaubert Sinead et al 2021](https://doi.org/10.1186/s12909-020-02452-3) | q3 · causal · r2 | i? | [Students who received LP simulation training had a higher first-LP success rate in real pa](lp-simulation-higher-first-lp-success.md) (supports) |
+| [Tolsgaard M G 2015](https://doi.org/10.1002/uog.14780) | q4 · causal · r2 | i? | [Simulation-based TVS training before clinical training yields higher clinical performance ](simulation-tvs-training-sustained-clinical-performance.md) (supports) |
+| Vanderbilt Allison A. 2015 | q3 · review · r2 | i? | [A review of randomised trials finds that some specific laparoscopic skills learned in simu](simulation-training-translates-laparoscopic-skills-to-or.md) (supports) |
+| [Thomaschewski M 2025](https://doi.org/10.1097/js9.0000000000002304) | q3 · causal · r2 | i? | [Six weeks of ex vivo laparoscopic basic-skills simulation training significantly improves ](laparoscopic-simulation-training-improves-goals-performance.md) (supports) |
+| Boet Sylvain 2014 | q3 · review · r3 | i? | [High-fidelity simulation-based training led to improved patient care during cardiopulmonar](simulation-beats-seminar-cpb-weaning-transfer.md) (supports) |
+| [McCarthy Roisin 2026](https://doi.org/10.1016/j.bja.2026.01.027) | q3 · review · r3 | i? | [Training on a simple low-fidelity 'choose-the-hole' bench model transferred to real clinic](choose-the-hole-bench-model-predictive-validity-rct.md) (supports) |
+| [Haiser Alexander 2022](https://doi.org/10.1016/j.jss.2022.05.009) | q3 · review · r2 | i? | [VIST endovascular simulator training transferred to real-world performance, with improved ](vist-training-transfers-to-patients.md) (supports) |
+| [Deshwal Abhinav 2026](https://doi.org/10.1007/s00270-026-04592-3) | q2 · review · r3 | i? | [In a review of image-guided procedure training, simulator or phantom practice carried over](ir-simulation-clinical-transfer-limited.md) (supports) |
+| [Roche Adam F. 2026](https://doi.org/10.1007/s10143-026-04616-z) | q2 · review · r3 | i? | [Simulation-based training in neurosurgery supports improvements in selected operative meas](sbt-neurosurgery-selected-operative-improvements.md) (qualifies) |
+| [Gerretsen Eveline C.F. MSc 2023](https://doi.org/10.1016/j.chest.2023.05.012) | q2 · quant-synthesis · r2 | i? | [Evidence that FB SBT improves bronchoscopy performance in a patient setting (Kirkpatrick l](fb-sbt-patient-setting-evidence-sparse.md) (qualifies) |
+| [Felten Renaud 2025](https://doi.org/10.1186/s12909-025-07536-6) | q3 · causal · r2 | i? | [AR and haptic feedback simulation training did not significantly improve lumbar puncture s](ar-simulation-no-lp-success-rate-improvement.md) (counts against) |
+| [Nilsson C. 2017](https://doi.org/10.1007/s00464-016-5210-5) | q3 · causal · r2 | i? | [No significant difference in operating-room camera navigation performance between simulati](no-transfer-or-camera-navigation-difference.md) (counts against) |
+| [Cold Kristoffer M 2025](https://doi.org/10.1136/bmjopen-2025-109756) | q2 · causal · r1 | i? | [A 40-minute AI-guided simulation-based training intervention did not significantly improve](ai-simulation-training-no-clinical-bronchoscopy-gain.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

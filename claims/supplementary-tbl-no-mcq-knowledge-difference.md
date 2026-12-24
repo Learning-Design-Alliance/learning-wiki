@@ -47,7 +47,7 @@ Analysis of the mandatory 40-question MCQE closing the neurology course (n = 11 
 ## Related Claims
 - [Participants of a voluntary key-feature examination did not differ significantly in course-examination performance from the rest of the cohort](kfp-participants-mcq-performance-comparable-to-cohort.md) — related
 - [A supplementary team-based learning class improved fourth- and fifth-year medical students' key-feature problem examination performance in neurology](supplementary-tbl-improves-key-feature-examination-neurology.md) — related
-- [Effects of TBL on clinical decision-making and clinical reasoning are mixed across studies and seminar topics](tbl-clinical-decision-making-mixed-effects.md) — related
+- [In one study, team-based learning improves neurological clinical reasoning more than interactive lectures in one seminar but not in another](tbl-clinical-decision-making-mixed-effects.md) — related
 - [Multiple-choice question scores may not fully represent medical students' overall performance](mcq-scores-limited-assessment-scope.md) — related
 - [The online TBL knowledge benefit was topic-specific, with no difference on untaught-topic test items](tbl-knowledge-benefit-topic-specific-negative-control.md) — related
 - [Case-based theory scores improve after integrated simulation with TBL while single-choice scores do not change significantly](case-questions-improve-single-choice-do-not.md) — related

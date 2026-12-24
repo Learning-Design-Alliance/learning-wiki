@@ -43,8 +43,9 @@ Year 1 experiment instructional efficiency index comparison. The article reports
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Studying worked examples is more effective and more efficient than problem solving for novice learners (the worked example effect)](worked-example-effect-novices-review.md) — the general claim this finding bears on, with the studies behind it
 - [Preceding worked-example demonstrations increase knowledge gains in technology-enhanced learning of sectional anatomy among novice medical students](worked-example-demonstrations-increase-sectional-anatomy-knowledge-gains.md) — related
 - [Preceding worked-example demonstrations lower extraneous cognitive load in technology-enhanced learning of sectional anatomy](worked-example-demonstrations-lower-extraneous-cognitive-load.md) — related
 - [Preceding worked-example demonstrations do not significantly impact perceptions of educational technology usability](worked-example-demonstrations-no-usability-impact.md) — related

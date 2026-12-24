@@ -43,8 +43,9 @@ Descriptive SELPA-level comparison (N = 42 single-district, N = 83 multidistrict
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom placement was highly stable across K–3, with no children moving between autism-labeled and inclusive settings, and initial placement was driven by district policy rather than child characteristics](placement-stability-district-policy-driven.md) — the general claim this finding bears on, with the studies behind it
 - [Multidistrict SELPAs without a large district received higher per pupil special education funding and had higher preK and K–12 inclusion rates than those with a large district](multidistrict-selpas-without-large-district-higher-funding-inclusion.md) — related
 - [Among small districts in multidistrict SELPAs, membership in a SELPA without a large district was associated with higher preK inclusion but lower K–12 inclusion](small-districts-mixed-inclusion-by-selpa-composition.md) — related
 - [Inclusion of students with disabilities often falls short because efforts start from a place of exclusion, making students guests who must earn access](disability-inclusion-starts-from-exclusion.md) — related

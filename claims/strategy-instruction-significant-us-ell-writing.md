@@ -43,8 +43,9 @@ Weighted mean effect size for strategy instruction (including SRSD), the most fr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
 - [Process writing yields a meaningful but not statistically significant effect (g = 0.51) on US ELL students' writing](process-writing-nonsignificant-us-ell-writing.md) — related
 - [Writing interventions improve writing quality, the most frequently assessed outcome, with an effect of 0.33 for US ELL students](writing-quality-effect-us-ell.md) — a broader claim this one bears on
 - [Writing intervention effects for US ELL students do not vary significantly by study quality indicators, participant characteristics, or intervention characteristics](no-significant-moderators-ell-writing-effects.md) — related

@@ -43,8 +43,9 @@ Behavioral sequence analysis using GSEQ 5.1 with adjusted residuals (z > 1.96 th
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Coded feedback quality was the only significant predictor of feedback uptake, while perceived source, recognition accuracy and perceptions were unrelated to uptake](feedback-quality-only-predictor-of-uptake.md) — the general claim this finding bears on, with the studies behind it
 - [Applying feedback correlates positively, and ignoring it negatively, with gains on the practised creativity task, but neither correlates with transfer to new tasks](feedback-uptake-correlates-creativity.md) — related
 - [FAS support partially improves internal feedback: more comments on and fewer ignored erroneous elements in students' own drafts](fas-partially-improves-internal-feedback.md) — related
 - [INS at CH6–CH14 correlated with creativity enhancement, and INS was amplified when feedback was applied rather than ignored](ins-tracks-creativity-and-uptake.md) — related

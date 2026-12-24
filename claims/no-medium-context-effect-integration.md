@@ -43,8 +43,9 @@ Null result of the 3×2 ANCOVA on integrated understanding, scored 0–3 per ess
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Video replacing static media (e.g., text) benefits learning more than video replacing a teacher](video-vs-static-media-stronger-than-vs-teacher.md) — the general claim this finding bears on, with the studies behind it
 - [University students spent longer processing time watching two complementary videos than reading two complementary digital texts](videos-longer-processing-time-than-texts.md) — related
 - [No significant medium, context, or medium-by-context effects on written response length as a measure of behavioral engagement](no-medium-context-effect-response-length.md) — related
 - [Greater time and effort invested in the task correlate with better integration and smaller calibration error](engagement-correlates-integration-calibration.md) — related

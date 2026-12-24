@@ -43,10 +43,13 @@ Thirty-two sixth graders at one secondary school in Central Anatolia, Turkey, to
 
 ## Discussion
 
-
 ## Learner Variables
 - [Proportional Reasoning](../learner-variables/proportional-reasoning.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Teaching problem-solving strategies shows positive effects, with larger ranges for reflection on problem solving than for multiple-strategy instruction](problem-solving-strategies-positive-effects.md) — the general claim this finding bears on, with the studies behind it
+
+- [One fourth-grade class made no significant gain on word problems after three weeks of explicit, language-focused strategy instruction](explicit-strategy-instruction-no-significant-gain.md) — the general claim this finding bears on, with the studies behind it
 - [After being taught ratio problem strategies, sixth graders used a valid strategy in 81% of their test answers, against 37% for students taught the regular curriculum, and made fewer additive errors](strategy-teaching-increases-strategy-use-reduces-errors.md) — related
 - [Interviewed experimental-group students reported that error analysis-based learning improved their understanding of proportional reasoning concepts and skills](error-analysis-interview-understanding-gains.md) — related

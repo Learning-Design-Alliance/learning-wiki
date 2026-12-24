@@ -104,6 +104,22 @@ Behavioral experiment in which 27 healthy humans trained on a sequential key-pre
 
 > "on average, micro-online changes were nil (−0.32 ± 0.75 keypresses/s, T = −0.41, P = 0.68) whereas micro-offline gains were substantial (2.69 ± 0.63 keypresses/s; T = 4.19, P < 0.001"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Early in learning a movement sequence, do the gains come during short rest breaks, and are they more than recovery from fatigue?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **7 distinct studies** (7 causal), `q2`–`q3`, 3 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Marlene Bönstrup 2020](https://doi.org/10.1038/s41539-020-0066-9) | q2 / q3 · causal · r2 | i? | this claim; [Micro-offline gains are inconsistent with a dominant contribution of latent motor slowing,](micro-offline-gains-support-consolidation-not-fatigue-recovery.md) (supports) |
+| [Kawasoe 2026](https://doi.org/10.1038/s41539-026-00407-9) | q3 · causal · r2 | i3 | this claim |
+| [Buch Ethan R. 2021](https://doi.org/10.1016/j.celrep.2021.109193) | q3 · causal · r1 | i? | this claim |
+| [Bönstrup M. 2019](https://doi.org/10.1016/j.cub.2019.02.049) | q3 · causal · r1 | i? | this claim |
+| [Emily Brooks 2024](https://doi.org/10.1038/s41539-024-00238-6) | q3 · causal · r2 | i3 | [Early learning of an implicit motor sequence is accounted for by micro-offline gains durin](implicit-sequence-micro-offline-gains.md) (supports) |
+| [Romain Quentin 2021](https://doi.org/10.1038/s41539-021-00093-9) | q3 · causal · r2 | i? | [General skill learning appears to occur during rest periods, but fatigue release cannot be](general-skill-learning-offline-fatigue-caveat.md) (qualifies) |
+| [Mohan W. Gupta and Timothy C. Rickard 2025](https://doi.org/10.1038/s41539-025-00386-3) | q3 · causal · r2 | i2 | [Trial-level reactive inhibition (progressively larger sequence RTs within trials) emerges ](trial-level-reactive-inhibition-finger-tapping.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

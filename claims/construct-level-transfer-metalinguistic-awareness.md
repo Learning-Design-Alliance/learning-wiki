@@ -42,6 +42,25 @@ Baseline MASEM model (Model 4, k = 188, N = 23,371) with nonverbal reasoning con
 
 > "L1 metalinguistic awareness significantly predicted their corresponding skill in L2 English: β = .168 (p = .005), β = .443 (p < .001), and β = .257 (p < .001), for OA, PA, and MA respectively"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do language and reading skills in the home language carry over to the school language?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **10 distinct studies** (4 associational, 2 quant-synthesis, 2 causal, 1 review, 1 design), `q1`–`q3`, 2 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Li 2026](https://doi.org/10.3102/00346543251390490) | q3 · quant-synthesis · r? | i? | this claim; [Only L1 phonological awareness shows a significant direct cross-over effect on L2 word rea](pa-only-direct-crossover-transfer-l2-word-reading.md) (qualifies) |
+| [Hoff 2013](https://doi.org/10.1037/a0027238) | q2 · review · r3 | i? | [Heritage-language phonological, morphological, and comprehension skills transfer to learni](heritage-language-skills-transfer-english-literacy.md) (supports) |
+| [Kittle 2024](https://doi.org/10.1007/s10648-024-09942-6) | q3 · quant-synthesis · r2 | i2 | [L1 decoding is positively related to English reading comprehension for Spanish- and Chines](l1-decoding-positive-relationship-english-comprehension.md) (supports) |
+| [Freel 2011](https://doi.org/10.4236/psych.2011.21003) | q2 · associational · r1 | i3 | [ASL proficiency correlates positively with English reading comprehension among deaf univer](asl-proficiency-correlates-reading-comprehension-deaf.md) (supports) |
+| [Goodrich J. Marc 2017](https://doi.org/10.1037/edu0000179) | q1 · associational · r2 | i? | [Spanish-speaking language-minority preschoolers show a common underlying proficiency for p](common-underlying-proficiency-phonological-awareness.md) (supports) |
+| Piper 2015 | q3 · causal · r2 | i? | [In the ToTAL trial, instruction in the mother tongue of Haitian Creole was associated with](haitian-creole-instruction-french-gains.md) (supports) |
+| Spanish MAP Reading Fluency Technical Report 2026 | q1 · design · r2 | i? | [Cross-linguistic transfer is skill-specific: phonological awareness and print concepts are](cross-linguistic-transfer-skill-specific.md) (qualifies) |
+| [Kim 2024](https://doi.org/10.1007/s11145-023-10508-1) | q3 · causal · r2 | i? | [Grade 2 Setswana literacy skill longitudinally predicted Grade 4 English reading skill onl](grade2-setswana-to-grade4-english-treatment-only.md) (qualifies) |
+| [Xin Kang 2021](https://doi.org/10.1038/s41539-021-00104-9) | q2 · associational · r2 | i? | [After controlling for nonlanguage factors, L1 predicts L2 and L2 predicts L3, but L1 does ](regression-language-associations-nonlanguage-controls.md) (qualifies) |
+| [Davison 2011](https://doi.org/10.1016/j.jcomdis.2011.02.003) | q3 · associational · r2 | i? | [Timing of English exposure moderates how vocabulary growth predicts reading: English vocab](timing-english-exposure-moderates-vocabulary-reading-effects.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

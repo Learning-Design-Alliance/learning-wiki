@@ -43,8 +43,9 @@ Regression discontinuity analysis of sixth-grade cohorts (1997-1999) near the Ju
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Chicago students who were promoted made larger achievement gains than retained students with a similar propensity for retention, in almost all grades, with third grade the notable exception](retention-associated-smaller-gains-than-promotion-chicago.md) — the general claim this finding bears on, with the studies behind it
 - [Fewer than 60 percent of retained third and sixth graders in 1998 and 1999 raised their test scores to the promotional cutoff even with an extra January chance to pass](retained-students-struggled-second-time-through-gate.md) — related
 - [Retained students struggled in their second time through the promotional policy, with only about half meeting cutoffs and eighth graders doing worst](retained-students-struggle-second-time-through.md) — related
 - [Only 43% of retained third graders and 47% of retained sixth graders met the test criteria by summer 1998 despite four chances, yet over two-thirds were promoted the next year largely due to waivers](retained-students-low-second-year-passing.md) — related

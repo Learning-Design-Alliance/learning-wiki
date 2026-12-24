@@ -43,8 +43,9 @@ Final-evaluation three-station OSCE with one history-taking station; each studen
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that role-playing exercises significantly enhanced students' 21st-century skills including communication, collaboration, and critical thinking](role-play-enhances-21st-century-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Role-play-trained medical students score significantly higher than control students on medical case records from the third real-patient interview onward, but not in the first two interviews](role-play-medical-records-significant-from-third-interview.md) — related
 - [Most role-play-group students report the activity improved their history-taking skills and confidence communicating with real patients](role-play-student-questionnaire-perceived-benefits.md) — related
 - [Role-play training shows no significant difference between groups in theoretical examination scores](role-play-no-significant-theory-exam-difference.md) — related

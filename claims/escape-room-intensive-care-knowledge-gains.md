@@ -45,6 +45,8 @@ In the same one-group pretest–posttest study, 61 nurses completed the research
 Problems in the article itself, found on checking this page against it: One printed statistic cannot be right: the post-training T-TAQ total is 149.77 ± 8.90 on a scale whose maximum is 150 (30 items scored 1 to 5), and the five post-training dimension scores add up to only about 144.
 
 ## Related Claims
+
+- [Reviewed studies, most of them single-group, report higher engagement, motivation, knowledge and confidence among medical students after educational escape rooms](er-engagement-motivation-knowledge-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Prior escape room game experience relates to knowledge and satisfaction but not teamwork attitudes](escape-room-experience-predicts-knowledge-satisfaction.md) — related
 - [Intensive care knowledge positively correlates with satisfaction (r = 0.705) after escape room training](knowledge-satisfaction-correlation-escape-room.md) — related
 - [T-TAQ total and all five dimension scores rose from pre-test to post-test after escape room training among ICU new nurses, in one group with no comparison group](escape-room-ttaq-teamwork-attitudes-icu-new-nurses.md) — related

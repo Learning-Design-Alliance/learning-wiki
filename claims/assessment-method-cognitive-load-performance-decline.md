@@ -64,6 +64,8 @@ Post-hoc pairwise ordering of the same repeated-measures experiment, in the Resu
 Problems in the article itself, found on checking this page against it: Sample figures disagree: 14 children recruited and one removed for motion, but "72.7% male (n = 8)" implies 11, and F(2, 26) implies 14.
 
 ## Related Claims
+
+- [In a study of 186 students, scores on two hands-on science tasks varied with the assessment method, and notebooks tracked direct observation most closely](methods-do-not-converge-science.md) — the general claim this finding bears on, with the studies behind it
 - [Cross-condition spelling accuracies correlate highly but non-perfectly, indicating shared and method-specific components of performance](spelling-condition-correlations-non-perfect.md) — related
 - [During mental search, proofreading preferentially engages dorsal frontoparietal working-memory and attention regions, whereas cloze dictation and multiple choice engage semantic-processing and memory-recognition regions](proofreading-fmri-working-memory-activation.md) — related
 - [Cloze dictation and multiple choice also elicit distinct brain patterns during mental search, with cloze dictation engaging word-monitoring regions and multiple choice engaging recognition and inhibition regions](cloze-versus-multiple-choice-fmri-patterns.md) — related

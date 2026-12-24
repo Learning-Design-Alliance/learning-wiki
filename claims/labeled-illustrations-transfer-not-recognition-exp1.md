@@ -50,6 +50,10 @@ Problems in the article itself, found on checking this page against it: The Expe
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](multimedia-principle-improves-learning.md) — the general claim this finding bears on, with the studies behind it
+
+- [Adding relevant pictures or graphics to text improves learning from it, with a small pooled effect on reading comprehension, though whether dual coding explains the benefit is disputed](dual-coding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Labeled illustrations shifted unknowledgeable college students' recall toward explanative information in Experiment 1](labeled-illustrations-explanative-recall-exp1.md) — related
 - [In Experiment 2, the labeled-illustrations group outperformed both control groups on problem-solving transfer but not on verbatim retention](labeled-illustrations-transfer-exp2.md) — related
 - [The positive effect of integrated illustrations depends on incorporating annotations (captions and labels) into the illustrations rather than on placing illustrations close to corresponding paragraphs](annotations-not-proximity-drive-illustration-benefit.md) — related

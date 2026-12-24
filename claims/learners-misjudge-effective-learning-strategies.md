@@ -118,9 +118,9 @@ A key boundary condition is that the misjudgment is strongest for judgments made
 
 ## Related Claims
 
-- [Self Assessment Accuracy Is Low Without Training](self-assessment-accuracy-is-low-without-training.md) — the general claim this finding bears on, with the studies behind it
+- [Students' self-assessments vary widely in accuracy, and studying modeled examples of self-assessment makes them more accurate](self-assessment-accuracy-is-low-without-training.md) — the general claim this finding bears on, with the studies behind it
 
-- [Learners underuse effective learning strategies such as spacing and retrieval practice](learners-underuse-effective-learning-strategies.md) — the general claim this finding bears on, with the studies behind it
+- [Most surveyed undergraduates say they test themselves, but many also reread and cram, about half do not space their study, and few quiz themselves in order to learn](learners-underuse-effective-learning-strategies.md) — the general claim this finding bears on, with the studies behind it
 
 - [Retrieval practice improves long-term retention.](retrieval-practice-improves-retention.md) — the generative strategy learners most often underestimate
 - [Spaced practice improves retention.](spaced-practice-improves-retention.md) — spacing feels harder than massing, so learners avoid it
@@ -161,7 +161,7 @@ A key boundary condition is that the misjudgment is strongest for judgments made
 - [Reach — which lever settings remain in force when the student is alone with AI — is the framework's organizing question](reach-organizing-question-unsupervised-ai-use.md) — related
 - [Strategies that reduce fluency and increase perceived difficulty (e.g., self-testing, spaced practice) often yield superior long-term learning, contrary to student beliefs](fluency-misleads-judgments-of-learning.md) — related
 - [Qualitative findings: students initially held inaccurate beliefs about strategy efficacy, and high effort from interleaved practice was misinterpreted as a sign of poor learning](effort-misinterpreted-as-poor-learning.md) — a narrower finding that bears on this claim
-- [Individual performance feedback leads to more long-term choices for retrieval practice than general instruction on its benefits](performance-feedback-retrieval-practice-choices.md) — related
+- [Individual performance feedback leads to more long-term choices for retrieval practice than general instruction on its benefits](individual-feedback-superior-to-general-instruction-long-term.md) — related
 - [Students make substantial use of worked examples during self-regulated learning, but task selection patterns differ across studies and between high- and low-scoring students](task-selection-patterns-examples-practice-problems.md) — related
 - [Generative activities improve students' monitoring accuracy but not their actual learning after restudy](generative-activities-improve-monitoring-not-restudy-learning.md) — related
 - [Ineffective learning strategies show substantially higher habit strength than effective strategies in a proof-of-concept survey](ineffective-strategies-higher-habit-strength.md) — related

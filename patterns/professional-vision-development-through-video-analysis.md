@@ -92,6 +92,14 @@ Ask for three facts when the brief omits them: **what is to be noticed** (which 
 | Learners cannot be recorded or show footage | Use peers' or provided footage for Transfer and state what that substitutes for | untested proposal |
 | A large cohort in a `classroom` | Do Compare in pairs and collect written rankings with reasons; use the instructor's time on Diagnose feedback | untested proposal |
 
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do teachers learn to notice and interpret classroom events better by analysing video?* [Preservice teachers who used a video-based virtual learning environment gained more in multiperspective professional vision of classroom management and instructional support than a non-randomised, untreated control group](../claims/vle-improves-multiperspective-professional-vision.md) [+M]
+- *Do experienced teachers see more in a classroom than beginners do?* [Expert teachers interpret complex classroom phenomena more accurately and fluidly than novices and postulants](../claims/expert-teachers-interpret-classroom-phenomena-better.md) [+M]
+- *Does adding models, prompts, worked examples or annotation to video analysis improve what teachers learn from it?* [Adding modeling videos and prompts during video analysis does not improve posttest or follow-up professional vision outcomes beyond the basic VLE](../claims/modeling-videos-prompts-no-additional-vision-gains.md) [-M]
+
 ## Elements and limits
 
 Phase elements: [Conceptual Overviews](../elements/conceptual-overviews.md), [Worked Examples](../elements/worked-examples.md), [Comparing Cases](../elements/comparing-cases.md), [Knowledge Synthesis](../elements/knowledge-synthesis.md) and [Video-Based Reflection](../elements/video-based-reflection.md). Diagnose has no element page yet. Related: [GSA coding forms and teaching-behavior profiles](../elements/gsa-coding-forms-teaching-profiles.md), [video-based lesson-debrief cycles with teacher teams](../elements/video-based-lesson-debrief-cycles-teams.md) and [Reflection](../elements/reflection.md). Principles: [Video Replay Analysis](../principles/video-replay-analysis.md), [Modeling](../principles/modeling.md) and [Reflection](../principles/reflection.md).

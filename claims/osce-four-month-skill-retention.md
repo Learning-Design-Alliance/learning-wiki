@@ -43,8 +43,9 @@ Five-station OSCE (25 min, scored 0–10, pass at 5) administered four months po
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Retention at performance benchmarks is mixed: about 85% of participants maintained benchmarks at 12 months in two studies, while only 54.5% did in another](benchmark-retention-mixed-at-12-months.md) — the general claim this finding bears on, with the studies behind it
 - [Residents performed neonatal resuscitation at a high level on the NRP megacode checklist after team-based simulation](high-megacode-performance-scores.md) — related
 - [Providers' hands-on resuscitation skills (OSCE B) scores declined significantly from immediately post-training to 4 and 9 months after training in one uncontrolled pre-post study](osce-b-skills-decline-after-training.md) — reports the opposite
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — a broader claim this one bears on

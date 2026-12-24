@@ -43,7 +43,8 @@ Same randomized geography experiment with 50 undergraduates; the article reports
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Review scheduled by a model of each student's memory improved end-of-semester retention in a middle-school language course more than massed or uniformly spaced review of the same duration](personalized-spaced-review-improves-course-retention.md) — the general claim this finding bears on, with the studies behind it
 - [ARTS's efficiency advantage over the Atkinson algorithm persists at one-week delayed post-test](arts-efficiency-advantage-persists-delayed-test.md) — related
 - [Undergraduates learning African country locations gained more per practice trial when items were spaced by both accuracy and response time than under Atkinson's (1972) accuracy-based scheduling, immediately and a week later](arts-greater-trial-efficiency-than-atkinson.md) — related

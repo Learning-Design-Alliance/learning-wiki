@@ -64,7 +64,7 @@ Zimmerman provides a robust theoretical framework for self-regulated learning (S
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*For a learner new to the task, should the goal name the process or the result, and how near should it be?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **5 distinct studies** (2 causal, 1 theoretical, 1 review, 1 associational), `q2`–`q3`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*For a learner new to the task, should the goal name the process or the result, and how near should it be?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **8 distinct studies** (5 causal, 1 theoretical, 1 review, 1 associational), `q1`–`q3`, 1 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -73,6 +73,9 @@ Zimmerman provides a robust theoretical framework for self-regulated learning (S
 | Schunk 1996 | q2 · review · r2 | i? | [Proximal goals and ability attributional feedback for early learning raise self-efficacy m](proximal-goals-feedback-peer-models-build-learning-efficacy.md) (supports) |
 | Jain et al. 2007 | q3 · causal · r2 | i? | [Proximal goals and ability attributional feedback for early learning raise self-efficacy m](proximal-goals-feedback-peer-models-build-learning-efficacy.md) (supports) |
 | [Yongliang Wang & Yaobo Wang 2026](https://doi.org/10.1057/s41599-026-07636-8) | q2 · associational · r2 | i? | [Mastery-approach, performance-approach, and performance-avoidance goals positively predict](goal-orientations-predict-engagement-ai-efl.md) (qualifies) |
+| [Tsuda 2026](https://doi.org/10.1038/s41539-026-00444-4) | q3 · causal · r2 | i? | [Pre-post performance improvement with the robot was credibly lower in the control and outc](pre-post-with-robot-negative-control-outcome.md) (supports); [Goal condition showed no credible effects on post-test performance, robot-specific self-ef](goal-condition-null-on-performance-and-other-outcomes.md) (counts against) |
+| [Kitsantas 2025](https://doi.org/10.1007/s10648-025-10052-0) | q1 · causal · r? | i? | [The tribute reports that process and transitional goals could outperform outcome goals in ](process-transitional-goals-outperform-outcome-goals-dart-throwing.md) (supports) |
+| [Shokri 2025](https://doi.org/10.1038/s41598-025-31819-z) | q2 · causal · r2 | i2 | [Novices given only process goals did not score significantly higher than novices without g](process-goals-alone-no-significant-retention-advantage-soccer-pass-novices.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -87,7 +90,7 @@ This suggests that instructional design for novices should prioritize "how-to" g
 
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — the general claim this finding bears on, with the studies behind it
 
-- [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
 
 - [In a randomized trial of SRL interventions in an online mathematics preparation course, group and time interacted significantly on SRL knowledge, self-efficacy and the SRL overall score, with Group TDP (training + diary + peer feedback) showing the most prominent gains](srl-web-training-peer-feedback-group-by-time-interaction-online-math-prep.md) — the general claim this finding bears on, with the studies behind it
 - [Specific, difficult goals lead to higher performance than easy or vague "do your best" goals.](specific-difficult-goals-lead-to-higher-performance.md)

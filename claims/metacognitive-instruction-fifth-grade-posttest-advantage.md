@@ -63,8 +63,9 @@ T-test comparison of fifth-grade groups: pre-test groups were equivalent (p=0.51
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement](metacognitive-strategies-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Learners benefited more from metacognitive instruction on complex, multi-operation and linguistically inconsistent word problems than on simple one-operation problems](metacognitive-instruction-benefits-complex-problems.md) — a narrower finding that bears on this claim
 - [Metacognitive instruction showed no statistically significant post-test advantage for third graders, whose groups differed at pre-test](metacognitive-instruction-third-grade-null-result.md) — related
 - [Tenth graders in a class taught simple harmonic motion with problem-solving based self-regulated learning scored higher on the essay post-test than a Discovery Learning class, which the authors read as an effect on metacognitive ability](srl-problem-solving-metacognitive-effect.md) — a narrower finding that bears on this claim

@@ -45,6 +45,8 @@ Preregistered randomized controlled trial with 43 typically developing French-sp
 Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
+
+- [Behavioral parent training improves parenting behaviors, by more in parents' own ratings (SMD 0.70) than in observations (0.41)](behavioral-parent-training-parenting-behaviors-smd-070.md) — the general claim this finding bears on, with the studies behind it
 - [Both parental metacognitive talk gains and child metacognition gains are maintained at six-month follow-up](metacognitive-talk-effects-maintained-six-months.md) — possibly the same claim (merge candidate)
 - [Increases in parental metacognitive talk during play transfer to parent–child reminiscence conversations](metacognitive-talk-transfer-to-reminiscence.md) — related
 - [Enhancing parental metacognitive talk improves toddlers' early metacognition measured via eye-tracking](parental-talk-improves-toddler-metacognition.md) — related

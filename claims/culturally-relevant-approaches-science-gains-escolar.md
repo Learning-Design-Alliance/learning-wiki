@@ -43,7 +43,8 @@ The review reports the ESCOLAR Collaborative Online Learning Curriculum study (T
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A 1993 case-study paper on culturally aware teachers asserts, without data of its own, that instruction incorporating students' life experiences, language and skills improves academic performance](incorporating-home-culture-improves-academic-performance.md) — the general claim this finding bears on, with the studies behind it
 - [In Railside's detracked, Complex Instruction classrooms, students from diverse racial and ethnic backgrounds pursued higher-level math courses and greater interest over five years](railside-detracked-multidimensional-classroom-outcomes.md) — related
 - [A constructivist, process-oriented syllabus was suggested to be more effective than a knowledge-based approach for cross-cultural learning (Wright, 2000, as reported)](constructivist-syllabus-beats-knowledge-based-culture-teaching.md) — related

@@ -58,7 +58,7 @@ Reassessment leverages the testing effect a second time: the initial response fu
 - [Reassessment and relearning information improves assessment of student long-term knowledge in mathematics](../claims/reassessment-relearning-improves-long-term-assessment.md) [+M] — attached 2026-12-10 from Wang et al. (2014), which proposed "Automatic reassessment and relearning system in a mathematics intelligent tutoring system"; tests this page's relationship.
 
 ## The evidence by question
-- *Does discussing a committed answer with peers improve a later individual answer on a new question?* [Peer Discussion Improves Conceptual Understanding](../claims/peer-discussion-improves-conceptual-understanding.md) [+M]
+- *Does discussing a committed answer with peers improve a later individual answer on a new question?* [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](../claims/peer-discussion-improves-conceptual-understanding.md) [+M]
 - *Which errors to correct first: are errors made with high confidence corrected more durably than low-confidence ones?* [High-confidence errors are more likely than low-confidence errors to be corrected on a later test after feedback.](../claims/high-confidence-errors-improve-retention.md) [+M]
 
 ## Related Elements

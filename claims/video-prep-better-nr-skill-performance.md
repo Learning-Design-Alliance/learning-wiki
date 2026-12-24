@@ -44,8 +44,9 @@ Between-group comparison in a mixed quasi-experimental study of final-year medic
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Pre-class videos, whether filmed from a first-person or side view, raise pre-training checklist scores in ultrasound-guided CVC compared with no video](pre-class-video-higher-pre-training-checklist-cvc.md) — the general claim this finding bears on, with the studies behind it
 - [After a flipped newborn resuscitation skills lab, the gain in procedural knowledge reached statistical significance only in the group that prepared with demonstration videos, not in the text-and-image group](pk-gain-significant-only-video-group.md) — related
 - [Nearly twice as many students in the video-preparation group reported feeling extremely confident in handling a newborn delivery after the flipped skills lab](video-group-higher-delivery-confidence.md) — related
 - [Both the video-preparation and text-and-image groups showed statistically significant conceptual knowledge gains with moderate effect sizes after the flipped newborn resuscitation skills lab](both-groups-ck-gains-flipped-skills-lab.md) — related

@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: mixed
 newest_evidence: 2024
-source_checked: 2026-12-24
 sources:
   - id: chen-tu-2024
     resource: "https://doi.org/10.1371/journal.pone.0314017"
@@ -60,7 +59,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies (5 entries) · 3 quant-synthesis `r1`–`r3`, 1 associational `r1` · `q2`–`q3` · `i3` large
-> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 5 of 5 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · 4 of 5 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The PBL group obtained a significantly better final exam grade (79.86±1.38) than the LBL group (68.1±1.76) in the trial. [→ Chen Tu 2024](#chen-tu-2024)
@@ -77,7 +76,7 @@ Chen Tu, Zhao Yi-Jing, Huang Feng-Qing, Liu Qun, Li Ying, Alolga Raphael N., Zha
 
 `q3 · i?` · `quant-synthesis · r2`
 
-Randomized controlled trial of 57 pharmacy students (PBL n = 28, LBL n = 29) with a theoretical examination scored on a percentage basis; the article reports the printed means and a significant difference with no effect size.
+Randomized controlled trial of 57 pharmacy students (PBL n = 28, LBL n = 29) with a theoretical examination scored on a percentage basis. The authors say the score also included a mark for performance in class, which was higher in the PBL group, and offer this as a possible reason the trial and the meta-analysis disagree. The article reports the printed means and a significant difference with no effect size.
 
 > "Furthermore, the PBL group obtained a significantly better final exam grade (79.86 ± 1.38) compared to the LBL group (68.1 ± 1.76)."
 
@@ -128,6 +127,12 @@ Problems in the article itself, found on checking this page against it: Table 2'
 Two earlier meta-analyses found better examination results with problem-based learning in pharmacy courses, while the 2024 meta-analysis found no significant difference in final examination scores. They share trials, use different inclusion rules (the 2024 review took randomised trials only) and pool different examinations, so they are not independent votes. A difference in statistical significance is also not proof that the effects differ in size. In one British cohort grades were lower in the problem-based module, but the modules taught different content.
 
 ## Related Claims
+
+- [Four meta-analyses, all carried out in China, found PBL more effective than lecture-based learning for knowledge and other skills](chinese-meta-analyses-favor-pbl.md) — the general claim this finding bears on, with the studies behind it
+
+- [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](pbl-overall-effect-modest-large-heterogeneity.md) — the general claim this finding bears on, with the studies behind it
+
+- [Eight new teaching methods (PBL + CBL, PBL + CP, CBL + WeChat, PBL + WeChat, TBL, PBL, PBL + EBM, CBL) each significantly outperform LBL on residents' theoretical scores](new-methods-outperform-lbl-theoretical-scores.md) — the general claim this finding bears on, with the studies behind it
 - [In Chinese neurology training, CBL, PBL, TBL, FCM and EBM each significantly improve theoretical exam scores compared with lecture-based learning](nma-modern-methods-beat-lbl-theoretical-neurology.md) — reports the opposite
 - [PBL significantly improves clinical skill scores compared with lecture-based learning in medical education](pbl-improves-clinical-skill-scores-versus-lbl.md) — related
 - [3D + PBL improves theoretical scores in orthopedic education](3d-pbl-improves-theoretical-scores-orthopedics.md) — related

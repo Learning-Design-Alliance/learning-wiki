@@ -25,7 +25,7 @@ sources:
 # Competency-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 80 claims (32 for, 41 mixed, 7 against) · 110 studies (46 causal, 20 quant-synthesis, 13 associational, 10 review, 8 design, 7 qualitative, 6 theoretical), `q1`–`q4` · 28 of 110 report an effect size · 56 claims rest on one study
+> **Evidence** · 82 claims (34 for, 41 mixed, 7 against) · 114 studies (47 causal, 21 quant-synthesis, 13 associational, 12 review, 8 design, 7 qualitative, 6 theoretical), `q1`–`q4` · 29 of 114 report an effect size · 56 claims rest on one study
 
 ## Description and scope
 
@@ -117,7 +117,7 @@ Ask for four facts when the brief omits them: **how far learners' pace may vary 
 ## The evidence by question
 
 - *Does a competency-based programme, taken as a whole, raise completion and achievement over a time-based one?* [Gatekeeper course completion rates were slightly lower for CBE participants than for comparison students, and credential completion differences varied by college](../claims/cbe-gatekeeper-completion-lower-than-comparison.md) [-W]
-- *Which variant: how high a criterion, group-paced or self-paced, and measured how?* [Mastery learning effects are larger with a higher mastery standard, group-based pacing, local tests, and less feedback for the comparison group](../claims/mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) [~M]
+- *Which variant: how high a criterion, group-paced or self-paced, and measured how?* [Across studies, larger mastery learning effects go with group pacing, higher standards and locally made tests, but one trial found no effect of the standard](../claims/mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) [~M]
 - *Does a pass on the check mean what the criterion says: are the items, cut scores and raters dependable?* [Criterion-referenced tests require empirically-based construct validation studies](../claims/criterion-referenced-tests-need-construct-validation.md) [~W]; [Raters differed significantly in severity/leniency](../claims/raters-differed-severity-mfrm.md) [~M]; [Teacher licensure exams disproportionately fail candidates of colour and have not been found to consistently predict teaching effectiveness](../claims/licensure-exams-disparate-fail-rates-no-effectiveness-prediction.md) [-M]
 - *Do criterion-gated gains last, and for whom?* [Mastery learning gains persist at follow-up about eight weeks after instruction](../claims/mastery-learning-gains-persist-at-follow-up.md) [+M]; [Mastery learning effects are larger for lower-aptitude students](../claims/mastery-learning-effects-larger-for-lower-aptitude-students.md) [~M]. The wiki has no claim following a competency-based programme's graduates into later study or work against a comparison group.
 - *How many learners in an online competency-based programme complete, and how fast?* [35 percent of participants completed a programme of study](../claims/cbe-participants-completion-employment-wages.md) [~M]; [completers averaged under two terms to a first certification course and about four to a credential](../claims/cbe-fast-completion-two-terms-certification-four-terms-credentials.md) [~M]
@@ -126,6 +126,12 @@ Ask for four facts when the brief omits them: **how far learners' pace may vary 
 - *Does simulation or AI role-play practice with a mastery standard raise a rated performance?* [Simulation-based education with deliberate practice improves clinical skill acquisition](../claims/simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) [+M]; [Multi-agent AI standardised-patient training improved OSCE-aligned scores](../claims/ma-scaffolding-improves-osce-exam-score.md) [+M]
 - *Can an AI score competency evidence as well as a person?* [An LLM assessor rated clinical communication with agreement comparable to individual human raters](../claims/llm-assessor-agrees-with-human-raters-3e.md) [~M]. One validation on one rubric; the wiki has no claim comparing advancement decisions made by AI with those made by people.
 - *Should prior experience earn credit?* The wiki has no claim on credit for prior learning or prior-learning assessment; the placement probe in the sequence above is the untested proposal in its place.
+- *Does training to a fixed standard before moving on beat ordinary training of the same skill, in the lab and with patients?* [A meta-analysis of 12 medical simulation studies found proficiency-based progression training reduces procedural errors by 60%, procedure time by 15%, and increases correctly executed steps by 47% versus conventional simulation](../claims/pbp-meta-analysis-errors-time-steps.md) [+M]
+- *Does a skill once passed at the standard last without further practice?* [Skills decay over time: twelve level-3 studies fail to find lasting effects and reviewed studies show a predominant decrease in skills](../claims/procedural-skills-decay-after-cbe.md) [~M]
+- *Does giving college students a coach or closer advising help them stay enrolled and finish?* [Comprehensive, integrated advising interventions improve progression, academic achievement, and postsecondary degree attainment for postsecondary students](../claims/comprehensive-integrated-advising-improves-persistence-and-degree-attainment.md) [+M]
+- *Does building self-regulation support (planning, if-then plans, self-checks) into an online course improve learning and completion?* [In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning outcomes in online and blended environments](../claims/srl-interventions-moderate-effect-online-blended.md) [+M]
+- *Does making progress depend on reaching a unit criterion, with correction and a recheck, raise examination performance over conventional pacing?* [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](../claims/mastery-learning-improves-outcomes.md) [+M]
+- *Does feedback from a teacher improve work and later test scores more than feedback from an AI model?* [In one small programming course, instructor feedback improved lab scores more than AI feedback; trials in other subjects find a teacher advantage on some outcomes and equivalence on others](../claims/instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) [~M]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -188,10 +194,10 @@ This pattern is scoped to a course organised around a competency map with criter
 - [The ELA placement test was most precise for students whose scores would place them into developmental courses, with precision declining above the 40th percentile](../claims/cmi-ela-test-precision-declines-above-40th-percentile.md) [~W]
 - [Teachers viewed district pacing calendars and standardized assessments as impediments when they pressured rushing through material regardless of mastery](../claims/pacing-calendars-standardized-assessments-impediments.md) [~W]
 - [Self-paced mastery programs (PSI) tend to have lower college course completion than conventional classes, a gap that did not explain their examination advantage in a meta-analysis](../claims/self-paced-mastery-programs-reduce-college-course-completion.md) [-M]
-- [El uso de IA para evaluaciones basadas en competencias no es actualmente la mejor práctica](../claims/ai-assessment-not-best-practice-microcredentials.md) [~W]
+- [El uso de IA para evaluaciones basadas en competencias no es actualmente la mejor práctica](../claims/ai-not-best-practice-competency-based-assessment.md) [~W]
 - [Competency-focused internships improved the depth, clarity, and practicality of principal preparation internships compared with hour-accumulation models](../claims/competency-focused-internships-improved-experience.md) [+W]
 - [The age-graded system was built on an assumption of uniform progress that a substantial number of students never met, creating organizational deviants and stigma](../claims/age-graded-system-uniform-progress-assumption.md) [+W]
-- [Competency-based progression simulation combined with e-learning yields higher communication competence than e-learning alone or standard simulation](../claims/competency-based-progression-simulation-communication.md) [+W]
+- [Competency-based progression simulation combined with e-learning yields higher communication competence than e-learning alone or standard simulation](../claims/pbp-simulation-higher-isbar-proficiency-than-e-learning-or-standard-simulation.md) [+W]
 - [Surgical societies outlined RAS curricula featuring proficiency-based progression, modular intraoperative training, and objective assessment.](../claims/surgical-societies-ras-curricula-proficiency-modular-objective.md) [+W]
 - [Three of eight reviewed studies found no significant exam-score difference between open-book and closed-book exams, although the pooled result favored open-book exams](../claims/narrative-mixed-results-three-studies-no-difference.md) [~M]
 - [Completion of a dVSS proficiency-based curriculum was associated with significant improvement in RO-SCORE across all domains and significant reduction in NASA-TLX workload](../claims/gerull-curriculum-improved-roscore-reduced-workload.md) [+W]
@@ -274,7 +280,7 @@ Competency-Based Learning is a pattern that organizes progression around demonst
 ### Claims
 
 - [Self-monitoring improves self-regulation and supports better learning decisions.](../claims/self-monitoring-improves-self-regulation.md) [+M]
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M]
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M]
 
 ## Design
 

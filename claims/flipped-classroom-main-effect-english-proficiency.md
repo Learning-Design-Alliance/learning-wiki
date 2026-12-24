@@ -44,8 +44,9 @@ Two-way ANOVA of IELTS post-test scores in a 2×2 quasi-experiment with 120 firs
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped language classrooms show a large overall positive effect on language learning outcomes in higher education compared with non-flipped instruction](flipped-language-classrooms-large-overall-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Urban pre-service teachers achieved significantly higher English proficiency than rural peers overall](educational-background-main-effect-english-proficiency.md) — related
 - [Urban pre-service teachers significantly outperformed their urban peers in the traditional classroom under the flipped approach, while rural pre-service teachers showed no significant difference between approaches](urban-benefit-flipped-rural-no-difference.md) — related
 - [Urban pre-service teachers significantly outperformed rural classmates in the flipped classroom, but no significant urban–rural difference emerged in the traditional classroom](urban-rural-gap-flipped-not-traditional.md) — related

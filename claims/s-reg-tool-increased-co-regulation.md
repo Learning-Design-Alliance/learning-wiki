@@ -43,8 +43,11 @@ The review reports the S-Reg tool study attributed to Järvenoja et al. (2017), 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Co-regulation and socially shared regulation occur rarely in synchronous online collaborative learning](corl-ssrl-rare-synchronous-cscl.md) — the general claim this finding bears on, with the studies behind it
+
+- [Visualizing group awareness information strongly impacts dyads' joint regulation of the collaborative process](group-awareness-visualization-impacts-joint-regulation.md) — the general claim this finding bears on, with the studies behind it
 - [Temporal phases of co-regulation matter: prolonged early planning to establish shared goals and common ground facilitates co-regulation and collaboration in later phases](temporal-phases-prolonged-early-planning-facilitates-later-co-regulation.md) — related
 - [In-situ analysis of challenge episodes reveals a wide range of cognitive, motivational, emotional, and socially oriented micro-level challenges in collaborative learning](challenge-episodes-reveal-micro-level-challenges.md) — related
 - [Students tended to ignore adaptive prompts while collaborating, motivating socially sensitive or implicit support](students-ignore-adaptive-prompts-collaborating.md) — related

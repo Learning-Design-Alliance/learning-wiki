@@ -43,7 +43,8 @@ Multiple-choice quiz before and after the fall semester on the content of five l
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Integrated instruction significantly improves content knowledge of taught science and social studies material (g = 0.89), but not on standardized knowledge measures](integrated-instruction-content-knowledge-g-089.md) — the general claim this finding bears on, with the studies behind it
 - [Self-selected student teams on a co-instructed multidisciplinary capstone project received higher project grades from their own instructors than single-discipline teams in four of five courses](co-instructed-capstone-outperformed-traditional-4-of-5.md) — related
 - [Students on a co-instructed multidisciplinary capstone did not report reliably larger gains in communication, teamwork or understanding of other disciplines than classmates on single-discipline projects](no-self-assessed-gain-differences.md) — related

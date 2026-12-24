@@ -45,8 +45,9 @@ Group-comparison results from the second-stage growth curve models contrasting H
 
 ## Discussion
 
-
 ## Related Claims
+
+- [L1 orthographic, phonological, and morphological awareness each significantly predict the corresponding L2 skill (construct-level transfer facilitation), with PA showing the largest path coefficient](construct-level-transfer-metalinguistic-awareness.md) — the general claim this finding bears on, with the studies behind it
 - [Bilingual children's English and Spanish receptive vocabulary and oral comprehension both increased across two years of Head Start, with group advantages in the language of prior exposure](receptive-language-growth-head-start-both-languages.md) — related
 - [Growth in Spanish receptive language during Head Start predicts first-grade English letter-word identification and passage comprehension, with timing-of-exposure group differences for Spanish vocabulary](spanish-language-growth-predicts-english-reading-cross-language.md) — related
 - [Growth in bilingual preschoolers' English receptive vocabulary and oral comprehension during Head Start positively predicts first-grade English letter-word identification and passage comprehension](english-receptive-language-growth-predicts-english-reading-first-grade.md) — related

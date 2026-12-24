@@ -44,8 +44,9 @@ Adjusted analysis from the same RCT (10 simulation vs 9 control trainees) using 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review of simulation-based laparoscopic training argues it has the potential to increase patient safety, citing fewer operating-room errors by trained residents](simulation-training-contributes-to-patient-safety.md) — the general claim this finding bears on, with the studies behind it
 - [The authors of a small randomized trial attribute fewer major surgical errors after simulator training to guided deliberate practice, an explanation the trial did not test](guided-deliberate-practice-explanation-error-reduction.md) — related
 - [The simulation-based curriculum showed no statistically significant reduction in minor errors compared with conventional training](simulation-training-minor-errors-not-significant.md) — related
 - [Novice surgeons trained with the VR simulation-based curriculum committed fewer total errors across their first 20 tunnel-construction procedures than conventionally trained surgeons, though the group effect was not statistically significant for total errors](vr-simulation-curriculum-fewer-total-errors-msics.md) — related

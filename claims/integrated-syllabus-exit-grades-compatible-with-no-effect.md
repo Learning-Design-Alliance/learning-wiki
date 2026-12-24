@@ -42,8 +42,9 @@ Exploratory quasi-experimental pilot with intact parallel groups taught with an 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [An article on STEAM teaching cites, through another paper, a meta-analysis of 30 studies (Hartzler, 2000) as evidence that integrated instruction raises student achievement, and gives no effect size](hartzler-2000-meta-analysis-integrated-instruction-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Both experimental and control groups improved from entry to exit, and the group × time interaction (OR = 1.33) has intervals including 1 under all design-effect adjustments](both-arms-improved-interaction-not-significant.md) — related
 - [BCIRC has potentially positive effects on reading achievement for Spanish-speaking English language learners (effect size 0.61, not statistically significant after clustering correction)](bcirc-potentially-positive-reading-achievement.md) — related
 - [In a virtual-gallery philosophy course with an AI mediator, 80% of participating first-year students achieved a good or excellent grade on the final test, significantly above an assumed 50% chance baseline](virtual-gallery-ai-mediator-80-percent-good-excellent-grades.md) — related

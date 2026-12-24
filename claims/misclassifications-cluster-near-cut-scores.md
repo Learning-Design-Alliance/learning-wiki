@@ -45,8 +45,9 @@ Histogram analysis (Fig. 9) of the difference between item scores and nearest cu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [DC estimates tend to be lowest when the cut score is set at the peak of the score distribution, where inconsistent decisions are most likely](dc-lowest-at-score-distribution-peak.md) — the general claim this finding bears on, with the studies behind it
 - [Feeding ALEKS assessment state to an RNN classifier yields a large boost in placement accuracy over the assessment alone at early stopping points](rnn-boost-over-aleks-alone-early-stopping.md) — related
 - [Cut scores for transfer-level mathematics placement vary considerably across California community colleges, sending mixed signals about college readiness](cut-score-variation-mixed-readiness-signals.md) — related
 - [Passing the college algebra placement test near the cut-off and enrolling in dual enrollment college algebra was associated with a 16 percent higher likelihood of going to college](dual-enrollment-college-algebra-16-percent-college-enrollment.md) — related

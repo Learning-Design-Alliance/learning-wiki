@@ -22,7 +22,7 @@ A four-station, continuing-case assessment developed for first-year nursing stud
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Jigsaw Technique education did not produce significantly higher diabetic foot risk-assessment knowledge than traditional teaching on a CORE examination](../claims/jigsaw-no-knowledge-gain-core.md) [+M]
+- [Jigsaw Technique education did not produce significantly higher diabetic foot risk-assessment knowledge than traditional teaching on a CORE examination](../claims/jigsaw-core-knowledge-null.md) [+M]
 
 ## Related Products and Programmes
 -

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Spacing study opportunities impairs short-term performance but enhances long-term retention of verbal material, including complex materials
-description: Spacing study opportunities impairs short-term performance but enhances long-term retention of verbal material, including complex materials
+title: "Spaced study of word pairs gives about the same immediate performance as massed study but better recall a week later"
+description: "Spaced study of word pairs gives about the same immediate performance as massed study but better recall a week later"
 id: spacing-effect-learning-performance-dissociation
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# Spacing study opportunities impairs short-term performance but enhances long-term retention of verbal material, including complex materials
+# Spaced study of word pairs gives about the same immediate performance as massed study but better recall a week later
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
@@ -59,6 +59,22 @@ Nicholas C. Soderstrom and Robert A. Bjork. (2015). Learning Versus Performance:
 Narrative review of Balota, Duchek, and Paullin (1989), a continuous cued-recall study with younger adults ages 18–25 and older adults ages 61–76 studying paired associates under massed or spaced schedules, tested after 2 or 20 intervening items.
 
 > "both age groups exhibited a spacing-by-retention-interval interaction— that is, short-term retention (i.e., performance) favored the massed items, whereas long-term retention (i.e., learning) favored the spaced items (Balota, Duchek, & Paullin, 1989)."
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does spacing make practice itself go worse even though it helps later?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (4 causal, 2 review, 1 quant-synthesis), `q2`–`q3`, 2 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Soderstrom 2015](https://doi.org/10.1177/1745691615569000) | q2 · review · r2 | i? | this claim |
+| [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 · review · r3 | i? | [Spaced retrieval practice produced better final retention than massed retrieval in laborat](spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall.md) (supports) |
+| [Lyle et al. 2022](https://doi.org/10.1007/s10648-022-09677-2) | q3 · causal · r2 | i1 · small effect, Hedges’ g = 0.32; i2 | [Spaced retrieval practice produced better final retention than massed retrieval in laborat](spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall.md) (supports); [Spaced quizzing reduces overall performance on calculus practice quizzes relative to masse](spacing-reduces-quiz-practice-performance.md) (supports); [The spacing-induced practice decrement is confined to the first two quiz questions, with n](spacing-decrement-limited-to-first-two-questions.md) (qualifies) |
+| [Bego et al. 2024](https://doi.org/10.1186/s40594-024-00468-5) | q3 · causal · r2 | i0 · Hedges’ g from −0.17 to 0.25 by course, below 0.2 in size in six of eight | [Spaced retrieval practice produced better final retention than massed retrieval in laborat](spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall.md) (supports) |
+| [Philip I. Pavlik Jr. 2005](https://doi.org/10.1207/s15516709cog0000_14) | q3 · causal · r2 | i? | [Performance during initial learning was significantly worse with wider spacing, and no ser](wider-spacing-lowers-in-session-performance-no-serial-position.md) (supports) |
+| [Pashler 2003](https://doi.org/10.1037/0278-7393.29.6.1051) | q3 · causal · r2 | i? | [Longer lags between feedback tests significantly improve recall on a delayed final test, g](longer-lags-improve-delayed-final-test-recall.md) (supports) |
+| [Cepeda 2006](https://doi.org/10.1037/0033-2909.132.3.354) | q2 · quant-synthesis · r2 | i? | [The spacing benefit holds even at very short retention intervals, contradicting the Peters](spacing-benefit-short-retention-no-peterson-paradox.md) (counts against) |
+<!-- synthesis:end -->
 
 ## Discussion
 

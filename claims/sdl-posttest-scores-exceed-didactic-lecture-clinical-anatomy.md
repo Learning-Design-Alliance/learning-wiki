@@ -66,6 +66,8 @@ On day 2 the batches crossed over: "MBBS Batch A (n = 62), SDL was 7.66 ± 0.95"
 Problems in the article itself, found on checking this page against it: Printed statistics are unreliable: P = 0.0009 for 7.13±1.23 vs 7.43±0.75 (n = 62 each) should be about .10; paired t-tests are named for comparisons of different batches; the demographic table lists groups of 30, not 62, with implausible weight SDs (1.6-1.9 kg).
 
 ## Related Claims
+
+- [In a meta-analysis of 14 studies, medical students taught with self-directed learning had slightly higher mean exam scores than those taught didactically, with results varying widely between studies](sdl-outperforms-tdl-exam-scores-medical-education.md) — the general claim this finding bears on, with the studies behind it
 - [Four weeks after instruction, medical students taught by self-directed learning scored higher on retention MCQs than students taught by didactic lecture](sdl-four-week-retention-exceeds-didactic-lecture.md) — related
 - [First-year medical students reported broad interest in monthly, workshop-style anatomy review sessions using MCQ-format questions](student-interest-monthly-workshop-mcq-format.md) — related
 - [Understanding and knowledge retention is the same for basic-science topics taught by PBL and by lectures among Nepalese medical students](pbl-lecture-equal-retention-basic-science-nepal.md) — reports the opposite

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics understanding than a conventionally taught group, but not five weeks after it stopped"
-description: "Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics understanding than a conventionally taught group, but not five weeks after it stopped"
+title: "In one trial, Grade 11 students taught with Teams-Games-Tournament score higher in mathematics understanding after five weeks than a conventionally taught group"
+description: "In one trial, Grade 11 students taught with Teams-Games-Tournament score higher in mathematics understanding after five weeks than a conventionally taught group"
 id: tgt-improves-mathematics-understanding
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-24
 sources:
   - id: veloo-2016
     resource: "https://eric.ed.gov/?id=EJ1134733"
@@ -37,11 +36,11 @@ sources:
     rigour: 1
 ---
 
-# Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics understanding than a conventionally taught group, but not five weeks after it stopped
+# In one trial, Grade 11 students taught with Teams-Games-Tournament score higher in mathematics understanding after five weeks than a conventionally taught group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q3`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` There was a significant interaction between group type (experimental vs control) and time period on mathematics understanding, partial eta squared = 0.28: the groups differed after the lessons but not five weeks later. [→ Veloo 2016](#veloo-2016)
@@ -80,10 +79,27 @@ Descriptive means from Table 3 for the post-test 1 mathematics understanding sco
 
 > "Figure 2 shows that the post 1 mathematics understanding score for the experimental group (14.53) is higher than the control group (11.09)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do team tournaments and competitive quiz games raise test scores compared with ordinary teaching or not taking part?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **5 distinct studies** (5 causal), `q2`–`q3`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Veloo 2016 | q3 · causal · r2 | i? | this claim; [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored hig](tgt-improves-mathematics-communication.md) (supports) |
+| [Nadrah 2017](https://doi.org/10.5539/ies.v10n2p123) | q2 · causal · r1 | i? | [Students taught with the TGT cooperative learning model scored higher on a physics test ov](tgt-higher-physics-outcomes-than-conventional.md) (qualifies) |
+| [Delage Clément 2024](https://doi.org/10.1186/s12909-024-05157-z) | q2 · causal · r1 | i? | [Participation in the Pharmacotrophy tournament was associated with 20.1% higher pharmacolo](pharmacotrophy-higher-pharmacology-marks.md) (supports) |
+| [Kirsch J 2023](https://doi.org/10.1186/s12909-023-04258-5) | q3 · causal · r2 | i? | [MC-Duell training produced no evidence of improved e-test performance; score gains were at](mc-duell-no-e-test-learning-effect.md) (counts against) |
+| [Aaron Kuo Huo Lai 2020](https://doi.org/10.1186/s12909-020-02173-7) | q3 · causal · r2 | i? | [Gamified and conventional point-of-care ultrasound courses did not differ significantly in](gamified-conventional-no-interaction-pocus.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [Cooperative learning produces a medium, positive, significant effect on mathematics achievement compared with traditional methods (d++ = 0.59)](cooperative-learning-medium-positive-effect-math-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Five weeks after cooperative Teams-Games-Tournament lessons stopped, Grade 11 students' lead over a conventionally taught group in mathematics understanding and communication had gone](tgt-gains-not-sustained-after-withdrawal.md) — related
 - [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics communication than a conventionally taught group, but the two groups' mean scores were almost equal five weeks after it stopped](tgt-improves-mathematics-communication.md) — related
 - [Structured and ill-structured mCSCL teaching methods show similar effects; competitive methods (TGT, STAD) were not significant](mcscl-teaching-method-moderator.md) — related

@@ -17,7 +17,7 @@ sources:
 # Bring nature and nature-based pedagogy into mainstream formal education, with institutional support for outdoor classes and partnerships
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 2 studies (1 causal, 1 review), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 3 studies (2 review, 1 causal), `q2`–`q3` · 1 of 3 report an effect size · 4 claims rest on one study
 
 ## Description
 The review concludes that it is time to take nature seriously as a resource for learning and to expand isolated nature-based efforts into increasingly mainstream practices. It recommends that "Principals and school boards should support, not discourage, teachers' eﬀorts to hold classes outdoors, take regular ﬁeld trips, and partner with nearby nature centers, farms, and forest preserves." It further recommends action research assessing school gardens, green schoolyards, and green walls, and that pioneering nature-based instruction teachers serve as models and coaches for others.
@@ -45,7 +45,7 @@ The review concludes that it is time to take nature seriously as a resource for 
 ## Claims
 
 - [An emotional connection to nature, rather than conservation knowledge, is a powerful predictor of children's conservation behavior](../claims/emotional-connection-predicts-conservation-behavior.md) [+W]
-- [Classroom views of greenery improve children's concentration compared with built views or windowless classrooms](../claims/green-classroom-views-boost-concentration.md) [+W]
+- [Classroom views of greenery improve children's concentration compared with built views or windowless classrooms](../claims/green-exposure-secondary-school-attention.md) [+W]
 - [Nature-based learning appears to work especially well for disadvantaged and disengaged students, potentially narrowing achievement gaps](../claims/nature-based-learning-benefits-disadvantaged-students.md) [+W]
 - [Contact with nature is generally tied to better impulse control and self-discipline in children, though effects are not always statistically significant](../claims/nature-contact-boosts-self-discipline-mixed.md) [+W]
 - [Nature exposure relieves stress in learners, including experimentally demonstrated reductions in heart rate and self-reported stress](../claims/nature-exposure-reduces-learner-stress.md) [+W]

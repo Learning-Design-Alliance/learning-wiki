@@ -44,8 +44,11 @@ The review reports this as the only included study of predictive validity (Palte
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — the general claim this finding bears on, with the studies behind it
+
+- [In a review of image-guided procedure training, simulator or phantom practice carried over to procedures on real patients in the studies described, but most transfer studies were not randomised](ir-simulation-clinical-transfer-limited.md) — the general claim this finding bears on, with the studies behind it
 - [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) — a broader claim this one bears on
 - [Only one identified training study evaluated transfer to clinical outcomes, finding no impact](single-study-clinical-transfer-no-impact.md) — related
 - [In one two-centre cohort, residents' operative time for thyroidectomy fell after 30–50 supervised cases, approaching that of senior surgeons](supervised-resident-training-reduces-operative-time-30-50-cases.md) — related

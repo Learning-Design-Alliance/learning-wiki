@@ -45,11 +45,12 @@ In the group-randomized laboratory experiment with 150 university students in 50
 
 ## Discussion
 
-
 ## Learner Variables
 - [Collaboration](../learner-variables/collaboration.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Learning with CSCL scripts yields a large positive effect on collaboration skills compared to unstructured CSCL](cscl-scripts-large-effect-collaboration-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Video-modeling of collaboration, especially with prompted reflection, produced more lasting learning about collaboration than scripted practice once script supports were withdrawn](modeling-outlasts-scripting-after-withdrawal.md) — related
 - [Neither the external collaboration script nor the reflection scaffold increased the quality of interaction in the subsequent (testing-phase) collaboration](no-script-or-reflection-effect-on-interaction-quality.md) — related
 - [Vocational students who received collaboration instruction plus an online joint-reflection tool showed significantly higher domain-knowledge learning gains than control students, while instruction alone did not differ from control](instruction-with-reflection-tool-improves-vocational-knowledge-gains.md) — related

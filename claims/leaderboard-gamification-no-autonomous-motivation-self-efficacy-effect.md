@@ -62,8 +62,13 @@ The results section concludes for H2 that "Students in the gamified condi- tion 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one study, students who played an instructional game with competition reported somewhat higher motivation than students who played it without](competition-increases-motivation-imms.md) — the general claim this finding bears on, with the studies behind it
+
+- [In a review's highest-rated studies, all seven that addressed it found that gamification improves intrinsic motivation](gamification-improves-intrinsic-motivation-review.md) — the general claim this finding bears on, with the studies behind it
+
+- [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Condition had a significant direct effect on learning performance, with no significant indirect effect through autonomous motivation or self-efficacy](no-mediation-autonomous-motivation-self-efficacy-learning-gain.md) — related
 - [Students perceived the leaderboard as a source of controlled motivation and self-competition rather than autonomy](students-perceive-leaderboard-controlled-motivation-self-competition.md) — related
 - [Points, badges, and leaderboards are the most prevalent and most effective gamification elements for intrinsic motivation](points-badges-leaderboards-most-effective.md) — reports the opposite

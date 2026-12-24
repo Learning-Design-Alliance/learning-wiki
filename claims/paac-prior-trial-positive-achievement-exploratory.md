@@ -49,4 +49,4 @@ The article describes its authors' earlier 3-year cluster-randomized PAAC trial 
 - [PAAC schools showed significantly greater academic achievement improvements than control schools in reading, math, spelling, and composite WIAT-II scores](paac-improves-academic-achievement.md) — related
 - [In the prior PAAC trial, a secondary analysis showed significant improvements in reading, math and spelling for students in physically active lessons but not control students](paac-secondary-analysis-academic-gains.md) — possibly the same claim (merge candidate)
 - [Integrating task-relevant physical activity into academic lessons improves achievement and health outcomes](integrated-pa-lessons-improve-achievement.md) — related
-- [In-classroom physical activity breaks significantly improve primary school children's spelling performance](icpab-improve-spelling.md) — related
+- [In a review that found one spelling study, with two intervention arms and 188 primary school children, in-classroom physical activity breaks improved spelling (SMD = 2.13, 95% CI 0.21 to 4.05)](icpab-improve-spelling.md) — related

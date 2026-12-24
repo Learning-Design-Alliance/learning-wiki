@@ -39,8 +39,8 @@ The writers' workshop, first developed by Graves (1983), is a student-centred, p
 - L2 English writing proficiency across content, organisation, vocabulary, language use and mechanics
 
 ### Claims
-- [Writers Workshop Improves L2 Writing Components](../claims/writers-workshop-improves-l2-writing-components.md) [+M]
-- [Writers Workshop Differential Ability Effect](../claims/writers-workshop-differential-ability-effect.md) [~M]
+- [Writers Workshop Improves L2 Writing Components](../claims/writers-workshop-improves-l2-writing-components.md) [+W]
+- [Writers Workshop Differential Ability Effect](../claims/writers-workshop-differential-ability-effect.md) [~W]
 
 ## Patterns Used
 - [Workshop Model](../patterns/workshop-model.md): structuring the predictably scheduled writing time as a mini-lesson followed by independent writing with teacher conferring and group sharing, so students cycle through drafting, revising, editing and publishing their self-chosen pieces

@@ -17,7 +17,7 @@ sources:
 # Integrate guidelines for explicit teaching of formulaic sequences into coursebook teacher manuals and embed formulaic-language exercises systematically across lessons with spaced repetition and retrieval.
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (2 for, 2 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (1 for, 2 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article recommends that "coursebook designers may consider integrating guidelines for explicit teaching of these items into teacher manuals" since degree of salience in coursebook input or activities showed no effect on learning. It further suggests that "exercises that teach formulaic language should be embedded into coursebooks" with target items "repeated and retrieved at least eight times in spaced intervals," and that sequences be spread systematically across several lessons rather than occurring in one or a few exercises in isolation.
@@ -40,7 +40,6 @@ The article recommends that "coursebook designers may consider integrating guide
 ## Claims
 
 - [Low-proficiency EFL students explicitly taught formulaic sequences on top of a coursebook course scored higher on receptive form-meaning tests than students taught with the coursebook alone, with large effect sizes](../claims/explicit-fs-teaching-beats-coursebook-only.md) [+M]
-- [Students given about 160 minutes of explicit teaching of formulaic sequences alongside their coursebook knew more of them than students who only met them in the coursebook, and still did three weeks later](../claims/explicit-plus-incidental-fs-superior.md) [+M]
 - [The degree of salience of formulaic sequences embedded in traditional coursebook instruction (occurrence in vocabulary exercises vs. meaning-focused input only) has no significant effect on learning gains.](../claims/coursebook-salience-no-effect-fs-learning.md) [~M]
 - [Adding sentence context to explicit teaching of formulaic sequences does not improve learning gains compared to explicit teaching without context for low-proficiency learners.](../claims/no-context-benefit-explicit-fs-low-proficiency.md) [~W]
 

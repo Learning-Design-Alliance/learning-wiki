@@ -64,8 +64,9 @@ LSD post-hoc comparison of the A-5E-STEM class (6A3) and 5E-STEM class (6A4), 40
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The 5E and related instructional models significantly improve pre-K–12 science achievement (g = 0.82)](5e-model-improves-science-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [A class taught with A-5E-STEM reported greater learning relevance, confidence and satisfaction than 5E-STEM and conventional didactic classes, which did not differ from each other](a5e-stem-relevance-confidence-satisfaction-5e-stem-null.md) — related
 - [Students taught with A-5E-STEM rated their higher-order thinking (collaboration tendency, critical thinking awareness, problem-solving tendency) higher than students taught with 5E-STEM or conventional didactic methods](a5e-stem-greater-higher-order-thinking-skills.md) — related
 - [A class taught with A-5E-STEM reported greater learning attention than a 5E-STEM class, which reported more than a conventional didactic class](a5e-stem-greater-learning-attention.md) — related

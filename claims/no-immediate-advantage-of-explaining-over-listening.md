@@ -43,8 +43,9 @@ Planned contrast on immediate recall in the same randomized experiment (explanat
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning By Teaching Improves Tutor Learning](learning-by-teaching-improves-tutor-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Taking part in a relevant simulated group discussion raised immediate recall of a related text relative to an irrelevant discussion, but the difference was no longer significant one month later](relevant-discussion-immediate-recall-advantage-fades.md) — related
 - [Participants showed little metapragmatic awareness of their own nonverbal attention-getting devices in immediate recall](limited-metapragmatic-awareness-nonverbals.md) — related
 - [Providing explanations during a small-group discussion yields better recall of subsequently studied text one month later than only listening to the discussion](explaining-during-discussion-improves-delayed-recall.md) — related

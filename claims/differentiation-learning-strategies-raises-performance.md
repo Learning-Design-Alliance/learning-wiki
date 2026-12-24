@@ -44,8 +44,9 @@ Multilevel regression on 1091 students in 46 classes from eight Dutch secondary 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Stratified teaching has a moderate positive effect on Chinese middle and high school students' academic performance (SMD = 0.53)](stratified-teaching-positive-moderate-effect-chinese-secondary.md) — the general claim this finding bears on, with the studies behind it
 - [Grade Effect Driven By Dependent Independent Groups](grade-effect-driven-by-dependent-independent-groups.md)
 - [No Motivation Effect Differentiation](no-motivation-effect-differentiation.md)
 - [Growth On Learning Strategy Scales](growth-on-learning-strategy-scales.md)

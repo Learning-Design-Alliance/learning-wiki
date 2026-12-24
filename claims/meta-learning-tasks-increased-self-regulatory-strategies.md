@@ -43,8 +43,9 @@ The review reports, citing Colthorpe et al. (2018), a university study of meta-l
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-regulated learning (SRL) interventions have medium-sized positive effects on both SRL activity and achievement in higher education](srl-interventions-improve-activity-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — related
-- [Strategy Instruction Improves Academic Performance](strategy-instruction-improves-academic-performance.md) — related
+- [Training school students in self-regulated learning has a medium average effect across performance, strategy use and motivation combined](strategy-instruction-improves-academic-performance.md) — related
 - [Reaching the qualitative SOLO phase in GenAI interaction required repeated meta-level learner interventions, demanding the very self-regulatory skills the tool was expected to support](genai-qualitative-shift-requires-meta-level-interventions.md) — related

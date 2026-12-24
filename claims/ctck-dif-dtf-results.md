@@ -44,8 +44,9 @@ Mantel-Haenszel DIF analyses on the calibration data (352 pre-service teachers) 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Only eight of 2773 questions (0.29%) in a high-stakes postgraduate medical examination showed notable DIF after multiple-comparison correction, seven with medium and one with large effects](eight-of-2773-questions-notable-dif-mrcpuk.md) — the general claim this finding bears on, with the studies behind it
 - [The overall CT–PCK Survey functioned similarly across teacher characteristic groups, though some items showed raw differential item functioning above 0.64 logits](ct-pck-dif-dtf-findings.md) — possibly the same claim (merge candidate)
 - [Pre-university GPA was positively related to performance on six of 19 selection items, while gender and age effects outweighed each other and did not affect overall performance.](pu-gpa-dif-selection-items-gender-age-null.md) — related
 - [SEPCQ-27 items show negligible gender-related differential item function except two Factor 3 items](sepcq-minimal-gender-dif.md) — related

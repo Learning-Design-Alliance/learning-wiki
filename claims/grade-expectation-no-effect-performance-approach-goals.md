@@ -44,12 +44,13 @@ In the same 115-student field experiment, the mixed-effects analysis of performa
 
 ## Discussion
 
-
 ## Learner Variables
 - [Achievement Goal Orientation](../learner-variables/achievement-goal-orientation.md) — outcome: instruction changes it
 - [Motivation](../learner-variables/motivation.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [A review reports one experiment with 161 girls in grades 7 to 9 in which intrinsic motivation rose with comments only, and grades alone gave less favourable motivational outcomes than comments](grades-versus-comments-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Expecting a grade for a task increases students' pretask performance-avoidance goals compared with no grade](grade-expectation-increases-performance-avoidance-goals.md) — related
 - [Reduced autonomous motivation experienced during a graded task mediates the effect of grading on subsequent performance-avoidance goal adoption](autonomous-motivation-mediation-grading-avoidance.md) — related
 - [Perceived competence does not moderate the effect of grading on performance-avoidance goals](perceived-competence-no-moderation-grading-avoidance.md) — related

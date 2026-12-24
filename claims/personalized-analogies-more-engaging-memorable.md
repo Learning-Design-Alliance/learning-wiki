@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Most participants described interest-personalized GenAI analogies as more engaging or memorable than generic technical explanations
-description: Most participants described interest-personalized GenAI analogies as more engaging or memorable than generic technical explanations
+title: "In interviews with ten computing students, some say a personalised analogy that fits makes a concept more memorable or intuitive"
+description: "In interviews with ten computing students, some say a personalised analogy that fits makes a concept more memorable or intuitive"
 id: personalized-analogies-more-engaging-memorable
 status: review
 generated:
@@ -19,7 +19,7 @@ sources:
     rigour: 3
 ---
 
-# Most participants described interest-personalized GenAI analogies as more engaging or memorable than generic technical explanations
+# In interviews with ten computing students, some say a personalised analogy that fits makes a concept more memorable or intuitive
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
@@ -43,11 +43,14 @@ RQ3 interview findings from ten CS2-completing participants. The article reports
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How do learners receive an explanatory analogy from a familiar source domain?* This table gathers the studies behind this claim and the 1 narrower claims that bear on it: **1 distinct studies** (1 qualitative), `q2`, 0 of 1 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*How do learners receive an explanatory analogy from a familiar source domain?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (3 qualitative, 1 causal), `q1`–`q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [engagement](https://doi.org/10.48550/arxiv.2609.06095) | q2 · qualitative · r3 | i? | this claim; [Undergraduate computing students evaluate GenAI analogies by structural correspondence bet](students-audit-genai-analogy-structural-correspondence.md) (qualifies) |
+| [Seth Bernstein 2024](https://doi.org/10.1145/3649217.3653533) | q1 · qualitative · r2 | i? | [Students reported that LLM-generated analogies helped them understand recursion and that p](personally-relevant-analogies-aid-recursion-understanding-recall.md) (supports) |
+| Dincer 2011 | q1 · causal · r2 | i? | [Most students taught with detailed analogies rated the technique very good, but average-sc](students-view-detailed-analogies-positively.md) (qualifies) |
+| [legitimacy-theme](https://doi.org/10.1145/3765964.3811662) | q2 · qualitative · r? | i? | [Students avoided metaphorical visualizations they perceived as childish or insufficiently ](legitimacy-disciplinary-identity-resistance.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

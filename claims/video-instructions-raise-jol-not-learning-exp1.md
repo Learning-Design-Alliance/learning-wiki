@@ -63,8 +63,9 @@ Same Experiment 1 sample, three-alternative forced-choice recognition tests on a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Replacing existing teaching with video produces small improvements in student learning in higher education (g = 0.28)](video-replacement-small-learning-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [Across both experiments, richer-format groups reported elevated judgments of learning versus static diagrams, but memory did not differ among any of the four groups](cross-experiment-jol-elevated-memory-null.md) — possibly the same claim (merge candidate)
 - [Passive immersive VR viewing produces no advantage over video instructions in judgments of learning or memory (Experiment 2)](immersive-vr-no-advantage-exp2.md) — related
 - [Later assembly steps are recognized better than earlier steps, with no effect of instruction type or instruction-by-step interaction (Experiment 1)](later-assembly-steps-better-recognized-exp1.md) — related

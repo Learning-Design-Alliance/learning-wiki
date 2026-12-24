@@ -43,8 +43,9 @@ Survey correlation analysis of Questions 10 and 12 (cramming) with GPA among the
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a self-regulated MOOC, spacing study across more sessions predicts higher unit quiz performance within participants](self-regulated-spacing-predicts-mooc-quiz-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Massing (versus spacing) of study is associated with using fewer study strategies overall, and students are roughly evenly split between spacing and massing](massing-fewer-strategies-even-split.md) — related
 - [Reported spacing of study is associated with using more study strategies overall, including more self-testing and rereading](spacing-associated-with-more-strategies.md) — related
 - [Spaced and massed anatomy instruction produced no significant difference in long-term knowledge retention among DPT students](spaced-massed-anatomy-retention-null-dpt.md) — related

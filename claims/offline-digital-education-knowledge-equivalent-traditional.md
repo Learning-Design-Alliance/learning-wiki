@@ -41,6 +41,26 @@ Meta-analysis of 19 RCTs comparing offline digital education with traditional le
 
 > "Meta-analysis of 19 studies showed that there was no significant difference between offline digital education and traditional learning in postintervention knowledge scores (SMD 0.11, 95% CI –0.11 to 0.32; 1717 participants; small effect size, low-quality evidence; Figure 3)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners end up knowing as much from digital teaching as from traditional teaching of the same topic?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **11 distinct studies** (7 quant-synthesis, 3 causal, 1 review), `q2`–`q4`, 5 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Kyaw et al. 2019](https://doi.org/10.2196/13165) | q4 · quant-synthesis · r3 | i0 | this claim |
+| [Tudor Car Lorainne 2019](https://doi.org/10.1186/s12916-019-1370-1) | q3 · quant-synthesis · r2 | i? | [Digital education on clinical practice guidelines is at least as effective as traditional ](digital-education-guidelines-knowledge-vs-traditional.md) (supports) |
+| [Kononowicz AA 2019](https://doi.org/10.2196/14676) | q3 · quant-synthesis · r3 | i0 | [Virtual patients and traditional education show no significant difference in knowledge out](vp-traditional-knowledge-no-difference.md) (supports) |
+| [Selcuk A 2025](https://doi.org/10.1186/s12909-025-07028-7) | q3 · causal · r2 | i? | [MyDispense and traditional classroom groups reach comparable post-learning knowledge despi](comparable-post-knowledge-mydispense-vs-classroom.md) (supports) |
+| [Bakkum 2019](https://doi.org/10.1002/cpt.1549) | q3 · quant-synthesis · r2 | i? | [Learners scored higher on prescribing knowledge tests after digital learning than before i](dlrs-increase-prescribing-knowledge-test-scores.md) (qualifies) |
+| [Delbene Lara 2026](https://doi.org/10.1111/inr.70193) | q2 · review · r2 | i? | [Knowledge scores rose from pretest to posttest in both telemedicine and in-person disaster](telemedicine-in-person-disaster-course-equivalent-posttest.md) (qualifies) |
+| [Conradty 2016](https://doi.org/10.3390/educsci6030029) | q2 · causal · r2 | i? | [Eighth graders who learned from a textbook scored higher on an immediate knowledge test th](tal-higher-immediate-post-test-than-calt.md) (qualifies) |
+| [Marusic Ana 2019](https://doi.org/10.2196/12968) | q3 · quant-synthesis · r3 | i? | [Compared with traditional learning, PowerPoint presentations may improve knowledge of pati](powerpoint-offline-education-improves-knowledge.md) (counts against) |
+| [Dunleavy G 2019](https://doi.org/10.2196/12937) | q2 · quant-synthesis · r3 | i1 | [mLearning outperforms traditional learning for postintervention knowledge in health profes](mlearning-beats-traditional-knowledge-smd-0-43.md) (counts against) |
+| [Kyaw Bhone Myint 2019](https://doi.org/10.2196/12959) | q3 · quant-synthesis · r3 | i1 | [VR slightly improves postintervention knowledge of health professionals compared with trad](vr-improves-knowledge-versus-traditional-learning.md) (counts against) |
+| [Goff Eric E. 2017](https://doi.org/10.1187/cbe.16-03-0141) | q2 · causal · r2 | i2; i? | [Students who used the VCell meiosis online-learning module as their only instruction score](vcell-meiosis-module-outperforms-lecture.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

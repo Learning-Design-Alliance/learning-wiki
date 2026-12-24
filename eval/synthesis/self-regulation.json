@@ -41,6 +41,58 @@
         [
           "ef-predicts-preschool-math-growth",
           "+"
+        ],
+        [
+          "srl-strategies-ce-learning-process-outcomes",
+          "+"
+        ],
+        [
+          "srl-pooled-effect-chinese-students",
+          "+"
+        ],
+        [
+          "metacognitive-self-regulation-grades-gpa-association",
+          "+"
+        ],
+        [
+          "protocol-type-moderates-metacognition-achievement-link",
+          "~"
+        ],
+        [
+          "metacognitive-strategies-predict-l1-l2-writing-performance",
+          "+"
+        ],
+        [
+          "mrim-predicts-l2-argumentative-writing-performance",
+          "+"
+        ],
+        [
+          "metacognition-predicts-elementary-literacy-math",
+          "~"
+        ],
+        [
+          "effective-regulators-higher-goals-metacognition-strategies-exam",
+          "+"
+        ],
+        [
+          "regulatory-activities-correspond-positively-learning-outcomes",
+          "+"
+        ],
+        [
+          "sr-level-by-family-level-anova-achievement",
+          "+"
+        ],
+        [
+          "srl-types-predict-achievement",
+          "+"
+        ],
+        [
+          "no-srl-difference-mystery-completion",
+          "-"
+        ],
+        [
+          "no-group-differences-other-metacognition",
+          "-"
         ]
       ]
     },
@@ -253,6 +305,18 @@
         [
           "exp2-signed-metacognitive-bias-not-replicated",
           "~"
+        ],
+        [
+          "overconfidence-evaluating-self-generated-examples",
+          "+"
+        ],
+        [
+          "poor-correlation-self-perceived-objective-ebm-searching",
+          "+"
+        ],
+        [
+          "students-rate-empathy-higher-than-sps",
+          "~"
         ]
       ]
     },
@@ -403,6 +467,10 @@
         [
           "helpcoach-no-self-regulation-gain",
           "~"
+        ],
+        [
+          "tuga-negative-direct-effect-sdl",
+          "+"
         ]
       ]
     }

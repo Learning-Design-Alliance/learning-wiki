@@ -43,8 +43,9 @@ Authors' observation comparing regression results across assessment modes in the
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Blind versus open grading shows no significant ethnic bias in university exam grades](no-ethnic-bias-blind-grading-quasi-experiment.md) — the general claim this finding bears on, with the studies behind it
 - [Anonymous marking produced only negligible reductions in ethnic group mean mark differences in written examinations and coursework](anonymous-marking-negligible-reduction-ethnic-differences.md) — related
 - [Gender differences in examination and coursework marks narrowed only slightly after anonymous marking, favoring female students](anonymous-marking-small-gender-difference-reduction.md) — related
 - [Post-implementation group differences are only slightly larger for written examinations than for coursework, not supporting a stereotype-threat advantage of coursework](exam-coursework-difference-magnitude-small-h2-unsupported.md) — related

@@ -44,8 +44,9 @@ Moderator analysis across elementary, middle, higher and undergraduate levels re
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The effect of cooperative learning did not differ statistically by teaching style, outcome type, publication quality, bias status, or report type](cooperative-learning-nonsignificant-moderators.md) — the general claim this finding bears on, with the studies behind it
 - [The effect of cooperative learning on mathematics achievement does not differ significantly by implementation period](implementation-period-moderator-not-significant.md) — related
 - [The effect of cooperative learning on mathematics achievement differs significantly by learning domain, with geometry showing the largest effect](learning-domain-moderator-significant-geometry.md) — related
 - [The effect of cooperative learning on mathematics achievement differs significantly by implemented technique, with multiple intelligence-assisted and STAD techniques largest](cooperative-technique-moderator-significant-stad-mi.md) — related

@@ -42,6 +42,20 @@ The review's synthesis of the special-issue worked example experiments (van Gog 
 
 > "no evidence was found that the testing effect would also apply when acquiring problem-solving skills through worked example study"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*After learners have studied examples, does solving a problem beat studying another example?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **5 distinct studies** (2 causal, 1 review, 1 theoretical, 1 design), `q2`–`q3`, 2 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [van Gog 2015](https://doi.org/10.1007/s10648-015-9310-x) | q2 · review · r2 | i? | this claim |
+| [Tamara van Gog & Liesbeth Kester & Kim Dirkx & Vincent Hoogerheide & Joris Boerboom & Peter P. J. L. Verkoeijen 2015](https://doi.org/10.1007/s10648-015-9297-3) | q2 / q3 · causal · r2 | i0; i?; i1 | [Across eight delayed-test comparisons, testing after worked examples showed only a small, ](small-scale-meta-analysis-testing-restudy-imprecise.md) (supports); [Testing via identical problem solving after studying identical worked examples did not sig](exp2-no-testing-effect-identical-problems.md) (supports); [Testing after studying four worked examples is not more effective for delayed test perform](exp3-no-testing-effect-after-four-examples.md) (supports); [Testing after studying four worked examples does not enhance delayed test performance comp](exp4-no-testing-effect-vocational-probability.md) (supports) |
+| [Katharina Scheiter 2026](https://doi.org/10.1016/j.learninstruc.2026.102417) | q2 · theoretical · r3 | i? | [Problem solving after acquisition outperformed example study at a one-week delayed posttes](problem-solving-beats-example-study-at-delay.md) (qualifies); [Retrieval practice improves delayed but not immediate performance, consistent with a desir](retrieval-practice-delayed-not-immediate-benefit.md) (qualifies) |
+| [Mitrovic 2015](https://doi.org/10.1007/s40593-015-0049-9) | q2 · design · r1 | i? | [Alternating examples and problems yielded more learning than examples alone and more conce](examples-plus-problems-beat-examples-alone.md) (counts against) |
+| [Meng Cao & Paulo F. Carvalho 2026](https://doi.org/10.1007/s10648-026-10169-w) | q3 · causal · r2 | i2; i? | [Without initial instruction, varied retrieval practice matches varied worked examples and ](varied-retrieval-practice-matches-varied-worked-examples.md) (qualifies); [When learners receive initial instruction, retrieval practice yields better generalization](retrieval-practice-beats-worked-examples-with-initial-instruction.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

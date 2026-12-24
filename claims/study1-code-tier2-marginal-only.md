@@ -43,8 +43,11 @@ Study 1 randomized comparison of code-focused Tier II instruction versus busines
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Early reading interventions in Grades K-3 yield moderate positive effects on code-focused reading skills](k-3-code-focused-interventions-moderate-effects.md) — the general claim this finding bears on, with the studies behind it
+
+- [Tier 2 type reading interventions in grades K-3 show a moderate positive effect on standardized measures of foundational reading skills (mean ES = 0.49)](tier2-standardized-foundational-skills-effect.md) — the general claim this finding bears on, with the studies behind it
 - [In Study 1, children with higher midyear blending scores who received code-focused instruction scored significantly lower than controls on blending at posttest](study1-blending-interaction-higher-baseline.md) — related
 - [In Study 1, language-focused Tier II instruction produced no significant main effects on language outcomes for RTI-identified preschoolers](study1-language-tier2-no-main-effects.md) — related
 - [In Study 1, effects of language-focused Tier II instruction were moderated by qualification status: dual-qualified children gained on expressive language while language-only children scored lower on definitional vocabulary](study1-qualification-moderation-language-outcomes.md) — related

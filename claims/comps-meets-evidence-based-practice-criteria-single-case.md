@@ -43,8 +43,9 @@ Systematic review applying special-education and What Works Clearinghouse standa
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Schema-based instruction significantly improves seventh-grade students' proportional problem solving at posttest compared with business-as-usual instruction](sbi-improves-proportional-problem-solving-posttest.md) — the general claim this finding bears on, with the studies behind it
 - [Comps Group Studies Positive Effects Math Word Problems](comps-group-studies-positive-effects-math-word-problems.md)
 - [A review reports that three elementary students with autism improve on Cartesian product problems after adapted conceptual model-based instruction and carry the strategy to two-step problems](comps-asd-students-generalize-two-step-word-problems.md) — a broader claim this one bears on
 - [A review reports that middle school students with learning disabilities improve at both solving and posing word problems when they pose problems from a model equation](comps-problem-posing-improves-solving-and-posing-learning-disabilities.md) — a broader claim this one bears on

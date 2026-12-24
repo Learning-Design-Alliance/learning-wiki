@@ -43,8 +43,9 @@ Cohort 1 outcome analysis from the same RCT: 80.40 percent of intervention stude
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Comprehensive, integrated advising interventions improve progression, academic achievement, and postsecondary degree attainment for postsecondary students](comprehensive-integrated-advising-improves-persistence-and-degree-attainment.md) — the general claim this finding bears on, with the studies behind it
 - [Comparison-group students in the Bottom Line study accessed existing advising and nearly all applied to college and for financial aid](bottom-line-comparison-group-near-universal-application.md) — related
 - [The effects of Bottom Line are not known for outcome domains other than college enrollment and progressing in college](bottom-line-effects-unknown-other-outcomes.md) — related
 - [Bottom Line increases enrollment in a four-year college among low-income high school students](bottom-line-increases-four-year-college-enrollment.md) — related

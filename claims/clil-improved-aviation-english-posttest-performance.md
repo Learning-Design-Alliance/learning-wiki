@@ -43,8 +43,9 @@ Independent-samples t-test comparing posttest means of CLIL (M = 94.00, SD = 3.9
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Sixth-graders taught three science lessons in English scored higher on the lessons' English vocabulary than classes taught in their first language, though the difference was reliable in only one of two small experiments](clil-better-than-l1-for-l2-vocabulary.md) — the general claim this finding bears on, with the studies behind it
 - [CLIL and non-CLIL groups were homogeneous in language and content knowledge at pretest](clil-and-non-clil-groups-homogeneous-at-pretest.md) — related
 - [CLIL instruction produced significantly higher motivation to learn English than traditional instruction](clil-produced-higher-motivation-to-learn-english.md) — related
 - [CLIL instruction produced significantly more positive attitudes toward language learning than traditional instruction](clil-produced-more-positive-attitudes-toward-language-learning.md) — related

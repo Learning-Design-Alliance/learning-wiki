@@ -42,6 +42,19 @@ ANCOVA on the standardized oral comprehension test for young children (25 items)
 
 > "Analysis results showed a main eﬀect [ F(2,46) = 6.17, p = 0.004, η2 = 0.212, observed power = 0.89], indicating signiﬁcant contributory eﬀects of diﬀerent teaching strategies on children’s oral comprehension."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do questions and lessons built into a story improve young children's understanding of stories?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (4 causal), `q3`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Chien HY 2020](https://doi.org/10.3389/fpsyg.2019.02932) | q3 · causal · r2 | i3; i? | this claim; [Neither embedded Q&A teaching nor embedded EF activities significantly improves preschoole](embedded-read-aloud-no-inferential-comprehension-gain.md) (qualifies) |
+| [Kelley 2015](https://doi.org/10.1016/j.ecresq.2014.12.004) | q3 · causal · r1 | i?; i3 | [Story Friends produced no significant group effect on total story comprehension, but a sig](story-friends-modest-comprehension-effects.md) (qualifies) |
+| [Goldstein et al. 2016](https://doi.org/10.1044/2015_jslhr-l-15-0227) | q3 · causal · r2 | i? | [Preschoolers hearing stories with embedded vocabulary and comprehension lessons did not sc](no-comprehension-effect-asc.md) (counts against) |
+| [Vaahtoranta E 2019](https://doi.org/10.3389/fpsyg.2019.01534) | q3 · causal · r2 | i? | [The three experimental groups did not differ in story memory at posttest](no-group-differences-story-memory.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: The article has a published corrigendum (10.3389/fpsyg.2020.00804), which is not in the text given.
 

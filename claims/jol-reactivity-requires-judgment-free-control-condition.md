@@ -42,6 +42,22 @@ Authors' methodological conclusion drawn from the N = 161 experiment: making JOL
 
 > "As shown in the present experiment, making JOLs is not a neutral act of assessing one’s learning; in fact, JOLs do not only affect previous learning but may also potenti- ate subsequent learning of new information."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does asking learners to rate their learning or confidence while they study change what they learn?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **7 distinct studies** (7 causal), `q3`–`q4`, 4 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Veit Kubik 2022](https://doi.org/10.1007/s11409-022-09307-w) | q3 · causal · r2 | i? | this claim |
+| [Myers et al. 2020](https://doi.org/10.3758/s13421-020-01025-5) | q3 · causal · r2 | i2; i?; i0 | [Making JOLs improves cued recall of related word pairs relative to not making JOLs](jols-improve-cued-recall-related-pairs.md) (supports); [Test type significantly moderates JOL reactivity, which is larger on cued recall and recog](test-type-moderates-jol-reactivity.md) (qualifies); [Making JOLs does not influence free recall of either related or unrelated word pairs](jols-no-effect-free-recall.md) (counts against) |
+| [Li et al. 2022](https://doi.org/10.3758/s13421-021-01258-y) | q3 · causal · r2 | i2; i? | [Both JOLs and JOFs reactively enhance cued recall of word pairs, with minimal difference b](jol-jof-reactivity-word-pairs-cued-recall.md) (supports) |
+| [Janes et al. 2018](https://doi.org/10.3758/s13423-018-1463-4) | q3 · causal · r2 | i2 | [Making JOLs produces an increased relatedness effect under experimenter-paced study, drive](jol-increased-relatedness-effect-experimenter-paced.md) (supports) |
+| [Murphy 2024](https://doi.org/10.1007/s11409-024-09391-0) | q3 · causal · r2 | i1 | [Making judgments of learning produced overall negative reactivity: participants making JOL](jol-negative-reactivity-overall.md) (supports); [JOL reactivity differed by age: making JOLs impaired older adults' recall but did not affe](jol-reactivity-age-interaction.md) (qualifies) |
+| [Kit S. Double 2025](https://doi.org/10.1007/s11409-025-09413-5) | q3 / q4 · causal · r3 | i? | [Eliciting confidence ratings impairs rule-based category learning compared to both no-rati](confidence-ratings-impair-rule-learning.md) (supports); [Confidence ratings did not lower training accuracy or scores on unambiguous and trained it](no-confidence-rating-effect-training-or-unambiguous-items.md) (qualifies) |
+| [Double 2018](https://doi.org/10.1007/s11409-018-9186-5) | q3 · causal · r2 | i? | [Confidence ratings improve short-term accuracy for high prospective-confidence older adult](cr-mean-accuracy-moderated-by-prospective-confidence.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

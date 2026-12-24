@@ -88,6 +88,8 @@ Problems in the article itself, found on checking this page against it: Both sco
 
 ## Related Claims
 
+- [Scores on open-ended and multiple-choice assessments are highly correlated, with correlations of 0.92 for stem-equivalent items and 0.85 for non-stem-equivalent items across published studies](mcq-open-ended-high-score-correlations.md) — the general claim this finding bears on, with the studies behind it
+
 - [Consistency-based scoring reduces credit obtainable by random guessing on the CMR CUE](cmr-consistency-scoring-reduces-guessing-credit.md) — related
 - [CMR CUE scores show criterion validity comparable to the FR version](cmr-cue-criterion-validity.md) — related
 - [Free-response answers in course A could be matched to the a priori multiple-choice choices for 84% (Question 1) and 88% (Question 2) of students](fr-answers-match-apriori-mc-choices.md) — related

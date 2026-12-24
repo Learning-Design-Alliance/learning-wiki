@@ -41,6 +41,22 @@ Multivariate logistic regression on UKMED first-attempt data adjusted for prior 
 
 > "The biggest attainment gap existed for candidates identifying as Black or Black British, who were less than half as likely to pass written (OR 0.49 (95% CI 0.45 to 0.53)) and clinical (OR 0.49 (95% CI 0.43 to 0.54)) examinations compared to White candidates."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do candidates from minority ethnic groups pass medical examinations less often, once prior attainment and background are allowed for?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (7 associational), `q2`–`q3`, 0 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Ellis Ricky 2025](https://doi.org/10.1186/s12916-025-04034-w) | q3 · associational · r3 | i? | this claim |
+| [Ricky Ellis 2022](https://doi.org/10.1177/01410768221079018) | q3 · associational · r3 | i? | [Asian and Black candidates are significantly less likely than White candidates to pass MRC](asian-black-candidates-less-likely-pass-mrcs-part-b.md) (supports) |
+| [Wakeford Richard 2015](https://doi.org/10.1186/s12909-014-0281-2) | q3 · associational · r3 | i? | [BME candidates performed less well than White candidates on all five assessments (P < .001](bme-candidates-underperform-all-five-assessments.md) (supports) |
+| [Mehdizadeh Leila 2014](https://doi.org/10.1136/bmjopen-2013-004131) | q3 · associational · r2 | i? | [Actual examination performance differed significantly by ethnic background, with white doc](ethnic-differences-actual-performance-osce.md) (supports) |
+| [Stegers-Jager K. M. 2016](https://doi.org/10.1007/s10459-016-9676-7) | q2 · associational · r3 | i? | [Confounders and socio-demographic variables largely explain ethnicity-related disparities ](adjustment-explains-theoretical-not-skills-disparities.md) (qualifies) |
+| [van Andel C E E 2019](https://doi.org/10.1111/medu.13790) | q2 · associational · r2 | i? | [Ethnicity-related differences in clinical grades are smaller under broadly sampled assessm](broad-sampling-reduces-ethnic-grade-differences.md) (qualifies) |
+| [Hinton Daniel P. 2017](https://doi.org/10.1371/journal.pone.0182711) | q2 · associational · r2 | i? | [Ethnic, gender and socio-environmental group differences in higher education assessment ar](he-assessment-group-differences-pervasive-but-small.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

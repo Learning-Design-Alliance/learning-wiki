@@ -101,12 +101,13 @@ A count of child utterances during free play with the mother was recorded at all
 
 ## Discussion
 
-
 ## Learner Variables
 - [Communication Skills](../learner-variables/communication-skills.md) — outcome: measured as an outcome of the instruction studied
 - [Oral Language](../learner-variables/oral-language.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Parent-delivered interventions improve outcomes for children with autism spectrum disorder, by small amounts in the early years and more in group studies at school age](parent-implemented-intervention-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Book-sharing training improved child sustained attention at 6-month follow-up on the ECVT, while observed free-play attention improved only at post-test](bebs-child-attention-follow-up-benefit.md) — related
 - [Child age, caregiver education and country income level do not moderate book-sharing intervention effects on child language](book-sharing-effects-invariant-age-education-income.md) — related
 - [Book-sharing training produced large gains in observed caregiver sensitivity and reciprocity during book-sharing and smaller gains extending to free play](bebs-caregiver-sensitivity-reciprocity-gains.md) — related

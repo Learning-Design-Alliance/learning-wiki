@@ -42,6 +42,18 @@ Meta-analytic synthesis of experimentally induced achievement goal studies (19 p
 
 > "Furthermore, relative to performance-approach goals, mastery-approach goals lead to better performance, particularly when individuals do not anticipate feedback and when there is no time pressure."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners perform better when the goal is to master the task than when it is to do better than others?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (1 quant-synthesis, 1 causal, 1 associational), `q2`–`q4`, 2 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Van Yperen 2015](https://doi.org/10.1080/08959285.2015.1006772) | q4 · quant-synthesis · r? | i? | this claim |
+| [Hu 2024](https://doi.org/10.1016/j.learninstruc.2024.101943) | q3 · causal · r2 | i0; i? | [Performance-approach goal instructions increase mental effort but decrease posttest perfor](performance-goal-instructions-effort-performance-gbl.md) (supports); [Mastery-approach goal instructions do not induce mastery-approach goals and show no effect](mastery-goal-instructions-no-effect-secondary-gbl.md) (counts against) |
+| [Castro-Sánchez M. 2019](https://doi.org/10.3390/ijerph16071198) | q2 · associational · r2 | i2 | [Task-involving motivational climate is positively associated with adolescent academic perf](task-climate-better-academic-performance-adolescents.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -59,9 +59,9 @@ Quasi-experiment with 102 seventh graders and 25 ninth graders in four Turkish s
 
 ## Discussion
 
-
-
 ## Related Claims
+
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](collaborative-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 
 - [In speech recognition pronunciation practice, third graders working alone or in pairs scored higher than those sharing a computer in groups of four, with no reliable difference between working alone and in pairs](individual-work-best-for-asr-pronunciation.md) — related
 - [A 16-hour modeling based electricity unit produced no reliable difference in seventh graders' critical thinking scores compared with routine teaching, although the modeling classes' own scores rose](mbsep-ancova-no-between-group-effect.md) — related

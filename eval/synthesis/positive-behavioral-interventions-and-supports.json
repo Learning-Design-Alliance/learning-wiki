@@ -37,6 +37,10 @@
         [
           "pbis-suspensions-decreased-41-percent",
           "+"
+        ],
+        [
+          "swpbis-no-significant-suspension-rate-effects",
+          "-"
         ]
       ]
     },
@@ -70,6 +74,102 @@
         ],
         [
           "tkss-fidelity-ancova-interaction-problem-behavior",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "swpbis-no-significant-achievement-effect",
+      "question": "Does a school-wide or class-wide behaviour programme raise reading and mathematics scores?",
+      "members": [
+        [
+          "swpbis-no-significant-academic-achievement-effects-minnesota",
+          "+"
+        ],
+        [
+          "gbg-uncertain-literacy-effects",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "school-based-interventions-small-significant-reduction-exclusion",
+      "question": "Do school programmes of any kind reduce suspension and exclusion?",
+      "members": [
+        [
+          "exclusion-type-moderates-intervention-effect",
+          "~"
+        ],
+        [
+          "prior-review-larger-unsustained-effect",
+          "~"
+        ],
+        [
+          "brief-intervention-empathic-discipline-cuts-suspensions",
+          "~"
+        ],
+        [
+          "pbis-three-tiers-fidelity-fewer-oss-pandemic",
+          "+"
+        ],
+        [
+          "swpbis-no-effect-suspensions",
+          "-"
+        ],
+        [
+          "swpbis-no-significant-suspension-rate-effects",
+          "-"
+        ],
+        [
+          "tips-pd-oss-reduction",
+          "+"
+        ],
+        [
+          "rp-crct-no-main-effect-oss",
+          "-"
+        ],
+        [
+          "iirp-wsra-relationships-discipline-mixed-rct",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "tertiary-first-step-reduces-problem-behavior",
+      "question": "Does an intensive school-and-home programme for individual children with serious behaviour problems reduce those problems?",
+      "members": [
+        [
+          "fsn-replication-rcts-significant-gains",
+          "+"
+        ],
+        [
+          "pfs-reduces-teacher-reported-problem-behavior",
+          "+"
+        ],
+        [
+          "fss-psv-experimental-group-problem-behavior-decrease",
+          "+"
+        ],
+        [
+          "tertiary-first-step-dose-response-school-outcomes",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "swpbis-training-high-fidelity-set",
+      "question": "Once trained, do schools put PBIS into practice as designed?",
+      "members": [
+        [
+          "swpbis-training-improved-ebs-staff-reports",
+          "+"
+        ],
+        [
+          "swpbis-behavioral-violations-subscale-mixed",
+          "~"
+        ],
+        [
+          "pbis-tier-implementation-fidelity-declines",
           "~"
         ]
       ]

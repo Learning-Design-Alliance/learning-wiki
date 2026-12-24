@@ -45,5 +45,7 @@ In Phase 5, the manual group received hands-on supervision identical to that of 
 Problems in the article itself, found on checking this page against it: The t values in Table 1 do not follow from its means and SDs with six students per group: about 2.6 after training (printed 6.38) and 3.4 at follow-up (printed 9.38); the lecture-stage t(10)=2.77 is printed as nonsignificant although it would pass p<.05.
 
 ## Related Claims
+
+- [Video-based coaching produces significantly higher final surgical technical performance scores than control feedback methods](vbc-higher-final-performance-scores.md) — the general claim this finding bears on, with the studies behind it
 - [Two months after training, students given hands-on supervision still showed more correct teaching skills than students given a self-instructional manual (87% vs 50%), though they had also scored higher before the two trainings began](hands-on-supervision-gains-maintained-follow-up.md) — related
 - [After training, students given hands-on supervision showed more correct teaching skills than students given a self-instructional manual (81% vs 50%), but the gap was already as large before the two trainings began](hands-on-supervision-superior-to-self-instructional-manual.md) — related

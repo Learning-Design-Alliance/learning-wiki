@@ -41,6 +41,22 @@ Four intact Grade 6 classes in two schools in Cyprus (77 pupils aged 11). In eac
 
 > "Results showed that CLIL instruction was significantly better (p= .001) than teaching through L1, in promoting L2 vocabulary development."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners taught a subject through a second language gain more of that language than learners taught in the usual way?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (5 causal, 1 quant-synthesis, 1 review), `q2`–`q3`, 1 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Xanthou 2011 | q2 · causal · r2 | i? | this claim |
+| [Barbora Reynaert 2019](https://doi.org/10.7575/aiac.alls.v.10n.4p.153) | q2 · causal · r1 | i? | [CLIL pupils gained more productive English vocabulary over a year than non-CLIL pupils at ](clil-higher-productive-vocabulary-gain-than-control.md) (qualifies) |
+| [Karimi 2019](https://doi.org/10.29333/iji.2019.12148a) | q3 · causal · r1 | i3 | [CLIL instruction significantly improved aviation English posttest performance compared to ](clil-improved-aviation-english-posttest-performance.md) (supports) |
+| [Carolina Salamanca & Sara I Montoya 2018](https://doi.org/10.5539/elt.v11n11p19) | q2 · causal · r1 | i? | [Nursing students taught with CLIL activities started behind a comparison group in English ](clil-experimental-group-levels-with-control-posttest.md) (counts against) |
+| [Ji Pengyu 2026](https://doi.org/10.1186/s12909-026-08725-7) | q2 · quant-synthesis · r1 | i? | [Bilingual immunology teaching significantly improves professional English proficiency amon](bilingual-immunology-teaching-improves-professional-english-proficiency.md) (supports) |
+| [Dahl A and Vulchanova MD 2014](https://doi.org/10.3389/fpsyg.2014.00329) | q3 · causal · r2 | i? | [The increased-input group significantly outperformed the standard-instruction group on rec](between-group-posttest-vocabulary-difference.md) (supports) |
+| Murphy 2020 | q2 · review · r3 | i? | [Evidence on teaching school subjects through a non-native language is mixed for both langu](moi-effectiveness-mixed-interacts-with-proficiency.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

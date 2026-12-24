@@ -16,7 +16,7 @@ sources:
 # Teach the conceptual underpinnings of L2 forms rather than only their structural aspects or formulaic units
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 28 claims (15 for, 10 mixed, 3 against) · 23 studies (9 causal, 5 theoretical, 3 quant-synthesis, 2 review, 2 associational, 1 qualitative, 1 design), `q1`–`q3` · 1 of 23 report an effect size · 25 claims rest on one study
+> **Evidence** · 31 claims (18 for, 10 mixed, 3 against) · 26 studies (12 causal, 5 theoretical, 3 quant-synthesis, 2 review, 2 associational, 1 qualitative, 1 design), `q1`–`q3` · 1 of 26 report an effect size · 28 claims rest on one study
 
 ## Conditional relationship
 
@@ -121,6 +121,10 @@ Learners, forms and sources differ across these claims, so do not rank them by l
 ## The evidence by question
 
 - *In second-language grammar, does explicit instruction about a form help more than leaving it to implicit exposure?* [Explicit L2 grammar instruction leads to larger learning effects than implicit instruction, as reported in the reviewed synthesis literature](../claims/explicit-l2-grammar-instruction-superior-to-implicit.md) [+S]
+- *Does explaining the meaning behind a second-language form teach it better than standard rules or translation?* [CL-based instruction with image schemas improves Vietnamese EFL learners' knowledge of ten English prepositions more than traditional instruction](../claims/cl-image-schemas-outperform-traditional-preposition-instruction.md) [+W]
+- *Does second-language practice carry over to skills and tasks other than the one practised?* [Practice of grammar rules improves only the practiced skill, showing skill specificity of L2 automatization](../claims/skill-specificity-l2-grammar-practice.md) [~M]
+- *Does teaching requests, refusals and apologies explicitly work better than teaching them implicitly or not at all?* [Iranian EFL learners taught refusals explicitly had higher ratings after instruction than those taught implicitly, though the two groups were not tested against each other](../claims/explicit-outperforms-implicit-refusal-instruction.md) [+W]
+- *Do learners learn a rule better by working it out from examples than by being told it first?* [IEGI students significantly outperformed DEGI students in oral production of English tenses one week after treatment](../claims/iegi-outperforms-degi-oral-production.md) [+W]
 
 ## Further evidence, not yet read against this model
 

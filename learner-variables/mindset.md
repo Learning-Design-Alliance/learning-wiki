@@ -45,7 +45,7 @@ Mindset is Dweck's term for implicit theories of intelligence: a fixed mindset h
 - [Socioeconomic status does not significantly moderate the mind-set–achievement correlation](../claims/ses-not-moderator-mindset-correlation.md) [-M] — learners who differ on it differ in outcomes
 - [Teachers who are effective at improving academic behaviors and mindsets are often not the same teachers who raise math test scores](../claims/teacher-effectiveness-noncognitive-uncorrelated-test-scores.md) [~M] — instruction changes it
 - [The framework's literature review reports students' academic mindsets, learning strategies, perseverance, and behaviors were clearly and significantly related to school performance](../claims/noncognitive-factors-related-to-school-performance-farrington-2012.md) [+W] — learners who differ on it differ in outcomes
-- [The growth mindset intervention reduced fixed-mindset beliefs among lower-achieving adolescents, with no significant variation in this effect detected across schools](../claims/growth-mindset-reduces-fixed-mindset-beliefs.md) [+M] — instruction changes it
+- [A two-session growth mindset intervention reduced students' self-reported fixed-mindset beliefs in a national randomized experiment (0.33 SD)](../claims/growth-mindset-reduces-fixed-mindset-beliefs.md) [+M] — instruction changes it
 - [The meta-analytic correlation between growth mind-set and academic achievement is weak (r = .10)](../claims/growth-mindset-achievement-correlation-weak.md) [+M] — learners who differ on it differ in outcomes
 - [Academic grit mediates a positive indirect effect of growth math mindset on math achievement](../claims/grit-mediation-growth-math-mindset-achievement.md) [+M] — learners who differ on it differ in outcomes
 - [Fixed math mindset negatively predicts primary math achievement while growth math mindset shows no direct effect](../claims/fixed-math-mindset-negative-direct-effect-primary.md) [~W] — learners who differ on it differ in outcomes
@@ -188,7 +188,7 @@ Mindset is Dweck's term for implicit theories of intelligence: a fixed mindset h
 
 ## The evidence by question
 - *Do growth-mindset interventions raise achievement, and for which learners and in which settings?* [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](../claims/growth-mindset-improves-achievement.md) [+S]
-- *Can a brief intervention, a programme or a teacher change a learner's mindset?* [The growth mindset intervention reduced fixed-mindset beliefs among lower-achieving adolescents, with no significant variation in this effect detected across schools](../claims/growth-mindset-reduces-fixed-mindset-beliefs.md) [+M]
+- *Can a brief intervention, a programme or a teacher change a learner's mindset?* [A two-session growth mindset intervention reduced students' self-reported fixed-mindset beliefs in a national randomized experiment (0.33 SD)](../claims/growth-mindset-reduces-fixed-mindset-beliefs.md) [+M]
 - *Do learners who hold more of a growth mindset achieve more, and for whom is the link stronger or weaker?* [The meta-analytic correlation between growth mind-set and academic achievement is weak (r = .10)](../claims/growth-mindset-achievement-correlation-weak.md) [+M]
 
 ## Related Learner Variables

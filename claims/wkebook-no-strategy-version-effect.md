@@ -81,8 +81,9 @@ The authors tested interactions between strategy version and WMG and L2M pretest
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-questioning improves comprehension](self-questioning-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Reading Hurricane! two or more times was associated with higher posttest scores, but rereading Dragon's Lair was not associated with higher posttest outcomes](hurricane-repeated-reading-gains.md) — related
 - [Third-fifth grade students' target vocabulary scores rose significantly from pretest to posttest in one uncontrolled pre-post study of the Dragon's Lair WKe-Book](wkebook-dragons-lair-word-knowledge-gains.md) — related
 - [Teachers viewed the WKe-Books as engaging instructional tools but reported small group reviews and limited instructional time as feasibility considerations](wkebook-teacher-feasibility-perceptions.md) — related

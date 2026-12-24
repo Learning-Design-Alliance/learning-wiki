@@ -45,6 +45,8 @@ Subgroup analysis of the exam comparison by prior general pathology performance 
 Problems in the article itself, found on checking this page against it: Table 7 prints the group sizes under the wrong ages (20-year-olds N=39 and 51, older students N=179 and 150), contradicting Table 2 (20-year-olds 190 and 150, older 39 and 51).
 
 ## Related Claims
+
+- [In one course, flipped teaching raised homework attempts and accuracy before exams more for lower-GPA than for higher-GPA students](lower-gpa-students-gain-more-in-flipped-format.md) — the general claim this finding bears on, with the studies behind it
 - [In the flipped-classroom year, 20-year-old but not older students scored significantly higher in respiratory pathophysiology than the previous year's lecture cohort, with the largest difference in male below-median 20-year-olds](fc-age-academic-delay-moderation.md) — a broader claim this one bears on
 - [Respiratory pathophysiology exam scores were higher in a flipped-classroom cohort than in the previous year's lecture cohort, while traditionally taught blood pathophysiology scores did not differ](fc-pathophysiology-exam-gain.md) — a broader claim this one bears on
 - [Male but not female students scored significantly higher in respiratory pathophysiology in the flipped-classroom year than the previous year's lecture cohort, and males outscored females that year](fc-gender-difference-improvement.md) — related

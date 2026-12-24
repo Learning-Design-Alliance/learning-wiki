@@ -42,6 +42,19 @@ The review reports, citing Newton and Salvi (2020), a systematic review of 37 st
 
 > "Newton and Salvi (2020) completed a systematic review of research into educators' belief in and use of learning styles. They identified 37 studies from 2009 to early 2020, which captured the insights of 15,405 educators from 18 countries. In summary, 89% of teachers agreed that students learn better when taught with their preferred learning style."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do most educators still believe that teaching should match learning styles?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (2 review, 1 qualitative, 1 causal), `q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [John Hattie 2025](https://doi.org/10.1007/s10648-025-10002-w) | q2 · review · r2 | i? | this claim |
+| [Brown SBRE 2023](https://doi.org/10.3389/feduc.2023.1147498) | q2 · review · r2 | i? | [Educators overwhelmingly endorse the learning styles neuromyth across countries](educators-endorse-learning-styles-neuromyth.md) (supports); [Belief in the meshing hypothesis does not necessarily translate into classroom practice](belief-versus-practice-meshing.md) (qualifies) |
+| [Bowen 2025](https://doi.org/10.1038/s41539-025-00370-x) | q2 · qualitative · r2 | i? | [Learning-styles models (particularly VAK) continue to be believed in by most teachers and ](learning-styles-vak-persist-teacher-training.md) (supports) |
+| [Anja Prinz 2022](https://doi.org/10.1007/s11251-021-09568-z) | q2 · causal · r2 | i? | [Multimedia-learning misconceptions are highly prevalent among student teachers, with the l](multimedia-misconceptions-prevalent-student-teachers.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

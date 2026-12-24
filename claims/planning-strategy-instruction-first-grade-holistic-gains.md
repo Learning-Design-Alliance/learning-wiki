@@ -44,8 +44,11 @@ Cluster-randomized comparison of three intervention classes (N = 62) with two pr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one randomised study of 120 Iranian EFL learners, writing scores differed greatly across four kinds of pre-task planning and no planning](pre-task-planning-improves-essay-organization.md) — the general claim this finding bears on, with the studies behind it
+
+- [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
 - [Planning-strategy instruction improves first-graders' episodic narrative content, sustained at follow-up](episode-measure-gains-first-grade.md) — related
 - [Holistic writing gains from first-grade planning-strategy instruction persist at 7-week follow-up](planning-instruction-gains-sustained-follow-up.md) — related
 - [Supplementary exercises targeting outlining, coherence, and unity developed experimental-group students' writing skills to some extent in a controlled pre/post-test experiment](supplementary-exercises-improve-organized-efl-writing.md) — related

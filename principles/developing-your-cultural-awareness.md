@@ -26,7 +26,7 @@ sources:
 # Developing Your Cultural Awareness
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 20 claims (12 for, 8 mixed) · 28 studies (8 causal, 8 review, 5 associational, 3 quant-synthesis, 3 qualitative, 1 theoretical), `q1`–`q4` · 2 of 28 report an effect size · 14 claims rest on one study
+> **Evidence** · 22 claims (13 for, 9 mixed) · 30 studies (8 causal, 8 review, 6 associational, 3 quant-synthesis, 3 qualitative, 1 theoretical), `q1`–`q4` · 3 of 30 report an effect size · 16 claims rest on one study
 
 ## Conditional relationship
 
@@ -120,12 +120,15 @@ Educators, decisions, settings and outcomes differ across these (middle-school d
 
 - *When the learners are adults who act on others (teachers), does an empathy exercise change their conduct?* [A brief online empathic-discipline exercise for teachers halved suspensions in one randomized field experiment, while its preregistered replication found a small, marginal overall effect but narrowed group disparities](../claims/brief-intervention-empathic-discipline-cuts-suspensions.md) [~S]
 - *Does learning about learners' homes change how educators read their students, and does it reach the students?* [Teachers who took part in funds of knowledge household research are reported to have come to view their minority students as competent and to have raised their expectations of them.](../claims/funds-of-knowledge-research-raises-teacher-expectations.md) [+W]
+- *Do teachers judge the same student or the same work differently when the name or background signals an ethnic minority?* [Simply inserting a name indicating Turkish-origin background produced less favorable judgments of otherwise identical student descriptions](../claims/name-activates-ethnic-stereotyping-judgments.md) [+W]
+- *Do teachers' beliefs about culture and equity show in how they teach and in what they notice about students?* [Teachers with more positive multicultural attitudes and higher perspective taking abilities report engaging more frequently in both culturally and socially sensitive teaching](../claims/teacher-attitudes-perspective-taking-linked-crt.md) [+W]
+- *Does training change how educators see cultural difference and how confident they feel teaching across it?* [Following school-wide Double Check professional development, all teachers reported improved culturally responsive teaching self-efficacy, multicultural efficacy, behavior management self-efficacy, and lower stress](../claims/double-check-pd-improves-teacher-efficacy-prepost.md) [~W]
 
 ## Further evidence, not yet read against this model
 
 Claims the earlier page cited for mechanisms the cycle relies on. They are about learners, not educators, and are carried here by analogy.
 
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M] — about tutoring learners (children on long division, eighth graders); the earlier page used it for "awareness becomes meaningful when it changes how support is calibrated". It does not bear on how an educator develops cultural awareness, only on why a changed reading of a learner should change the support given.
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M] — about tutoring learners (children on long division, eighth graders); the earlier page used it for "awareness becomes meaningful when it changes how support is calibrated". It does not bear on how an educator develops cultural awareness, only on why a changed reading of a learner should change the support given.
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [~S] — about learners explaining material; the earlier page used it for "articulating assumptions makes them visible". Carried by analogy to an educator naming an assumption; untested for that.
 - [Teachers persisted in treating academic English as the endpoint of science learning during the first Language Storybook iteration](../claims/first-storybook-iteration-reified-academic-language-goals.md) [~W] — attached 2026-10-18 from Ashlyn Pierson et al. (2024), which proposed "Provide teachers explicit opportunities to connect new equity perspectives with day-to-day classroom teaching experiences".
 
@@ -145,7 +148,7 @@ A changed scenario response, a changed tally, a changed learner experience and a
 
 - [A 2020 guide, citing earlier studies, states that Black and Native girls' higher suspension rates reflect policies and adult biases, not differences in behavior](../claims/suspension-disparities-reflect-policies-and-adult-biases.md) [+W]
 - [Simply inserting a name indicating Turkish-origin background produced less favorable judgments of otherwise identical student descriptions](../claims/name-activates-ethnic-stereotyping-judgments.md) [+W]
-- [White teachers' deficit thinking about Black students produces a negative campus racial climate and unfriendly teacher-student relationships](../claims/deficit-thinking-negative-climate-relationships.md) [+W]
+- [One review argues that White teachers' deficit thinking about Black students leads to a negative campus racial climate and unfriendly teacher-student relationships](../claims/deficit-thinking-negative-climate-relationships.md) [+W]
 - [Equity-oriented leadership preparation through applied and reflective learning can deepen aspiring principals' understanding of bias and equitable practices](../claims/equity-oriented-principal-preparation.md) [+W]
 
 ## Related Principles
@@ -179,7 +182,7 @@ A changed scenario response, a changed tally, a changed learner experience and a
 Developing cultural awareness is the ongoing practice of examining how one's own background, assumptions, language, and institutional context shape teaching and learning across difference. For educators, this includes noticing bias, understanding how identity and power affect classroom experience, and designing instruction in ways that reduce stereotype threat and exclusion. It is not a one-time competency; it is a sustained reflective and relational practice that changes how instructors interpret learner behavior, choose materials, and respond to participation.
 
 ## Implications
-Developing cultural awareness improves instruction when it changes how educators interpret learners and make design decisions. Reflection, feedback, and observation can help instructors notice where hidden assumptions shape expectations, examples, responses to participation, or judgments about ability [Self-monitoring improves self-regulation and supports better learning decisions.](../claims/self-monitoring-improves-self-regulation.md) [+M]. But awareness only matters if it alters practice: the goal is not self-description, but better decisions about curriculum, facilitation, and support that reduce avoidable exclusion and widen legitimate ways for learners to participate. That usually requires both responsive adjustment in the moment [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M] and explicit articulation of what assumptions are shaping interpretation in the first place [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [~S].
+Developing cultural awareness improves instruction when it changes how educators interpret learners and make design decisions. Reflection, feedback, and observation can help instructors notice where hidden assumptions shape expectations, examples, responses to participation, or judgments about ability [Self-monitoring improves self-regulation and supports better learning decisions.](../claims/self-monitoring-improves-self-regulation.md) [+M]. But awareness only matters if it alters practice: the goal is not self-description, but better decisions about curriculum, facilitation, and support that reduce avoidable exclusion and widen legitimate ways for learners to participate. That usually requires both responsive adjustment in the moment [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M] and explicit articulation of what assumptions are shaping interpretation in the first place [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [~S].
 
 ### Context
 #### Requirements
@@ -217,7 +220,7 @@ Developing cultural awareness improves instruction when it changes how educators
 ### Claims
 
 - [Self-monitoring improves self-regulation and supports better learning decisions.](../claims/self-monitoring-improves-self-regulation.md) [+M] — instructors improve cultural awareness when they monitor recurring patterns in their own interpretation and practice
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M] — awareness becomes instructionally meaningful when it changes how support is calibrated for real learners
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M] — awareness becomes instructionally meaningful when it changes how support is calibrated for real learners
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [~S] — reflective articulation helps educators make tacit assumptions visible enough to revise
 
 ## Related Principles

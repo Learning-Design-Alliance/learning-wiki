@@ -44,7 +44,7 @@ The study found that short-term prompting (four weekly journals) activated cogni
 - [Short-term prompting in weekly learning journals increases university students' self-reported cognitive strategy use over time](../claims/short-term-journal-prompts-increase-cognitive-strategy-use.md) [+W]
 - [Short-term prompting in weekly learning journals increases university students' self-reported metacognitive strategy use over time](../claims/short-term-journal-prompts-increase-metacognitive-strategy-use.md) [+W]
 - [University students' self-efficacy showed no significant change during a unit of short-term prompting in learning journals](../claims/short-term-prompts-do-not-change-self-efficacy.md) [+W]
-- [Metacognitive prompts improve learning](../claims/metacognitive-prompts-improve-learning.md) [+M]
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](../claims/metacognitive-prompts-improve-learning.md) [+M]
 
 ## Related Strategies
 - 

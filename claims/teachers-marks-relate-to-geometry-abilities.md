@@ -43,6 +43,7 @@ Correlational analysis across sixty-three schools, computed separately per schoo
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review reports that teachers' grades correlate moderately with test scores, at about r = .30 to .60](grades-correlate-external-measures-review.md) — the general claim this finding bears on, with the studies behind it
 - [School grades show very wide variation among teachers, shrinking little within a single institution (Starch)](starch-wide-variation-school-grades.md) — related

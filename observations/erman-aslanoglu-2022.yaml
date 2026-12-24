@@ -1,0 +1,720 @@
+# Erman Aslanoglu (2022): peer assessment, self-assessment or ordinary teacher assessment of
+# narrative writing in three ninth-grade classes, Ankara, 7 weeks. Quasi-experiment with interviews.
+#
+# The article has several slips, recorded where they matter and never corrected in a number:
+# - the ANOVA's Cohen's f (.30) does not fit its own F(2, 99) = 20.857;
+# - section 3.2 swaps the self-assessment class's pretest and posttest means (Table 4 is right);
+# - section 3.4 labels the self-assessment group "(peer assessment)";
+# - Table 6 gives N = 33 for the self-assessment class, 34 elsewhere, so its mean is quoted from Table 4;
+# - Figure 1 swaps which experimental group did peer and which self-assessment.
+# Pairwise contrasts are printed only as p < .05, without a sample or a size.
+
+schema_version: 2
+study:
+  key: erman-aslanoglu-2022
+  citation: Erman Aslanoğlu, A. (2022). Examining the effect of peer and self assessment practices on
+    writing skills. International Journal of Assessment Tools in Education, 9(Special Issue), 179–196.
+  doi: "10.21449/ijate.1127815"
+  design:
+    family: quasi-experimental
+    design_detail: Pretest-posttest matched control-group quasi-experiment, the quantitative part of a
+      mixed-methods study, followed by student interviews. Three of six existing ninth-grade classes,
+      equal on Turkish course grades, were randomly selected and then randomly given one condition each.
+      One class per condition; the article calls it quasi-experimental.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: "2026-12-24"
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: peer-assessment-improves-performance
+  bearing: supports
+  anchor: erman-aslanoğlu-2022
+- claim: peer-feedback-improves-writing
+  bearing: qualifies
+  anchor: erman-aslanoğlu-2022
+evidence_base:
+  unit: participants
+  size:
+    value: 102
+    unit: participants
+  additional_sizes:
+  - value: 3
+    unit: classes
+    note: intact ninth-grade classes, one per condition
+  - value: 15
+    unit: participants
+    note: students interviewed, from varying levels of writing skill
+  population:
+    description: Ninth-grade students at one state high school in Ankara, with no earlier experience of
+      peer or self-assessment; 47.1%, 44.1% and 52.9% female in the peer, self and control classes.
+    age_or_stage: Grade 9
+    age: unreported
+  context:
+    setting: Turkish lessons in the regular classroom; the experimental and control groups had different
+      teachers.
+    country: Türkiye
+  arms:
+  - id: peer-assessment
+    description: Students learned about peer assessment and a writing rubric, wrote two narratives, and
+      in random groups of 3 or 4 had each text assessed by two groupmates with feedback. The teacher then
+      gave feedback on sample strong, average and weak texts.
+    size:
+      value: 34
+      unit: participants
+    elements:
+    - term: peer assessment with a rubric
+      anchors:
+      - elements/peer-assessment
+      - elements/rubrics
+    dose:
+      amount: 7
+      unit: weeks
+      detail: "21 hours in total; two practice writing tasks"
+  - id: self-assessment
+    description: As the peer class, but each student assessed their own texts with the rubric. The teacher
+      also gave feedback on sample strong, average and weak texts.
+    size:
+      value: 34
+      unit: participants
+    elements:
+    - term: self-assessment with a rubric
+      anchors:
+      - elements/self-assessment
+      - elements/rubrics
+    dose:
+      amount: 7
+      unit: weeks
+      detail: "21 hours in total; two practice writing tasks"
+  - id: teacher-assessment-control
+    description: "The usual curriculum: the teacher assessed the essays with a rubric and gave feedback."
+    size:
+      value: 34
+      unit: participants
+    elements:
+    - term: teacher feedback with a rubric
+      anchors:
+      - elements/rubrics
+    dose:
+      amount: 7
+      unit: weeks
+      detail: The same two practice writing tasks
+comparisons:
+- id: three-groups
+  kind: between-groups
+  index_arm:
+  - peer-assessment
+  - self-assessment
+  reference_arm: teacher-assessment-control
+  description: Omnibus difference among the three classes.
+- id: peer-vs-control
+  kind: between-groups
+  index_arm: peer-assessment
+  reference_arm: teacher-assessment-control
+  description: Peer assessment against teacher assessment.
+- id: peer-vs-self
+  kind: between-groups
+  index_arm: peer-assessment
+  reference_arm: self-assessment
+  description: Peer assessment against self-assessment.
+- id: self-vs-control
+  kind: between-groups
+  index_arm: self-assessment
+  reference_arm: teacher-assessment-control
+  description: Self-assessment against teacher assessment.
+- id: peer-pre-post
+  kind: within-subject-baseline
+  index_arm: peer-assessment
+  description: Posttest against the same class's pretest.
+- id: self-pre-post
+  kind: within-subject-baseline
+  index_arm: self-assessment
+  description: Posttest against the same class's pretest.
+- id: control-pre-post
+  kind: within-subject-baseline
+  index_arm: teacher-assessment-control
+  description: Posttest against the same class's pretest.
+- id: scoring
+  kind: none
+  description: A property of the scoring; no contrast.
+observations:
+- id: posttest-group-difference
+  sample:
+    value: 102
+    unit: participants
+  comparison_ref: three-groups
+  outcome:
+    construct: Narrative writing in the mother tongue (Turkish)
+    source_language: writing skills
+    measure: Narrative writing task scored by two raters with an analytic rubric of six criteria, each
+      1 to 4; the raters' mean score is used
+    scale: rubric points, maximum 24
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the programme (7 weeks, 21 hours)
+  result:
+    measure_type: other
+    estimate: 0.3
+    unit: Cohen's f, as printed
+    statistic: F(2, 99) = 20.857
+    p_value: "<.05 (table prints 0.00)"
+    model: One-way ANOVA of post-test scores
+    note: The printed f of .30 does not fit the printed F value, and the text calls it a large effect
+      although its own cut-offs put .25 at moderate and .40 at large. Recorded as printed; not to be used
+      as this contrast's size.
+  moderators:
+    reported: []
+    candidate:
+    - Different teachers taught the writing in the experimental and control groups (authors' limitation)
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: partial
+  observability_notes: One class per condition, with different teachers; students are analysed as independent
+    units. Table 6 prints N = 33 for the self-assessment group, against 34 everywhere else and 99 error
+    degrees of freedom.
+  source_quote: "2-99 20.857 0.00 ... When Cohen’s f effect size value (Cohen’s f =.30) of the difference\
+    \ between groups is investigated, it is found out that the difference has a “large effect” size."
+  source_location: Section 3.4 and Table 6
+- id: posttest-peer-vs-control
+  comparison_ref: peer-vs-control
+  outcome:
+    construct: Narrative writing in the mother tongue (Turkish)
+    source_language: writing skills
+    measure: Narrative writing task scored by two raters with an analytic rubric of six criteria, each
+      1 to 4; the raters' mean score is used
+    scale: rubric points, maximum 24
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the programme (7 weeks, 21 hours)
+  result:
+    measure_type: other
+    p_value: "<.05"
+    model: Scheffe's test after the ANOVA
+    descriptives: peer 19.53 (SD 3.82) vs control 13.18 (SD 4.22)
+  moderators:
+    reported: []
+    candidate:
+    - Different teachers taught the writing in the experimental and control groups (authors' limitation)
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One class per condition, with different teachers; students are analysed as independent
+    units.
+  source_quote: The results suggest that writing skills of the students who attended to the 1st Experimental
+    Group (peer assessment) were significantly higher than those of the 2nd Experimental Group (peer assessment)
+    (p < .05) and Control Group (p< .05).
+  source_location: Section 3.4 and Table 6
+- id: posttest-peer-vs-self
+  comparison_ref: peer-vs-self
+  outcome:
+    construct: Narrative writing in the mother tongue (Turkish)
+    source_language: writing skills
+    measure: Narrative writing task scored by two raters with an analytic rubric of six criteria, each
+      1 to 4; the raters' mean score is used
+    scale: rubric points, maximum 24
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the programme (7 weeks, 21 hours)
+  result:
+    measure_type: other
+    p_value: "<.05"
+    model: Scheffe's test after the ANOVA
+    descriptives: peer 19.53 (SD 3.82) vs self 16.09 (SD 4.13)
+    note: The sentence labels the self-assessment group "(peer assessment)" by mistake; the tables and
+      discussion make the comparison clear.
+  moderators:
+    reported: []
+    candidate:
+    - Different teachers taught the writing in the experimental and control groups (authors' limitation)
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One class per condition, with different teachers; students are analysed as independent
+    units.
+  source_quote: The results suggest that writing skills of the students who attended to the 1st Experimental
+    Group (peer assessment) were significantly higher than those of the 2nd Experimental Group (peer assessment)
+    (p < .05) and Control Group (p< .05).
+  source_location: Section 3.4 and Table 6
+- id: posttest-self-vs-control
+  comparison_ref: self-vs-control
+  outcome:
+    construct: Narrative writing in the mother tongue (Turkish)
+    source_language: writing skills
+    measure: Narrative writing task scored by two raters with an analytic rubric of six criteria, each
+      1 to 4; the raters' mean score is used
+    scale: rubric points, maximum 24
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the programme (7 weeks, 21 hours)
+  result:
+    measure_type: other
+    p_value: "<.05"
+    model: Scheffe's test after the ANOVA
+    descriptives: self 16.09 (SD 4.13) vs control 13.18 (SD 4.22)
+  moderators:
+    reported: []
+    candidate:
+    - Different teachers taught the writing in the experimental and control groups (authors' limitation)
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One class per condition, with different teachers; students are analysed as independent
+    units.
+  source_quote: the writing skills of the students in the 2nd Experimental Group (self-assessment) were
+    found to be higher than those of the Control Group (p< .05).
+  source_location: Section 3.4 and Table 6
+- id: pretest-group-difference
+  sample:
+    value: 102
+    unit: participants
+  comparison_ref: three-groups
+  outcome:
+    construct: Narrative writing in the mother tongue (Turkish)
+    source_language: writing skills
+    measure: Narrative writing task scored by two raters with an analytic rubric of six criteria, each
+      1 to 4; the raters' mean score is used
+    scale: rubric points, maximum 24
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: before the programme
+  result:
+    measure_type: other
+    statistic: F(2, 99) = .023
+    p_value: ".98"
+    model: One-way ANOVA of pre-test scores
+    interpretation: No significant difference between the classes before the programme.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: a significant difference was not detected between the groups regarding the mean scores
+    for writing skills [F(2-99)=.023; p>.05]
+  source_location: Section 2.2 and Table 1
+- id: gain-peer-assessment
+  sample:
+    value: 34
+    unit: participants
+  comparison_ref: peer-pre-post
+  outcome:
+    construct: Narrative writing in the mother tongue (Turkish)
+    source_language: writing skills
+    measure: Narrative writing task scored by two raters with an analytic rubric of six criteria, each
+      1 to 4; the raters' mean score is used
+    scale: rubric points, maximum 24
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the programme (7 weeks, 21 hours)
+  result:
+    measure_type: eta_squared
+    estimate: 0.815
+    statistic: t(33) = -12.058
+    p_value: "<.05"
+    model: Paired-samples t-test, pretest against posttest
+    note: A within-group change, not an effect of the programme against a comparison.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: '[t(33)= -12.058, p< .05] ... Eta-squared effect size was found as ƞ2= 0.815.'
+  source_location: Section 3.1 and Table 3
+- id: gain-self-assessment
+  sample:
+    value: 34
+    unit: participants
+  comparison_ref: self-pre-post
+  outcome:
+    construct: Narrative writing in the mother tongue (Turkish)
+    source_language: writing skills
+    measure: Narrative writing task scored by two raters with an analytic rubric of six criteria, each
+      1 to 4; the raters' mean score is used
+    scale: rubric points, maximum 24
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the programme (7 weeks, 21 hours)
+  result:
+    measure_type: eta_squared
+    estimate: 0.658
+    statistic: t(33) = -7.983
+    p_value: "<.05"
+    model: Paired-samples t-test, pretest against posttest
+    note: A within-group change. The running text swaps the two means (posttest 12.79, pretest 16.09);
+      Table 4 has them the right way round.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: '[t(33)=-7.983, p< .05] ... Eta-squared effect size was found as ƞ2= 0.658.'
+  source_location: Section 3.2 and Table 4
+- id: gain-control
+  sample:
+    value: 34
+    unit: participants
+  comparison_ref: control-pre-post
+  outcome:
+    construct: Narrative writing in the mother tongue (Turkish)
+    source_language: writing skills
+    measure: Narrative writing task scored by two raters with an analytic rubric of six criteria, each
+      1 to 4; the raters' mean score is used
+    scale: rubric points, maximum 24
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the programme (7 weeks, 21 hours)
+  result:
+    measure_type: other
+    statistic: t(33) = -1.496
+    p_value: ".144"
+    model: Paired-samples t-test, pretest against posttest
+    interpretation: No significant change.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: there was no significant difference between the mean scores of pre- test and post-test
+    of writing skills of the Control Group [t(33)=-1.496, p> .05]
+  source_location: Section 3.3 and Table 5
+- id: pretest-mean-peer-assessment
+  sample:
+    value: 34
+    unit: participants
+  arm_ref: peer-assessment
+  outcome:
+    construct: Narrative writing in the mother tongue (Turkish)
+    source_language: writing skills
+    measure: Narrative writing task scored by two raters with an analytic rubric of six criteria, each
+      1 to 4; the raters' mean score is used
+    scale: rubric points, maximum 24
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: before the programme
+  result:
+    measure_type: mean
+    estimate: 12.56
+    sd: 5.06
+    unit: rubric points out of 24
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "1st Experimental (Peer) group 34 12.56 5.06"
+  source_location: Table 1
+- id: pretest-mean-self-assessment
+  sample:
+    value: 34
+    unit: participants
+  arm_ref: self-assessment
+  outcome:
+    construct: Narrative writing in the mother tongue (Turkish)
+    source_language: writing skills
+    measure: Narrative writing task scored by two raters with an analytic rubric of six criteria, each
+      1 to 4; the raters' mean score is used
+    scale: rubric points, maximum 24
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: before the programme
+  result:
+    measure_type: mean
+    estimate: 12.79
+    sd: 4.33
+    unit: rubric points out of 24
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "2nd Experimental (Self) group 34 12.79 4.33"
+  source_location: Table 1
+- id: pretest-mean-teacher-assessment-control
+  sample:
+    value: 34
+    unit: participants
+  arm_ref: teacher-assessment-control
+  outcome:
+    construct: Narrative writing in the mother tongue (Turkish)
+    source_language: writing skills
+    measure: Narrative writing task scored by two raters with an analytic rubric of six criteria, each
+      1 to 4; the raters' mean score is used
+    scale: rubric points, maximum 24
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: before the programme
+  result:
+    measure_type: mean
+    estimate: 12.65
+    sd: 4.24
+    unit: rubric points out of 24
+    note: Table 5 prints 12.64 for the same mean.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Control group 34 12.65 4.24
+  source_location: Table 1
+- id: posttest-mean-peer-assessment
+  sample:
+    value: 34
+    unit: participants
+  arm_ref: peer-assessment
+  outcome:
+    construct: Narrative writing in the mother tongue (Turkish)
+    source_language: writing skills
+    measure: Narrative writing task scored by two raters with an analytic rubric of six criteria, each
+      1 to 4; the raters' mean score is used
+    scale: rubric points, maximum 24
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the programme (7 weeks, 21 hours)
+  result:
+    measure_type: mean
+    estimate: 19.53
+    sd: 3.82
+    unit: rubric points out of 24
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "1st Experimental Group (Peer) 34 19.53 3.82"
+  source_location: Table 6
+- id: posttest-mean-self-assessment
+  sample:
+    value: 34
+    unit: participants
+  arm_ref: self-assessment
+  outcome:
+    construct: Narrative writing in the mother tongue (Turkish)
+    source_language: writing skills
+    measure: Narrative writing task scored by two raters with an analytic rubric of six criteria, each
+      1 to 4; the raters' mean score is used
+    scale: rubric points, maximum 24
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the programme (7 weeks, 21 hours)
+  result:
+    measure_type: mean
+    estimate: 16.09
+    sd: 4.13
+    unit: rubric points out of 24
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Posttest 34 16.09 4.13
+  source_location: Table 4
+- id: posttest-mean-teacher-assessment-control
+  sample:
+    value: 34
+    unit: participants
+  arm_ref: teacher-assessment-control
+  outcome:
+    construct: Narrative writing in the mother tongue (Turkish)
+    source_language: writing skills
+    measure: Narrative writing task scored by two raters with an analytic rubric of six criteria, each
+      1 to 4; the raters' mean score is used
+    scale: rubric points, maximum 24
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the programme (7 weeks, 21 hours)
+  result:
+    measure_type: mean
+    estimate: 13.18
+    sd: 4.22
+    unit: rubric points out of 24
+    note: Table 5 prints SD 4.21 for the same group.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Control Group 34 13.18 4.22
+  source_location: Table 6
+- id: rater-agreement-pretest
+  comparison_ref: scoring
+  outcome:
+    construct: Agreement of the two raters on writing scores
+    source_language: inter-rater coherency
+    measure: Total rubric scores from two teachers
+    scale: Kendall's W, 0 to 1
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: before the programme
+  result:
+    measure_type: reliability
+    estimate: 0.87
+    reliability:
+      statistic: other
+      over: raters
+      form: Kendall's W
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The article does not say how many scripts the coefficient covers.
+  source_quote: inter-rater coherency for the pretest and posttest was found as 0.87 and 0.89, respectively
+  source_location: Section 2.4.2
+- id: rater-agreement-posttest
+  comparison_ref: scoring
+  outcome:
+    construct: Agreement of the two raters on writing scores
+    source_language: inter-rater coherency
+    measure: Total rubric scores from two teachers
+    scale: Kendall's W, 0 to 1
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the programme (7 weeks, 21 hours)
+  result:
+    measure_type: reliability
+    estimate: 0.89
+    reliability:
+      statistic: other
+      over: raters
+      form: Kendall's W
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The article does not say how many scripts the coefficient covers.
+  source_quote: inter-rater coherency for the pretest and posttest was found as 0.87 and 0.89, respectively
+  source_location: Section 2.4.2
+- id: student-views-peer-assessment
+  arm_ref: peer-assessment
+  outcome:
+    construct: Students' views of peer assessment for their writing
+    source_language: opinions of the students regarding the effect of peer-assessment practices on writing
+      skills
+    measure: Semi-structured interview, content analysis
+    scale: code frequencies
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: interviews at the end of data collection
+  result:
+    measure_type: qualitative
+    finding: Interviewed students said peer feedback helped them see shortcomings and correct mistakes
+      (12), that assessing others showed them their own shortcomings (7), and that writing became less
+      worrying (6) and more motivating (10). A few disliked being assessed by a friend (2) or felt insufficient
+      as assessors (1).
+    perspective: participant
+    collection_method: semi-structured interviews
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: "15 students were interviewed in all; how many came from each class is not said."
+  source_quote: "12 of the students stated that feedback given by peers during writing practices provided\
+    \ for realizing the shortcomings of their writings and contributed to their correction."
+  source_location: Section 3.5, Tables 7 and 8
+not_yet_extracted:
+- Students' views of self-assessment (Tables 9 and 10)
+- Intra-rater agreement over three weeks, 0.92 by the Miles and Huberman formula (Section 2.4.2)
+- Expert agreement on the rubric, 89% to 97% (Section 2.4.2)
+- Equality of six classes on Turkish course grades before selection (Section 2.2)

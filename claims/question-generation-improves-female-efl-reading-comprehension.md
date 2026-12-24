@@ -51,7 +51,7 @@ Quasi-experiment with 30 Iranian female high school students per group. Post-tes
 ## Related Claims
 - [Female EFL learners attain significantly higher reading comprehension scores than male learners under question-generation strategy](female-efl-learners-outperform-males-reading-comprehension.md) — related
 - [Question-generation strategy significantly improves Iranian male EFL learners' reading comprehension](question-generation-improves-male-efl-reading-comprehension.md) — related
-- [Question-generation strategy produces significantly better overall reading comprehension performance than conventional instruction](question-generation-significant-overall-effect-reading-comprehension.md) — possibly the same claim (merge candidate)
+- [One study of 120 Iranian EFL learners reports a significant reading-comprehension difference between question-generation and conventional groups, but the group means it prints barely differ](question-generation-significant-overall-effect-reading-comprehension.md) — possibly the same claim (merge candidate)
 - [Reading strategies training also improves inferential reading comprehension of elementary-proficiency EFL vocational students](strategies-training-improves-inferential-comprehension-efl.md) — related
 - [Intervention-group students also performed better than control-group students on a learning test after the intervention](ig-better-learning-test-postintervention.md) — related
 - [After the questioning–answering intervention, eighth-grade students in the intervention group were significantly better than control-group students at answering intra- and intertextual inferential questions](ig-significantly-better-inferential-questions-postintervention.md) — related

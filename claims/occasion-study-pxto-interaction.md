@@ -70,7 +70,7 @@ A person x rater x task x occasion G study with the science data: two raters sco
 
 ## Related Claims
 
-- [Task-sampling variability is the major source of measurement error in performance assessments across subject matters and levels of analysis](task-sampling-major-source-of-error.md) — a broader claim this one bears on
+- [Task-sampling variability is the major source of measurement error in performance assessments across subject matters and levels of analysis](task-sampling-major-error-source.md) — a broader claim this one bears on
 - [Aggregating three hands-on investigations into a total science achievement score substantially increases cross-occasion generalizability, reaching 0.80 with two occasions](aggregated-investigations-increase-generalizability.md) — related
 - [At the school level, the person:school x task interaction is the major error source (41%) and within-school variation (22%) far exceeds between-school variation (7%)](school-level-task-sampling-error.md) — related
 - [The major source of measurement error in performance assessment stability is the person by occasion (residual) interaction](person-by-occasion-residual-dominant-error.md) — related
@@ -80,5 +80,4 @@ A person x rater x task x occasion G study with the science data: two raters sco
 - [In a person x occasion x task x method G study over three hands-on tasks, the pto variance component (0.79) again exceeds the pt component (0.65)](pto-exceeds-pt-in-method-gstudy.md) — related
 - [In a retest G study of hands-on science tasks, the person x task x occasion variance component (1.16) exceeds the person x task component (.063), showing task- and occasion-sampling variability are confounded](task-occasion-confound-larger-than-task-sampling.md) — possibly the same claim (merge candidate)
 - [The variance component labeled pupil-by-task interaction in many assessments partly reflects unstable pupil performance across occasions, not reproducible interaction](pt-component-confounds-interaction-with-occasion-instability.md) — related
-- [Task-sampling variability is the major source of measurement error, requiring large numbers of tasks for generalizable scores](task-sampling-major-error-source.md) — related
 - [For ratings averaged over 16 tasks, differences between examinees dominate the variance, the Person x Task interaction is the largest source of error, and rater stringency adds about 3% of error](clauser-1999-person-x-task-largest-error-component-in-ratings.md) — related

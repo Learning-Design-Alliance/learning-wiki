@@ -43,8 +43,9 @@ Narrative synthesis of mathematics timing experiments (e.g., Brosvic et al., 200
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review reports that in three cued-recall studies pretesting helps paired-associate learning only when correct-answer feedback is immediate, but helps trivia-fact learning even when feedback is delayed up to 24 hours](feedback-timing-moderates-pretesting.md) — the general claim this finding bears on, with the studies behind it
 - [Corrective feedback largely benefits children ages 3-11 relative to practice without feedback, with 93% of reviewed papers reporting at least one positive effect](corrective-feedback-benefits-children-ages-3-11.md) — related
 - [Corrective word-reading feedback effects depend on timing and reader skill: delayed feedback enhanced word-reading accuracy, and phonics feedback helped poor readers while better readers performed best with no feedback](word-reading-corrective-feedback-timing-and-skill.md) — related
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) — related

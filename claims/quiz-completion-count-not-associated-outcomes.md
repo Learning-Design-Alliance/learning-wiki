@@ -43,8 +43,9 @@ Null comparison reported in Results across participation levels (median 15 quizz
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom testing (quizzing) significantly boosts student academic achievement to a medium extent (g = 0.499).](classroom-quizzing-medium-effect-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [ABP CE first-attempt pass rates increased at two of three programs during BESE implementation, with a ceiling effect at the third](bese-implementation-pass-rates-increased.md) — related
 - [Composite and PGY-1 BESE scores correlate with final-year In-Training Examination scores](bese-scores-correlate-ite.md) — related
 - [Residents in the bottom composite BESE score quartile are more likely to fail the ABP CE on first attempt](bottom-quartile-bese-higher-failure-risk.md) — related

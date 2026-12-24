@@ -65,6 +65,8 @@ Descriptive comparison of mean gain scores in the quasi-experimental study. The 
 Problems in the article itself, found on checking this page against it: Text and Table 2 give different mean gains (58.58 and 41.31 against 48.31 and 41.57); the table agrees with its own means. Abstract says two intact classes, the design section says four classes from four schools.
 
 ## Related Claims
+
+- [The jigsaw classroom overall leads to positive effects, but findings vary depending on the academic subjects and psychosocial variables measured](jigsaw-overall-positive-effects-vary-by-subject-and-variable.md) — the general claim this finding bears on, with the studies behind it
 - [Both Jigsaw II and ICI groups improved from pre-test to post-test, indicating both benefited from computer-assisted instruction.](both-groups-improved-cai.md) — related
 - [Nigerian SS II physics students taught with computer-assisted STAD cooperative learning achieved significantly higher post-test scores than students taught with Individualized Computer Instruction](computer-assisted-stad-beats-ici-physics-achievement.md) — related
 - [Computer-assisted Jigsaw II students retained physics concepts significantly better than ICI students on a delayed test.](caj2-retention-gains-over-ici.md) — related

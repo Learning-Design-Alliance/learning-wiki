@@ -44,7 +44,7 @@ The review defines SM as "a set of strategies that students are trained in to as
 - [Single-case effects of self-management interventions are not moderated by intervention characteristics (duration, fidelity assessment, fidelity method, or training)](../claims/sm-effects-not-moderated-intervention-characteristics.md) [~W]
 - [Group-design studies show a significant main effect of self-management interventions on classroom behaviors (g = 0.63), but rest on only four studies](../claims/sm-group-design-main-effect-g063.md) [+M]
 - [Self-management interventions significantly and positively impact academic outcomes (achievement and work completion) in single-case design studies](../claims/sm-interventions-improve-academic-outcomes-scd.md) [+M]
-- [Self Monitoring Improves On Task Behavior](../claims/self-monitoring-improves-on-task-behavior.md) [+M]
+- [In small single-case studies, self-monitoring prompted by an app or vibrating device improves the on-task behaviour of school students, many of them with or at risk for disabilities](../claims/self-monitoring-improves-on-task-behavior.md) [+M]
 
 ## Related Theories
 

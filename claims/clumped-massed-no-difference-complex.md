@@ -48,7 +48,7 @@ Bonferroni-corrected planned comparison within the complex generalization ANOVA 
 - [Spaced lessons produce greater gains in complex generalization than both clumped and massed lessons](spaced-beats-clumped-and-massed-complex-generalization.md) — related
 - [Spaced lessons produce greater gains in simple generalization of science concepts than massed lessons in 5–7-year-old children](spaced-beats-massed-simple-generalization-children.md) — related
 - [Short-interval (2.5-minute) spaced practice outperformed massed practice on a laparoscopic transfer task in Mackay et al.](mackay-short-interval-spaced-outperformed-massed.md) — related
-- [Spacing study opportunities impairs short-term performance but enhances long-term retention of verbal material, including complex materials](spacing-effect-learning-performance-dissociation.md) — related
+- [Spaced study of word pairs gives about the same immediate performance as massed study but better recall a week later](spacing-effect-learning-performance-dissociation.md) — related
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — related
 - [Spaced Retrieval Improves Retention](spaced-retrieval-improves-retention.md) — related
 - [Expanding spaced schedule not significantly more effective than intensive schedule for collocation learning](spacing-no-advantage-collocations.md) — related

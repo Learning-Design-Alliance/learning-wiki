@@ -43,8 +43,9 @@ Two-way mixed-design ANOVA with 105 fifth-grade students randomly assigned to SR
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning outcomes in online and blended environments](srl-interventions-moderate-effect-online-blended.md) — the general claim this finding bears on, with the studies behind it
 - [Extraneous cognitive load in IVR negatively predicted learning outcomes: environmental load reduced SRL gains in both groups, and instructional load reduced knowledge in the NSRL group](extraneous-load-negatively-predicts-ivr-outcomes.md) — related
 - [University students scored higher on a domain knowledge test (large effect) and concept maps (medium effect) after a 45-minute reading and essay-writing task, with no comparison group](srl-task-learning-gains-domain-concept-maps.md) — related
 - [Retail apprentices in classes taught with IVR gained more domain-specific knowledge than those in classes taught with paper-based tasks](ivr-larger-knowledge-gain-retail-vet.md) — related

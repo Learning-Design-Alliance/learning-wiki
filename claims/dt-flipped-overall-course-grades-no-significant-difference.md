@@ -43,8 +43,9 @@ Observational comparison of overall course scores from the education management 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning-by-design shows medium- to large-sized positive effects on student achievement in K-12 STEM education, per meta-analysis cited by the review](learning-by-design-medium-large-effects-stem.md) — the general claim this finding bears on, with the studies behind it
 - [Test scores on flipped-taught chapters (respiratory and female reproductive systems) were significantly higher for the 2021 design-thinking flipped cohort than for the 2020 cohort](dt-flipped-chapter-test-scores-significantly-improved.md) — related
 - [Medical students taught under the reformed biochemistry model (stomatology cohorts) earned significantly higher final-exam grades than traditionally taught peers (clinical medicine cohorts) across 2020–2022, with mean differences of 2.76–3.92 points](biochem-reform-higher-exam-scores-three-cohorts.md) — related
 - [Cohorts taught with the flipped classroom earned significantly higher average grades than earlier cohorts taught traditionally, in a non-equivalent-groups comparison](flipped-classroom-higher-grades-than-traditional.md) — related

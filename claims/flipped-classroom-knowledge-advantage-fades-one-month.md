@@ -45,6 +45,8 @@ One-month follow-up comparison in the same 151-nurse quasi-experiment, where the
 Problems in the article itself, found on checking this page against it: Table 2 has misprints: the pretest knowledge comparison is given as t = 1.96, p = .520 (that t gives about .052, and the GEE baseline group difference is p = .049), and the flipped group's one-month SD of 4.76 is out of line with the others (about 15 to 19). The one-month result itself is supported by the GEE (p = .157).
 
 ## Related Claims
+
+- [Flipped classroom shows increased short-term summative test scores compared to traditional classroom, but long-term effects are insignificant](flipped-classroom-short-term-score-gains-long-term-insignificant.md) — the general claim this finding bears on, with the studies behind it
 - [Both flipped classroom and traditional instruction groups improve EBN knowledge and self-efficacy after training, with scores declining by one month](both-groups-improve-then-decline-ebn.md) — a broader claim this one bears on
 - [Flipped classroom teaching produces significantly higher immediate post-course EBN knowledge scores than traditional lecture-based instruction](flipped-classroom-immediate-ebn-knowledge-gains.md) — related
 - [Flipped classroom teaching produces significantly higher immediate post-course self-efficacy in EBN practice than traditional instruction](flipped-classroom-immediate-self-efficacy-gains.md) — related

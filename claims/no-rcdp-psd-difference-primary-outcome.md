@@ -43,10 +43,18 @@ Repeated measures ANOVA comparing RCDP and PSD arms across scenarios 1, 3, and 4
 
 ## Discussion
 
-
 ## Related Claims
-- [Simulated pediatric CPR performance deteriorated after a 5-6-week washout in both groups](cpr-performance-decay-after-5-week-washout.md) — related
+
+- [RCDP training yields significantly higher immediate post-training forceps operation scores than traditional teaching among G&O residents](rcdp-higher-immediate-forceps-scores.md) — the general claim this finding bears on, with the studies behind it
+
+- [In one randomized trial, skill declined more after rapid cycle deliberate practice than after traditional training](rcdp-greater-skill-decay-than-ttm.md) — the general claim this finding bears on, with the studies behind it
+
+- [Neither RCDP nor TRD is meaningfully better than the other for improving teamwork knowledge or team performance in interprofessional pediatric emergency department simulation training](rcdp-vs-trd-no-meaningful-difference.md) — the general claim this finding bears on, with the studies behind it
+
+- [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) — the general claim this finding bears on, with the studies behind it
+
+- [Stop-and-go debriefing shows no significant difference from post-scenario debriefing in skill acquisition at four weeks in medical simulation training](stop-and-go-debriefing-no-skill-acquisition-difference.md) — the general claim this finding bears on, with the studies behind it
+- [After a 5-6-week washout, residents took significantly longer to start chest compressions in simulated pediatric CPR in the rapid cycle deliberate practice group, but not significantly longer in the postsimulation debriefing group](cpr-performance-decay-after-5-week-washout.md) — related
 - [Time to initiation of chest compressions decreased significantly from baseline to post-training in both RCDP and PSD groups](rcdp-psd-both-improve-time-to-chest-compressions.md) — related
 - [Secondary task times (e.g., time to defibrillation) improved then decayed, with no between-group differences; compression quality showed no group differences](secondary-outcomes-no-group-differences.md) — related
-- [RCDP-trained resident teams complete shorter pauses between chest compression cycles than IS-trained teams (6.20 vs 14.20 seconds)](rcdp-shortens-cpr-pause-duration-vs-is.md) — related
-- [Teams of residents trained by rapid cycle deliberate practice paused compressions for less time than teams trained by immersive simulation, with no reliable difference detected in eight other timed resuscitation actions](rcdp-other-timed-acls-metrics-null.md) — related
+- [RCDP-trained resident teams complete shorter pauses between chest compression cycles than IS-trained teams (6.20 vs 14.20 seconds)](rcdp-other-timed-acls-metrics-null.md) — related

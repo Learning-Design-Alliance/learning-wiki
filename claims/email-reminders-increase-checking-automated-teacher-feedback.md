@@ -45,7 +45,7 @@ First-stage results (Table 3) of the randomized controlled trial in Code in Plac
 
 
 ## Related Claims
-- [Checking automated feedback improves instructors’ uptake of student contributions by about 13% (TOT) with a 7% intent-to-treat effect](automated-feedback-improves-teacher-uptake.md) — related
+- [Automated feedback emails raise instructors' uptake of student contributions slightly, by about 7% of the control mean](automated-feedback-improves-teacher-uptake.md) — related
 - [Instructors' checking of automated feedback is suggestively linked to higher completion of one of two student assignments and more survey responses, but not to higher course ratings](automated-feedback-student-completion-satisfaction.md) — related
 - [Personalized email reminders raised the probability of being on time with online coursework by an estimated 14 percentage points (95% CI 3%-25%) compared with general reminders among adult professionals](personalized-reminders-increase-ontime-probability.md) — related
 - [Students in the technology-enhanced learning group rate e-mail reminders significantly more important after experiencing the course than before it](tel-students-value-email-reminders-more-after-course.md) — related

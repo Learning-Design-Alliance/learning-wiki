@@ -44,8 +44,9 @@ Accuracy analysis from the same pilot: amendments were classified by the faculty
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Instructor verification of AI-generated content before delivery is feasible and crucial for quality, per prior systems reviewed](instructor-verification-feasible-crucial.md) — the general claim this finding bears on, with the studies behind it
 - [A git-history audit found 96.3% of AI-generated answer-key question blocks needed no post-release semantic repair](ai-answer-keys-mostly-correct-git-audit.md) — related
 - [A custom GPT-based model generated pharmacology SAQ feedback approximately 15 times faster than fully manual faculty marking in a pilot study](custom-gpt-saq-feedback-15x-faster-than-manual-marking.md) — related
 - [Students rated faculty-reviewed AI-generated pharmacology feedback 4 out of 5, but 8 of 20 AI feedback files needed faculty amendment before release](students-rate-moderated-ai-feedback-median-4-of-5.md) — related

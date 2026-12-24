@@ -43,8 +43,9 @@ Randomized controlled trial of eighty final-year clerkship students at Al-Nafees
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In an RCT reviewed here, adding AI-generated feedback to a GenAI virtual patient improved medical students' clinical decision-making relative to simulation alone](ai-feedback-improves-clinical-decision-making-rct.md) — the general claim this finding bears on, with the studies behind it
 - [The Liverpool Communication Skills Assessment Scale showed high internal consistency (α = 0.83) when completed by simulated patients and faculty across four OSCE stations](lcsas-reliability-local-context.md) — related
 - [Case-based learning combined with multidisciplinary team teaching yields superior OSCE clinical skills scores, particularly in treatment planning and doctor-patient communication, but not in physical examination.](cbl-mdt-superior-osce-clinical-skills-treatment-planning-communication.md) — related
 - [Pre-test OSCE scores were lowest on clarifying and summarizing and highest on general audibility and enunciation](pretest-item-gaps-communication-osce.md) — related

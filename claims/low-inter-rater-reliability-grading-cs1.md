@@ -40,8 +40,9 @@ Inter-rater reliability analysis of seven groups of four graders, each grading t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Raters differed significantly in severity/leniency in the MFRM analysis](raters-differed-severity-mfrm.md) — the general claim this finding bears on, with the studies behind it
 - [Correctness was the most consistently graded of the four assessed skills](correctness-most-consistently-graded-skill.md) — reports the opposite
 - [Higher degree level and prior grading experience did not increase grading consistency](degree-level-not-increase-grading-consistency.md) — related
 - [Individual graders were rarely self-consistent when regrading a duplicated assignment](individual-graders-self-inconsistent-duplicate.md) — related

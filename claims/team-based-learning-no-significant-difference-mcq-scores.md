@@ -43,8 +43,9 @@ A meta-analysis of randomized controlled trials and crossover trials; two compar
 
 ## Discussion
 
-
 ## Related Claims
+
+- [TBL students achieve significantly higher post-test final scores than LBL students in medical education](tbl-higher-post-test-scores-than-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [Blended teaching shows no significant difference in multiple-choice question scores compared to traditional teaching](blended-teaching-no-significant-difference-mcq-scores.md) — related
 - [Simulation teaching improves medical students' multiple-choice question scores compared to traditional teaching](simulation-teaching-improves-mcq-scores-medical-students.md) — related
 - [Flipped classroom teaching improves medical students' multiple-choice question scores compared to traditional teaching](flipped-classroom-improves-mcq-scores-medical-students.md) — related

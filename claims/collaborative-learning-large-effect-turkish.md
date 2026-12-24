@@ -43,8 +43,9 @@ Random effects model analysis of 6 collaborative learning studies (95% CI 0.448�
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](collaborative-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Multiple intelligences-based learning has a large positive effect on academic success in Turkish language instruction (REM ES = 1.332)](multiple-intelligences-large-effect-turkish.md) — related
 - [Game-based learning has a large positive effect on academic success in Turkish language instruction (REM ES = 1.538)](game-based-learning-large-effect-turkish.md) — related
 - [Creative drama-based learning has a large positive effect on academic success in Turkish language instruction (REM ES = 1.712)](creative-drama-large-effect-turkish.md) — related

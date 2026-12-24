@@ -3,13 +3,13 @@ type: claim
 title: Segmentation increases learning time
 description: Segmentation increases learning time
 id: segmenting-increases-learning-time
+aliases: [segmented-conditions-longer-completion-time]
 status: review
 generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-24
 sources:
   - id: rey-2019
     resource: "https://doi.org/10.1007/s10648-018-9456-4"
@@ -34,11 +34,14 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r2`, 1 quant-synthesis `r?` · `q3` · n=130 airport security screeners in the four lesson groups
-> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
+
 `q3 i?` Segmented multimedia instruction increases learning time relative to continuous presentation. [→ Rey 2019](#rey-2019)
 `q3 i?` Screeners took about a minute longer to finish an 11-minute lesson when it was split into segments they started themselves. [→ Wyssenbach et al. 2025](#wyssenbach-et-al-2025)
+
+`q3 i?` Segmented groups took more time overall and for each relevant content segment (segments 1 to 13). [→ Thomas Wyssenbach 2025](#wyssenbach-et-al-2025)
 
 ## Evidence
 
@@ -61,6 +64,18 @@ Wyssenbach, T., Kaufmann, K., & Schwaninger, A. (2025). Segmentation influences 
 At an airport, 130 security screeners were randomly assigned to a lesson on 3D scanning as 2D video or in a virtual reality headset, played continuously or in 14 segments that learners started themselves. Logged time on the learning content was longer in the segmented versions: 700.42 against 644.53 seconds for video and 701.25 against 644.70 seconds in virtual reality, all ps < 0.001, one-tailed. The segmented times include the time learners took to start the next segment.
 
 > "participants in the segmented conditions took more time to complete the learning content than in the continuous condition (all ps < 0.001"
+
+<!-- merged 2026-12-24 from segmented-conditions-longer-completion-time: that page's entry for this study, which differed from the one above, kept verbatim.
+### Thomas Wyssenbach 2025
+
+Thomas Wyssenbach, Kaspar Kaufmann, Adrian Schwaninger. (2025). Segmentation influences learning: a study of knowledge acquisition through virtual reality and 2D video with airport security screeners. Virtual Reality. https://doi.org/10.1007/s10055-025-01186-1
+
+`q3 · i?` · `causal · r2`
+
+Logged completion times in the 130-participant experiment showed segmented conditions took longer overall (all ps < 0.001) and per segment; for 2D video groups all ps < 0.001 and for HMD VR groups all ps < 0.05 on one-tailed t-tests. No effect size was printed, so impact is coded i? (no magnitude reported; not a null effect).
+
+> "As expected, participants in the segmented conditions took more time to complete the learning content than in the continuous condition (all ps < 0.001; t-tests, one-tailed) and for each of the relevant content segments (segment 1 to 13; for 2D video groups, all ps < 0.001; for HMD VR groups, all ps < 0.05; t-tests, one-tailed)."
+-->
 
 ## Studies bearing on this claim
 

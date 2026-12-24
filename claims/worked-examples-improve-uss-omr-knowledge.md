@@ -43,8 +43,9 @@ A quasi-experimental repeated-measurement investigation comparing a WE intervent
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Algebra assignments pairing worked examples with practice problems showed no reliable overall gain over problem-only assignments, with a non-significant trend toward better procedural scores in high-minority classrooms](example-based-assignments-high-minority-classrooms-procedural-gains.md) — the general claim this finding bears on, with the studies behind it
 - [The worked-example intervention's effects on USS and OMR show no or small dependence on gender and pre-instructional knowledge, so it works for learners of diverse backgrounds without favouring high-prior-knowledge students](we-intervention-effective-across-prior-knowledge-gender.md) — related
 - [Worked example study combined with concept map completion outperforms worked example study combined with concept map study on near and far transfer in physiotherapy students](concept-map-completion-beats-study-transfer.md) — related
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — related

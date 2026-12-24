@@ -41,6 +41,20 @@ Pre-training independent CVC insertion on a simulator scored with the 0–34-poi
 
 > "The pre-training total checklist score differed significantly across groups (p < 0.001, Fig. 3B; Table 2), with the POV group having the highest median score (31.0 [29.0–33.0]) followed by the F-t-F group (30.0 [28.0–31.5]) and the control group (25.0 [17.25–29.0])."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does watching a demonstration video before a practical session improve performance over written material or no preparation?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **5 distinct studies** (5 causal), `q2`–`q3`, 2 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Liao Po-Hsiang 2026](https://doi.org/10.1186/s12909-026-08870-z) | q3 · causal · r2 | i? | this claim |
+| [Chan Enoch 2021](https://doi.org/10.1371/journal.pone.0258926) | q3 · causal · r1 | i? | [Medical students who watched the bag mask ventilation demonstration video before class ach](pre-class-video-higher-bmv-performance.md) (supports) |
+| [Yoosoof F 2022](https://doi.org/10.1186/s12909-022-03926-2) | q2 · causal · r1 | i3 | [In flipped newborn resuscitation training, medical students who prepared with demonstratio](video-prep-better-nr-skill-performance.md) (supports) |
+| [Salina 2012](https://doi.org/10.1007/s40037-012-0013-4) | q3 · causal · r2 | i? | [Nursing students who watched a refresher video performed better on a technique assessment ](video-refresher-beats-written-refresher-nursing-technique.md) (supports) |
+| [Christin Hannse Reinhardt & Christoph Kröger 2026](https://doi.org/10.1038/s41598-026-51978-x) | q3 · causal · r2 | i3; i0 | [Undergraduate psychology students who watched a systemic-techniques demonstration video im](systemic-video-improves-systemic-technique-implementation.md) (supports); [Watching a psychodynamic-techniques demonstration video did not improve undergraduate stud](psychodynamic-video-no-implementation-benefit.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

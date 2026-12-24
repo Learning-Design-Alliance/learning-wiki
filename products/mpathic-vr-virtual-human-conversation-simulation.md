@@ -13,7 +13,7 @@ generated:
 # MPathic-VR virtual human conversation simulation
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (2 causal), `q3` · 1 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q3` · 1 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 MPathic-VR is a computer-based virtual-human conversation simulation for healthcare learners, developed for practicing and assessing advanced intercultural and interprofessional communication skills.
@@ -27,7 +27,6 @@ MPathic-VR is a computer-based virtual-human conversation simulation for healthc
 - [Second-year medical students scored better on their second run-through of each MPathic-VR communication scenario than on their first, after personalised feedback, with no comparison group repeating the scenarios](../claims/mpathic-vr-repeat-runthrough-improvement.md) [+M]
 - [MPathic-VR-trained students achieve significantly higher composite scores than computer-based learning students on a subsequent advanced communication OSCE, several days later](../claims/mpathic-vr-osce-composite-transfer.md) [+M]
 - [Students trained with MPathic-VR report significantly more positive attitudes toward their learning experience than computer-based learning students](../claims/mpathic-vr-more-positive-attitudes.md) [+M]
-- [Medical students who trained with the MPathic-VR virtual human simulation scored significantly higher on an OSCE than control students](../claims/mpathic-vr-improves-osce-communication-scores.md) [+M]
 - [MPathic scores improved significantly from the first to the second run-through of each scenario after automated feedback](../claims/mpathic-scores-improve-after-feedback-repeat.md) [+M]
 
 ## Related Products and Programmes

@@ -43,8 +43,9 @@ Randomized controlled trial with pre- and post-intervention measures; 124 studen
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Undergraduates in service-learning courses had better learning outcomes than comparison students across 11 quasi-experimental studies (d = .332)](service-learning-positive-effect-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Service learning with older adult mentors reduces medical and nursing students' negative attitudes toward older adults in the short term, but the reduction fades within 1 month](service-learning-reduces-negative-attitudes-short-term.md) — related
 - [Service learning with older adult mentors improves students' understanding of older adults' mental health needs, and this improvement continues 1 month after the activities end](service-learning-mental-health-knowledge-gains.md) — related
 - [The effect of service learning on students' positive attitudes toward older adults varies by programme: a significant group-by-student-type interaction (P = .03), with medical intervention students retaining more positive attitudes at 1 month but nursing intervention students showing a greater decrease](service-learning-positive-attitudes-programme-interaction.md) — related

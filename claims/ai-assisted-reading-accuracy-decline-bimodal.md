@@ -46,7 +46,7 @@ Unadjusted treatment-group comparison in the pilot experiment (Results section):
 
 
 ## Related Claims
-- [Complete reliance on generative AI for summary-writing tasks reduces reading-comprehension accuracy by 25.1% relative to manual writing, after adjusting for background knowledge and demographics](ai-writing-reliance-reduces-comprehension-accuracy.md) — related
+- [In a pilot with 32 college-educated adults, reading-comprehension accuracy was lower when AI wrote the summary than when participants wrote it themselves (25.1% lower after adjustment)](ai-writing-reliance-reduces-comprehension-accuracy.md) — related
 - [Participants with stronger prior knowledge and writing skill benefit most from AI-assisted active reading, while reading outside one's best field lowers accuracy](prior-knowledge-moderates-ai-learning-benefit.md) — related
 - [Using generative AI for summary writing increases writing quality and productivity relative to unassisted manual writing](ai-writing-quality-productivity-gains.md) — related
 - [Reviews citing one randomised trial (Bastani et al. 2025) report that unrestricted GPT-4 access in high-school mathematics raised assisted practice performance but left students worse off after withdrawal](gpt4-access-harms-learning-after-withdrawal.md) — related

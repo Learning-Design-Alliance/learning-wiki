@@ -43,9 +43,12 @@ Primary outcome of a multicenter randomized controlled trial in which 73 nursing
 
 ## Discussion
 
-
 ## Related Claims
-- [Adding instructor-standardized debriefing to a serious-game session did not improve learning efficacy beyond traditional teaching in this trial](sg-debriefing-no-added-efficacy.md) — possibly the same claim (merge candidate)
+
+- [Simulation games are effective as a supplement to other instruction but not as standalone instruction, where comparison groups learned slightly more (a difference not statistically significant)](simulation-games-as-supplement-not-standalone.md) — the general claim this finding bears on, with the studies behind it
+
+- [Individually played serious games with objective knowledge assessment outperform traditional learning for health professions knowledge, with moderate-to-large effect sizes](serious-gaming-knowledge-superior-traditional-learning.md) — the general claim this finding bears on, with the studies behind it
+- [A serious-game session followed by a debriefing gave nursing students learning results similar to traditional teaching; the trial did not test the debriefing separately](sg-debriefing-no-added-efficacy.md) — possibly the same claim (merge candidate)
 - [Nursing students report significantly greater satisfaction and motivation after serious-game simulation than after traditional teaching](sg-greater-satisfaction-motivation.md) — related
 - [No significant difference in deterioration-detection clinical reasoning between serious-game and traditional teaching groups persists one month after training](sg-vs-tt-no-one-month-sct-difference.md) — related
 - [Both serious-game and traditional-teaching groups similarly expect positive professional impact, with no significant difference between groups](sg-tt-no-professional-impact-difference.md) — related

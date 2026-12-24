@@ -43,8 +43,9 @@ Quasi-experiment in one Anatolian high school: 45 10th-graders (25 CBL, 20 TDCI)
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students report higher class satisfaction with CBL than with LBL (RR = 1.63)](cbl-higher-class-satisfaction-than-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [In one chemistry study, a class taught with case-based instruction gained more than a traditionally taught class in self-reported extrinsic goal orientation, task value, control of learning beliefs, and self-efficacy, with no significant difference in intrinsic goal orientation or test anxiety](cbl-gains-four-motivation-subscales-not-two.md) — a narrower finding that bears on this claim
 - [Textbook format choice produces a significant multivariate difference in university students' motivation and self-regulated learning scores](textbook-format-manova-omnibus-difference.md) — related
 - [Motivation sub-components, including perceived probability of success, differed significantly between the treatment and control groups](kara-submotivation-manova-differences.md) — a narrower finding that bears on this claim

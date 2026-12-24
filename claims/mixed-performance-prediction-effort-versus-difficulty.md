@@ -44,8 +44,9 @@ Linear regression analyses predicting problem-solving performance from the ratin
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Perceived mental effort has a negative indirect association with learning outcomes, mediated by monitoring judgments (β = -0.05)](mental-effort-indirect-negative-effect-on-outcomes-via-monitoring.md) — the general claim this finding bears on, with the studies behind it
 
 - [Delayed ratings of affective variables (interest and motivation) do not differ from the average of immediate ratings, unlike cognitive load ratings](affective-ratings-immune-to-delayed-versus-immediate-difference.md) — related
 - [A single delayed cognitive load rating after a problem sequence is significantly higher than the average of immediate ratings for both mental effort and perceived difficulty (Experiment 1)](delayed-cognitive-load-ratings-higher-than-immediate-averages-exp1.md) — related

@@ -45,5 +45,7 @@ Two-week follow-up measurement in the same quasi-experimental three-group study 
 Problems in the article itself, found on checking this page against it: Some printed statistics look doubtful: in Table 4 the group F values (22,757 to 73,173) do not fit the group means and are probably the intercept, and the post-hoc order a > b > c for injection skill contradicts the means, where simulation only (82.82; 71.41) is below control (83.58; 73.03). The researchers who ran the teaching also scored competency and skill.
 
 ## Related Claims
+
+- [Flipped classroom shows increased short-term summative test scores compared to traditional classroom, but long-term effects are insignificant](flipped-classroom-short-term-score-gains-long-term-insignificant.md) — the general claim this finding bears on, with the studies behind it
 - [Simulation practicum using flipped learning produced higher nursing competency, subcutaneous injection skill performance, self-efficacy, and learning satisfaction than simulation alone or lecture-based practicum immediately after intervention](flipped-simulation-highest-immediate-outcomes-nursing.md) — related
 - [Flipped classroom skill advantages persisted at final follow-up for BPM and DP, but persistence of BGM and NTI skills was not evaluated in the control group](fcm-skill-persistence-bpm-dp-only.md) — a broader claim this one bears on

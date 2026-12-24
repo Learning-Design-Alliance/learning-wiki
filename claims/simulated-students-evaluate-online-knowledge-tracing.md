@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Running simulated students through a fraction tutor exposed an error in a Bayesian Knowledge Tracing implementation and showed that mastery rules differed widely in how much practice they assigned"
-description: "Running simulated students through a fraction tutor exposed an error in a Bayesian Knowledge Tracing implementation and showed that mastery rules differed widely in how much practice they assigned"
+title: "With simulated learners in a fraction tutor, Bayesian Knowledge Tracing assigns the fewest problems but sometimes stops too early, while three correct in a row assigns somewhat more than needed"
+description: "With simulated learners in a fraction tutor, Bayesian Knowledge Tracing assigns the fewest problems but sometimes stops too early, while three correct in a row assigns somewhat more than needed"
 id: simulated-students-evaluate-online-knowledge-tracing
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# Running simulated students through a fraction tutor exposed an error in a Bayesian Knowledge Tracing implementation and showed that mastery rules differed widely in how much practice they assigned
+# With simulated learners in a fraction tutor, Bayesian Knowledge Tracing assigns the fewest problems but sometimes stops too early, while three correct in a row assigns somewhat more than needed
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -41,6 +41,21 @@ Zhang, Q., & MacLellan, C. J. (2021). Going Online: A simulated student approach
 Simulation study with 30 Apprentice agents per condition in a fraction arithmetic tutor. Six conditions were compared: random order, three correct in a row (Streak), three BKT settings and Deep Knowledge Tracing. BKT gave the fewest problems overall but sometimes stopped too early: predicted correctness at the end was 73% to 86% on three skills. Streak gave somewhat more practice than needed but behaved reasonably. No human students were tested, so whether the same ranking holds in classrooms is not shown.
 
 > "Our first key finding is that simulated students can successfully evaluate online knowledge tracing models."
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does the rule that decides when a skill is mastered change how much practice learners are given?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (3 causal, 1 associational, 1 review, 1 theoretical), `q1`–`q2`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| sim-eval-1 | q2 · causal · r1 | i? | this claim |
+| counts-1 | q2 · causal · r1 | i? | [In simulated online mastery learning, BKT gave the fewest problems, Streak the second fewe](problem-counts-by-knowledge-tracing-condition.md) (supports) |
+| Kenneth R. Koedinger 2012 | q2 · associational · r2 | i? | [Individualized Knowledge Tracing parameters fit student data significantly better and chan](individualized-kt-parameters-change-practice-decisions.md) (supports) |
+| [Shuanghong Shen 2021](https://doi.org/10.48550/arxiv.2105.15106) | q2 · review · r2 | i? | [The survey reports, citing Lee and Brunskill, that individualized BKT in an intelligent tu](individualized-bkt-reduces-questions-needed-for-mastery.md) (supports) |
+| Cen et al. 2007 | q2 · causal · r2 | i? | [Fitting knowledge-tracing parameters per KC indicated 58% of practices and 31% of exercise](post-mastery-practice-58-percent-of-practices.md) (supports) |
+| [Doroudi 2019](https://doi.org/10.1145/3303772.3303838) | q1 · theoretical · r? | i? | [Knowledge-tracing mastery decisions are more equitable than fixed practice but can still u](knowledge-tracing-equity-depends-on-model-accuracy.md) (supports) |
+<!-- synthesis:end -->
 
 ## Discussion
 

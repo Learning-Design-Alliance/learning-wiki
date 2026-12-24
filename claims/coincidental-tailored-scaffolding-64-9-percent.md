@@ -45,7 +45,7 @@ Descriptive result from the yoked-control trial: because matched participants di
 
 
 ## Related Claims
-- [Adaptive scaffolding did not significantly predict gameplay learning performance, cognitive load, or self-regulation compared with nonadaptive scaffolding in a medical emergency game](adaptive-scaffolding-no-gameplay-differences-yoked-rct.md) — related
+- [Adaptive scaffolding did not significantly predict gameplay learning performance, cognitive load, or self-regulation compared with nonadaptive scaffolding in a medical emergency game](adaptive-vs-nonadaptive-scaffolding-no-differences-gbl.md) — related
 - [Exploratory analyses suggest tailored scaffolding shortened scenario completion time and time to vital interventions, with mixed effects by scaffolding type](tailored-scaffolding-speed-exploratory.md) — related
 - [Tailored supportive information significantly lowered cognitive load in exploratory analyses within the nonadaptive group](tailored-supportive-information-lowered-cognitive-load.md) — related
 - [In an exploratory analysis of a medical simulation game, having an extended checklist went with more self-monitoring whether or not it was tailored, and tailored procedural information went with less help-seeking](tailored-scaffolding-self-regulation-effects.md) — related

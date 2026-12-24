@@ -48,6 +48,6 @@ Within-group Wilcoxon test results for the 30-learner experimental group, which 
 ## Related Claims
 - [EFL learners with regular reading lessons only scored higher after three weeks than before, but most of the gain was gone two weeks later](control-group-significant-reading-gains.md) — related
 - [The video-instructed experimental group improved significantly from pre-test to post-test](experimental-group-significant-pre-post-reading-gain.md) — a narrower finding that bears on this claim
-- [Dynamic assessment had a statistically significant immediate effect on EFL reading comprehension, with a large eta squared of 0.215](dynamic-assessment-immediate-effect-large-eta-squared.md) — related
+- [EFL students' reading comprehension scores rose significantly from before to immediately after dynamic assessment (eta squared 0.215), a gain within one group rather than a comparison with a control group](dynamic-assessment-immediate-effect-large-eta-squared.md) — related
 - [University EFL students given five dynamic assessment sessions scored higher in reading comprehension than students in their usual classes on an immediate post-test, in a study without random assignment](dynamic-assessment-outperforms-non-dynamic-reading-posttest.md) — related
 - [EFL learners given three weeks of extra reading practice through a WhatsApp chatbot outscored learners with regular lessons only on immediate and delayed post-tests](whatsapp-chatbot-reading-comprehension-outperformed-control.md) — related

@@ -46,7 +46,7 @@ The guide's evidence summary for Recommendation 1 reports the underlying study b
 
 ## Related Claims
 
-- [Vocabulary Instruction Improves Comprehension](vocabulary-instruction-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
+- [Teaching word meanings improves comprehension of texts that contain those words, with little effect on standardised comprehension tests](vocabulary-instruction-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Multisyllabic word-reading instruction improves reading for students in grades 4–9 with reading difficulties, with strong supporting evidence](strong-evidence-multisyllabic-word-reading-instruction-grades-4-9.md) — related
 - [Newly arrived migrant children taught Italian through games showed larger vocabulary gains than traditionally taught peers on a vocabulary checklist inventory, not a direct test.](game-based-practice-outperforms-traditional-l2-vocabulary-instruction.md) — related
 - [Integrating oral and written English language instruction into content-area teaching shows positive impacts on content-area acquisition in five RCTs](integrate-oral-written-language-content-teaching.md) — related

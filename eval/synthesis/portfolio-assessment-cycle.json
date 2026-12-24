@@ -1,0 +1,114 @@
+{
+  "principle": "patterns/portfolio-assessment-cycle",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "portfolio-assessment-improves-efl-reading-comprehension",
+      "question": "Do learners assessed by portfolio achieve more than learners taught and assessed in other ways?",
+      "members": [
+        [
+          "portfolio-assessment-higher-efl-writing-exam-scores",
+          "+"
+        ],
+        [
+          "portfolio-assessment-improves-idiom-knowledge-efl",
+          "+"
+        ],
+        [
+          "eportfolio-cg-training-higher-posttest-knowledge",
+          "+"
+        ],
+        [
+          "eportfolio-performance-posttest-ns-ancova-significant",
+          "~"
+        ],
+        [
+          "portfolio-vs-objective-assessment-no-difference-civic",
+          "-"
+        ],
+        [
+          "mini-cex-higher-clinical-competency-than-portfolio",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "vermont-math-total-score-reliability-1993",
+      "question": "Can different raters score the same portfolios consistently?",
+      "members": [
+        [
+          "vermont-writing-reliability-lags-math",
+          "-"
+        ],
+        [
+          "portfolio-composite-reliability-g08",
+          "~"
+        ],
+        [
+          "portfolio-content-presentation-lowest-agreement",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "epportfolio-courses-engagement-grades-persistence",
+      "question": "Does building a portfolio in a course raise learners' engagement, achievement and persistence?",
+      "members": [
+        [
+          "epdp-pilot-gpa-retention-gains-not-sustained",
+          "~"
+        ],
+        [
+          "intensive-professional-development-stronger-epportfolio-outcomes",
+          "~"
+        ],
+        [
+          "public-capstone-epportfolio-showcase-audience-effect",
+          "+"
+        ],
+        [
+          "cea-improved-speaking-performance",
+          "+"
+        ],
+        [
+          "cea-improved-feedback-literacy",
+          "+"
+        ],
+        [
+          "cea-simultaneous-effect-speaking-feedback-literacy",
+          "+"
+        ],
+        [
+          "portfolio-assessment-raises-efl-motivation",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "portfolio-principles-higher-conceptual-understanding",
+      "question": "Does having a class review its own shared inquiry deepen what the community and its members learn?",
+      "members": [
+        [
+          "meta-discourse-impact-widened-over-time",
+          "+"
+        ],
+        [
+          "collab-analytics-reflective-assessment-developed-pst-collaborative-inquiry-competencies",
+          "+"
+        ],
+        [
+          "la-reflective-tools-improve-knowledge-building-outcomes",
+          "+"
+        ],
+        [
+          "portfolio-principles-higher-depth-of-inquiry",
+          "+"
+        ],
+        [
+          "portfolio-principles-more-high-level-questions",
+          "+"
+        ]
+      ]
+    }
+  ]
+}

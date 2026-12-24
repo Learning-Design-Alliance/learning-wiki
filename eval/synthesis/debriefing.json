@@ -29,6 +29,116 @@
         [
           "debriefing-psychometric-instruction-valued",
           "+"
+        ],
+        [
+          "reflection-phases-no-added-benefit-virtual-patients",
+          "-"
+        ],
+        [
+          "prior-knowledge-moderates-scaffolding-effectiveness",
+          "~"
+        ],
+        [
+          "debriefing-positive-effect-on-nts-ability",
+          "+"
+        ],
+        [
+          "debriefing-moderates-ivr-behavior-not-knowledge",
+          "~"
+        ],
+        [
+          "ivr-debriefing-knowledge-subgroup-trend",
+          "~"
+        ],
+        [
+          "video-debriefing-improved-hbb-competence-retention-6-months",
+          "+"
+        ],
+        [
+          "optional-video-feedback-no-added-benefit",
+          "-"
+        ],
+        [
+          "scaffolding-added-value-partly-supported",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "peer-led-debriefing-as-effective-as-instructor-led",
+      "question": "Can peers or the learners themselves run the debrief without losing learning, compared with an instructor?",
+      "members": [
+        [
+          "both-debriefing-types-effective-and-similar",
+          "+"
+        ],
+        [
+          "no-performance-difference-between-debriefing-methods",
+          "+"
+        ],
+        [
+          "no-group-differences-debriefing-outcomes",
+          "+"
+        ],
+        [
+          "peer-led-better-simulation-performance",
+          "~"
+        ],
+        [
+          "facilitator-debriefing-perceived-more-effective",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "oral-versus-video-debriefing-no-superiority-neonatal-resuscitation",
+      "question": "Does adding video of the performance to a debrief improve what learners gain over talking it through?",
+      "members": [
+        [
+          "personalised-video-feedback-knowledge-not-significant",
+          "+"
+        ],
+        [
+          "video-plus-verbal-feedback-enhances-retention",
+          "~"
+        ],
+        [
+          "video-debriefing-improved-hbb-competence-retention-6-months",
+          "-"
+        ],
+        [
+          "video-debriefing-improved-hbb-competence-attainment",
+          "-"
+        ],
+        [
+          "vad-quantitative-self-assessment-no-difference",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "stop-and-go-debriefing-no-skill-acquisition-difference",
+      "question": "Does stopping a scenario to coach and repeat beat debriefing once it is over?",
+      "members": [
+        [
+          "no-rcdp-psd-difference-primary-outcome",
+          "+"
+        ],
+        [
+          "rcdp-vs-trd-no-meaningful-difference",
+          "+"
+        ],
+        [
+          "rcdp-other-timed-acls-metrics-null",
+          "~"
+        ],
+        [
+          "rcdp-greater-skill-decay-than-ttm",
+          "~"
+        ],
+        [
+          "rcdp-improves-neonatal-resuscitation-performance",
+          "-"
         ]
       ]
     }

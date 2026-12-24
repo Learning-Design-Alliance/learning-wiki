@@ -44,8 +44,9 @@ Cross-sectional survey of 221 practitioners (21.6% response rate) with two writt
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student self-assessments correlate moderately with expert ratings, with correlations varying widely across educational contexts](self-assessment-accuracy-correlations-vary-context.md) — the general claim this finding bears on, with the studies behind it
 - [Sepsis knowledge correlates only weakly with self-rated confidence (r = .213)](weak-knowledge-confidence-correlation-sepsis.md) — a broader claim this one bears on
 - [Recent sepsis training was associated with higher confidence but not higher knowledge scores](recent-training-confidence-not-knowledge.md) — related
 - [Pre-hospital practitioners in Qatar correctly identified overt sepsis (79.2%) far more often than they correctly determined sepsis was absent in an ambiguous scenario (33.5%)](qatar-prehospital-sepsis-scenario-accuracy-overt-vs-absent.md) — related

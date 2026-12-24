@@ -46,7 +46,7 @@ Paired comparison of questionnaire purposefulness scores from the 34-student cor
 
 ## Related Claims
 
-- [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](physical-experience-enhances-science-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Students rated their own acuity for detail higher after an authentic-video workshop than after the virtual-simulation workshop before it, though the non-parametric check was not significant](av-higher-acuity-detail-sensitivity.md) — related
 - [Eight student groups scored higher overall on observation assignments after an authentic-video workshop than after the virtual-simulation workshop that preceded it, a difference confounded with order, topic and an added teacher session](av-outperforms-vs-total-observation-score.md) — related
 - [The same student groups scored higher on the analysis and support dimensions after an authentic-video workshop than after the virtual-simulation workshop that preceded it, a difference confounded with order, topic and an added teacher session](av-advantage-analysis-support-dimensions.md) — related

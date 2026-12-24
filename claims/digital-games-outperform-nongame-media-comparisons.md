@@ -75,10 +75,12 @@ Random-effects meta-regression with robust variance estimation of 209 pairwise m
 
 ## Related Claims
 
+- [The review reports that students learning with serious games often perform better on content knowledge assessments than those in traditional settings](serious-games-better-content-knowledge-than-traditional.md) — the general claim this finding bears on, with the studies behind it
+
 - [Media comparison studies produce uninterpretable "no significant difference" findings.](media-comparison-studies-produce-uninterpretable-results.md) — the general claim this finding bears on, with the studies behind it
 
-- [Multi-session game conditions outperform nongame conditions while single-session games do not, though total play duration shows no association with effect size](multiple-sessions-benefit-single-session-null.md) — related
-- [Single noncollaborative, noncompetitive play shows the largest learning effects; single competitive play shows no benefit relative to nongame conditions](single-noncompetitive-play-largest-effects.md) — related
+- [Multi-session game conditions outperform nongame conditions while single-session games do not, though total play duration shows no association with effect size](multiple-sessions-moderator-games.md) — related
+- [Single noncollaborative, noncompetitive play shows the largest learning effects; single competitive play shows no benefit relative to nongame conditions](single-noncompetitive-play-largest-media-effects.md) — related
 - [No evidence that learning effects differ by variety of player actions or by inclusion of additional nongame instruction](variety-actions-and-supplemental-instruction-null.md) — related
 - [Schematic visual games show larger learning effects than realistic games, which show no significant benefit over nongame conditions](schematic-visuals-outperform-realistic.md) — related
 - [Theoretically augmented game designs produce better learning outcomes than standard game versions (g = 0.34), with enhanced scaffolding designs showing g = 0.41](value-added-augmented-designs-benefit-learning.md) — related
@@ -86,8 +88,6 @@ Random-effects meta-regression with robust variance estimation of 209 pairwise m
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — related
 - [Games with irrelevant story context show larger learning effects than games with relevant story context, but the difference is not significant once other game features are controlled](irrelevant-story-larger-effects-than-relevant.md) — a narrower finding that bears on this claim
 - [Third-person camera perspective games show significant learning benefits while first-person perspective games show no significant benefit](camera-perspective-moderator-games.md) — a narrower finding that bears on this claim
-- [Multi-session game interventions show significantly larger learning benefits than single-session interventions, while total play duration shows no association with effect size](multiple-sessions-moderator-games.md) — a narrower finding that bears on this claim
-- [Single noncollaborative, noncompetitive play shows the largest learning effects, significantly larger than single competitive play](single-noncompetitive-play-largest-media-effects.md) — a narrower finding that bears on this claim
 - [Media comparison results favor games in some studies but favor slideshows for games with intrusive narrative themes](media-comparison-game-versus-conventional-media-mixed.md) — a narrower finding that bears on this claim
 - [Digital game-based ICT was associated with significantly smaller effects on writing quality, but the finding rests on a single study](digital-games-smaller-writing-effects-single-study.md) — related
 - [A meta-analysis of 17 studies finds digital games have a small overall weighted effect (d = 0.37) on mathematics learning, with effect sizes varying widely across studies](dgbl-mathematics-meta-analysis-d-037.md) — related

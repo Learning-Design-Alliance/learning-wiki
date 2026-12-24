@@ -49,6 +49,8 @@ Problems in the article itself, found on checking this page against it: The prin
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [In a fractions tutoring study, students who mixed collaborative and individual work had higher learning gains than students who did only one, mainly in 4th grade](mixed-condition-higher-learning-gains-than-either-alone.md) — the general claim this finding bears on, with the studies behind it
 - [Self-constructing a complete concept map produces better delayed recall than completing, sorting a map, or writing a summary, with the largest effect in the I+C structure](self-constructed-cm-better-recall.md) — related
 - [Summary writing produced no significant comprehension improvement and the most disputational talk, and did not significantly differ from completing a map in learning outcomes](summary-task-weaker-outcomes-and-disputational-talk.md) — related
 - [Task type and activity structure interact on recall: self-constructed maps help mainly when individually prepared and then discussed in pairs](task-structure-interaction-recall.md) — related

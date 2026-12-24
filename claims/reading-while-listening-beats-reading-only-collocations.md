@@ -43,8 +43,9 @@ Within the three-mode counterbalanced comparison, the article reports that "Read
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reading and listening yield similar proportions of incidental vocabulary learning, with reading ahead only on some immediate posttests](reading-versus-listening-incidental-vocabulary-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Mode of reading has a significant effect on incidental collocation learning from meaningful input](reading-mode-affects-incidental-collocation-learning.md) — a broader claim this one bears on
 - [Reading with textual input enhancement yields significantly higher incidental collocation learning gains than reading-only and reading-while-listening](textual-input-enhancement-highest-collocation-gains.md) — related
 - [Congruency of collocations significantly predicts incidental collocation learning gains](collocation-congruency-predicts-learning-gains.md) — related

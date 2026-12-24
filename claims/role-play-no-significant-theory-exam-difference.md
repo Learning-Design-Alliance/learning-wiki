@@ -43,8 +43,9 @@ End-of-semester theoretical examination covering history-taking and symptomatolo
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that role-playing exercises significantly enhanced students' 21st-century skills including communication, collaboration, and critical thinking](role-play-enhances-21st-century-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Students trained with role-play activity score higher than control students on a practical history-taking test with a teacher standardized patient](role-play-higher-sp-history-taking-test-score.md) — related
 - [Role-play-trained medical students score significantly higher than control students on medical case records from the third real-patient interview onward, but not in the first two interviews](role-play-medical-records-significant-from-third-interview.md) — related
 - [No significant post-test difference between groups on science process skills despite significant within-group gains in both groups](gems-no-between-group-science-process-difference.md) — related

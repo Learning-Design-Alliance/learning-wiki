@@ -46,7 +46,7 @@ The digest reports, citing Ostwald and Williams, studies on aging showing that "
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Can older learners learn a new language as well as younger ones, and what teaching suits them?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **5 distinct studies** (4 review, 1 design), `q1`–`q2`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Can older learners learn a new language as well as younger ones, and what teaching suits them?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **8 distinct studies** (5 review, 1 design, 1 quant-synthesis, 1 associational), `q1`–`q4`, 1 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -55,6 +55,9 @@ The digest reports, citing Ostwald and Williams, studies on aging showing that "
 | Florez 1998 | q2 · review · r2 | i? | [Adult learners generally find pronunciation more difficult than children and are unlikely ](adults-find-pronunciation-harder-than-children.md) (qualifies) |
 | [Roessingh 2006](https://doi.org/10.18806/tesl.v23i2.57) | q1 · review · r1 | i? | [Older-arriving ESL learners transfer L1 knowledge efficiently, but learning slows once the](l1-transfer-efficient-until-outgrown.md) (qualifies) |
 | [Weintraub 2025](https://doi.org/10.35847/lweintraub.7.1.37) | q1 · design · r2 | i? | [Federally-funded adult ESL programs and citizenship classes largely exclude older beginner](older-beginners-excluded-from-standard-adl-esl.md) (qualifies); [Instructional modifications that lower barriers are optional supports for younger resilien](modifications-essential-for-vulnerable-learners.md) (qualifies) |
+| [Karbach 2014](https://doi.org/10.1177/0956797614548725) | q4 · quant-synthesis · r3 | i? | [No reliable age differences in training or transfer gains between younger and older adults](no-age-differences-process-based-training-gains.md) (supports) |
+| [Henshaw H 2013](https://doi.org/10.1371/journal.pone.0062836) | q3 · review · r3 | i? | [Older hearing-impaired listeners showed much smaller generalisation gains than younger nor](cbat-generalisation-smaller-older-hearing-impaired.md) (qualifies) |
+| [Shigen Shimojo 2025](https://doi.org/10.1007/s11412-025-09456-5) | q3 · associational · r1 | i?; i3 | [Younger adults show higher learning performance than older adults in collaborative concept](older-adults-no-learning-gain-cscl-concept-maps.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

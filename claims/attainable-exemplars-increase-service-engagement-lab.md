@@ -43,8 +43,9 @@ Randomized lab experiment with 59 Korean undergraduates (54 analyzed), assigned 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Evidence for a direct socialization effect of classic stories on children's moral behavior is weak and inconsistent](classic-stories-weak-inconsistent-moral-behavior-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Attainable exemplars were perceived as significantly easier to emulate than unattainable or historic exemplars in both experiments](attainable-exemplars-easier-to-emulate.md) — related
 - [Attainable exemplar stories induced stronger moral elevation than non-moral stories in the lab experiment](attainable-stories-moral-elevation.md) — related
 - [Logistic regression showed attainable exemplars were more likely than unattainable exemplars to produce post-test service engagement](attainable-vs-unattainable-binary-engagement.md) — related

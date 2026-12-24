@@ -48,6 +48,8 @@ Problems in the article itself, found on checking this page against it: The arti
 - [Inferencing](../learner-variables/inferencing.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Text-to-speech and read-aloud tools have a significant positive average effect on reading comprehension for students with reading disabilities (d̄ = .35)](tts-read-aloud-positive-average-effect-reading-disabilities.md) — the general claim this finding bears on, with the studies behind it
 - [TTS produces a significantly larger comprehension gain for autistic children with co-occurring dyslexia (+19.4 points) than for autistic children without dyslexia (+8.6 points)](tts-larger-gain-asd-dyslexia-than-asd-only.md) — related
 - [Retrieval practice improved literal premise recall but did not improve deductive inference transfer compared to restudy](retrieval-practice-premise-recall-not-inference-transfer.md) — related
 - [Retrieval practice enhances performance on final inference and transfer questions relative to restudying, although a single-word fill-in-the-blank task did not](retrieval-practice-improves-final-inference-and-transfer-questions.md) — related

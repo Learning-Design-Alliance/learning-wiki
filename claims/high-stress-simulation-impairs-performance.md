@@ -41,6 +41,23 @@ Systematic review synthesis of 20 included studies (926 total participants; indi
 
 > "The identified studies have shown that exposure to high-stress simulation scenarios, consisting of noise, simulated patients, the presence of faculty, and increased task difficulty can elicit a variety of effects on participant performance, 11 (55 %) detailed impaired performance, eight (40 %) reported no effect on performance, and one (5 %) reported enhanced performance."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does stress during a simulation hurt performance?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **8 distinct studies** (3 review, 3 causal, 2 associational), `q2`–`q3`, 3 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Vage A 2024 | q3 · review · r3 | i? | this claim |
+| [Hunziker S 2013](https://doi.org/10.1186/1471-227x-13-8) | q2 · causal · r2 | i1 | [Higher perceived stress/overload is associated with less hands-on time during simulated CP](stress-overload-negatively-correlated-hands-on-time.md) (supports) |
+| [Mehta RK 2025](https://doi.org/10.3389/frvir.2025.1542507) | q3 · causal · r2 | i3 | [Firefighters trained under VR-simulated stress achieved lower accuracy scores during the t](vr-stress-training-lower-accuracy.md) (supports) |
+| [Liaw Sok Ying 2023](https://doi.org/10.1007/s11606-022-07557-7) | q3 · causal · r2 | i3 | [Psychological stress response is negatively correlated with confidence levels, with no ass](psychological-stress-negatively-correlated-with-confidence-no-performance-association.md) (counts against) |
+| [Ansquer Raihei 2019](https://doi.org/10.1186/s12909-019-1793-6) | q2 · associational · r1 | i? | [Perceived stress during simulation was higher in the recently trained group, and stress di](higher-perceived-stress-in-recently-trained-group.md) (counts against) |
+| [Carmel-Neiderman Narin N 2026](https://doi.org/10.1007/s00405-026-10603-3) | q2 · associational · r1 | i? | [Self-reported stress shows no association with either HRV or simulation performance in eit](no-stress-association-hrv-or-performance.md) (counts against) |
+| [Xi Cheng En 2025](https://doi.org/10.1371/journal.pone.0329445) | q2 · review · r3 | i? | [Negative emotions, most commonly stress, were inversely correlated with clinical performan](negative-emotions-inversely-correlated-performance-simulated-acute-care.md) (supports) |
+| [Madsgaard 2022](https://doi.org/10.1002/nop2.1100) | q2 · review · r2 | i? | [Reviewed studies link moderate stress and anxiety in simulation with better preparation an](moderate-stress-anxiety-facilitates-simulation-learning.md) (qualifies); [Stress and anxiety are the predominant emotions reported in simulation-based education res](stress-anxiety-predominant-sbe-review.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

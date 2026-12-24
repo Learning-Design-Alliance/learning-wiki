@@ -62,8 +62,9 @@ Focus group finding: uneven contribution was discussed in all nine groups but at
 
 ## Discussion
 
-
 ## Related Claims
+
+- [More unequal distribution of participation in online collaboration groups is associated with lower satisfaction with the collaboration](unequal-participation-lower-satisfaction.md) — the general claim this finding bears on, with the studies behind it
 - [Student-perceived autonomy in topic choice and process organization contributes to effective collaboration in undergraduate group work](autonomy-fosters-effective-collaboration.md) — related
 - [Game-structured forced collaboration prevented free riding and made continuous information sharing the most important learning outcome](forced-collaboration-prevents-free-riding.md) — related
 - [All three structured interdependence conditions produce higher agreement that team members' sense of obligation to contribute aided learning, compared with no structured interdependence](structured-interdependence-contribution-obligation-attitude.md) — related

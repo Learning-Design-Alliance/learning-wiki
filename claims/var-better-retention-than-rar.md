@@ -43,8 +43,9 @@ The review reports Prakash and colleagues' evaluation of VAR versus RAR debriefi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adding video to verbal debriefing gave mixed results in resuscitation training: faster skills in one study, no added benefit in another, and better knowledge retention with verbal debriefing alone](video-plus-verbal-feedback-enhances-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Personalized video feedback produces higher BCLS skills scores one week and one month after training than in-person feedback alone](pvf-higher-bcls-skills-one-week-one-month.md) — related
 - [Reflective and cognitively oriented CPR approaches show potential for enhancing long-term skill retention, particularly at follow-up](reflective-practice-enhances-cpr-retention.md) — a broader claim this one bears on
 - [Airway management skills decay significantly after training in both simulation-based and non-simulation based groups, with between-group differences no longer evident at follow-up](airway-skill-decay-both-training-groups.md) — related

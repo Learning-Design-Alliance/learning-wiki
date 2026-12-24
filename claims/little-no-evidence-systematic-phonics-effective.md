@@ -43,8 +43,9 @@ The author's summary conclusion in the abstract of this commentary, restating th
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Systematic phonics outperforms unsystematic or no-phonics instruction on children's reading overall, but its advantage over whole-word teaching on novel words is untested in children and contested](phonics-instruction-outperforms-whole-word-for-generalization.md) — the general claim this finding bears on, with the studies behind it
 - [The Torgerson et al. (2006) meta-analysis of randomized trials of systematic phonics concluded that none of its findings rested on strong evidence, because there were too few trials](torgerson-rct-meta-analysis-weak-evidence-phonics.md) — related
 - [Instruction that includes systematic phonics leads to better spelling and reading outcomes than instruction that does not](systematic-phonics-benefits-spelling-and-reading.md) — reports the opposite
 - [Phonics instruction has a small but statistically confirmed effect for children with reading disabilities, while Orton-Gillingham structured-literacy programs show positive but non-significant effects](structured-literacy-interventions-help-struggling-readers.md) — reports the opposite

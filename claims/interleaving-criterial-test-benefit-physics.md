@@ -43,8 +43,9 @@ Preregistered counterbalanced classroom experiment in two lecture sections of an
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interleaved practice outperformed blocked practice across eight STEM classrooms](interleaving-beats-blocking-across-stem-classes.md) — the general claim this finding bears on, with the studies behind it
 - [Students perform worse on interleaved homework than blocked homework and misjudge its learning value](interleaved-homework-worse-performance-metacognitive-judgments.md) — reports the opposite
 - [Students given interleaved and blocked physics homework reported similar study time, so more studying is an unlikely explanation for the interleaving advantage on surprise tests](interleaving-benefit-not-study-time.md) — related
 - [Interleaving benefits were not detected on high-stakes midterm exams taken after cramming](interleaving-no-midterm-benefit-cramming.md) — related

@@ -43,8 +43,9 @@ Kirkpatrick level 2 questionnaire rating stress on a ten-point scale before and 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Perceived stress decreases from the first to the second simulation in both groups, while presence remains stable and group-equal](perceived-stress-decreases-across-simulations.md) — the general claim this finding bears on, with the studies behind it
 - [The incidence of any negative event during bronchoscopy fell from 62% to 41% from before to after in-situ simulation-based team training, in one pre-post study with no comparison group](in-situ-simulation-team-training-reduces-bronchoscopy-negative-events.md) — related
 - [Nurses report higher perceived stress than physicians during critical bronchoscopy scenarios, and nurses' self-rated stress exceeds physicians' ratings of it](nurses-higher-perceived-stress-bronchoscopy-scenarios.md) — related
 - [Participants rate in-situ bronchoscopy simulation training positively on relevance, safety, realism, and perceived team competence gains](positive-reaction-to-in-situ-bronchoscopy-simulation.md) — reports the opposite

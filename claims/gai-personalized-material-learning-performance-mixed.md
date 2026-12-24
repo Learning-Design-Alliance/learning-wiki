@@ -43,6 +43,7 @@ Learning-performance analyses in the classroom experiment: personalized-material
 
 ## Discussion
 
-
 ## Related Claims
+
+- [An IES practice-guide presentation recommends personalized problem contexts, asserting without cited studies that students engage more actively and perform better in them](personalized-problem-contexts-boost-engagement-grades-4-8.md) — the general claim this finding bears on, with the studies behind it
 - [Solving context-personalized AI-generated tasks raises intrinsic motivation more than solving standard tasks, with no task-type × group interaction](gai-personalized-tasks-intrinsic-motivation.md) — related

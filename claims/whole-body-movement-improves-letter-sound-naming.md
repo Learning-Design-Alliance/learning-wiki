@@ -44,12 +44,15 @@ Three-armed RCT (74 CON, 40 HM, 35 WM) of 5–6-year-olds in an 8-week phonics i
 
 ## Discussion
 
-
 ## Learner Variables
 - [Alphabet Knowledge and Print Awareness](../learner-variables/alphabet-knowledge-and-print-awareness.md) — outcome: instruction changes it
 - [Decoding](../learner-variables/decoding.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Physically active lessons produce a small, significant improvement in overall educational outcomes (academic achievement)](active-lessons-small-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [Embodied learning has a moderately positive effect on students’ learning performance (g = 0.406)](embodied-learning-moderate-positive-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Both hand-movement and whole-body teaching improve naming of conditional letter-sounds post-intervention; the hand-movement advantage persists at retention](embodied-conditional-letter-sound-naming.md) — related
 - [Eight weeks of embodied letter-sound teaching produced no transfer effect on word reading in 5–6-year-olds](embodied-phonics-no-word-reading-transfer.md) — related
 - [Whole-body movement teaching improves matching of conditional letter-sounds to letters at retention compared with non-motor teaching](whole-body-improves-conditional-sound-matching-retention.md) — a narrower finding that bears on this claim

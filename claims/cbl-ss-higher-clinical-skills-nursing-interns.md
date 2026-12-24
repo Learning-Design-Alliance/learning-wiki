@@ -43,8 +43,9 @@ Non-randomized two-group quasi-experiment with 72 complete cases (37 interventio
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Situational simulation with CBL produces higher hands-on CPR skill scores than traditional teaching in pediatric interns](simulation-cbl-higher-hands-on-cpr-scores-pediatric-interns.md) — the general claim this finding bears on, with the studies behind it
 - [Clinical theory scores did not differ significantly between CBL-SS and conventional teaching groups after FDR correction](cbl-ss-clinical-theory-no-difference.md) — related
 - [After teaching, medical interns taught with practical training scenario simulation score significantly higher on all Mini-CEX clinical-skill dimensions than interns taught with bedside teaching](simulation-teaching-higher-minicex-post-teaching.md) — related
 - [All evaluated critical-thinking disposition domains and the total score were higher in the CBL-SS group and remained significant after FDR correction](cbl-ss-critical-thinking-disposition-higher.md) — related

@@ -44,8 +44,13 @@ Repeated measures ANOVA of the 13-item Teaching and Learning Center satisfaction
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students in the SCL group report greater satisfaction than those in the LBL group](scl-greater-student-satisfaction.md) — the general claim this finding bears on, with the studies behind it
+
+- [Reviews mostly report positive attitudes to team-based learning compared with lectures, but preferences are mixed and some students object to the workload](tbl-feeling-of-learning-satisfaction-mixed.md) — the general claim this finding bears on, with the studies behind it
+
+- [Learners hold significantly more positive attitudes toward blended learning than traditional learning with a medium pooled effect size (d = 0.63)](attitudes-more-positive-toward-blended-meta.md) — the general claim this finding bears on, with the studies behind it
 - [FC-TBL students reported greater perceived gains in independent learning, teamwork, thinking, communication and problem-solving than LBL students](fc-tbl-perceived-competency-gains.md) — related
 - [Blended learning (flipped classroom with team-based learning) improved nursing students' knowledge more than traditional lectures in a public healthcare course](fc-tbl-improved-knowledge-nursing.md) — related
 - [The FC with TBL blended learning group showed a much larger improvement in problem-solving ability than the traditional lecture group](fc-tbl-improved-problem-solving.md) — related

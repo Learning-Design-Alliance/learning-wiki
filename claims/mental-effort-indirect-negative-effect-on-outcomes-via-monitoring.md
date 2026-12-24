@@ -41,6 +41,19 @@ MASEM full mediation model (effort → monitoring → outcomes) fit the data wel
 
 > "In support of Hypothesis 3, representing the indirect effect between mental effort and learning outcomes via monitoring judgments, a negative parameter estimate was found β = -0.05, 95% LBCI [-0.08; -0.03]."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*When learners say a task took a lot of effort, does that mean they learned more?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (1 quant-synthesis, 1 theoretical, 1 review, 1 causal), `q2`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Louise David 2024](https://doi.org/10.1007/s10648-024-09903-z) | q3 · quant-synthesis · r? | i0 | this claim |
+| [Axel Grund 2024](https://doi.org/10.1007/s10648-024-09852-7) | q2 · theoretical · r3 | i? | [High experienced effort-by-complexity is not necessarily indicative of better learning out](high-effort-not-indicative-better-learning.md) (qualifies) |
+| [Paul Ginns & Jimmie Leppink 2019](https://doi.org/10.1007/s10648-019-09474-4) | q2 · review · r2 | i? | [Mental effort is more suitably modeled as a non-linear than linear predictor of learning o](mental-effort-nonlinear-predictor-reanalyses.md) (qualifies) |
+| [Schmeck 2015](https://doi.org/10.1007/s11251-014-9328-3) | q2 · causal · r2 | i? | [The predictive value of cognitive load ratings for problem performance was mixed: mental e](mixed-performance-prediction-effort-versus-difficulty.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

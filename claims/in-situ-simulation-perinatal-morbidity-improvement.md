@@ -44,8 +44,9 @@ This systematic review describes one included study (Riley et al., 2011), a clus
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Simulation-based CRM training may translate to improved patient outcomes, including decreased mortality, based on a small number of studies](simulation-crm-training-patient-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [In situ simulation improved teamwork behaviours in 12 of 14 domains during the simulation phase, but benefits returned to baseline when the program was discontinued](in-situ-simulation-teamwork-gains-lost-without-continuation.md) — related
 - [Team training programs in hospitals produce sustained improvements in teamwork knowledge, skills, attitudes, and behaviors on the job, up to 12 months after training](team-training-sustained-ksa-transfer-hospitals.md) — related
 - [Participation in the Veterans Affairs medical team training program was associated with a significant 17% decrease in annual surgical morbidity, while non-participating facilities showed a non-significant 6% decrease](mtt-reduced-surgical-morbidity.md) — related

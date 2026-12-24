@@ -62,8 +62,11 @@ Same review synthesis; the review acknowledges "the high variability in the ESs,
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning-by-design shows medium- to large-sized positive effects on student achievement in K-12 STEM education, per meta-analysis cited by the review](learning-by-design-medium-large-effects-stem.md) — the general claim this finding bears on, with the studies behind it
+
+- [Integrated instruction significantly improves content knowledge of taught science and social studies material (g = 0.89), but not on standardized knowledge measures](integrated-instruction-content-knowledge-g-089.md) — the general claim this finding bears on, with the studies behind it
 - [Students using the ICB inquiry textbook achieved significantly higher overall Biology Concept Inventory gains than peers using a traditional textbook, with a greater percentage increase in all six topic categories](icb-textbook-bci-gains-all-categories.md) — a narrower finding that bears on this claim
 - [A Graasp inquiry learning space for second-order differential equations via the simple pendulum achieved a mean Hake gain of 0.37, a medium gain close to that of traditional models](hake-gain-0-37-graasp-ils-second-order-ode.md) — related
 - [An honors section taught with integrated PER-informed lab and lecture methods achieved an FCI normalized gain of 0.5, well above the large lecture sections](honors-integrated-per-perl-fci-gain-0-5.md) — related

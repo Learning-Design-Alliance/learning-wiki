@@ -43,8 +43,9 @@ Meta-analysis of three RCTs (n = 405 across five studies measuring knowledge) co
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Offline digital education produces postintervention knowledge scores similar to traditional learning in medical students (pooled SMD 0.11, low-quality evidence)](offline-digital-education-knowledge-equivalent-traditional.md) — the general claim this finding bears on, with the studies behind it
 
 - [Email-delivered spaced education is the only intervention type shown to improve both clinician behaviour and patient outcomes for guideline adoption](spaced-education-improves-behaviour-and-patient-outcomes.md)
 - [Digital education on clinical practice guidelines improves healthcare professionals' knowledge more than no intervention (pooled SMD 0.85)](digital-education-guidelines-knowledge-vs-no-intervention.md) — related

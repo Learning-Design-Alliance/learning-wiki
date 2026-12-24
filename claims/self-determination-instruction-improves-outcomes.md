@@ -66,7 +66,7 @@ A three-year randomized trial in which 371 high school students receiving specia
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does teaching students with intellectual or other disabilities to set goals, make decisions and lead their own planning raise their self-determination and participation?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 quant-synthesis), `q1`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does teaching students with intellectual or other disabilities to set goals, make decisions and lead their own planning raise their self-determination and participation?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **9 distinct studies** (7 causal, 1 quant-synthesis, 1 design), `q1`–`q3`, 1 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -75,6 +75,10 @@ A three-year randomized trial in which 371 high school students receiving specia
 | [Wehmeyer et al 2012](https://doi.org/10.1177/001440291207800201) | q3 · causal · r2 | i1 · small effect, between-group d=0.23 (SDS, final time point); within-group d=0.31 (AIR) and d=0.24 (SDS) | [Students taught with the Self-Determined Learning Model of Instruction gain in self-determ](self-determined-learning-model-of-instruction-improves-self-determination.md) (qualifies) |
 | [Martin et al. 2006](https://doi.org/10.1177/001440290607200303) | q3 · causal · r? | i? | [Self Directed IEP Increases Student Participation](self-directed-iep-increases-student-participation.md) (supports) |
 | [Allen et al. 2001](https://doi.org/10.1177/088572880102400202) | q1 · causal · r1 | i? | [Self Directed IEP Increases Student Participation](self-directed-iep-increases-student-participation.md) (supports) |
+| Kim 2012 | q2 · causal · r1 | i? | [Middle school students with disabilities and problem behavior who were taught to set and a](family-involved-sdlmi-improves-goal-attainment.md) (supports) |
+| [Agran 2002](https://doi.org/10.1177/07419325020230050301) | q2 · causal · r1 | i? | [All four students achieved above the performance levels teachers expected on the Goal Atta](students-exceeded-teacher-gas-expectations.md) (supports); [Self-regulated problem-solving instruction produced immediate, marked increases in target ](problem-solving-instruction-increases-target-behaviors-developmental-disabilities.md) (supports) |
+| [Yuxin Chen and Atsuhiko Funabashi 2026](https://doi.org/10.3390/educsci16081334) | q2 · design · r2 | i? | [Teacher, parent, and self-report ratings of self-determination increased for both particip](sdlmi-self-determination-rating-increases.md) (supports); [Goal attainment scaling put Participant A at the expected level overall, with one of two g](sdlmi-goal-attainment-scaling-outcomes.md) (qualifies) |
+| [Palmer 2004](https://doi.org/10.1177/001440290407000403) | q2 · causal · r? | i? | [Middle school students with intellectual disabilities taught problem-solving or study plan](self-determination-instruction-increased-targeted-skill-capacity.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -112,7 +116,7 @@ Earlier Related Claims:
 - [The Self-Directed IEP increases student participation.](self-directed-iep-increases-student-participation.md) — one of the curricula used in the trial recorded above
 - [Autonomy supports intrinsic motivation.](autonomy-supports-intrinsic-motivation.md) — the motivational construct of the same name, distinct from this skills-instruction claim
 - [Mnemonic Instruction Improves Recall For Students With Disabilities](mnemonic-instruction-improves-recall-for-students-with-disabilities.md) — related
-- [Self Monitoring Improves On Task Behavior](self-monitoring-improves-on-task-behavior.md) — related
+- [In small single-case studies, self-monitoring prompted by an app or vibrating device improves the on-task behaviour of school students, many of them with or at risk for disabilities](self-monitoring-improves-on-task-behavior.md) — related
 - [Autonomy-supportive teaching contrasts with controlling teaching, and controlled students do poorly compared to autonomous students](autonomy-support-versus-controlling-teaching.md) — related
 - [Differentiating special education funding by disability, disability category, or student need can lead to improved outcomes for students with disabilities, and IEP-progress metrics offer a new adequacy-study measure](differentiated-special-education-funding-improves-outcomes.md) — related
 - [Outcomes of students with disabilities improve when they receive specially designed instruction responsive to assessment data](specially-designed-instruction-responsive-to-assessment-data-improves-outcomes.md) — related

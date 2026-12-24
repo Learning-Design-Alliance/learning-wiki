@@ -45,8 +45,9 @@ Post-test clicker questions in lecture, after direct instruction and textbook re
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Comparing cases side by side improves learning and transfer by a moderate average amount, though in one algebra study it raised procedural knowledge and flexibility but not conceptual knowledge](comparing-contrasting-cases-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [CC students' performance rose substantially from mid- to post-test, and the GR difference remained at post-test; the change was measured within the CC group](cc-improved-mid-to-posttest.md) — related
 - [General Rule analogical instruction outperforms Case-by-Case instruction on the magnitude mid-test question, with no difference on the direction question](general-rule-beats-case-by-case-magnitude-midtest.md) — related
-- [Direct instruction's advantages do not persist over the longer term](direct-instruction-advantages-vanish-long-term.md) — related
+- [Direct instruction is neither necessary nor sufficient for lasting learning, and problem-based learning does better on long-term retention, in the studies one article reports](direct-instruction-advantages-vanish-long-term.md) — related

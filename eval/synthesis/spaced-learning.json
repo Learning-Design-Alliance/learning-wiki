@@ -85,6 +85,42 @@
         [
           "distributed-practice-limits-l2",
           "~"
+        ],
+        [
+          "spacing-effect-free-recall-dp-beats-mp",
+          "+"
+        ],
+        [
+          "distributed-beats-clustered-and-massed",
+          "+"
+        ],
+        [
+          "preschoolers-no-spacing-effect-free-recall",
+          "~"
+        ],
+        [
+          "distributed-vs-massed-practice-boundary-1921",
+          "~"
+        ],
+        [
+          "smart-spaces-significant-benefit-over-no-spaces-control-g019",
+          "~"
+        ],
+        [
+          "longer-lags-improve-delayed-final-test-recall",
+          "+"
+        ],
+        [
+          "spaced-lecture-higher-outcome-retention-anesthesia",
+          "+"
+        ],
+        [
+          "spaced-massed-anatomy-retention-null-dpt",
+          "-"
+        ],
+        [
+          "spacing-no-advantage-collocations",
+          "-"
         ]
       ]
     },
@@ -119,6 +155,38 @@
         [
           "spacing-lag-function-shape-depends-on-cue-bias-and-retention-interval",
           "~"
+        ],
+        [
+          "proportionality-rule-long-spacing-weeks",
+          "+"
+        ],
+        [
+          "mcm-parameter-free-spacing-function-predictions",
+          "+"
+        ],
+        [
+          "short-versus-long-intervals-no-difference-time-to-proficiency",
+          "~"
+        ],
+        [
+          "no-difference-3-versus-6-month-cpr-training",
+          "~"
+        ],
+        [
+          "retention-interval-no-spacing-interaction",
+          "-"
+        ],
+        [
+          "nonmonotonic-gap-effect-long-retention-intervals",
+          "+"
+        ],
+        [
+          "optimal-gap-rises-with-retention-interval-ratio-declines",
+          "+"
+        ],
+        [
+          "exp1-one-day-gap-optimal-10-day-delay",
+          "~"
         ]
       ]
     },
@@ -152,6 +220,14 @@
         ],
         [
           "optimal-leitner-schedule-expands-intervals-between-reviews",
+          "~"
+        ],
+        [
+          "expanding-not-better-than-fixed-interval",
+          "+"
+        ],
+        [
+          "expanding-uniform-spacing-retention-interval-moderator",
           "~"
         ]
       ]
@@ -205,6 +281,296 @@
         [
           "learners-underuse-effective-learning-strategies",
           "+"
+        ],
+        [
+          "judgments-overconfidence-massed-items",
+          "+"
+        ],
+        [
+          "massing-judged-more-effective-despite-performance",
+          "+"
+        ],
+        [
+          "spacing-benefits-misapprehended",
+          "+"
+        ],
+        [
+          "metacognitive-judgments-sensitive-to-spacing",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "spacing-effect-learning-performance-dissociation",
+      "question": "Does spacing make practice itself go worse even though it helps later?",
+      "members": [
+        [
+          "spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall",
+          "+"
+        ],
+        [
+          "spacing-reduces-quiz-practice-performance",
+          "+"
+        ],
+        [
+          "spacing-decrement-limited-to-first-two-questions",
+          "~"
+        ],
+        [
+          "wider-spacing-lowers-in-session-performance-no-serial-position",
+          "+"
+        ],
+        [
+          "longer-lags-improve-delayed-final-test-recall",
+          "+"
+        ],
+        [
+          "spacing-benefit-short-retention-no-peterson-paradox",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "distributed-beats-clustered-and-massed",
+      "question": "Does spacing help children learn, as it helps adults, and from what age?",
+      "members": [
+        [
+          "preschoolers-no-spacing-effect-free-recall",
+          "-"
+        ],
+        [
+          "first-graders-spacing-effect-free-recall",
+          "+"
+        ],
+        [
+          "grade-by-spacing-interaction-free-recall",
+          "~"
+        ],
+        [
+          "spaced-beats-massed-simple-generalization-children",
+          "+"
+        ],
+        [
+          "spaced-beats-clumped-and-massed-complex-generalization",
+          "+"
+        ],
+        [
+          "one-week-spacing-improves-classroom-vocabulary-recall",
+          "+"
+        ],
+        [
+          "distributed-math-practice-grade3-grade7-classroom",
+          "~"
+        ],
+        [
+          "exp2-spacing-effect-equations-posttest-null-digits",
+          "+"
+        ],
+        [
+          "spaced-math-practice-raises-scores-and-calibration",
+          "+"
+        ],
+        [
+          "eight-week-delay-evidence-mixed",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "distributed-practice-retains-surgical-skills-better-than-massed",
+      "question": "Does spreading out practice help clinical and other hands-on skills more than practising in one block?",
+      "members": [
+        [
+          "spaced-vr-training-superior-to-massed-surgical-psychomotor",
+          "+"
+        ],
+        [
+          "spaced-digital-simulation-large-skill-gain-over-massed",
+          "+"
+        ],
+        [
+          "spaced-cpr-training-improves-retention",
+          "+"
+        ],
+        [
+          "spaced-learning-better-1-month-microsurgery-retention",
+          "+"
+        ],
+        [
+          "distributed-preclinical-training-higher-esp",
+          "+"
+        ],
+        [
+          "distributed-practice-motor-learning-performance-dissociation",
+          "+"
+        ],
+        [
+          "bjerrum-no-difference-one-day-vs-weekly-spaced-bronoscopy",
+          "~"
+        ],
+        [
+          "concentrated-vrs-training-reduces-complications",
+          "~"
+        ],
+        [
+          "spaced-practice-better-retention-than-massed",
+          "+"
+        ],
+        [
+          "short-versus-long-intervals-no-difference-time-to-proficiency",
+          "~"
+        ],
+        [
+          "massed-learning-motor-learning-circumstances",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "spaced-cpr-training-improves-retention",
+      "question": "Do short, frequent refreshers keep resuscitation skills up better than a single course or rare retraining?",
+      "members": [
+        [
+          "ldhf-als-higher-overall-performance-12-months",
+          "+"
+        ],
+        [
+          "shorter-cpr-intervals-faster-acquisition",
+          "~"
+        ],
+        [
+          "monthly-practice-depth-volume-decline",
+          "+"
+        ],
+        [
+          "cpr-nine-month-scores-higher-after-retraining",
+          "+"
+        ],
+        [
+          "skills-decay-after-workshop-low-dose-high-frequency-practice",
+          "+"
+        ],
+        [
+          "no-difference-3-versus-6-month-cpr-training",
+          "~"
+        ],
+        [
+          "refresher-training-not-associated-retention",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "spaced-online-education-knowledge-retention-advantage",
+      "question": "Do spaced e-mails, alerts and online modules improve health professionals' knowledge?",
+      "members": [
+        [
+          "spaced-online-education-no-significant-knowledge-gain-versus-no-intervention",
+          "-"
+        ],
+        [
+          "spaced-education-alerts-no-significant-clinical-knowledge-gain",
+          "-"
+        ],
+        [
+          "spaced-education-no-overall-benefit-housestaff",
+          "-"
+        ],
+        [
+          "spaced-education-benefit-interns-only",
+          "~"
+        ],
+        [
+          "spaced-elearning-higher-bls-knowledge-than-massed",
+          "+"
+        ],
+        [
+          "ecg-email-curriculum-no-significant-improvement-over-control",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "spaced-recall-quizzes-improve-long-term-retention-fundamental-math-concepts",
+      "question": "Do quizzes and tests that bring back earlier material improve what students remember at the end of the course or later, over testing only the current material?",
+      "members": [
+        [
+          "spaced-recall-improves-posttest-without-harming-new-learning",
+          "+"
+        ],
+        [
+          "spacing-increases-calculus-retention",
+          "+"
+        ],
+        [
+          "spacing-retrieval-practice-within-semester-precalc",
+          "+"
+        ],
+        [
+          "delayed-requizzing-posttest-gain",
+          "+"
+        ],
+        [
+          "personalized-spaced-review-improves-course-retention",
+          "+"
+        ],
+        [
+          "early-topic-review-cumulative-final",
+          "+"
+        ],
+        [
+          "cumulative-midterms-no-final-exam-effect-frequent-testing",
+          "-"
+        ],
+        [
+          "midterm-format-no-overall-retention-effect",
+          "-"
+        ],
+        [
+          "no-short-term-effect-overall-knowledge-gain",
+          "-"
+        ],
+        [
+          "delayed-requizzing-final-exam-gain",
+          "+"
+        ],
+        [
+          "spacing-retrieval-practice-across-semester-precalc",
+          "+"
+        ],
+        [
+          "no-significant-spacing-effect-criterial-test-full-dataset",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "self-regulated-spacing-predicts-mooc-quiz-performance",
+      "question": "Do learners who spread their own study over more days score higher?",
+      "members": [
+        [
+          "spacing-predicts-final-exam-mooc",
+          "+"
+        ],
+        [
+          "counting-days-incentive-higher-exam-scores",
+          "+"
+        ],
+        [
+          "spacing-days-mediate-exam-benefit",
+          "+"
+        ],
+        [
+          "elaboration-cramming-achievement-regression",
+          "~"
+        ],
+        [
+          "spacing-not-related-to-gpa",
+          "-"
+        ],
+        [
+          "spacing-potential-not-predictive-biology-exams",
+          "-"
         ]
       ]
     }

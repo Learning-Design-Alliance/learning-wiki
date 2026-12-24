@@ -43,7 +43,8 @@ Second-order meta-analysis across outcome clusters, with bullying recoded as an 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Poorer school climate is associated with greater self-reported bullying behaviour, independently of child- and school-level demographics](school-climate-predicts-bullying.md) — the general claim this finding bears on, with the studies behind it
 - [Teacher-student relationships show similar large significant relations with eight clusters of student outcomes in second-order meta-analyses](tsr-large-relations-eight-outcome-clusters.md) — reports the opposite
 - [TSR-outcome links are larger for middle and high school students than for younger students](tsr-outcome-link-larger-secondary-school.md) — related

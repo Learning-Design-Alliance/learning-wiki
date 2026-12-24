@@ -62,8 +62,9 @@ Table 3 accelerometer counts/min controlling for gender, race, ethnicity, cohort
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom-based physical activity interventions showed no statistically significant pooled effect on children's physical activity levels (SMD = 0.40, CI crossing zero)](classroom-physical-activity-no-effect-overall-pa.md) — the general claim this finding bears on, with the studies behind it
 - [A+PAAC lessons were delivered at an average of 55 min/week, below the 100 min/week target, with delivery declining across years](apaac-delivery-dose-below-target.md) — related
 - [Student and teacher physical activity levels during lessons were higher in A+PAAC schools, and lesson intensity averaged 4.2 METs versus 1.9 in controls](apaac-sofit-and-intensity-higher-intervention.md) — related
 - [Daily 10-min classroom exercise breaks increased children's moderate-to-vigorous physical activity during school hours by 2.9 min per day](exercise-breaks-increase-school-mvpa-2-9-min.md) — related

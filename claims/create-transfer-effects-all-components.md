@@ -66,6 +66,8 @@ Problems in the article itself, found on checking this page against it: One prin
 
 ## Related Claims
 
+- [A 50-minute metacognitive strategy lesson raised secondary students' fluency, flexibility and originality of ideas more than a regular brainstorm lesson in both cohorts](strategy-instruction-improves-divergent-thinking.md) — the general claim this finding bears on, with the studies behind it
+
 - [CREATE does not produce a significant immediate interaction effect on flexibility, though the experimental group improved pre-to-post](create-immediate-flexibility-null-interaction.md)
 - [CREATE improves students' fluency immediately after the intervention relative to control](create-immediate-fluency-gain.md)
 - [CREATE improves students' originality immediately after the intervention across all three originality scoring methods](create-immediate-originality-gain.md)

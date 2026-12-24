@@ -41,6 +41,18 @@
         [
           "monitoring-lowers-preposition-accuracy",
           "~"
+        ],
+        [
+          "input-processing-insufficient-for-adult-competence-terrell",
+          "+"
+        ],
+        [
+          "structured-input-alone-sufficient-for-acquisition",
+          "~"
+        ],
+        [
+          "instruction-little-effect-on-route-of-acquisition",
+          "-"
         ]
       ]
     },
@@ -74,6 +86,26 @@
         ],
         [
           "little-decay-three-month-delayed-posttest-extensive-reading",
+          "+"
+        ],
+        [
+          "incidental-vocabulary-learning-through-reading-for-meaning",
+          "+"
+        ],
+        [
+          "extensive-reading-large-effect-vocabulary-group-contrasts",
+          "~"
+        ],
+        [
+          "single-novel-reading-incidental-vocabulary-gains",
+          "+"
+        ],
+        [
+          "incidental-vocabulary-gains-all-three-modes-most-not-learned",
+          "+"
+        ],
+        [
+          "one-exposure-context-learning-probability-extrapolation",
           "+"
         ]
       ]

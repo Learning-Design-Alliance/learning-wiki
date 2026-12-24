@@ -62,8 +62,9 @@ Post hoc comparisons within the same experiment: "growth mindset only = 36%; soc
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Brief belonging interventions raise grades or first-year completion among college students from groups that have historically progressed at lower rates, where the college gives them opportunities to belong](belonging-interventions-improve-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Belonging uncertainty before college predicted lower first-year persistence among urban charter graduates](belonging-uncertainty-predicted-charter-persistence.md) — related
 - [Delivering lay theory interventions to entire incoming classes reduced institutional-level enrollment inequality at the public university](lay-theory-institutional-scale-enrollment-gap-reduction.md) — related
 - [Prematriculation lay theory interventions raised disadvantaged students' first-year GPA at a selective private university, where the control-condition achievement gap was large (d = 0.80)](lay-theory-raised-disadvantaged-gpa-selective-university.md) — related

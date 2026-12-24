@@ -49,8 +49,10 @@ A sixth-grade teacher with no specialized statistical training taught a 4-week u
 This is a single-classroom case study with one teacher and no comparison condition, so the claim documents feasibility and mechanism (what dialogic support for statistical modeling looks like, and that a non-specialist teacher can enact it) rather than a measured effect size or generalizable prevalence across teachers. The coding of "explicit teacher assistance" in 98% of episodes is a descriptive frequency from the same dataset used to develop the coding scheme, which likely inflates apparent alignment somewhat; the qualitative evidence of student progress (e.g., the 70%-free-throw example) is illustrative, drawn from specific episodes rather than assessed across all 28 students systematically.
 
 ## Related Claims
+
+- [Teacher Guided Inquiry Outperforms Student Led](teacher-guided-inquiry-outperforms-student-led.md) — the general claim this finding bears on, with the studies behind it
 - (none yet linked)
-- [Positioning students as sources increases productive participation in science discourse](positioning-students-as-sources-increases-productive-participation-in-science-discourse.md) — related
+- [In one lower-secondary genetics class, most of the everyday resources that students brought into talk came up in exchanges among several participants](positioning-students-as-sources-increases-productive-participation-in-science-discourse.md) — related
 - [Subtle teacher guidance, not imposition, enables interdisciplinary integration in small-group deliberation](subtle-teacher-guidance-not-imposition-enables-interdisciplinary-integration.md) — related
 - [Heterogeneity-seeking modeling curricula surface epistemic commitments in most students, including care-based commitments absent from prior frameworks](heterogeneity-seeking-curricula-surface-diverse-epistemic-commitments.md) — related
 - [Teachers play a key role in engaging students in writing and improving writing outcomes in grades 6-12](teachers-key-role-secondary-writing-outcomes.md) — related

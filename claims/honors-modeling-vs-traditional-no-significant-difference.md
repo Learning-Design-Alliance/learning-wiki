@@ -43,8 +43,9 @@ Sub-group comparison in the Maine study (Table II): honors Modeling (N=76, gain 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Modeling Instruction is demonstrably effective at teaching physics concepts, developing self-efficacy, enriching notions of the nature of science, and improving traditional problem-solving competence](modeling-instruction-demonstrably-effective-multiple-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Honors-level 9th graders achieved the highest post-test scores and normalized gains of any sub-group, including above 12th-grade classes](honors-9th-graders-highest-gains-above-12th.md) — related
 - [Modeling Instruction appeared to have a large effect on non-honors 9th graders' post-test performance and normalized gains](modeling-instruction-large-effect-non-honors-9th.md) — related
 - [Non-honors 9th graders with traditional instruction showed no significant pretest-to-post-test gain](non-honors-9th-traditional-no-significant-gain.md) — related

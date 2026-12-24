@@ -45,6 +45,8 @@ Authors' interpretation of the year-1-to-year-2 pattern in teacher survey impact
 Problems in the article itself, found on checking this page against it: Its text lists "participation in metacognitive conversations" as non-significant while Exhibit 4 shows metacognitive conversations significant (p = .004) and class-discussion participation not (p = .102); it also gives the full-sample literacy effect as 0.11 in the text and 0.14 in Exhibit 5. Its title page reads "Developing Content-Area Academic Literacy: A Randomized Control Trial of the Reading Apprenticeship Improving Secondary Education (RAISE) project".
 
 ## Related Claims
+
+- [CPD programs extending beyond short-term interventions, with follow-up sessions and embedded support, are more likely to impact teaching practices](cpd-long-term-engagement-impact.md) — the general claim this finding bears on, with the studies behind it
 - [Many teachers' knowledge of students' GC and CoV increased in sophistication over the school year, and teachers reported the professional learning and just-in-time supports were helpful](teacher-knowledge-and-pl-supports-grew.md) — related
 - [Non-participation in intensive professional development reflected enjoyment, preparation, and conceptions of professional development, not experience or science background](nonparticipant-barriers-professional-development.md) — related
 - [Teachers and principals reported satisfaction with READ 180 implementation and positive perceptions of its impacts, while recommending additional professional development](read-180-implementation-satisfaction-and-pd-recommendations.md) — related

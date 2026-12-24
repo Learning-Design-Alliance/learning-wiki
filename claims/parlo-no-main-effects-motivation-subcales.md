@@ -62,8 +62,9 @@ Interaction tests of treatment with gender, race, course, and baseline motivatio
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review chapter reports, citing a few studies, that formative assessment can raise students' self-efficacy and motivation](formative-assessment-self-efficacy-low-achievers.md) — the general claim this finding bears on, with the studies behind it
 - [PARLO raised ninth-grade end-of-course algebra and geometry test scores by a statistically significant 0.33 SD in a cluster randomized trial.](parlo-0-33-sd-algebra-geometry-achievement.md) — related
 - [PARLO's achievement benefit did not statistically differ by course enrollment, pretest score, baseline expectancy, race, or gender.](parlo-no-achievement-covariate-interactions.md) — related
 - [Between 10% and 21% of students experienced significant declines in expectancy, intrinsic value, and utility value during the first half of the semester](proportion-significant-motivational-decline.md) — related

@@ -103,6 +103,32 @@ A review of writing programmes that accepted only longer studies with independen
 
 > "The average effect size across the two cohorts was +0.01."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching pupils strategies for planning, revising and managing their own writing improve the quality of what they write, compared with usual writing lessons?* This table gathers the studies behind this claim and the 16 narrower claims that bear on it: **17 distinct studies** (10 causal, 5 quant-synthesis, 2 review), `q2`–`q4`, 10 of 17 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Graham & Perin 2007](https://doi.org/10.1037/0022-0663.99.3.445) | q3 · quant-synthesis · r? | i3 · large effect, weighted mean d=0.82 (95% CI 0.69–0.95) | this claim |
+| [MacArthur et al. 2022](https://doi.org/10.1037/edu0000705) | q3 · causal · r3 | i3 · large effect on the course essay, Glass's Δ = 1.18; medium on a standardised writing test, 0.67 | this claim |
+| [Kim et al. 2021](https://doi.org/10.1016/j.edurev.2021.100408) | q3 · quant-synthesis · r3 | i3 · large effect on writing quality, ES = 1.04 | this claim |
+| Slavin et al. 2019 | q3 · quant-synthesis · r1 | i1 · small weighted mean effect across the trials, +0.22 (p = .06) | this claim |
+| [Steve Graham 2025](https://doi.org/10.1007/s11145-024-10539-2) | q4 · quant-synthesis · r? | i3 | [The Self-Regulated Strategy Development model for teaching writing strategies yielded ES 0](srsd-writing-es-084-vs-other-strategies-051.md) (supports) |
+| Harris 2012 | q3 · causal · r2 | i? | [Tier 1 SRSD instruction delivered by general education teachers improves genre elements an](srsd-tier1-improves-writing-elements-quality.md) (supports) |
+| [Jonathan Fernandez 2024](https://doi.org/10.1007/s11409-024-09398-7) | q2 · causal · r2 | i? | [French fourth- and fifth-graders who received SRSD instruction produced higher-quality sto](srsd-improves-french-pupils-story-quality.md) (supports) |
+| [Rosário P 2019](https://doi.org/10.1371/journal.pone.0218099) | q3 · causal · r2 | i? | [Students in the SRSD and SRSD plus story-tool conditions exhibited higher writing quality ](srsd-conditions-outperform-week-journals-h2.md) (supports) |
+| Torgerson 2014 | q3 · causal · r3 | i2; i0 | [Lower-attaining pupils taught SRSD with memorable experiences across the move to secondary](srsd-memorable-experiences-improve-transition-writing.md) (supports); [Pupils at Level 4a and above, who received the intervention only in Year 6, showed no sign](srsd-no-effect-level-4a-above-year6-only.md) (counts against) |
+| [María Arrimada 2019](https://doi.org/10.1111/bjep.12251) | q3 · causal · r2 | i3 | [Strategy-focused planning instruction improves first-graders' narrative structure, coheren](planning-strategy-instruction-first-grade-holistic-gains.md) (supports); [Holistic writing gains from first-grade planning-strategy instruction persist at 7-week fo](planning-instruction-gains-sustained-follow-up.md) (supports) |
+| [Paula López 2017](https://doi.org/10.3389/fpsyg.2017.01054) | q3 · causal · r2 | i3; i? | [Both Direct Instruction and Modeling conditions improved reader-based text quality relativ](di-and-modeling-improve-individual-writing-quality-vs-control.md) (supports); [Direct Instruction outperformed Modeling on sophisticated coherence devices in the collabo](coherence-devices-direct-instruction-advantage.md) (qualifies) |
+| [Bouwer 2018](https://doi.org/10.1037/edu0000206) | q3 · causal · r2 | i1; i? | [Tekster, a strategy-focused writing instruction program, statistically significantly impro](tekster-improves-writing-quality-es-032.md) (supports) |
+| [Aitken 2026](https://doi.org/10.1007/s10648-026-10197-6) | q3 · quant-synthesis · r? | i1 | [Strategy instruction significantly improves the writing of US ELL students (g = 0.36)](strategy-instruction-significant-us-ell-writing.md) (supports) |
+| Campbell 2018 | q2 · review · r2 | i? | [Self-regulated strategy development improved the writing of students with emotional and be](srsd-writing-ebp-ebd.md) (qualifies) |
+| Self-Regulated Strategy Development: WWC Intervention Report 2017 | q2 · review · r3 | i? | [SRSD had potentially positive effects on writing achievement for students with a specific ](srsd-potentially-positive-writing-achievement-sld.md) (supports) |
+| [Vasiliki Kokkali 2026](https://doi.org/10.1007/s11145-026-10893-3) | q3 · causal · r2 | i? | [Both SRSD conditions improved written expression over the control group, and the integrate](srsd-improves-written-expression-vs-control-not-comparison.md) (supports) |
+| [Winnie-Karen Giera 2025](https://doi.org/10.3390/educsci15111471) | q2 · causal · r2 | i? | [Combined debating and SRSD lessons show no significant advantage over regular lessons in t](debate-plus-srsd-no-significant-group-by-time-effect-on-writing.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 **Mechanism.** Strategy instruction is typically framed within the [self-regulated learning](../theories/self-regulated-learning.md) tradition: novice writers tend to approach composition as knowledge telling, with little planning or revision, because they lack both the strategies and the executive control to deploy them. Instruction that models strategies (e.g., planning via brainstorming and goal setting, revising via structured rereading) and scaffolds their self-regulated use — often through [modeling](../elements/demonstration.md), [scaffolding](../elements/scaffolding.md), and gradual fading — shifts writing toward knowledge transforming, which is reflected in higher-quality texts.
@@ -146,7 +172,7 @@ Two newer sources agree with Graham and Perin (2007) and widen the range beyond 
 
 ## Related Claims
 
-- [Self Talk Improves Learning And Performance](self-talk-improves-learning-and-performance.md) — the general claim this finding bears on, with the studies behind it
+- [Self-talk interventions improve performance on tasks, mostly in sport, by a medium amount on average](self-talk-improves-learning-and-performance.md) — the general claim this finding bears on, with the studies behind it
 
 - [Self-regulated learning improves academic outcomes.](self-regulated-learning-improves-achievement.md) — strategy instruction is a core SRL intervention applied to writing
 - [Scaffolding improves learning outcomes.](scaffolding-improves-learning.md) — strategy instruction works through modeled, faded support
@@ -162,12 +188,12 @@ Two newer sources agree with Graham and Perin (2007) and widen the range beyond 
 - [Assessment for learning improves achievement.](assessment-for-learning-improves-achievement.md) — SRSD's self-monitoring and goal setting are formative self-assessment
 - [Activation improves learning.](activation-improves-learning.md) — strategy instruction activates genre and topic knowledge before planning
 - [The review reports that cognitive apprenticeship instructional methods were significantly more effective than traditional methods for college-level writing skills](ca-methods-more-effective-than-traditional-writing-college.md) — related
-- [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — related
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — related
 - [Most interviewees attributed writing improvement to explicit instruction, scaffolding and collaborative learning, and self-regulated writing, though some felt uncomfortable in pair work](gbsri-interview-attributions-and-pair-work-discomfort.md) — a narrower finding that bears on this claim
 - [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) — related
 - [In one keystroke-logging study, spontaneous sentence production under minimal planning is associated with gains in writers' self-rated understanding and with lower initial text quality](spontaneous-sentence-production-in-synthetic-planning-increases-understanding.md) — related
 - [In small studies, reflection guided by specific questions tended to reach higher levels than free or loosely prompted reflection, though the results are not uniform](guided-reflection-yields-more-higher-order-paragraphs-than-free.md) — a narrower finding that bears on this claim
-- [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — prompts are a common delivery mechanism for SRL strategy instruction
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](metacognitive-prompts-improve-learning.md) — prompts are a common delivery mechanism for SRL strategy instruction
 - [All types of regulation can be explicitly taught and improved with time, effort, and effective feedback](regulation-skills-can-be-taught.md) — related
 - [Two writing teachers report that contract grading yields more total work from students, especially skilled writers who used to skip learning tasks](contract-yields-more-student-work.md) — related
 - [Self-monitoring of work quality requires three student capacities: appreciation of high quality, evaluative skill, and a store of modification tactics](three-capacities-for-evaluative-self-monitoring.md) — related

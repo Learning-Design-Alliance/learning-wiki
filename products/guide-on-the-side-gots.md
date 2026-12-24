@@ -23,7 +23,7 @@ Guide on the Side is an open-source web-based tutorial authoring and delivery to
 - **Guide on the Side (GotS) online tutorial tool**: The Guide on the Side is a web-based learning tool developed by the University of Arizona Libraries that guides learners through navigating a live website or database "by presenting a series of linear steps and activities on the left -hand side of the screen." It was designed around active learning theory, letting students practice research skills in an authentic, real-time environment. It was released as an open source download in 2012 with a WYSIWYG administrative interface that removes the need for web programming skills. (Mery et al. (2014))
 
 ### Claims
-- [Undergraduates who complete either an interactive GotS tutorial or a screencast score significantly higher on a database-searching post-test than an uninstructed control group](../claims/online-tutorials-outperform-control-database-searching.md) [+M]
+- [In a randomised experiment with 90 undergraduates, post-test scores on library searching differed among a tutorial, a screencast and a no-instruction control group](../claims/online-tutorials-outperform-control-database-searching.md) [+M]
 
 ## Related Products and Programmes
 -

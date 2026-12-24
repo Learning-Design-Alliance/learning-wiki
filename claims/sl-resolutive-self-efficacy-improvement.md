@@ -43,8 +43,9 @@ Wilcoxon pretest–posttest comparison of the experimental group (n = 98) on the
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Perceived professional learning scores rose significantly from pre-test to post-test in four of six IMAPS-AFD-FI dimensions in the experimental group after service learning](sl-improves-professional-learning-pete.md) — the general claim this finding bears on, with the studies behind it
 - [Service-learning does not produce statistically significant changes in PETE students' academic self-efficacy](sl-academic-self-efficacy-no-significant-change.md) — related
 - [Service-learning produces a small but statistically significant global improvement in PETE students' Effective Personality](sl-global-ep-improvement.md) — a broader claim this one bears on
 - [Self-efficacy and performance goal motivation did not change significantly in any of the three groups](no-change-self-efficacy-performance-goal.md) — related

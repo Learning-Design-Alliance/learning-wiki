@@ -43,8 +43,9 @@ A 2×2 ANOVA on the immediate posttest of 66 participants randomly assigned to e
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Analyzing a problem before reading facilitates subsequent recall of a relevant text for both novices and experts](problem-analysis-facilitates-text-recall.md) — the general claim this finding bears on, with the studies behind it
 - [Elaboration during the problem-based discussion had no significant main effect on immediate or delayed recall](no-main-effect-of-elaboration-on-recall.md) — related
 - [For students without relevant prior knowledge, elaborating during the discussion led to lower recall than not elaborating](elaboration-without-prior-knowledge-harms-recall.md) — related
 - [Problem-based discussion prior to studying a text did not significantly increase the number of inferences during immediate free recall](pbl-discussion-no-increase-in-immediate-inferences.md) — related

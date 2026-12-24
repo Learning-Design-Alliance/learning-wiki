@@ -44,8 +44,9 @@ ANCOVA in a quasi-experiment with 20 intact classes, across storified (n = 106),
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Civic Online Reasoning Instruction Improves Evaluation](civic-online-reasoning-instruction-improves-evaluation.md) — the general claim this finding bears on, with the studies behind it
 - [Storified and non-storified explicit video-based instruction improved online credibility evaluation skills similarly, with no added benefit from storification](storified-non-storified-equally-effective.md) — related
 - [Explicit video-based instruction did not improve sixth graders' skills to confirm the credibility of more credible online texts, nor increase skepticism toward them](video-explicit-instruction-confirming-null.md) — related
 - [Sixth graders in classes given explicit video-based instruction gave nearly twice as many relevant justifications of credibility as control classes](video-explicit-instruction-justifying-credibility.md) — related

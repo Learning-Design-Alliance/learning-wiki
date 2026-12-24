@@ -46,6 +46,8 @@ Within-group Wilcoxon signed rank analysis of the computer-assisted (CELP) arm o
 Problems in the article itself, found on checking this page against it: The article contradicts itself: the BAPM within-group P value is 0.03 in the text and 0.25 in Table 4, and the computer-assisted group is n = 6 in the abstract and n = 7 in the results and Table 2.
 
 ## Related Claims
+
+- [Near-errorless learning: participants acquiring procedural knowledge under accuracy instructions learned despite minimizing response errors](response-errors-not-needed-procedural-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Between-group treatment effects favored the therapist-led errorless learning group only on the Geriatric Depression Scale, with no significant between-group difference on cognitive outcomes](telp-between-group-mood-improvement.md) — related
 - [Training gains were not maintained at three-month follow-up, with no significant carry-forward differences between groups and deterioration in many outcome scores](no-carry-forward-effect-three-months.md) — related
 - [Greater amounts of PA are associated with reduced risk of cognitive impairment and dementia, with strong evidence](pa-reduces-dementia-risk.md) — related

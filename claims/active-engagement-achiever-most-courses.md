@@ -43,7 +43,8 @@ Same multi-way mosaic plot analysis of engagement-achievement state associations
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Overall student engagement is positively correlated with academic achievement (r = .269)](overall-engagement-achievement-r269.md) — the general claim this finding bears on, with the studies behind it
 - [Disengagement was consistently and significantly associated with low achievement in all courses of the program](disengagement-associated-low-achievement-all-courses.md) — related
 - [The three LMS-derived engagement states (Active, Average, Disengaged) differed significantly on all eight LMS activity indicators](three-engagement-states-differ-lms-indicators.md) — related

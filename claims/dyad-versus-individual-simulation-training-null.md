@@ -43,8 +43,11 @@ Randomized study (Bjerrum et al., n = 36 medical students) with pre-test, post-t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Group size (one to four trainees) did not significantly affect transfer test performance on OSAUS or GRS scores after simulation-based ultrasound training](group-size-no-effect-skills-transfer.md) — the general claim this finding bears on, with the studies behind it
+
+- [Dyad practice is non-inferior to individual practice in transferring simulation-based ultrasound skills to clinical performance with patients](dyad-practice-non-inferior-skills-transfer-ultrasound.md) — the general claim this finding bears on, with the studies behind it
 - [Procedural simulation significantly increased learner confidence in performing central lines, intubations, and bronchoscopies](simulation-raises-procedure-confidence.md) — related
 - [Integrating modeling examples into bronchoscopy simulation training outperforms training without them](modeling-examples-improve-simulation-training.md) — related
 - [In initial dyad-versus-individual simulation training, individuals show larger increases in anxiety and stress than dyads](dyad-training-lower-stress-anxiety-increase.md) — related

@@ -1,0 +1,994 @@
+# García-Suárez et al. (2019): a systematic review of 11 randomised trials of basic life support
+# training for health science students. No meta-analysis; it prints no effect sizes.
+#
+# Nearly every observation is therefore `qualitative`: one trial's direction or null result as
+# this review tells it, not read from the trial. Trial author names follow the review's reference
+# numbers in its Table 3. The review's text and its Table 3 disagree in places (Roppolo et al. on
+# skills; Boada et al. on knowledge); both versions are kept, each labelled.
+# The claim cpr-skills-decay-3-6-months is left out of appears_in: its entry quotes a sentence in
+# the introduction that reports other studies, not a result of this review.
+
+schema_version: 2
+study:
+  key: garcia-suarez-2019
+  citation: 'García-Suárez, M., Méndez-Martínez, C., Martínez-Isasi, S., Gómez-Salgado, J., & Fernández-García,
+    D. (2019). Basic Life Support Training Methods for Health Science Students: A Systematic Review.
+    International Journal of Environmental Research and Public Health, 16(5), 768.'
+  doi: 10.3390/ijerph16050768
+  design:
+    family: systematic-review
+    design_detail: Systematic review of randomised clinical trials published 2007 to 2017, two independent
+      reviewers with a third for disagreements; narrative synthesis.
+    preregistration:
+      status: unreported
+  synthesis:
+    model: Narrative synthesis; no pooling
+    quality_tool: Jadad scale
+    reporting_guideline: PRISMA
+    search:
+      databases:
+        - MEDLINE
+        - CUIDEN
+        - Web of Science
+        - Wiley Online Library
+        - CINAHL
+        - Cochrane
+      date_range: Searched February and March 2017; articles published 2007 to 2017
+      records_screened: 522 articles found, 371 of them duplicates
+      records_included: 11 randomised clinical trials
+    inclusion:
+      - Full text of a randomised clinical trial
+      - Published 2007 to 2017 in Spanish or English
+      - University students in health-science degrees
+      - Any method of teaching basic life support or CPR technical skills in adults
+      - Reports measured knowledge or skill outcomes
+    attempted_but_precluded:
+      - analysis: Meta-analysis
+        reason: The studies were very heterogeneous, with different methods of intervention and assessment.
+      - analysis: Comparison of training in use of automatic external defibrillators
+        reason: Most of the selected studies did not include measurement results for it.
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+  - claim: high-fidelity-simulation-cpr-gains-retained-3-months
+    bearing: supports
+    anchor: garcía-suárez-2019
+  - claim: monthly-practice-depth-volume-decline
+    bearing: supports
+    anchor: garcía-suárez-2019
+  - claim: pre-training-evaluation-feedback-improves-skills
+    bearing: supports
+    anchor: garcía-suárez-2019
+  - claim: serious-game-improves-cpr-knowledge-not-skills
+    bearing: supports
+    anchor: garcía-suárez-2019
+  - claim: vam-training-better-cpr-skills-health-students
+    bearing: supports
+    anchor: garcía-suárez-2019
+  - claim: vam-training-better-cpr-skills-health-students
+    bearing: qualifies
+    anchor: garcía-suárez-2019-2
+evidence_base:
+  unit: studies
+  size:
+    value: 11
+    unit: studies
+  additional_sizes:
+    - value: 2175
+      unit: participants
+      note: participants across the 11 trials, as the review totals them
+  population:
+    description: University students in the health sciences, mainly nursing and medicine
+    age_or_stage: higher education
+    age: unreported
+  context:
+    setting: Basic life support and CPR training in university programmes in several countries, including
+      Spain, the United Kingdom, the U.S., Thailand, Norway, Denmark, Belgium and China
+  variation:
+    - dimension: Trial size
+      distribution: From 30 participants (Partiprajak et al.) to 606 (Oermann et al.)
+    - dimension: Risk of bias
+      distribution: Jadad scores 2 to 5; all but one trial at high risk of bias through lack of double
+        blinding
+    - dimension: Follow-up
+      distribution: Seven trials measured again after 6 weeks to 1 year; four measured once
+  arms:
+    - id: vam-self-directed-roppolo
+      description: 'Roppolo et al. [9]: self-directed learning with a voice advisory mannequin for
+        2 h.'
+      elements:
+        - term: voice advisory mannequin (VAM)
+    - id: instructor-roppolo
+      description: 'Roppolo et al. [9]: traditional group with an instructor for 4 to 5 h on the day
+        of assessment.'
+    - id: dvd-roppolo
+      description: 'Roppolo et al. [9]: normal mannequins and theory on a DVD, 2.5 h.'
+    - id: vam-kardong-edgren
+      description: 'Kardong-Edgren et al. [12]: theory class and training with a voice advisory mannequin.'
+      elements:
+        - term: voice advisory mannequin (VAM)
+    - id: instructor-kardong-edgren
+      description: 'Kardong-Edgren et al. [12]: 4 h with an instructor and a mannequin.'
+    - id: vam-isbye
+      description: 'Isbye et al. [22]: voice advisory mannequin for 5 min.'
+      elements:
+        - term: voice advisory mannequin (VAM)
+    - id: instructor-isbye
+      description: 'Isbye et al. [22]: instructor-led skills teaching for 32 min.'
+    - id: skill-reporter-spooner
+      description: 'Spooner et al. [6]: CPR practice with a skill-reporter mannequin.'
+    - id: no-feedback-spooner
+      description: 'Spooner et al. [6]: CPR practice without feedback.'
+    - id: self-directed-hernandez
+      description: 'Hernández-Padilla et al. [11]: self-directed 4 h refresher.'
+    - id: instructor-hernandez
+      description: 'Hernández-Padilla et al. [11]: instructor-led refresher of the same length.'
+    - id: video-plus-practice
+      description: 'Partiprajak et al. [13]: one group; 1 h video, then 20 min CPR practice.'
+      size:
+        value: 30
+        unit: participants
+    - id: practice-mpotos
+      description: 'Mpotos et al. [16]: self-assessments plus CPR practice over 6 weeks.'
+    - id: self-test-mpotos
+      description: 'Mpotos et al. [16]: self-assessments without CPR practice.'
+    - id: high-fidelity-aqel
+      description: 'Aqel et al. [17]: 4 h theory and training with high-fidelity simulation and AED.'
+      elements:
+        - term: high-fidelity simulation
+    - id: traditional-aqel
+      description: 'Aqel et al. [17]: 4 h theory and traditional training with AED.'
+    - id: monthly-practice-oermann
+      description: 'Oermann et al. [18]: 6 min of CPR practice a month with a voice advisory mannequin.'
+      elements:
+        - term: voice advisory mannequin (VAM)
+      dose:
+        amount: 6
+        unit: minutes a month
+        detail: for up to 12 months after course training
+    - id: no-practice-oermann
+      description: 'Oermann et al. [18]: no practice after the same course training.'
+    - id: serious-game-boada
+      description: 'Boada et al. [19]: five LISSA-2 groups, serious-game simulation with problems
+        before the practice session.'
+      elements:
+        - term: serious game simulation (LISSA-2)
+    - id: control-boada
+      description: 'Boada et al. [19]: three control groups, practice with mannequins and AED.'
+    - id: pre-assessment-li
+      description: 'Li et al. [23]: 45 min theory, 15 min practical pre-assessment with instructor
+        feedback, 30 min mannequin training.'
+    - id: traditional-li
+      description: 'Li et al. [23]: 45 min theory, 45 min traditional mannequin training.'
+comparisons:
+  - id: vam-vs-other-single-measure
+    kind: between-groups
+    index_arm:
+      - vam-self-directed-roppolo
+      - vam-kardong-edgren
+    reference_arm:
+      - instructor-roppolo
+      - dvd-roppolo
+      - instructor-kardong-edgren
+    description: Voice advisory mannequin groups against the other groups in the two single-measure
+      trials, as summarised narratively by the review; not pooled.
+  - id: roppolo
+    kind: between-groups
+    index_arm: vam-self-directed-roppolo
+    reference_arm:
+      - instructor-roppolo
+      - dvd-roppolo
+    description: Self-directed voice advisory mannequin training against instructor-led and DVD groups.
+  - id: kardong-edgren
+    kind: between-groups
+    index_arm: vam-kardong-edgren
+    reference_arm: instructor-kardong-edgren
+    description: Voice advisory mannequin against instructor-led training.
+  - id: isbye
+    kind: between-groups
+    index_arm: vam-isbye
+    reference_arm: instructor-isbye
+    description: Voice advisory mannequin against instructor-led training.
+  - id: spooner
+    kind: between-groups
+    index_arm: skill-reporter-spooner
+    reference_arm: no-feedback-spooner
+    description: Practice with against without a skill-reporter mannequin.
+  - id: hernandez-padilla
+    kind: between-groups
+    index_arm: self-directed-hernandez
+    reference_arm: instructor-hernandez
+    description: Self-directed against instructor-led refresher.
+  - id: mpotos
+    kind: between-groups
+    index_arm: practice-mpotos
+    reference_arm: self-test-mpotos
+    description: Self-testing with against without CPR practice.
+  - id: aqel
+    kind: between-groups
+    index_arm: high-fidelity-aqel
+    reference_arm: traditional-aqel
+    description: High-fidelity simulation against traditional training.
+  - id: oermann
+    kind: between-groups
+    index_arm: monthly-practice-oermann
+    reference_arm: no-practice-oermann
+    description: Monthly practice against no practice.
+  - id: boada
+    kind: between-groups
+    index_arm: serious-game-boada
+    reference_arm: control-boada
+    description: Serious game added before practice against practice alone.
+  - id: li
+    kind: between-groups
+    index_arm: pre-assessment-li
+    reference_arm: traditional-li
+    description: Pre-training assessment with feedback against traditional training of equal length.
+  - id: trial-quality
+    kind: none
+    description: A property of the 11 included trials; no contrast.
+observations:
+  - id: vam-skills-immediate
+    comparison_ref: vam-vs-other-single-measure
+    outcome:
+      construct: CPR psychomotor skill
+      source_language: acquisition of technical CPR skills
+      measure: Mannequin with a skill reporter
+      scale: not stated in the review
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after training
+    result:
+      measure_type: qualitative
+      finding: In the two trials with a single post-training measure, groups trained with a voice
+        advisory mannequin had significantly better CPR skills than the other groups, according to
+        the review text.
+      collection_method: Review authors' narrative synthesis of trial reports
+      k:
+        value: 2
+        unit: studies
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The review's own Table 3 does not match this for Roppolo et al. [9]; see
+      roppolo-compression-rate. For Kardong-Edgren et al. [12] it excepts frequency and the compression
+      to ventilation ratio.
+    source_quote: the groups that acquired knowledge through a VAM obtained better results with statistically
+      significant differences relative to the rest of the groups [9,12]
+    source_location: Results 3.6
+  - id: kardong-edgren-skills
+    sample:
+      value: 604
+      unit: participants
+    comparison_ref: kardong-edgren
+    outcome:
+      construct: CPR psychomotor skill
+      source_language: CPR skills
+      measure: Mannequin with a skill reporter
+      scale: not stated in the review
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after training
+    result:
+      measure_type: qualitative
+      finding: Better results with the voice advisory mannequin on all individual skills except frequency
+        and the compressions to ventilations ratio.
+      collection_method: Review authors' narrative synthesis of trial reports
+      k:
+        value: 1
+        unit: studies
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: 'The sample that undertook self-learning with mannequin obtained best results in
+      all of the individual skills except frequency and compressions: ventilations ratio.'
+    source_location: Table 3, row [12]
+  - id: roppolo-compression-rate
+    sample:
+      value: 180
+      unit: participants
+    comparison_ref: roppolo
+    outcome:
+      construct: CPR psychomotor skill
+      source_language: 'compressions: minute ratio'
+      measure: Simulation checklist by instructors and mannequins with a skill reporter
+      scale: not stated in the review
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after training
+    result:
+      measure_type: qualitative
+      finding: The only significant skill difference was in compressions per minute, higher in the
+        instructor-taught group.
+      collection_method: Review authors' narrative synthesis of trial reports
+      k:
+        value: 1
+        unit: studies
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: 'In terms of skills, there were significant differences only in the compressions:
+      minute ratio, which was higher in the traditional group.'
+    source_location: Table 3, row [9]
+  - id: isbye-skills-immediate
+    sample:
+      value: 43
+      unit: participants
+    comparison_ref: isbye
+    outcome:
+      construct: CPR psychomotor skill
+      source_language: CPR skills
+      measure: Mannequin with a skill reporter
+      scale: not stated in the review
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after training
+    result:
+      measure_type: qualitative
+      finding: The instructor-led group had better skills than the group using a voice advisory mannequin
+        alone.
+      collection_method: Review authors' narrative synthesis of trial reports
+      k:
+        value: 1
+        unit: studies
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: In the post-measurement, the instructor-led group obtained better results for skills.
+    source_location: Table 3, row [22]
+  - id: isbye-skills-3-months
+    sample:
+      value: 43
+      unit: participants
+    comparison_ref: isbye
+    outcome:
+      construct: CPR psychomotor skill
+      source_language: CPR skills
+      measure: Mannequin with a skill reporter
+      scale: not stated in the review
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 3 months
+      offset:
+        value: 3
+        unit: months
+        from: end of training
+    result:
+      measure_type: qualitative
+      finding: No difference between instructor-led and voice advisory mannequin groups at 3 months.
+      collection_method: Review authors' narrative synthesis of trial reports
+      k:
+        value: 1
+        unit: studies
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: At 3 months, new 2-min measurement, in which no differences between groups were
+      found.
+    source_location: Table 3, row [22]
+  - id: spooner-skills-immediate
+    sample:
+      value: 100
+      unit: participants
+    comparison_ref: spooner
+    outcome:
+      construct: CPR psychomotor skill
+      source_language: depth and % of correct compressions
+      measure: Mannequin with a skill reporter
+      scale: not stated in the review
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after training
+    result:
+      measure_type: qualitative
+      finding: Practice with a skill reporter gave significantly better compression depth, percentage
+        of correct compressions and air volumes; no difference in carrying out the algorithm.
+      collection_method: Review authors' narrative synthesis of trial reports
+      k:
+        value: 1
+        unit: studies
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: participants with practice with skill reporter obtained better averages in depth
+      and % of correct compressions and better administered air volumes.
+    source_location: Table 3, row [6]
+  - id: spooner-skills-6-weeks
+    sample:
+      value: 100
+      unit: participants
+    comparison_ref: spooner
+    outcome:
+      construct: CPR psychomotor skill
+      source_language: percentage of correct compressions
+      measure: Mannequin with a skill reporter
+      scale: not stated in the review
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 6 weeks
+      offset:
+        value: 6
+        unit: weeks
+        from: end of training
+    result:
+      measure_type: qualitative
+      finding: Percentage of correct compressions was still higher after practice with a skill reporter;
+        volume rose in both groups.
+      collection_method: Review authors' narrative synthesis of trial reports
+      k:
+        value: 1
+        unit: studies
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: At 6 weeks, percentage of correct compressions was higher in participants who practised
+      with a skill reporter.
+    source_location: Table 3, row [6]
+  - id: hernandez-padilla-3-months
+    sample:
+      value: 177
+      unit: participants
+    comparison_ref: hernandez-padilla
+    outcome:
+      construct: CPR psychomotor skill
+      source_language: skills and knowledge
+      measure: Knowledge questionnaire and mannequin with a skill reporter
+      scale: not stated in the review
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 3 months
+      offset:
+        value: 3
+        unit: months
+        from: end of training
+    result:
+      measure_type: qualitative
+      finding: Skills and knowledge improved in both groups at 3 months, with better results after
+        the self-directed refresher.
+      collection_method: Review authors' narrative synthesis of trial reports
+      k:
+        value: 1
+        unit: studies
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: At 3 months, there was a new assessment, in which skills and knowledge were improved,
+      with the self-directed group obtaining better results.
+    source_location: Table 3, row [11]
+  - id: partiprajak-knowledge-pass-3-months
+    sample:
+      value: 30
+      unit: participants
+    arm_ref: video-plus-practice
+    outcome:
+      construct: Knowledge of basic life support
+      source_language: Worse results were obtained for knowledge
+      measure: Knowledge questionnaire
+      scale: not stated in the review
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 3 months, without refresher
+      offset:
+        value: 3
+        unit: months
+        from: end of training
+    result:
+      measure_type: other
+      estimate: 30
+      unit: percent of students passing the knowledge test
+      k:
+        value: 1
+        unit: studies
+      descriptives: No one passed the pre-test; 100% passed the immediate post-test.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: No one passed the knowledge pre-test but 100% passed the post-test. ... Worse results
+      were obtained for knowledge (30% passed)
+    source_location: Table 3, row [13]
+  - id: partiprajak-skills-3-months
+    sample:
+      value: 30
+      unit: participants
+    arm_ref: video-plus-practice
+    outcome:
+      construct: CPR psychomotor skill
+      source_language: CPR skills
+      measure: Mannequin with a skill reporter
+      scale: not stated in the review
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 3 months, without refresher
+      offset:
+        value: 3
+        unit: months
+        from: end of training
+    result:
+      measure_type: qualitative
+      finding: Skills at 3 months were better than right after the course, without a refresher; confidence
+        was maintained.
+      collection_method: Review authors' narrative synthesis of trial reports
+      k:
+        value: 1
+        unit: studies
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: but there were better results in all skills compared to the other assessment (without
+      refreshers)
+    source_location: Table 3, row [13]
+  - id: mpotos-skills-6-months
+    sample:
+      value: 196
+      unit: participants
+    comparison_ref: mpotos
+    outcome:
+      construct: CPR psychomotor skill
+      source_language: quality CPR
+      measure: Mannequin with a skill reporter
+      scale: not stated in the review
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 6 months
+      offset:
+        value: 6
+        unit: months
+        from: end of training
+    result:
+      measure_type: qualitative
+      finding: Fewer students in both groups performed quality CPR at 6 months; those who had not
+        practised during the six training weeks did better on depth and ventilations.
+      collection_method: Review authors' narrative synthesis of trial reports
+      k:
+        value: 1
+        unit: studies
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: At 6 months, decrease in the number of people in both groups that performed quality
+      CPR. Despite this, those who did not practice during the first 6 weeks obtained better results
+      in depth and ventilations.
+    source_location: Table 3, row [16]
+  - id: aqel-knowledge-skills-immediate
+    sample:
+      value: 90
+      unit: participants
+    comparison_ref: aqel
+    outcome:
+      construct: CPR psychomotor skill
+      source_language: skills and knowledge
+      measure: Knowledge questionnaire, and skills rated by an instructor in a cardiac arrest activity
+      scale: not stated in the review
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after training
+    result:
+      measure_type: qualitative
+      finding: Significant differences in skills and knowledge favouring high-fidelity simulation.
+      collection_method: Review authors' narrative synthesis of trial reports
+      k:
+        value: 1
+        unit: studies
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Significant differences in the skills and knowledge among groups, with improvements
+      in the intervention group.
+    source_location: Table 3, row [17]
+  - id: aqel-knowledge-skills-3-months
+    sample:
+      value: 90
+      unit: participants
+    comparison_ref: aqel
+    outcome:
+      construct: CPR psychomotor skill
+      source_language: knowledge and skills
+      measure: Knowledge questionnaire, and skills rated by an instructor in a cardiac arrest activity
+      scale: not stated in the review
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 3 months
+      offset:
+        value: 3
+        unit: months
+        from: end of training
+    result:
+      measure_type: qualitative
+      finding: Knowledge and skills remained better in the high-fidelity simulation group.
+      collection_method: Review authors' narrative synthesis of trial reports
+      k:
+        value: 1
+        unit: studies
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: New measurement at 3 months, in which knowledge and skills remained better in the
+      intervention group.
+    source_location: Table 3, row [17]
+  - id: oermann-depth-volume
+    sample:
+      value: 606
+      unit: participants
+    comparison_ref: oermann
+    outcome:
+      construct: CPR psychomotor skill
+      source_language: depth and volume administered
+      measure: Mannequin with a skill reporter
+      scale: not stated in the review
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 3, 6, 9 and 12 months, a different random subgroup each time
+    result:
+      measure_type: qualitative
+      finding: Groups differed in compression depth and ventilation volume, with decreases in the
+        group that did not practise.
+      collection_method: Review authors' narrative synthesis of trial reports
+      k:
+        value: 1
+        unit: studies
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The review text says depth and volume "decreased significantly as the measurements
+      were taken over time" without naming the group; the table places the decrease in the control
+      group.
+    source_quote: There were differences in depth and volume administered, with decreases in the control
+      group.
+    source_location: Table 3, row [18]
+  - id: oermann-rate-hands
+    sample:
+      value: 606
+      unit: participants
+    comparison_ref: oermann
+    outcome:
+      construct: CPR psychomotor skill
+      source_language: 'compressions: minute ratio, hands placement and volume: minute'
+      measure: Mannequin with a skill reporter
+      scale: not stated in the review
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 3, 6, 9 and 12 months, a different random subgroup each time
+    result:
+      measure_type: qualitative
+      finding: No differences between monthly practice and no practice in compression rate, hand placement
+        or volume per minute.
+      collection_method: Review authors' narrative synthesis of trial reports
+      k:
+        value: 1
+        unit: studies
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: 'Throughout the study, there were no differences found in the compressions: minute
+      ratio, hands placement and volume: minute.'
+    source_location: Table 3, row [18]
+  - id: oermann-after-refresher
+    comparison_ref: oermann
+    outcome:
+      construct: CPR psychomotor skill
+      source_language: CPR skills
+      measure: Mannequin with a skill reporter
+      scale: not stated in the review
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 12 months, after a refresher
+    result:
+      measure_type: qualitative
+      finding: No differences between the groups once both had been given a refresher.
+      collection_method: Review authors' narrative synthesis of trial reports
+      k:
+        value: 1
+        unit: studies
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: In the 12R groups, which had a refresher, there were no differences, since both
+      groups received a refresher in CPR knowledge and skills.
+    source_location: Table 3, row [18]
+  - id: boada-knowledge
+    sample:
+      value: 109
+      unit: participants
+    comparison_ref: boada
+    outcome:
+      construct: Knowledge of basic life support
+      source_language: knowledge
+      measure: Checklist questionnaires
+      scale: not stated in the review
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after training
+    result:
+      measure_type: qualitative
+      finding: Knowledge improved in the serious-game groups.
+      collection_method: Review authors' narrative synthesis of trial reports
+      k:
+        value: 1
+        unit: studies
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The review text says that knowledge improved in all groups in the single-measure
+      trials [19,23].
+    source_quote: Improved knowledge among those belonging to LISSA groups.
+    source_location: Table 3, row [19]
+  - id: boada-skills
+    sample:
+      value: 109
+      unit: participants
+    comparison_ref: boada
+    outcome:
+      construct: CPR psychomotor skill
+      source_language: CPR skills
+      measure: Mannequin with a skill reporter
+      scale: not stated in the review
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after training
+    result:
+      measure_type: qualitative
+      finding: No differences in CPR skills between serious-game and control groups.
+      collection_method: Review authors' narrative synthesis of trial reports
+      k:
+        value: 1
+        unit: studies
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: In terms of skills, there were no differences between the groups.
+    source_location: Table 3, row [19]
+  - id: li-skills
+    sample:
+      value: 40
+      unit: participants
+    comparison_ref: li
+    outcome:
+      construct: CPR psychomotor skill
+      source_language: CPR skills
+      measure: Mannequin with a skill reporter
+      scale: not stated in the review
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after training
+    result:
+      measure_type: qualitative
+      finding: Better skills, with significant differences, after a pre-training practical assessment
+        with instructor feedback, except hand placement, where both groups reached 100%.
+      collection_method: Review authors' narrative synthesis of trial reports
+      k:
+        value: 1
+        unit: studies
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: significant results were obtained in CPR technique for all aspects except for the
+      placement of hands (both groups obtained 100%) [23]
+    source_location: Results 3.6
+  - id: li-knowledge
+    sample:
+      value: 40
+      unit: participants
+    comparison_ref: li
+    outcome:
+      construct: Knowledge of basic life support
+      source_language: knowledge
+      measure: Questionnaire
+      scale: not stated in the review
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after training
+    result:
+      measure_type: qualitative
+      finding: No difference in theoretical knowledge.
+      collection_method: Review authors' narrative synthesis of trial reports
+      k:
+        value: 1
+        unit: studies
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: There were no differences upon analysis of theoretical knowledge.
+    source_location: Table 3, row [23]
+  - id: trial-quality-jadad
+    sample:
+      value: 11
+      unit: studies
+    comparison_ref: trial-quality
+    outcome:
+      construct: Methodological quality of the included trials
+      source_language: average
+      measure: Jadad scale
+      scale: 0 to 5
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: at review
+    result:
+      measure_type: other
+      estimate: 2.81
+      unit: Jadad points, average over the included trials
+      k:
+        value: 11
+        unit: studies
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: The scores obtained on the Jadad scale for the analysed articles ranged from 2 to
+      5 points, with an average of 2.81 points.
+    source_location: Results 3.1
+not_yet_extracted:
+  - 'Roppolo et al.: the instructor-taught group did better on knowledge in simulations; misuse of
+    the AED was the main failure.'
+  - Immediate results of Hernández-Padilla et al. and Mpotos et al. (no differences between groups).
+  - Confidence outcomes in Hernández-Padilla et al. and Partiprajak et al.

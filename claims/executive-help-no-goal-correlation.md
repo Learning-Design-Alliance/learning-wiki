@@ -43,8 +43,9 @@ Correlational analysis in the 49-student ILE study (Section 3.2, Table 4), relat
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Children under salient task goals requested help for more unsolved puzzles than children under salient ego goals](task-goal-prompts-more-help-requests-than-ego-goal.md) — the general claim this finding bears on, with the studies behind it
 - [Mastery goals show no significant relationship with the amount or type of help used in an ILE](mastery-goals-no-relation-help-use-ile.md) — related
 - [Performance goals are significantly negatively correlated with instrumental help use both before and after feedback in an ILE](performance-goals-negative-instrumental-help-ile.md) — related
 - [Learning-oriented intentions did not significantly predict enacted in-chat behavior; only selecting final solutions predicted executive and answer-seeking requests](intent-enactment-gap-genai-help-seeking.md) — related

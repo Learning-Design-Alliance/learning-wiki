@@ -1,0 +1,721 @@
+# Chen et al. (2024): a small randomized trial of problem-based learning with 57
+# pharmacy students, and in the same article a meta-analysis of eight published trials.
+#
+# The record is filed as a randomized trial, since the article's own data are the trial's.
+# The pooled results are kept beside it as observations meta-*, with their own arms,
+# because a wiki claim rests on the contrast between the two. The schema has no
+# `synthesis:` block for such a record, so the search is described in design_detail.
+#
+# Three things in the article to know before using it. The abstract gives the pooled
+# self-directed learning result as 1.55, which the Results give for critical thinking; the
+# Results' 1.40 is recorded. The final exam's printed SDs (1.38 and 1.76) look too
+# small for a percentage score and may be standard errors. And the exam score included marks for class performance.
+# Ages are printed per group only, so they are in the population text.
+
+schema_version: 2
+study:
+  key: chen-2024
+  citation: 'Chen, T., Zhao, Y.-J., Huang, F.-Q., Liu, Q., Li, Y., Alolga, R. N., Zhang, L., & Ma,
+    G. (2024). The effect of problem-based learning on improving problem-solving, self-directed learning,
+    and critical thinking ability for the pharmacy students: A randomized controlled trial and meta-analysis.
+    PLOS ONE, 19(12), e0314017.'
+  doi: 10.1371/journal.pone.0314017
+  design:
+    family: randomized-controlled-trial
+    design_detail: Students randomly assigned to problem-based or lecture-based learning for one
+      course, measured at the end only; how assignment was done is not described. The same article
+      then pools eight published randomized trials (PubMed and CNKI, to October 10, 2024; PRISMA;
+      Cochrane risk of bias tool). Those pooled results are the observations whose ids begin with
+      meta-.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: pbl-final-exam-rct-vs-meta-analysis-discrepancy
+  bearing: supports
+  anchor: chen-tu-2024
+- claim: pbl-final-exam-rct-vs-meta-analysis-discrepancy
+  bearing: supports
+  anchor: chen-tu-2024-2
+- claim: pbl-higher-satisfaction-interest
+  bearing: supports
+  anchor: chen-tu-2024
+- claim: pbl-promotes-sdl-lectures-deter
+  bearing: supports
+  anchor: chen-et-al-2024
+- claim: pbl-rct-higher-problem-solving-self-directed-learning
+  bearing: supports
+  anchor: chen-tu-2024
+evidence_base:
+  unit: participants
+  size:
+    value: 57
+    unit: participants
+  additional_sizes:
+  - value: 8
+    unit: studies
+    note: randomized trials pooled in the meta-analysis, published 2002 to 2021, from 2 countries
+  - value: 1819
+    unit: participants
+    note: students across those 8 trials; samples of 12 to 1320
+  population:
+    description: Third-year pharmacy students at China Pharmaceutical University, none with earlier
+      experience of problem-based learning; PBL group 9 men and 19 women, LBL group 10 men and 19
+      women.
+    age_or_stage: Third year of university; mean age 21.21 (SD 1.24) in the PBL group and 21.17 (SD
+      1.36) in the LBL group
+  context:
+    setting: The course Authentication of Chinese Medicines, 2021, about two hours a week for 17
+      weeks.
+  arms:
+  - id: pbl
+    description: Problem-based learning, which the article defines as student-centered learning in
+      small groups with a problem as the starting point.
+    size:
+      value: 28
+      unit: participants
+    elements:
+    - term: problem-based learning
+      anchors:
+      - patterns/problem-based-learning
+    dose:
+      amount: 17
+      unit: weeks
+      detail: About two hours a week
+    implementation_notes:
+    - The article lists seven general steps of PBL but does not describe the problems, group size
+      or tutors used in the trial.
+  - id: lbl
+    description: Lecture-based learning in the same course. The article does not describe it further.
+    size:
+      value: 29
+      unit: participants
+    elements:
+    - term: lecture-based learning
+      anchors:
+      - elements/lectures
+    dose:
+      amount: 17
+      unit: weeks
+      detail: About two hours a week
+  - id: pooled-pbl
+    description: Problem-based learning in the eight published trials of the meta-analysis; courses
+      lasted 0.6 to 2 years.
+  - id: pooled-lbl
+    description: Lecture-based control groups in the same eight trials.
+comparisons:
+- id: pbl-vs-lbl
+  kind: between-groups
+  index_arm: pbl
+  reference_arm: lbl
+  description: 'The article''s own trial: PBL against lectures at the end of the course.'
+- id: pooled-pbl-vs-lbl
+  kind: between-groups
+  index_arm: pooled-pbl
+  reference_arm: pooled-lbl
+  description: Pooled across the published trials in the meta-analysis. The article does not say
+    that its own trial was among them.
+observations:
+- id: trial-problem-solving
+  sample:
+    value: 57
+    unit: participants
+  comparison_ref: pbl-vs-lbl
+  outcome:
+    construct: Problem-solving (self-rated)
+    source_language: problem-solving scores
+    measure: Section of a student questionnaire completed at the end of the course (self-report)
+    scale: Questionnaire score; the range of the scale is not reported
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the 17-week course
+  result:
+    measure_type: other
+    p_value: '.002'
+    descriptives: PBL 8.43 (SD 1.56) vs LBL 7.02 (SD 1.72)
+    interpretation: Higher in the PBL group. No effect size or test statistic is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the PBL group had significantly higher mean problem-solving scores (8.43 ± 1.56)
+    compared to the LBL group (7.02 ± 1.72) (p = 0.002).
+  source_location: Results, trial; Table 2
+- id: trial-self-directed-learning
+  sample:
+    value: 57
+    unit: participants
+  comparison_ref: pbl-vs-lbl
+  outcome:
+    construct: Self-directed learning (self-rated)
+    source_language: self-directed learning scores
+    measure: Section of a student questionnaire completed at the end of the course (self-report)
+    scale: Questionnaire score; the range of the scale is not reported
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the 17-week course
+  result:
+    measure_type: other
+    p_value: '.004'
+    descriptives: PBL 7.39 (SD 1.19) vs LBL 6.41 (SD 1.28)
+    interpretation: Higher in the PBL group. No effect size or test statistic is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The PBL group also had significantly higher self-directed learning scores (7.39 ±
+    1.19) compared to the LBL group (6.41 ± 1.28) (p = 0.004).
+  source_location: Results, trial; Table 2
+- id: trial-communication
+  sample:
+    value: 57
+    unit: participants
+  comparison_ref: pbl-vs-lbl
+  outcome:
+    construct: Communication skills (self-rated)
+    source_language: communication skills
+    measure: Section of a student questionnaire completed at the end of the course (self-report)
+    scale: Questionnaire score; the range of the scale is not reported
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+    anchors:
+    - learner-variables/communication-skills
+  time:
+    label: end of the 17-week course
+  result:
+    measure_type: other
+    p_value: '.01'
+    descriptives: PBL 8.86 (SD 1.47) vs LBL 7.68 (SD 1.89)
+    interpretation: Higher in the PBL group. No effect size or test statistic is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the PBL group had significantly better communication skills (8.86 ± 1.47) compared
+    to the LBL group (7.68 ± 1.89) (p = 0.01).
+  source_location: Results, trial; Table 2
+- id: trial-critical-thinking
+  sample:
+    value: 57
+    unit: participants
+  comparison_ref: pbl-vs-lbl
+  outcome:
+    construct: Critical thinking (self-rated)
+    source_language: critical thinking
+    measure: Section of a student questionnaire completed at the end of the course (self-report)
+    scale: Questionnaire score; the range of the scale is not reported
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+    anchors:
+    - learner-variables/critical-thinking
+  time:
+    label: end of the 17-week course
+  result:
+    measure_type: other
+    p_value: '.02'
+    descriptives: PBL 7.96 (SD 1.55) vs LBL 6.84 (SD 1.96)
+    interpretation: Higher in the PBL group. No effect size or test statistic is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Critical thinking 7.96 1.55 6.84 1.96 0.02
+  source_location: Results, trial; Table 2
+- id: trial-final-exam
+  sample:
+    value: 57
+    unit: participants
+  comparison_ref: pbl-vs-lbl
+  outcome:
+    construct: Final examination in the course
+    source_language: final exam grade
+    measure: Theoretical examination at the end of the course; the Discussion says the score also
+      included a mark for performance in class
+    scale: Percentage basis
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the 17-week course
+  result:
+    measure_type: other
+    p_value: <.001
+    descriptives: PBL 79.86 (SD 1.38) vs LBL 68.1 (SD 1.76)
+    interpretation: Higher in the PBL group. No effect size or test statistic is printed.
+    note: The article labels the spread SD. On a percentage exam 1.38 and 1.76 are very small and
+      may be standard errors, so no effect size should be calculated from them.
+  moderators:
+    reported: []
+    candidate:
+    - The authors say the exam score included the normal performance score, which was higher in the
+      PBL group because students spoke and answered more in class.
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the PBL group obtained a significantly better final exam grade (79.86 ± 1.38) compared
+    to the LBL group (68.1 ± 1.76).
+  source_location: Results, trial; Table 2
+- id: mean-pbl-problem-solving
+  sample:
+    value: 28
+    unit: participants
+  arm_ref: pbl
+  outcome:
+    construct: Problem-solving (self-rated)
+    source_language: problem-solving scores
+    measure: Section of a student questionnaire completed at the end of the course (self-report)
+    scale: Questionnaire score; the range of the scale is not reported
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the 17-week course
+  result:
+    measure_type: mean
+    estimate: 8.43
+    sd: 1.56
+    unit: questionnaire score (scale range not reported)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the PBL group had significantly higher mean problem-solving scores (8.43 ± 1.56)
+    compared to the LBL group (7.02 ± 1.72) (p = 0.002).
+  source_location: Results, trial; Table 2
+- id: mean-lbl-problem-solving
+  sample:
+    value: 29
+    unit: participants
+  arm_ref: lbl
+  outcome:
+    construct: Problem-solving (self-rated)
+    source_language: problem-solving scores
+    measure: Section of a student questionnaire completed at the end of the course (self-report)
+    scale: Questionnaire score; the range of the scale is not reported
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the 17-week course
+  result:
+    measure_type: mean
+    estimate: 7.02
+    sd: 1.72
+    unit: questionnaire score (scale range not reported)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the PBL group had significantly higher mean problem-solving scores (8.43 ± 1.56)
+    compared to the LBL group (7.02 ± 1.72) (p = 0.002).
+  source_location: Results, trial; Table 2
+- id: mean-pbl-self-directed-learning
+  sample:
+    value: 28
+    unit: participants
+  arm_ref: pbl
+  outcome:
+    construct: Self-directed learning (self-rated)
+    source_language: self-directed learning scores
+    measure: Section of a student questionnaire completed at the end of the course (self-report)
+    scale: Questionnaire score; the range of the scale is not reported
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the 17-week course
+  result:
+    measure_type: mean
+    estimate: 7.39
+    sd: 1.19
+    unit: questionnaire score (scale range not reported)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The PBL group also had significantly higher self-directed learning scores (7.39 ±
+    1.19) compared to the LBL group (6.41 ± 1.28) (p = 0.004).
+  source_location: Results, trial; Table 2
+- id: mean-lbl-self-directed-learning
+  sample:
+    value: 29
+    unit: participants
+  arm_ref: lbl
+  outcome:
+    construct: Self-directed learning (self-rated)
+    source_language: self-directed learning scores
+    measure: Section of a student questionnaire completed at the end of the course (self-report)
+    scale: Questionnaire score; the range of the scale is not reported
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the 17-week course
+  result:
+    measure_type: mean
+    estimate: 6.41
+    sd: 1.28
+    unit: questionnaire score (scale range not reported)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The PBL group also had significantly higher self-directed learning scores (7.39 ±
+    1.19) compared to the LBL group (6.41 ± 1.28) (p = 0.004).
+  source_location: Results, trial; Table 2
+- id: mean-pbl-final-exam
+  sample:
+    value: 28
+    unit: participants
+  arm_ref: pbl
+  outcome:
+    construct: Final examination in the course
+    source_language: final exam grade
+    measure: Theoretical examination at the end of the course; the Discussion says the score also
+      included a mark for performance in class
+    scale: Percentage basis
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the 17-week course
+  result:
+    measure_type: mean
+    estimate: 79.86
+    sd: 1.38
+    unit: percent
+    note: The article labels the spread SD. On a percentage exam 1.38 and 1.76 are very small and
+      may be standard errors, so no effect size should be calculated from them.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the PBL group obtained a significantly better final exam grade (79.86 ± 1.38) compared
+    to the LBL group (68.1 ± 1.76).
+  source_location: Results, trial; Table 2
+- id: mean-lbl-final-exam
+  sample:
+    value: 29
+    unit: participants
+  arm_ref: lbl
+  outcome:
+    construct: Final examination in the course
+    source_language: final exam grade
+    measure: Theoretical examination at the end of the course; the Discussion says the score also
+      included a mark for performance in class
+    scale: Percentage basis
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the 17-week course
+  result:
+    measure_type: mean
+    estimate: 68.1
+    sd: 1.76
+    unit: percent
+    note: The article labels the spread SD. On a percentage exam 1.38 and 1.76 are very small and
+      may be standard errors, so no effect size should be calculated from them.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the PBL group obtained a significantly better final exam grade (79.86 ± 1.38) compared
+    to the LBL group (68.1 ± 1.76).
+  source_location: Results, trial; Table 2
+- id: trial-satisfaction
+  sample:
+    value: 57
+    unit: participants
+  comparison_ref: pbl-vs-lbl
+  outcome:
+    construct: Satisfaction with the course
+    source_language: Satisfaction with this course
+    measure: Self-report in three levels
+    scale: High, middle, low
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the 17-week course
+  result:
+    measure_type: other
+    p_value: '.0005'
+    descriptives: 'High, middle, low: PBL 22, 5, 1; LBL 8, 18, 3'
+    interpretation: Higher in the PBL group. No effect size is printed.
+    note: Table 1 heads the figures "(%)", but they sum to the group sizes, so they are counts.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Satisfaction with this course (%) 0.0005 High 22 8 Middle 5 18 Low 1 3
+  source_location: Table 1
+- id: trial-interest
+  sample:
+    value: 57
+    unit: participants
+  comparison_ref: pbl-vs-lbl
+  outcome:
+    construct: Interest in the course
+    source_language: Interest with this course
+    measure: Self-report in three levels
+    scale: High, middle, low
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the 17-week course
+  result:
+    measure_type: other
+    p_value: '.001'
+    descriptives: 'High, middle, low: PBL 23, 3, 2; LBL 10, 15, 4'
+    interpretation: Higher in the PBL group. No effect size is printed.
+    note: Table 1 heads the figures "(%)", but they sum to the group sizes, so they are counts. The
+      text gives p < 0.001 for both satisfaction and interest; Table 1 prints 0.001 for interest.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Interest with this course (%) 0.001 High 23 10 Middle 3 15 Low 2 4
+  source_location: Table 1
+- id: meta-problem-solving
+  comparison_ref: pooled-pbl-vs-lbl
+  outcome:
+    construct: Problem-solving ability
+    source_language: problem-solving ability
+    measure: Pooled standardised scores of the included trials
+    scale: Standardized mean difference
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in each trial; not reported in the text
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 1.12
+    ci_lower: 0.25
+    ci_upper: 1.99
+    interval_type: confidence
+    publication_bias:
+      method: Begg's funnel plot and Egger's test
+      finding: No significant asymmetry in the funnel plot
+    model: metafor in R; random-effects where heterogeneity was significant or I2 was 50% or more,
+      otherwise fixed-effect
+    heterogeneity:
+      statistic: I2
+      value: 87
+      unit: percent
+      interpretation: P for heterogeneity < 0.01; described as high
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: unreported
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: unreported
+  observability_notes: Eight trials were included in all; how many each outcome pools is shown only
+    in Figure 2.
+  source_quote: the use of PBL significantly improved problem-solving ability (SMD = 1.12, 95% CI
+    = 0.25–1.99; Fig 2A) but had a high heterogeneity (I2 = 87%, Pheterogeneity < 0.01).
+  source_location: Results, Meta-analysis
+- id: meta-self-directed-learning
+  comparison_ref: pooled-pbl-vs-lbl
+  outcome:
+    construct: Self-directed learning
+    source_language: self-directed learning
+    measure: Pooled standardised scores of the included trials
+    scale: Standardized mean difference
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in each trial; not reported in the text
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 1.4
+    ci_lower: 0.56
+    ci_upper: 2.25
+    interval_type: confidence
+    publication_bias:
+      method: Begg's funnel plot and Egger's test
+      finding: No significant asymmetry in the funnel plot
+    model: metafor in R; random-effects where heterogeneity was significant or I2 was 50% or more,
+      otherwise fixed-effect
+    note: The abstract gives 1.55 (0.64-2.45) for self-directed learning, which the Results give
+      for critical thinking. The Results figure is recorded. Heterogeneity is described as high (P
+      < 0.01) with no I2 in the text.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: unreported
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: unreported
+  observability_notes: Eight trials were included in all; how many each outcome pools is shown only
+    in Figure 2.
+  source_quote: PBL was also associated with better performance in self-directed learning (SMD =
+    1.40, 95% CI = 0.56–2.25; Fig 2B)
+  source_location: Results, Meta-analysis
+- id: meta-critical-thinking
+  comparison_ref: pooled-pbl-vs-lbl
+  outcome:
+    construct: Critical thinking
+    source_language: critical thinking
+    measure: Pooled standardised scores of the included trials
+    scale: Standardized mean difference
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in each trial; not reported in the text
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 1.55
+    ci_lower: 0.64
+    ci_upper: 2.45
+    interval_type: confidence
+    publication_bias:
+      method: Begg's funnel plot and Egger's test
+      finding: No significant asymmetry in the funnel plot
+    model: metafor in R; random-effects where heterogeneity was significant or I2 was 50% or more,
+      otherwise fixed-effect
+    note: Heterogeneity is described as high (P < 0.01) with no I2 in the text.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: unreported
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: unreported
+  observability_notes: Eight trials were included in all; how many each outcome pools is shown only
+    in Figure 2.
+  source_quote: and critical thinking (SMD = 1.55, 95% CI = 0.64–2.45; Fig 2C) but with high heterogeneity
+    (both P < 0.01).
+  source_location: Results, Meta-analysis
+- id: meta-final-exam
+  comparison_ref: pooled-pbl-vs-lbl
+  outcome:
+    construct: Final examination score
+    source_language: final exam score
+    measure: Pooled standardised scores of the included trials
+    scale: Standardized mean difference
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in each trial; not reported in the text
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.23
+    ci_lower: -0.08
+    ci_upper: 0.53
+    interval_type: confidence
+    publication_bias:
+      method: Begg's funnel plot and Egger's test
+      finding: No significant asymmetry in the funnel plot
+    model: metafor in R; random-effects where heterogeneity was significant or I2 was 50% or more,
+      otherwise fixed-effect
+    interpretation: Not statistically significant.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: unreported
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: unreported
+  observability_notes: Eight trials were included in all; how many each outcome pools is shown only
+    in Figure 2.
+  source_quote: there was no significant difference in the final exam score between the PBL group
+    and the LBL control group (SMD = 0.23, 95% CI = -0.08–0.53; Fig 2D).
+  source_location: Results, Meta-analysis
+not_yet_extracted:
+- Feedback survey of the 28 PBL students, nine items (Table 3). Its text and table differ for one
+  item (4.18 ± 1.15 against 4.18 ± 0.15), and the printed SDs are much smaller than the response
+  shares suggest.
+- Sensitivity analyses and funnel plots, in the supplement only.

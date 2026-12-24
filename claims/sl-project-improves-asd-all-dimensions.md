@@ -62,7 +62,8 @@ Same paired-samples analysis of pretest and posttest ASD scores; the article rep
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Service-learning is reported to improve students' self-efficacy, self-esteem and social responsibility, but controlled school studies give mixed and often unreliable results](service-learning-improves-civic-and-personal-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Within the experimental group, POESPBEE produced significant gains in attitudes and behaviors that were maintained at follow-up, with large within-group effect sizes](poespbee-within-group-gains-maintained-followup.md) — related
 - [No significant differences in attitudes towards sustainable development by gender before or after the service-learning project](no-gender-differences-asd-sl.md) — related

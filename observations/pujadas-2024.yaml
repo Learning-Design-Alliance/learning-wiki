@@ -1,0 +1,806 @@
+# Pujadas & Muñoz (2024): comprehension of nine captioned or uncaptioned television
+# episodes by university learners of English at six proficiency levels. Eight intact
+# classes; assignment of classes is not described.
+#
+# Printed figures that look wrong are kept as printed or left out, never corrected:
+# the overall effect size "r = 1.39" cannot be a correlation and is not recorded as
+# an estimate; Table 5's contrast for A2 repeats the B1 row while the Discussion
+# gives 17.6%; and Table 2 totals 20030 responses where the text says 22,030.
+# Odds ratios are the "Exp coeff" column of Table 3.
+#
+# Only comprehension was reported, no vocabulary learning, so the claim it is cited
+# under is qualified, not supported in full: the authors call the effect small.
+
+schema_version: 2
+
+study:
+  key: pujadas-2024
+  citation: Pujadas, G., & Muñoz, C. (2024). When to switch captions off? Exploring the effects of L2
+    proficiency and vocabulary knowledge on comprehension of captioned and uncaptioned TV. Studies in
+    Second Language Learning and Teaching, 14(3), 545–570.
+  doi: 10.14746/ssllt.38036
+  design:
+    family: quasi-experimental
+    design_detail: Classroom study with eight intact classes, four assigned to captioned and four to uncaptioned
+      viewing; two classes in each group were also pre-taught vocabulary. The article does not say how
+      classes were assigned and does not name its design; quasi-experimental is the label its description
+      fits. Analysed at the level of item responses, with no term for class.
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+- claim: captioning-second-language-videos-large-benefits
+  bearing: qualifies
+  anchor: pujadas-muñoz-2024
+
+evidence_base:
+  unit: participants
+  size:
+    value: 250
+    unit: participants
+  allocation:
+    value: 8
+    unit: classes
+  additional_sizes:
+  - value: 352
+    unit: participants
+    note: initial sample; those with under 85% attendance or no signed consent were left out
+  - value: 210
+    unit: participants
+    note: completed both the proficiency and the vocabulary test; analysed in the first model (139 captioned,
+      71 uncaptioned)
+  - value: 212
+    unit: participants
+    note: analysed by CEFR level, after leaving out the few at A1
+  population:
+    description: Second-year university students in three BA programmes in Spain taking a compulsory English
+      course; Catalan-Spanish balanced bilinguals, 180 female and 70 male. Mean English proficiency B2/C1,
+      ranging from A1 to C2; mean vocabulary about 5000 words (1900 to 8300).
+    age: unreported
+  context:
+    setting: Ten weeks of ordinary English classes; nine 50-minute viewing sessions run by the course
+      teachers.
+    material: Nine consecutive episodes of season 5 of I Love Lucy.
+    baseline: No significant differences between groups in proficiency, F(3, 218) = 1.500, p = .220, or
+      vocabulary knowledge, F(3, 229) = 1.420, p = .238.
+  arms:
+  - id: captioned-pretaught
+    description: Episodes with English captions, each after a 5-minute activity teaching five target words.
+    size:
+      value: 84
+      unit: participants
+    dose:
+      amount: 9
+      unit: episodes of about 30 minutes, one a week
+      detail: 270 minutes of viewing in total
+    delivery:
+      grouping: whole-class
+      basis: stated
+  - id: captioned-only
+    description: Episodes with English captions, no vocabulary activity.
+    size:
+      value: 75
+      unit: participants
+    dose:
+      amount: 9
+      unit: episodes of about 30 minutes, one a week
+      detail: 270 minutes of viewing in total
+    delivery:
+      grouping: whole-class
+      basis: stated
+  - id: uncaptioned-pretaught
+    description: Episodes without captions, each after a 5-minute activity teaching five target words.
+    size:
+      value: 45
+      unit: participants
+    dose:
+      amount: 9
+      unit: episodes of about 30 minutes, one a week
+      detail: 270 minutes of viewing in total
+    delivery:
+      grouping: whole-class
+      basis: stated
+  - id: uncaptioned-only
+    description: Episodes without captions, no vocabulary activity.
+    size:
+      value: 46
+      unit: participants
+    dose:
+      amount: 9
+      unit: episodes of about 30 minutes, one a week
+      detail: 270 minutes of viewing in total
+    delivery:
+      grouping: whole-class
+      basis: stated
+
+comparisons:
+- id: captioned-vs-uncaptioned
+  kind: between-groups
+  index_arm:
+  - captioned-pretaught
+  - captioned-only
+  reference_arm:
+  - uncaptioned-pretaught
+  - uncaptioned-only
+  description: All captioned classes (159 students) against all uncaptioned classes (91 students).
+- id: pretaught-vs-not
+  kind: between-groups
+  index_arm:
+  - captioned-pretaught
+  - uncaptioned-pretaught
+  reference_arm:
+  - captioned-only
+  - uncaptioned-only
+  description: Classes pre-taught five target words per episode against classes that were not, across
+    caption conditions.
+- id: learner-knowledge
+  kind: none
+  description: Association of measured English proficiency or vocabulary knowledge with comprehension
+    across the sample; no contrast between configurations.
+
+observations:
+- id: percent-correct-overall
+  sample:
+    value: 250
+    unit: participants
+  comparison_ref: captioned-vs-uncaptioned
+  outcome:
+    construct: Comprehension of television episodes in a second language
+    source_language: comprehension scores
+    measure: 'Ten questions after each episode in the first language: 5 multiple-choice and 5 true-false'
+    scale: probability of a correct response (0/1 per item)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after each of nine weekly episodes, pooled over episodes
+  result:
+    measure_type: other
+    statistic: F(1, 102) = 123.03
+    p_value: <.001
+    model: Welch's ANOVA on total correct responses
+    descriptives: captioned 87.4% correct vs uncaptioned 73.7%; difference 13.7%
+    interpretation: Significant; the authors call it "a small effect size".
+    note: The article prints the effect size as "r = 1.39". No correlation can exceed 1, so the figure
+      is not recorded as an estimate.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: partial
+  observability_notes: An effect size is printed but its value is impossible for the statistic named.
+    Intact classes are not modelled in the analysis.
+  source_quote: Partici- pants in the CG obtained 87.4% of correct responses, while in the UG the per-
+    centage was 73.7%. This represents a difference of 13.7%, with the CG outper- forming the UG. ...
+    with a small effect size (F(1, 102) = 123.03, p < .001; r = 1.39).
+  source_location: Section 4.2, p. 556
+- id: captions-odds-ratio
+  sample:
+    value: 210
+    unit: participants
+  comparison_ref: captioned-vs-uncaptioned
+  outcome:
+    construct: Comprehension of television episodes in a second language
+    source_language: comprehension scores
+    measure: 'Ten questions after each episode in the first language: 5 multiple-choice and 5 true-false'
+    scale: probability of a correct response (0/1 per item)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after each of nine weekly episodes, pooled over episodes
+  result:
+    measure_type: odds_ratio
+    estimate: 1.369
+    ci_lower: 1.137
+    ci_upper: 1.649
+    interval_type: confidence
+    p_value: <.001
+    statistic: coefficient .314, SE .0948, t = 3.315
+    model: Generalized linear model with repeated measures, all other factors held constant; proficiency
+      and vocabulary z-scored, reference categories true-false and inferential items; 210 participants,
+      18,620 observations
+    interpretation: About 37% higher odds of a correct response with captions.
+    note: The column holding .0948 is headed "SD" in Table 3.
+  moderators:
+    reported:
+    - variable: L2 general proficiency
+      relationship: The advantage of captions shrank as proficiency rose (interaction p = .010)
+      source_quote: indicated that the effect of general proficiency – while significant in both caption
+        ... conditions – was stronger when captions were not present.
+    - variable: Item format
+      relationship: The difference between multiple-choice and true-false items was larger with captions
+      source_quote: An interaction revealed that the effect of this variable was stronger in the CG (MC
+        90.9% vs. TF 85.2%)
+    - variable: Type of information
+      relationship: The difference between inferential and textually explicit items was larger without
+        captions
+      source_quote: the effect of this variable was stronger in the UG, where the difference was 12.7%
+        between IN (83.8%) and TE items (71.1%), as opposed to the smaller (yet still significant) difference
+        of 3.2% in the CG
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Captions (yes) .314 .0948 3.315 .<.001 1.369 1.137 1.649
+  source_location: Table 3, p. 557
+- id: captions-adjusted-difference
+  sample:
+    value: 210
+    unit: participants
+  comparison_ref: captioned-vs-uncaptioned
+  outcome:
+    construct: Comprehension of television episodes in a second language
+    source_language: comprehension scores
+    measure: 'Ten questions after each episode in the first language: 5 multiple-choice and 5 true-false'
+    scale: probability of a correct response (0/1 per item)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after each of nine weekly episodes, pooled over episodes
+  result:
+    measure_type: mean_difference
+    estimate: 10.2
+    unit: percentage points of correct responses, model-estimated
+    statistic: F(1, 18611) = 114.693
+    p_value: <.001
+    model: Generalized linear model with repeated measures, all other factors held constant; proficiency
+      and vocabulary z-scored, reference categories true-false and inferential items; 210 participants,
+      18,620 observations
+    descriptives: estimated means .883 (SE .004) with captions, .781 (SE .008) without
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: an average learner’s comprehen- sion scores were 10.2% higher when they had access to
+    captions – all other factors held constant – with participants in the CG having overall 88.3% of correct
+    responses in contrast with the 78.1% in the UG.
+  source_location: Section 4.3, p. 557; Table 4
+- id: captions-by-proficiency
+  sample:
+    value: 210
+    unit: participants
+  comparison_ref: captioned-vs-uncaptioned
+  outcome:
+    construct: Comprehension of television episodes in a second language
+    source_language: comprehension scores
+    measure: 'Ten questions after each episode in the first language: 5 multiple-choice and 5 true-false'
+    scale: probability of a correct response (0/1 per item)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after each of nine weekly episodes, pooled over episodes
+  result:
+    measure_type: odds_ratio
+    estimate: 0.86
+    ci_lower: 0.767
+    ci_upper: 0.964
+    interval_type: confidence
+    p_value: '.010'
+    statistic: coefficient -.151, SE .0584, t = -2.591
+    model: Generalized linear model with repeated measures, all other factors held constant; proficiency
+      and vocabulary z-scored, reference categories true-false and inferential items; 210 participants,
+      18,620 observations
+    interpretation: Captions helped less as proficiency rose.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: C(yes) * Prof. -.151 .0584 -2.591 .010 .860 .767 .964
+  source_location: Table 3, p. 557
+- id: captions-by-item-format
+  sample:
+    value: 210
+    unit: participants
+  comparison_ref: captioned-vs-uncaptioned
+  outcome:
+    construct: Comprehension of television episodes in a second language
+    source_language: comprehension scores
+    measure: 'Ten questions after each episode in the first language: 5 multiple-choice and 5 true-false'
+    scale: probability of a correct response (0/1 per item)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after each of nine weekly episodes, pooled over episodes
+  result:
+    measure_type: odds_ratio
+    estimate: 1.545
+    ci_lower: 1.316
+    ci_upper: 1.812
+    interval_type: confidence
+    p_value: <.001
+    statistic: coefficient .435, SE .0815, t = 5.333
+    model: Generalized linear model with repeated measures, all other factors held constant; proficiency
+      and vocabulary z-scored, reference categories true-false and inferential items; 210 participants,
+      18,620 observations
+    interpretation: Captions helped more on multiple-choice than on true-false items.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: C(yes) * F (MC) .435 .0815 5.333 <.001 1.545 1.316 1.812
+  source_location: Table 3, p. 557
+- id: captions-by-information-type
+  sample:
+    value: 210
+    unit: participants
+  comparison_ref: captioned-vs-uncaptioned
+  outcome:
+    construct: Comprehension of television episodes in a second language
+    source_language: comprehension scores
+    measure: 'Ten questions after each episode in the first language: 5 multiple-choice and 5 true-false'
+    scale: probability of a correct response (0/1 per item)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after each of nine weekly episodes, pooled over episodes
+  result:
+    measure_type: odds_ratio
+    estimate: 1.543
+    ci_lower: 1.292
+    ci_upper: 1.843
+    interval_type: confidence
+    p_value: <.001
+    statistic: coefficient .434, SE .0907, t = 4.783
+    model: Generalized linear model with repeated measures, all other factors held constant; proficiency
+      and vocabulary z-scored, reference categories true-false and inferential items; 210 participants,
+      18,620 observations
+    interpretation: Captions helped more on textually explicit than on inferential items.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: C(yes) * T (TE) .434 .0907 4.783 <.001 1.543 1.292 1.843
+  source_location: Table 3, p. 557
+- id: proficiency-odds-ratio
+  sample:
+    value: 210
+    unit: participants
+  comparison_ref: learner-knowledge
+  outcome:
+    construct: Comprehension of television episodes in a second language
+    source_language: comprehension scores
+    measure: 'Ten questions after each episode in the first language: 5 multiple-choice and 5 true-false'
+    scale: probability of a correct response (0/1 per item)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after each of nine weekly episodes, pooled over episodes
+  result:
+    measure_type: odds_ratio
+    estimate: 1.277
+    ci_lower: 1.17
+    ci_upper: 1.395
+    interval_type: confidence
+    p_value: <.001
+    statistic: coefficient .245, SE .0447, t = 5.475
+    model: Generalized linear model with repeated measures, all other factors held constant; proficiency
+      and vocabulary z-scored, reference categories true-false and inferential items; 210 participants,
+      18,620 observations
+    interpretation: Odds of a correct response 27.7% higher per SD of proficiency.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Proficiency .245 .0447 5.475 <.001 1.277 1.170 1.395
+  source_location: Table 3, p. 557
+- id: vocabulary-odds-ratio
+  sample:
+    value: 210
+    unit: participants
+  comparison_ref: learner-knowledge
+  outcome:
+    construct: Comprehension of television episodes in a second language
+    source_language: comprehension scores
+    measure: 'Ten questions after each episode in the first language: 5 multiple-choice and 5 true-false'
+    scale: probability of a correct response (0/1 per item)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after each of nine weekly episodes, pooled over episodes
+  result:
+    measure_type: odds_ratio
+    estimate: 1.148
+    ci_lower: 1.066
+    ci_upper: 1.236
+    interval_type: confidence
+    p_value: <.001
+    statistic: coefficient .138, SE .0378, t = 3.638
+    model: Generalized linear model with repeated measures, all other factors held constant; proficiency
+      and vocabulary z-scored, reference categories true-false and inferential items; 210 participants,
+      18,620 observations
+    interpretation: Odds of a correct response 14.8% higher per SD of vocabulary knowledge.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Vocabulary .138 .0378 3.638 <.001 1.148 1.066 1.236
+  source_location: Table 3, p. 557
+- id: vocabulary-preteaching
+  sample:
+    value: 210
+    unit: participants
+  comparison_ref: pretaught-vs-not
+  outcome:
+    construct: Comprehension of television episodes in a second language
+    source_language: comprehension scores
+    measure: 'Ten questions after each episode in the first language: 5 multiple-choice and 5 true-false'
+    scale: probability of a correct response (0/1 per item)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after each of nine weekly episodes, pooled over episodes
+  result:
+    measure_type: other
+    descriptives: pre-taught groups 83% vs groups without instruction 82%
+    model: Generalized linear model with repeated measures, all other factors held constant; proficiency
+      and vocabulary z-scored, reference categories true-false and inferential items; 210 participants,
+      18,620 observations
+    interpretation: No effect. The term was dropped from the final model, and no test statistic is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: vocabulary instruction had no effect on com- prehension rates and that the groups that
+    had been pre-taught target items prior to viewing had similar comprehension rates than the groups
+    that were not receiving instruction (i.e., 83% vs. 82%, respectively).
+  source_location: Section 4.3, p. 559
+- id: variance-explained-proficiency
+  sample:
+    value: 210
+    unit: participants
+  comparison_ref: captioned-vs-uncaptioned
+  outcome:
+    construct: Comprehension of television episodes in a second language
+    source_language: comprehension scores
+    measure: 'Ten questions after each episode in the first language: 5 multiple-choice and 5 true-false'
+    scale: probability of a correct response (0/1 per item)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after each of nine weekly episodes, pooled over episodes
+  result:
+    measure_type: other
+    descriptives: proficiency score accounted for 56.6% of variance in comprehension without captions
+      and 10.4% with captions; vocabulary knowledge 20.3% and 18.8%
+    model: Follow-up regression within each caption condition
+    interpretation: Proficiency mattered more when captions were absent; vocabulary knowledge mattered
+      about equally.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: partial
+  observability_notes: Printed as percentages of variance; the sample of these regressions is not stated
+    and is taken as the 210 in the model.
+  source_quote: accounted for 56.6% of the variance in comprehension in the UG, while it accounted for
+    10.4% of the variance in the CG
+  source_location: Section 4.3, p. 558
+- id: captions-at-a2
+  sample:
+    value: 18
+    unit: participants
+  comparison_ref: captioned-vs-uncaptioned
+  outcome:
+    construct: Comprehension of television episodes in a second language
+    source_language: comprehension scores
+    measure: 'Ten questions after each episode in the first language: 5 multiple-choice and 5 true-false'
+    scale: mean comprehension, percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after each of nine weekly episodes, pooled over episodes
+  result:
+    measure_type: mean_difference
+    estimate: 15.3
+    unit: percentage points of correct responses
+    standard_error: 2.2
+    p_value: <.001
+    statistic: F = 23.792, t = 4.878
+    model: Second generalized linear model with proficiency as six CEFR levels; 18,770 observations
+    descriptives: captioned 82.5% (1.9), n = 11; uncaptioned 64.9% (3.0), n = 7; SE in brackets
+    note: Contrast estimate as printed in Table 5; it does not equal the difference between the two printed
+      means. It is identical to the B1 row (15.3%, SE 2.2) and the Discussion gives the A2 gap as 17.6%,
+      so the cell may be a misprint.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: A2 11 82.5% (1.9) 7 64.9% (3.0) 15.3% (2.2) 23.792 4.878
+  source_location: Table 5, p. 560, row A2
+- id: captions-at-b1
+  sample:
+    value: 38
+    unit: participants
+  comparison_ref: captioned-vs-uncaptioned
+  outcome:
+    construct: Comprehension of television episodes in a second language
+    source_language: comprehension scores
+    measure: 'Ten questions after each episode in the first language: 5 multiple-choice and 5 true-false'
+    scale: mean comprehension, percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after each of nine weekly episodes, pooled over episodes
+  result:
+    measure_type: mean_difference
+    estimate: 15.3
+    unit: percentage points of correct responses
+    standard_error: 2.2
+    p_value: <.001
+    statistic: F = 54.258, t = 7.366
+    model: Second generalized linear model with proficiency as six CEFR levels; 18,770 observations
+    descriptives: captioned 86.6% (1.2), n = 22; uncaptioned 69.8% (1.9), n = 16; SE in brackets
+    note: Contrast estimate as printed in Table 5; it does not equal the difference between the two printed
+      means.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: B1 22 86.6% (1.2) 16 69.8% (1.9) 15.3% (2.2) 54.258 7.366
+  source_location: Table 5, p. 560, row B1
+- id: captions-at-b2
+  sample:
+    value: 59
+    unit: participants
+  comparison_ref: captioned-vs-uncaptioned
+  outcome:
+    construct: Comprehension of television episodes in a second language
+    source_language: comprehension scores
+    measure: 'Ten questions after each episode in the first language: 5 multiple-choice and 5 true-false'
+    scale: mean comprehension, percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after each of nine weekly episodes, pooled over episodes
+  result:
+    measure_type: mean_difference
+    estimate: 11.2
+    unit: percentage points of correct responses
+    standard_error: 2.3
+    p_value: <.001
+    statistic: F = 28.875, t = 5.374
+    model: Second generalized linear model with proficiency as six CEFR levels; 18,770 observations
+    descriptives: captioned 85.5% (0.9), n = 48; uncaptioned 72.5% (2.3), n = 11; SE in brackets
+    note: Contrast estimate as printed in Table 5; it does not equal the difference between the two printed
+      means.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: B2 48 85.5% (0.9) 11 72.5% (2.3) 11.2% (2.3) 28.875 5.374
+  source_location: Table 5, p. 560, row B2
+- id: captions-at-c1-1
+  sample:
+    value: 48
+    unit: participants
+  comparison_ref: captioned-vs-uncaptioned
+  outcome:
+    construct: Comprehension of television episodes in a second language
+    source_language: comprehension scores
+    measure: 'Ten questions after each episode in the first language: 5 multiple-choice and 5 true-false'
+    scale: mean comprehension, percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after each of nine weekly episodes, pooled over episodes
+  result:
+    measure_type: mean_difference
+    estimate: 10.7
+    unit: percentage points of correct responses
+    standard_error: 1.8
+    p_value: <.001
+    statistic: F = 42.466, t = 6.517
+    model: Second generalized linear model with proficiency as six CEFR levels; 18,770 observations
+    descriptives: captioned 89.7% (0.9), n = 30; uncaptioned 77.2% (1.7), n = 18; SE in brackets
+    note: Contrast estimate as printed in Table 5; it does not equal the difference between the two printed
+      means.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: C1.1 30 89.7% (0.9) 18 77.2% (1.7) 10.7% (1.8) 42.466 6.517
+  source_location: Table 5, p. 560, row C1.1
+- id: captions-at-c1-2
+  sample:
+    value: 34
+    unit: participants
+  comparison_ref: captioned-vs-uncaptioned
+  outcome:
+    construct: Comprehension of television episodes in a second language
+    source_language: comprehension scores
+    measure: 'Ten questions after each episode in the first language: 5 multiple-choice and 5 true-false'
+    scale: mean comprehension, percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after each of nine weekly episodes, pooled over episodes
+  result:
+    measure_type: mean_difference
+    estimate: 7.6
+    unit: percentage points of correct responses
+    standard_error: 2.0
+    p_value: <.001
+    statistic: F = 17.108, t = 4.136
+    model: Second generalized linear model with proficiency as six CEFR levels; 18,770 observations
+    descriptives: captioned 90.4% (1.1), n = 22; uncaptioned 81.4% (1.9), n = 12; SE in brackets
+    note: Contrast estimate as printed in Table 5; it does not equal the difference between the two printed
+      means.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: C1.2 22 90.4% (1.1) 12 81.4% (1.9) 7.6% (2.0) 17.108 4.136
+  source_location: Table 5, p. 560, row C1.2
+- id: captions-at-c2
+  sample:
+    value: 14
+    unit: participants
+  comparison_ref: captioned-vs-uncaptioned
+  outcome:
+    construct: Comprehension of television episodes in a second language
+    source_language: comprehension scores
+    measure: 'Ten questions after each episode in the first language: 5 multiple-choice and 5 true-false'
+    scale: mean comprehension, percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after each of nine weekly episodes, pooled over episodes
+  result:
+    measure_type: mean_difference
+    estimate: 2.8
+    unit: percentage points of correct responses
+    standard_error: 2.7
+    p_value: '.217'
+    statistic: F = 1.527, t = 1.236
+    model: Second generalized linear model with proficiency as six CEFR levels; 18,770 observations
+    descriptives: captioned 88.9% (1.8), n = 8; uncaptioned 86.6% (2.4), n = 6; SE in brackets
+    interpretation: Not statistically significant; the authors take C2 as a tentative threshold and call
+      the analysis of this group exploratory.
+    note: Contrast estimate as printed in Table 5; it does not equal the difference between the two printed
+      means.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: C2 8 88.9% (1.8) 6 86.6% (2.4) 2.8% (2.7) 1.527 1.236 .217
+  source_location: Table 5, p. 560, row C2
+- id: captions-by-cefr-level
+  sample:
+    value: 212
+    unit: participants
+  comparison_ref: captioned-vs-uncaptioned
+  outcome:
+    construct: Comprehension of television episodes in a second language
+    source_language: comprehension scores
+    measure: 'Ten questions after each episode in the first language: 5 multiple-choice and 5 true-false'
+    scale: probability of a correct response (0/1 per item)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after each of nine weekly episodes, pooled over episodes
+  result:
+    measure_type: other
+    statistic: F(5, 18758) = 1.156
+    p_value: '.328'
+    model: Second generalized linear model with proficiency as six CEFR levels; 18,770 observations
+    interpretation: No interaction between captions and CEFR band, unlike the first model with continuous
+      proficiency.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: 212 participants are stated for this analysis; the group sizes printed in Table
+    5 add to one fewer.
+  source_quote: no interaction emerged between the captions condition and the CEFR bands (F(5, 18758)
+    = 1.156, p = .328)
+  source_location: Section 4.4, p. 559
+
+not_yet_extracted:
+- Main effects of item format (odds ratio 1.118, p = .059) and information type (odds ratio .475, p <
+  .001).
+- Pairwise differences between CEFR levels within each caption condition (reported as significant between
+  the A2-B2 and the C levels, without estimates).

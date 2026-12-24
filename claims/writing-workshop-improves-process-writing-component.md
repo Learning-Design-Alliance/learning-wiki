@@ -43,8 +43,9 @@ Component analysis of the same one-group pre-post study (n = 40). Process writin
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
 - [Overall basic writing skills test scores rose significantly from pre-test to post-test after a writing workshop-based program, in one uncontrolled pre-post study of prospective English teachers](writing-workshop-improves-basic-writing-skills-prospective-teachers.md) — a broader claim this one bears on
 - [Punctuation scores rose significantly from pre-test to post-test after the writing workshop program, in one uncontrolled pre-post study](writing-workshop-improves-punctuation-component.md) — related
 - [Spelling scores rose from pretest to posttest after the writing workshop program among prospective teachers of English in Egypt, in one uncontrolled pre-post study](writing-workshop-improves-spelling-component.md) — related

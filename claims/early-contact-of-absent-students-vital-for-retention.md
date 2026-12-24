@@ -47,5 +47,5 @@ Institutional practice report from the Results section. Improved data accuracy a
 ## Related Claims
 - [Form-recognition marking enabled return of workshop-test feedback within 30 minutes of the end of an assessment session for a class of 240 students](rapid-marking-feedback-within-30-minutes-class-of-240.md) — related
 - [Comparative dashboard features found less support among online students than recommendations and contact features](comparative-features-less-support-online-students.md) — related
-- [AI-powered predictive analytics improves academic performance by enabling early identification of at-risk students and timely intervention](ai-predictive-analytics-improves-academic-performance.md) — related
+- [AI models can flag at-risk students early, according to a narrative review that does not show whether acting on the flags improves performance](ai-predictive-analytics-improves-academic-performance.md) — related
 - [Introducing computer-based data processing reduced turnaround times for attendance monitoring and marking tasks in a large first-year physics class](computer-based-administration-reduced-turnaround-times-first-year-physics.md) — related

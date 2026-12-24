@@ -44,11 +44,12 @@ Randomized controlled trial outcome measured with five UCLA CRESST performance t
 
 ## Discussion
 
-
 ## Learner Variables
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [PBL has a high positive effect on science academic achievement compared to traditional instruction (random-effects g = 1.009)](pbl-high-effect-science-achievement-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
 - [PBE impact estimates are robust across alternative model specifications, with TEL effect sizes ranging from 0.17 to 0.42](pbe-impact-robustness-sensitivity.md) — related
 - [PBE-trained teachers report significantly higher satisfaction with teaching materials and methods than control teachers (effect size 1.09)](pbe-teachers-more-satisfied-materials-methods.md) — related
 - [Problem Based Economics professional development raises grade 11–12 students' economics content knowledge on the Test of Economic Literacy by an average of 2.6 test items (effect size 0.32)](pbe-raises-tel-content-knowledge.md) — related

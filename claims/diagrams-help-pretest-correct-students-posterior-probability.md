@@ -43,8 +43,9 @@ Undergraduates (N = 245) were randomly assigned to conditions, with everyone in 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](multimedia-principle-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Redundant text in the diagram made no statistically significant difference to posttest accuracy or difficulty ratings](redundant-text-no-effect-posterior-probability-lesson.md) — related
 - [Diagrams improved posttest accuracy only in the read-twice condition, not in the questioning conditions](diagrams-help-posttest-only-read-twice-condition.md) — related
 - [For undergraduates who missed the pretest problem, a diagram in a probability lesson raised posttest scores only when they read the lesson twice and the text repeated the diagram's information](diagram-redundant-text-benefit-pretest-incorrect-read-twice.md) — related

@@ -62,8 +62,9 @@ Follow-up pairwise comparisons (Bonferroni-adjusted) after the VR training ANOVA
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Haptic simulator trials more frequently show superior accuracy outcomes when force-feedback and structured guidance are included](haptic-simulator-force-feedback-accuracy-gains.md) — the general claim this finding bears on, with the studies behind it
 - [The haptic-feedback group showed a larger reduction in errors across VR training sessions than the no-haptic group](haptic-group-steeper-error-reduction.md) — related
 - [The haptic-feedback group showed a steeper learning slope in completion time across VR training sessions, despite remaining slower overall](haptic-group-steeper-learning-slope-completion-time.md) — related
 - [Haptic feedback produced no measurable advantage over no-haptic training in transfer to the physical task, and physical-setup error rates showed no significant effects](no-hc-nc-transfer-difference.md) — related

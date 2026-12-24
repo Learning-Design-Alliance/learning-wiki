@@ -43,11 +43,12 @@ GEE analysis of Raven's Progressive Matrices pre/post in the cluster-controlled 
 
 ## Discussion
 
-
 ## Learner Variables
 - [General Cognitive Ability](../learner-variables/general-cognitive-ability.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Short-term studies of standing desks report mixed effects on pupils' engagement and attention](short-term-standing-desk-benefits-mixed-engagement-evidence.md) — the general claim this finding bears on, with the studies behind it
 - [Upright active desks reduce classroom sitting time and increase standing time in primary-school children](upright-desks-reduce-classroom-sitting-time.md) — related
 - [Active classrooms show no clear effect on executive function or fluid intelligence](active-classrooms-no-executive-function-effect.md) — related
 - [A 16-week classroom standing desk intervention did not improve cognitive performance or academic achievement in 6th-grade students more than traditional sitting classes](standing-desk-16wk-no-cognitive-academic-advantage.md) — a broader claim this one bears on

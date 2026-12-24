@@ -43,8 +43,9 @@ Exploratory Pearson correlations computed separately per condition (Table 4): fo
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Diversity of student-generated representations and solution methods is significantly correlated with learning from PF](rsm-diversity-correlates-with-pf-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Collaborative and individual problem solving in traditional PF do not differ in conceptual knowledge after instruction](pf-collaborative-individual-no-conceptual-knowledge-difference.md) — related
 - [Awareness of knowledge gaps and curiosity do not mediate the effect of collaboration on conceptual knowledge in PF](pf-knowledge-gaps-curiosity-no-mediation.md) — related
 - [Neither the quantity nor the quality of PF students' own solution attempts correlated with their conceptual knowledge acquisition](solution-attempts-not-correlated-with-conceptual-knowledge.md) — related

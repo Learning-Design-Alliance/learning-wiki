@@ -46,6 +46,10 @@ Randomized controlled trial of 24 radiology residents (n = 12 per group) trained
 Problems in the article itself, found on checking this page against it: Printed P values do not follow from the printed statistics: instructor contact t = 0.899 with P = 0.020 (about .38); practical score 89.17 ± 4.64 vs 80.92 ± 6.65, n = 12 each, with P = 0.048 (about .002); procedural time 74.26 ± 8.25 vs 133.41 ± 9.07 s with P = 0.044 and ES = -0.80 (P far below .001, d above 6).
 
 ## Related Claims
+
+- [RCDP training yields significantly higher immediate post-training forceps operation scores than traditional teaching among G&O residents](rcdp-higher-immediate-forceps-scores.md) — the general claim this finding bears on, with the studies behind it
+
+- [In one randomized trial, skill declined more after rapid cycle deliberate practice than after traditional training](rcdp-greater-skill-decay-than-ttm.md) — the general claim this finding bears on, with the studies behind it
 - [RCDP training yields larger pre-to-post improvement effect sizes than TTM for theoretical and practical air enema scores](rcdp-larger-prepost-effect-sizes.md) — related
 - [RCDP-trained residents perform air enema reduction with shorter procedural time and lower reduction pressure than TTM-trained residents](rcdp-shorter-time-lower-pressure.md) — related
 - [RCDP training involved more feedback cycles than TTM, with no difference in number of repeated operations](rcdp-more-feedback-cycles-same-repetitions.md) — related

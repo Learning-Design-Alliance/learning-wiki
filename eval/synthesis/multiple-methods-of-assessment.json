@@ -147,6 +147,18 @@
         [
           "exp2-signed-metacognitive-bias-not-replicated",
           "~"
+        ],
+        [
+          "overconfidence-evaluating-self-generated-examples",
+          "+"
+        ],
+        [
+          "poor-correlation-self-perceived-objective-ebm-searching",
+          "+"
+        ],
+        [
+          "students-rate-empathy-higher-than-sps",
+          "~"
         ]
       ]
     },
@@ -165,6 +177,180 @@
         [
           "raters-differed-severity-mfrm",
           "~"
+        ]
+      ]
+    },
+    {
+      "hub": "high-percentage-ci-answers-free-response",
+      "question": "Can a learner get the right answer without understanding why, so that answer-only scoring misses it?",
+      "members": [
+        [
+          "correct-choice-incorrect-explanation-common-in-fr-formats",
+          "+"
+        ],
+        [
+          "computation-without-conceptual-understanding",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "methods-do-not-converge-science",
+      "question": "Does the method chosen to assess the same skill or knowledge change the score a learner gets?",
+      "members": [
+        [
+          "step-interview-surfaces-micro-micro-understanding",
+          "+"
+        ],
+        [
+          "tutor-gain-concentrated-in-written-reasoning-depth",
+          "+"
+        ],
+        [
+          "assessment-method-cognitive-load-performance-decline",
+          "+"
+        ],
+        [
+          "ebm-test-choice-affects-knowledge-estimation",
+          "+"
+        ],
+        [
+          "answer-format-availability-affects-difficulty-and-ratings",
+          "+"
+        ],
+        [
+          "no-score-difference-cbt-pbt-achievement",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "catb-small-incremental-validity",
+      "question": "Does adding a second kind of test predict later performance better than one test alone?",
+      "members": [
+        [
+          "admission-tests-incremental-validity-over-gpa",
+          "+"
+        ],
+        [
+          "group-test-adds-to-stanford-ma-prediction",
+          "+"
+        ],
+        [
+          "hierarchical-regression-english-incremental-variance-biology",
+          "+"
+        ],
+        [
+          "skills-tests-specific-course-prediction-statistics-theoretical",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "checklist-grs-strong-correlation-osce",
+      "question": "Do a checklist and an overall rating of the same performance give the same picture?",
+      "members": [
+        [
+          "adapted-checklist-irr-and-score-coherence",
+          "+"
+        ],
+        [
+          "checklist-grs-correlation-afio",
+          "~"
+        ],
+        [
+          "checklist-versus-global-score-differential-performance",
+          "~"
+        ],
+        [
+          "grs-discriminates-station-failures-checklists-miss",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "high-stakes-exams-disadvantage-marginalised-groups",
+      "question": "Are score gaps between groups larger on high-stakes exams than on other kinds of assessment?",
+      "members": [
+        [
+          "problem-project-reduces-urg-score-gap",
+          "+"
+        ],
+        [
+          "gender-exam-gaps-physics1-not-physics2",
+          "~"
+        ],
+        [
+          "assessment-format-moderates-gender-grade-gap",
+          "~"
+        ],
+        [
+          "no-gender-gap-exam-points-women-more-nonexam-points",
+          "~"
+        ],
+        [
+          "exam-coursework-difference-magnitude-small-h2-unsupported",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "fine-grained-srl-self-reports-low-calibration",
+      "question": "Can a questionnaire stand in for observing the learning strategies learners actually use?",
+      "members": [
+        [
+          "favorable-likert-responses-unfavorable-reasons",
+          "+"
+        ],
+        [
+          "alternative-explanations-low-correlations-strategies-tasks",
+          "~"
+        ],
+        [
+          "self-report-questionnaire-no-convergence-online-metacognition",
+          "+"
+        ],
+        [
+          "off-line-self-reports-memory-reconstruction-problem",
+          "+"
+        ],
+        [
+          "questionnaires-measure-perception-not-performed-strategies",
+          "+"
+        ],
+        [
+          "task-specific-questionnaire-think-aloud-correlation-51",
+          "~"
+        ],
+        [
+          "coarse-grained-srl-self-reports-relatively-calibrated",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "retention-associated-smaller-gains-than-promotion-chicago",
+      "question": "Does holding back learners who miss a test cutoff help them catch up?",
+      "members": [
+        [
+          "retained-students-smaller-gains-than-social-promotes",
+          "~"
+        ],
+        [
+          "sixth-grade-retention-lowered-achievement-growth",
+          "+"
+        ],
+        [
+          "third-grade-retention-no-sustained-benefit",
+          "~"
+        ],
+        [
+          "summer-school-retention-net-effect-sixth-grade",
+          "~"
+        ],
+        [
+          "mississippi-retention-sustained-ela-gains",
+          "-"
         ]
       ]
     }

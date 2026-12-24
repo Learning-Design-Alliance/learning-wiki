@@ -45,6 +45,8 @@ Independent-samples t-test on the types-of-cross-links indicator of the CCM scor
 Problems in the article itself, found on checking this page against it: Two printed statistics do not agree with the article's own figures: eta squared = 0.16 for types of cross-links does not follow from t(6) = 2.78 (which gives about 0.56), and the epistemic chi-square of 22.85 does not follow from the counts in Figure 1 (which give about 54.7, matching the printed Cramer's V of 0.14). Directions and significance are unaffected.
 
 ## Related Claims
+
+- [In a fractions tutoring study, students who mixed collaborative and individual work had higher learning gains than students who did only one, mainly in 4th grade](mixed-condition-higher-learning-gains-than-either-alone.md) — the general claim this finding bears on, with the studies behind it
 - [An individual preparation phase before collaborative concept mapping yields significantly more clarification and positioning statements and less non-task talk in the epistemic dimension](wip-more-clarification-positioning-epistemic.md) — related
 - [An individual preparation phase shows no significant difference on concepts, domains or cross-links in the resulting collaborative concept maps](wip-no-difference-concepts-domains-crosslinks.md) — related
 - [An individual preparation phase yields significantly more integration-oriented and conflict-oriented consensus building and less externalisation and non-task talk in the social dimension](wip-more-integration-conflict-consensus.md) — related

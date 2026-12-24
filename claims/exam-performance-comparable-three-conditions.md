@@ -43,7 +43,8 @@ Dichotomous pass/fail outcome recorded after each of the three anatomy exams in 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Brief expressive writing before an exam can raise test-anxious students' scores, but across the wider literature its effect on test performance is negligible](expressive-writing-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Auricular stimulation reduced state exam anxiety in medical students compared with expressive writing and no intervention before the exam](auricular-stimulation-reduces-exam-anxiety-medical-students.md) — related
 - [Expressive writing did not reduce exam anxiety; state anxiety increased from baseline through exam day and was indistinguishable from the no-intervention condition](expressive-writing-no-anxiety-reduction-this-trial.md) — related

@@ -55,6 +55,20 @@ ANOVA on incorrect-prediction instances showed CFF outperformed SXAI on all four
 
 > "cognitive forcing functions improved the objective metrics (i.e., overall performance, carb source detection performance, carb reduction and flavor similarity) significantly more compared to simple explainable AI"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does making people think, commit or justify before they accept AI advice stop them following wrong advice?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 theoretical), `q1`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Buçinca et al. 2021](https://doi.org/10.1145/3449287) | q3 · causal · r2 | i1; i1 · small effect, d = 0.36; i2; i? | this claim; [In one experiment, a brief metacognitive reflection prompt reduced acceptance of incorrect](reflection-reduces-incorrect-ai-advice-acceptance.md) (supports); [Cognitive forcing interventions benefited participants high in Need for Cognition more tha](nfc-moderates-cognitive-forcing-effectiveness.md) (qualifies); [Cognitive forcing functions did not improve overall human+AI team performance compared to ](cognitive-forcing-no-overall-performance-gain.md) (qualifies) |
+| [Yan Tao 2026](https://doi.org/10.48550/arxiv.2609.23936) | q2 / q3 · causal · r2 | i? | [Requiring written justification reduces acceptance of flawed AI writing suggestions (65% t](written-justification-reduces-flawed-suggestion-acceptance.md) (supports); [In one experiment, a brief metacognitive reflection prompt reduced acceptance of incorrect](reflection-reduces-incorrect-ai-advice-acceptance.md) (supports); [Disaggregating decisions in the interface alone did not reduce wholesale acceptance; requi](disaggregation-alone-does-not-improve-critical-uptake.md) (qualifies) |
+| [Ren S 2026](https://doi.org/10.3389/fpsyg.2026.1926110) | q3 · causal · r2 | i? | [In one experiment, a brief metacognitive reflection prompt reduced acceptance of incorrect](reflection-reduces-incorrect-ai-advice-acceptance.md) (supports) |
+| [Vejandla et al. 2025](https://doi.org/10.1038/s41598-025-30506-3) | q3 · causal · r2 | i? | [In one experiment, a brief metacognitive reflection prompt reduced acceptance of incorrect](reflection-reduces-incorrect-ai-advice-acceptance.md) (supports) |
+| [Sander de Jong 2026](https://doi.org/10.48550/arxiv.2609.27726) | q1 · theoretical · r2 | i? | [Reflective strategies such as cognitive forcing, pre-commitment, and uncertainty communica](reflective-strategies-short-term-only-evidence.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

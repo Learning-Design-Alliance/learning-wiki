@@ -43,12 +43,12 @@ Across three field studies, the abstract states they "show no effects on extrane
 
 ## Discussion
 
-
 ## Related Claims
+
+- [On-screen instructor presence does not reliably improve learning performance, retention, or transfer](instructor-presence-cognitive-outcomes-inconclusive.md) — the general claim this finding bears on, with the studies behind it
 - [No effects of visible instructor on extraneous processing across three field studies](no-visible-instructor-extraneous-processing.md) — related
 - [No effects of visible instructor on motivation across three field studies](no-visible-instructor-motivation-effects.md) — related
-- [No effects of visible instructor on social presence in Studies 2 and 3](no-visible-instructor-social-presence-studies23.md) — related
-- [Students randomly given a lecture video with a visible instructor rated social presence higher in a small exploratory field experiment (n = 18, d = 0.85), but two follow-up experiments found no significant difference](visible-instructor-social-presence-study1.md) — related
+- [No effects of visible instructor on social presence in Studies 2 and 3](visible-instructor-social-presence-study1.md) — related
 - [Instructor video presence produced no significant difference in retention or transfer of Mandarin tone distinction among true-beginner learners](instructor-presence-no-retention-transfer-effect.md) — a narrower finding that bears on this claim
 - [Skin conductance level did not differ significantly between instructor-presence conditions, though arousal patterns appeared to vary with content difficulty](instructor-presence-no-scl-difference.md) — related
 - [Instructor video presence produced no significant difference in tone production correctness, acceptability, or confidence, though with-condition means were descriptively higher on correctness and acceptability](instructor-presence-no-production-effect.md) — related

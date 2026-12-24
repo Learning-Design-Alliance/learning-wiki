@@ -46,6 +46,8 @@ Same quasi-experimental design (n = 138 experimental, n = 139 control). Creativi
 Problems in the article itself, found on checking this page against it: The printed t values do not follow from the printed means, SDs and group sizes: communication 75.63 (SD 5.74, n=138) vs 71.87 (SD 9.97, n=139) gives t of about 3.8, not 8.50; creativity gives about 4.7, not 11.743; problem solving about 4.2, not 11.447; reasoning about 5.8, not 11.754. Table 3 also prints a mean square (903.135) larger than its sum of squares (87.611).
 
 ## Related Claims
+
+- [Implicit pedagogical approaches—inquiry, open-ended tasks, cross-disciplinary and student-centered learning—contribute significantly to creativity development](implicit-pedagogies-foster-creativity.md) — the general claim this finding bears on, with the studies behind it
 - [10th-grade students taught with a problem solving strategy scored higher in mathematical communication than students taught with the scientific approach in a quasi-experiment](problem-solving-strategy-more-effective-communication.md) — related
 - [10th-grade students taught with a problem solving strategy scored higher in mathematical reasoning than students taught with the scientific approach in a quasi-experiment](problem-solving-strategy-more-effective-reasoning.md) — related
 - [10th-grade students taught with a problem solving strategy scored higher in mathematical problem solving than students taught with the scientific approach in a quasi-experiment](problem-solving-strategy-more-effective-problem-solving.md) — related

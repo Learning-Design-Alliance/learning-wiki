@@ -43,11 +43,12 @@ ANCOVA of posttest scores for 145 first-year medical students; relevance (releva
 
 ## Discussion
 
-
 ## Learner Variables
 - [Domain Context](../learner-variables/domain-context.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [In controlled studies from Turkish theses, students taught through context-based learning achieve more than control groups (g = 0.97)](cbl-positive-overall-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [A familiar paper-patient context led to better posttest performance than an unfamiliar context](familiar-context-better-performance.md) — reports the opposite
 - [Games with irrelevant story context show larger learning effects than games with relevant story context, but the difference is not significant once other game features are controlled](irrelevant-story-larger-effects-than-relevant.md) — reports the opposite
 - [Perceived relevance vs. irrelevance shows no statistically significant differences on FCI pretest, posttest, or normalized gains](perceived-relevance-no-fci-differences.md) — related

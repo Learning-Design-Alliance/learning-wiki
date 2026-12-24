@@ -42,6 +42,22 @@ The report cites a National Center for Education Statistics survey: "only 18 per
 
 > "A survey conducted by the National Center for Education Statistics shows that only 18 percent of schools strongly agree that teachers “are sufficiently trained in how to use technology” and have enough training to use it for teaching.” Fifty percent reported that the steep learning curve for teachers regarding the use of technology is a moderate or large challenge."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do teachers get enough training, and training close enough to their own subject, to teach with technology?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (4 review, 2 qualitative, 1 associational), `q1`–`q2`, 0 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Weaver 2022](https://doi.org/10.51388/20.500.12265/166) | q2 · review · r1 | i? | this claim |
+| CEO Forum on Education and Technology 1999 | q2 · review · r1 | i? | [Only 20 percent of U.S. teachers felt well prepared to integrate educational technology in](only-20-percent-teachers-prepared-integrate-technology.md) (supports) |
+| [Digital Promise 2025](https://doi.org/10.51388/20.500.12265/269) | q2 · review · r? | i? | [Educator AI training and readiness remain limited, with only about half of teachers traine](limited-educator-ai-training-resistance-by-grade.md) (supports) |
+| [Ning Yulin and Danso Solomon Danquah 2025](https://doi.org/10.48550/arxiv.2502.15781) | q2 · qualitative · r2 | i? | [Teachers cite a lack of professional development, especially infrequent or untailed traini](lack-tailored-pd-barrier-digital-integration.md) (supports) |
+| Carol Lopez 2021 | q1 · qualitative · r2 | i? | [In focus groups, Puerto Rico teachers said technology workshops gave too much at once and ](pr-teachers-dissatisfied-pd-want-tailored-workshops.md) (supports) |
+| [Priyanda R 2025](https://doi.org/10.3389/feduc.2025.1552760) | q2 · review · r2 | i? | [Mathematics educators face limited subject-specific professional development, insufficient](tpack-mathematics-implementation-obstacles.md) (supports) |
+| [Nikolai Maurer 2026](https://doi.org/10.1016/j.caeo.2026.100376) | q1 · associational · r2 | i? | [Interviewed teachers cite poor AI output quality and risks to students' cognitive engageme](teacher-interviews-obstacles-and-pd-needs.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

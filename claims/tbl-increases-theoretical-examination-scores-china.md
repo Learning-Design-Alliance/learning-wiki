@@ -43,8 +43,9 @@ Meta-analysis pooling theoretical examination scores from 13 studies (1545 parti
 
 ## Discussion
 
-
 ## Related Claims
+
+- [TBL outperforms lecture-based learning on short-term cognitive outcomes such as theoretical exam performance](tbl-superior-lecture-short-term-cognitive.md) — the general claim this finding bears on, with the studies behind it
 - [In three nonrandomized studies of female-only medical college (3-year program) students, those taught with TBL scored higher on examinations than those taught with lectures, with minimal heterogeneity (SMD = 0.47)](tbl-female-medical-college-subgroup-effect.md) — a narrower finding that bears on this claim
 - [Students taught with TBL rated their self-directed learning skill higher than students taught with lectures in five nonrandomized Chinese studies (pooled SMD = 2.70)](tbl-increases-learning-skill.md) — related
 - [TBL students achieve significantly higher post-test final scores than LBL students in medical education](tbl-higher-post-test-scores-than-lbl.md) — possibly the same claim (merge candidate)

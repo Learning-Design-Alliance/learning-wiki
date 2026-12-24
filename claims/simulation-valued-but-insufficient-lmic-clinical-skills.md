@@ -43,8 +43,9 @@ Qualitative theme 1 findings from semi-structured interviews and focus groups at
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — the general claim this finding bears on, with the studies behind it
 - [Faculty regard bedside teaching as irreplaceable for learning empathy and communication, and students say simulation cannot fully replicate real patients](bedside-teaching-irreplaceable-empathy-communication.md) — related
 - [Faculty endorsed a multimodal, scaffolded teaching structure—skills lab, tutorials, case-based learning, wards and outpatient departments—while favouring a bedside-heavy time split](multimodal-clinical-teaching-structure-faculty-preferences.md) — related
 - [One internal medicine course had students practise less harmful examinations on real patients and invasive or often-refused ones on simulators, with the aim of protecting patients](alternating-simulation-bedside-patient-safety.md) — a narrower finding that bears on this claim

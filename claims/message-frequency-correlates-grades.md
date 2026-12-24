@@ -43,7 +43,8 @@ Correlation analysis (Table 7, N = 173): Total messages r = .17 and Replies r = 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In asynchronous online courses, students who interacted more often had higher posttest scores or grades, though not in every case](interaction-quantity-correlates-posttest-online-groups.md) — the general claim this finding bears on, with the studies behind it
 - [Positive emotion expressions in discussion messages positively correlate with project grades](positive-emotion-correlates-grades.md) — related
 - [Online discussion participation predicted team project grades: students who answered others' questions more frequently and had a positive attitude received better grades](discussion-participation-predicts-project-grade.md) — related

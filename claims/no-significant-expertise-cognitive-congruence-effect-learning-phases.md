@@ -43,8 +43,9 @@ Null ANCOVA finding from the same 223-student, one-day PBL study with GPA as cov
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a re-analysis of PBL tutor-background data, neither a meta-regression nor subgroup comparisons found that tutor expertise predicts student learning](tutor-background-meta-regression-not-predictive.md) — the general claim this finding bears on, with the studies behind it
 - [Social congruence, cognitive congruence and subject-matter expertise each have a significant effect on student achievement in PBL](all-tutor-behaviours-significant-effect-essay-achievement.md) — reports the opposite
 - [Students' recalled concepts increased sharply after self-directed learning and only marginally after the reporting phase](concept-recall-increases-across-pbl-phases.md) — related
 - [Tutor social congruence has a significant effect on the number of concepts students recall at the end of each PBL phase](social-congruence-significant-effect-concept-recall-each-pbl-phase.md) — related

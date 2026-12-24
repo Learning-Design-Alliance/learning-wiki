@@ -62,8 +62,9 @@ Fall 2005 replication quarter, repeating the clickers (graded) + online design. 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [The four spring 2005 course designs (clickers/cards × online/study-group practice) worked equally well overall, with a low-risk advantage for cards and a non-significant high-risk trend favoring clickers](four-course-designs-equally-effective.md) — related
 - [Students in prescribed active-learning designs earned significantly more exam points and scored higher on an identical midterm than students in the prior course version](prescribed-active-learning-higher-exam-scores.md) — related
 - [Raw failure rates in the introductory biology course declined from 18.2% to 6.3% as course structure increased across quarters](failure-rate-declined-18-to-6-percent.md) — related

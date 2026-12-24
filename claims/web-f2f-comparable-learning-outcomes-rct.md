@@ -43,8 +43,9 @@ Randomized controlled trial with concealed allocation and blinded assessment com
 
 ## Discussion
 
-
 ## Related Claims
+
+- [For college students who can choose between online and in-person sections, taking a course online lowers grades both in that course and in future courses](online-course-lower-grades-current-and-future.md) — the general claim this finding bears on, with the studies behind it
 - [Web-based participants reported significantly more time engaged with optional additional learning materials than face-to-face participants (rank sum P = .002)](web-based-more-optional-reading-time.md) — a narrower finding that bears on this claim
 - [Web-based and face-to-face delivery of a falls-prevention exercise prescription course produced no statistically significant difference in participant satisfaction with content relevance or with facilitation and support](web-face-to-face-cpd-satisfaction-equivalent.md) — a narrower finding that bears on this claim
 - [Knowledge test scores were comparable between Web-based and face-to-face groups one week after course completion (rank sum P = .07)](web-face-to-face-knowledge-test-comparable.md) — a narrower finding that bears on this claim

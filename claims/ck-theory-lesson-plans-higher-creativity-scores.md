@@ -44,8 +44,9 @@ A pretest-posttest control group design compared 14 students taught with C-K the
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A 50-minute metacognitive strategy lesson raised secondary students' fluency, flexibility and originality of ideas more than a regular brainstorm lesson in both cohorts](strategy-instruction-improves-divergent-thinking.md) — the general claim this finding bears on, with the studies behind it
 - [The Aptitude Treatment Interaction model has a significant effect on students' mathematical creative thinking abilities compared to the Problem Based Learning model](ati-outperforms-pbl-math-creative-thinking.md) — related
 - [Classes taught with Numbered Heads Together had somewhat larger gains in mathematical creative thinking than conventionally taught classes, though they also started higher](nht-improves-mathematical-creative-thinking.md) — related
 - [Students taught with the Experiential Learning Approach scored significantly higher on the Mathematical Creativity Test than students taught with Conventional Teaching Methods](ela-higher-mathematical-creativity-than-ctm.md) — related

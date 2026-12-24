@@ -109,13 +109,13 @@ Engineering and science undergraduates took first-semester mechanics either as a
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does making progress depend on reaching a unit criterion, with correction and a recheck, raise examination performance over conventional pacing?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **15 distinct studies** (8 causal, 4 associational, 3 quant-synthesis), `q2`–`q4`, 7 of 15 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does making progress depend on reaching a unit criterion, with correction and a recheck, raise examination performance over conventional pacing?* This table gathers the studies behind this claim and the 19 narrower claims that bear on it: **24 distinct studies** (16 causal, 4 quant-synthesis, 4 associational), `q2`–`q4`, 9 of 24 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Kulik et al. 1990](https://doi.org/10.3102/00346543060002265) | q4 · quant-synthesis · r? | i2 · medium effect, mean ES = 0.52 SD (SE 0.033) across 103 studies of examination performance; i2 · medium effect, ES = 0.61 SD low-aptitude vs 0.40 SD high-aptitude | this claim; [Lower-aptitude students gained more than higher-aptitude students from mastery learning on](mastery-learning-effects-larger-for-lower-aptitude-students.md) (qualifies) |
 | [Slavin 1987](https://doi.org/10.3102/00346543057002175) | q3 · quant-synthesis · r2 | i0 · negligible on standardized tests, median ES = +.04 | this claim |
-| [Fleming et al. 2018](https://doi.org/10.24059/olj.v22i3.1317) | q4 · causal · r3 | i?; i0 · negligible, eta squared = .001 for the condition by risk status interaction on exam scores | this claim; [Lower-aptitude students gained more than higher-aptitude students from mastery learning on](mastery-learning-effects-larger-for-lower-aptitude-students.md) (qualifies) |
+| [Fleming et al. 2018](https://doi.org/10.24059/olj.v22i3.1317) | q3 / q4 · causal · r3 | i?; i0 · negligible, eta squared = .001 for the condition by risk status interaction on exam scores | this claim; [Lower-aptitude students gained more than higher-aptitude students from mastery learning on](mastery-learning-effects-larger-for-lower-aptitude-students.md) (qualifies); [Students randomly assigned to U-Pace instruction were more likely to earn a final grade of](u-pace-greater-final-grades-ab-than-face-to-face.md) (qualifies) |
 | [Masi et al. 2015](https://doi.org/10.18260/p.23719) | q2 · causal · r2 | i1 · small effect, 0.39 SD on the final exam | this claim |
 | Guskey 1985 | q3 · quant-synthesis · r2 | i? | [Group-based mastery learning programs yield positive achievement effects in every included](group-mastery-positive-achievement-all-studies.md) (supports) |
 | [Weatherholtz 2024](https://doi.org/10.1007/978-3-031-72315-5_32) | q2 · associational · r2 | i? | [Longitudinal within-student analysis of a mathematics mastery learning platform replicates](mastery-platform-longitudinal-positive-effects.md) (supports) |
@@ -128,6 +128,15 @@ Engineering and science undergraduates took first-semester mechanics either as a
 | Fitzpatrick 1985 | q2 · causal · r2 | i? | [Trained teachers allocated about 20 percent of class time to the feedback-corrective/enric](training-increases-feedback-corrective-loop-time.md) (qualifies) |
 | Fuchs et al. 1985 | q3 · causal · r2 | i? | [Lower-aptitude students gained more than higher-aptitude students from mastery learning on](mastery-learning-effects-larger-for-lower-aptitude-students.md) (qualifies) |
 | Jones 1974 | q3 · causal · r2 | i? | [Lower-aptitude students gained more than higher-aptitude students from mastery learning on](mastery-learning-effects-larger-for-lower-aptitude-students.md) (qualifies) |
+| [Adeniji 2018](https://doi.org/10.12973/iji.2018.11460a) | q2 · causal · r2 | i? | [Senior school classes taught circle geometry with mastery learning scored much higher on t](mastery-learning-improves-circle-geometry-achievement.md) (supports) |
+| Lamidi et al. 2015 | q2 · causal · r2 | i? | [Students taught the mole concept with a mastery learning strategy gained more (mean gain 1](mastery-learning-better-mole-concept-achievement-nigeria.md) (supports) |
+| Vignoles et al. 2015 | q4 · causal · r2 | i0 | [Mathematics Mastery gave no reliable difference in Year 1 number knowledge after one year ](mathematics-mastery-year1-small-nonsignificant-positive-effect.md) (counts against) |
+| [Jerrim et al. 2015](https://doi.org/10.1186/isrctn70922140) | q3 · causal · r2 | i? | [Year 7 pupils in schools adopting Mathematics Mastery made a small, non-significant amount](maths-mastery-secondary-itt-effect-non-significant.md) (counts against); [Combining this Year 1 trial with a second randomised controlled trial of Mathematics Maste](mathematics-mastery-combined-meta-analysis-one-month.md) (qualifies) |
+| [Guirguis 2017](https://doi.org/10.11114/jets.v5i4.2263) | q2 · quant-synthesis · r1 | i2 | [Mastery learning has an effect of ES = 0.58 across nine meta-analyses in Hattie (2009); an](mastery-learning-effect-size-levels.md) (supports) |
+| [William R. Evans and Mats A. Selen 2016](https://doi.org/10.1103/physrevphyseducres.13.020119) | q2 · causal · r2 | i? | [The mastery-homework advantage in trial one was significant on nearer-transfer questions b](mastery-benefit-near-transfer-only.md) (qualifies); [No mastery-versus-traditional difference was seen in the calculus-based friction trial (tr](no-difference-calculus-friction-trial.md) (counts against); [No mastery-versus-traditional difference was seen in the end-of-semester Newton's laws tri](no-difference-newtons-laws-trial.md) (counts against) |
+| Telimoye Leesi Mitee and Georgina N. Obaitan 2015 | q3 · causal · r2 | i? | [Mastery learning instruction produced significantly higher post-test achievement in quanti](mastery-learning-higher-quantitative-chemistry-posttest.md) (supports) |
+| [Arlin 1983](https://doi.org/10.1037//0022-0663.75.2.187) | q3 · causal · r2 | i? | [Seventh graders required to restudy missed quiz items reach higher chapter scores than cla](mastery-learning-raises-chapter-achievement-sailing-seventh-grade.md) (supports) |
+| Vignoles et al. 2015 | q3 · causal · r2 | i? | [Combining this Year 1 trial with a second randomised controlled trial of Mathematics Maste](mathematics-mastery-combined-meta-analysis-one-month.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -148,6 +157,8 @@ The studies agree that mastery students usually do better on exams written for t
 
 ## Related Claims
 
+- [ITS evaluation results depend strongly on test type: effects are large on locally developed tests (ES = 0.73) and small on standardized tests (ES = 0.13)](test-type-moderates-its-effects.md) — the general claim this finding bears on, with the studies behind it
+
 - [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) — the general claim this finding bears on, with the studies behind it
 
 - [Mastery learning gains persist at follow-up](mastery-learning-gains-persist-at-follow-up.md) — the same synthesis, follow-up examinations
@@ -162,9 +173,9 @@ The studies agree that mastery students usually do better on exams written for t
 - [Competency-Based Learning](../patterns/competency-based-learning.md) — the broader curricular pattern built on the same time–mastery trade
 - [Adaptive Mastery Learning](../elements/adaptive-mastery-learning.md) — the element-level implementation of mastery gating
 - [Peer Tutoring Improves Achievement](peer-tutoring-improves-achievement.md) — related
-- [Case-based learning improves exam performance](case-based-learning-improves-exam-performance.md) — related
-- [Writing To Learn Improves Understanding](writing-to-learn-improves-understanding.md) — related
-- [Structured Peer Tutoring Outperforms Unstructured](structured-peer-tutoring-outperforms-unstructured.md) — related
+- [In one college biology class, students scored higher on exam questions about topics taught with case studies than about topics taught with lectures and reading](case-based-learning-improves-exam-performance.md) — related
+- [Writing about content during instruction gives a small gain in achievement over conventional teaching](writing-to-learn-improves-understanding.md) — related
+- [School tutoring programmes that are more structured tend to show larger achievement effects than less structured ones](structured-peer-tutoring-outperforms-unstructured.md) — related
 - [A DataShop-derived cognitive model of problem-decomposition planning skills improved learner mastery when used to redesign a geometry cognitive tutor unit](datashop-model-improved-geometry-mastery.md) — a narrower finding that bears on this claim
 - [Implementation of competency-based progression was limited by a perceived need to emphasize grade-level content and external policy constraints](competency-progression-limited-grade-level-emphasis.md) — a narrower finding that bears on this claim
 - [Group-based mastery learning programs yield positive achievement effects in every included study, but effect sizes vary so widely that an average was deemed inappropriate](group-mastery-positive-achievement-all-studies.md) — a narrower finding that bears on this claim
@@ -173,7 +184,7 @@ The studies agree that mastery students usually do better on exams written for t
 - [Longitudinal within-student analysis of a mathematics mastery learning platform replicates positive effects on standardized math test scores](mastery-platform-longitudinal-positive-effects.md) — a narrower finding that bears on this claim
 - [Students' knowledge scores rose from pretest to posttest across technology-supported adaptive teaching units, more so with low prior knowledge and high implementation fidelity](adaptive-teaching-units-learning-gains-moderated.md) — a narrower finding that bears on this claim
 - [Cognitive-load-based quiz adaptation raised learning gains while domain-specific confidence-based adaptation did not](cognitive-load-adaptation-beats-confidence-adaptation.md) — a narrower finding that bears on this claim
-- [Learner control over pace improves learning while control over pedagogical aspects undermines it, with prior-knowledge and outcome-type moderators](learner-control-pace-versus-pedagogical.md) — related
+- [Several meta-analyses broadly agree that whether learner control helps depends on what learners control and under which conditions](learner-control-pace-versus-pedagogical.md) — related
 - [Mastery learning is feasible for USG-PVC training without extra time, and overtraining beyond mastery criteria does not improve performance](mastery-learning-feasible-usg-pvc-no-extra-time.md) — a narrower finding that bears on this claim
 - [Mastery learning has an effect of ES = 0.58 across nine meta-analyses in Hattie (2009); an earlier synthesis reported .94 in elementary school, .72 in high school, and .65 in college](mastery-learning-effect-size-levels.md) — related
 - [Active learning benefits college humanities and social science students, with larger effects in smaller classes (≤20 students) and upper-level courses](active-learning-humanities-kozamitis-moderators.md) — related

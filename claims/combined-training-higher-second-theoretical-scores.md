@@ -43,8 +43,13 @@ One-way ANOVA of second theoretical examination scores in an RCT where 76 underg
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students trained with simulated patients before bedside teaching scored significantly better on the final practical examination than students trained in reverse order](simulation-first-better-final-exam-pain-medicine.md) — the general claim this finding bears on, with the studies behind it
+
+- [A narrative review reports that combining real and virtual experiments beats real experiments alone, with one study of 202 secondary students as its quoted example](combined-real-virtual-labs-outperform-single-modes.md) — the general claim this finding bears on, with the studies behind it
+
+- [Adding simulation to online patient-safety training improved nursing students' patient safety competency, but adding classroom teaching to clinical simulation did not further improve teamwork attitudes](blended-simulation-versus-simulation-alone-mixed.md) — the general claim this finding bears on, with the studies behind it
 - [Operational inlay-preparation scores on extracted teeth were significantly higher for combined-training groups (J-V, V-J) than for virtual-only or jaw-only groups, with no significant difference between Groups J and V](combined-training-higher-operational-scores.md) — related
 - [After operation training, second theoretical scores improved significantly over the first in the combined groups (V-J and J-V, P < 0.0001)](operation-training-improved-theoretical-scores-combined-groups.md) — related
 - [In an RCT of trauma orthopedic teaching, PBL combined with virtual simulation produced significantly higher written examination scores than lecture-based teaching (88.48 ± 4.02 vs. 77.04 ± 5.31, p < 0.01)](pbl-virtual-simulation-higher-written-exam-trauma-orthopedics.md) — related

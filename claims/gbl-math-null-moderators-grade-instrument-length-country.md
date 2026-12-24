@@ -100,8 +100,13 @@ ANOVA-like moderator analysis comparing studies completed in the United States w
 
 ## Discussion
 
-
 ## Related Claims
+
+- [School level moderates cognitive effects of game-based learning in STEM: games are less effective for secondary than primary school students](school-level-moderates-game-cognitive-effects.md) — the general claim this finding bears on, with the studies behind it
+
+- [Multi-session game interventions show significantly larger learning benefits than single-session interventions, while total play duration shows no association with effect size](multiple-sessions-moderator-games.md) — the general claim this finding bears on, with the studies behind it
+
+- [ITS evaluation results depend strongly on test type: effects are large on locally developed tests (ES = 0.73) and small on standardized tests (ES = 0.13)](test-type-moderates-its-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Intervention effect sizes on mathematics are negatively associated with participants' age and intervention duration, while intervention type does not explain heterogeneity](pa-math-effect-modifiers-age-duration.md) — reports the opposite
 - [Publication type, course type, educational level, and experimental duration did not significantly moderate the effect of context-based learning on academic achievement](cbl-achievement-non-significant-moderators.md) — related
 - [Meta-regression finds discipline, country, year, and learner identity do not significantly explain heterogeneity in TBL-versus-PBL effects](meta-regression-covariates-not-significant-tbl-pbl.md) — related

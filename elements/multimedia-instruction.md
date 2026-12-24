@@ -36,7 +36,7 @@ Multimedia instruction is the element in which teaching combines spoken or writt
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Multimedia Principle Improves Learning](../claims/multimedia-principle-improves-learning.md) [+S]
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](../claims/multimedia-principle-improves-learning.md) [+S]
 - [Adding relevant pictures or graphics to text improves learning from it, with a small pooled effect on reading comprehension, though whether dual coding explains the benefit is disputed](../claims/dual-coding-improves-learning.md) [+M]
 - [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](../claims/modality-effect-narration-over-text.md) [+M]
 - [Split Attention Effect Degrades Learning](../claims/split-attention-effect-degrades-learning.md) [+M]
@@ -83,7 +83,7 @@ Multimedia instruction is the element in which teaching combines spoken or writt
 - [A science learning video integrated with a local MHP plant improves junior high students' science process skills more than PowerPoint images-narration](../claims/mhp-video-improves-sps-gain.md) [+W] — attached 2026-11-02 from Wilujeng et al. (2020), which proposed "Expert-validated science learning video integrating the Wukirsari Village MHP plant, released on YouTube"; tests this page's relationship.
 - [A science learning video integrated with a local MHP plant improves junior high students' concept mastery more than PowerPoint images-narration](../claims/mhp-video-improves-concept-mastery-gain.md) [+W] — attached 2026-11-02 from Wilujeng et al. (2020), which proposed "Expert-validated science learning video integrating the Wukirsari Village MHP plant, released on YouTube"; tests this page's relationship.
 - [80% of students did not agree to integrate multimedia-based vocabulary instruction into their curriculum despite its reported effectiveness](../claims/multimedia-curriculum-integration-rejected.md) [-W]
-- [The multimedia group's adjusted post-test mean (21.01) exceeded the teacher-centred group's (15.07)](../claims/mbio-post-mean-21-vs-15.md) [+W]
+- [The multimedia group's adjusted post-test mean (21.01) exceeded the teacher-centred group's (15.07)](../claims/mbio-higher-achievement-than-tcbio.md) [+W]
 - [Teacher observations and student opinions indicated relatively positive attitudes toward using animations in vocabulary learning](../claims/positive-attitudes-toward-animation-vocabulary-learning.md) [+W]
 - [Animation-based teaching benefits high prior knowledge learners (weighted mean effect size 0.49) but not low prior knowledge learners (-0.16)](../claims/animations-effective-only-high-prior-knowledge.md) [~M] — attached 2026-11-02 from Kaushal et al. (2019), which proposed "Meta-analytic dataset of 37 experiments from 22 published studies on animations, individual differences and learning outcomes"; tests this page's relationship.
 - [In a college materials process course, students shown a demonstration video from the objective or reportorial point of view were rated significantly higher on the hands-on task than students shown the subjective point of view](../claims/objective-reportorial-beat-subjective-observation-scores.md) [+W]
@@ -160,7 +160,7 @@ Multimedia instruction is the element in which teaching combines spoken or writt
 - [Seven days of English lessons using multimedia with physical objects to handle produced no reliable difference in preschoolers' working memory scores compared with conventional multimedia](../claims/grasplearn-no-wmc-gain-over-clearn.md) [~W]
 
 ## The evidence by question
-- *Do words with a relevant picture beat words alone?* [Multimedia Principle Improves Learning](../claims/multimedia-principle-improves-learning.md) [+S]
+- *Do words with a relevant picture beat words alone?* [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](../claims/multimedia-principle-improves-learning.md) [+S]
 - *Should words sit next to, and arrive with, the picture they describe?* [Split Attention Effect Degrades Learning](../claims/split-attention-effect-degrades-learning.md) [+M]
 - *Should the words be spoken or printed?* [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](../claims/modality-effect-narration-over-text.md) [+S]
 - *Does presenting the same words twice (spoken and written) hurt or help, and for whom?* [On-screen text that duplicates the narration of a diagram can hurt learning, but spoken–written redundancy is not harmful on average and helps over spoken-only presentation in some conditions](../claims/redundancy-hurts-learning.md) [~S]

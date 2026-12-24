@@ -46,8 +46,9 @@ The paper reports, citing the Evans, Homme, and Glaser ruleg work, that the rule
 
 ## Discussion
 
-
 ## Related Claims
+
+- [IEGI students significantly outperformed DEGI students in oral production of English tenses one week after treatment](iegi-outperforms-degi-oral-production.md) — the general claim this finding bears on, with the studies behind it
 - [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) — a broader claim this one bears on
 - [Self-discovery through errorful exploration is basically incompatible with error minimization in instruction](self-discovery-incompatible-with-error-minimization.md) — related
 - [AR-introduced new rules could reduce the gap between players with different experience levels](ar-new-rules-reduce-experience-gap-between-players.md) — related

@@ -41,7 +41,7 @@ The article recommends that modality selection be "driven by pedagogical criteri
 ## Claims
 
 - [Higher perceived cognitive load is negatively associated with attitudes toward VR, while performance is unrelated to both](../claims/cognitive-load-attitudes-negative-correlation-vr.md) [+W]
-- [Immersive VR imposes slightly higher global cognitive load than desktop VR, though both remain low-to-moderate](../claims/immersive-vr-higher-cognitive-load-than-desktop.md) [+W]
+- [One study reports higher cognitive load in immersive than in desktop VR, but its printed means are almost equal (4.36 and 4.27 out of 10) and do not fit its test statistic](../claims/immersive-vr-higher-cognitive-load-than-desktop.md) [+W]
 - [Immersive and desktop VR produce no statistically significant difference in knowledge acquisition](../claims/no-modality-difference-knowledge-acquisition-vr.md) [+W]
 - [University students hold highly positive attitudes toward VR learning objects in both immersive and desktop modalities, with no significant difference](../claims/positive-attitudes-vr-both-modalities-no-difference.md) [+W]
 - [University students were reported to gain knowledge after one session with a VR learning object, immersive or desktop, with no untreated group for comparison](../claims/vr-learning-object-significant-knowledge-gains.md) [+W]

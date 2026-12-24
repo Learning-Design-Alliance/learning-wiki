@@ -46,7 +46,7 @@ The review reports this second-hand from Zacharia and Olympiou's (2011) study of
 
 ## Related Claims
 - [Hands-on labs produce earlier and greater group cohesion than remote or simulated labs](hands-on-labs-greater-group-cohesion.md) — related
-- [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) — related
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](physical-experience-enhances-science-learning.md) — related
 - [A mixed-reality holo.lab setting improves undergraduate students' gain in conceptual understanding of heat transfer and thermal conduction, with a small adjusted effect](mr-hololab-improves-heat-conduction-conceptual-gain.md) — related
 - [Remote-lab students recognize nonidealities in data more often than hands-on-lab students, while simulation students focus more on their learning process](lab-format-differences-lindsay-good.md) — related
 - [Empirical studies show online labs produce equal or greater content-knowledge gains than hands-on labs, with no meaningful difference in inquiry skills](online-labs-equal-or-greater-gains-brinson.md) — related

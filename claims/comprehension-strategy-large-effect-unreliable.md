@@ -43,8 +43,9 @@ Review by Scammacca et al. of comprehension strategy interventions for students 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [ITS evaluation results depend strongly on test type: effects are large on locally developed tests (ES = 0.73) and small on standardized tests (ES = 0.13)](test-type-moderates-its-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Fluency interventions for older students show very small effects on rate and accuracy and virtually no effect on standardized comprehension](fluency-small-effects-older-readers.md) — related
 - [World of Words produced a statistically significant medium effect on a comprehension composite measure (effect size 0.54) after 12 weeks](world-of-words-comprehension-composite-significant.md) — related
 - [Word study intervention shows a moderate overall effect on word reading and comprehension for older struggling readers](word-study-moderate-effect-older-readers.md) — related

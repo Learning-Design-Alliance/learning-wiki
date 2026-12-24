@@ -64,8 +64,9 @@ Logistic regression on 25 unchanged nonphylogenetic exam questions found no sign
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Only three of seven phylogenetic final-exam questions showed significantly better performance in the intervention group, all requiring analysis or application of within-tree relationship interpretation](three-of-seven-phylo-questions-significant.md) — a narrower finding that bears on this claim
 - [Intervention students scored 57.8% full credit and 93.3% at or above 75% on a challenging high-stakes tree-construction exam item](high-stakes-tree-construction-performance.md) — related
 - [Most intervention students cited the new exercises as their most effective preparation for the phylogenetics lab, while 13% wanted more between-tree comparison practice](student-feedback-preparation-survey.md) — related

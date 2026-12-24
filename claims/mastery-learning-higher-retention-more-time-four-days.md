@@ -43,8 +43,9 @@ The article reports of its randomised experiment that "mastery students had sign
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one meta-analysis, mastery learning gains persisted about eight weeks after instruction, while a review of group-based mastery teaching in schools found a median retention effect of essentially zero](mastery-learning-gains-persist-at-follow-up.md) — the general claim this finding bears on, with the studies behind it
 - [Mastery Learning Almost Doubles Learning Time Four Chapters](mastery-learning-almost-doubles-learning-time-four-chapters.md)
 - [Most instructional strategies that promote higher original learning do not produce differentially better retention, though mastery conditions retained an advantage at interval end](instructional-strategies-little-retention-benefit.md) — related
 - [Seventh graders under mastery conditions learn more items per hour than classmates under nonmastery conditions](mastery-learning-more-items-per-hour-sailing-seventh-grade.md) — related

@@ -35,7 +35,7 @@ sources:
 # Character Education
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 35 claims (25 for, 9 mixed, 1 against) · 26 studies (10 causal, 5 quant-synthesis, 5 theoretical, 3 associational, 2 review, 1 qualitative), `q1`–`q4` · 9 of 26 report an effect size · 32 claims rest on one study
+> **Evidence** · 36 claims (25 for, 10 mixed, 1 against) · 27 studies (10 causal, 5 quant-synthesis, 5 theoretical, 3 review, 3 associational, 1 qualitative), `q1`–`q4` · 9 of 27 report an effect size · 33 claims rest on one study
 
 ## Conditional relationship
 
@@ -125,6 +125,9 @@ Learners, programmes and outcomes differ across these claims (US elementary scho
 
 - *Do schoolwide character-education programmes change students' behaviour, and do they also move knowledge, attitudes, values and achievement?* [Positive Action has positive effects on elementary school students' behavior, with a WWC domain average effect size of 0.51 and an improvement index of +19 percentile points](../claims/positive-action-positive-effects-behavior.md) [+M]
 - *Does community-based or service learning change civic commitment, attitudes and self-reported growth?* [Service-learning is reported to improve students' self-efficacy, self-esteem and social responsibility, but controlled school studies give mixed and often unreliable results](../claims/service-learning-improves-civic-and-personal-outcomes.md) [+W]
+- *Does teaching students to resolve conflicts improve how they handle them?* [Across 23 Turkish studies with control groups, students given conflict resolution, peace education or peer mediation programs scored much higher on conflict resolution scales (Hedges' g = 1.256)](../claims/cre-pe-pm-large-overall-effect-conflict-resolution-skills.md) [+W]
+- *Does working through moral or ethical problems improve learners' moral reasoning?* [A review cites a meta-analysis of 55 studies finding that dilemma discussion has a moderate effect on moral education](../claims/dilemma-discussion-meta-analysis-moderate-effect.md) [+W]
+- *Do moral stories and exemplars change how learners behave?* [Evidence for a direct socialization effect of classic stories on children's moral behavior is weak and inconsistent](../claims/classic-stories-weak-inconsistent-moral-behavior-effects.md) [~W]
 
 ## Further evidence, not yet read against this model
 

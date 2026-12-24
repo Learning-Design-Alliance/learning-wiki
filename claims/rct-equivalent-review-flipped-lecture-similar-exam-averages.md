@@ -43,8 +43,11 @@ Prospective randomized controlled trial: 42 second-year Doctor of Physical Thera
 
 ## Discussion
 
-
 ## Related Claims
+
+- [When both versions of a biology course use active learning, a flipped class gives no higher learning gains than a nonflipped one](active-learning-not-flipping-drives-gains.md) — the general claim this finding bears on, with the studies behind it
+
+- [In a low-certainty meta-analysis of 44 studies with very high heterogeneity (I² = 98%), undergraduate health professional students in flipped classes score higher than those in traditional classes (SMD = 0.57)](flipped-classroom-improves-academic-performance-hpe.md) — the general claim this finding bears on, with the studies behind it
 - [No significant interaction between class format and repeated review on exam scores](no-format-review-interaction-exam-scores.md) — possibly the same claim (merge candidate)
 - [Students scored about a letter grade higher on exam questions linked to review or quiz questions than on unreviewed questions, except on the first exam](repeated-review-raises-exam-scores-letter-grade.md) — related
 - [Cohorts given more review questions scored higher on exams than earlier cohorts taught in the same class format](additional-review-questions-raise-scores-within-format.md) — related

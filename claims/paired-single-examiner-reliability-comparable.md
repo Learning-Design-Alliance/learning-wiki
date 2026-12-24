@@ -43,8 +43,9 @@ Classical Test Theory analysis of the mock assessment: Cronbach's alpha was 0.99
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adding tasks raises score reliability markedly and regularly, while adding raters yields irregular gains depending on the rater-to-score reliability ratio](claim-adding-tasks-raises-score-reliability-more-than-raters.md) — the general claim this finding bears on, with the studies behind it
 - [Score variability across examiner pairs is lower than variability across individual examiners in a mock clinical assessment](paired-examiners-lower-score-variability.md) — related
 - [Inter-assessor agreement on OSCE scores is substantial, with a pooled intraclass correlation coefficient of 0.77](pt-osce-icc-assessors-substantial.md) — related
 - [Simulation-based assessment scoring shows strong inter-rater reliability (ICC 0.77–0.84) and internal consistency (Cronbach's alpha 0.83) across raters and scenarios](hfscoring-reliability-icc-alpha.md) — related

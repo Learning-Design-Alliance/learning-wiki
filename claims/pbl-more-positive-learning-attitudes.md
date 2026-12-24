@@ -62,8 +62,9 @@ Summary result line from the Results section of the same survey: motivation favo
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student-centered, problem-driven learning has a small, positive, heterogeneous effect on students' motivation compared to teacher-centered instruction (d = 0.498)](problem-driven-learning-small-positive-effect-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Students are more satisfied with PBL than traditional lectures and expect better future learning outcomes from it (both P<.001)](pbl-higher-satisfaction-future-outcome.md) — related
 - [Meta-analytic effects of PBL on expectancy-value constructs: self-efficacy/control d = 0.403, task value d = 0.587, attitude toward learning d = 0.240](pbl-meta-analysis-expectancy-value-effects.md) — related
 - [Students rate skills gained from PBL much higher than from lectures (total skill score 47.2 vs 33.0, t = 20.9, P<.001)](pbl-higher-rated-skills-total-score.md) — related

@@ -41,6 +41,30 @@
         [
           "dialogic-reading-small-evidence-base-disabilities",
           "~"
+        ],
+        [
+          "bs-training-cdi-expressive-gain",
+          "+"
+        ],
+        [
+          "adr-effective-language-early-literacy-low-ses-kindergarteners",
+          "+"
+        ],
+        [
+          "link-prepost-vocabulary-gains-spanish-english",
+          "~"
+        ],
+        [
+          "posttest-between-group-expressive-significant-receptive-null",
+          "~"
+        ],
+        [
+          "adr-treatment-intensity-moderates-language-literacy-outcomes",
+          "~"
+        ],
+        [
+          "comparable-vocabulary-gains-across-storytelling-conditions",
+          "-"
         ]
       ]
     },

@@ -43,7 +43,7 @@ Based on the synthesis, the review recommends that a virtual productivity app im
 ## Claims
 
 - [Publicly displayed badges signal progress and past achievements and produce inner satisfaction in earners](../claims/badges-public-display-inner-satisfaction.md) [+W]
-- [Gamification improves student intrinsic motivation in the majority of reviewed studies](../claims/gamification-improves-intrinsic-motivation-review.md) [+W]
+- [In a review's highest-rated studies, all seven that addressed it found that gamification improves intrinsic motivation](../claims/gamification-improves-intrinsic-motivation-review.md) [+W]
 - [Task completion rate was higher on gamified platforms than in the non-gamified condition](../claims/gamified-higher-task-completion-rate.md) [+W]
 - [Leaderboards increased student motivation but demotivated some students who could not reach high ranks](../claims/leaderboards-mixed-motivation-effects.md) [~W]
 - [A points system alone had no significant effect on outcomes in two of three studies that used only points](../claims/points-alone-no-significant-effect.md) [~W]

@@ -43,7 +43,7 @@ The article recommends that L2 writing teachers adopt the techniques it tested: 
 ## Claims
 
 - [Collaborative pre-task planning produces better essay structural organization and clarity than individual planning](../claims/collaborative-planning-beats-individual-planning.md) [+W]
-- [Pre-task planning, whether individual or collaborative, with or without teacher feedback, improves structural organization and clarity of argumentative essays relative to no planning](../claims/pre-task-planning-improves-essay-organization.md) [+W]
+- [In one randomised study of 120 Iranian EFL learners, writing scores differed greatly across four kinds of pre-task planning and no planning](../claims/pre-task-planning-improves-essay-organization.md) [+W]
 - [Feedback-mediated planning groups (FMIP and FMCP) outperform non-feedback planning groups, and do not differ significantly from each other](../claims/teacher-feedback-during-planning-boosts-essay-quality.md) [+W]
 - [Pretest scores strongly predict posttest essay performance in the planning experiment](../claims/pretest-covariate-strong-effect-essay-posttest.md) [+W]
 

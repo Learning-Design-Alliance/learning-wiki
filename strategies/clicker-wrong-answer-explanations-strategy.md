@@ -41,7 +41,7 @@ In the mathematical sensemaking large lecture, the instructors use peer-instruct
 
 ## Claims
 
-- [Peer Discussion Improves Conceptual Understanding](../claims/peer-discussion-improves-conceptual-understanding.md) [+M]
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](../claims/peer-discussion-improves-conceptual-understanding.md) [+M]
 - [Students in mathematical sensemaking sections used calculation-concept crossover approaches more and generated more correct solutions than control students on three crossover assessment items](../claims/ms-instruction-more-crossover-and-correct-solutions.md) [+W]
 - [End-of-course epistemological views toward problem-solving coherence predicted crossover approach use but did not fully account for MS–CTRL differences](../claims/epistemological-views-predict-crossover-use-partially.md) [+W]
 - [Teachers' tendency to seek coherence between their intuitions and known correct answers was a key epistemological resource enabling their progress](../claims/coherence-seeking-epistemological-resource.md) [+W]

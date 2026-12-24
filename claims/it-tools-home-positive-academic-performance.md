@@ -43,7 +43,8 @@ Regression analysis in the cross-sectional study; computer-and-internet coeffici
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a large randomised evaluation in Peru, giving pupils many more laptops has no measurable effect on mathematics or language scores](olpc-randomized-hardware-null-no-score-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Dietary diversity score is a significant positive predictor of academic performance in mathematics and French among Moroccan adolescents](dds-significant-predictor-academic-performance-moroccan-adolescents.md) — related
 - [Most Digital Café participants had home Internet but no one to help with everyday computer learning needs](cafe-participants-home-internet-no-help.md) — related

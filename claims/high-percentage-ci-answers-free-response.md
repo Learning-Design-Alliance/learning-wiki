@@ -41,6 +41,18 @@ Results section, Problem 1 part (c), where students chose the correct answer but
 
 > "We saw a relatively high percentage of CI answers (often higher than in this problem) across many problems in our study, which prompted a further study on the effect of problem format on students' answers."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Can a learner get the right answer without understanding why, so that answer-only scoring misses it?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (2 associational, 1 causal), `q1`–`q2`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Beth Thacker 2014](https://doi.org/10.48550/arxiv.1401.2888) | q2 · associational · r1 | i? | this claim |
+| [Beth Thacker 2013](https://doi.org/10.48550/arxiv.1312.6004) | q2 · causal · r2 | i? | [On an energy-conservation problem that asked for reasoning, a large share of introductory ](correct-choice-incorrect-explanation-common-in-fr-formats.md) (supports) |
+| [Abid H. Mujtaba 2016](https://doi.org/10.48550/arxiv.1611.06583) | q1 · associational · r1 | i? | [In one class, 11 of the 16 students who computed a resistor network correctly could not ju](computation-without-conceptual-understanding.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

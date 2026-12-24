@@ -44,8 +44,9 @@ Simulation of 1000 students learning one KC across 100 trials, with data generat
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Individualized Knowledge Tracing parameters fit student data significantly better and change mastery-learning practice decisions for many students](individualized-kt-parameters-change-practice-decisions.md) — the general claim this finding bears on, with the studies behind it
 - [Adding a Prior Error Valence (PEV) feature to a population-parameter model reduces systematic mastery-timing error in simulation](pev-reduces-simulation-mastery-error.md) — related
 - [EPFA estimates fewer trials to mastery for above-average students and more trials for below-average students relative to standard PFA](epfa-mastery-trials-by-student-level.md) — related
 - [Standard knowledge tracing models in use do not allow individual learning rates or individualized initial knowledge](standard-knowledge-tracing-lacks-individualization.md) — a broader claim this one bears on

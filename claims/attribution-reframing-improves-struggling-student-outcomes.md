@@ -44,8 +44,9 @@ Narrative review attribution: the article reports Hamm et al. (2020) studied att
 
 ## Discussion
 
-
 ## Related Claims
-- [Belonging Interventions Improve Outcomes](belonging-interventions-improve-outcomes.md) — related
-- [Goal-setting interventions with action plans and public commitment improved academic performance (review-reported)](goal-setting-intervention-academic-performance-gains.md) — related
+
+- [Attribution retraining and growth mind-set instruction improve perceived control, emotions, persistence, and academic performance](attribution-retraining-growth-mindset-benefits.md) — the general claim this finding bears on, with the studies behind it
+- [Brief belonging interventions raise grades or first-year completion among college students from groups that have historically progressed at lower rates, where the college gives them opportunities to belong](belonging-interventions-improve-outcomes.md) — related
+- [Goal-setting interventions with action plans and public commitment improved academic performance (review-reported)](goal-setting-intervention-boosts-ects-credits.md) — related
 - [Utility-value interventions enhance perceived utility value, engagement, performance, and persistence in introductory college science courses](uvi-improve-engagement-performance-persistence.md) — related

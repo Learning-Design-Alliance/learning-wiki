@@ -43,8 +43,9 @@ The review reports, citing Vamadevan and colleagues, a randomized trial in which
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Haptic simulator trials more frequently show superior accuracy outcomes when force-feedback and structured guidance are included](haptic-simulator-force-feedback-accuracy-gains.md) — the general claim this finding bears on, with the studies behind it
 
 - [Several included studies found no significant difference between haptic VR and conventional dental training, rather than an advantage for VR](ir-dental-equivalence-mixed-findings.md) — related
 - [VR-enhanced basic robotic skills training sometimes required more training repetitions than conventional training to reach equivalent proficiency](vr-training-more-repetitions-to-proficiency.md) — related

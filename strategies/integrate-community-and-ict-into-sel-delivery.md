@@ -39,7 +39,7 @@ The article recommends redesigning SEL delivery where its moderator analyses sho
 ## Claims
 
 - [Publication type, number of participants, and school level of children moderate the overall effects of universal school-based SEL programs in Japan](../claims/japanese-sel-moderators-publication-type-participants-school-level.md) [+M]
-- [Program and delivery characteristics moderate SEL effects: implementation quality, duration, skill practice, and delivery agent](../claims/sel-effects-moderators-implementation-delivery.md) [+M]
+- [In a meta-analysis of secondary-school SEL programmes, duration, insight building, practice and whole-staff involvement are associated with larger effects](../claims/sel-effects-moderators-implementation-delivery.md) [+M]
 - [Mindfulness-based SEL effects on preschool mental health are larger for boys, older children, and children with low baseline mental health](../claims/mindfulness-sel-heterogeneous-mental-health-effects.md) [+W]
 - [Example-based instructional activities yield larger effects when delivered jointly by ICT and teachers than by teachers alone](../claims/examples-joint-ict-teacher-delivery-larger-effects.md) [+W]
 - [In a review of school meditation, well-being effects were more often significant in programmes that were longer, practised more than once a day, teacher-led or for senior students](../claims/meditation-programme-characteristics-moderators.md) [+M]

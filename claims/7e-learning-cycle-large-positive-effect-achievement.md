@@ -43,7 +43,8 @@ Meta-analysis of 35 effect sizes from 24 experimental or quasi-experimental stud
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The 5E and related instructional models significantly improve pre-K–12 science achievement (g = 0.82)](5e-model-improves-science-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Most individual 7E effect sizes were positive, but three were negative, with effect sizes ranging from -.473 to 3.953](7e-effect-sizes-wide-range-three-negative.md) — related
 - [Publication bias does not explain the significant positive outcomes of the 7E learning cycle in this meta-analysis](7e-meta-analysis-no-publication-bias.md) — related

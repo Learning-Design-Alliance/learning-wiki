@@ -64,7 +64,7 @@ Gender heterogeneity results (Table 6) from the same trial: differences by gende
 
 
 ## Related Claims
-- [Checking automated feedback improves instructors’ uptake of student contributions by about 13% (TOT) with a 7% intent-to-treat effect](automated-feedback-improves-teacher-uptake.md) — related
+- [Automated feedback emails raise instructors' uptake of student contributions slightly, by about 7% of the control mean](automated-feedback-improves-teacher-uptake.md) — related
 - [Weekly email reminders roughly quadruple instructors’ likelihood of checking automated feedback in an online course](email-reminders-increase-checking-automated-teacher-feedback.md) — related
 - [Feedback-driven uptake gains are driven by increased questioning, not repetition or reduced talk time](uptake-gains-driven-by-questioning-not-repetition.md) — related
 - [Automated post-session feedback on talk moves increased volunteer tutors' eliciting of learner ideas, uptake of learner contributions, and learner reasoning by 8–15% in small-group SAT tutoring](tutor-feedback-raises-eliciting-uptake-reasoning.md) — related

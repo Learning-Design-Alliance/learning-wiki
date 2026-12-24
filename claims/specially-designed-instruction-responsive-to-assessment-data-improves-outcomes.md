@@ -67,13 +67,14 @@ The brief asserts, citing four studies (Al Otaiba et al., 2014; Hurwitz et al., 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Learning Disabilities and Developmental Differences](../learner-variables/learning-disabilities.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Curriculum-based measurement progress monitoring is associated with improved academic outcomes when used by classroom teachers](cbm-progress-monitoring-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Self-determination skills instruction for students with disabilities increases self-determination on some measures but not others](self-determination-instruction-improves-outcomes.md) — related
-- [Self Monitoring Improves On Task Behavior](self-monitoring-improves-on-task-behavior.md) — related
+- [In small single-case studies, self-monitoring prompted by an app or vibrating device improves the on-task behaviour of school students, many of them with or at risk for disabilities](self-monitoring-improves-on-task-behavior.md) — related
 - [A state funding report's research review, citing earlier studies, states that inclusive preschool special education benefits students with and without disabilities and that effective early education reduces later special education identification](inclusive-preschool-benefits-reduced-identification.md) — related
 - [All six seventh-grade students with learning disabilities scored higher on weekly mathematics vocabulary tests under the concept model than under the definition/sentence-writing model](concept-model-beats-definition-model-vocabulary-ld.md) — a narrower finding that bears on this claim
 - [Functional life skills development programs show potentially positive effects on independent living, with a small evidence base](functional-life-skills-independent-living-potentially-positive.md) — related

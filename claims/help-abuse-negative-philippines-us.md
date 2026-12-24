@@ -43,8 +43,9 @@ Forward-selection regression models built per site on log-derived features predi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students frequently used on-demand help ineffectively, and raw help frequency correlated negatively with learning gains](ineffective-help-seeking-log-data-findings.md) — the general claim this finding bears on, with the studies behind it
 - [Students at all three international sites showed significant pre-test to post-test learning gains with the Scatterplot Tutor](cross-cultural-tutor-learning-gains-all-sites.md) — related
 - [Help-seeking skill models built from ITS practice data were not transferable across Costa Rican, Philippine, and US contexts (reported by Ogan et al., 2014)](help-seeking-models-not-transferable-across-cultures.md) — related
 - [Each site's help-seeking model predicted learning in its own data, with widely differing fit (Costa Rica r=0.462, U.S. r=0.350, Philippines r=0.126)](site-specific-help-seeking-model-fit.md) — related

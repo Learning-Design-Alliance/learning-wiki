@@ -46,6 +46,8 @@ Between-group comparison (Table 7) across all three year cohorts. "Statistically
 Problems in the article itself, found on checking this page against it: Several printed statistics cannot be right: baseline attitudes F(1, 439) = 12.2 with p = 0.632 (that F gives p < 0.001, so the groups may have differed at pre-test) and Year 2 affective F(1, 135) = 1.8 with p < 0.001; the groups (258 + 221 = 479) do not add to N = 474. The cognitive results are not affected.
 
 ## Related Claims
+
+- [The review reports that students learning with serious games often perform better on content knowledge assessments than those in traditional settings](serious-games-better-content-knowledge-than-traditional.md) — the general claim this finding bears on, with the studies behind it
 - [Post-primary students taught with non-digital GBL showed a statistically significant pre-to-post knowledge improvement with a large effect size (d = 0.87), while the control group showed none](gbl-astronomy-cognitive-gain-large-effect.md) — related
 - [Both lecture and game groups improved reasoning scores pre- to post-intervention, with a significantly larger gain in the game group](gbl-prepost-gain-larger-than-lecture.md) — related
 - [Both CBL and GBL in a virtual flipped classroom produce significant within-group knowledge gains over time](cbl-gbl-virtual-flipped-significant-gains.md) — related

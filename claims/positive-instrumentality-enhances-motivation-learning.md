@@ -64,5 +64,5 @@ The review reports, citing Lens et al. (in press), a study finding that high per
 
 
 ## Related Claims
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [In one study of Grade 11 and 12 students, seeing schoolwork as important for the future went with higher motivation only among those with a positive attitude toward their personal future, and with lower motivation among those with a negative outlook](instrumentality-future-attitude-interaction.md) — a narrower finding that bears on this claim

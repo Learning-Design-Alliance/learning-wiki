@@ -43,6 +43,21 @@ Exploratory cross-tabulation (visualized as a heatmap in Fig. 1) of regulatory a
 
 > "students with limited awareness of institutional regulations are frequently unable to assess whether their use of GenAI tools is rule-compliant. However, the results also show that awareness does not automatically lead to actionable clarity."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Are students and staff clear about which uses of AI are allowed?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (3 qualitative, 2 associational, 1 review), `q2`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Lasse Bischof 2026](https://doi.org/10.48550/arxiv.2606.12436) | q2 · associational · r1 | i? | this claim |
+| [Martin Lnenicka and Petr Coufal 2026](https://doi.org/10.1186/s40594-026-00637-8) | q2 · associational · r1 | i? | [Perceived clarity of AI rules is significantly dependent on discipline, with the most rest](rule-clarity-depends-on-discipline.md) (qualifies) |
+| [Fawns 2026](https://doi.org/10.1007/s10734-026-01730-1) | q2 · qualitative · r3 | i? | [Students at the same university interpreted and responded to GenAI policy in markedly diff](divergent-student-responses-genai-policy.md) (supports) |
+| [Dabkowski 2026](https://doi.org/10.1007/s40979-026-00220-2) | q2 · qualitative · r3 | i? | [Nursing academics report limited, unclear and inconsistently applied institutional guidanc](nursing-academics-report-genai-policy-ambiguity.md) (supports) |
+| [Perkins 2026](https://doi.org/10.48550/arxiv.2606.26729) | q2 · qualitative · r3 | i? | [Unclear policy, workload pressure, and lack of mechanisms to monitor student AI use underm](aias-implementation-facilitating-conditions.md) (supports) |
+| [Qusay H. Mahmoud 2026](https://doi.org/10.48550/arxiv.2609.29473) | q2 · review · r2 | i? | [Assessment validity is a deeper problem than AI-output detection, and disallowed use clust](assessment-validity-over-detection.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

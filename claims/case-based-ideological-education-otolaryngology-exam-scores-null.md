@@ -63,8 +63,9 @@ Same two-class comparison: the case-based class "slightly outperformed the contr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one college biology class, students scored higher on exam questions about topics taught with case studies than about topics taught with lectures and reading](case-based-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [A medical class taught otolaryngology with cases integrating ideological and political content had higher process evaluation scores than a class taught by lecture](case-based-ideological-education-otolaryngology-process-scores.md) — related
 - [Medical students taught otolaryngology with cases integrating ideological and political content report satisfaction more often than students taught by lecture](case-based-ideological-education-otolaryngology-satisfaction.md) — related
 - [University students using MOODLE for ideological and political education scored higher on a knowledge test after one month than students using no digital technologies](moodle-group-higher-political-education-test-score-one-month.md) — related

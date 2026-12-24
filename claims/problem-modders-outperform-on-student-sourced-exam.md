@@ -62,8 +62,9 @@ Baseline comparison in the same Fall 2014 study: a two-tailed t-test on Exam 1, 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Problem posing interventions show a large positive effect on problem-solving skill outcomes (mean Hedges' g = 0.83)](problem-posing-positive-effect-skill-based.md) — the general claim this finding bears on, with the studies behind it
 - [Problem modifiers scored about 90% versus about 58% for the rest of the class on Angular Momentum final-exam problems](angular-momentum-modders-versus-class.md) — related
 - [Final exam performance in the learner-controlled section did not differ statistically significantly from prior sections that used required weekly problem sets.](learner-controlled-homework-comparable-exam-performance.md) — related
 - [Informal interviews indicated that problem modifiers showed deep understanding and transfer to novel difficult scenarios](problem-modding-transfer-interviews.md) — related

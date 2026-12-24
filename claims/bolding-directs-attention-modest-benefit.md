@@ -51,5 +51,5 @@ Experiment 4 within-subjects comparison in the extended-study condition only: bo
 - [Retrieval practice beat concept mapping and imagery strategies in experiments one review reports, but a pre-registered repeat found no reliable difference from concept mapping once concept mappers had equal time to memorise](retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) — a broader claim this one bears on
 - [Pretesting before study enhances posttest recall of tested content compared to extended study time, even when pretest answers are unsuccessful](pretesting-enhances-retention-over-extended-study.md) — related
 - [The pretesting effect persists when attention to key content is equated by italicizing tested sentences in both conditions](pretesting-effect-persists-with-italicized-attention-control.md) — related
-- [Pretesting enhances learning](pretesting-enhances-learning.md) — a broader claim this one bears on
+- [Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong](pretesting-enhances-learning.md) — a broader claim this one bears on
 - [Pretesting does not impair retention of untested items, though effects on untested items vary across experiments](pretesting-no-cost-to-untested-items.md) — related

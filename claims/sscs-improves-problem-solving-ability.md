@@ -44,8 +44,9 @@ Quasi-experimental non-equivalent control group study of 129 high school student
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching problem-solving strategies shows positive effects, with larger ranges for reflection on problem solving than for multiple-strategy instruction](problem-solving-strategies-positive-effects.md) — the general claim this finding bears on, with the studies behind it
 - [High school students taught with the SSCS model show higher mathematical self-efficacy than students taught conventionally, with a small effect](sscs-improves-self-efficacy.md) — related
 - [The RME approach produced significantly better arithmetic problem-solving gains than traditional teaching (Cohen's d = 0.25)](rme-improves-problem-solving-gain.md) — related
 - [Physics students taught with the Inquiry Training model based on JITT show higher problem-solving ability than students taught with cooperative learning in General Physics II](it-jitt-higher-problem-solving-than-cooperative.md) — related

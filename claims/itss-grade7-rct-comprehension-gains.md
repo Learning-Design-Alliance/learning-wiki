@@ -41,8 +41,9 @@ Cluster randomized controlled trial in 25 rural and suburban middle schools; 59 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Text structure instruction improves students' expository reading comprehension on proximal measures (average weighted g = 0.57)](tsi-improves-proximal-expository-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [In the grades 4-5 cluster RCT, ITSS produced statistically significant positive effects on all six comprehension outcomes (average effect size 0.24)](itss-grade45-rct-comprehension-gains.md) — related
 - [ITSS has positive effects on reading comprehension, based on two studies meeting WWC standards covering 6,724 students](itss-positive-effects-comprehension.md) — a broader claim this one bears on
 - [Disciplinary Literacy Instruction Improves Comprehension](disciplinary-literacy-instruction-improves-comprehension.md) — related

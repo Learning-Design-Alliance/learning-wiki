@@ -63,8 +63,11 @@ Item-type analysis in the same study: no significant difference on short-answer 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [TBL outperforms lecture-based learning on short-term cognitive outcomes such as theoretical exam performance](tbl-superior-lecture-short-term-cognitive.md) — the general claim this finding bears on, with the studies behind it
+
+- [TBL students achieve significantly higher post-test final scores than LBL students in medical education](tbl-higher-post-test-scores-than-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [Nursing students' self-reported problem-solving ability in high-risk pregnancy nursing rose more with TBL than with instructor-centered lectures](tbl-improves-problem-solving-high-risk-pregnancy.md) — related
 - [Blended learning (flipped classroom with team-based learning) improved nursing students' knowledge more than traditional lectures in a public healthcare course](fc-tbl-improved-knowledge-nursing.md) — related
 - [The FC with TBL blended learning group showed a much larger improvement in problem-solving ability than the traditional lecture group](fc-tbl-improved-problem-solving.md) — related

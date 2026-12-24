@@ -64,6 +64,8 @@ One-way ANOVA comparing the two conditions after the study found the experimenta
 Problems in the article itself, found on checking this page against it: The article prints "d = .83" and "d = .089", but both equal partial eta squared from their own F ratios (123.72/(123.72+26) and 2.85/(2.85+29)); they are not Cohen's d.
 
 ## Related Claims
+
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
 - [At post-test, the multiple intelligences group significantly outperformed the traditionally instructed control group on the writing test](mi-group-outperformed-control-post-test-writing.md) — related
 - [Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [Saudi EFL undergraduates in a section taught with a structured AI-supported writing workflow scored much higher on posttest writing than those in a traditionally taught section](structured-ai-workflow-writing-gains-efl.md) — related

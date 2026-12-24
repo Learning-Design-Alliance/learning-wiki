@@ -62,8 +62,9 @@ Questionnaire survey on learning methods within the trial: TBL students "employe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [TBL requires more student preparation time than LBL](tbl-requires-more-preparation-time-than-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [Time spent in self-learning increases significantly during the M-TBL flipped-classroom course, higher after the second and third cases than at pre-test](mtbl-flipped-increases-self-learning-time.md) — related
 - [Flipped classroom students spent more time preparing before class but less time reviewing after class than lecture students](flipped-classroom-shifts-study-time-pre-post.md) — reports the opposite
 - [Students in the combined flipped classroom + PBL group spent significantly more preparation time than lecture-based students (172 ± 33 min vs 108 ± 15 min)](flipped-pbl-increases-preparation-time-burden.md) — related

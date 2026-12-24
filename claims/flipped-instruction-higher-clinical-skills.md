@@ -63,8 +63,9 @@ In the same evaluation data, housestaff potential ratings were 4.5 ± 0.5 online
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Blended learning shows an upper-medium positive effect on student performance compared to online learning (SMD = 0.611)](bl-outperforms-ol-meta-analytic-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Neurology residents taught with an ADDIE-based flipped classroom scored significantly higher on theoretical knowledge and clinical skills assessments than residents taught with traditional PBL/CBL/LBL methods](addie-flipped-classroom-higher-theory-skill-scores-neurology-residents.md) — related
 - [The ADDIE-based flipped classroom group outperformed the traditional-teaching group on all seven Mini-CEX clinical competence domains](addie-flipped-classroom-mini-cex-all-domains-neurology-residents.md) — related
 - [Flipped classroom residents report higher perceived teaching effectiveness in clinical skills, learning interest, self-learning, problem-solving, and team collaboration, but not theoretical knowledge](fc-higher-perceived-effectiveness-domains.md) — related

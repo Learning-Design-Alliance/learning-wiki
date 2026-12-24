@@ -61,7 +61,7 @@ The report describes early research on the two-generation approach, quoting a 20
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do peers in the same situation and mentors around adult learners help them develop skills, persist and get through transitions?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (2 qualitative, 1 theoretical, 1 design), `q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do peers in the same situation and mentors around adult learners help them develop skills, persist and get through transitions?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **5 distinct studies** (3 qualitative, 1 theoretical, 1 design), `q2`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -69,6 +69,7 @@ The report describes early research on the two-generation approach, quoting a 20
 | [supports-used-1](https://doi.org/10.51388/20.500.12265/185) | q2 · qualitative · r? | i? | [People and connections were the most-used learning transition supports among HSE participa](people-connections-top-transition-support.md) (supports); [HSE learners and workers most wanted more information, skills translation services, job tr](top-wanted-transition-supports.md) (supports) |
 | [Bria Carter 2024](https://doi.org/10.51388/20.500.12265/219) | q2 · qualitative · r3 | i? | [Participants report career transitions, certifications, networking gains, financial and so](tech-program-accomplishments-gains.md) (supports) |
 | [Darder 2015](https://doi.org/10.7821/naer.2015.4.110) | q2 · design · r2 | i? | [Relying on the student-tutor relationship alone is judged sufficient but not advisable in ](virtual-communities-counter-supervision-isolation.md) (supports) |
+| [Williams 2017](https://doi.org/10.1187/cbe.17-01-0021) | q2 · qualitative · r3 | i? | [Some URM PhD students who lacked stable support early in graduate school described their d](coaching-group-community-of-support.md) (qualifies); [Coaching support was not always perceived as needed or accessible: some students relied on](coaching-support-not-always-accessible.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -78,6 +79,6 @@ The report describes early research on the two-generation approach, quoting a 20
 - [Strengthening the student-educator relationship can contribute positively to marginalised students' self-efficacy and sense of belonging in higher education](student-educator-relationship-builds-self-efficacy-and-belonging.md) — related
 - [Many practices in adult literacy programs violate principles of learning for adults, including short-timeframe funding, isolated individualized learning, ignored learner experience, and non-meaningful materials](adult-literacy-programs-violate-adult-learning-principles.md) — related
 - [Students with belonging, purpose, collaboration, goal-setting, and perseverance skills alongside academic knowledge are more likely to reach their full potential](sel-skills-plus-academics-full-potential.md) — a broader claim this one bears on
-- [Belonging Interventions Improve Outcomes](belonging-interventions-improve-outcomes.md) — related
+- [Brief belonging interventions raise grades or first-year completion among college students from groups that have historically progressed at lower rates, where the college gives them opportunities to belong](belonging-interventions-improve-outcomes.md) — related
 - [People and connections were the most-used learning transition supports among HSE participant-advisors](people-connections-top-transition-support.md) — related
 - [Relying on the student-tutor relationship alone is judged sufficient but not advisable in online research supervision: students need contact with peers, which virtual communities make easier, to counter loneliness](virtual-communities-counter-supervision-isolation.md) — related

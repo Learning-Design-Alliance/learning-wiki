@@ -43,8 +43,9 @@ Pilot in which Year 4 or Year 5 was randomly chosen within each of six primary s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Physically active lessons produce a small, significant improvement in overall educational outcomes (academic achievement)](active-lessons-small-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Exploratory sub-group analyses suggested PAL worked better for girls than boys in literacy and numeracy, with small effects](pal-gender-subgroup-girls-benefit.md) — related
 - [The PAL pilot's secondary outcome showed a non-significant negative effect on attitude towards school](pal-pilot-attitude-school-null-negative.md) — related
 - [Literacy Octopus: sending schools research summaries and evidence-based literacy materials made no reliable difference to Key Stage 2 English (0.01)](passive-dissemination-no-ks2-english-impact.md) — related

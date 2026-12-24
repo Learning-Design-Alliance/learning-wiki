@@ -62,8 +62,9 @@ Baseline comparison reported in the Participants section: no statistical differe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [BOPPPS teaching significantly improves final knowledge examination scores compared with LBL with a large effect (SMD 1.56)](boppps-improves-knowledge-examination-scores-vs-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [Interns rated the BOPPPS model higher than traditional teaching on course satisfaction, student–teacher interaction, and four self-evaluated abilities](boppps-higher-questionnaire-ratings-thoracic-surgery.md) — related
 - [In thoracic surgery teaching, the modified BOPPPS model produced significantly higher clinical imaging analysis ability scores than traditional BOPPPS (P = 0.021, Cohen's d = 0.79)](modified-boppps-higher-imaging-analysis-ability.md) — related
 - [BOPPPS-flipped classroom reform is linked to significantly higher regular academic grades in pediatric dentistry than traditional instruction](boppps-flipped-higher-regular-grades-pediatric-dentistry.md) — related

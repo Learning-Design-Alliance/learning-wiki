@@ -42,6 +42,25 @@ DIF analysis of 14 sittings of the MRCP(UK) Part 1 examination, testing 2773 que
 
 > "Across 2773 questions eight (0.29%) showed notable DIF after correcting for multiple comparisons: seven medium effects and one large effect."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*How many items in an established test work differently for equally able learners from different groups?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **10 distinct studies** (8 associational, 2 design), `q2`–`q3`, 1 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Hope D 2018](https://doi.org/10.1186/s12909-018-1143-0) | q3 · associational · r3 | i? | this claim |
+| MAP Growth Technical Report Spanish Addendum for 2024–2025 2026 | q2 · associational · r2 | i? | [Most Spanish test items show negligible differential item functioning across gender and Hi](spanish-dif-negligible-most-items.md) (supports); [DIF analyses indicate the vast majority of MAP Growth items show negligible differential i](map-growth-negligible-dif-gender-race-ethnicity.md) (supports) |
+| NWEA 2021 | q2 · design · r2 | i? | [DIF study finds most items in category A, with C DIF rare (~1%) except for the Native Engl](spanish-map-reading-dif-patterns.md) (qualifies) |
+| [Hillary Dawkins 2017](https://doi.org/10.1103/physrevphyseducres.13.020117) | q2 · associational · r2 | i? | [Mantel-Haenszel analysis flags three iCMA questions with significant male bias, all requir](male-bias-multidimensional-diagram-questions.md) (qualifies) |
+| [Dale Esther Dasari 2025](https://doi.org/10.1186/s12909-024-06540-6) | q2 · associational · r2 | i? | [At one medical school, 20% of anatomy, 15% of histology and 11% of physiology exam items f](dif-prevalence-three-preclinical-courses.md) (counts against) |
+| [Federer Meghan Rector 2016](https://doi.org/10.1187/cbe.14-01-0018) | q2 · associational · r3 | i0 | [Most ACORNS items showed no differential functioning by gender; males had slightly more di](dif-limited-to-prosimian-penguin-items.md) (supports) |
+| [Monteyne S. 2024](https://doi.org/10.1016/j.compedu.2024.105181) | q2 · design · r2 | i? | [A test of teachers' computational thinking knowledge gave no significant overall advantage](ctck-dif-dtf-results.md) (qualifies) |
+| [Traxler 2018](https://doi.org/10.1103/physrevphyseducres.14.010103) | q3 · associational · r2 | i? | [DIF analysis identifies eight FCI items with large differential item functioning in Sample](fci-dif-large-items-sample1.md) (counts against) |
+| [Wade Naylor 2026](https://doi.org/10.48550/arxiv.2609.12869) | q2 · associational · r2 | i? | [14 of 30 Force Concept Inventory items show high differential item functioning between US ](fci-14-of-30-items-high-dif-us-south-africa.md) (counts against) |
+| [Maria Martiniello 2008](https://doi.org/10.17763/haer.78.2.70783570r1111t32) | q3 · associational · r? | i? | [Some 2003 MCAS fourth-grade math word problems exhibited differential item functioning for](mcas-math-word-problems-dif-for-ells.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

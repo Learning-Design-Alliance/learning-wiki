@@ -42,6 +42,30 @@ Random-effect meta-analysis pooling all 31 included studies simultaneously (pool
 
 > "In relation to the overall effect, a signiﬁcant improvement in academic performance was noticed after physical activity interventions when compared with their respective controls."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does more physical activity at school raise achievement in maths, reading or other subjects?* This table gathers the studies behind this claim and the 16 narrower claims that bear on it: **15 distinct studies** (7 quant-synthesis, 5 causal, 2 review, 1 associational), `q2`–`q4`, 5 of 15 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Loturco 2022](https://doi.org/10.3390/educsci12020134) | q3 · quant-synthesis · r3 | i? | this claim |
+| [He Hongxue 2025](https://doi.org/10.3389/fpubh.2025.1651883) | q3 · quant-synthesis · r2 | i1 | [School-based physical activity significantly improves overall academic achievement (SMD = ](school-based-physical-activity-improves-overall-academic-achievement.md) (supports) |
+| [Sneck S. 2019](https://doi.org/10.1186/s12966-019-0866-6) | q3 · quant-synthesis · r3 | i1; i? | [School-based physical activity interventions show a small positive pooled effect on childr](school-pa-small-positive-effect-math-meta-analysis.md) (supports); [Across 29 controlled studies, positive overall effects of school-based PA on mathematics p](pa-interventions-45-percent-positive-math.md) (qualifies); [Children with lower baseline achievement, lower IQ or lower school engagement may benefit ](pa-math-benefits-low-baseline-learners.md) (qualifies) |
+| [Donnelly Joseph E. 2009](https://doi.org/10.1016/j.ypmed.2009.07.022) | q3 · causal · r2 | i? | [PAAC schools showed significantly greater academic achievement improvements than control s](paac-improves-academic-achievement.md) (supports) |
+| [Have Mona 2018](https://doi.org/10.1371/journal.pone.0208787) | q3 · causal · r2 | i1 | [Integrating task-relevant physical activity into math lessons for one school year improves](active-math-improves-math-achievement-rct.md) (supports) |
+| [Bedard Chloe 2019](https://doi.org/10.1371/journal.pone.0218633) | q3 · quant-synthesis · r3 | i1 | [Physically active classrooms produce a small improvement in academic performance compared ](active-classrooms-small-academic-gain.md) (supports) |
+| [Jensen 2026](https://doi.org/10.1007/s10648-026-10175-y) | q3 · causal · r2 | i? | [An 8-week basketball mathematics intervention improves fraction performance more than cont](basketball-mathematics-improves-fraction-performance.md) (supports) |
+| [Sember Vedrana 2020](https://doi.org/10.3389/fpubh.2020.00307) | q3 · quant-synthesis · r3 | i? | [Increased physical activity does not negatively affect academic performance, but academic ](pa-does-not-harm-academic-performance-not-sole-cause.md) (qualifies) |
+| [Marques 2017](https://doi.org/10.47197/retos.v0i31.53509) | q3 · review · r2 | i? | [Physical education or school-based physical activity is generally positively associated wi](pe-school-activity-positive-academic-association.md) (qualifies) |
+| [Vasilopoulos 2023](https://doi.org/10.1007/s10648-023-09760-2) | q3 · quant-synthesis · r3 | i0 | [Physical activity interventions in childhood show no overall benefit for executive functio](pa-interventions-no-overall-benefit-ef-achievement.md) (counts against) |
+| [Donnelly Joseph E. EDD 2017](https://doi.org/10.1016/j.ypmed.2017.02.006) | q4 · causal · r2 | i? | [A+PAAC physically active academic lessons produced no significant improvement in academic ](apaac-no-academic-achievement-effect-3-year-trial.md) (counts against) |
+| [Peiris D. L. I. H. K. 2022](https://doi.org/10.3390/ijerph19159479) | q3 · quant-synthesis · r3 | i? | [In-classroom physical activity breaks show no significant effect on primary school childre](icpab-no-effect-mathematics.md) (counts against) |
+| [Donnelly Joseph E. 2016](https://doi.org/10.1249/mss.0000000000000901) | q2 · review · r3 | i? | [Physical activity and physical education have a neutral effect on children's academic achi](pa-pe-neutral-academic-achievement-category-c.md) (counts against) |
+| [van den Berg V. 2019](https://doi.org/10.3390/ijerph16142452) | q3 · causal · r2 | i? | [Five weeks of integrated juggling-math lessons did not significantly improve multiplicatio](juggling-math-no-multiplication-effect.md) (counts against) |
+| [Howie Erin K. 2023](https://doi.org/10.1371/journal.pone.0294340) | q2 · associational · r2 | i? | [ECLS-K studies found no relationship between recess duration or frequency and reading or m](ecls-k-no-recess-achievement-relationship.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

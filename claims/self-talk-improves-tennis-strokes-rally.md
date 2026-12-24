@@ -65,6 +65,8 @@ Pairwise comparisons in the same repeated measures analysis reported the interve
 Problems in the article itself, found on checking this page against it: Printed p < 0.001 for the final serve and groundstroke group differences does not fit Table 1: the means and SDs with n = 25 per group give about t = 2.16 (p = .04) and t = 2.57 (p = .01).
 
 ## Related Claims
+
+- [Self-talk interventions improve performance on tasks, mostly in sport, by a medium amount on average](self-talk-improves-learning-and-performance.md) — the general claim this finding bears on, with the studies behind it
 - [The authors interpret the rally improvement as indirect evidence that instructional self-talk facilitates shifting of attention between sequential stimuli](self-talk-attention-shifting-interpretation.md) — related
 - [The self-talk intervention group achieved significantly better overall performance on the complex multi-stroke tennis rally than the control group](self-talk-improves-overall-rally-performance.md) — related
 - [Experts' complex movements are flexibly controlled via mental basic action concepts stored in long-term memory, as shown with tennis serves](bacs-long-term-memory-experts.md) — a broader claim this one bears on

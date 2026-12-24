@@ -46,7 +46,7 @@ Null result from the same quasi-experimental study (N=91): communication gains o
 
 
 ## Related Claims
-- [TBL improves some nursing core competencies (clinical competence, self-leadership, communication, self-directed learning) but effects on problem-solving and critical thinking are mixed across trials](tbl-competency-effects-mixed.md) — reports the opposite
+- [In a review of six studies, TBL was favoured over lectures on some competencies in one trial, while results for problem-solving were mixed](tbl-competency-effects-mixed.md) — reports the opposite
 - [More flipped classroom residents self-reported improved communication, problem-solving, information-retrieval and teamwork abilities than lecture-based residents](fc-residents-self-reported-learning-ability-gains.md) — related
 - [Nursing students' self-reported self-directed learning ability rose more with TBL than with instructor-centered lectures](tbl-improves-self-directed-learning-nursing.md) — related
 - [Nursing students' self-reported problem-solving ability in high-risk pregnancy nursing rose more with TBL than with instructor-centered lectures](tbl-improves-problem-solving-high-risk-pregnancy.md) — related

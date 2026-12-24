@@ -44,6 +44,7 @@ Enrollment and completion counts reported for the KIBEHMEDx MOOC launched Septem
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A discussion article on music education asserts that MOOC completion is typically under 10% and that embodied musical learning resists short video lectures and self-graded quizzes](moocs-low-completion-embodied-music-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Health sciences undergraduates who completed a MOOC achieved significantly higher academic performance in subjects related to the MOOC content](mooc-higher-academic-performance-related-subjects.md) — related

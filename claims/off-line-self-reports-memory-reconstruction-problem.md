@@ -44,8 +44,9 @@ Theoretical argument in the discussion section, citing Ericsson and Simon (1993)
 
 ## Discussion
 
-
 ## Related Claims
+
+- [When SRL is measured at a fine grain size (specific strategies), self-reports show low calibration with behavioral measures](fine-grained-srl-self-reports-low-calibration.md) — the general claim this finding bears on, with the studies behind it
 - [Interaction traces cannot establish answerability or justificatory dispossession because StudyChat does not elicit reconstruction and defense of reasoning](interaction-traces-cannot-establish-answerability.md) — related
 - [Questioning learners prompts and may distort retrospective self-reports of strategy use](prompting-effect-distorts-retrospective-self-reports.md) — possibly the same claim (merge candidate)
 - [Retrieval practice disrupted within-list order reconstruction of eight-item word lists, just as generation did](retrieval-practice-disrupts-within-list-order-reconstruction.md) — related

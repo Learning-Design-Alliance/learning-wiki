@@ -44,8 +44,9 @@ Multilevel model results on district-provided screening data show school-level a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one statewide analysis, students from low-income backgrounds were 2.5 times as likely as others to be repeatedly flagged as at significant risk](massachusetts-k3-risk-inequities-student-groups.md) — the general claim this finding bears on, with the studies behind it
 - [The likelihood of being identified as significantly below benchmark in early literacy screening increases as historically underserved background characteristics intersect](intersecting-backgrounds-increase-literacy-risk.md) — related
 - [The likelihood of being identified as at risk increases as historically underserved background characteristics intersect, with variation by gender and race/ethnicity, and school characteristics also matter](intersectional-risk-likelihood.md) — related
 - [Ever-below-benchmark rates differed sharply between top- and bottom-quartile grantee schools on high-need concentration, preschool attendance, discipline, attendance, and mobility](school-characteristic-quartile-benchmark-percentages.md) — related

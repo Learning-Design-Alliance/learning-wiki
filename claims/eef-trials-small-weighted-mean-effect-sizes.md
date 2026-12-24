@@ -81,8 +81,9 @@ Meta-analysis of FSM (free school meals) subsample attainment effect sizes from 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cohen's generic small, medium, and large conventions mislead for education outcomes; by appropriate norms an effect size of .25 on standardized achievement tests is large and .50 is huge](cohen-benchmarks-misleading-education-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Across 82 school trials funded by the Education Endowment Foundation, average effects on main outcomes were small for programmes in English (+0.08), maths (+0.05) and across subjects (+0.03)](eef-curriculum-focus-moderates-effect-sizes.md) — a narrower finding that bears on this claim
 - [School trials run in one area had larger average effects on main outcomes (+0.09) than national ones (+0.03), a weak association across 82 trials](eef-geographical-spread-moderates-effect-sizes.md) — related
 - [Across 21 trials funded by the Education Endowment Foundation, the average effect on psychological outcomes such as attitudes and social behaviour was very small (+0.05 SD)](eef-psychological-outcomes-weighted-mean-005.md) — related

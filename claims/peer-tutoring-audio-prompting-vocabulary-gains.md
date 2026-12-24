@@ -43,8 +43,9 @@ Simultaneous treatments design with eight fourth-grade struggling readers; postt
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Peer Tutoring Improves Achievement](peer-tutoring-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Incidental vocabulary exposure produces reliable learning, but learners pick up only a small share of the unknown words they meet](incidental-vocabulary-exposure-limited.md) — a broader claim this one bears on
 - [Lesson-probe data paths showed clear separation favoring the peer tutoring condition for most probes across all eight participants](probe-data-path-separation-peer-tutoring.md) — related
 - [Combining intentional and incidental vocabulary learning produces greater gains and better retention than either mode alone](combined-intentional-incidental-greater-gains.md) — related

@@ -43,8 +43,9 @@ Between-group t-test comparison from the knowledge assessment results, designed 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [Traditional course students showed higher pre-test self-care knowledge than flipped experiential students before the flipped course began](pretest-knowledge-gap-traditional-vs-flipped.md) — related
 - [Pharmacy students in the traditional course scored significantly higher on post-test self-care knowledge than students in the flipped experiential course](traditional-posttest-knowledge-beats-flipped-experiential-pharmacy.md) — related
 - [Flipped classroom and lecture-based teaching showed no significant difference in learning scores](fc-vs-lbt-no-learning-difference.md) — reports the opposite

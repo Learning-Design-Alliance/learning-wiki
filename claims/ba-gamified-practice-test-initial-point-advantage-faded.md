@@ -42,8 +42,9 @@ Visual inspection of the BA practice-test point growth curves (Graphs 3, 4) show
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In longitudinal studies, activity in gamified settings is high at first and drops once the novelty wears off](gamification-novelty-effect-short-term-gains.md) — the general claim this finding bears on, with the studies behind it
 - [In BA courses, gamified practice tests showed no significant differences from non-gamified practice tests in course engagement, practice-test performance, or course performance](ba-gamified-practice-tests-no-significant-differences.md) — related
 - [Badges were the strongest predictor of learning outcomes among gamification elements (β = 0.54)](badges-strongest-predictor-hijaiyah-outcomes.md) — related
 - [Using all game elements (points + badges + challenges) produced significantly higher learning performance than no gamification, but the isolated-element groups did not outperform control](gamification-all-elements-learning-performance-gain.md) — related

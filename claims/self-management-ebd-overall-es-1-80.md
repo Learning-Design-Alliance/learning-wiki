@@ -43,8 +43,9 @@ Systematic review of single-subject intervention research: 22 studies in 20 arti
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-management interventions significantly and positively impact academic outcomes (achievement and work completion) in single-case design studies](sm-interventions-improve-academic-outcomes-scd.md) — the general claim this finding bears on, with the studies behind it
 - [The review found evidence supporting generalization and maintenance of self-management intervention effects for students with emotional and behavioral disorders](self-management-ebd-generalization-maintenance.md) — related
 - [Self-instruction techniques yielded the highest mean effect size (2.71) among self-management intervention types, with self-monitoring the predominant technique used](self-management-ebd-intervention-type-es.md) — a narrower finding that bears on this claim
 - [Self-management interventions targeted math calculation skills most often, with mean effect sizes of 2.66 for social studies, 2.28 for reading, 1.97 for math, and 1.13 for writing](self-management-ebd-academic-area-es.md) — a narrower finding that bears on this claim

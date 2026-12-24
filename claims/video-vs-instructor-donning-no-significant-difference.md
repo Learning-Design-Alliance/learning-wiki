@@ -43,8 +43,9 @@ Randomized controlled pilot trial: 9 instructor-trained and 10 video-trained par
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Replacing existing teaching with video produces small improvements in student learning in higher education (g = 0.28)](video-replacement-small-learning-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [Video training and instructor-led training produce no statistically significant difference in PPE doffing scores one month after training](video-vs-instructor-doffing-no-significant-difference.md) — related
 - [Medical students almost universally fail a proficiency standard for PPE donning and doffing after standard hospital training, including mandatory CDC video viewing.](standard-ppe-training-insufficient-procedural-proficiency.md) — related
 - [In one single-group pre-test/post-test study with no comparison group, medical students' PPE donning and doffing scores rose from pre-test to post-test after simulation-based mastery learning, with 151 of 153 reaching mastery in a simulated clinical environment](sbml-improves-medical-student-ppe-donning-doffing.md) — related

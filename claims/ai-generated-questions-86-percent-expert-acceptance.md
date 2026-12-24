@@ -45,8 +45,9 @@ Single-course feasibility evaluation: expert review of 439 questions generated f
 
 ## Discussion
 
-
 ## Related Claims
+
+- [AI-generated assessment items frequently need faculty correction, supporting AI as a draft generator within quality assurance](genai-assessment-items-draft-generator-quality-assurance.md) — the general claim this finding bears on, with the studies behind it
 - [Medium-difficulty AI-generated questions showed the highest expert acceptance rate, with easy items accepted least often](medium-difficulty-questions-highest-acceptance-rate.md) — related
 - [Claude 3.5 Sonnet achieved the highest overall performance (86.28%), accuracy (85.57%), and clarity (91.73%) in generating USMLE-style medical ethics MCQs](claude-35-sonnet-highest-ethics-mcq-performance.md) — related
 - [AI-assisted question generation with expert review saved 84.4% of development time relative to lecturers' retrospective manual estimates](ai-assessment-generation-84-percent-time-savings.md) — related

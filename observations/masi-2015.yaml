@@ -1,0 +1,342 @@
+# Masi, Watson, Bodek, Khaitan & Garcell (2015): a mastery-based, self-paced (MSP) section and a
+# traditional lecture-recitation-exam (LRE) section of one first-semester physics course.
+#
+# Quasi-experiment: students chose their section and could move between them for two weeks. The groups
+# analysed are those who completed each course.
+#
+# Printed figures that do not agree with each other, kept as printed:
+# - the final-exam t value, t(309)=2.179, goes with a printed p<0.001;
+# - the at-risk contrast prints t(62)=-4.728 for groups of 36 and 27, with a negative sign although the
+#   MSP mean is the higher one;
+# - Table 4 gives the BMA-exam correlation as .522 and the text beneath it as .552; the table is used.
+#
+# The 0.39 is the authors' own figure: the mean difference divided by the lecture group's SD.
+
+schema_version: 2
+
+study:
+  key: masi-2015
+  citation: "Masi, B., Watson, D., Bodek, A., Khaitan, D. A., & Garcell, E. (2015). Comparison of mastery learning and traditional lecture-exam models in a large enrollment physics course. 2015 ASEE Annual Conference and Exposition Proceedings, 26.380.1–26.380.23."
+  doi: "10.18260/p.23719"
+  design:
+    family: quasi-experimental
+    design_detail: >-
+      Two concurrent formats of one course, chosen by the students; random assignment was not possible.
+      Groups compared at entry on SAT math, ACT math, college calculus grade, a basic math assessment
+      (BMA) and the Force Concept Inventory (FCI). Both took the same written final exam.
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: mastery-learning-improves-outcomes
+    bearing: supports
+    anchor: masi-et-al-2015
+
+evidence_base:
+  unit: participants
+  size: {value: 311, unit: participants}
+  additional_sizes:
+    - {value: 231, unit: participants, note: "signed up at first for the lecture course; 30% dropped the course and did not join the other"}
+    - {value: 195, unit: participants, note: "signed up at first for the mastery course; 18% dropped the course and did not join the other"}
+    - {value: 20, unit: participants, note: "students interviewed, ten from each course, drawn at random from 43 who responded"}
+  population:
+    description: "Undergraduates at the University of Rochester in introductory mechanics; 95% of the 311 were engineering majors and 88% were freshmen."
+    age_or_stage: "Undergraduates, mostly first-year"
+    age: unreported
+  context:
+    setting: "One 14-week semester; the first (pilot) offering of the self-paced format. The mastery course had 5 graduate and 11 undergraduate teaching assistants, the lecture course 2 and 6."
+  arms:
+    - id: mastery-self-paced
+      description: "MSP: course split into 17 written units; students worked at their own pace, used a study room staffed by teaching assistants 2pm to 10pm on weekdays, passed a short oral screening, then a unit test needing 90% to pass, with immediate grading and feedback and retakes on other versions. No lectures of its own, but lectures could be attended or viewed. Unit tests were 65% of the grade, the final exam 30%."
+      size: {value: 151, unit: participants}
+      elements:
+        - term: "mastery-based, self-paced instruction"
+          anchors: [principles/mastery-learning, elements/mastery-learning]
+        - term: "self-paced"
+          anchors: [elements/personalized-pacing]
+      dose: {amount: 17, unit: "unit tests offered in 14 weeks", detail: "43% of students completed all 17"}
+      implementation_notes:
+        - "27% of those who completed this course had switched from the lecture course early in the term"
+        - "Under 75% on a unit test meant waiting at least a day before a retake; three failures meant seeing the head teaching assistant"
+    - id: lecture-recitation-exam
+      description: "LRE: three hours of lecture and a two-hour recitation each week, weekly homework, three midterms and the final exam (30% of the grade)."
+      size: {value: 160, unit: participants}
+      elements:
+        - term: "traditional lecture and recitation"
+          anchors: [elements/lectures]
+      implementation_notes:
+        - "13% of those who completed this course had switched from the mastery course early in the term"
+    - id: mastery-at-risk
+      description: "MSP students whose background scores were below the group average on SAT math, ACT math or calculus grade."
+      size: {value: 36, unit: participants}
+    - id: lecture-at-risk
+      description: "LRE students defined as at risk in the same way."
+      size: {value: 27, unit: participants}
+
+comparisons:
+  - id: msp-vs-lre
+    kind: between-groups
+    index_arm: mastery-self-paced
+    reference_arm: lecture-recitation-exam
+    description: "Mastery-based self-paced course against the lecture course; students chose their course."
+  - id: msp-vs-lre-at-risk
+    kind: between-groups
+    index_arm: mastery-at-risk
+    reference_arm: lecture-at-risk
+    description: "The same contrast among students with weaker entry scores."
+  - id: within-msp
+    kind: none
+    index_arm: mastery-self-paced
+    description: "Associations within the mastery course; no contrast between configurations."
+
+observations:
+
+  - id: final-exam-effect
+    sample: {value: 311, unit: participants}
+    comparison_ref: msp-vs-lre
+    outcome: &exam
+      construct: "Introductory mechanics achievement"
+      source_language: "physics final exam scores"
+      measure: "Three-hour, six-question written final exam written jointly by the two courses' faculty and given to both"
+      scale: "exam score"
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time: &end
+      label: "end of the 14-week semester"
+      offset: {value: 14, unit: weeks, from: "start of the course"}
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.39
+      statistic: "t(309)=2.179"
+      p_value: "<0.001"
+      descriptives: "MSP mean 67.4 (SD 15.7, N=151); LRE mean 60.6 (SD 17.5, N=160)"
+      note: "The authors' own delta: mean difference over the lecture group's SD. No interval is printed. The printed t value and p value do not agree."
+    moderators:
+      reported:
+        - variable: "Weak entry background (at-risk students)"
+          relationship: "The authors report the mastery group ahead among at-risk students too, and read the gain as largest for the weakest; no interaction is tested."
+          source_quote: "students with the weakest backgrounds gained the most from the mastery approach."
+      candidate:
+        - "More teaching assistants in the mastery course"
+        - "Self-selection into the course and different drop rates (30% and 18%)"
+    observability: &obs
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: "Final exam results showed that the MSP group mean score was higher (Mean = 67.4, SD=15.7, N=151) than that for the LRE group (Mean = 60.6, SD=17.5, N=160) (t(309)=2.179, p<0.001). ... Δ= (S(MSP) - S(LRE)) / σ(LRE) = 0.39σ"
+    source_location: "Section VA"
+
+  - id: final-exam-mean-msp
+    sample: {value: 151, unit: participants}
+    arm_ref: mastery-self-paced
+    outcome: *exam
+    time: *end
+    result: {measure_type: mean, estimate: 67.4, sd: 15.7, unit: "final exam score"}
+    moderators: {reported: [], candidate: []}
+    observability: &obs_none
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: "the MSP group mean score was higher (Mean = 67.4, SD=15.7, N=151)"
+    source_location: "Section VA"
+
+  - id: final-exam-mean-lre
+    sample: {value: 160, unit: participants}
+    arm_ref: lecture-recitation-exam
+    outcome: *exam
+    time: *end
+    result: {measure_type: mean, estimate: 60.6, sd: 17.5, unit: "final exam score"}
+    moderators: {reported: [], candidate: []}
+    observability: *obs_none
+    source_quote: "that for the LRE group (Mean = 60.6, SD=17.5, N=160)"
+    source_location: "Section VA"
+
+  - id: final-exam-at-risk
+    comparison_ref: msp-vs-lre-at-risk
+    outcome: *exam
+    time: *end
+    result:
+      measure_type: other
+      statistic: "t(62)=-4.728"
+      p_value: "<0.001"
+      descriptives: "MSP mean 56.8 (SD 14.1, N=36); LRE mean 39.0 (SD 14.9, N=27)"
+      note: "Higher in the mastery group; the minus sign is as printed. No standardised effect is printed for this subgroup."
+    moderators: {reported: [], candidate: []}
+    observability: *obs_none
+    source_quote: "Final exam results for this group showed that the MSP group mean score was higher (Mean = 56.8, SD=14.1, N=36) than that for the LRE group (Mean = 39.0, SD=14.9, N=27) (t(62)=-4.728, p<0.001)."
+    source_location: "Section VA"
+
+  - id: final-exam-mean-msp-at-risk
+    sample: {value: 36, unit: participants}
+    arm_ref: mastery-at-risk
+    outcome: *exam
+    time: *end
+    result: {measure_type: mean, estimate: 56.8, sd: 14.1, unit: "final exam score"}
+    moderators: {reported: [], candidate: []}
+    observability: *obs_none
+    source_quote: "(Mean = 56.8, SD=14.1, N=36)"
+    source_location: "Section VA"
+
+  - id: final-exam-mean-lre-at-risk
+    sample: {value: 27, unit: participants}
+    arm_ref: lecture-at-risk
+    outcome: *exam
+    time: *end
+    result: {measure_type: mean, estimate: 39.0, sd: 14.9, unit: "final exam score"}
+    moderators: {reported: [], candidate: []}
+    observability: *obs_none
+    source_quote: "(Mean = 39.0, SD=14.9, N=27)"
+    source_location: "Section VA"
+
+  - id: baseline-fci
+    comparison_ref: msp-vs-lre
+    outcome:
+      construct: "Physics concept knowledge at entry"
+      source_language: "Force Concept Inventory (FCI)"
+      measure: "Half-hour written concept test"
+      scale: "0-30"
+      direction: higher-is-better
+      role: learner-characteristic
+      role_basis: inferred
+      valued_by: []
+    time: &start
+      label: "beginning of the term"
+    result:
+      measure_type: other
+      statistic: "t(289)=.973"
+      p_value: "printed as p<.332"
+      descriptives: "LRE mean 16.2 (SD 7.3, N=153); MSP mean 16.9 (SD 6.9, N=138)"
+      interpretation: "No statistically significant difference at entry."
+    moderators: {reported: [], candidate: []}
+    observability: *obs_none
+    source_quote: "mean LRE score was M=16.2, SD=7.3, N=153 and mean MSP score was M=16.9, SD-6.9, N=138 and t-test result was (t(289)=.973, p<.332)."
+    source_location: "Section IIID"
+
+  - id: baseline-bma
+    comparison_ref: msp-vs-lre
+    outcome:
+      construct: "Algebra and trigonometry skill at entry"
+      source_language: "basic math assessment (BMA)"
+      measure: "One-hour, 19-question written test"
+      scale: "maximum score printed as 30"
+      direction: higher-is-better
+      role: learner-characteristic
+      role_basis: inferred
+      valued_by: []
+    time: *start
+    result:
+      measure_type: other
+      statistic: "t(290)=.756"
+      p_value: "printed as p<.450"
+      descriptives: "LRE mean 18.5 (SD 4.8, N=145); MSP mean 18.1 (SD 5.1, N=147)"
+      interpretation: "No statistically significant difference at entry."
+    moderators: {reported: [], candidate: []}
+    observability: *obs_none
+    source_quote: "mean LRE score was M=18.5, SD=4.8, N=145 and mean MSP score was M=18.1, SD=5.1, N=147 and t-test result was (t(290)=.756, p<.450)."
+    source_location: "Section IIID"
+
+  - id: units-passed-exam-correlation
+    sample: {value: 151, unit: participants}
+    comparison_ref: within-msp
+    outcome: *exam
+    time: *end
+    result:
+      measure_type: correlation
+      estimate: 0.592
+      p_value: "significant at the .001 level (2-tailed)"
+      note: "Pearson, number of unit tests passed with final exam score."
+    moderators: {reported: [], candidate: []}
+    observability: *obs
+    source_quote: "total module tests passed and average test tries per module are moderately related to physics final exam score (Pearson R correlation of .592 and -.663, respectively)."
+    source_location: "Section VC, Table 4"
+
+  - id: tries-exam-correlation
+    sample: {value: 151, unit: participants}
+    comparison_ref: within-msp
+    outcome: *exam
+    time: *end
+    result:
+      measure_type: correlation
+      estimate: -0.663
+      p_value: "significant at the .001 level (2-tailed)"
+      note: "Pearson, average tries per unit test with final exam score; students who needed more tries scored lower."
+    moderators: {reported: [], candidate: []}
+    observability: *obs
+    source_quote: "total module tests passed and average test tries per module are moderately related to physics final exam score (Pearson R correlation of .592 and -.663, respectively)."
+    source_location: "Section VC, Table 4"
+
+  - id: entry-math-exam-correlation
+    sample: {value: 139, unit: participants}
+    comparison_ref: within-msp
+    outcome: *exam
+    time: *end
+    result:
+      measure_type: correlation
+      estimate: 0.522
+      p_value: "significant at the .001 level (2-tailed)"
+      note: "Pearson, basic math assessment at entry with final exam score. The text below the table prints .552."
+    moderators: {reported: [], candidate: []}
+    observability: *obs
+    source_quote: "BMA test score R=.522** (N=139)"
+    source_location: "Section VC, Table 4"
+
+  - id: units-completed-share
+    sample: {value: 151, unit: participants}
+    arm_ref: mastery-self-paced
+    outcome:
+      construct: "Completion of the self-paced course units"
+      source_language: "completed all 17 modules"
+      measure: "Unit tests passed at 90%"
+      scale: "percent of students"
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time: *end
+    result:
+      measure_type: other
+      estimate: 43
+      unit: "percent of students completing all 17 units"
+      descriptives: "28% completed 12-16 units, 23% completed 6-11, 6% completed 1-5"
+    moderators: {reported: [], candidate: []}
+    observability: *obs_none
+    source_quote: "43% of the 151 enrolled students completed all 17 modules and 28% completed modules in the range of module 12 – 16."
+    source_location: "Section VC, Table 2"
+
+  - id: self-rated-mastery
+    comparison_ref: msp-vs-lre
+    outcome:
+      construct: "Self-rated mastery of physics concepts"
+      source_language: "sense of mastery of physics concepts"
+      measure: "Post-course online survey item: not mastered, moderately, strongly mastered"
+      scale: "percent choosing strongly mastered"
+      direction: higher-is-better
+      role: other
+      role_basis: ambiguous
+      valued_by: []
+    time: *end
+    result:
+      measure_type: other
+      descriptives: "Strongly mastered: MSP 61% (N=52), LRE 36% (N=43)"
+      note: "Self-report from the minority who answered the survey; no test of the difference is printed."
+    moderators: {reported: [], candidate: []}
+    observability: *obs_none
+    source_quote: "61% of MSP group reported that they had strongly mastered material compared to 36% of LRE group (Table 6)."
+    source_location: "Section VD, Table 6"
+
+not_yet_extracted:
+  - "Regressions of final exam on entry math: MSP 39.707 + 1.539*BMA (R2 = 0.27); LRE 29.502 + 1.748*BMA (R2 = 0.24); MSP with tries, 75.73 - 12.681*tries + 0.883*BMA (R2 = 0.49)."
+  - "Average tries per unit test: under 2 for 60% of students, 2 to 3 for 31%, over 3 for 9%."
+  - "Pre-course confidence survey, use of course resources, and the reasons for choosing a course."
+  - "Interviews and workroom observations on deep, strategic and surface approaches to study."

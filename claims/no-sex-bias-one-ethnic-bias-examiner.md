@@ -62,8 +62,9 @@ Ethnic bias analysis across both examination formats identified examiner v as si
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Blind versus open grading shows no significant ethnic bias in university exam grades](no-ethnic-bias-blind-grading-quasi-experiment.md) — the general claim this finding bears on, with the studies behind it
 - [A co-examiner 'basket' comparison method validly detects anomalous examiner behaviour, with an odd-even control condition performing at chance expectation](basket-coexaminer-method-validated-by-control.md) — related
 - [Sex bias and ethnic bias indices correlate negatively, and hawkishness correlates with sex bias, suggesting more general underlying examiner traits](bias-index-intercorrelations.md) — related
 - [Simulated single-examiner analyses of ethnic bias produce massive false positives because examiner marks are confounded with candidate performance](single-examiner-bias-analysis-false-positives.md) — related

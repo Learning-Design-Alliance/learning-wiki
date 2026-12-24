@@ -62,6 +62,18 @@ First-semester student teachers compared two recorded teaching examples, one wit
 
 > "An ANCOVA showed a highly significant effect of experimental group, F(1,51) = 11.61, p = 0.001, η2 = 0.19"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does giving learners the key features or the principle along with the examples help more than the examples alone?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (3 causal), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Julia Kienzler 2023](https://doi.org/10.1007/s11251-023-09627-7) | q3 · causal · r2 | i2 | this claim |
+| [Wedde et al. 2023](https://doi.org/10.3389/feduc.2023.1257681) | q3 · causal · r2 | i? | this claim |
+| [Gick 1983](<https://doi.org/10.1016/0010-0285(83)90002-6>) | q2 / q3 · causal · r2 | i? | [Adding an explicit verbal principle to a single story analog does not increase analogical ](verbal-principle-added-to-analog-no-transfer-benefit.md) (counts against); [Verbal statements and diagrams that failed with one analog proved highly beneficial when p](schema-aids-beneficial-with-two-analogs.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 Problems in the article itself, found on checking this page against it: The effect size printed for germane load (F(2, 169) = 32.73, ηp² = 0.61) cannot be right: that F gives at most about 0.28, and the group means (4.82 and 4.82 against 3.99 and 4.09) suggest about 0.16, so 0.61 is probably a misprint.
@@ -69,6 +81,10 @@ Problems in the article itself, found on checking this page against it: The effe
 Work by another group bears on part of this claim. Student teachers given categories for comparing two teaching examples did no better on a later video test than those who made their own, and in one small study they did worse twelve weeks later. The outcomes differ: this claim concerns explaining behaviour with operant conditioning principles, the other study concerns noticing classroom management in video. Another study on this question was found but could not be read in full, so it is not weighed here: Roelle & Berthold (2015).
 
 ## Related Claims
+
+- [Adding modeling videos and prompts during video analysis does not improve posttest or follow-up professional vision outcomes beyond the basic VLE](modeling-videos-prompts-no-additional-vision-gains.md) — the general claim this finding bears on, with the studies behind it
+
+- [Assisting self-explanation prompts particularly foster conceptual knowledge, an effect mediated by self-explanations on the rationale of a principle](assisting-prompts-foster-conceptual-knowledge.md) — the general claim this finding bears on, with the studies behind it
 
 - [Case comparison shifts student teachers' beliefs about operant conditioning toward more positive, regardless of experimental condition](case-comparison-shifts-beliefs-operant-conditioning.md)
 - [Providing key features during case comparison reduces learning time](key-features-reduce-learning-time.md) — related

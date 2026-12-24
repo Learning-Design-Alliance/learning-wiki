@@ -45,6 +45,8 @@ Meta-analysis of five satisfaction studies (341 blended vs 341 offline students)
 Problems in the article itself, found on checking this page against it: The restricted analysis prints SMD = 1.46, 95% CI 0.97 to 1.95 with p = 0.02; that interval implies p < 0.001. Satisfaction is OR = 4.88 (2.83 to 8.42) in the text and OR = 4.77 (2.75 to 8.26) in Table 3.
 
 ## Related Claims
+
+- [Learners hold significantly more positive attitudes toward blended learning than traditional learning with a medium pooled effect size (d = 0.63)](attitudes-more-positive-toward-blended-meta.md) — the general claim this finding bears on, with the studies behind it
 - [Blended learning is associated with higher course-specific theoretical knowledge test performance than traditional face-to-face teaching (SMD = 1.30, very low certainty)](blended-learning-test-performance-smd-1-30.md) — related
 - [A blended, peer-led, AI-integrated research methods curriculum produced significantly higher overall student satisfaction than traditional lecture-based instruction in postgraduate dental students](blended-ai-curriculum-higher-satisfaction-postgraduate-dental.md) — related
 - [Blended teaching produced higher total OSCE scores than traditional offline teaching in a clinical skills training course](blended-teaching-higher-osce-total-clinical-skills.md) — related

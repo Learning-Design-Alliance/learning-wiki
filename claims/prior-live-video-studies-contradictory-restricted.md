@@ -47,7 +47,7 @@ The article's narrative review of prior work (Introduction and Discussion): Paeg
 ## Related Claims
 - [Live and video lectures produce statistically indistinguishable exam performance across the complete clinical medical-exam content](video-live-lectures-equal-exam-performance.md) — reports the opposite
 - [Students performed comparably on exam questions from live lectures and pre-recorded lectures overall, including on memory questions](prl-vs-live-lecture-no-overall-difference.md) — reports the opposite
-- [Students performed significantly better on comprehension questions after live lecture than after pre-recorded lecture](live-lecture-better-comprehension-questions.md) — reports the opposite
+- [Students performed significantly better on comprehension questions after live lecture than after pre-recorded lecture](classroom-learning-more-comprehensive-than-recorded-video.md) — reports the opposite
 - [Lecture modality (written, audio, video, live) shows no consistent effect on memory for lecture content or on the note-taking effect](lecture-modality-no-effect-note-taking-memory.md) — related
 - [Video lectures are rated significantly better than live lectures on learning atmosphere, concentration, presence of other students and acoustic intelligibility](video-rated-better-on-atmosphere-concentration-acoustics.md) — related
 - [Students rate the presentation and content of live lectures higher than matched video podcasts](students-rate-lecture-presentation-above-podcast.md) — a narrower finding that bears on this claim

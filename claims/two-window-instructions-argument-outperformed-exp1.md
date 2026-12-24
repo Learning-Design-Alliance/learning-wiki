@@ -68,5 +68,4 @@ A priori pairwise comparisons in Experiment 1 showed the two-window/argument con
 - [In Experiment 2, the two-window/argument condition outperformed essay conditions on all measures (ps<.08), but the window effect on understanding measures was not evident](two-window-argument-science-window-effect-mixed.md) — related
 - [Argument writing tasks produce better understanding of multi-source web text than narrative or essay writing on transformed sentences, inference verification, and critical analogy measures](argument-writing-better-understanding-than-narrative-essay.md) — related
 - [Two-window browser with explicit instructions improved understanding in history but not clearly in science](two-window-browser-instructions-history-not-science.md) — related
-- [Argument writing tasks produce better understanding of electronic text than narrative or essay writing](argument-writing-task-better-understanding-electronic-text.md) — related
 - [With single-type writing tasks, many students who would pass with one task type fail with another](claim-single-task-writing-misclassification.md) — related

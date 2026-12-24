@@ -28,7 +28,7 @@ EduRiskX is a neuro-symbolic early-warning analytics system developed by Yu Fu e
 - [EduRiskX achieves substantially higher early-week recall than PatchTST and iTransformer on OULAD, with Week 5 recall of 0.681 versus 0.355 and 0.390](../claims/eduriskx-early-week5-recall-advantage.md) [+W]
 - [EduRiskX leads in F1-score at every time point on OULAD, reaching 0.894 F1 and 0.864 recall at Week 38](../claims/eduriskx-f1-leadership-all-weeks.md) [+W]
 - [Omitting the class-weighted loss causes the most pronounced recall degradation among ablation variants, and removing temporal attention also substantially lowers early recall](../claims/class-weighted-loss-temporal-attention-ablations.md) [+W]
-- [AI-powered predictive analytics improves academic performance by enabling early identification of at-risk students and timely intervention](../claims/ai-predictive-analytics-improves-academic-performance.md) [+W]
+- [AI models can flag at-risk students early, according to a narrative review that does not show whether acting on the flags improves performance](../claims/ai-predictive-analytics-improves-academic-performance.md) [+W]
 
 ## Related Products and Programmes
 -

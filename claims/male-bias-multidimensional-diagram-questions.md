@@ -43,8 +43,9 @@ Observational analysis of iCMA responses from four module presentations (5535 st
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Only eight of 2773 questions (0.29%) in a high-stakes postgraduate medical examination showed notable DIF after multiple-comparison correction, seven with medium and one with large effects](eight-of-2773-questions-notable-dif-mrcpuk.md) — the general claim this finding bears on, with the studies behind it
 - [The only significantly female-biased iCMA questions involve careful reading, with small bias magnitude](female-bias-careful-reading-questions.md) — related
 - [Multiple-choice question format shows no evidence of disadvantaging female students](no-female-disadvantage-multiple-choice.md) — related
 - [Neither multiple-choice format nor scaffolding level sufficiently explains the physics gender gap](neither-mc-nor-scaffolding-explains-gender-gap.md) — related

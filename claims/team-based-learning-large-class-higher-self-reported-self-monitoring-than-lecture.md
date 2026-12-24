@@ -45,11 +45,12 @@ Quasi-experiment with two yearly cohorts, ANCOVA on a self-report subscale: "TBL
 
 ## Discussion
 
-
 ## Learner Variables
 - [Metacognition](../learner-variables/metacognition.md) — outcome: measured as an outcome of the instruction studied
 - [Self-Regulation](../learner-variables/self-regulation.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [In a review of six studies, TBL was favoured over lectures on some competencies in one trial, while results for problem-solving were mixed](tbl-competency-effects-mixed.md) — the general claim this finding bears on, with the studies behind it
 - [Team Based Learning Large Class Higher Perceived Team Dynamics Than Lecture](team-based-learning-large-class-higher-perceived-team-dynamics-than-lecture.md)
 - [Team-based learning students in a large class reported higher motivation than lecture students only when their initial motivation was below a threshold](team-based-learning-motivation-advantage-only-low-pretest-students-large-class.md) — related

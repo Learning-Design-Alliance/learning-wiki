@@ -43,8 +43,9 @@ Intention-to-treat OLS analysis of a pre-registered field randomized controlled 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reinforcement-learning sequencing policies beat baseline sequencing in about half of controlled studies, mostly in constrained tasks and against weak baselines](rl-sequencing-policies-beat-baselines-in-constrained-tasks.md) — the general claim this finding bears on, with the studies behind it
 - [Increased engagement mediates the exam performance gains from personalized problem sequencing](engagement-mediation-of-sequencing-gains.md) — related
 - [Personalized sequencing gains are larger for beginners and for students in lower-tier schools](sequencing-gains-larger-for-beginners-and-lower-tier-schools.md) — a narrower finding that bears on this claim
 - [AI access raises immediate unaided test scores by 7.2 percentage points (0.28 SD) after a timed learning phase](genai-access-raises-immediate-test-scores.md) — related

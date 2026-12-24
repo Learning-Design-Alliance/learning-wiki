@@ -43,10 +43,11 @@ Post-test quantile regression controlling for age and race found no group differ
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Explicit training in constraint-seeking questions showed only moderate, non-generalizing benefits, whereas prompting explanation supports better question asking](question-asking-interventions-mixed-success.md) — the general claim this finding bears on, with the studies behind it
 - [CS2 students' prompts to an AI assistant included more procedural and fewer verification questions in the second of two lab sessions, though the session difference did not reach conventional significance](inquiry-types-shift-across-cs2-sessions.md) — related
 - [Children's exploratory behavior is related to their question asking](exploration-related-to-question-asking.md) — related
-- [Elaborative Interrogation Improves Learning](elaborative-interrogation-improves-learning.md) — related
+- [Asking learners why a stated fact is true helps memory in some studies but not others, and evidence from classrooms is limited](elaborative-interrogation-improves-learning.md) — related
 - [A peer-role robot in break-time science classrooms did not increase overall science curiosity, though it increased for students who asked it questions](robovie-science-curiosity-mixed-effect.md) — related
 - [Question categories relate differently to performance, though no significant overall score differences by category were detected](question-categories-performance-relation.md) — related

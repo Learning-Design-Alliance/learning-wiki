@@ -58,8 +58,9 @@ Same effort-score analysis of simulated data; the authors propose choosing the t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Across studies, larger mastery learning effects go with group pacing, higher standards and locally made tests, but one trial found no effect of the standard](mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) — the general claim this finding bears on, with the studies behind it
 - [Effort-score graph analysis of real data suggests a mastery threshold of 0.95 is a reasonable compromise for the Czech grammar and spelling system.](effort-score-graphs-threshold-0-95.md) — related
 - [For difficult knowledge components in real grammar-practice data, the effort-score analysis suggests a mastery threshold of 0.95 is a reasonable compromise](threshold-0-95-reasonable-compromise.md) — possibly the same claim (merge candidate)
 - [Commonly used mastery thresholds conflate the degree of achieved knowledge with the uncertainty of the knowledge estimate](mastery-threshold-conflates-knowledge-and-uncertainty.md) — related

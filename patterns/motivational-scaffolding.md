@@ -14,7 +14,7 @@ grain_size: unit
 # Motivational Scaffolding
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (18 for, 9 mixed, 2 against) · 26 studies (12 causal, 3 review, 3 design, 2 quant-synthesis, 2 associational, 2 qualitative, 2 theoretical), `q1`–`q4` · 3 of 26 report an effect size · 26 claims rest on one study
+> **Evidence** · 31 claims (17 for, 12 mixed, 2 against) · 30 studies (12 causal, 5 review, 3 quant-synthesis, 3 design, 3 theoretical, 2 associational, 2 qualitative), `q1`–`q4` · 4 of 30 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 
@@ -57,7 +57,7 @@ Dose figures below are an **untested proposal** for a unit of roughly 6 to 10 se
 ## Choosing configurations from evidence
 
 - **Why pair them at all.** [Scaffolding research and frameworks shifted toward mostly cognitive support](../claims/scaffolding-became-cognitively-skewed.md) [+W]. Of the 10 most cited scaffolding articles, four mentioned motivation, all in a secondary role. Of 14 frameworks, four discussed motivation. This is a bibliometric observation by the authors, not a test of pairing, and it motivates the pattern without showing that it works.
-- **What cognitive scaffolding is known to do.** [Scaffolding improves learning](../claims/scaffolding-improves-learning.md) [+M]. A meta-analysis of 144 experimental and quasi-experimental studies of computer-based scaffolding for STEM learners on problem-centred curricula found ĝ = 0.46 on cognitive outcomes, and a review of teacher-student scaffolding concluded that it is effective, though individual findings were mixed. In the meta-analysis the effect of motivation scaffolds was not significantly above zero, on only 3 outcomes. These studies mainly concern cognitive support in the contexts named, not paired motivational support.
+- **What cognitive scaffolding is known to do.** [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](../claims/scaffolding-improves-learning.md) [+M]. A meta-analysis of 144 experimental and quasi-experimental studies of computer-based scaffolding for STEM learners on problem-centred curricula found ĝ = 0.46 on cognitive outcomes, and a review of teacher-student scaffolding concluded that it is effective, though individual findings were mixed. In the meta-analysis the effect of motivation scaffolds was not significantly above zero, on only 3 outcomes. These studies mainly concern cognitive support in the contexts named, not paired motivational support.
 - **A limit on the motivational half.** [Motivation scaffolds alone did not show a significant effect, and customization by fading or adding did not moderate effects](../claims/scaffolding-design-features-no-moderation.md) [-M]. In that moderator analysis, motivation scaffolds were the only type whose estimate was not significantly greater than zero. Do not promise cognitive gains from the motivational layer, and do not assume that fading, as coded there, adds benefit.
 - **Adjust support to the learner.** [Contingent scaffolding improves learning more than fixed or absent support](../claims/contingent-scaffolding-improves-learning.md) [+M]. This supports the check-in and repeated adjustment of support. In the contingent-support studies, the support adjusted was cognitive, not motivational.
 - **Contingency depends on working time.** [Contingency and independent working time interacted on task effort](../claims/contingency-working-time-task-effort-interaction.md) [~M] and [on achievement](../claims/contingency-by-working-time-interaction-achievement.md) [~M]. With short working time, low contingent support raised effort and scores. With long working time, high contingency did better on scores, and effort fell under both. This is one classroom experiment, so use it to plan check-in frequency, not as a fixed ratio.
@@ -90,6 +90,16 @@ Ask for three facts when the brief omits them: **the learners' current skill and
 | A cohort too large for individual mentoring | Mentor in small groups or reserve one-to-one time for learners flagged at check-in. | untested proposal |
 | The unit is only one or two sessions | Fading across the unit is not possible; adjust support within each session and omit the late-unit shift to learner-generated motivation. | untested proposal |
 
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does support aimed at motivation, added to a lesson or tutor, raise what learners learn?* [In a meta-analysis of scaffolding, motivation scaffolds were the only type whose effect on learning was not significantly greater than zero](../claims/scaffolding-design-features-no-moderation.md) [-M]
+- *Do software agents that encourage or show empathy raise learners' motivation or confidence?* [Empathic pedagogical conversational agents incorporating affective feedback and personalised, theory-based scenarios tend to improve student motivation and perceived support](../claims/empathic-pcas-improve-motivation-support.md) [+W]
+- *Does autonomy-supportive teaching raise motivation and engagement compared with controlling teaching?* [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](../claims/autonomy-supports-intrinsic-motivation.md) [+M]
+- *Must support be contingent on the learner's last response, rather than fixed?* [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [+M]
+- *Should support be withdrawn, and in what order?* [Fading worked steps improves near transfer over fixed example-problem pairs, while the idea that fading hands responsibility to the learner is a concept that studies have not isolated](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M]
+
 ## Elements and limits
 
 [Check In](../elements/check-in.md), [Scaffolding](../elements/scaffolding.md), [Self Efficacy](../elements/self-efficacy.md), [Coaching](../elements/coaching.md) and [Fading](../elements/fading.md) carry the phases. Related elements: [Fading Scaffolding](../elements/fading-scaffolding.md), [Gradual Release](../elements/gradual-release.md), [Provide guidance](../elements/provide-guidance.md), [Prompts](../elements/prompts.md), [Structured Questioning](../elements/structured-questioning.md) and [Performance Support](../elements/performance-support.md). Principles the pattern draws on: [Scaffolding and Fading](../principles/scaffolding-and-fading.md), [Motivation](../principles/motivation.md), [Autonomy](../principles/autonomy.md), [Self-Regulated Learning](../principles/self-regulated-learning.md), [Positive Self-talk](../principles/positive-self-talk.md) and [Strengths-based Approach](../principles/strengths-based-approach.md).
@@ -113,9 +123,9 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [At the interpersonal level, pedagogical agents scaffold learning by giving feedback, prompts, hints, and task-related messages](../claims/pa-interpersonal-scaffolding-feedback-prompts.md) [+M]
 - [Perceived teacher scaffolding is associated with more surface- and deep-level strategy use during the performance phase of SRL](../claims/teacher-scaffolding-strategy-use-performance-phase.md) [+M]
 - [Contingent tutoring did not substantially reduce delegation below an answer-on-request assistant's level while delivering more artifacts, one decision at a time](../claims/contingent-tutor-delegation-held-delivery-rose.md) [+M]
-- [Upper secondary students scored higher on a research skills test after working in a 4C/ID-based online learning environment than before it](../claims/4cid-environment-improves-lrst-scores.md) [+M]
-- [The game-based group rated contextual analysis as significantly more helpful than the traditional guide group, whose collaboration focused on task correctness rather than historical context](../claims/contextual-analysis-significantly-higher-game-group.md) [+M]
-- [Both groups reported overall flow above the scale midpoint and did not differ from each other; only the game group was significantly above it on action-awareness merging and time distortion](../claims/flow-subdimensions-significant-only-in-game-group.md) [+M]
+- [Upper secondary students scored higher on a research skills test after working in a 4C/ID-based online learning environment than before it](../claims/4cid-environment-improves-lrst-scores.md) [~W]
+- [The game-based group rated contextual analysis as significantly more helpful than the traditional guide group, whose collaboration focused on task correctness rather than historical context](../claims/contextual-analysis-significantly-higher-game-group.md) [~W]
+- [Both groups reported overall flow above the scale midpoint and did not differ from each other; only the game group was significantly above it on action-awareness merging and time distortion](../claims/flow-subdimensions-significant-only-in-game-group.md) [~W]
 
 ## Related Patterns
 - [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): models, coaches, scaffolds and fades cognitive work; this pattern adds deliberate motivational and relatedness support to each phase.

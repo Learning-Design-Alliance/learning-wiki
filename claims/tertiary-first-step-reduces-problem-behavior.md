@@ -41,6 +41,19 @@ Covariate-adjusted regression models on three problem-behavior outcomes (SSBD-MB
 
 > "Students who participated in the intervention also had statistically significant reductions in maladaptive and problem behaviors across both school and home settings. The Hedges’ g effect sizes for the teacher- and parent-reported problem behaviors ranged from −.77 to −1.17"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does an intensive school-and-home programme for individual children with serious behaviour problems reduce those problems?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 review), `q2`–`q3`, 3 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Frey 2015](https://doi.org/10.1016/j.ecresq.2014.05.002) | q2 / q3 · causal · r1 | i2; i? | this claim; [Higher school-component dosage is associated with better teacher-reported social skills an](tertiary-first-step-dose-response-school-outcomes.md) (supports) |
+| [Andy J. Frey 2023](https://doi.org/10.1177/07419325211068145) | q3 · review · r2 | i? | [First Step Next replication RCTs produced small to large effect sizes and statistically si](fsn-replication-rcts-significant-gains.md) (supports) |
+| [Feil 2014](https://doi.org/10.1177/1053815114566090) | q3 · causal · r2 | i2 | [PFS reduces teacher-reported problem behavior (SSiS) in preschoolers](pfs-reduces-teacher-reported-problem-behavior.md) (supports) |
+| [Çelik 2016](https://doi.org/10.12738/estp.2016.2.0317) | q3 · causal · r2 | i3 | [Within the experimental group, FSS-PSV significantly decreased total problem behaviors fro](fss-psv-experimental-group-problem-behavior-decrease.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

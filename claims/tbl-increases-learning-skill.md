@@ -43,8 +43,9 @@ Random-effects pooling of self-directed learning skill outcomes from questionnai
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a review of six studies, TBL was favoured over lectures on some competencies in one trial, while results for problem-solving were mixed](tbl-competency-effects-mixed.md) — the general claim this finding bears on, with the studies behind it
 - [Students taught with TBL reported a more positive learning attitude than students taught with lectures in four nonrandomized Chinese studies (pooled SMD = 3.23)](tbl-increases-learning-attitude.md) — related
 - [Medical students taught with TBL scored higher on theoretical examinations than those taught with lectures across 13 Chinese studies, 11 of them nonrandomized (pooled SMD = 2.46)](tbl-increases-theoretical-examination-scores-china.md) — related
 - [TBL students achieve significantly higher post-test final scores than LBL students in medical education](tbl-higher-post-test-scores-than-lbl.md) — related

@@ -43,8 +43,9 @@ Hierarchical multiple regression in a large introductory biology course (final n
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Weekly spaced recall quizzes on fundamental concepts significantly improve 6-month retention of those concepts in a precalculus course](spaced-recall-quizzes-improve-long-term-retention-fundamental-math-concepts.md) — the general claim this finding bears on, with the studies behind it
 - [Delayed re-quizzing predicts higher high-stakes cumulative final exam scores when controlling for preparation](delayed-requizzing-final-exam-gain.md) — related
 - [Students who were more successful in General Chemistry I were more likely to participate in delayed re-quizzing](prior-chem-success-predicts-requizzing.md) — related
 - [Preparation-by-re-quizzing interactions do not significantly improve the posttest model](no-posttest-preparation-interaction.md) — related

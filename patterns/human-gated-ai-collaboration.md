@@ -14,7 +14,7 @@ grain_size: lesson
 # Human-Gated AI Collaboration
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 34 claims (20 for, 14 mixed) · 31 studies (14 causal, 5 design, 3 review, 3 associational, 3 qualitative, 3 theoretical), `q1`–`q4` · 9 of 31 report an effect size · 30 claims rest on one study
+> **Evidence** · 39 claims (23 for, 16 mixed) · 38 studies (17 causal, 5 review, 5 design, 5 theoretical, 3 associational, 3 qualitative), `q1`–`q4` · 12 of 38 report an effect size · 33 claims rest on one study
 
 ## Description and scope
 
@@ -87,6 +87,18 @@ Ask for three facts when the brief omits them: **what the task and its quality c
 | The learners' task is reflective writing or journaling | Restrict the AI to asking questions, not drafting text. | [Actors reported less cognitive burden journaling with AI questions than freewriting unassisted](../claims/generative-refusal-reduces-cognitive-burden-journaling.md) [+W]; not compared with AI drafting |
 | `workplace` or teacher use where an instructor or manager signs off | Treat AI output as a provisional starting point, keep the named human as owner of the final decision, and log what was changed. | [Teachers treated AI as a provisional thinking partner](../claims/ai-provisional-thinking-partner-iterative-design.md) [+M] |
 | High-stakes grading or decisions | Calibrate the AI against human judgments on a sample first, then let the human decide each case. | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does limiting what the AI does, or making learners work first, leave them better able to work without it than an open chatbot does?* [Open AI use gives as good or better supported work, while limits on the AI improve later unaided work in some studies and not in others](../claims/genai-supported-performance-independent-divergence.md) [~M]
+- *Does making people think, commit or justify before they accept AI advice stop them following wrong advice?* [Cognitive forcing functions significantly reduced overreliance on AI compared to simple explainable AI approaches when AI predictions were incorrect](../claims/cognitive-forcing-reduces-overreliance-on-ai.md) [+M]
+- *When the support can do the task for the learner (AI assistants), does it cost independent performance?* [Persistence and performance costs concentrate among participants who used the AI to obtain direct solutions, while hint-users resemble controls](../claims/persistence-costs-concentrated-among-direct-solution-users.md) [~M]
+- *Do AI-drafted cases, lesson plans, answer keys and feedback need an expert's check before learners get them?* [Instructor verification of AI-generated content before delivery is feasible and crucial for quality, per prior systems reviewed](../claims/instructor-verification-feasible-crucial.md) [+W]
+- *Can a language model write usable multiple-choice items and distractors, or do its drafts need human review?* [AI-generated assessment items frequently need faculty correction, supporting AI as a draft generator within quality assurance](../claims/genai-assessment-items-draft-generator-quality-assurance.md) [+M]
+- *Does text written by an AI carry references that do not exist or do not say what is claimed?* [Unverified AI-generated text contains significant rates of hallucinated or inaccurate references and confidently declared errors](../claims/unverified-ai-text-hallucinated-references.md) [+W]
+- *Can a language model score learners' written constructed responses as a trained human marker would, and on which tasks?* [In a review of 42 studies, generative AI graded comparably to humans in 12 comparisons and worse in 11](../claims/llm-grading-mixed-against-human-raters.md) [~M]
 
 ## Elements and limits
 

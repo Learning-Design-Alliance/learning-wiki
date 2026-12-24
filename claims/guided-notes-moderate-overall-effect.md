@@ -45,4 +45,6 @@ Meta-analysis of 12 useable studies yielding 27 independent effect sizes and 1,5
 Problems in the article itself, found on checking this page against it: Printed statistics disagree: Q values of 0.43 to 0.67 are reported as significant at p < .05, and the stated minimum effect size of -.008 conflicts with negative effects down to about -.37 in Table 1.
 
 ## Related Claims
+
+- [Guided Notes Improve Note Accuracy](guided-notes-improve-note-accuracy.md) — the general claim this finding bears on, with the studies behind it
 - [Guided notes benefit achievement more relative to student-generated notes than relative to professor-provided full lecture notes](guided-notes-vs-note-type-moderator.md) — a narrower finding that bears on this claim

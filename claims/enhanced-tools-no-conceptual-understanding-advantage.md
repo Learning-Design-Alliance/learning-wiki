@@ -46,6 +46,8 @@ MANOVA including the control group on the three conceptual-understanding measure
 Problems in the article itself, found on checking this page against it: The partial η2 = 0.60 printed for self-assessed knowledge gain cannot be right: F(1,93) = 5.907 gives about 0.06.
 
 ## Related Claims
+
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](collaborative-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Learners using annotations report higher self-assessed knowledge gain than learners using hyperlinks](annotations-higher-self-assessed-knowledge-gain.md) — related
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — related
 - [PAIR-C scaffolding improved near transfer and, by the authors' account, deep understanding and misconception reduction in emergent-phenomena instruction](pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction.md) — reports the opposite

@@ -62,11 +62,12 @@ One-way ANOVA on score changes across the three instruction groups: "F(2, 57) = 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Blended learning shows an upper-medium positive effect on student performance compared to online learning (SMD = 0.611)](bl-outperforms-ol-meta-analytic-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Human-aided instruction alone produced greater pronunciation improvement than instructional software alone](human-instruction-beats-software-alone.md) — related
 - [Students taught pronunciation by teacher plus software reported a larger average gain in attitude than those taught by either alone, but the overall difference between the three modes was not significant](combined-instruction-best-for-attitudes.md) — related
 - [Guided ASR practice improves overall pronunciation accuracy of Korean EFL learners more than ordinary classroom pronunciation practice alone](asr-guided-practice-improves-overall-pronunciation-accuracy.md) — related
 - [Instructional software alone significantly improved learners' attitudes towards pronunciation](software-improves-pronunciation-attitudes.md) — related
 - [Instruction mode differentially affected suprasegmental but not segmental gains across the three groups](instruction-mode-affects-suprasegmental-gains.md) — related
-- [Peer correction group outperformed teacher correction (control) group in posttest pronunciation](peer-correction-outperforms-teacher-correction.md) — related
+- [Peer correction group outperformed teacher correction (control) group in posttest pronunciation](peer-correction-improves-efl-pronunciation.md) — related

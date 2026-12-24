@@ -87,6 +87,14 @@
         [
           "generative-strategies-boundary-conditions",
           "~"
+        ],
+        [
+          "self-generated-beat-provided-examples-retention-transfer",
+          "+"
+        ],
+        [
+          "classifying-examples-beats-reading-generating-relational-categories",
+          "-"
         ]
       ]
     }

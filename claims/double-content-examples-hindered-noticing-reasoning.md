@@ -43,8 +43,9 @@ Quasi-experimental pre-post study of N = 410 student teachers in online self-stu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adding modeling videos and prompts during video analysis does not improve posttest or follow-up professional vision outcomes beyond the basic VLE](modeling-videos-prompts-no-additional-vision-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Self-explanations from faded double-content examples did not predict change in professional vision, with two isolated exceptions](self-explanations-no-predictive-effect-pvcm.md) — related
 - [Student teachers struggled to self-explain expert features from faded double-content examples and to transfer them to their analyses](struggled-self-explain-faded-examples.md) — related
 - [Complete and faded double-content examples did not differentially affect student teachers' professional vision](fading-no-differential-effect-pvcm.md) — related

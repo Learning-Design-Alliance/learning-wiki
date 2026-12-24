@@ -45,7 +45,7 @@ Authors' interpretive discussion invoking Pashler et al.'s (2008) criteria for a
 
 
 ## Related Claims
-- [Learning Styles Matching Does Not Improve Learning](learning-styles-matching-does-not-improve-learning.md) — a broader claim this one bears on
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](learning-styles-matching-does-not-improve-learning.md) — a broader claim this one bears on
 - [Cook et al. (2009) found no support for sensing/intuitive style-by-sequence interaction in medical education](cook-medical-education-no-style-interaction.md) — a narrower finding that bears on this claim
 - [Virtually no learning-styles studies used designs capable of testing the required style-by-method crossover interaction](learning-styles-crossover-evidence-missing.md) — a broader claim this one bears on
 - [No significant interaction between learning mode and learning style on gain scores, while the learning-mode main effect was significant](no-mode-by-style-interaction-vr-gains.md) — a narrower finding that bears on this claim

@@ -72,7 +72,7 @@ Nesbit, J. C., & Adesope, O. O. (2006). Learning with concept and knowledge maps
 
 `q4 · meta-analysis of experimental and quasi-experimental studies` · `i2 · medium effect, g=0.60 overall` · `n=55 studies (67 effect sizes, 5,818 participants)` · `quant-synthesis · r?`
 
-A meta-analysis of experimental and quasi-experimental studies in which students learned by constructing, modifying or viewing node-link diagrams. The pool was 67 standardized mean differences from 55 studies with 5,818 participants, from Grade 4 to postsecondary, in domains such as science, psychology, statistics and nursing. The overall weighted mean effect was g = 0.604 (k = 67). It was 0.819 for constructing maps (k = 27) and 0.373 for studying supplied maps (k = 40). Among studies of constructed maps, the effect was 0.742 against lectures or discussions (k = 10) and 0.194 against constructing text or outlines (k = 7), so the authors attribute much of the benefit to greater engagement than in reading or listening. Most subsets were significantly heterogeneous.
+A meta-analysis of experimental and quasi-experimental studies in which students learned by constructing, modifying or viewing node-link diagrams. The pool was 67 standardized mean differences from 55 studies with 5,818 participants, from Grade 4 to postsecondary, in domains such as science, psychology, statistics and nursing. The overall weighted mean effect was g = 0.604 (k = 67). It was 0.819 for constructing maps (k = 27) and 0.373 for studying supplied maps (k = 40). Among the U.S. and Canadian studies of constructed maps only (k = 18, mean 0.467; the African studies, mean 1.446, were left out of this analysis), the effect was 0.742 against lectures or discussions (k = 10) and 0.194 against constructing text or outlines (k = 7), so the authors attribute much of the benefit to greater engagement than in reading or listening. Most subsets were significantly heterogeneous.
 
 ### Karpicke & Blunt 2011
 
@@ -85,7 +85,7 @@ In Experiment 1, 80 undergraduates studied a science text in one of four ways: s
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does having learners build an organization of the content as a concept map help, and against what comparison?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **12 distinct studies** (6 causal, 3 quant-synthesis, 1 review, 1 design, 1 theoretical), `q1`–`q4`, 6 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does having learners build an organization of the content as a concept map help, and against what comparison?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **13 distinct studies** (6 causal, 4 quant-synthesis, 1 review, 1 design, 1 theoretical), `q1`–`q4`, 7 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -101,6 +101,7 @@ In Experiment 1, 80 undergraduates studied a science text in one of four ways: s
 | Jonassen 1993 | q1 · theoretical · r? | i? | [The authors report that an earlier study suggests heavier cognitive demands in concept-map](heavy-cognitive-demands-of-mapping-can-be-counterproductive.md) (qualifies) |
 | [Bharat Anand 2026](https://doi.org/10.48550/arxiv.2605.18143) | q3 · causal · r2 | i? | [In one randomized working-paper experiment, conceptual-map scaffolding gave LLM-using novi](conceptual-map-scaffolding-reduces-novice-variance.md) (supports) |
 | El-Koumy 1999 | q3 · causal · r2 | i? | [Teacher-student interactive semantic mapping produced higher EFL reading comprehension pos](interactive-semantic-mapping-outperforms-teacher-initiated-and-student-mediated.md) (qualifies); [Teacher-initiated and student-mediated semantic mapping did not differ significantly in th](teacher-initiated-and-student-mediated-mapping-no-difference.md) (qualifies) |
+| [Dimitris Anastasiou · Clare Nangsin Wirngo · Pantelis Bagos 2024](https://doi.org/10.1007/s10648-024-09877-y) | q4 · quant-synthesis · r2 | i2; i? | [Concept mapping has a moderate overall positive effect on science achievement for elementa](concept-maps-moderate-overall-science-achievement-effect.md) (supports); [Concept-mapping effects on science achievement did not differ significantly between physic](concept-map-effects-vary-by-science-subject.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -150,7 +151,7 @@ In Experiment 1, 80 undergraduates studied a science text in one of four ways: s
 - [In a study of faculty and student perspectives on gateway math, multiple representations and explanations were seen as aiding understanding, but faculty lack time to source or develop them](multiple-representations-aid-understanding-faculty-time.md) — related
 - [In one randomized working-paper experiment, conceptual-map scaffolding gave LLM-using novices marginally higher scores (p < .10) and lower score variance, with a marginal benefit concentrated among low-AIC novices](conceptual-map-scaffolding-reduces-novice-variance.md) — related
 - [Concreteness, imagery, and verbal associative processes play major roles across multiple educational domains](concreteness-imagery-associative-roles-educational-domains.md) — related
-- [Self-explanation beats unguided studying for equal time, but instructional explanations, problem solving and retrieval practice can be equally or more effective](instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) — related
+- [Self-explanation prompts beat unguided studying for equal time, but show no overall advantage over instructional explanations and can be weaker than repeated testing](instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) — related
 - [Self-constructing a complete concept map produces better delayed recall than completing, sorting a map, or writing a summary, with the largest effect in the I+C structure](self-constructed-cm-better-recall.md) — a narrower finding that bears on this claim
 - [Self-constructed collaborative concept maps trigger more deep exploratory talk and less non-dialogic talk than completing or sorting maps, which yield mostly superficial exploratory talk](self-constructed-cm-deep-exploratory-talk.md) — related
 - [AI shifts the learner's role from producer to evaluator of mathematical meaning across multiple generative strategies](production-to-evaluation-shift-generative-strategies.md) — related

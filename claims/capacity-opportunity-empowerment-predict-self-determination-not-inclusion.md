@@ -42,7 +42,8 @@ SEM analysis of baseline data from the multistate longitudinal intervention-eval
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Inclusion in general is very unlikely to increase or decrease learning and psychosocial adjustment of children with special needs](inclusion-general-no-increase-or-decrease-learning-psychosocial.md) — the general claim this finding bears on, with the studies behind it
 - [Teachers rated students' capacity for self-determination differently by level of cognitive impairment, but rated opportunities for self-determination similarly across impairment levels](teacher-capacity-ratings-vary-cognitive-impairment-opportunities-do-not.md) — related
 - [The pattern of predictive relationships for self-determination differed significantly depending on which measure of self-determination was used](self-determination-predictor-patterns-vary-by-measure.md) — related

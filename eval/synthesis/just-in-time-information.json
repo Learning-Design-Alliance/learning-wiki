@@ -45,6 +45,50 @@
         [
           "learners-prefer-incremental-hints-over-solutions",
           "~"
+        ],
+        [
+          "hint-factory-mdp-hints-effective",
+          "+"
+        ],
+        [
+          "guided-hints-largest-learning-gains",
+          "+"
+        ],
+        [
+          "personalized-hints-improve-success-rate-pilot",
+          "+"
+        ],
+        [
+          "gai-hints-improve-low-achievers-compulsory-recommendation",
+          "~"
+        ],
+        [
+          "uncontrolled-hint-use-reduces-learning",
+          "~"
+        ],
+        [
+          "hints-in-multiple-try-feedback-increase-learning-phase-performance",
+          "+"
+        ],
+        [
+          "hints-improve-delayed-testing-one-week-later",
+          "+"
+        ],
+        [
+          "hints-no-significant-immediate-testing-effect",
+          "-"
+        ],
+        [
+          "session-performance-predicts-exam-no-treatment-effect",
+          "-"
+        ],
+        [
+          "its-on-demand-features-significant-effects",
+          "~"
+        ],
+        [
+          "hints-beneficial-at-medium-skill-level",
+          "~"
         ]
       ]
     },
@@ -67,6 +111,54 @@
         [
           "helpcoach-greater-knowledge-retention-one-week",
           "~"
+        ],
+        [
+          "ineffective-help-seeking-log-data-findings",
+          "+"
+        ],
+        [
+          "on-demand-hint-requests-rare-and-equivalent",
+          "+"
+        ],
+        [
+          "intent-enactment-gap-genai-help-seeking",
+          "+"
+        ],
+        [
+          "solution-access-differs-hints-do-not",
+          "+"
+        ],
+        [
+          "metacognitive-feedback-improves-help-seeking-behavior",
+          "+"
+        ],
+        [
+          "help-tutor-no-domain-learning-gains",
+          "~"
+        ],
+        [
+          "help-seeking-error-rate-73-percent",
+          "+"
+        ],
+        [
+          "stated-intentions-weakly-match-enacted-help-seeking",
+          "+"
+        ],
+        [
+          "help-tutor-no-effect-avoidance-paper-measures",
+          "~"
+        ],
+        [
+          "help-seeking-transfer-after-extended-support",
+          "~"
+        ],
+        [
+          "dialogue-episodes-shift-answer-making-to-sensemaking",
+          "~"
+        ],
+        [
+          "responsive-pal-requests-underused",
+          "+"
         ]
       ]
     }

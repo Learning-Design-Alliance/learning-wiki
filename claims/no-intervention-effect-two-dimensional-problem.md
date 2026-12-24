@@ -52,6 +52,6 @@ ANOVA on problem 2 scores in the recitation-quiz study (N = 50 PO, 39 DO, 29 NS 
 - [Explicitly prompting students to draw a diagram significantly increased the percentage who drew a productive diagram on the one-dimensional electrostatics problem, while providing a diagram did not](prompting-increases-productive-diagram-drawing-1d-problem.md) — related
 - [Students provided with diagrams performed significantly worse than prompted and no-support students on two electrostatics quiz problems, with large effect sizes](provided-diagrams-worse-electrostatics-quizzes.md) — related
 - [Within the no-support group, students who drew a diagram and those who did not performed similarly on problem 2](ns-group-drawing-null-difference.md) — related
-- [Across ten quiz problems in a semester, providing a diagram never improved performance and was detrimental on three](providing-diagrams-never-beneficial.md) — related
+- [In one physics course, giving students a diagram makes no reliable difference on a late quiz problem or on midterm and final exam scores](providing-diagrams-never-beneficial.md) — related
 - [Providing students a diagram (DO group) led to significantly worse quiz performance than prompting them to draw one or giving no diagram support](partial-diagram-intervention-worse-quiz-performance.md) — related
 - [Neither error-belief inductions nor post-error prompts affected knowledge post-test performance](no-knowledge-gains-from-error-manipulations.md) — a narrower finding that bears on this claim

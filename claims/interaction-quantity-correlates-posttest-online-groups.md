@@ -83,6 +83,25 @@ One class of medical students discussed clinical cases in an online forum over f
 
 > "Our findings indicate that there was no statistically significant correlation among the grades and the thirteen centrality measures studied in the teaching network."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners who post and interact more in an online course's discussions get better grades?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **10 distinct studies** (8 associational, 1 causal, 1 review), `q1`–`q3`, 5 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Brewer 2003 | q3 · associational · r2 | i? | this claim |
+| [Lowes et al. 2015](https://doi.org/10.18608/jla.2015.22.13) | q2 · associational · r2 | i2 · medium, r = .365 for posts written | this claim |
+| [Saqr et al. 2020](https://doi.org/10.1038/s41598-020-71483-z) | q2 · associational · r1 | i2 · medium, rs = 0.47 for replies received in the collaborative phase | this claim |
+| [Jaebong Yoo & Jihie Kim 2014](https://doi.org/10.1007/s40593-013-0010-8) | q2 · associational · r1 | i1 | [Simple participation quantity measures (total and reply message counts) correlate with pro](message-frequency-correlates-grades.md) (supports) |
+| Jorczak and Dupuis 2011 | q2 · causal · r1 | i2 | [In the online sections, exam scores correlated moderately with both online discussion part](exam-correlations-discussion-and-other-activities.md) (supports) |
+| [Saqr M 2018](https://doi.org/10.1371/journal.pone.0203590) | q2 · associational · r2 | i? | [Students' SNA centrality measures (participation, information exchange, connectedness, soc](sna-centrality-correlates-with-pbl-performance.md) (supports); [In-degree centrality, but not degree or out-degree, is moderately correlated with final gr](in-degree-centrality-moderately-correlated-final-grade.md) (qualifies) |
+| [Cristian Candia 2022](https://doi.org/10.48550/arxiv.2203.05621) | q2 · associational · r2 | i? | [Node degree in the discussion-forum co-participation network has a significant positive ef](forum-node-degree-positive-gpa-effect.md) (supports) |
+| [Adrienne Traxler 2018](https://doi.org/10.1103/physrevphyseducres.14.020107) | q2 · associational · r1 | i0 | [Total forum contribution count correlates with final grade only in Semester 3](post-count-grade-correlation-only-semester3.md) (qualifies) |
+| [Picciano 2002](https://doi.org/10.24059/olj.v6i1.1870) | q1 · associational · r? | i? | [The Web-based learning literature supports the assumption that interaction is important fo](interaction-assumed-important-online-course-questions-remain.md) (qualifies) |
+| [Simon Fauvel 2016](https://doi.org/10.48550/arxiv.1601.06862) | q2 · review · r2 | i? | [Forum reputation system increases speed and volume of responses but does not improve grade](reputation-system-responses-not-grades.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 All three studies are correlational, so more able or more motivated students may simply post more. They count different things: interactions within small groups, posts in class sections, and links in a discussion network. They also use different outcomes: a posttest, a final grade that includes participation, and an exam. One of them found no link at all while the teacher led the discussion. The original paper found a positive correlation but does not print its size.

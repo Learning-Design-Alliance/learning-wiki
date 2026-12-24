@@ -43,8 +43,9 @@ Experiment 2 replicated Experiment 1 with a car braking system lesson; on the pr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Presenting related material contiguously in space and time yields large learning benefits](contiguity-spatial-temporal-large-learning-benefits.md) — the general claim this finding bears on, with the studies behind it
 - [Mayer Anderson 1992 Concurrent Problem Solving Pumps](mayer-anderson-1992-concurrent-problem-solving-pumps.md)
 - [Animation without concurrent narration was no more effective than no instruction for meaningful learning](animation-alone-no-better-than-no-instruction.md) — related
 - [Treatment groups showed equivalent retention exceeding control, except the animation-only group, in the brake lesson](mayer-anderson-1992-retention-brakes.md) — related

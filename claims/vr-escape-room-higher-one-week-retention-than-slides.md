@@ -62,7 +62,8 @@ Within-group paired comparisons at follow-up showed "no significant differences 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Pediatric nursing and medical residents' knowledge scores were higher after a sepsis-themed escape room than before it, and stayed higher three months later, in one group with no comparison group reported](sepsis-escape-room-resident-knowledge-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Both instructional conditions showed significant immediate learning gains from pre-test to post-test, measured within each condition](both-conditions-significant-pre-post-gains.md) — related
 - [MetaRoundWorm participants achieved significantly higher immediate post-test scores than interactive-slides participants](vr-escape-room-higher-immediate-posttest-than-slides.md) — related

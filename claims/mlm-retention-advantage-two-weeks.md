@@ -44,8 +44,9 @@ Retention Test administered about two weeks after the lessons to the 45 of 63 ra
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students given multimedia pre-lectures scored almost 6 points higher than textbook-only students on an immediate assessment of economics concepts](multimedia-prelectures-higher-immediate-assessment.md) — the general claim this finding bears on, with the studies behind it
 - [Fifteen graduate students in one advanced astronomy course each built an interactive educational software module as their term project](graduate-students-develop-interactive-modules-as-course-project.md) — related
 - [The MLM group showed greater preference for the study materials over their current textbook than the two text-based groups](mlm-group-prefers-study-materials-over-textbook.md) — related
 - [MLM-script presentations fall between the other two groups: above the Textbook group but below the MLM group, as multimedia learning theory predicts](mlm-script-intermediate-between-mlm-and-textbook.md) — related

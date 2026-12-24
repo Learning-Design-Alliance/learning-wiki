@@ -54,4 +54,3 @@ Quasi-experiment with 48 Vietnamese EFL students in three intact classes (CT N=1
 - [Form Recognition scores exceed Form and Meaning Recall scores for all three groups on both post-tests](recognition-exceeds-recall-formulaic-sequences.md) — related
 - [No significant difference in immediate Form Recognition of Repeating patterns among the three groups](no-significant-immediate-difference-repeating-recognition.md) — related
 - [Low-proficiency EFL students explicitly taught formulaic sequences on top of a coursebook course scored higher on receptive form-meaning tests than students taught with the coursebook alone, with large effect sizes](explicit-fs-teaching-beats-coursebook-only.md) — related
-- [Students given about 160 minutes of explicit teaching of formulaic sequences alongside their coursebook knew more of them than students who only met them in the coursebook, and still did three weeks later](explicit-plus-incidental-fs-superior.md) — related

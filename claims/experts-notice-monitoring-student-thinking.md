@@ -43,8 +43,9 @@ Generalized linear model comparison of counts from the lesson-analysis survey (1
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Expert teachers interpret complex classroom phenomena more accurately and fluidly than novices and postulants](expert-teachers-interpret-classroom-phenomena-better.md) — the general claim this finding bears on, with the studies behind it
 - [Expert active-learning instructors self-report using more research-based teaching practices than novices](experts-more-research-based-practices.md) — related
 - [Experts provide more suggestions for improving active-learning lessons supported by reasoning than novices](experts-more-suggestions-with-reasoning.md) — related
 - [Expert active-learning instructors notice creating opportunities for generative work significantly more often than novices](experts-notice-generative-work.md) — related

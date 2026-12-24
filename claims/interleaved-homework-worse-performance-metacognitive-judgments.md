@@ -62,8 +62,9 @@ End-of-assignment metacognitive judgments collected on each homework assignment;
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interleaved practice produced lower practice-phase performance than blocked practice, replicating prior findings](interleaved-practice-lower-practice-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Undergraduate physics students given interleaved homework scored higher on surprise criterial tests than those given blocked homework, with a larger difference in Stage 2](interleaving-criterial-test-benefit-physics.md) — reports the opposite
 - [Learners Misjudge Spacing Benefits](learners-misjudge-spacing-benefits.md) — related
 - [About two thirds of learners judged blocking more effective than interleaving, although blocking gave worse or no better test performance](metacognitive-illusion-blocking-interleaving.md) — related

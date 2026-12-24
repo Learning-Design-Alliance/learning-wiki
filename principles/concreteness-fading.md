@@ -50,7 +50,7 @@ sources:
 # Concreteness Fading
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 30 claims (15 for, 13 mixed, 2 against) · 47 studies (25 causal, 7 quant-synthesis, 6 review, 6 theoretical, 2 qualitative, 1 associational), `q1`–`q4` · 16 of 47 report an effect size · 22 claims rest on one study
+> **Evidence** · 30 claims (14 for, 14 mixed, 2 against) · 48 studies (25 causal, 8 quant-synthesis, 6 review, 6 theoretical, 2 qualitative, 1 associational), `q1`–`q4` · 17 of 48 report an effect size · 21 claims rest on one study
 
 ## Conditional relationship
 
@@ -77,7 +77,7 @@ The claims establish the direction (concrete, then iconic, then abstract, linked
 6. **Make the concrete stage impractical rather than forbidden.** Raise the size of the problems (more cubes, larger numbers) until handling the objects is slower than writing the symbol, so the learner chooses the notation. Basis: the fading move in [the cube-tower teaching experiment](../claims/cube-tower-sequence-elaborated-cf-instantiation.md) [+W] (see the strategy [increase task size to force fading](../strategies/increase-task-size-to-force-fading.md)).
 7. **Moving on.** Move a learner from one stage to the next when they can do two new items at the current stage and say which part of the earlier representation each part corresponds to; move back a stage after two errors in a row on the same structure. (Untested proposal.)
 8. **Across a unit of three to five sessions**: sessions 1–2 carry the three stages for the first idea; later sessions start each new, related idea at the iconic stage, and start at the concrete stage again only for an idea with a new structure. (Untested proposal.)
-9. **Judge it on the abstract notation and on transfer items without the objects**, not on how well learners handle the model. Basis: [fading condition outperformed generic and concrete conditions](../claims/fading-condition-outperformed-generic-and-concrete.md) [+W], which measured learning and transfer.
+9. **Judge it on the abstract notation and on transfer items without the objects**, not on how well learners handle the model. Basis: [fading condition outperformed generic and concrete conditions](../claims/concreteness-fading-best-transfer-undergraduates.md) [+W], which measured learning and transfer.
 
 ## Fitting the design to a situation
 
@@ -85,10 +85,10 @@ Three facts change the decision most. Ask for them when the brief omits them: **
 
 | If the brief says… | Then change… | Basis |
 |---|---|---|
-| Learners are novices who cannot yet say what the symbols mean | Use all three stages, with the links in steps 3–4 | [Fading condition outperformed generic and concrete conditions](../claims/fading-condition-outperformed-generic-and-concrete.md) [+W]; [Manipulatives require connection to concept](../claims/manipulatives-require-connection-to-concept.md) [+M] |
+| Learners are novices who cannot yet say what the symbols mean | Use all three stages, with the links in steps 3–4 | [Fading condition outperformed generic and concrete conditions](../claims/concreteness-fading-best-transfer-undergraduates.md) [+W]; [Manipulatives require connection to concept](../claims/manipulatives-require-connection-to-concept.md) [+M] |
 | Learners are advanced and already read the notation (`high-prior-knowledge`) | Start at the abstract stage; keep a drawing ready to point back to on errors | [Expertise reversal](../claims/expertise-reversal-effect.md) [~M], carried from guidance formats to concrete representations, untested for them here |
 | Young children (early primary, kindergarten) | Keep the concrete stage longer, across several sessions, with the teacher's words naming the relation as children act | [Manipulatives improve math learning](../claims/manipulatives-improve-math-learning.md) [+M] (kindergarten to college); the longer stage is an untested proposal |
-| Adults or undergraduates learning a formal structure | Use a short concrete stage (one session or less) and move to iconic quickly | [Fading condition outperformed generic and concrete conditions](../claims/fading-condition-outperformed-generic-and-concrete.md) [+W] (undergraduates); the length is untested |
+| Adults or undergraduates learning a formal structure | Use a short concrete stage (one session or less) and move to iconic quickly | [Fading condition outperformed generic and concrete conditions](../claims/concreteness-fading-best-transfer-undergraduates.md) [+W] (undergraduates); the length is untested |
 | The goal is retention of a procedure more than transfer | The concrete stage still helps; expect most of the gain on retention, less on problem solving and transfer | [Manipulatives improve math learning](../claims/manipulatives-improve-math-learning.md) [+M] |
 | Self-paced online, no teacher to make the links | Build the links into the material: each drawing shown beside its object and its symbol, with a prompt to say which part matches which | untested proposal; the need for the link rests on [Manipulatives require connection to concept](../claims/manipulatives-require-connection-to-concept.md) [+M] |
 | System-paced video or slides | Show the object, then the same scene redrawn as a diagram, then the symbol, with a pause and a question at each change; do not cut straight from object to equation | untested proposal |
@@ -121,7 +121,7 @@ These rows are proposals, untested with learners as diagnostics.
 
 ## Evidence and qualifications
 
-- [A conference paper reports that, in McNeil and Fyfe (2012), undergraduates taught with concreteness fading outperformed those taught in generic or concrete conditions](../claims/fading-condition-outperformed-generic-and-concrete.md) [+W]: the only direct test of the full sequence against both alternatives recorded here, McNeil and Fyfe (2012), reported second-hand in a conference paper, with no effect size.
+- [A conference paper reports that, in McNeil and Fyfe (2012), undergraduates taught with concreteness fading outperformed those taught in generic or concrete conditions](../claims/concreteness-fading-best-transfer-undergraduates.md) [+W]: the only direct test of the full sequence against both alternatives recorded here, McNeil and Fyfe (2012), reported second-hand in a conference paper, with no effect size.
 - [Manipulatives require connection to concept](../claims/manipulatives-require-connection-to-concept.md) [+M]: Fyfe et al.'s (2014) systematic review rejects the concrete-versus-abstract choice and argues for concrete material explicitly and gradually faded to the symbol. No effect size.
 - [Concreteness fading provides advantages beyond the sum of the benefits of concrete and abstract materials](../claims/manipulatives-require-connection-to-concept.md) [+W]: the same review's central argument.
 - Four mechanisms the review proposes, none tested in the text read: [interpreting opaque symbols through well-understood objects](../claims/fading-helps-interpret-abstract-symbols.md) [+W], [embodied grounding of abstract thinking](../claims/fading-provides-embodied-grounding.md) [+W], [a store of memorable images for when symbols lose meaning](../claims/fading-builds-memorable-images.md) [+W], and [stripping away extraneous concrete properties](../claims/fading-distills-generalizable-properties.md) [+W].
@@ -138,6 +138,7 @@ Taken together: in the claims read here, the case for the full concrete–iconic
 - *Does moving from concrete to iconic to abstract, with explicit links, beat starting abstract or staying concrete?* [Manipulatives require connection to concept](../claims/manipulatives-require-connection-to-concept.md) [+M]
 - *Does a concrete stage help at all over abstract symbols alone?* [Manipulatives improve math learning](../claims/manipulatives-improve-math-learning.md) [+M]
 - *By what route is concreteness fading thought to work?* [Concreteness fading helps learners interpret opaque abstract symbols](../claims/fading-helps-interpret-abstract-symbols.md) [+W]
+- *Do simplified, schematic visuals teach better than realistic, detailed ones?* [Schematic visual games show larger learning effects than realistic games, which show no significant benefit over nongame conditions](../claims/schematic-visuals-outperform-realistic.md) [~W]
 
 ## Further evidence, not yet read against this model
 

@@ -62,8 +62,9 @@ Second-choice analysis given first choice (Fig. 5); among students ranking A fir
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Higher-quality prompt engineering skills predict the quality of LLM output in goal-directed use of generative AI tools](prompt-engineering-skill-predicts-llm-output-quality.md) — the general claim this finding bears on, with the studies behind it
 - [Second-choice rankings show no common preference, with strong characteristic patterns for students whose first choice was B or C](no-common-second-choice-pattern.md) — related
 - [Feedback generated from students' self-crafted prompts is the least preferred choice](self-crafted-prompt-feedback-least-preferred.md) — possibly the same claim (merge candidate)
 - [Introductory physics students most often rank AI feedback generated from a prompt combining prompt-engineering techniques with effective-feedback principles as most useful](students-prefer-ai-feedback-from-engineered-effective-prompts.md) — possibly the same claim (merge candidate)

@@ -47,7 +47,7 @@ The review's percentage-of-significant-effects analysis of programme characteris
 ## Related Claims
 - [Evidence on meditation and academic achievement is scant: only three published studies, with the strongest from TM programmes on standardised test scores](meditation-academic-achievement-insufficient-evidence.md) — related
 - [Transcendental meditation programmes showed a higher percentage of significant well-being effects than mindfulness-based and other meditation types, possibly due to settings and delivery](tm-higher-significant-effects-than-mindfulness.md) — related
-- [Program and delivery characteristics moderate SEL effects: implementation quality, duration, skill practice, and delivery agent](sel-effects-moderators-implementation-delivery.md) — a broader claim this one bears on
+- [In a meta-analysis of secondary-school SEL programmes, duration, insight building, practice and whole-staff involvement are associated with larger effects](sel-effects-moderators-implementation-delivery.md) — a broader claim this one bears on
 - [Teacher-supported learning scaffolds show the largest effect (ES = 0.92), and longer intervention durations yield larger effects](teacher-scaffolds-and-longer-duration-stronger-cps-effects.md) — related
 - [In an interim 2011 meta-regression, implementation quality, shorter program duration and community-based delivery were associated with larger dropout-program effects; the final review confirmed only implementation quality](implementation-duration-community-moderators.md) — related
 - [Interventions lasting one to two months show the largest effect, and effects do not increase consistently with longer duration](ai-effect-duration-one-to-two-months-peak.md) — related

@@ -43,8 +43,9 @@ Cross-study comparison reported in the abstract and general discussion. Study 1 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Coherence Principle Irrelevant Material Hurts Learning](coherence-principle-irrelevant-material-hurts-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Irrelevant instructional humour yields worse recall performance than relevant humour in adolescent learners](irrelevant-humour-worse-recall-adolescents.md) — related
 - [Irrelevant instructional humour yields worse transfer performance than relevant humour and than no humour in adult learners](irrelevant-humour-worse-transfer-adults.md) — related
 - [Relevant examples are perceived as more relevant than relevant humour, which may explain relevant humour's inconsistent effectiveness](relevant-examples-perceived-more-relevant-than-humour.md) — related

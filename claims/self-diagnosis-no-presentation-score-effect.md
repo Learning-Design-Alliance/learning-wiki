@@ -43,8 +43,9 @@ Classroom quasi-experiment; Table 6 gives midterm presentation means across grou
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-assessing against a rubric improved the quality of student work in two non-randomised studies, one of which also found more stress and performance-avoidance](rubrics-improve-student-work.md) — the general claim this finding bears on, with the studies behind it
 - [Introductory physics students given a diagnosis rubric and solution outline for self-diagnosis scored higher than a control group on a later midterm problem (0.53 against 0.42), but the difference was not statistically significant (p = 0.112)](rubric-outline-self-diagnosis-better-midterm-physics.md) — related
 - [Rubric-supported presentation self-diagnosis improved presentation self-diagnosis but did not improve midterm solution presentation](presentation-rubric-aids-self-diagnosis-not-midterm-presentation.md) — related
 - [Within the rubric-and-outline group, self-diagnosis physics scores showed only a minor positive, non-significant correlation with midterm physics scores, and other groups showed no correlations](self-diagnosis-score-midterm-correlations-weak.md) — related

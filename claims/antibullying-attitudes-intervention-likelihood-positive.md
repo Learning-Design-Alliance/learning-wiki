@@ -41,6 +41,18 @@ Three-level random-effects meta-analysis of hypothetical (intervention likelihoo
 
 > "The overall association between teachers' antibullying attitude and their intervention likelihood was r = 0.48, p < 0.001. Thus, higher antibullying attitudes were associated with a greater likelihood that teachers would respond in hypothetical"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Which teachers say they would step in when they see bullying: do their attitudes, empathy and sense of how serious it is matter?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (2 quant-synthesis, 1 associational), `q2`–`q3`, 2 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Dawes 2024](https://doi.org/10.1007/s10648-024-09951-5) | q3 · quant-synthesis · r3 | i3 | this claim |
+| [Grădinariu 2021](https://doi.org/10.35923/jes.2021.2.03) | q2 · associational · r1 | i3 | [The more serious teachers judged bullying vignettes to be, the more likely they said they ](perceived-severity-predicts-teacher-reaction.md) (supports) |
+| [Karen Aldrup · Bastian Carstensen · Uta Klusmann 2022](https://doi.org/10.1007/s10648-021-09649-y) | q3 · quant-synthesis · r2 | i? | [Teachers' empathy for victims of bullying is associated with a greater self-reported likel](teacher-empathy-bullying-intervention.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

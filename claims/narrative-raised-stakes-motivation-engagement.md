@@ -44,11 +44,13 @@ Qualitative theme from the Week 16 reflective responses (N = 78): "The narrative
 Problems in the article itself, found on checking this page against it: The article reports three survey items as non-significant although their printed p-values are 0.049, 0.020 and 0.004, without stating a corrected threshold; Q11 is printed as Z = -4.642 in the text and -4.462 in Table 3.
 
 ## Related Claims
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
+
+- [Students in design studio courses report high personal motivation and attribute it to world impact, authentic career-relevant work, autonomy and outside collaboration](studio-authentic-motivation-beyond-grades.md) — the general claim this finding bears on, with the studies behind it
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [Nervousness is the main emotion students identify after their first simulation day, and students link nerves to detrimentally influenced client interactions](nervousness-main-emotion-simulation-reflection.md) — related
 - [Student academic-related anxiety and motivation in the course were shaped by three themes: communicating clear goals and expectations, instructor approachability and individualized assessment, and alignment between perceived effort and outcomes](student-themes-assessment-stress-motivation.md) — related
 - [In one extreme case, two sixth-graders with a choice-rich, ungraded STEAM infrastructure extended a game-design challenge into a year-long self-directed project well beyond its designed scope](choice-rich-infrastructure-supports-productive-deviation-and-learning.md) — related
-- [Authentic, challenging projects in the Learning Studio developed students' self-efficacy for future careers](authentic-projects-build-career-self-efficacy.md) — related
+- [Authors of a project report say that one student's podcasting project in the Learning Studio helped develop her self-efficacy and her belief that she could succeed as a podcaster](authentic-projects-build-career-self-efficacy.md) — related
 - [In end-of-course reflections, students described the narrative framework as making them feel like real engineers](narrative-fostered-professional-identity.md) — related
 - [Students report that daily-life WebQuest tasks made learning fun and that group work strengthened solutions and motivation](student-opinions-webquest-daily-life-groupwork.md) — related
 - [Students perceive wellness course content as immediately applicable to daily life, which they describe as heightening motivation and sustained engagement](perceived-relevance-heightens-engagement.md) — related

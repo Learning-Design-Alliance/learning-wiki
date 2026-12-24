@@ -44,7 +44,7 @@ The article offers concrete classroom experiments built on Edaq530's level-cross
 
 - [Secondary-school students in an optional physics class learned to use Edaq530 with ease and were motivated to devise their own experiments](../claims/edaq530-student-class-creativity.md) [+W]
 - [In a teacher training workshop, most participants chose to report on an Edaq530 demonstration experiment and expected to incorporate the material into their teaching](../claims/edaq530-teacher-workshop-uptake.md) [+W]
-- [Physical Experience Enhances Science Learning](../claims/physical-experience-enhances-science-learning.md) [+M]
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](../claims/physical-experience-enhances-science-learning.md) [+M]
 
 ## Related Strategies
 

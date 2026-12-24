@@ -43,11 +43,14 @@ Trial that randomised 120 classes (2,736 pupils) in ten secondary schools in Nor
 
 ## Discussion
 
-
 ## Learner Variables
 - [Reading and Language](../learner-variables/reading-and-language.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Peer Tutoring Improves Achievement](peer-tutoring-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [Learning By Teaching Improves Tutor Learning](learning-by-teaching-improves-tutor-learning.md) — the general claim this finding bears on, with the studies behind it
 - [No reliable difference in reading was detected between Year 7 pupils given Rhythm for Reading and a waitlist control group](rhythm-for-reading-no-significant-overall-reading-effect.md) — related
 - [No reliable difference in reading was detected between Year 7 pupils taught the Vocabulary Enrichment Full Programme and pupils in usual English lessons](vefp-no-significant-impact-reading-ability.md) — related
 - [No reliable difference in Year 7 reading was detected between schools offering the LIT reciprocal teaching programme and control schools](lit-no-significant-year-group-impact.md) — related

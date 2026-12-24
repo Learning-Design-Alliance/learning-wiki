@@ -62,8 +62,9 @@ The analysis reports a student quote attributing a non-functional dynamic to a s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teams in one two-day hackathon faced cognitive, motivational, emotional, behavioral and external challenges that hampered teamwork](hackathon-teamwork-challenges-sixteen-general-seven-types.md) — the general claim this finding bears on, with the studies behind it
 - [Most students in a redesigned project-based physics lab reported satisfaction with their team's project achievements](project-lab-majority-satisfaction.md) — related
 - [Social dynamics — trust, friendship, openness, and rudeness — shape the effectiveness of dialogic interactions](trust-and-social-dynamics-shape-dialogic-effectiveness.md) — related
 - [Thematic analysis of debrief responses revealed six themes: communication, quality of care, team function and dynamics, resource allocation, preparation and response, and support](six-themes-clinical-debriefing-thematic-analysis.md) — related

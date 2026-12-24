@@ -60,6 +60,19 @@ Within the Training-Probe condition, paired comparisons showed children "did bet
 
 > "Paired comparisons showed that children did better in the Assessment, Transfer-i, and Transfer-2 phases than in the Exploration phase, but there were no differences in mean CVS scores among the three later phases."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do children need to be told how to run a fair test, or will they learn to control variables by experimenting?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **4 distinct studies** (1 causal, 1 theoretical, 1 quant-synthesis, 1 review), `q2`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Chen 1999 | q3 · causal · r2 | i? | this claim; [Children trained with explicit instruction and probes became good experimenters at transfe](cvs-training-produces-good-experimenters.md) (supports); [Probe questions without direct instruction did not improve children's ability to design un](probes-alone-no-cvs-improvement.md) (supports) |
+| [Willingham 2008](https://doi.org/10.3200/aepr.109.4.21-32) | q2 · theoretical · r3 | i? | [Explicit instruction plus practice in controlling variables transfers to new materials sev](control-of-variables-instruction-transfers-seven-months.md) (supports) |
+| [Schwichow 2016](https://doi.org/10.1016/j.dr.2015.12.001) | q2 · quant-synthesis · r2 | i? | [Older students show significantly larger learning effects from CVS instruction in cross-se](age-moderator-cvs-learning-effects.md) (qualifies) |
+| [de Jong 2023](https://doi.org/10.1016/j.edurev.2023.100536) | q2 · review · r2 | i? | [Explicit teaching of the control-of-variables strategy shows no advantage over not explici](cvs-explicit-teaching-no-advantage.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

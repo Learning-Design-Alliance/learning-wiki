@@ -39,7 +39,7 @@ The article recommends applying the interaction-centered model early: "the study
 
 ## Claims
 
-- [Alternative conceptions persist alongside scientific conceptions and resist change even after instruction](../claims/alternative-conceptions-persist-coexist.md) [+W]
+- [A theoretical review of earlier behavioural and brain-imaging work argues that learning science suppresses earlier intuitions rather than replacing them](../claims/alternative-conceptions-persist-coexist.md) [+W]
 - [Alternative conceptions originate in contextual sources including teachers, media, textbooks, physical and social environments](../claims/contextual-sources-of-alternative-conceptions.md) [+W]
 - [Neuroscience shows prefrontal and anterior cingulate areas exert inhibitory control over alternative conceptions during learning](../claims/inhibitory-control-alternative-conceptions-prefrontal.md) [+M]
 

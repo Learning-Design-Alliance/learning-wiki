@@ -1,7 +1,7 @@
 ---
 type: claim
-title: CSCL collaboration scripts substantially improve domain-specific and collaborative-skill outcomes compared with unstructured CSCL
-description: CSCL collaboration scripts substantially improve domain-specific and collaborative-skill outcomes compared with unstructured CSCL
+title: "A theoretical article reports, citing one meta-analysis, that CSCL collaboration scripts improve domain-specific and collaborative-skill outcomes compared with unstructured CSCL"
+description: "A theoretical article reports, citing one meta-analysis, that CSCL collaboration scripts improve domain-specific and collaborative-skill outcomes compared with unstructured CSCL"
 id: cscl-scripts-improve-learning-outcomes
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 3
 ---
 
-# CSCL collaboration scripts substantially improve domain-specific and collaborative-skill outcomes compared with unstructured CSCL
+# A theoretical article reports, citing one meta-analysis, that CSCL collaboration scripts improve domain-specific and collaborative-skill outcomes compared with unstructured CSCL
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q2`

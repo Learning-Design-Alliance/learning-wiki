@@ -3,13 +3,13 @@ type: claim
 title: "A syllabus that clearly connects service work to course content had the strongest correlation with students' self-reported civic competence in community-based learning courses"
 description: "A syllabus that clearly connects service work to course content had the strongest correlation with students' self-reported civic competence in community-based learning courses"
 id: syllabus-service-content-connection-strongest-pedagogical-relationship
+aliases: [discussion-common-race-political-topics-underused]
 status: review
 generated:
   by: "process:wiki-ingest"
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2013
-source_checked: 2026-12-24
 sources:
   - id: stokamer-2013
     resource: "https://eric.ed.gov/?id=EJ1005302"
@@ -25,10 +25,13 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2` · `i3` large
-> **Currency** · newest study 2013 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
+
 `q2 i3` A syllabus clearly connecting service work to course content correlated with students' self-reported civic competence at r = .569, the strongest pedagogical relationship found in this correlational survey analysis. [→ Stokamer 2013](#stokamer-2013)
+
+`q1 i?` In course evaluations from 10,974 students, the teaching practices most strongly correlated with self-reported civic competence were a syllabus that clearly connects service work to course content (r = .569) and exploration of diversity (r = .552). [→ Stokamer 2013](#stokamer-2013)
 
 ## Evidence
 
@@ -41,6 +44,18 @@ Stokamer, S. (2013). Pedagogical Catalysts of Civic Competence: The Development 
 Pearson correlation analysis of pedagogical items with civic competence outcome mean scores from five years of course evaluation surveys, in which students reported both the teaching practices and their own learning. The syllabus-service connection (r = .569) and diversity exploration (r = .552) were the two strongest associations reported.
 
 > "The pedagogical practices with the strongest relationships to civic competence were exploration of diversity (r = .552) and a syllabus that clearly connects service work to course content ( r = .569)."
+
+<!-- merged 2026-12-24 from discussion-common-race-political-topics-underused: that page's entry for this study, which differed from the one above, kept verbatim.
+### Stokamer 2013
+
+Stokamer, S. (2013). Pedagogical Catalysts of Civic Competence: The Development of a Critical Epistemological Model for Community-Based Learning. Journal of Higher Education Outreach and Engagement, 17(1), 113. https://eric.ed.gov/?id=EJ1005302
+
+`q1 · i?` · `associational · r2`
+
+Correlations and cross-tabulations of end-of-course evaluations from about 700 sections of a required community-based learning program at one urban research university, 2005 to 2010. Students rated both the teaching practices and their own learning on the same survey, and no controls are described, so these are associations between self-reports, not effects of the practices. The article also reports that "80% of those attaining knowledge outcomes indicated that their instructors used class discussion" and that race or political topics were "used by only half of faculty but associated with civic competence"; it gives no comparison figure for students who did not attain those outcomes.
+
+> "The pedagogical practices with the strongest relationships to civic competence were exploration of diversity (r = .552) and a syllabus that clearly connects service work to course content (r = .569)."
+-->
 
 ## Studies bearing on this claim
 
@@ -63,10 +78,17 @@ Pearson correlation analysis of pedagogical items with civic competence outcome 
 One correlational analysis of a five-year course-evaluation dataset is recorded. "Strongest" means strongest among the pedagogical items in that dataset, and only narrowly: exploration of diversity correlated at r = .552 against the syllabus item's .569. A correlation does not show that writing such a syllabus raises civic competence. (Impact code corrected 2026-10-05 from `i2`: r = .569 is i3 under r bins.)
 
 ## Learner Variables
+
 - [Civic Mindedness](../learner-variables/civic-mindedness.md) — outcome: instruction changes it
 
 ## Related Claims
+
 - [A specific civic education subject provides valuable knowledge but is insufficient on its own to develop civic competence](civic-subject-alone-insufficient.md) — related
 - [Students who reported exploring diversity in community-based learning courses also rated their civic competence higher on every outcome](diversity-enhances-all-civic-competence-outcomes.md) — related
 - [Community projects need conceptual framing to avoid narrowing the learning object](community-projects-need-conceptual-framing-to-avoid-narrowing-the-learning-object.md) — related
-- [In one university's community-based learning courses, students' self-reported civic competence was associated with exploring diversity and with a syllabus that clearly connected the service work to course content](discussion-common-race-political-topics-underused.md) — possibly the same claim (merge candidate)
+- [Payne argues that color-blind ideology in schools precludes discussion of how outcomes and privilege are distributed by race](colorblindness-blocks-distribution-discussion.md) — the general claim this finding bears on, with the studies behind it
+- [Professor-student relationship quality correlates with civic attitudes: guidance, satisfaction and reassurance of competence positively with civic action and political awareness, conflict and antagonism negatively with social justice and diversity attitudes](professor-relationship-quality-civic-engagement-bidirectional.md) — related
+- [Service-learning students who rate their relationships with professors, community partners and peer mentors more positively report greater intention to be civically engaged](positive-relationships-increase-civic-engagement-intention.md) — related
+- [Service-Learning in higher education is reported to foster pro-social attitudes, civic engagement, well-being, and competences beyond mastery of a body of knowledge](sl-pathways-attitudes-competences-wellbeing.md) — a broader claim this one bears on
+- [The course produced no measurable increase in civic engagement or political action, and scores on both were low](sis-course-no-civic-engagement-effect.md) — related
+- [Conflict and antagonism with community partners negatively correlate with social justice and diversity attitudes](community-partner-conflict-negatively-correlates-social-justice.md) — related

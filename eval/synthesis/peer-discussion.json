@@ -29,6 +29,34 @@
         [
           "clicker-participation-and-homework-completion-predict-exam-performance",
           "~"
+        ],
+        [
+          "pi-peer-discussion-more-than-copying",
+          "+"
+        ],
+        [
+          "potential-learner-group-transfers-peer-learning",
+          "+"
+        ],
+        [
+          "pi-conceptest-ideas-retained-semester-end",
+          "+"
+        ],
+        [
+          "pi-outperforms-se-physiology-comprehension",
+          "+"
+        ],
+        [
+          "wilcoxon-significant-for-ti-not-pi",
+          "-"
+        ],
+        [
+          "peer-social-conflict-promotes-conservation",
+          "+"
+        ],
+        [
+          "ti-higher-normalized-gain-than-pi-similar-lenz-questions",
+          "~"
         ]
       ]
     },
@@ -59,6 +87,22 @@
         [
           "hocs-clickers-improve-locs-exam-performance",
           "~"
+        ],
+        [
+          "cps-higher-lecture-exam-improvement",
+          "~"
+        ],
+        [
+          "evs-small-significant-retention-problem-solving",
+          "+"
+        ],
+        [
+          "no-mcq-difference-evs-vs-traditional-lectures",
+          "-"
+        ],
+        [
+          "clickers-raise-attendance-not-scores-astronomy",
+          "-"
         ]
       ]
     },
@@ -77,6 +121,10 @@
         [
           "reformed-pedagogy-content-gains-but-no-reasoning-gains",
           "~"
+        ],
+        [
+          "pi-difficult-questions-greatest-gains",
+          "+"
         ]
       ]
     },
@@ -191,6 +239,58 @@
         [
           "prior-practices-mediate-class-interaction-appropriation",
           "~"
+        ],
+        [
+          "collaborative-inquiry-outperforms-individual-overall",
+          "+"
+        ],
+        [
+          "collaborative-learning-higher-posttest-knowledge-enteral-nutrition",
+          "+"
+        ],
+        [
+          "jpa-group-outperformed-traditional-group-post-test",
+          "+"
+        ],
+        [
+          "enhanced-tools-no-conceptual-understanding-advantage",
+          "-"
+        ],
+        [
+          "pf-collaborative-individual-no-conceptual-knowledge-difference",
+          "-"
+        ],
+        [
+          "collaboration-null-effects-pf-young-students",
+          "-"
+        ],
+        [
+          "collaborative-its-equal-conceptual-gains-elementary",
+          "-"
+        ],
+        [
+          "no-knowledge-difference-jigsaw-vs-tt",
+          "-"
+        ],
+        [
+          "group-work-no-significant-misconception-difference-newton-laws",
+          "-"
+        ],
+        [
+          "chen-2018-meta-analysis-cscl-positive-effects",
+          "+"
+        ],
+        [
+          "collaborative-learning-large-effect-turkish",
+          "+"
+        ],
+        [
+          "dyadic-self-study-beats-individual-inverted-classroom",
+          "+"
+        ],
+        [
+          "lo-modes-no-significant-difference-three-of-four-units",
+          "-"
         ]
       ]
     },
@@ -200,6 +300,126 @@
       "members": [
         [
           "clickers-fun-variation-over-learning",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "peer-co-construction-correct-group-response",
+      "question": "Can a group reach the right answer when none of its members had it alone?",
+      "members": [
+        [
+          "qm-clicker-co-construction-31-percent",
+          "+"
+        ],
+        [
+          "construction-co-construction-rates-ta-mcs",
+          "+"
+        ],
+        [
+          "qm-co-construction-peaks-half-correct",
+          "~"
+        ],
+        [
+          "co-construction-rare-19-percent-graduate-csem",
+          "~"
+        ],
+        [
+          "peer-groups-converge-incorrect-beyond-zpf",
+          "~"
+        ],
+        [
+          "incorrect-peer-discussion-still-improves",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "mcscl-group-size-moderator",
+      "question": "Does the number of learners in a small group change how much they learn from working together?",
+      "members": [
+        [
+          "group-size-no-effect-skills-transfer",
+          "+"
+        ],
+        [
+          "four-member-outperformed-dyads-alone-not-triads",
+          "~"
+        ],
+        [
+          "cmc-small-group-sizes-largest-effect",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "confidence-predicts-answer-switching",
+      "question": "When partners disagree, do students change their answer because of who is confident or because of the argument?",
+      "members": [
+        [
+          "low-own-confidence-drives-assumption-change",
+          "+"
+        ],
+        [
+          "arguments-change-minds-intellective-tasks",
+          "~"
+        ],
+        [
+          "peer-answer-correctness-moderates-vote-switching",
+          "~"
+        ],
+        [
+          "partner-confidence-no-effect-on-change",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "cscl-scripts-small-positive-domain-learning-effect",
+      "question": "When learners work together online, does scripting who does what raise what they learn about the subject?",
+      "members": [
+        [
+          "external-scripts-improve-cscl-discourse",
+          "~"
+        ],
+        [
+          "conversational-agent-prompts-improve-individual-and-dyad-outcomes",
+          "+"
+        ],
+        [
+          "optimal-external-scripting-level-overscripting",
+          "~"
+        ],
+        [
+          "script-no-effect-objective-crm-skills-test",
+          "-"
+        ],
+        [
+          "cscl-scripts-improve-learning-outcomes",
+          "+"
+        ],
+        [
+          "interdependence-type-no-achievement-effect-asynchronous",
+          "-"
+        ],
+        [
+          "script-no-direct-effect-learning-gains",
+          "-"
+        ],
+        [
+          "prestudy-ddr-perspective-integration",
+          "+"
+        ],
+        [
+          "specific-activity-combinations-domain-learning-moderator",
+          "~"
+        ],
+        [
+          "combined-transactivity-scripts-interfere",
+          "~"
+        ],
+        [
+          "maximal-cscl-script-outperformed-minimal-domain-specific-mas",
           "~"
         ]
       ]

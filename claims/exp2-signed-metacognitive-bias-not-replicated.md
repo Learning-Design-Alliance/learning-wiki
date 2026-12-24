@@ -48,7 +48,7 @@ Pre-registered one-way ANOVA with linear contrast on signed metacognitive bias i
 
 ## Related Claims
 
-- [Self Assessment Accuracy Is Low Without Training](self-assessment-accuracy-is-low-without-training.md) — the general claim this finding bears on, with the studies behind it
+- [Students' self-assessments vary widely in accuracy, and studying modeled examples of self-assessment makes them more accurate](self-assessment-accuracy-is-low-without-training.md) — the general claim this finding bears on, with the studies behind it
 - [In Experiment 2, absolute metacognitive bias decreased linearly across the four additive intervention groups, and the full intervention group was significantly less biased than control](exp2-linear-reduction-absolute-metacognitive-bias.md) — related
 - [In Experiment 1, the feedback intervention reduced pre-task signed metacognitive bias (underconfidence) but the group difference did not persist at post-task](feedback-reduces-pretask-metacognitive-bias.md) — related
 - [Five practice trials of predicting one's memory score and getting feedback made later reminder use closer to optimal; the drop in over-use of reminders appeared in only one of two experiments](metacognitive-feedback-reduces-reminder-bias.md) — related

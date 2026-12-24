@@ -43,8 +43,9 @@ Analysis of 29 coded segments from 12 teachers on mentorship opportunities showe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Nearly all surveyed teacher-residency mentors (94%) reported that mentoring residents made them more effective teachers](mentoring-residents-improves-mentor-practice.md) — the general claim this finding bears on, with the studies behind it
 - [Teachers across the career span appreciated communicating with peers of different experience levels, with novices emphasizing observation of experienced teachers and veterans valuing newer teachers' fresh ideas](lsvc-cross-experience-peer-appreciation.md) — possibly the same claim (merge candidate)
 - [Intentional teacher groupings with responsive regrouping during in-person PD supported the formation of informal mentorships](intentional-grouping-supports-informal-mentorship.md) — related
 - [Giving teachers opportunities to design and run PD workshops brought resource-sharing helpful for novice, experienced, and out-of-field teachers](teacher-co-design-workshops-bring-resource-sharing.md) — related

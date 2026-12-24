@@ -3,13 +3,13 @@ type: claim
 title: MOOC video engagement declines with video length, with median engagement under half the duration for videos longer than nine minutes
 description: MOOC video engagement declines with video length, with median engagement under half the duration for videos longer than nine minutes
 id: mooc-engagement-declines-with-video-length
+aliases: [video-length-negative-correlation-completion-rate]
 status: review
 generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-24
 sources:
   - id: kazuki-kawamura-2026
     resource: "https://doi.org/10.48550/arxiv.2608.08990"
@@ -52,13 +52,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 4 associational `r1`–`r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
+
 `q2 i?` A large-scale analysis of 6.9 million MOOC video-viewing sessions found that the fraction viewed decreased as videos became longer and that median engagement was less than half of the duration for videos longer than nine minutes. [→ Kazuki Kawamura 2026](#kazuki-kawamura-2026)
 `q2 i?` In two for-credit courses, most students watched most of lecture videos of 50 to 75 minutes, spread over several sittings. [→ Lagerstrom et al. 2015](#lagerstrom-et-al-2015)
 `q2 i?` Across eight Chinese MOOCs, courses with longer videos had lower video completion, though no coefficient or test is reported. [→ Xie et al. 2018](#xie-et-al-2018)
 `q2 i?` In one MOOC with only short videos, somewhat more viewers left 3 to 6 minute videos than 1 to 3 minute ones, without a statistical test. [→ Haugsbakken 2026](#haugsbakken-2026)
+
+`q2 i?` Both completion-rate measures C1 and C2 negatively correlate with average video length across the eight courses, so longer videos are harder to view to completion. [→ Zheng Xie 2018](#xie-et-al-2018)
 
 ## Evidence
 
@@ -92,6 +95,18 @@ Viewing data from eight courses on the Chinese platform iCourse were compared at
 
 > "Both C1 and C2 negatively correlate to average video length (Fig. 1)."
 
+<!-- merged 2026-12-24 from video-length-negative-correlation-completion-rate: that page's entry for this study, which differed from the one above, kept verbatim.
+### Zheng Xie 2018
+
+Zheng Xie, Xiao Xiao, Jianping Li, Jinying Su. (2018). Profiling MOOCs from viewing perspective. [doi:10.48550/arXiv.1803.01698](https://doi.org/10.48550/arXiv.1803.01698)
+
+`q2 · i?` · `associational · r1`
+
+Observational analysis of viewing behavior data from eight iCourse courses (01/01/2017–10/11/2017), plotted in Figure 1, shows "Both C1 and C2 negatively correlate to average video length", attributed to limited human attention spans.
+
+> "Both C1 and C2 negatively correlate to average video length (Fig. 1). In fact, human attention spans are limited. A long video is hard to attract learner attentions from beginning to end."
+-->
+
 ### Haugsbakken 2026
 
 Haugsbakken, H. (2026). Video design principles for video-making and learner engagement with videos in a MOOC. *Frontiers in Education, 11*, 1895636. [https://doi.org/10.3389/feduc.2026.1895636](https://doi.org/10.3389/feduc.2026.1895636)
@@ -102,11 +117,28 @@ Completion data covered the 27 videos of one FutureLearn course for teachers, ov
 
 > "Notably, videos ranging from 1 to 3 min have a drop-off rate of 36.54%, while those lasting 3 to 6 min show a drop-off rate of 46.06%."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners watch less of longer videos, and how long a video will they sit through?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **7 distinct studies** (5 associational, 1 review, 1 qualitative), `q1`–`q2`, 0 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Kazuki Kawamura 2026](https://doi.org/10.48550/arxiv.2608.08990) | q2 · associational · r? | i? | this claim |
+| [Lagerstrom et al. 2015](https://doi.org/10.18260/p.24895) | q2 · associational · r2 | i? | this claim |
+| [Xie et al. 2018](https://doi.org/10.48550/arxiv.1803.01698) | q2 · associational · r1 | i? | this claim |
+| [Haugsbakken 2026](https://doi.org/10.3389/feduc.2026.1895636) | q2 · associational · r1 | i? | this claim |
+| [Brame Cynthia J 2016](https://doi.org/10.1187/cbe.16-03-0125) | q2 · review · r2 | i? | [Median student engagement with MOOC videos falls sharply as video length increases beyond ](video-length-mooc-engagement-declines.md) (supports); [Segmenting video into short pieces or click-forward pauses supports student engagement and](segmenting-supports-video-engagement-learning.md) (supports) |
+| [Gutiérrez-González R 2025](https://doi.org/10.1080/10872981.2025.2479752) | q2 · associational · r2 | i? | [Videos under 5 minutes achieve a higher viewing index after multiple regression adjustment](videos-under-5-minutes-higher-viewing-index.md) (supports) |
+| Means 2020 | q1 · qualitative · r2 | i? | [Students reported that long recorded lectures impeded focus, and one student appreciated a](long-recorded-lectures-impeded-focus.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 The MOOC studies point the same way, but only one large data set (Guo et al., 2014), reported here second-hand, gives the figure of under half for videos over nine minutes. The two other MOOC studies print no test. Students taking courses for credit behaved differently: they watched most of 50 to 75 minute lectures, in several sittings. Sittings and total viewing are different measures, so a short sitting does not mean the rest was never watched. None of these studies assigned video length at random.
 
 ## Learner Variables
+
 - [Motivation](../learner-variables/motivation.md) — outcome: instruction changes it
 
 ## Related Claims
@@ -130,7 +162,6 @@ The MOOC studies point the same way, but only one large data set (Guo et al., 20
 - [Students split evenly on optimal podcast length: 49% found 3 minutes optimal while an equal proportion preferred 5 minutes](podcast-length-split-three-versus-five-minutes.md) — related
 - [Student engagement with MOOC videos drops sharply as video length increases beyond 6 minutes](video-length-median-engagement-declines.md) — related
 - [Students accessed almost the entirety of a video only about half the time on average, and completion of lecture-oriented videos decreased with video length more steeply than completion of laboratory videos](in-video-completion-declines-with-lecture-video-length.md) — a narrower finding that bears on this claim
-- [Completion rates of viewing videos per learner negatively correlate with average video length across eight MOOCs](video-length-negative-correlation-completion-rate.md) — related
 - [MOOC viewing-duration hazard functions simultaneously exhibit a bathtub curve and a Lindy-effect decreasing tail](mooc-viewing-hazard-bathtub-lindy.md) — related
 - [Tutorly's video segmentation by learning goal achieved 73.7% overall accuracy within a five-second margin, with accuracy decreasing for longer videos](tutorly-segmentation-accuracy-73-7.md) — related
 - [Video duration and word count show the strongest negative linear correlations with viewer engagement in a lecture-video dataset](duration-word-count-negative-correlation-engagement.md) — related
@@ -140,3 +171,4 @@ The MOOC studies point the same way, but only one large data set (Guo et al., 20
 - [Evidence on optimal online lecture duration was lacking; the authors observed mini-lectures of about 20 minutes with intervening questions or exercises](mini-lectures-20-minutes-duration-evidence-lacking.md) — related
 - [Processing speed and the processing efficiency index increased with transcript segment length across the three largest word-count categories](pei-increases-with-segment-length.md) — related
 - [Shorter videos and segmenting longer videos into meaningful chunks improve learning from instructional video](shorter-segmented-videos-improve-learning.md) — related
+- [Longer MOOC videos have higher in-video dropout rates](longer-video-higher-in-video-dropout.md) — possibly the same claim (merge candidate)

@@ -43,8 +43,9 @@ The study reports a null result for the gesture production condition: "no signif
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Gestures accompanying speech have a moderate, beneficial effect on comprehension of verbal information, whether produced or observed by a learner.](gesture-accompanying-speech-moderately-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Observing and producing gestures can enhance comprehension of verbal messages including narratives](gesture-enhances-verbal-comprehension-established.md) — reports the opposite
 - [Gesture production does not moderate the differential effects of observing typical versus atypical gestures on narrative comprehension](gesture-production-does-not-moderate-observation-effects.md) — related
 - [Observing typical gestures, but not atypical gestures, significantly benefits adult narrative comprehension](observing-typical-gestures-benefits-narrative-comprehension.md) — related

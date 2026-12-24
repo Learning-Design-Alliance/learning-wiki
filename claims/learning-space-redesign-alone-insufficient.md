@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Learning Space Redesign Alone Insufficient
+title: "In one Australian secondary school, two of three mathematics classes taught in redesigned rooms outperformed matched classes and the third did not, a difference the authors link to how far teachers changed their teaching"
 status: review
 generated:
   by: claude/unspecified
@@ -20,7 +20,7 @@ sources:
     rigour: "?"
 ---
 
-# Learning Space Redesign Alone Insufficient
+# In one Australian secondary school, two of three mathematics classes taught in redesigned rooms outperformed matched classes and the third did not, a difference the authors link to how far teachers changed their teaching
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2` · `i2` medium · n=52 students (3 participating classes vs. 3 matched non-participating comparison classes)
@@ -54,6 +54,8 @@ At an Australian secondary school, three grade-7 mathematics classes (C1, C2, C3
 
 ## Related Claims
 
+- [Flexible-seating classrooms are more likely to be student-centered, yet about half of flexible-seating classes remain didactic](flexible-seating-half-still-didactic.md) — the general claim this finding bears on, with the studies behind it
+
 - [An innovation foreign to the rest of its system may be rejected; lasting change needs a coordinated bundle of innovations.](isolated-innovations-are-rejected-by-the-system-they-enter.md) — the general claim this finding bears on, with the studies behind it
 
 - [Classroom design affects learning progress.](classroom-design-affects-learning-progress.md) — the positive claim this page bounds: design matters only under conditions
@@ -61,7 +63,7 @@ At an Australian secondary school, three grade-7 mathematics classes (C1, C2, C3
 - [Coherence principle: irrelevant material hurts learning.](coherence-principle-irrelevant-material-hurts-learning.md) — over-stimulating decor and novelty can impose extraneous load
 - [Cognitive load theory.](../theories/cognitive-load-theory.md) — framework for why physical distraction and mismatched affordances degrade learning
 - [In a single-teacher case study, redesigning a peer-feedback task produced more specific and varied student notes, which the authors read as a more engaged class](iterative-task-redesign-increased-engagement.md) — related
-- [Blended Learning Improves Outcomes](blended-learning-improves-outcomes.md) — related
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](blended-learning-improves-outcomes.md) — related
 - [Inquiry environments are hard to scale because they are ambitious learning activity systems requiring changes in roles, participation, and system coherence](inquiry-environments-ambitious-systems-hard-to-scale.md) — related
 - [An LLM-based educational agent-enriched learning context improved task performance in most experimental classes but not all, with one experimental class underperforming the control on the complex task](dbagent-improves-achievement-mostly.md) — related
 - [Students taught by teachers who received training outperformed those in the control condition, and adding the AIED-U system did not improve learning gains further beyond training alone](teacher-training-improves-numeracy-gains-aied-u-no-additional.md) — related

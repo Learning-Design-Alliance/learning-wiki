@@ -43,8 +43,9 @@ The article attributes this claim to cited prior work (references 11 and 18) as 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Generating predictions is effective from lower elementary grades onward, with children benefiting more from predicting than from generating examples](predicting-effective-young-children.md) — the general claim this finding bears on, with the studies behind it
 - [A quantum superposition module has students write a prediction before each simulator observation, citing earlier work that this improves conceptual engagement and reduces uncritical acceptance of confirming outcomes](prediction-before-observation-improves-engagement.md) — possibly the same claim (merge candidate)
 - [Explaining one's own potentially incorrect ideas can reduce learning, while explaining known-correct content supports it](explaining-own-incorrect-ideas-reduces-learning.md) — related
 - [Children who actively generate their own predictions show better conceptual learning about water displacement than children who observe matched predictions from another learner](diy-prediction-better-conceptual-learning-than-yoked-observation.md) — related

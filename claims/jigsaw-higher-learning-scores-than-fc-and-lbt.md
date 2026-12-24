@@ -45,5 +45,7 @@ Quasi-experimental posttest study of 111 nursing students in three semester coho
 Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent: Levene F = 4.02 with p = 0.21 is not possible for three groups of this size, group sizes sum to 112 against a stated 111, and the flipped-lecture mean difference is printed as 0.63 where the means give 0.50. The conclusions do not turn on these.
 
 ## Related Claims
+
+- [The jigsaw classroom overall leads to positive effects, but findings vary depending on the academic subjects and psychosocial variables measured](jigsaw-overall-positive-effects-vary-by-subject-and-variable.md) — the general claim this finding bears on, with the studies behind it
 - [No statistically significant difference in retention of course content among flipped classroom, jigsaw, and lecture groups six weeks after the intervention](no-retention-difference-three-methods.md) — related
 - [Students in both the flipped classroom and jigsaw groups reported high satisfaction and preferred these active methods over lecture-based teaching](high-satisfaction-fc-and-jigsaw.md) — related

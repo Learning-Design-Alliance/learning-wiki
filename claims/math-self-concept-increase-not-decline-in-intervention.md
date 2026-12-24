@@ -41,11 +41,12 @@ Longitudinal three-level HLM of 1,739 New Zealand elementary students measured a
 
 ## Discussion
 
-
 ## Learner Variables
 - [Academic Self-Concept](../learner-variables/academic-self-concept.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Intrinsic motivation shows a significant linear decrease from third through eighth grade when measured independently of extrinsic motivation](intrinsic-motivation-linear-decline-grades-3-8.md) — the general claim this finding bears on, with the studies behind it
 - [Māori students alone showed a statistically significant decline in mathematics self-concept over the 3 years, while other ethnic groups' rose after controlling for achievement](maori-students-math-self-concept-declined.md) — reports the opposite
 - [Mathematics self-concept was negatively and significantly associated with student age at each time point](math-self-concept-negatively-associated-with-age.md) — related
 - [Adolescents' academic self-concept decreases over 1.5 years in mid-adolescence](asc-declines-over-1-5-years-mid-adolescence.md) — related

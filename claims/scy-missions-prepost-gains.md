@@ -43,6 +43,7 @@ The article reports pre- and post-test studies of students learning with SCY mis
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Secondary students' science knowledge scores rise from before to after a web-based collaborative inquiry project](web-based-collaborative-inquiry-significant-knowledge-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Students had little trouble navigating SCY missions, and the mission map was added through iterative design](scy-navigation-little-trouble.md) — related

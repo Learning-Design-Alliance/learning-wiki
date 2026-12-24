@@ -25,6 +25,190 @@
         [
           "mixed-homogeneous-heterogeneous-grouping",
           "~"
+        ],
+        [
+          "homogeneous-ability-grouping-negative-low-ability",
+          "~"
+        ],
+        [
+          "sorting-raises-test-scores-via-high-skill-gains",
+          "-"
+        ],
+        [
+          "heterogeneous-mathematics-classrooms-benefit-students",
+          "+"
+        ],
+        [
+          "retention-and-downtracking-undermine-achievement",
+          "+"
+        ],
+        [
+          "tracking-increases-educational-inequalities",
+          "+"
+        ],
+        [
+          "homogeneous-grouping-readiness-problematic",
+          "~"
+        ],
+        [
+          "fish-pond-effects-increase-failure-above-norm",
+          "~"
+        ],
+        [
+          "sorting-puts-low-skilled-in-disruptive-classrooms",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "heterogeneous-teams-more-benefits-than-homogeneous",
+      "question": "Should groups mix learners of different ability or put similar learners together?",
+      "members": [
+        [
+          "heterogeneous-groups-greater-achievement",
+          "~"
+        ],
+        [
+          "homogeneous-ability-grouping-negative-low-ability",
+          "~"
+        ],
+        [
+          "heterogeneous-group-second-rank-gains",
+          "~"
+        ],
+        [
+          "group-composition-productivity-effects",
+          "~"
+        ],
+        [
+          "homogeneous-groups-greater-learning-gains-than-heterogeneous",
+          "-"
+        ],
+        [
+          "asymmetrical-scaffolding-outperforms-symmetrical-reading-comprehension",
+          "~"
+        ],
+        [
+          "unequal-rule-lower-improve-higher-decline",
+          "~"
+        ],
+        [
+          "fine-matching-optimal-except-very-low-pairs",
+          "-"
+        ],
+        [
+          "grouping-method-no-significant-improvement-difference-cs1",
+          "+"
+        ],
+        [
+          "dyad-composition-not-confounding-knowledge",
+          "+"
+        ],
+        [
+          "abra-similar-ability-grouping-suggestion",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "no-difference-heterogeneous-vs-random-biology-lab",
+      "question": "Does choosing who works together beat putting learners into groups at random?",
+      "members": [
+        [
+          "math-ability-self-selection-higher-lp-project-grades",
+          "-"
+        ],
+        [
+          "all-treatments-beat-random-agec599-strategic-plan-grades",
+          "-"
+        ],
+        [
+          "comprehension-no-significant-difference-mixed-ga",
+          "+"
+        ],
+        [
+          "mixed-ga-grouping-greater-vocabulary-gain-efl",
+          "-"
+        ],
+        [
+          "group-summary-scores-no-significant-difference",
+          "+"
+        ],
+        [
+          "lml-mecg-groups-outperform-random-four-scales",
+          "~"
+        ],
+        [
+          "chaea-mecg-groups-differ-random-only-maturity",
+          "~"
+        ],
+        [
+          "group-formation-and-size-moderate-small-group-effects",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "double-dose-algebra-improved-test-scores-modest-grades-effects",
+      "question": "Does a second daily maths period for low scorers raise their results, and who loses by it?",
+      "members": [
+        [
+          "double-dose-algebra-test-score-gains-targeted-students",
+          "+"
+        ],
+        [
+          "double-dose-algebra-raised-test-scores-both-skill-groups",
+          "+"
+        ],
+        [
+          "double-dose-algebra-foot-in-the-door",
+          "+"
+        ],
+        [
+          "double-dose-effects-vary-by-initial-ability",
+          "~"
+        ],
+        [
+          "double-dose-policy-harmed-above-norm-grades",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "bflpe-lower-asc-high-average-ability-schools",
+      "question": "Do learners think less of their own ability when they are grouped with higher-achieving classmates?",
+      "members": [
+        [
+          "bflpe-school-average-achievement-negative-msc",
+          "+"
+        ],
+        [
+          "bflpe-generalized-and-specific-others-unique-effects",
+          "+"
+        ],
+        [
+          "big-fish-little-pond-only-self-concepts-end-of-schooling",
+          "~"
+        ],
+        [
+          "bflpe-negative-school-average-achievement-26-countries",
+          "+"
+        ],
+        [
+          "bflpe-negative-significant-all-countries",
+          "+"
+        ],
+        [
+          "bflpe-lower-asc-high-achieving-classrooms",
+          "+"
+        ],
+        [
+          "bflpe-negative-class-average-ability-effect",
+          "+"
+        ],
+        [
+          "clique-achievement-negative-bflpe-asc-change",
+          "~"
         ]
       ]
     }

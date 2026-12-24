@@ -170,7 +170,7 @@ This pattern is scoped to building understanding of a `concept` or `principle` o
 - [In-between explaining enhanced university students' conceptual knowledge more than after-study explaining (Experiment 1)](../claims/in-between-explaining-beats-after-study-explaining-conceptual-knowledge.md) [~M]
 - [Both truth sandwich and bottom-loaded refutation corrections reduced belief in cancer misinformation relative to no correction](../claims/corrections-reduce-belief-in-cancer-misinformation.md) [+W]
 - [No belief difference between truth sandwich and bottom-loaded refutation immediately or after a two-week delay](../claims/no-format-difference-belief-after-delay.md) [~W]
-- [Truth sandwich and bottom-loaded refutation produced equivalent belief reduction immediately after correction](../claims/no-belief-difference-truth-sandwich-vs-refutation-immediate.md) [~W]
+- [Belief immediately after correction did not differ between truth sandwiches and bottom-loaded refutations, with Bayesian evidence supporting no difference](../claims/no-belief-difference-truth-sandwich-vs-refutation-immediate.md) [~W]
 - [Reading refutation texts (standard, positive, or negative) yields significantly higher combined True/False-plus-explanation scores than non-refutation texts](../claims/refutation-texts-combined-score-advantage.md) [+W]
 - [High prior knowledge students scored significantly higher on SE prompts overall and on conceptual SE prompts, but not on procedural SE prompts](../claims/hp-students-score-higher-se-prompts.md) [~W]
 - [Topics treated explicitly produced large knowledge gains, while sketchily or indirectly treated topics were not learned by most reservists](../claims/explicit-treatment-large-gains-sketchy-not-learned.md) [+W]
@@ -244,7 +244,7 @@ This is a useful default pattern when the goal is conceptual understanding rathe
 ### Claims
 #### Supporting
 - [Self-explanation improves conceptual understanding and problem-solving performance.](../claims/self-explanation-improves-conceptual-understanding.md) [+S]
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M]
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M]
 - [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](../claims/chunking-reduces-working-memory-load.md) [~S]
 #### Contradicting
 

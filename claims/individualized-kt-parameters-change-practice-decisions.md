@@ -42,10 +42,26 @@ Retrospective policy evaluation on ASSISTments data from over 200 students compa
 
 > "over 20% of students would be expected to be given at least twice as many expected practice opportunities if the generic model was used compared to if their individual parameters were used, and 17% of students would be at <= 60% probability of mastery (compared to the threshold of 95%) when the generic model would declare the students as having mastered the material."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Should a learner model be fitted to each learner rather than to the average learner?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (3 design, 2 associational, 1 review), `q2`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Kenneth R. Koedinger 2012 | q2 · associational · r2 | i? | this claim |
+| [Eglington 2022](https://doi.org/10.1007/s40593-022-00296-0) | q2 · design · r2 | i? | [Learner models with population-level parameters systematically misestimate the trial of ma](population-parameters-systematic-mastery-error.md) (supports) |
+| [Pardos 2010](https://doi.org/10.1007/978-3-642-13470-8_24) | q2 · design · r2 | i? | [A multi-skill prior strategy yielded lower prediction error in 33 of 42 problem sets](multi-skill-prior-strategy-best-prediction-error.md) (supports) |
+| Corbett 1995 | q2 · associational · r2 | i3; i2 | [Incorporating individualized learning and performance parameter weights makes knowledge tr](kt-individualized-parameter-weights.md) (supports) |
+| [Shuanghong Shen 2021](https://doi.org/10.48550/arxiv.2105.15106) | q2 · review · r2 | i? | [The survey reports, citing Lee and Brunskill, that individualized BKT in an intelligent tu](individualized-bkt-reduces-questions-needed-for-mastery.md) (supports) |
+| [Philip I. Pavlik 2021](https://doi.org/10.1109/tlt.2021.3128569) | q2 · design · r2 | i? | [The propdec adaptive student feature is highly colinear with a student intercept, capturin](propdec-colinear-with-student-intercept.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [With simulated learners in a fraction tutor, Bayesian Knowledge Tracing assigns the fewest problems but sometimes stops too early, while three correct in a row assigns somewhat more than needed](simulated-students-evaluate-online-knowledge-tracing.md) — the general claim this finding bears on, with the studies behind it
 - [The exponential functional form of the BKT Markov chain calls into question the popular practice of fitting that model form to student data](bkt-hmm-exponential-form-questions-fitting-practice.md) — related
 - [The HMM form of BKT, solved analytically, is a three-parameter exponential in opportunity number](bkt-hmm-form-is-three-parameter-exponential.md) — related
 - [The identifiability problem of the BKT HMM arises because combinations of P(G) and P(L0) with the same product A give identical functional forms](bkt-identifiability-explained-by-parameter-a.md) — related

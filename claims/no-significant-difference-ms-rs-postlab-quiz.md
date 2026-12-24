@@ -44,8 +44,9 @@ In one electronics course of 20 students, the class formed six groups in each of
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Performance on the altered-procedure quiz question dropped significantly for both treatment groups when results from all five quizzes were averaged](ap-question-dropoff-both-groups.md) — related
 - [Anecdotally, Maximally Scaffolded students finished lab activities much more quickly than Reduced Scaffolding students](ms-group-faster-lab-completion.md) — related
 - [The author interprets common incorrect answers on altered-procedure questions as reflecting remembered rules of thumb rather than sense-making](heuristic-answers-ap-questions-interpretation.md) — related

@@ -85,6 +85,42 @@
         [
           "distributed-practice-limits-l2",
           "~"
+        ],
+        [
+          "spacing-effect-free-recall-dp-beats-mp",
+          "+"
+        ],
+        [
+          "distributed-beats-clustered-and-massed",
+          "+"
+        ],
+        [
+          "preschoolers-no-spacing-effect-free-recall",
+          "~"
+        ],
+        [
+          "distributed-vs-massed-practice-boundary-1921",
+          "~"
+        ],
+        [
+          "smart-spaces-significant-benefit-over-no-spaces-control-g019",
+          "~"
+        ],
+        [
+          "longer-lags-improve-delayed-final-test-recall",
+          "+"
+        ],
+        [
+          "spaced-lecture-higher-outcome-retention-anesthesia",
+          "+"
+        ],
+        [
+          "spaced-massed-anatomy-retention-null-dpt",
+          "-"
+        ],
+        [
+          "spacing-no-advantage-collocations",
+          "-"
         ]
       ]
     },
@@ -118,6 +154,38 @@
         ],
         [
           "spacing-lag-function-shape-depends-on-cue-bias-and-retention-interval",
+          "~"
+        ],
+        [
+          "proportionality-rule-long-spacing-weeks",
+          "+"
+        ],
+        [
+          "mcm-parameter-free-spacing-function-predictions",
+          "+"
+        ],
+        [
+          "short-versus-long-intervals-no-difference-time-to-proficiency",
+          "~"
+        ],
+        [
+          "no-difference-3-versus-6-month-cpr-training",
+          "~"
+        ],
+        [
+          "retention-interval-no-spacing-interaction",
+          "-"
+        ],
+        [
+          "nonmonotonic-gap-effect-long-retention-intervals",
+          "+"
+        ],
+        [
+          "optimal-gap-rises-with-retention-interval-ratio-declines",
+          "+"
+        ],
+        [
+          "exp1-one-day-gap-optimal-10-day-delay",
           "~"
         ]
       ]
@@ -153,6 +221,14 @@
         [
           "optimal-leitner-schedule-expands-intervals-between-reviews",
           "~"
+        ],
+        [
+          "expanding-not-better-than-fixed-interval",
+          "+"
+        ],
+        [
+          "expanding-uniform-spacing-retention-interval-moderator",
+          "~"
         ]
       ]
     },
@@ -171,6 +247,22 @@
         [
           "learners-underuse-effective-learning-strategies",
           "+"
+        ],
+        [
+          "judgments-overconfidence-massed-items",
+          "+"
+        ],
+        [
+          "massing-judged-more-effective-despite-performance",
+          "+"
+        ],
+        [
+          "spacing-benefits-misapprehended",
+          "+"
+        ],
+        [
+          "metacognitive-judgments-sensitive-to-spacing",
+          "-"
         ]
       ]
     }

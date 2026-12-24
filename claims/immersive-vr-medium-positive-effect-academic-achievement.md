@@ -79,6 +79,34 @@ Publication-bias screening of the 31 selected studies using a funnel plot and th
 
 > "Therefore, it could be said that there was no publication bias among the studies selected for the meta-analysis."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners score higher on knowledge tests after virtual reality lessons than after lectures, slides, textbooks or usual lessons?* This table gathers the studies behind this claim and the 19 narrower claims that bear on it: **19 distinct studies** (13 causal, 5 quant-synthesis, 1 review), `q2`–`q4`, 7 of 19 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Akgün and & Atıcı 2022](https://doi.org/10.17275/per.22.57.9.3) | q2 / q3 · quant-synthesis · r2 | i2; i? | this claim |
+| [Li Xia 2026](https://doi.org/10.1155/jonm/4686851) | q2 / q3 · quant-synthesis · r3 | i1; i? | [IVR simulation significantly improves nursing students' knowledge acquisition with a small](ivr-improves-nursing-knowledge-acquisition.md) (supports); [Third-year medical students who took the VR-based IAVSE course achieved higher human anato](iavse-higher-anatomy-theory-scores.md) (supports) |
+| [Zhao Jingjie 2020](https://doi.org/10.1186/s12909-020-1994-z) | q3 · quant-synthesis · r3 | i2 | [VR-based anatomy teaching moderately improves learners' examination scores compared with t](vr-anatomy-teaching-improves-test-scores.md) (supports) |
+| [Fei Gao 2023](https://doi.org/10.1186/s12909-023-04589-3) | q3 · causal · r2 | i? | [Medical students using the schistosomiasis VR simulation gained significantly more knowled](simulation-higher-post-intervention-knowledge.md) (supports) |
+| [Lindner Marco 2025](https://doi.org/10.2196/67412) | q3 · causal · r3 | i? | [VR-based emergency training with automated feedback yielded significantly better 30-day kn](vr-longterm-retention-advantage-emergency-training.md) (supports) |
+| [Enǎchescu 2026](https://doi.org/10.65222/viral.2026.2.15.35) | q2 · causal · r1 | i? | [Secondary physics students in a class using VR simulations scored higher on a conceptual p](vr-sims-higher-conceptual-comprehension-secondary-physics.md) (supports) |
+| [Rahmaniar Rahmaniar 2025](https://doi.org/10.18421/tem142-61) | q3 · causal · r2 | i3 | [Two-way repeated measures ANOVA showed a significant method-by-time interaction for concep](anova-interaction-conceptual-understanding.md) (supports) |
+| [Bakitzhan Kurbanbekov 2025](https://doi.org/10.11591/ijere.v14i6.34942) | q3 · causal · r2 | i? | [VR-based laboratory simulations of body acceleration improved university students' physics](vr-simulations-improve-body-acceleration-outcomes.md) (supports) |
+| [Zhang Yunyun 2026](https://doi.org/10.1186/s12909-026-09576-y) | q3 · causal · r2 | i? | [Knowledge-examination gains from VR training are domain-specific](vr-knowledge-gains-domain-specific.md) (qualifies) |
+| [Bazhenova 2022](https://doi.org/10.3991/ijet.v17i16.31647) | q4 · quant-synthesis · r1 | i1 · small effect, g=0.31, not significant | [Meta-analysis finds a low to moderate, statistically non-significant mean effect (Hedge's ](vr-high-immersion-post-compulsory-pooled-effect-g031.md) (qualifies) |
+| [Barteit et al. 2021](https://doi.org/10.2196/29080) | q3 · quant-synthesis · r2 | i? | [HMDs increase motivation and enjoyment but do not improve anatomy knowledge test performan](hmd-anatomy-motivation-no-knowledge-gain.md) (counts against) |
+| Who benefits and who doesn't in virtual reality learning: An experimental study comparing two types of school 2023 | q3 · causal · r2 | i? | [Students did not learn more or retain better when identical geography material was deliver](ivr-no-advantage-over-ppt-matched-lesson.md) (counts against) |
+| [Reynaert V 2024](https://doi.org/10.3389/feduc.2024.1463635) | q3 · causal · r2 | i? | [VR immersion did not improve poem memorization; the control group scored significantly hig](vr-no-memorization-advantage.md) (counts against) |
+| [Yang 2026](https://doi.org/10.1007/s10639-026-13972-8) | q3 · causal · r1 | i? | [Declarative (conceptual) knowledge scores after instruction did not differ significantly b](vr-lecture-declarative-no-difference.md) (counts against) |
+| [Htet Htet June Han 2026](https://doi.org/10.1145/3859340) | q3 · causal · r1 | i? | [Embodied interactive VR produced no significant difference in factual knowledge gain compa](vr-no-medium-knowledge-gain.md) (counts against) |
+| [Cinarli S 2026](https://doi.org/10.1186/s12909-026-09904-2) | q3 · causal · r2 | i0 | [Between-group comparison of theoretical examination change scores showed no significant di](vr-bobath-theoretical-no-between-group-difference.md) (counts against) |
+| [Killough 2024](https://doi.org/10.48550/arxiv.2404.15534) | q2 · causal · r1 | i? | [Oral placement therapists viewing unmodified 2D lecture video scored higher on a knowledge](vr-video-lower-knowledge-test-than-2d-lecture.md) (counts against) |
+| [K Anniesmitha 2026](https://doi.org/10.1186/s12909-026-09764-w) | q3 · review · r2 | i? | [VR module matched a textbook on anatomy knowledge at pre-, post- and retention testing whi](stepan-vr-equal-knowledge-higher-motivation.md) (counts against) |
+| [Adurangba Victor Oje 2026](https://doi.org/10.1007/s11423-026-10722-y) | q3 · causal · r2 | i1; i2 | [Desktop VR showed no significant declarative-knowledge advantage over traditional instruct](desktop-vr-scaffolded-guidance-declarative-knowledge-statics.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: Table 5 prints some confidence limits that cannot be right, apparently with minus signs lost: mathematics 0.156 [0.765, 0.454] has a lower limit above its upper limit.
 

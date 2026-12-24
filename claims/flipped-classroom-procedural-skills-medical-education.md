@@ -80,6 +80,27 @@ Course-type subgroup analysis (Fig. 3C): theoretical-course SMD = 4.11 (95% CI 3
 
 > "the single study involving a theoretical course reported a very large effect (SMD = 4.11, 95% CI 3.42–4.80), whereas the pooled effect across three practice-oriented course studies was SMD = 1.03 (95% CI 0.14–1.93)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners in flipped health courses perform practical and clinical skills better than those taught by lecture?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **12 distinct studies** (9 causal, 3 quant-synthesis), `q2`–`q4`, 4 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Wu Yaqiu 2026](https://doi.org/10.1186/s12909-026-09526-8) | q4 · quant-synthesis · r2 | i3; i? | this claim |
+| [Zheng Hui 2026](https://doi.org/10.3389/fpubh.2026.1896815) | q3 · quant-synthesis · r2 | i2 | [Flipped classroom significantly improves practical exam scores over lecture-based learning](fc-practical-exam-smd-050.md) (supports) |
+| [Peng W 2022](https://doi.org/10.3389/fphar.2022.936899) | q3 · quant-synthesis · r2 | i? | [Flipped classroom improves experimental test scores over lecture-based learning in Chinese](fc-improves-experimental-test-scores-chinese-pharmacy.md) (supports) |
+| [Hu Jing 2026](https://doi.org/10.1186/s12909-026-09803-6) | q3 · causal · r2 | i? | [Flipped classroom residents score higher on clinical skills assessment than traditional cl](fc-higher-clinical-skills-scores-gastroenterology.md) (supports) |
+| [Li J 2026](https://doi.org/10.3389/feduc.2026.1924196) | q3 · causal · r2 | i2; i3 | [BOPPPS + flipped classroom training yields higher clinical practice competency scores than](boppps-flipped-clinical-competency-gastroenterology-rct.md) (supports) |
+| [Saniee Nadia 2026](https://doi.org/10.1186/s12909-026-09985-z) | q3 · causal · r3 | i3 | [Blended learning (virtual flipped classroom plus demonstration) achieves higher laboratory](blended-learning-higher-laboratory-ospe-immunohematology.md) (supports) |
+| [Cui Ming-Wang 2026](https://doi.org/10.1186/s12909-026-09315-3) | q3 · causal · r2 | i? | [PUC-FC students scored highest on all three practical skill examinations (full crown prepa](puc-fc-skill-exam-advantage.md) (supports) |
+| [Zhang Weihao 2021](https://doi.org/10.1080/10872981.2021.2013405) | q3 · causal · r2 | i? | [Flipped classroom interns score significantly higher than traditional classroom interns in](fc-higher-heart-lung-abdominal-osce.md) (supports); [No significant difference between flipped and traditional classroom interns in neurologica](fc-tc-no-difference-neuro-cpr-osce.md) (counts against) |
+| [Lu Zihua 2024](https://doi.org/10.1590/1980-220x-reeusp-2024-0276en) | q3 · causal · r2 | i? | [Flipped classroom training produced significantly better clinical skills only on some hemo](fc-clinical-skills-mixed-across-procedures.md) (qualifies) |
+| [Beom JH 2018](https://doi.org/10.1371/journal.pone.0203114) | q3 · causal · r2 | i? | [Flipped-classroom teams more often checked consciousness, activated help, and administered](flipped-classroom-acls-item-level-differences.md) (qualifies) |
+| [Ruesseler M. 2025](https://doi.org/10.1186/s12909-025-07898-x) | q2 · causal · r2 | i? | [Medical students in an e-learning-based flipped classroom plus simulation training score s](flipped-classroom-higher-emergency-osce-total-score.md) (supports) |
+| [Hou Weishu 2025](https://doi.org/10.1186/s12909-025-07702-w) | q2 · causal · r1 | i? | [Radiology residents in the flipped classroom group scored significantly higher on the prac](fc-higher-practical-exam-radiology-residents.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

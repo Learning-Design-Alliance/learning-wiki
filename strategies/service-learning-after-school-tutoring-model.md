@@ -42,7 +42,7 @@ The article's implementable model combines four components, as the authors state
 
 - [Minimally trained, non-education-major college tutors implemented the structured program with high fidelity (average 96.3%)](../claims/minimally-trained-tutors-high-fidelity.md) [+W]
 - [Struggling K–6 readers tutored twice weekly by minimally trained college students made significantly greater gains than controls in letter-word identification, word attack, and passage comprehension](../claims/structured-tutoring-gains-wlpb.md) [+W]
-- [Gains were achieved with a relatively small tutoring dose: about 27 sessions averaging 25–45 minutes, roughly 15–19 hours across one school year](../claims/tutoring-dose-27-sessions-15-19-hours.md) [+W]
+- [In one randomized trial of after-school literacy tutoring, students received about 27 sessions of 25 to 45 minutes on average, and those tutored both semesters received roughly 15 to 19 hours over the school year](../claims/tutoring-dose-27-sessions-15-19-hours.md) [+W]
 
 ## Related Strategies
 

@@ -47,7 +47,7 @@ Part of a random-effects meta-analysis of 133 experimental and quasi-experimenta
 
 
 ## Related Claims
-- [Across 123 effect sizes, LLM use raised knowledge and skill outcomes more when the LLM acted as tutor (g = 0.902) or partner (g = 0.842) than as a tool (g = 0.436), and most in interventions over eight weeks (g = 1.024)](qualification-moderators-role-duration.md) — related
+- [Across 133 studies, mostly in higher education and with ChatGPT, learners who use a language model score higher on knowledge and skill outcomes than those who do not (g = 0.75), with widely varying results](qualification-moderators-role-duration.md) — related
 - [Intervention duration significantly moderates Gen-AI's effect on HOT, with the strongest effects at 8–16 weeks (ES = 0.759) and weaker effects for shorter (0.494) and longer (0.372) interventions](genai-intervention-duration-moderator.md) — related
 - [Program intensity is a significant moderator: high-duration gloss interventions yield larger effects (ES = 1.48) than low-duration ones (ES = 0.57)](program-intensity-moderates-gloss-effect.md) — related
 - [RME effects are greater when treatment lasts 3-4 meetings and are reduced when treatment continues beyond four meetings](rme-effect-reduced-beyond-four-meetings.md) — related

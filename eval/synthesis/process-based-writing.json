@@ -57,6 +57,50 @@
         [
           "probing-feedback-revise-resubmit-evidence",
           "~"
+        ],
+        [
+          "digital-writing-workshop-improves-story-writing",
+          "+"
+        ],
+        [
+          "writers-workshop-improves-l2-writing-components",
+          "+"
+        ],
+        [
+          "writing-workshop-improves-basic-writing-skills-prospective-teachers",
+          "+"
+        ],
+        [
+          "writers-workshop-evidence-contradictory-struggling-writers",
+          "~"
+        ],
+        [
+          "process-approach-improves-efl-writing-vietnamese-secondary",
+          "+"
+        ],
+        [
+          "process-writing-improves-academic-writing-success",
+          "+"
+        ],
+        [
+          "process-writing-improves-preservice-teacher-achievement",
+          "+"
+        ],
+        [
+          "instagram-caption-process-approach-writing-effect",
+          "+"
+        ],
+        [
+          "process-writing-nonsignificant-us-ell-writing",
+          "~"
+        ],
+        [
+          "bw-closes-subgroup-gap-pw-does-not",
+          "~"
+        ],
+        [
+          "writing-workshop-improves-process-writing-component",
+          "+"
         ]
       ]
     },
@@ -82,6 +126,192 @@
         ],
         [
           "rubrics-improve-peer-feedback-quality",
+          "~"
+        ],
+        [
+          "online-peer-feedback-improves-argumentative-essay-quality",
+          "~"
+        ],
+        [
+          "iterative-peer-review-improves-video-quality",
+          "~"
+        ],
+        [
+          "peer-feedback-prompts-revision-open-ended-homework",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "strategy-instruction-improves-writing-quality",
+      "question": "Does teaching pupils strategies for planning, revising and managing their own writing improve the quality of what they write, compared with usual writing lessons?",
+      "members": [
+        [
+          "srsd-writing-es-084-vs-other-strategies-051",
+          "+"
+        ],
+        [
+          "srsd-tier1-improves-writing-elements-quality",
+          "+"
+        ],
+        [
+          "srsd-improves-french-pupils-story-quality",
+          "+"
+        ],
+        [
+          "srsd-conditions-outperform-week-journals-h2",
+          "+"
+        ],
+        [
+          "srsd-memorable-experiences-improve-transition-writing",
+          "+"
+        ],
+        [
+          "planning-strategy-instruction-first-grade-holistic-gains",
+          "+"
+        ],
+        [
+          "di-and-modeling-improve-individual-writing-quality-vs-control",
+          "+"
+        ],
+        [
+          "tekster-improves-writing-quality-es-032",
+          "+"
+        ],
+        [
+          "strategy-instruction-significant-us-ell-writing",
+          "+"
+        ],
+        [
+          "srsd-writing-ebp-ebd",
+          "~"
+        ],
+        [
+          "srsd-potentially-positive-writing-achievement-sld",
+          "+"
+        ],
+        [
+          "srsd-improves-written-expression-vs-control-not-comparison",
+          "+"
+        ],
+        [
+          "debate-plus-srsd-no-significant-group-by-time-effect-on-writing",
+          "-"
+        ],
+        [
+          "coherence-devices-direct-instruction-advantage",
+          "~"
+        ],
+        [
+          "planning-instruction-gains-sustained-follow-up",
+          "+"
+        ],
+        [
+          "srsd-no-effect-level-4a-above-year6-only",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "pre-task-planning-improves-essay-organization",
+      "question": "Do learners write better when they plan or brainstorm before drafting?",
+      "members": [
+        [
+          "brainstorming-improves-efl-writing-performance",
+          "+"
+        ],
+        [
+          "concept-mapping-prewriting-improves-efl-argumentative-essays",
+          "+"
+        ],
+        [
+          "planning-strategy-instruction-first-grade-holistic-gains",
+          "+"
+        ],
+        [
+          "supplementary-exercises-improve-organized-efl-writing",
+          "~"
+        ],
+        [
+          "spontaneous-sentence-production-in-synthetic-planning-increases-understanding",
+          "~"
+        ],
+        [
+          "buzz-group-improves-descriptive-writing-scores",
+          "+"
+        ],
+        [
+          "group-discussion-preactivity-no-significant-effect-writing",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "feedback-results-in-writing-development-gains",
+      "question": "Does feedback on a draft make learners write better than no feedback?",
+      "members": [
+        [
+          "process-product-feedback-strongest-performance-gains",
+          "~"
+        ],
+        [
+          "awe-feedback-medium-overall-effect-writing",
+          "+"
+        ],
+        [
+          "awe-positive-effect-most-studies",
+          "+"
+        ],
+        [
+          "ai-and-teacher-feedback-beat-control-revised-essay-quality",
+          "+"
+        ],
+        [
+          "peer-feedback-improves-writing",
+          "+"
+        ],
+        [
+          "unfocused-wcf-gains-do-not-extend-to-delayed-posttest",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "wcf-inconclusive-predictor-long-term-accuracy",
+      "question": "Do language learners keep the accuracy they gain from having their written errors corrected?",
+      "members": [
+        [
+          "unfocused-wcf-gains-do-not-extend-to-delayed-posttest",
+          "+"
+        ],
+        [
+          "wcf-gains-decline-delayed-posttest",
+          "+"
+        ],
+        [
+          "wcf-gains-retained-delayed-posttest",
+          "~"
+        ],
+        [
+          "metalinguistic-explanation-large-effects-english-articles",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "more-edits-than-revisions-mi-write",
+      "question": "Left to themselves, do students rework their ideas when they revise, or mostly fix the surface?",
+      "members": [
+        [
+          "revision-problem-detection-novice-difficulty",
+          "+"
+        ],
+        [
+          "struggling-adult-writers-limited-planning-revision",
+          "~"
+        ],
+        [
+          "skilled-writers-planning-revising-strategies",
           "~"
         ]
       ]

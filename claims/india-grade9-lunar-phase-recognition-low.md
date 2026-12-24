@@ -63,11 +63,12 @@ Demographic analysis of phase-identification responses using chi-square tests. T
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Astronomy misconceptions are numerous and persistent, yet student preconceptions can serve as resources for cognitive growth](astronomy-misconceptions-persistent-yet-productive.md) — the general claim this finding bears on, with the studies behind it
 - [Indian grade 9 students show large socioeconomic and gender gaps in correctly ordering celestial sizes, with only 65% answering correctly overall](india-grade9-celestial-size-ordering-gaps.md) — related
 - [Students frequently explain lunar phases as the Earth's shadow falling on the Moon (the eclipse theory)](eclipse-theory-alternative-conception.md) — related
-- [Students remain confused when changes of referential are needed to understand astronomical phenomena such as moon phases, seasons, eclipses and orbital motion around a common centre of mass](referential-change-difficulty-astronomy-students.md) — a broader claim this one bears on
+- [One article, citing earlier literature, names frames of reference as a main cause of students' difficulty interpreting motions in astronomy](referential-change-difficulty-astronomy-students.md) — a broader claim this one bears on
 - [Astronomy educators argue that flat textbook diagrams of the lunar phases make the three-dimensional phenomenon harder to understand and obscure the difference between phases and eclipses](bidimensional-schemes-hinder-phase-learning.md) — related
 - [Indian students show gaps in connecting lunar festivals to astronomy, with resource-poor and female students outperforming on cultural-festival questions](india-students-lunar-festival-cultural-connection-gaps.md) — related
 - [Indian class IX students are highly interested in astronomy but a minority show proficiency in celestial sizes, distances and lunar phases](class-ix-high-interest-low-proficiency-astronomy-concepts.md) — a broader claim this one bears on

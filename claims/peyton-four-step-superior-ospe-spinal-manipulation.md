@@ -43,8 +43,9 @@ Prospective randomized trial: 87 completing students randomly assigned to Peyton
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Peyton’s 4-step teaching approach produces small-to-moderately better procedural skill performance than standard teaching at post-acquisition testing](peyton-four-step-post-acquisition-skill-acquisition.md) — the general claim this finding bears on, with the studies behind it
 - [Complex spinal manipulation skills decline significantly within at least 6 months regardless of instructional method](spinal-manipulation-skills-decline-six-months.md) — related
 - [Peyton's four-step approach shows no advantage over conventional instruction on theoretical knowledge as measured by multiple-choice exam](peyton-no-mc-exam-advantage.md) — related
 - [Gender has no significant effect on practical skill outcomes in spinal manipulation training](gender-no-effect-spinal-manipulation-outcomes.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Digital game-based learning benefited primary education most, with a large effect (ES = 0.835) significantly exceeding secondary and higher education
-description: Digital game-based learning benefited primary education most, with a large effect (ES = 0.835) significantly exceeding secondary and higher education
+title: "In a meta-analysis of digital game-based STEM learning, the effect was largest in primary education (ES = 0.835, against 0.487 and 0.492 in secondary and higher education), but the overall test of differences between levels was not significant"
+description: "In a meta-analysis of digital game-based STEM learning, the effect was largest in primary education (ES = 0.835, against 0.487 and 0.492 in secondary and higher education), but the overall test of differences between levels was not significant"
 id: primary-education-largest-dgbl-effect
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# Digital game-based learning benefited primary education most, with a large effect (ES = 0.835) significantly exceeding secondary and higher education
+# In a meta-analysis of digital game-based STEM learning, the effect was largest in primary education (ES = 0.835, against 0.487 and 0.492 in secondary and higher education), but the overall test of differences between levels was not significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r3` · `q3` · `i3` large
@@ -62,8 +62,9 @@ Subgroup analysis of education level: primary education showed the largest subgr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [School level moderates cognitive effects of game-based learning in STEM: games are less effective for secondary than primary school students](school-level-moderates-game-cognitive-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Computer-based and mobile digital games both significantly enhanced STEM learning, with no significant difference between the two platforms](gaming-platform-computer-mobile-no-difference.md) — related
 - [Digital games showed positive effects across science, mathematics, and technology/engineering, with science highest (ES = 0.750) but no significant between-discipline difference](science-highest-es-subject-discipline.md) — related
 - [Interventions shorter than one week showed the largest effect size (ES = 0.953), with no significant difference among intervention durations overall](short-intervention-duration-largest-effect.md) — related

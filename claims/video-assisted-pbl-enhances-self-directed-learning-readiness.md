@@ -46,6 +46,8 @@ The randomized trial reported the video-assisted PBL group achieved the highest 
 Problems in the article itself, found on checking this page against it: Post hoc knowledge differences (8.10, 23.14, 15.04) do not match the means they compare (77.30, 72.22, 59.98 give 5.08, 17.32, 12.24), and the baseline p values in Table 9 are copied from Table 7. The direction of the results is unaffected.
 
 ## Related Claims
+
+- [A scoping review reports that PBL and active learning support self-directed learning while lectures and tests do not, though evidence is inconsistent](pbl-promotes-sdl-lectures-deter.md) — the general claim this finding bears on, with the studies behind it
 - [Video-assisted PBL enhances academic self-efficacy more than traditional PBL](video-assisted-pbl-enhances-academic-self-efficacy.md) — related
 - [Video-assisted PBL yields higher pediatric nursing knowledge than traditional PBL and conventional teaching](video-assisted-pbl-higher-pediatric-knowledge.md) — related
 - [3DIPT-assisted teaching produces higher self-directed anatomy learning scores than traditional teaching after 6 months](3dipt-higher-self-directed-anatomy-learning.md) — related

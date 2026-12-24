@@ -46,5 +46,7 @@ Pretest-posttest equivalent-group quasi-experiment with 65 intermediate-level ph
 Problems in the article itself, found on checking this page against it: Printed t values cannot be reproduced from the printed means, SDs and Ns: pretest 18.04 (2.06, n=29) vs 17.91 (2.18, n=32) gives t of about 0.24, not 1.16; posttest gives about 4.96, not 4.08. Significance conclusions are unchanged. N is 65 in the text, 61 at pretest, 60 at posttest.
 
 ## Related Claims
+
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](multimedia-principle-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Pictorial-context instruction was observed to increase student participation and interest in ESP classes](pictorial-context-increases-participation-interest.md) — related
 - [NLP instruction significantly improves ESP reading comprehension of Iranian undergraduate EFL learners](nlp-instruction-improves-esp-reading-comprehension.md) — related

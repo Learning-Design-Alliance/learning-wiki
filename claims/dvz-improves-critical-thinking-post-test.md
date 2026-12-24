@@ -64,6 +64,8 @@ Mann–Whitney pre-test comparison of the same quasi-experimental groups; "The p
 Problems in the article itself, found on checking this page against it: The questionnaire item tables (5 to 9) carry the before-debate means of Table 13, though the text reports their p values as improvements. The text also swaps the group labels for evidence and tone scores (Table 4 has the experimental group higher on both), and Table 11 rejects the null at p = 0.057.
 
 ## Related Claims
+
+- [Instructing critical thinking through debate significantly improves EFL learners' critical thinking skills compared to lecturing](debate-improves-efl-critical-thinking-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Students in classes that debated via Zoom scored higher than non-randomised comparison classes on argumentation writing at post-test, including the essay introduction](dvz-improves-argumentation-writing.md) — related
 - [The 4C group outperformed the lecture group on five of six critical thinking aspects, but the lecture group scored higher on interpretation](4c-critical-thinking-aspect-pattern.md) — related
 - [Students' self-reported ratings of how far debating via Zoom helps nonverbal communication did not change significantly from before to after the debates](dvz-nonverbal-communication-mixed.md) — related

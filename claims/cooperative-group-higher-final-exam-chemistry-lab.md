@@ -45,6 +45,10 @@ Statistical analysis of final semester examination scores (Table 4): the coopera
 Problems in the article itself, found on checking this page against it: Statistics do not agree with each other: the critical t of 1.96 implies a large sample, but the printed p values (t = 11.63 with p = 7.8 x 10^-6; t = 0.277 with p = 0.808; t = 6.10 with p = 0.001) fit only a handful of degrees of freedom; no sample size is reported, and Table 2 and the text swap the two groups' pre-test means.
 
 ## Related Claims
+
+- [Small-group learning improves undergraduate STEM achievement](small-group-learning-improves-stem-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Students taught with a cooperative learning strategy scored significantly higher on laboratory reports than students taught with an individualistic strategy in a general chemistry laboratory course](cooperative-learning-higher-lab-report-scores-chemistry.md) — related
 - [In a semester-long crossover experiment with a real teacher, learning scores under jigsaw were not higher than under teaching-as-usual in physics and chemistry](jigsaw-vs-tau-null-semester-e3a.md) — related
 - [Mastery learning instruction produced significantly higher post-test achievement in quantitative chemistry than conventional teaching among Senior Secondary 2 students](mastery-learning-higher-quantitative-chemistry-posttest.md) — related

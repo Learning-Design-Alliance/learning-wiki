@@ -44,8 +44,9 @@ The review reports Szpunar et al.'s three-group single item experiment in which 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Retrieval practice boosts learning, and the testing effect generalizes to the acquisition of entirely new material (forward testing effect)](testing-effect-backward-and-forward.md) — the general claim this finding bears on, with the studies behind it
 - [The forward testing effect generalizes to individuals with traumatic brain injury but is absent for younger children's single item learning](forward-testing-individual-differences.md) — related
 - [In inductive learning, interim testing of studied category exemplars enhances learning and retention of new categories](forward-testing-inductive-learning.md) — related
 - [In paired-associate learning, interim testing about doubles recall of new face-name and foreign-translation pairs relative to a distractor control](forward-testing-paired-associates.md) — related

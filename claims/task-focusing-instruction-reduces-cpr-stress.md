@@ -49,6 +49,8 @@ Problems in the article itself, found on checking this page against it: Table 2 
 - [Affect Regulation](../learner-variables/affect-regulation.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Mental training methods for surgical stress management show positive effects on stress experience and technical performance](mental-training-positive-effects-surgical-stress.md) — the general claim this finding bears on, with the studies behind it
 - [More leadership statements are associated with earlier CPR start and more hands-on time, but the stress-coping instruction did not increase leadership statements](leadership-statements-associated-cpr-performance.md) — related
 - [Higher perceived stress/overload is associated with less hands-on time during simulated CPR](stress-overload-negatively-correlated-hands-on-time.md) — related
 - [Perceived stress/overload rises significantly during the resuscitation period compared with periods before and after](stress-overload-peaks-during-resuscitation.md) — related

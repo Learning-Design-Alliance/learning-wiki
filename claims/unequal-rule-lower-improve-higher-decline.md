@@ -63,8 +63,9 @@ Comparison of lower versus higher partners within the unequal-rule condition, bo
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review reports more benefits for heterogeneously than for homogeneously formed teams, but two controlled studies in college biology detected no overall difference in learning](heterogeneous-teams-more-benefits-than-homogeneous.md) — the general claim this finding bears on, with the studies behind it
 - [Cognitive state - whether a child's rule is confident or uncertain - moderates the direction of change, with a reasoning-state interaction](cognitive-state-confident-uncertain-moderator.md) — related
 - [Equal-rule pairs showed no development; children paired with a same-rule partner declined slightly on average](equal-rule-pairs-no-development.md) — related
 - [Among paired children, less competent partners improved significantly while more competent partners declined significantly from pretest to delayed posttest](peer-collaboration-less-improve-more-decline.md) — possibly the same claim (merge candidate)

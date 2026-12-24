@@ -62,8 +62,9 @@ Results section synthesis across the three schools: substantial assessment in PB
 
 ## Discussion
 
-
 ## Related Claims
+
+- [When high-stakes exams did not change along with a communicative English curriculum, teachers reported teaching towards the exams instead](macro-testing-policy-misalignment-hinders-adoption.md) — the general claim this finding bears on, with the studies behind it
 
 - [Six contextual factors mediate the influence of cultural factors on discussion behaviors, either inhibiting or enhancing discussion](six-contextual-factors-mediate-discussion.md)
 - [Four cultural factors inhibit students from speaking up, asking questions and challenging others in PBL discussions, with stronger impact in non-Western schools](four-cultural-factors-inhibit-discussion-behaviors.md)

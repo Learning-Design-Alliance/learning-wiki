@@ -43,8 +43,9 @@ The review reports, citing the nine primary studies it synthesises, that LA serv
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one study of four classes, the class using portfolios guided by knowledge-building principles scored higher on a 300-word essay than the other three](portfolio-principles-higher-conceptual-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [Collaborative analytics-supported reflective assessment helps PSTs develop collaborative inquiry competencies for community knowledge advancement in a knowledge building course](collab-analytics-reflective-assessment-developed-pst-collaborative-inquiry-competencies.md) — a narrower finding that bears on this claim
 - [Qualitative analysis identified three mediating processes in KBM: discourse-driven idea improvement, analytics-supported meta-reflection, and model construction for system refinement](kbm-three-mediating-processes.md) — a narrower finding that bears on this claim
 - [KBDeX visualization and knowledge building rubrics engaged PSTs in continuous monitoring, analysis, negotiation, synthesis, and identification of promising inquiry routes](kbdex-rubric-reflection-enabled-continuous-monitoring-synthesis-inquiry.md) — a narrower finding that bears on this claim

@@ -45,6 +45,8 @@ Comparison of two groups of 33 Turkish 6th graders each after a three-hour vocab
 Problems in the article itself, found on checking this page against it: The article contradicts itself: the abstract says 5th graders and the methods 6th graders; the discussion gives the control group a second-week maximum of 52% where Table 4 and the results give 48%; and the counts given for the experimental group's second week do not agree with each other (Table 2 gives 26 up, 5 unchanged, 2 down).
 
 ## Related Claims
+
+- [Keyword instruction improved final test performance across testing conditions (Experiments 2 and 3)](keyword-instruction-main-effect-final-test.md) — the general claim this finding bears on, with the studies behind it
 - [Turkish 6th graders taught English vocabulary by phonetic association scored higher on a second-week test than a group taught conventionally](phonetic-association-better-retention-week-two.md) — related
 - [Most experimental-group participants improved their success rates from week one to week two](experimental-group-success-increased-second-week.md) — possibly the same claim (merge candidate)
 - [PBL-taught Iranian EFL learners achieved significantly higher vocabulary recall (total post-test) than conventionally taught learners](pbl-improves-efl-vocabulary-recall.md) — a broader claim this one bears on

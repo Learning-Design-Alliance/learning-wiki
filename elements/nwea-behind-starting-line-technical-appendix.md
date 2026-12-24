@@ -39,7 +39,7 @@ A technical appendix published by NWEA Research to accompany the brief "Behind a
 ## Claims
 
 - [Kindergarten test scores from more than 400,000 U.S. students contain patterns that can predict academic success or identify students at risk of falling further behind by third grade](../claims/kindergarten-scores-predict-third-grade-trajectories-400000-students.md) [+W]
-- [Few students who enter kindergarten in the bottom fifth in reading or math reach proficiency by third grade (about 14% in reading and 10% in math), and the odds fall further by the end of first grade](../claims/kindergarten-scores-predict-third-grade-trajectories.md) [+W]
+- [Nearly half of US children who start kindergarten in the bottom fifth in reading or maths are still there in third grade, and more than half of those who start in the top fifth stay there](../claims/kindergarten-scores-predict-third-grade-trajectories.md) [+W]
 
 ## Related Elements
 

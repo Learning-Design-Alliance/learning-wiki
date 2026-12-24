@@ -63,8 +63,9 @@ Same between-group post-test analysis: the Numeracy category showed "no signific
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Embodied learning has a moderately positive effect on students’ learning performance (g = 0.406)](embodied-learning-moderate-positive-effect.md) — the general claim this finding bears on, with the studies behind it
 - [The experimental group's TEMA-SF total score rose significantly from pre-test to post-test after the embodied mathematics intervention, in a single-group pre-post study](embodied-modules-within-group-total-gain.md) — related
 - [Kindergarteners taught with the revised 10 embodied mathematics teaching modules scored significantly higher in overall TEMA-SF mathematics at post-test than children taught with traditional modules](embodied-math-modules-posttest-total-score-advantage.md) — related
 - [Brainstorming-taught students significantly outperformed conventionally taught controls on geometry posttest scores](brainstorming-outperforms-conventional-geometry-posttest.md) — related

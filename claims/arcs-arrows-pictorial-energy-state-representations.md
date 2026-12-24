@@ -45,7 +45,7 @@ Field testing across pilot implementations at UA and CU-Boulder with over 1000 s
 
 
 ## Related Claims
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — a broader claim this one bears on
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — a broader claim this one bears on
 - [Students struggle to relate potential energy graphs to physical systems even with physical context, but explicit model-building instruction produces correct explanations by course end](potential-energy-graph-understanding-instruction.md) — related
 - [Drawing improves STEM learning by a small-to-moderate amount over not drawing and over other active study strategies, in one meta-analysis](drawing-improves-learning.md) — a broader claim this one bears on
 - [Ninth-grade students without formal electric field instruction spontaneously draw arrow diagrams in open-ended comic strip activities](students-spontaneously-draw-arrow-diagrams-preinstruction.md) — related

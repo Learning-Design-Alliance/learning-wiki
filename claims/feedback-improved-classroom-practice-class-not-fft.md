@@ -62,8 +62,9 @@ Subgroup analysis by district rubric type. Because districts chose their rubric 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher coaching programs improve teachers' instructional practice by a pooled 0.49 SD across 43 causal studies](coaching-pooled-instruction-effect-0-49-sd.md) — the general claim this finding bears on, with the studies behind it
 - [A two-year performance feedback intervention improved teachers' classroom practice on one of two observation rubrics (50th to 57th percentile) but had no impact on practice as measured by the other rubric](feedback-intervention-improved-practice-one-rubric-only.md) — possibly the same claim (merge candidate)
 - [Exploratory analyses found classroom practice positively associated with student achievement, but no association between the leadership measures and achievement](practice-achievement-association-exploratory.md) — related
 - [The performance feedback intervention positively impacted both examined measures of principal leadership, including moving teachers from the 50th to the 60th percentile on teacher-principal trust in Year 1](feedback-intervention-improved-principal-leadership.md) — related

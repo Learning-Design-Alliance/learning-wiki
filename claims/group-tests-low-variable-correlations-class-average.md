@@ -44,8 +44,9 @@ Analysis of 99 freshmen tested with a series of standardized group tests scored 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review reports that teachers' grades correlate moderately with test scores, at about r = .30 to .60](grades-correlate-external-measures-review.md) — the general claim this finding bears on, with the studies behind it
 
 - [Poorest and best students differed most in speed-of-association tests but little in Marble Statue and Substitution tests](poor-best-students-association-versus-memory-tests.md) — related
 - [An information test correlates only weakly with college class grades, with r = .13 for freshmen and r = 0 for seniors](information-test-weak-correlation-class-grades.md) — related

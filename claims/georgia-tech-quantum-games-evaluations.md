@@ -62,6 +62,7 @@ Qualitative evaluation of the two-player collaborative game Psi and Delta, repor
 
 ## Discussion
 
-
 ## Related Claims
+
+- [All scaffolding conditions show significant pre-to-post learning gains in quantum technology concepts in the serious game Qookies](qookies-significant-learning-gains-all-groups.md) — the general claim this finding bears on, with the studies behind it
 - [Students exhibit ontological flexibility, shifting among multiple stances toward the particle in a box: quantum particle, classical particle, and a blend of classical and quantum properties](ontological-flexibility-multiple-stances-piab.md) — related

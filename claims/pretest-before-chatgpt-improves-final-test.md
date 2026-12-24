@@ -43,8 +43,9 @@ True-experimental randomized posttest study with 61 undergraduates (31 no-pretes
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Open AI use gives as good or better supported work, while limits on the AI improve later unaided work in some studies and not in others](genai-supported-performance-independent-divergence.md) — the general claim this finding bears on, with the studies behind it
 - [Fixed pre-written pretesting and adaptive AI-assisted pretesting produce no significant difference in final test performance on a linear, well-structured computational task](fixed-vs-ai-pretesting-null-structured-task.md) — related
 - [K-12 learners preferred incremental hints and multiple attempts over immediately revealed solutions](learners-prefer-incremental-hints-over-solutions.md) — related
 - [AI-assisted performance during skill-building does not transfer to subsequent unassisted performance](ai-assisted-performance-no-unassisted-transfer.md) — related

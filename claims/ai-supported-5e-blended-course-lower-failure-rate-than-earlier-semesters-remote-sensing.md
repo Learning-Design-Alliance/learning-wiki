@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In a single-group pre-post study with no comparison group in a remote sensing course, the failure rate fell and the excellent rate rose from before to after an AI-supported 5E blended model
-description: In a single-group pre-post study with no comparison group in a remote sensing course, the failure rate fell and the excellent rate rose from before to after an AI-supported 5E blended model
+title: "In a remote sensing course, the failure rate was lower and the share of excellent grades higher in semesters taught with an AI-supported 5E blended model than in semesters without it"
+description: "In a remote sensing course, the failure rate was lower and the share of excellent grades higher in semesters taught with an AI-supported 5E blended model than in semesters without it"
 id: ai-supported-5e-blended-course-lower-failure-rate-than-earlier-semesters-remote-sensing
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# In a single-group pre-post study with no comparison group in a remote sensing course, the failure rate fell and the excellent rate rose from before to after an AI-supported 5E blended model
+# In a remote sensing course, the failure rate was lower and the share of excellent grades higher in semesters taught with an AI-supported 5E blended model than in semesters without it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`

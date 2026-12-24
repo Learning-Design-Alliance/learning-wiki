@@ -43,8 +43,9 @@ Between-group comparison of post-training theoretical test scores (10 MCQs, rang
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Individually played serious games with objective knowledge assessment outperform traditional learning for health professions knowledge, with moderate-to-large effect sizes](serious-gaming-knowledge-superior-traditional-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Among OR novices, theoretical knowledge test scores were higher after than at baseline in both lecture-based and game-based virtual training groups, based on within-group pre-test to post-test comparisons](both-training-methods-increase-knowledge-from-baseline.md) — related
 - [Game-based virtual training with PlaSurIn yields higher OSCE setup scores and more bonuses than lecture-based virtual training among OR novices](plasurin-game-higher-osce-score-and-bonus-than-lecture.md) — related
 - [Game-based virtual training with PlaSurIn yields longer remained time for OSCE setup completion than lecture-based virtual training among OR novices](plasurin-game-longer-remained-time-than-lecture.md) — related

@@ -65,6 +65,6 @@ The authors' argument that lesson examples implying simple 'A leads to B' linear
 
 ## Related Claims
 - [Omitting 20th-century physics from the curriculum reduces the need for teachers to think creatively about innovative pedagogy](curriculum-omission-limits-pedagogical-imagination.md) — related
-- [Alternative conceptions persist alongside scientific conceptions and resist change even after instruction](alternative-conceptions-persist-coexist.md) — a broader claim this one bears on
+- [A theoretical review of earlier behavioural and brain-imaging work argues that learning science suppresses earlier intuitions rather than replacing them](alternative-conceptions-persist-coexist.md) — a broader claim this one bears on
 - [Authoritative science teaching fosters the mistaken idea that truth is easy to arrive at and self-evident](authoritative-teaching-hinders-enquiry.md) — related
 - [Naive science ideas are extremely persistent and probably never disappear even after extensive training such as a Ph.D. in physics, so conceptual change as replacement may never truly be achieved](naive-ideas-persist-phd-conceptual-change-replacement-questioned.md) — a broader claim this one bears on

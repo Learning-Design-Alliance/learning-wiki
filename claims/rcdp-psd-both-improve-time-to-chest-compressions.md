@@ -45,8 +45,7 @@ Randomized controlled study of 16 groups of pediatric residents; video-recorded 
 
 
 ## Related Claims
-- [Simulated pediatric CPR performance deteriorated after a 5-6-week washout in both groups](cpr-performance-decay-after-5-week-washout.md) — related
+- [After a 5-6-week washout, residents took significantly longer to start chest compressions in simulated pediatric CPR in the rapid cycle deliberate practice group, but not significantly longer in the postsimulation debriefing group](cpr-performance-decay-after-5-week-washout.md) — related
 - [No significant differences between RCDP and PSD on time to chest compressions: no interaction or group effects](no-rcdp-psd-difference-primary-outcome.md) — related
 - [Secondary task times (e.g., time to defibrillation) improved then decayed, with no between-group differences; compression quality showed no group differences](secondary-outcomes-no-group-differences.md) — related
-- [RCDP-trained resident teams complete shorter pauses between chest compression cycles than IS-trained teams (6.20 vs 14.20 seconds)](rcdp-shortens-cpr-pause-duration-vs-is.md) — related
-- [Teams of residents trained by rapid cycle deliberate practice paused compressions for less time than teams trained by immersive simulation, with no reliable difference detected in eight other timed resuscitation actions](rcdp-other-timed-acls-metrics-null.md) — related
+- [RCDP-trained resident teams complete shorter pauses between chest compression cycles than IS-trained teams (6.20 vs 14.20 seconds)](rcdp-other-timed-acls-metrics-null.md) — related

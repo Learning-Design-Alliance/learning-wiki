@@ -68,6 +68,8 @@ Problems in the article itself, found on checking this page against it: The abst
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Service-learning is reported to improve students' self-efficacy, self-esteem and social responsibility, but controlled school studies give mixed and often unreliable results](service-learning-improves-civic-and-personal-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Autonomous motivation toward PE is positively associated with student teachers' socioeducational commitment after the intervention](autonomous-motivation-associated-socioeducational-commitment.md) — related
 - [Student teachers’ self-reported intrinsic motivation toward Physical Education was higher after a Service-Learning project than before it in the intention-to-treat analysis but not the per-protocol analysis, in one group with no comparison group](service-learning-increases-intrinsic-motivation-pe.md) — related
 - [Service-learning students who rate their relationships with professors, community partners and peer mentors more positively report greater intention to be civically engaged](positive-relationships-increase-civic-engagement-intention.md) — related

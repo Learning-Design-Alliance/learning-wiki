@@ -62,8 +62,9 @@ Mixed ANOVA on general retrieval practice use across both sessions: reported use
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Most surveyed undergraduates say they test themselves, but many also reread and cram, about half do not space their study, and few quiz themselves in order to learn](learners-underuse-effective-learning-strategies.md) — the general claim this finding bears on, with the studies behind it
 - [Two versions of a retrieval-practice intervention left students with equal declarative metacognitive knowledge about retrieval practice, which declined over three weeks regardless of version](declarative-knowledge-no-version-difference-declines.md) — related
 - [An overcoming-barriers retrieval-practice intervention increases undergraduates' generation of general retrieval practice examples at both immediate and three-week follow-up](overcoming-barriers-intervention-increases-general-retrieval-examples.md) — related
 - [The overcoming-barriers intervention raises self-efficacy for using retrieval practice immediately after the intervention but not at three-week follow-up](overcoming-barriers-intervention-self-efficacy-immediate-only.md) — related

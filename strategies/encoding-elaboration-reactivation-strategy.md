@@ -43,7 +43,7 @@ The review recommends encoding techniques grounded in neural accounts of integra
 
 ## Claims
 
-- [Elaborative Interrogation Improves Learning](../claims/elaborative-interrogation-improves-learning.md) [+M]
+- [Asking learners why a stated fact is true helps memory in some studies but not others, and evidence from classrooms is limited](../claims/elaborative-interrogation-improves-learning.md) [+M]
 - [Distinctiveness aids retrieval without strengthening encoding, while novelty exposure enhances encoding of subsequently learned material](../claims/distinctiveness-retrieval-novelty-encoding.md) [~W]
 
 ## Related Strategies

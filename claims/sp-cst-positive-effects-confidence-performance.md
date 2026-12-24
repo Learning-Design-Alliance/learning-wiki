@@ -42,6 +42,24 @@ The review's synthesis of empirical SP studies across settings (anaesthesia, obs
 
 > "These include: increased confidence of the students or HCPs [34, 36]; improved communication performance as judged by the simulated patients [33, 37]; and improved performance in standardised assessments [7]."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does practising with a person playing the patient or client improve how learners communicate, compared with lectures or usual training?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **9 distinct studies** (8 causal, 1 review), `q2`–`q4`, 3 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Pilnick Alison 2018](https://doi.org/10.1186/s12909-018-1381-1) | q2 · review · r3 | i? | this claim |
+| [Herbstreit Frank 2017](https://doi.org/10.1097/md.0000000000005933) | q3 · causal · r2 | i1 | [Training on standardized patients yields a small but statistically significant improvement](standardized-patients-small-osce-improvement.md) (supports) |
+| [Servotte J-C 2019](https://doi.org/10.5811//westjem.2019.8.43441) | q3 · causal · r2 | i? | [A four-hour simulation-based breaking bad news training significantly improves adherence t](bbn-simulation-training-improves-spikes-process.md) (supports) |
+| [McCarrick CA 2025](https://doi.org/10.1186/s12909-025-07671-0) | q3 · causal · r2 | i2; i? | [Communication simulation training raises senior medical students' informed consent OSCE sc](cst-improves-consent-osce-ucd-rubric.md) (supports); [CST improves GCRS communication domains of initiation, verbal communication, structuring, ](cst-gcrs-domain-gains-selective.md) (qualifies) |
+| [Bowen R 2020](https://doi.org/10.1371/journal.pone.0229895) | q3 · causal · r2 | i? | [Participation in the simulation based Difficult Conversations Workshop increases neonatal ](dc-workshop-increases-communication-skills-nicu-nps.md) (supports) |
+| [Zeng Jinhao 2023](https://doi.org/10.1186/s12909-023-04198-0) | q3 · causal · r2 | i? | [SP-rated real-time encounter performance was higher for SSP-TCM and OSP-TCM trainees than ](sp-rated-encounter-performance-higher-simulation-groups.md) (supports) |
+| [Yao Yitong 2024](https://doi.org/10.1186/s12909-024-06563-z) | q2 · causal · r1 | i? | [Clinical reception training with SPs and dental simulators yields superior history taking,](sp-dental-simulator-reception-training-improves-history-exam-communication.md) (supports) |
+| [Faulkner Nicholas 2020](https://doi.org/10.1136/bmjopen-2019-034994) | q4 · causal · r2 | i2 | [After simulation-based training, board members rated their own communication skills and co](simulation-training-communication-skills-confidence.md) (qualifies) |
+| [Lin Mei-Hsiang 2021](https://doi.org/10.1371/journal.pone.0257902) | q2 · causal · r1 | i? | [An end-of-life simulation SDM-attitude cultivation program did not significantly improve n](sdma-simulation-program-null-osce-nurses.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
@@ -56,7 +74,7 @@ The review's synthesis of empirical SP studies across settings (anaesthesia, obs
 - [SP+CBL pedagogy significantly improves clinical practice performance compared with LBL in Chinese clinical education.](sp-cbl-improves-clinical-practice-performance.md) — related
 - [SP+CBL pedagogy significantly improves theoretical knowledge achievement compared with LBL in Chinese clinical education.](sp-cbl-improves-theoretical-knowledge.md) — related
 - [Faculty and standardized patient evaluations of student professionalism differed significantly in relationship-building and information-sharing domains](faculty-sp-professionalism-score-discrepancies.md) — related
-- [Most CBL interventions report positive effects on knowledge, attitudes, and skills, but studies finding no positive effect were often randomized controlled trials](cbl-outcomes-mostly-positive-rcts-often-null.md) — related
+- [Most computer-based learning interventions in medical education report positive effects on knowledge and attitudes, but studies finding no positive effect were often randomized controlled trials](cbl-outcomes-mostly-positive-rcts-often-null.md) — related
 - [Most role-play-group students report the activity improved their history-taking skills and confidence communicating with real patients](role-play-student-questionnaire-perceived-benefits.md) — a narrower finding that bears on this claim
 - [AI-SP training was associated with higher simulated clinical interview scores in information collection, communication, and diagnostic reasoning, but not empathy](ai-sp-interview-performance-empathy-null.md) — a narrower finding that bears on this claim
 - [CHW trainees value realistic standardized patient scenarios as a key benefit of simulation-based MI training](chws-value-realistic-sp-scenarios-in-mi-simulation-training.md) — related

@@ -43,8 +43,9 @@ Exploratory quasi-experimental analyses using a regression discontinuity design 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Sanction threats on low-performing schools can raise student test scores in the short run, but the role of gaming behavior versus genuine reform has been uncertain](sanction-threats-short-run-score-gains-gaming-uncertain.md) — the general claim this finding bears on, with the studies behind it
 - [Accountability sanction effects were not consistent across years and outcomes](ayp-effects-inconsistent-across-years-and-outcomes.md) — related
 - [First-year identification for school improvement showed no positive achievement impacts](school-improvement-identification-no-achievement-impact.md) — related
 - [Individual RD impact estimates show substantial variation in bias, warranting caution when interpreting single RD estimates](rd-individual-estimates-substantial-bias-variation.md) — related

@@ -45,6 +45,8 @@ Learners were sorted into groups by proficiency and personality test scores, wit
 Problems in the article itself, found on checking this page against it: Statistics are inconsistent: the "combined" authentic-video figures (M 20.44, SD 3.097) are those of Group 1 alone (Table 6); t(48) does not fit 50 + 23 learners; the instructional-video "combined" mean of 20.72 is impossible from group means of 17.48 and 18.24; every group scored lower at post-test than at pre-test. Any claim about instructional video from this article is unsafe.
 
 ## Related Claims
+
+- [Replacing existing teaching with video produces small improvements in student learning in higher education (g = 0.28)](video-replacement-small-learning-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [Instructional video materials significantly improve vocabulary learning of Iranian EFL learners compared with no video treatment](instructional-video-improves-efl-vocabulary.md) — related
 - [Introvert Iranian EFL learners benefit more from authentic than from instructional video materials](introverts-benefit-more-from-authentic-video.md) — related
 - [Intermediate Iranian EFL learners taught with authentic problem-based vocabulary tasks scored higher on an immediate vocabulary test than learners taught with conventional input-based tasks](pbl-tasks-improve-vocabulary-recall-efl.md) — related

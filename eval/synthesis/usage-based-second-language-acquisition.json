@@ -73,6 +73,38 @@
         [
           "task-essentialness-goal-directed-vocabulary-retention",
           "~"
+        ],
+        [
+          "recurrence-frequency-aids-vocabulary-learning",
+          "+"
+        ],
+        [
+          "five-encounters-threshold-collocation-form",
+          "+"
+        ],
+        [
+          "exposure-frequency-strongest-predictor-vocabulary-learning",
+          "+"
+        ],
+        [
+          "eight-encounters-form-meaning-recognition-exceed-recall",
+          "~"
+        ],
+        [
+          "per-exposure-gains-decrease",
+          "~"
+        ],
+        [
+          "no-linear-trend-two-versus-eight-exposures",
+          "~"
+        ],
+        [
+          "diverse-contexts-speed-word-identification",
+          "+"
+        ],
+        [
+          "svas-spaced-listening-outperforms-comparison-end-of-experiment",
+          "+"
         ]
       ]
     },
@@ -167,6 +199,18 @@
         [
           "monitoring-lowers-preposition-accuracy",
           "~"
+        ],
+        [
+          "input-processing-insufficient-for-adult-competence-terrell",
+          "+"
+        ],
+        [
+          "structured-input-alone-sufficient-for-acquisition",
+          "~"
+        ],
+        [
+          "instruction-little-effect-on-route-of-acquisition",
+          "-"
         ]
       ]
     }

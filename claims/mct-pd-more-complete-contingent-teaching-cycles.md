@@ -41,6 +41,18 @@ Postmeasurement comparison in the same experimental study of 30 prevocational so
 
 > "They also showed more complete cycles of contingent teaching at postmeasurement than the other teachers."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does training teachers in formative or contingent teaching change what they do in class?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (1 causal, 1 qualitative, 1 theoretical), `q1`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [J. van de Pol 2014](https://doi.org/10.1080/10508406.2013.805300) | q3 · causal · r1 | i? | this claim |
+| Ian D. Beatty 2008 | q1 / q2 · qualitative · r2 | i? | [After one year of TEFA professional development, videotaped lessons showed increased discu](tefa-pd-year-one-observable-practice-changes.md) (supports); [In case studies of science and mathematics teachers learning formative assessment with cla](teachers-adapt-tefa-to-own-terms.md) (qualifies) |
+| [H. P. A. Boshuizen 2016](https://doi.org/10.1007/s11251-016-9377-x) | q1 · theoretical · r3 | i? | [Over a three-year study of formative assessment, teachers got better at eliciting and inte](formative-assessment-training-improves-information-on-results.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

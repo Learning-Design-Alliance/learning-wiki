@@ -1,0 +1,1064 @@
+# Kim, Park & Shin (2016): meta-analysis of simulation-based nursing education by
+# fidelity level. 40 controlled studies, 1995 to 2013.
+#
+# Read from the PubMed Central full text (PMC4877810). Every fidelity estimate is
+# simulation of that kind against control groups, so differences between fidelity
+# levels are between sets of studies; the article reports no test of them and does
+# not say what the control groups received.
+#
+# k is the number of effect sizes in Table 4 and the number of studies for the
+# overall estimate, as the tables' notes say. The article does not say how several
+# effect sizes from one study were handled.
+#
+# Table 4's low-fidelity row over all outcomes prints a standard error of 0.86,
+# which does not fit its interval (0.18 to 0.52). The estimate and interval are
+# recorded and the standard error is not.
+
+schema_version: 2
+
+study:
+  key: kim-2016
+  citation: 'Kim, J., Park, J.-H., & Shin, S. (2016). Effectiveness of simulation-based nursing education
+    depending on fidelity: a meta-analysis. BMC Medical Education, 16, 152.'
+  doi: 10.1186/s12909-016-0672-7
+  design:
+    family: meta-analysis
+    design_detail: Meta-analysis of 40 experimental or quasi-experimental studies with a control
+      group; 25 used random assignment and 15 did not. Subgroup analyses by fidelity level of the
+      simulation and by outcome domain.
+  synthesis:
+    model: Random-effects models
+    heterogeneity_statistic: Q
+    quality_tool: CASP Case Control Study Checklist (two independent reviewers); studies with nine
+      or more of 11 questions answered yes were included
+    reporting_guideline: PRISMA
+    search:
+      databases:
+        - EBSCO
+        - Medline
+        - ScienceDirect
+        - ERIC
+        - RISS
+        - National Assembly Library of Korea
+      date_range: Studies published between January 1995 and July 2013
+      records_screened: 2279
+      records_included: 40
+    inclusion:
+      - Evaluated the effectiveness of simulation-based education for nursing students
+      - Experimental or quasi-experimental design
+      - Participants were pre-licensure nursing students, licensed nurses or nurse practitioners
+      - Published in English or Korean
+    exclusion:
+      - No control group reported
+      - Computer-based virtual patients
+    data_handling:
+      - 'Fidelity coded from the physical equipment used: low, medium, high, hybrid (two or more
+        levels combined) or standardized patient'
+      - Two researchers coded the data; differences resolved by discussion
+      - Effect sizes described as adjusted for sample size (Cohen's d)
+    attempted_but_precluded:
+      - analysis: Categorising studies by debriefing method
+        reason: A few selected studies do not indicate the method of debriefing they used
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: fidelity-subgroup-hfs-mfs-sp-larger-than-lfs-hybrid
+    bearing: supports
+    anchor: kim-junghee-2016
+  - claim: hfs-largest-cognitive-outcome-effect
+    bearing: supports
+    anchor: kim-junghee-2016
+  - claim: hfs-sp-largest-affective-outcome-effect
+    bearing: supports
+    anchor: kim-junghee-2016
+  - claim: mfs-sp-hfs-largest-psychomotor-effect
+    bearing: supports
+    anchor: kim-junghee-2016
+  - claim: simulation-based-education-improves-outcomes
+    bearing: supports
+    anchor: kim-et-al-2016
+  - claim: simulation-effects-vary-by-complex-skill
+    bearing: supports
+    anchor: kim-et-al-2016
+  - claim: simulation-nursing-education-pooled-effect-070
+    bearing: supports
+    anchor: kim-junghee-2016
+
+evidence_base:
+  unit: studies
+  size:
+    value: 40
+    unit: studies
+  additional_sizes:
+    - value: 25
+      unit: studies
+      note: used random assignment (62.5%)
+    - value: 15
+      unit: studies
+      note: nonrandomized (37.5%)
+    - value: 20
+      unit: studies
+      note: Korean papers added by searching Korean databases; the article says half of the papers
+        were Korean
+  population:
+    description: Nursing students from first year to graduate level, nurse practitioner and midwifery
+      students, and practising nurses (Table 1).
+    age: unreported
+  context:
+    setting: Nursing education and training in the USA, Korea, the UK, Norway, Australia, China and
+      Iran (Table 1)
+  variation:
+    - dimension: Assignment
+      distribution: 25 studies random (62.5%), 15 nonrandomized (37.5%)
+    - dimension: Type of simulation, as the text states it
+      distribution: Half of the studies compared high-fidelity simulators with a control group; ten
+        studies (25%) used standardized patients
+  arms:
+    - id: simulation
+      description: 'Simulation-based nursing education of any kind: partial-task trainers, standardized
+        patients, full-body task trainers or high-fidelity mannequins.'
+      size:
+        value: 40
+        unit: studies
+      elements:
+        - term: simulation-based education
+          anchors:
+            - elements/simulation
+    - id: hfs
+      description: 'High-fidelity simulation: life-sized computerized manikins with realistic anatomical
+        structures and high response fidelity.'
+    - id: mfs
+      description: 'Medium-fidelity simulation: full-body manikins with embedded software controlled
+        by an external handheld device.'
+    - id: lfs
+      description: 'Low-fidelity simulation: static models or task trainers primarily made of rubber
+        body parts.'
+    - id: hybrid
+      description: Hybrid simulation combining two or more fidelity levels.
+    - id: sp
+      description: 'Standardized patients: people trained to act in a scripted scenario.'
+    - id: control
+      description: Control groups of the primary studies. The article does not say what they received.
+
+comparisons:
+  - id: simulation-vs-control
+    kind: between-groups
+    index_arm: simulation
+    reference_arm: control
+    description: Any simulation-based education against the primary studies' control groups.
+  - id: hfs-vs-control
+    kind: between-groups
+    index_arm: hfs
+    reference_arm: control
+    description: High-fidelity simulation against the primary studies' control groups. Subgroups
+      are different studies, not a head-to-head comparison of fidelity levels.
+  - id: mfs-vs-control
+    kind: between-groups
+    index_arm: mfs
+    reference_arm: control
+    description: Medium-fidelity simulation against the primary studies' control groups. Subgroups
+      are different studies, not a head-to-head comparison of fidelity levels.
+  - id: lfs-vs-control
+    kind: between-groups
+    index_arm: lfs
+    reference_arm: control
+    description: Low-fidelity simulation against the primary studies' control groups. Subgroups are
+      different studies, not a head-to-head comparison of fidelity levels.
+  - id: hybrid-vs-control
+    kind: between-groups
+    index_arm: hybrid
+    reference_arm: control
+    description: Hybrid simulation against the primary studies' control groups. Subgroups are different
+      studies, not a head-to-head comparison of fidelity levels.
+  - id: sp-vs-control
+    kind: between-groups
+    index_arm: sp
+    reference_arm: control
+    description: Standardized patients against the primary studies' control groups. Subgroups are
+      different studies, not a head-to-head comparison of fidelity levels.
+
+observations:
+  - id: overall-effect
+    sample:
+      value: 40
+      unit: studies
+    comparison_ref: simulation-vs-control
+    outcome:
+      construct: Learning and reaction outcomes combined
+      source_language: effect of simulation-based nursing education
+      measure: All learning (cognitive, psychomotor, affective) and reaction outcomes of the primary
+        studies
+      scale: standardized mean difference, simulation minus control
+      direction: higher-is-better
+      role: other
+      role_basis: ambiguous
+      valued_by: []
+    time:
+      label: as measured in the primary studies; timing not reported
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.7
+      ci_lower: 0.58
+      ci_upper: 0.83
+      interval_type: confidence
+      standard_error: 0.06
+      k:
+        value: 40
+        unit: studies
+      heterogeneity:
+        statistic: Q
+        value: 253.22
+        interpretation: p < .001 in the text (< .01 in Table 2), described as high heterogeneity;
+          no I2 is printed
+      publication_bias:
+        method: Funnel plot, inspected
+        finding: The funnel plot appeared symmetrical, so the authors judged the possibility of publication
+          bias minimal; no test is reported
+      model: Random-effects model (Comprehensive Meta-Analysis version 2)
+      interpretation: The authors call it a medium-to-large effect
+    moderators:
+      reported:
+        - variable: Fidelity level of the simulation
+          relationship: Larger effects for high-fidelity, medium-fidelity and standardized-patient
+            simulation than for low-fidelity and hybrid; no test of the difference between subgroups
+            is reported
+          source_quote: Studies using HFSs (0.86), MFSs (1.03), and SPs (0.86) had large effect sizes,
+            whereas low-fidelity (0.35) and hybrid (0.34) simulation studies had smaller effect sizes.
+        - variable: Outcome domain
+          relationship: Largest for psychomotor, then affective, then cognitive outcomes; no test
+            of the difference is reported
+          source_quote: the effect size was the largest for psychomotor outcome, followed by affective
+            and cognitive outcomes.
+      candidate:
+        - Debriefing method, which the authors could not code because some studies do not report
+          it
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: The overall effect size for the random effects model was 0.70, with 95 % confidence
+      intervals of 0.58–0.83
+    source_location: Results, Overall analysis; Tables 2 and 3
+  - id: overall-hfs
+    sample:
+      value: 77
+      unit: effect-sizes
+    comparison_ref: hfs-vs-control
+    outcome:
+      construct: Learning and reaction outcomes combined
+      source_language: effect of simulation-based nursing education
+      measure: All learning (cognitive, psychomotor, affective) and reaction outcomes of the primary
+        studies
+      scale: standardized mean difference, simulation minus control
+      direction: higher-is-better
+      role: other
+      role_basis: ambiguous
+      valued_by: []
+    time:
+      label: as measured in the primary studies; timing not reported
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.86
+      ci_lower: 0.67
+      ci_upper: 1.05
+      interval_type: confidence
+      standard_error: 0.09
+      k:
+        value: 77
+        unit: effect-sizes
+      model: Random-effects model (Comprehensive Meta-Analysis version 2), subgroup analysis
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: HFS 77 0.67 0.86 1.05 0.09
+    source_location: Table 4, all outcomes block, HFS row
+  - id: overall-mfs
+    sample:
+      value: 5
+      unit: effect-sizes
+    comparison_ref: mfs-vs-control
+    outcome:
+      construct: Learning and reaction outcomes combined
+      source_language: effect of simulation-based nursing education
+      measure: All learning (cognitive, psychomotor, affective) and reaction outcomes of the primary
+        studies
+      scale: standardized mean difference, simulation minus control
+      direction: higher-is-better
+      role: other
+      role_basis: ambiguous
+      valued_by: []
+    time:
+      label: as measured in the primary studies; timing not reported
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 1.03
+      ci_lower: 0.18
+      ci_upper: 1.88
+      interval_type: confidence
+      standard_error: 0.43
+      k:
+        value: 5
+        unit: effect-sizes
+      model: Random-effects model (Comprehensive Meta-Analysis version 2), subgroup analysis
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: MFS 5 0.18 1.03 1.88 0.43
+    source_location: Table 4, all outcomes block, MFS row
+  - id: overall-lfs
+    sample:
+      value: 13
+      unit: effect-sizes
+    comparison_ref: lfs-vs-control
+    outcome:
+      construct: Learning and reaction outcomes combined
+      source_language: effect of simulation-based nursing education
+      measure: All learning (cognitive, psychomotor, affective) and reaction outcomes of the primary
+        studies
+      scale: standardized mean difference, simulation minus control
+      direction: higher-is-better
+      role: other
+      role_basis: ambiguous
+      valued_by: []
+    time:
+      label: as measured in the primary studies; timing not reported
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.35
+      ci_lower: 0.18
+      ci_upper: 0.52
+      interval_type: confidence
+      k:
+        value: 13
+        unit: effect-sizes
+      model: Random-effects model (Comprehensive Meta-Analysis version 2), subgroup analysis
+      note: Table 4 prints a standard error of 0.86, which does not fit the printed interval; it
+        is not recorded as the standard error.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: LFS 13 0.18 0.35 0.52 0.86
+    source_location: Table 4, all outcomes block, LFS row
+  - id: overall-hybrid
+    sample:
+      value: 5
+      unit: effect-sizes
+    comparison_ref: hybrid-vs-control
+    outcome:
+      construct: Learning and reaction outcomes combined
+      source_language: effect of simulation-based nursing education
+      measure: All learning (cognitive, psychomotor, affective) and reaction outcomes of the primary
+        studies
+      scale: standardized mean difference, simulation minus control
+      direction: higher-is-better
+      role: other
+      role_basis: ambiguous
+      valued_by: []
+    time:
+      label: as measured in the primary studies; timing not reported
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.34
+      ci_lower: 0.16
+      ci_upper: 0.52
+      interval_type: confidence
+      standard_error: 0.09
+      k:
+        value: 5
+        unit: effect-sizes
+      model: Random-effects model (Comprehensive Meta-Analysis version 2), subgroup analysis
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Hybrid 5 0.16 0.34 0.52 0.09
+    source_location: Table 4, all outcomes block, Hybrid row
+  - id: overall-sp
+    sample:
+      value: 29
+      unit: effect-sizes
+    comparison_ref: sp-vs-control
+    outcome:
+      construct: Learning and reaction outcomes combined
+      source_language: effect of simulation-based nursing education
+      measure: All learning (cognitive, psychomotor, affective) and reaction outcomes of the primary
+        studies
+      scale: standardized mean difference, simulation minus control
+      direction: higher-is-better
+      role: other
+      role_basis: ambiguous
+      valued_by: []
+    time:
+      label: as measured in the primary studies; timing not reported
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.86
+      ci_lower: 0.61
+      ci_upper: 1.11
+      interval_type: confidence
+      standard_error: 0.12
+      k:
+        value: 29
+        unit: effect-sizes
+      model: Random-effects model (Comprehensive Meta-Analysis version 2), subgroup analysis
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: SP 29 0.61 0.86 1.11 0.12
+    source_location: Table 4, all outcomes block, SP row
+  - id: reaction-hfs
+    sample:
+      value: 5
+      unit: effect-sizes
+    comparison_ref: hfs-vs-control
+    outcome:
+      construct: Learner reaction
+      source_language: reaction outcome
+      measure: Reaction outcomes, which the article says include satisfaction and learning attitudes
+      scale: standardized mean difference, simulation minus control
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: as measured in the primary studies; timing not reported
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.64
+      ci_lower: 0.41
+      ci_upper: 0.87
+      interval_type: confidence
+      standard_error: 0.11
+      k:
+        value: 5
+        unit: effect-sizes
+      model: Random-effects model (Comprehensive Meta-Analysis version 2), subgroup analysis
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Reaction HFS 5 0.41 0.64 0.87 0.11
+    source_location: Table 4, Reaction block, HFS row
+  - id: reaction-lfs
+    sample:
+      value: 4
+      unit: effect-sizes
+    comparison_ref: lfs-vs-control
+    outcome:
+      construct: Learner reaction
+      source_language: reaction outcome
+      measure: Reaction outcomes, which the article says include satisfaction and learning attitudes
+      scale: standardized mean difference, simulation minus control
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: as measured in the primary studies; timing not reported
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.27
+      ci_lower: 0.01
+      ci_upper: 0.54
+      interval_type: confidence
+      standard_error: 0.13
+      k:
+        value: 4
+        unit: effect-sizes
+      model: Random-effects model (Comprehensive Meta-Analysis version 2), subgroup analysis
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: LFS 4 0.01 0.27 0.54 0.13
+    source_location: Table 4, Reaction block, LFS row
+  - id: cognitive-hfs
+    sample:
+      value: 16
+      unit: effect-sizes
+    comparison_ref: hfs-vs-control
+    outcome:
+      construct: Cognitive learning outcome
+      source_language: cognitive outcome
+      measure: Cognitive outcomes of the primary studies
+      scale: standardized mean difference, simulation minus control
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: as measured in the primary studies; timing not reported
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.5
+      ci_lower: 0.36
+      ci_upper: 0.64
+      interval_type: confidence
+      standard_error: 0.11
+      k:
+        value: 16
+        unit: effect-sizes
+      model: Random-effects model (Comprehensive Meta-Analysis version 2), subgroup analysis
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Cognitive HFS 16 0.36 0.50 0.64 0.11
+    source_location: Table 4, Cognitive block, HFS row
+  - id: cognitive-mfs
+    sample:
+      value: 1
+      unit: effect-sizes
+    comparison_ref: mfs-vs-control
+    outcome:
+      construct: Cognitive learning outcome
+      source_language: cognitive outcome
+      measure: Cognitive outcomes of the primary studies
+      scale: standardized mean difference, simulation minus control
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: as measured in the primary studies; timing not reported
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.06
+      ci_lower: -0.55
+      ci_upper: 0.68
+      interval_type: confidence
+      standard_error: 0.31
+      k:
+        value: 1
+        unit: effect-sizes
+      model: Random-effects model (Comprehensive Meta-Analysis version 2), subgroup analysis
+      interpretation: Rests on a single effect size; the interval includes zero
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: MFS 1 −0.55 0.06 0.68 0.31
+    source_location: Table 4, Cognitive block, MFS row
+  - id: cognitive-lfs
+    sample:
+      value: 1
+      unit: effect-sizes
+    comparison_ref: lfs-vs-control
+    outcome:
+      construct: Cognitive learning outcome
+      source_language: cognitive outcome
+      measure: Cognitive outcomes of the primary studies
+      scale: standardized mean difference, simulation minus control
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: as measured in the primary studies; timing not reported
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.47
+      ci_lower: -0.11
+      ci_upper: 1.05
+      interval_type: confidence
+      standard_error: 0.29
+      k:
+        value: 1
+        unit: effect-sizes
+      model: Random-effects model (Comprehensive Meta-Analysis version 2), subgroup analysis
+      interpretation: Rests on a single effect size; the interval includes zero
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: LFS 1 −0.11 0.47 1.05 0.29
+    source_location: Table 4, Cognitive block, LFS row
+  - id: cognitive-sp
+    sample:
+      value: 7
+      unit: effect-sizes
+    comparison_ref: sp-vs-control
+    outcome:
+      construct: Cognitive learning outcome
+      source_language: cognitive outcome
+      measure: Cognitive outcomes of the primary studies
+      scale: standardized mean difference, simulation minus control
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: as measured in the primary studies; timing not reported
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.32
+      ci_lower: 0.12
+      ci_upper: 0.52
+      interval_type: confidence
+      standard_error: 0.1
+      k:
+        value: 7
+        unit: effect-sizes
+      model: Random-effects model (Comprehensive Meta-Analysis version 2), subgroup analysis
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: SP 7 0.12 0.32 0.52 0.10
+    source_location: Table 4, Cognitive block, SP row
+  - id: affective-hfs
+    sample:
+      value: 21
+      unit: effect-sizes
+    comparison_ref: hfs-vs-control
+    outcome:
+      construct: Affective learning outcome
+      source_language: affective outcome
+      measure: Affective outcomes of the primary studies
+      scale: standardized mean difference, simulation minus control
+      direction: higher-is-better
+      role: other
+      role_basis: ambiguous
+      valued_by: []
+    time:
+      label: as measured in the primary studies; timing not reported
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.8
+      ci_lower: 0.54
+      ci_upper: 1.07
+      interval_type: confidence
+      standard_error: 0.13
+      k:
+        value: 21
+        unit: effect-sizes
+      model: Random-effects model (Comprehensive Meta-Analysis version 2), subgroup analysis
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Affective HFS 21 0.54 0.80 1.07 0.13
+    source_location: Table 4, Affective block, HFS row
+  - id: affective-mfs
+    sample:
+      value: 1
+      unit: effect-sizes
+    comparison_ref: mfs-vs-control
+    outcome:
+      construct: Affective learning outcome
+      source_language: affective outcome
+      measure: Affective outcomes of the primary studies
+      scale: standardized mean difference, simulation minus control
+      direction: higher-is-better
+      role: other
+      role_basis: ambiguous
+      valued_by: []
+    time:
+      label: as measured in the primary studies; timing not reported
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.01
+      ci_lower: -0.61
+      ci_upper: 0.62
+      interval_type: confidence
+      standard_error: 0.31
+      k:
+        value: 1
+        unit: effect-sizes
+      model: Random-effects model (Comprehensive Meta-Analysis version 2), subgroup analysis
+      interpretation: Rests on a single effect size; the interval includes zero
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: MFS 1 −0.61 0.01 0.62 0.31
+    source_location: Table 4, Affective block, MFS row
+  - id: affective-lfs
+    sample:
+      value: 4
+      unit: effect-sizes
+    comparison_ref: lfs-vs-control
+    outcome:
+      construct: Affective learning outcome
+      source_language: affective outcome
+      measure: Affective outcomes of the primary studies
+      scale: standardized mean difference, simulation minus control
+      direction: higher-is-better
+      role: other
+      role_basis: ambiguous
+      valued_by: []
+    time:
+      label: as measured in the primary studies; timing not reported
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.39
+      ci_lower: 0.06
+      ci_upper: 0.71
+      interval_type: confidence
+      standard_error: 0.16
+      k:
+        value: 4
+        unit: effect-sizes
+      model: Random-effects model (Comprehensive Meta-Analysis version 2), subgroup analysis
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: LFS 4 0.06 0.39 0.71 0.16
+    source_location: Table 4, Affective block, LFS row
+  - id: affective-hybrid
+    sample:
+      value: 2
+      unit: effect-sizes
+    comparison_ref: hybrid-vs-control
+    outcome:
+      construct: Affective learning outcome
+      source_language: affective outcome
+      measure: Affective outcomes of the primary studies
+      scale: standardized mean difference, simulation minus control
+      direction: higher-is-better
+      role: other
+      role_basis: ambiguous
+      valued_by: []
+    time:
+      label: as measured in the primary studies; timing not reported
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.35
+      ci_lower: -0.03
+      ci_upper: 0.75
+      interval_type: confidence
+      standard_error: 0.2
+      k:
+        value: 2
+        unit: effect-sizes
+      model: Random-effects model (Comprehensive Meta-Analysis version 2), subgroup analysis
+      interpretation: The interval includes zero
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Hybrid 2 −0.03 0.35 0.75 0.20
+    source_location: Table 4, Affective block, Hybrid row
+  - id: affective-sp
+    sample:
+      value: 9
+      unit: effect-sizes
+    comparison_ref: sp-vs-control
+    outcome:
+      construct: Affective learning outcome
+      source_language: affective outcome
+      measure: Affective outcomes of the primary studies
+      scale: standardized mean difference, simulation minus control
+      direction: higher-is-better
+      role: other
+      role_basis: ambiguous
+      valued_by: []
+    time:
+      label: as measured in the primary studies; timing not reported
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.73
+      ci_lower: 0.51
+      ci_upper: 0.95
+      interval_type: confidence
+      standard_error: 0.11
+      k:
+        value: 9
+        unit: effect-sizes
+      model: Random-effects model (Comprehensive Meta-Analysis version 2), subgroup analysis
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: SP 9 0.51 0.73 0.95 0.11
+    source_location: Table 4, Affective block, SP row
+  - id: psychomotor-hfs
+    sample:
+      value: 28
+      unit: effect-sizes
+    comparison_ref: hfs-vs-control
+    outcome:
+      construct: Psychomotor learning outcome
+      source_language: psychomotor outcome
+      measure: Psychomotor outcomes of the primary studies
+      scale: standardized mean difference, simulation minus control
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: as measured in the primary studies; timing not reported
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 1.03
+      ci_lower: 0.77
+      ci_upper: 1.3
+      interval_type: confidence
+      standard_error: 0.13
+      k:
+        value: 28
+        unit: effect-sizes
+      model: Random-effects model (Comprehensive Meta-Analysis version 2), subgroup analysis
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Psychomotor HFS 28 0.77 1.03 1.30 0.13
+    source_location: Table 4, Psychomotor block, HFS row
+  - id: psychomotor-mfs
+    sample:
+      value: 3
+      unit: effect-sizes
+    comparison_ref: mfs-vs-control
+    outcome:
+      construct: Psychomotor learning outcome
+      source_language: psychomotor outcome
+      measure: Psychomotor outcomes of the primary studies
+      scale: standardized mean difference, simulation minus control
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: as measured in the primary studies; timing not reported
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 1.76
+      ci_lower: 1.41
+      ci_upper: 2.11
+      interval_type: confidence
+      standard_error: 0.17
+      k:
+        value: 3
+        unit: effect-sizes
+      model: Random-effects model (Comprehensive Meta-Analysis version 2), subgroup analysis
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: MFS 3 1.41 1.76 2.11 0.17
+    source_location: Table 4, Psychomotor block, MFS row
+  - id: psychomotor-lfs
+    sample:
+      value: 4
+      unit: effect-sizes
+    comparison_ref: lfs-vs-control
+    outcome:
+      construct: Psychomotor learning outcome
+      source_language: psychomotor outcome
+      measure: Psychomotor outcomes of the primary studies
+      scale: standardized mean difference, simulation minus control
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: as measured in the primary studies; timing not reported
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.38
+      ci_lower: -0.05
+      ci_upper: 0.82
+      interval_type: confidence
+      standard_error: 0.22
+      k:
+        value: 4
+        unit: effect-sizes
+      model: Random-effects model (Comprehensive Meta-Analysis version 2), subgroup analysis
+      interpretation: The interval includes zero
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: LFS 4 −0.05 0.38 0.82 0.22
+    source_location: Table 4, Psychomotor block, LFS row
+  - id: psychomotor-hybrid
+    sample:
+      value: 1
+      unit: effect-sizes
+    comparison_ref: hybrid-vs-control
+    outcome:
+      construct: Psychomotor learning outcome
+      source_language: psychomotor outcome
+      measure: Psychomotor outcomes of the primary studies
+      scale: standardized mean difference, simulation minus control
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: as measured in the primary studies; timing not reported
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.62
+      ci_lower: 0.32
+      ci_upper: 0.92
+      interval_type: confidence
+      standard_error: 0.15
+      k:
+        value: 1
+        unit: effect-sizes
+      model: Random-effects model (Comprehensive Meta-Analysis version 2), subgroup analysis
+      interpretation: Rests on a single effect size
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Hybrid 1 0.32 0.62 0.92 0.15
+    source_location: Table 4, Psychomotor block, Hybrid row
+  - id: psychomotor-sp
+    sample:
+      value: 10
+      unit: effect-sizes
+    comparison_ref: sp-vs-control
+    outcome:
+      construct: Psychomotor learning outcome
+      source_language: psychomotor outcome
+      measure: Psychomotor outcomes of the primary studies
+      scale: standardized mean difference, simulation minus control
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: as measured in the primary studies; timing not reported
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 1.27
+      ci_lower: 0.64
+      ci_upper: 1.89
+      interval_type: confidence
+      standard_error: 0.31
+      k:
+        value: 10
+        unit: effect-sizes
+      model: Random-effects model (Comprehensive Meta-Analysis version 2), subgroup analysis
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: SP 10 0.64 1.27 1.89 0.31
+    source_location: Table 4, Psychomotor block, SP row
+
+not_yet_extracted:
+  - 'Table 2: the estimate printed with the homogeneity test, 0.59 [0.54, 0.64], SE 0.02; the article
+    does not label its model'
+  - 'Table 1: country, assignment, sample sizes, fidelity and learner level of each primary study'

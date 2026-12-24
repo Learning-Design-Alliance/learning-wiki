@@ -43,8 +43,9 @@ IPTW regression analysis of overall NCLB intervention effects on PI gains (Table
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Sanction threats on low-performing schools can raise student test scores in the short run, but the role of gaming behavior versus genuine reform has been uncertain](sanction-threats-short-run-score-gains-gaming-uncertain.md) — the general claim this finding bears on, with the studies behind it
 - [Differential analysis of the five NCLB intervention stages found null or negative effects, including significantly lower gains for SES schools in Grade 4 ELA and for restructuring schools in Grade 8 ELA](differential-nclb-stage-effects-null-negative.md) — a narrower finding that bears on this claim
 - [Treatment effects varied by propensity of treatment assignment: schools with better pre-treatment conditions (lower propensity) gained more, with a significant negative intervention-by-propensity interaction in Grade 8 math](intervention-propensity-interaction-heterogeneity.md) — related
 - [Intervention effects varied by year of implementation: positive intervention-by-year interactions suggest schools treated in later NCLB years produced better achievement gains](intervention-year-interaction-later-years-better.md) — related

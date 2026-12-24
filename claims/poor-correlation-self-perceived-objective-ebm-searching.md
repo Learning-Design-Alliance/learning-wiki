@@ -44,11 +44,12 @@ Cross-sectional study of 45 final-year Malaysian medical students completing a s
 
 ## Discussion
 
-
 ## Learner Variables
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Students' self-assessments vary widely in accuracy, and studying modeled examples of self-assessment makes them more accurate](self-assessment-accuracy-is-low-without-training.md) — the general claim this finding bears on, with the studies behind it
 - [Medical students' self-perceived competence in EBM correlates poorly with objectively measured EBM competence in the appraising domain (r = 0.24, p = 0.1)](poor-correlation-self-perceived-objective-ebm-appraising.md) — related
 - [Students rated themselves higher than their actual performance in both EBM domains assessed](self-ratings-exceed-objective-ebm-performance.md) — related
 - [The pilot questionnaire demonstrated good internal consistency (Cronbach's alpha = 0.79) among its 16 self-perceived competence items](ebm-self-competence-questionnaire-internal-consistency.md) — related

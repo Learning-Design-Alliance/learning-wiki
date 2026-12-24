@@ -78,7 +78,7 @@ Revision converts feedback into measurable learning gains only when learners act
 - [Oral, written and combined teacher feedback produced no reliable difference in how much developmental writing students' revised drafts improved](../claims/feedback-method-no-difference-rubric-revisions.md) [~W]
 
 ## The evidence by question
-- *Does teaching writing as a staged process with feedback on drafts raise writing quality, and what has to be inside it for the gain to appear?* [Process Writing Improves Writing Quality](../claims/process-writing-improves-writing-quality.md) [+M]
+- *Does teaching writing as a staged process with feedback on drafts raise writing quality, and what has to be inside it for the gain to appear?* [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](../claims/process-writing-improves-writing-quality.md) [+M]
 - *What leads learners to make deep, meaning-level revisions rather than surface edits?* [Diagnostic Review revisions contained larger shares of meaning-change, organization, and content/argument work, while Control revisions remained more dependent on surface-level editing](../claims/revision-architecture-meaning-change-versus-surface.md) [+M]
 
 ## Related Elements

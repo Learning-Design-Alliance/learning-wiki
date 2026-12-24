@@ -85,9 +85,9 @@ Randomized experiment with 170 algebra-based introductory physics II students wh
 
 ## Discussion
 
-
-
 ## Related Claims
+
+- [Stereotype threat does little to explain subgroup differences in selection contexts](stereotype-threat-not-supported-in-selection.md) — the general claim this finding bears on, with the studies behind it
 
 - [Males outperformed females on the CSEM both as pre-test and post-test regardless of gender-question condition](csem-gender-gap-pre-post.md) — related
 - [In algebra-based courses, female students who agreed with the gender stereotype performed similarly (within 2%) to those who disagreed on FCI and CSEM](algebra-based-no-stereotype-agreement-performance-difference.md) — related

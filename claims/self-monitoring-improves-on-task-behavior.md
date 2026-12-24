@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Self Monitoring Improves On Task Behavior
+title: "In small single-case studies, self-monitoring prompted by an app or vibrating device improves the on-task behaviour of school students, many of them with or at risk for disabilities"
 status: review
 generated:
   by: claude/unspecified
@@ -29,7 +29,7 @@ sources:
     rigour: "?"
 ---
 
-# Self Monitoring Improves On Task Behavior
+# In small single-case studies, self-monitoring prompted by an app or vibrating device improves the on-task behaviour of school students, many of them with or at risk for disabilities
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 quant-synthesis `r1` · `q3`
@@ -64,14 +64,16 @@ The review evaluated nine single-case studies (1995–2013) in which K-12 studen
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does having learners record their own on-task behaviour at set intervals improve that behaviour, and for whom?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **4 distinct studies** (4 quant-synthesis), `q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does having learners record their own on-task behaviour at set intervals improve that behaviour, and for whom?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (5 quant-synthesis, 1 causal), `q1`–`q4`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Scheibel et al. 2023](https://doi.org/10.1177/01626434221085554) | q3 · quant-synthesis · r1 | i? | this claim |
 | [McDougall et al. 2015](https://doi.org/10.64546/jaasep.289) | q3 · quant-synthesis · r? | i? | this claim |
 | [Davis 2016](https://doi.org/10.1007/s40489-016-0076-y) | q3 · quant-synthesis · r? | i? | [Self-monitoring interventions produce strong effects for students with ASD across behavior](self-monitoring-strong-effects-asd-tau-u-083.md) (supports) |
-| [Briesch 2019](https://doi.org/10.1007/s10864-018-9303-1) | q3 · quant-synthesis · r2 | i? | [Prompted self-monitoring is the most frequently used self-management configuration in scho](prompted-self-monitoring-most-frequent-configuration.md) (qualifies) |
+| [Briesch 2019](https://doi.org/10.1007/s10864-018-9303-1) | q3 · quant-synthesis · r2 | i? | [Prompted self-monitoring is the most frequently used self-management configuration in scho](prompted-self-monitoring-most-frequent-configuration.md) (qualifies); [Self-management intervention configurations show strong mean effect sizes but substantial ](self-management-strong-mean-effects-with-heterogeneity.md) (qualifies) |
+| [Smith 2022](https://doi.org/10.1002/cl2.1223) | q4 · quant-synthesis · r2 | i? | [School-based self-management interventions significantly and positively impact classroom b](sm-interventions-improve-classroom-behaviors-scd-meta.md) (supports) |
+| [Arslantas 2017](https://doi.org/10.21890/ijres.327905) | q1 · causal · r2 | i? | [Teachers saw self-monitoring strategies as academically helpful to fifth graders, but teac](qualitative-views-self-monitoring-strategies.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

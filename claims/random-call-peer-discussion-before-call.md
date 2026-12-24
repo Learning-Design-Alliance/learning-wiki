@@ -49,4 +49,4 @@ Interview study of 12 random call users; peer discussion before selection was a 
 - [Explaining to students why random call is being used is a hypothesized critical component intended to reduce student anxiety](random-call-explain-rationale-component.md) — related
 - [Selecting groups rather than individuals is a hypothesized critical component of random call, used mainly to reduce student anxiety](random-call-group-selection-component.md) — related
 - [Random call users see student anxiety as a potential cost that can be substantially reduced through specific implementation components](random-call-anxiety-mitigated-by-implementation.md) — a broader claim this one bears on
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — related

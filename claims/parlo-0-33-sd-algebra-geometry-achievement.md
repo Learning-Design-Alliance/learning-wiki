@@ -45,8 +45,9 @@ Cluster randomized control trial with school as the unit of assignment; three-le
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Assessment for learning improves achievement](assessment-for-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [PARLO's achievement benefit did not statistically differ by course enrollment, pretest score, baseline expectancy, race, or gender.](parlo-no-achievement-covariate-interactions.md) — related
 - [PARLO had no statistically significant main effects on ninth graders' intrinsic value, utility value, expectancies for success, or long-term motivation in mathematics.](parlo-no-main-effects-motivation-subcales.md) — related
 - [89% of interviewed PARLO teachers reported that reassessment opportunities led directly to better student learning of mathematics content.](parlo-reassessment-teacher-theme.md) — related

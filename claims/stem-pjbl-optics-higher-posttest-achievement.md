@@ -45,8 +45,13 @@ Quasi-experimental comparison of two intact Grade 11 classes (n=16 each), same t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching with STEM practices raised academic achievement compared with traditional teaching in a meta-analysis (mean effect 0.44), with results varying widely between studies](stem-practices-moderate-academic-achievement-effect.md) — the general claim this finding bears on, with the studies behind it
+
+- [Integrated instruction significantly improves content knowledge of taught science and social studies material (g = 0.89), but not on standardized knowledge measures](integrated-instruction-content-knowledge-g-089.md) — the general claim this finding bears on, with the studies behind it
+
+- [Project-based learning raises achievement on average in a meta-analysis and slightly in one large US trial, but a large English trial found no reliable effect](project-based-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [All 16 students in the STEM PjBL group improved from pre-test to post-test (median gain 27 points), whereas in the control group 14 of 16 improved (median gain 4.5 points)](pjbl-optics-individual-gain-distribution.md) — related
 - [Grade 11 students taught with STEM–PBL achieved significantly higher mathematical literacy outcomes than students receiving conventional instruction](stem-pbl-higher-mathematical-literacy-grade-11.md) — related
 - [At post-test the STEM PjBL group scored significantly higher in all three test sections after Holm correction, with the largest difference in quantitative problem solving (Section B)](pjbl-optics-section-level-posttest-differences.md) — a narrower finding that bears on this claim

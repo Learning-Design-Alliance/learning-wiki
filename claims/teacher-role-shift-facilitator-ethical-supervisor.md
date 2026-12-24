@@ -61,6 +61,24 @@ RQ2 theme establishing the teacher as supervisor and ethicist of AI use. Teacher
 
 > "Many teachers designed explicit activities to foster ethical awareness— such as conducting "AI ethics lessons," signing usage pledges, or showcasing model cases of responsi ble use"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*When AI or other technology enters a course, do teachers move from presenting content to guiding learners?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **9 distinct studies** (4 qualitative, 2 causal, 1 theoretical, 1 associational, 1 review), `q1`–`q2`, 0 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Li 2025](https://doi.org/10.4236/ce.2025.1611114) | q2 · qualitative · r? | i? | this claim |
+| [Yim 2026](https://doi.org/10.1021/acs.jchemed.5c01311) | q2 · qualitative · r? | i? | [AI integration shifted staff roles from direct instruction to facilitation and increased w](ai-integration-shifted-staff-roles-facilitation.md) (supports) |
+| [Moganadas SR 2026](https://doi.org/10.3389/feduc.2026.1856839) | q2 · theoretical · r3 | i? | [Instructor roles shift from exclusive information source toward orchestrating and regulati](instructor-role-shift-orchestrating-genai.md) (supports) |
+| [Haifang Liu 2026](https://doi.org/10.1007/s11423-026-10698-9) | q1 · causal · r2 | i? | [Instructors reported role transformation toward facilitation, shifted assessment toward pe](instructor-adaptation-themes-genai.md) (supports) |
+| [Murphy 2009](https://doi.org/10.19173/irrodl.v10i3.579) | q2 · qualitative · r2 | i? | [In web-based high-school distance education, e-teachers widened the object of their teachi](e-teachers-widen-object-toward-independent-learning.md) (supports) |
+| [Qi 2022](https://doi.org/10.29140/jaltcall.v18n1.569) | q1 · qualitative · r3 | i? | [In a single-teacher case study, a teacher said that teaching a blended class led her to se](blended-teaching-shifts-identity-to-co-facilitator.md) (supports) |
+| [Rute Nogueira de Morais Bicalho 2023](https://doi.org/10.1007/s11423-022-10169-x) | q2 · associational · r1 | i? | [Reports of transformation in teaching practices are associated with changes in the roles o](transformation-associated-with-role-shifts-active-methodologies.md) (supports) |
+| Jabbour 2014 | q1 · causal · r1 | i? | [In a course section using 3G mobile devices, the instructor's role was observed to shift f](mobile-use-shifts-lecturer-to-facilitator.md) (qualifies) |
+| [Ogunsakin IB 2026](https://doi.org/10.3389/feduc.2026.1943906) | q2 · review · r2 | i? | [Many ITS applications augment existing mathematics teaching practices and fewer transform ](its-applications-augment-not-transform.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

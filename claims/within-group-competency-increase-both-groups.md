@@ -48,7 +48,7 @@ Within-group paired t-tests in Table 2 of the quasi-experimental study show sign
 ## Related Claims
 - [Mini-CEX evaluation produced significantly higher post-intervention clinical competency scores than portfolio evaluation in nursing students](mini-cex-higher-clinical-competency-than-portfolio.md) — related
 - [Clinical competency improved with a greater slope under Mini-CEX evaluation than under portfolio evaluation](mini-cex-steeper-competency-slope-than-portfolio.md) — related
-- [Portfolio evaluation did not affect the clinical competency of nursing students in this study, unlike in prior studies against conventional evaluation](portfolio-no-effect-this-study.md) — related
+- [The authors of one quasi-experiment conclude that portfolio evaluation did not affect nursing students' clinical competency, although self-reported scores in the portfolio group rose significantly over the course](portfolio-no-effect-this-study.md) — related
 - [Within the intervention cohort, workplace-based assessment mini-CEX and FCB-CHOPS scores rose from pre-test to post-test after the curriculum, while 360-degree overall score did not change significantly](wba-mini-cex-fcb-chops-improved-360-null.md) — related
 - [Scores improve over the three assessment stages in both groups, with a significant time-by-group interaction](mini-cex-logbook-time-group-interaction-significant.md) — related
 - [Within the observation group, clinical communication, clinical thinking and mini-CEX ratings rose from pre-test to post-test in a pre-post comparison](sbar-minicex-within-group-prepost-gains.md) — related

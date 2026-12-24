@@ -39,7 +39,7 @@ The review proposes two behavioral principles underlying SM. First, the reactivi
 ### Claims
 
 - [Sm Interventions Improve Classroom Behaviors Scd Meta](../claims/sm-interventions-improve-classroom-behaviors-scd-meta.md) [+M]
-- [Self Monitoring Improves On Task Behavior](../claims/self-monitoring-improves-on-task-behavior.md) [+M]
+- [In small single-case studies, self-monitoring prompted by an app or vibrating device improves the on-task behaviour of school students, many of them with or at risk for disabilities](../claims/self-monitoring-improves-on-task-behavior.md) [+M]
 - [Self-management interventions significantly and positively impact academic outcomes (achievement and work completion) in single-case design studies](../claims/sm-interventions-improve-academic-outcomes-scd.md) [+M]
 - [Group-design studies show a significant main effect of self-management interventions on classroom behaviors (g = 0.63), but rest on only four studies](../claims/sm-group-design-main-effect-g063.md) [+M]
 

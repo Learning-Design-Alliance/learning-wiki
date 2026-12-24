@@ -43,8 +43,9 @@ A pretest-posttest control group quasi-experiment with 74 first-year preschool t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
 - [Students taught with the process writing approach reported lower writing anxiety afterwards than students taught with the traditional method](process-writing-decreases-writing-anxiety.md) — related
 - [EFL students trained to use a rubric as an instructional tool outperformed control students on compare-and-contrast essay writing](rubric-instruction-improves-efl-writing-performance.md) — related
 - [Brainstorming-strategy instruction produced significantly higher post-test writing performance than traditional instruction among English-major university students](brainstorming-improves-efl-writing-performance.md) — related

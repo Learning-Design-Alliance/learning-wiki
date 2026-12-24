@@ -43,8 +43,9 @@ Prospective cohort study comparing training orders; the article reports "Group B
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one randomised study, doing the simulation before or after instruction made no detectable difference to knowledge or near-transfer clinical reasoning scores](no-sequence-superior-post-intervention.md) — the general claim this finding bears on, with the studies behind it
 - [Among trainees with under 24 months of experience, those taught lecture-first gained more by the interim test and those taught simulation-first gained more after their lecture, with no difference in final scores](nrp-junior-trainees-sequence-dependent-gains.md) — related
 - [Simulation-then-lecture trainees showed a significantly larger score increase after the second (lecture) turn than lecture-then-simulation trainees](nrp-simulation-first-larger-second-turn-gain.md) — related
 - [Among 11 trainees with 24 or more months of experience, those taught simulation-first gained more in the second turn (the lecture) than those taught lecture-first, but final scores and total gains did not differ significantly](nrp-senior-trainees-simulation-first-gain.md) — related

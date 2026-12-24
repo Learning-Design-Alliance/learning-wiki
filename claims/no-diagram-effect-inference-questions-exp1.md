@@ -43,11 +43,12 @@ On inference questions requiring integration and application to new situations (
 
 ## Discussion
 
-
 ## Learner Variables
 - [Inferencing](../learner-variables/inferencing.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Adding relevant pictures or graphics to text improves learning from it, with a small pooled effect on reading comprehension, though whether dual coding explains the benefit is disputed](dual-coding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Simplified diagrams best supported factual learning: simplified-diagram learners outperformed detailed-diagram and text-only learners on general knowledge and memory](simplified-diagrams-best-factual-learning.md) — related
 - [Adding diagrams to text improved students' mental models of the heart and circulatory system](diagrams-with-text-improved-mental-models.md) — reports the opposite
 - [In Experiment 2 the simplified-diagram group outperformed the detailed-diagram and text-only groups on mental model improvement](simplified-diagrams-mental-model-gains-exp2.md) — related

@@ -43,8 +43,9 @@ Mixed-effects regression analysis of 54 blinded GOALS-rated video recordings fro
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Video-based coaching produces significantly higher final surgical technical performance scores than control feedback methods](vbc-higher-final-performance-scores.md) — the general claim this finding bears on, with the studies behind it
 - [Trainee autonomy scores did not significantly change from pre-test to post-test in one uncontrolled pre-post study of structured video-assisted coaching during the short course timeframe](coaching-no-autonomy-improvement.md) — related
 - [Blinded GOALS rating of the bleeding-exercise videos showed moderate-to-good inter-rater reliability (ICC = 0.72)](goals-bleeding-exercise-icc-moderate-good.md) — related
 - [Coaching benefits were consistent across age, gender and overall laparoscopic experience, but weaker in participants with bariatric laparoscopic experience](coaching-effect-weaker-with-laparoscopic-experience.md) — a narrower finding that bears on this claim

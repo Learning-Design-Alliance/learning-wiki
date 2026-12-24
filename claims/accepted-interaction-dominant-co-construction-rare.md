@@ -45,11 +45,12 @@ Analysis of 938 metacognitive episodes coded for the four types of intra-group s
 
 ## Discussion
 
-
 ## Learner Variables
 - [Metacognition](../learner-variables/metacognition.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Co-regulation and socially shared regulation occur rarely in synchronous online collaborative learning](corl-ssrl-rare-synchronous-cscl.md) — the general claim this finding bears on, with the studies behind it
 - [Shared and co-constructed intra-group interaction were significantly correlated with deep-level metacognitive activities during pre-task regulation](shared-coconstructed-interaction-correlated-deep-level.md) — related
 - [With a scripted collaboration designed to elicit metacognition, deep-level metacognitive regulation stays rare and students mostly accept rather than co-construct or share regulation](deep-level-shared-regulation-rare-despite-script.md) — possibly the same claim (merge candidate)
 - [The 'Y-read?' collaboration script elicited mainly low-level metacognitive regulation during pre- and post-task discussions, with deep-level activities rare](collab-script-elicited-mostly-low-level-metacognitive-regulation.md) — related

@@ -43,7 +43,7 @@ In its What Does the Research Say? section, the primer attributes this synthesis
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does a stronger sense of belonging go with more engagement, achievement and persistence?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **8 distinct studies** (4 review, 2 quant-synthesis, 1 causal, 1 theoretical), `q2`–`q3`, 1 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does a stronger sense of belonging go with more engagement, achievement and persistence?* This table gathers the studies behind this claim and the 15 narrower claims that bear on it: **14 distinct studies** (5 associational, 4 review, 2 causal, 2 quant-synthesis, 1 theoretical), `q2`–`q3`, 3 of 14 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -55,13 +55,19 @@ In its What Does the Research Say? section, the primer attributes this synthesis
 | [Cornelius-White 2007](https://doi.org/10.3102/003465430298563) | q3 · quant-synthesis · r3 | i2 · medium association, mean r=.31 | [Positive teacher–student relationships are associated with greater student engagement and,](teacher-student-relationships-improve-engagement.md) (supports) |
 | [Roorda et al. 2011](https://doi.org/10.3102/0034654311421793) | q3 · quant-synthesis · r? | i? | [Positive teacher–student relationships are associated with greater student engagement and,](teacher-student-relationships-improve-engagement.md) (supports) |
 | Jenny Nagaoka 2013 | q2 · review · r2 | i? | [A CCSR research review concludes that four academic mindsets (belonging, growth beliefs, s](four-academic-mindsets-increase-perseverance-and-behaviors.md) (supports) |
+| Seol 2013 | q2 · associational · r? | i? | [School belonging is positively correlated with elementary students' academic achievement](school-belonging-positive-correlation-achievement.md) (supports); [School belonging mediated the relations of parental involvement and individual factors wit](school-belonging-mediation-achievement.md) (supports) |
+| [Gillen-O’Neel 2011](https://doi.org/10.1111/j.1467-8624.2011.01621.x) | q2 · associational · r1 | i? | [Higher school belonging statistically accounts for about a quarter of Dominican children's](school-belonging-mediation-dominican-intrinsic-motivation.md) (supports) |
+| [Ronnel B. King 2026](https://doi.org/10.1007/s10648-026-10213-9) | q2 · associational · r2 | i? | [School belonging is associated with better academic achievement in almost all countries, b](pisa2018-belonging-achievement-correlation-heterogeneity.md) (qualifies) |
+| [Zhao Yushan 2025](https://doi.org/10.1007/s10964-025-02287-5) | q3 · associational · r3 | i1 | [Among Chinese adolescents, higher relative sense of belonging is significantly associated ](relative-belonging-predicts-achievement-chinese-adolescents.md) (qualifies) |
+| [Sakellariou C 2025](https://doi.org/10.3389/fpsyg.2024.1478320) | q2 · causal · r2 | i?; i2 | [The dominant effect runs from grade 4 school belonging to grade 5 achievement, with IV eff](belonging-to-achievement-dominant-iv-3-5-times-ols.md) (supports) |
+| [Philip Parker 2021](https://doi.org/10.31234/osf.io/cbwph) | q3 · associational · r3 | i? | [Demographics predict school belonging: girls, urban youth, immigrants, and high-SES youth ](demographic-predictors-of-school-belonging.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion
 
 
 ## Related Claims
-- [Classroom Design Affects Learning Progress](classroom-design-affects-learning-progress.md) — related
+- [In English primary schools, pupils' yearly progress is associated with the physical features of their classrooms](classroom-design-affects-learning-progress.md) — related
 - [Genetic differences in learning motivation are more strongly predictive of math achievement among four-year-olds in higher-SES homes](genetic-motivation-math-link-moderated-by-ses.md) — related
 - [Belongingness is more strongly associated with academic achievement among marginalized students than among white students](belonging-achievement-stronger-marginalized-students.md) — a narrower finding that bears on this claim
 - [Academic emotions moderate the relationship between belonging and achievement](emotions-moderate-belonging-achievement.md) — related

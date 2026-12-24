@@ -81,8 +81,9 @@ The authors' discussion summarizes the three-week outcome: "Performance in the c
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Manipulatives Improve Math Learning](manipulatives-improve-math-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Generic Beats Concrete Immediate Transfer](generic-beats-concrete-immediate-transfer.md)
 - [Undergraduates who learned via concreteness fading exhibited the best transfer performance across immediate, one-week, and three-week tests](concreteness-fading-best-transfer-undergraduates.md) — related
 - [In a nonparametric analysis, the fading condition was more likely to achieve the maximum transfer score, and the concrete–generic difference was not significant at any time point](fading-max-score-logistic-regression.md) — reports the opposite

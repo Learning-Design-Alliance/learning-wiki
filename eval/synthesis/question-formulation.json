@@ -21,6 +21,26 @@
         [
           "questioning-strategies-improve-learning",
           "+"
+        ],
+        [
+          "question-generation-improves-male-efl-reading-comprehension",
+          "+"
+        ],
+        [
+          "self-questioning-support-beats-no-support-scientific-literacy",
+          "+"
+        ],
+        [
+          "question-generation-ineffective-young",
+          "~"
+        ],
+        [
+          "vocabulary-moderates-science-learning-equalizing",
+          "~"
+        ],
+        [
+          "wkebook-no-strategy-version-effect",
+          "-"
         ]
       ]
     },
@@ -62,6 +82,38 @@
         ],
         [
           "generation-differences-in-question-type-usage",
+          "~"
+        ],
+        [
+          "student-mcq-quality-guidance",
+          "+"
+        ],
+        [
+          "student-generated-mcq-high-quality-post-review",
+          "+"
+        ],
+        [
+          "student-mcqs-majority-application-analysis",
+          "+"
+        ],
+        [
+          "student-mcq-repository-quality",
+          "+"
+        ],
+        [
+          "student-explanations-majority-good-or-excellent",
+          "+"
+        ],
+        [
+          "peerwise-question-cognitive-level-distribution",
+          "~"
+        ],
+        [
+          "students-cover-118-of-144-blueprint-items",
+          "~"
+        ],
+        [
+          "student-perceptions-curriculum-specificity-faculty-review",
           "~"
         ]
       ]

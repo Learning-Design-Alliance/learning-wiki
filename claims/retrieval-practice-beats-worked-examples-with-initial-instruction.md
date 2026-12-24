@@ -44,8 +44,9 @@ Experiment 1, a mixed-design online experiment (2 variability × 2 strategy, str
 
 ## Discussion
 
-
 ## Related Claims
+
+- [No testing effect was found for acquiring problem-solving skills through worked example study across eight experiments](testing-effect-absent-worked-example-study.md) — the general claim this finding bears on, with the studies behind it
 - [Without initial instruction, repeated worked examples produce better generalization than repeated retrieval practice](repeated-worked-examples-beat-repeated-retrieval-without-instruction.md) — reports the opposite
 - [Without initial instruction, varied retrieval practice matches varied worked examples and beats repeated retrieval practice for generalization](varied-retrieval-practice-matches-varied-worked-examples.md) — related
 - [Retrieval Practice Improves Transfer](retrieval-practice-improves-transfer.md) — a broader claim this one bears on

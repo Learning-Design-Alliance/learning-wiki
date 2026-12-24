@@ -43,8 +43,11 @@ Introductory students were given two isomorphic equilibrium-on-an-incline proble
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Introductory students can reproduce a just-studied solved isomorphic problem yet still fail to transfer that learning to a three-step isomorphic quiz problem](reproduction-does-not-imply-transfer.md) — the general claim this finding bears on, with the studies behind it
+
+- [In Gick and Holyoak's radiation-problem studies, most trained participants did not transfer a solution without a hint, but virtually all solved the problem once told to use the earlier one](hinted-analogical-transfer-spontaneous-failure.md) — the general claim this finding bears on, with the studies behind it
 - [Introductory students answered a conceptual momentum question at roughly half the correct rate of an isomorphic quantitative problem, but performed equally on both when the quantitative question came first](conceptual-quantitative-momentum-gap-introductory.md) — related
 - [On a midterm dipole question most students correctly located non-zero divergence at the sources, but many did not transfer this resource to the current-density context](dipole-midterm-correct-but-not-transferred.md) — related
 - [Introductory physics students given a solved analogous problem with guiding questions used Newton's second law correctly on a static friction problem more often than classmates who worked without support](analogical-scaffolding-improves-friction-problem-solving.md) — related

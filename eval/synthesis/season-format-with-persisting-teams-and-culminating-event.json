@@ -1,0 +1,132 @@
+{
+  "principle": "patterns/season-format-with-persisting-teams-and-culminating-event",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "sport-education-higher-learning-gains-than-traditional-teaching",
+      "question": "Do students learn more in a Sport Education season than in traditionally taught physical education?",
+      "members": [
+        [
+          "sem-table-tennis-posttest-skill-advantage",
+          "+"
+        ],
+        [
+          "sem-learning-stage-moderator",
+          "~"
+        ],
+        [
+          "sem-frequency-moderator",
+          "~"
+        ],
+        [
+          "tgfu-se-nonlinear-functional-games-beat-control-under18",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "se-higher-motivation-autonomy-no-discipline-differences",
+      "question": "Does a Sport Education season raise students' motivation over traditional physical education?",
+      "members": [
+        [
+          "sem-intrinsic-motivation-posttest-advantage",
+          "+"
+        ],
+        [
+          "sem-raises-interest-enjoyment-over-direct-teaching",
+          "+"
+        ],
+        [
+          "se-motivation-gains-kuwaiti-students",
+          "+"
+        ],
+        [
+          "sem-amotivation-no-between-group-difference",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "sem-improves-social-adjustment-prosocial-behavior-social-efficacy",
+      "question": "Does a Sport Education season improve how students get on with and treat one another?",
+      "members": [
+        [
+          "cl-sport-education-interpersonal-interaction-gain",
+          "+"
+        ],
+        [
+          "sem-social-adaptation-total-score-advantage",
+          "+"
+        ],
+        [
+          "se-season-higher-posttest-sportsmanship-than-tt",
+          "+"
+        ],
+        [
+          "se-higher-motivation-autonomy-no-discipline-differences",
+          "-"
+        ],
+        [
+          "tgfu-se-responsibility-mixed-components",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "teaching-games-for-understanding-improves-tactical-decision-making",
+      "question": "Does teaching through modified games improve tactical decisions over traditional physical education?",
+      "members": [
+        [
+          "tgfu-positive-results-with-social-domain-weakness",
+          "+"
+        ],
+        [
+          "tgfu-posttest-outperforms-control-psychosocial-game-performance",
+          "+"
+        ],
+        [
+          "omnibus-multivariate-change-both-groups",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "hackathon-self-reported-gains-and-adoption",
+      "question": "Do participants gain skills and confidence from a hackathon or game jam?",
+      "members": [
+        [
+          "hackathon-interventions-perceived-learning-teamwork",
+          "+"
+        ],
+        [
+          "quantum-hackathon-familiarity-gain",
+          "~"
+        ],
+        [
+          "quantum-hackathon-opinion-shifts",
+          "~"
+        ],
+        [
+          "game-jams-develop-4c-skills",
+          "+"
+        ],
+        [
+          "game-jam-higher-transcultural-self-efficacy-immediately",
+          "~"
+        ],
+        [
+          "ctf-exercise-higher-team-collaboration-ratings",
+          "+"
+        ],
+        [
+          "both-training-forms-improved-cultural-safety-outcomes",
+          "~"
+        ],
+        [
+          "game-jam-not-superior-cultural-safety-intentions",
+          "~"
+        ]
+      ]
+    }
+  ]
+}

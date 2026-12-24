@@ -43,8 +43,9 @@ Pre/post survey of PSC II undergraduate mentors on 5-point Likert-scale items me
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Nearly all surveyed teacher-residency mentors (94%) reported that mentoring residents made them more effective teachers](mentoring-residents-improves-mentor-practice.md) — the general claim this finding bears on, with the studies behind it
 - [Undergraduate mentors rated their leadership (d = 1.0) and communication (d = 1.3) skills higher after PSC II than before it, in one uncontrolled survey](psc-mentor-leadership-communication-improvement.md) — related
 - [Undergraduate mentors in the PSC showed statistically significant increases in research knowledge, confidence, and collaboration-related skills](psc-undergrad-mentor-gains.md) — a broader claim this one bears on
 - [Participation in PSC II significantly increased high school teachers' confidence in conducting scientific research (d = 0.63)](psc-teacher-confidence-in-research-increase.md) — related

@@ -63,7 +63,7 @@ Outcome of the rubric-revision intervention in the online class. The paper repor
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do raters applying a rubric agree, and what in the rubric's design brings their scores closer?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (2 design, 1 associational, 1 qualitative), `q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do raters applying a rubric agree, and what in the rubric's design brings their scores closer?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **5 distinct studies** (2 design, 1 associational, 1 qualitative, 1 causal), `q2`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -71,6 +71,7 @@ Outcome of the rubric-revision intervention in the online class. The paper repor
 | [Iwatani 2021](https://doi.org/10.51388/20.500.12265/112) | q2 · design · r2 | i? | [Trained scorers applied the historical thinking skills rubrics with good overall inter-rat](hts-rubrics-good-inter-rater-consistency.md) (qualifies); [Two rubric dimensions (claims and evidence, comparison) showed low inter-scorer consistenc](hts-rubrics-low-consistency-claims-evidence-comparison.md) (qualifies) |
 | Perry 2019 | q2 · qualitative · r? | i? | [The VCP rubric was difficult for teams to use because it lacked standardized calibration a](vcp-rubric-lacked-calibration-and-clarity.md) (supports) |
 | [Sean Savage 2026](https://doi.org/10.48550/arxiv.2608.06200) | q2 · design · r2 | i? | [Systems Thinking Practices was the hardest computational thinking construct to code reliab](stp-low-reliability-complex-construct.md) (supports) |
+| [Escribano Nuria 2023](https://doi.org/10.1186/s12909-023-04187-3) | q2 · causal · r1 | i? | [Evaluators agreed more with each other when scoring preclinical endodontic work with an an](analytic-rubric-higher-inter-evaluator-agreement-endodontics.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

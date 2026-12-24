@@ -50,6 +50,8 @@ Problems in the article itself, found on checking this page against it: The arti
 - [Motivation](../learner-variables/motivation.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — the general claim this finding bears on, with the studies behind it
 - [The association between perceiving science instruction as interesting and emotional engagement is stronger in grades 4, 6, 7, 8, and 12 than in grade 3](grade-moderates-interesting-instruction-engagement-link.md) — a narrower finding that bears on this claim
 - [Students' perception of science instruction as clear and understandable is positively associated with their emotional engagement in science](understandable-science-instruction-associated-emotional-engagement.md) — related
 - [Emotional engagement is moderately correlated with perceptions of interesting (r = 0.55) and understandable (r = 0.48) science instruction, and the two perceptions correlate at r = 0.65](perceptions-engagement-correlations.md) — related

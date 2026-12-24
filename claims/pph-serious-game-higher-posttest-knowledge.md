@@ -44,8 +44,11 @@ Two-arm randomized controlled trial in which ANCOVA compared adjusted posttest P
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Simulation games are effective as a supplement to other instruction but not as standalone instruction, where comparison groups learned slightly more (a difference not statistically significant)](simulation-games-as-supplement-not-standalone.md) — the general claim this finding bears on, with the studies behind it
+
+- [Individually played serious games with objective knowledge assessment outperform traditional learning for health professions knowledge, with moderate-to-large effect sizes](serious-gaming-knowledge-superior-traditional-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Adding the serious game also raises task-specific PPH management self-efficacy relative to theoretical instruction alone](pph-serious-game-higher-self-efficacy.md) — related
 - [Nursing students who also played the serious game reported higher self-regulated learning in clinical practice than those given theoretical instruction alone](pph-serious-game-higher-self-regulated-learning.md) — related
 - [Theoretical training alone raised PPH knowledge similarly in both randomized groups immediately post-training, with no significant difference (p = 0.285)](theory-only-training-raises-mcq-immediately-equally.md) — related

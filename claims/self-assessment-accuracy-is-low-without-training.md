@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Self Assessment Accuracy Is Low Without Training
+title: "Students' self-assessments vary widely in accuracy, and studying modeled examples of self-assessment makes them more accurate"
 status: review
 generated:
   by: claude/unspecified
@@ -29,13 +29,13 @@ sources:
     rigour: "?"
 ---
 
-# Self Assessment Accuracy Is Low Without Training
+# Students' self-assessments vary widely in accuracy, and studying modeled examples of self-assessment makes them more accurate
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r?`, 1 quant-synthesis `r?` · `q3`–`q4` · `i2` medium
-> **Currency** · newest study 2012 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
-Untrained learners systematically misjudge their own performance — typically overestimating it — and self-assessment only becomes reasonably accurate after explicit training, practice with feedback, and access to clear criteria.
+Untrained learners often misjudge their own performance. Studying modeling examples of self-assessment made it more accurate in two experiments; explained rules plus practice did not reliably do so in the one that tested them.
 
 ## Subclaims
 
@@ -51,7 +51,7 @@ Kostons, D., van Gog, T., & Paas, F. (2012). Training self-assessment and task-s
 
 `q3 · randomized experiment (not pre-registered)` · `i2 · medium effect, ηp²=.10` · `n=80 (secondary-education students, Experiment 1)` · `causal · r?`
 
-80 Dutch fourth-year pre-university students (age M=15.23) were randomly assigned to one of four conditions in a 2×2 design (self-assessment modeling examples: yes/no; task-selection modeling examples: yes/no) and solved genetics problems before and after studying modeling examples. Self-assessment accuracy was scored as the absolute difference between each student's self-rated performance and their actual (objectively scored) performance on the posttest, so a lower score means more accurate self-assessment. Students who had observed a human model demonstrating self-assessment were significantly more accurate (M=.81) than those who had not (M=1.23), F(1,76)=8.04, p=.006, ηp²=.10 — direct experimental evidence that untrained self-assessment is measurably worse than trained self-assessment on the same task.
+80 Dutch fourth-year pre-university students (age M=15.23) were randomly assigned to one of four conditions in a 2×2 design (self-assessment modeling examples: yes/no; task-selection modeling examples: yes/no) and solved genetics problems before and after studying modeling examples. Self-assessment accuracy was scored as the absolute difference between each student's self-rated performance and their actual (objectively scored) performance on the posttest, so a lower score means more accurate self-assessment. Students who had observed a human model demonstrating self-assessment were significantly more accurate (M=.81) than those who had not (M=1.23), F(1,76)=8.04, p=.006, ηp²=.10 — direct experimental evidence that self-assessment was less accurate without modeling examples than with them. The measure does not show whether students over- or underestimated themselves. In Experiment 2, modeling again improved accuracy over a control condition (d = 0.41, one-tailed), but explained rules plus practice did not differ from the control condition.
 
 ### Falchikov & Boud 1989
 
@@ -64,7 +64,7 @@ A meta-analysis of 51 quantitative studies comparing students' self-assessed mar
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Can learners' own monitoring be trusted, and can it be trained?* This table gathers the studies behind this claim and the 25 narrower claims that bear on it: **29 distinct studies** (18 causal, 4 review, 3 quant-synthesis, 3 associational, 1 theoretical), `q1`–`q4`, 11 of 29 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Can learners' own monitoring be trusted, and can it be trained?* This table gathers the studies behind this claim and the 28 narrower claims that bear on it: **33 distinct studies** (20 causal, 5 associational, 4 review, 3 quant-synthesis, 1 theoretical), `q1`–`q4`, 12 of 33 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -74,11 +74,11 @@ A meta-analysis of 51 quantitative studies comparing students' self-assessed mar
 | [Rhodes & Castel 2008](https://doi.org/10.1037/a0013684) | q3 · causal · r? | i? | [Fluent Illusions Mislead Self Assessment](fluent-illusions-mislead-self-assessment.md) (supports) |
 | [Zell & Krizan 2014](https://doi.org/10.1177/1745691613518075) | q4 · quant-synthesis · r? | i2 · medium, mean r=.29 (SD=.11), individual meta-analytic effects .09–.63 | [Prior Knowledge Needed For Accurate Self Assessment](prior-knowledge-needed-for-accurate-self-assessment.md) (supports) |
 | [Hacker et al. 2000](https://doi.org/10.1037/0022-0663.92.1.160) | q2 · associational · r? | i? | [Prior Knowledge Needed For Accurate Self Assessment](prior-knowledge-needed-for-accurate-self-assessment.md) (supports) |
-| [Panadero et al. 2017](https://doi.org/10.1016/j.edurev.2017.08.004) | q4 · quant-synthesis · r? | i1 · small effect on Learning SRL, d=0.23; medium/non-significant on the other two SRL measures; large on self-efficacy, d=0.73 | [Self Assessment Improves Self Regulated Learning](self-assessment-improves-self-regulated-learning.md) (qualifies) |
-| [Ebbes et al. 2026](https://doi.org/10.1007/s11409-026-09485-x) | q3 · causal · r2 | i? | [Self Assessment Improves Self Regulated Learning](self-assessment-improves-self-regulated-learning.md) (qualifies) |
-| [Beekman et al. 2021](https://doi.org/10.3389/feduc.2021.746819) | q3 · causal · r2 | i? | [Self Assessment Improves Self Regulated Learning](self-assessment-improves-self-regulated-learning.md) (qualifies) |
-| [Fathi et al. 2017](https://doi.org/10.5296/jsr.v8i2.11252) | q2 · causal · r1 | i3 · large difference among the three classes, partial eta squared = .451 | [Self Assessment Improves Self Regulated Learning](self-assessment-improves-self-regulated-learning.md) (qualifies) |
-| [Karaman 2024](https://doi.org/10.1007/s10212-024-00867-w) | q2 · causal · r2 | i3 · large effect, partial eta squared = 0.144 for the three self-regulation scales together | [Self Assessment Improves Self Regulated Learning](self-assessment-improves-self-regulated-learning.md) (qualifies) |
+| [Panadero et al. 2017](https://doi.org/10.1016/j.edurev.2017.08.004) | q4 · quant-synthesis · r? | i1 · small effect on Learning SRL, d=0.23; medium/non-significant on the other two SRL measures; large on self-efficacy, d=0.73 | [Self-assessment has a small and inconsistent effect on self-regulated learning, and a larg](self-assessment-improves-self-regulated-learning.md) (qualifies) |
+| [Ebbes et al. 2026](https://doi.org/10.1007/s11409-026-09485-x) | q3 · causal · r2 | i? | [Self-assessment has a small and inconsistent effect on self-regulated learning, and a larg](self-assessment-improves-self-regulated-learning.md) (qualifies) |
+| [Beekman et al. 2021](https://doi.org/10.3389/feduc.2021.746819) | q3 · causal · r2 | i? | [Self-assessment has a small and inconsistent effect on self-regulated learning, and a larg](self-assessment-improves-self-regulated-learning.md) (qualifies) |
+| [Fathi et al. 2017](https://doi.org/10.5296/jsr.v8i2.11252) | q2 · causal · r1 | i3 · large difference among the three classes, partial eta squared = .451 | [Self-assessment has a small and inconsistent effect on self-regulated learning, and a larg](self-assessment-improves-self-regulated-learning.md) (qualifies) |
+| [Karaman 2024](https://doi.org/10.1007/s10212-024-00867-w) | q2 · causal · r2 | i3 · large effect, partial eta squared = 0.144 for the three self-regulation scales together | [Self-assessment has a small and inconsistent effect on self-regulated learning, and a larg](self-assessment-improves-self-regulated-learning.md) (qualifies) |
 | [Dai 2026](https://doi.org/10.3389/fpsyg.2026.1829268) | q3 · causal · r2 | i? | [In one 2×2 experiment with 120 undergraduates, the group given only an Assessment-Performa](apca-improves-self-assessment-accuracy-overconfidence.md) (supports) |
 | [Fernandes 2026](https://doi.org/10.48550/arxiv.2605.25856) | q3 · causal · r2 | i? | [No trace format supported calibrated self-evaluation: perceived-achieved correlations were](no-trace-format-supported-calibrated-self-evaluation.md) (supports) |
 | [Fusco 2025](https://doi.org/10.51388/20.500.12265/252) | q3 · review · r1 | i? | [Peer and self-assessment both show significant effects on academic performance with no sig](peer-self-assessment-improve-performance-equally.md) (qualifies) |
@@ -97,6 +97,10 @@ A meta-analysis of 51 quantitative studies comparing students' self-assessed mar
 | [Carpenter 2022](https://doi.org/10.1038/s44159-022-00089-1) | q1 · review · r? | i? | [Underuse of effective strategies may stem from false beliefs, lack of awareness, and the c](underuse-stems-from-false-beliefs-and-counterintuition.md) (supports) |
 | [Hyoungwook Jin 2026](https://doi.org/10.48550/arxiv.2609.28918) | q2 · causal · r1 | i? | [Students' self-assessed question specificity was not significantly correlated with their o](students-miscalibrate-question-specificity.md) (supports) |
 | [Ren S 2026](https://doi.org/10.3389/fpsyg.2026.1926110) | q3 · causal · r2 | i3; i1 | [Reflection improves correspondence between perceived and behavioral reliance on ChatGPT](reflection-improves-awareness-calibration.md) (qualifies) |
+| [Linda Froese 2022](https://doi.org/10.1007/s11409-022-09293-z) | q3 · causal · r3 | i3 | [Learners are substantially overconfident when evaluating the quality of their self-generat](overconfidence-evaluating-self-generated-examples.md) (supports) |
+| [Linda Froese 2023](https://doi.org/10.1007/s11409-023-09347-w) | q2 · causal · r2 | i? | [Learners are substantially overconfident when evaluating the quality of their self-generat](overconfidence-evaluating-self-generated-examples.md) (supports) |
+| [Lai Nai Ming 2011](https://doi.org/10.1186/1472-6920-11-25) | q1 · associational · r1 | i? | [Medical students' self-perceived competence in EBM correlates poorly with objectively meas](poor-correlation-self-perceived-objective-ebm-searching.md) (supports) |
+| [Induru Vikranth 2025](https://doi.org/10.5116/ijme.676f.d093) | q1 · associational · r1 | i? | [Students rate their own empathy higher than standardized patients rate them](students-rate-empathy-higher-than-sps.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -117,13 +121,13 @@ A meta-analysis of 51 quantitative studies comparing students' self-assessed mar
 
 - [In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools](peer-feedback-accuracy-depends-on-expertise.md) — the general claim this finding bears on, with the studies behind it
 
-- [Self Assessment Improves Self Regulated Learning](self-assessment-improves-self-regulated-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Self-assessment has a small and inconsistent effect on self-regulated learning, and a larger one on self-efficacy](self-assessment-improves-self-regulated-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [Assessment for learning improves achievement.](assessment-for-learning-improves-achievement.md) — feedback-rich assessment cycles are the context in which self-assessment accuracy develops
 - [Self-Regulated Learning](../theories/self-regulated-learning.md) — accurate self-monitoring is a core component of self-regulation
 - [Expertise Reversal Effect](../theories/expertise-reversal-effect.md) — self-assessment supports needed by novices should be faded as expertise grows
 - [Prior Knowledge Needed For Accurate Self Assessment](prior-knowledge-needed-for-accurate-self-assessment.md) — related
-- [Metacognitive Strategies Improve Learning](metacognitive-strategies-improve-learning.md) — a broader claim this one bears on
+- [Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement](metacognitive-strategies-improve-learning.md) — a broader claim this one bears on
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — a broader claim this one bears on
 - [Learners who could decide after a trial whether to receive knowledge of results estimated their own movement outcomes more accurately in retention than Self-Before learners and their yoked counterparts.](self-controlled-kr-decided-after-trial-improves-error-estimation-accuracy.md) — related
 - [Sequencing worked examples with practice problems improves learning for novices](worked-example-problem-sequences.md) — related

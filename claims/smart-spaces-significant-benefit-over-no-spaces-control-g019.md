@@ -43,8 +43,9 @@ Pilot trial that allocated 12 schools at random to three spacing versions, a sli
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Combining ten-minute and 24-hour spaces was the most promising SMART Spaces variant in a small pilot RCT](combined-ten-minute-and-24-hour-spacing-most-promising-smart-spaces-variant.md) — related
 - [Pupils who reported more engagement with SMART Spaces science lessons scored slightly higher afterwards, an association within the programme groups](pupil-engagement-significant-mediator-smart-spaces-outcomes.md) — related
 - [The interleaving benefit is not caused by spacing, and the benefit extends to delayed tests](interleaving-not-spacing-persists-over-delay.md) — related

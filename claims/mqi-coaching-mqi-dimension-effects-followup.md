@@ -62,8 +62,9 @@ Lower-bound estimates under extreme assumptions about coaching-induced different
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher coaching programs improve teachers' instructional practice by a pooled 0.49 SD across 43 causal studies](coaching-pooled-instruction-effect-0-49-sd.md) — the general claim this finding bears on, with the studies behind it
 - [Mqi Coaching Mid Or High Segment Probability](mqi-coaching-mid-or-high-segment-probability.md)
 - [MQI Coaching improved student-rated Ambitious Instruction in the implementation year, with no significant follow-up-year effect](mqi-coaching-ambitious-instruction-year1.md) — related
 - [Random assignment to MQI Coaching increased the likelihood that teachers taught math again in the follow-up year, an exploratory finding](mqi-coaching-increased-math-teaching-retention.md) — related

@@ -63,7 +63,10 @@ Trial comparison of the Unsupervised, Unsupported with the Unsupervised, Support
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-regulated versus instructor-guided feedback in competency-based simulation shows a negligible, non-significant pooled difference](self-regulated-vs-instructor-feedback-negligible.md) — the general claim this finding bears on, with the studies behind it
+
+- [In one experiment with 18 class sections (256 undergraduates), computer-based lesson versions that included practice with feedback produced significantly higher posttest scores than versions without practice](practice-presence-raises-cbi-posttest-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Only the PFL assessment produced scores aligned with the hypothesized benefits of SRL-supports and supervision, while the Unsupervised, Supported group scored lowest on near transfer](pfl-assessment-sensitive-near-transfer-not.md) — related
 - [Training with SRL-supports without a supervisor was non-inferior to supervised training on near transfer and PFL outcomes of simulated intubation](srl-supports-non-inferior-to-supervision.md) — related

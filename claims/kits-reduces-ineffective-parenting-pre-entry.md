@@ -43,8 +43,9 @@ SEM analysis of the randomized trial at Time 2 (end of the summer school readine
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Behavioral parent training improves parenting behaviors, by more in parents' own ratings (SMD 0.70) than in observations (0.41)](behavioral-parent-training-parenting-behaviors-smd-070.md) — the general claim this finding bears on, with the studies behind it
 - [Ineffective parenting is negatively associated with later parental involvement in school in families of children with developmental disabilities and behavioral difficulties](ineffective-parenting-negatively-associated-involvement.md) — related
 - [The KITS intervention improves parental involvement in kindergarten indirectly by reducing ineffective parenting before school entry](kits-indirect-path-parental-involvement.md) — related
 - [The KITS intervention shows no statistically significant effect on children's self-regulation immediately before kindergarten entry](kits-no-effect-t2-self-regulation.md) — related

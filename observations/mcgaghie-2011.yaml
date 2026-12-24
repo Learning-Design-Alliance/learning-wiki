@@ -1,0 +1,208 @@
+# McGaghie, Issenberg, Cohen, Barsuk & Wayne (2011): meta-analysis of 14 studies of
+# simulation-based medical education (SBME) with deliberate practice (DP).
+#
+# The article prints one pooled number, an effect size CORRELATION of 0.71, and it is
+# recorded as a correlation. The per-study effects are only in a forest plot (Figure 1),
+# whose values are not in the text, so none is recorded. The pool mixes two comparators
+# (traditional clinical education in ten studies, the learners' own pre-intervention baseline
+# in four), so the reference side of the comparison names both. The headline sentences call
+# the comparator "traditional clinical education" without that qualification.
+# No heterogeneity statistic, moderator analysis or publication-bias test is printed.
+
+schema_version: 2
+study:
+  key: mcgaghie-2011
+  citation: McGaghie, W. C., Issenberg, S. B., Cohen, E. R., Barsuk, J. H., & Wayne, D. B. (2011). Does
+    Simulation-Based Medical Education With Deliberate Practice Yield Better Results Than Traditional
+    Clinical Education? A Meta-Analytic Comparative Review of the Evidence. Academic Medicine, 86(6),
+    706–711.
+  doi: 10.1097/acm.0b013e318217e119
+  design:
+    family: meta-analysis
+    design_detail: 'Quantitative meta-analysis of comparative studies published 1990 to April 2010: six
+      randomized trials, three cohort studies, one case-control study and four pre-post baseline studies.'
+    preregistration:
+      status: unreported
+  synthesis:
+    model: Inverse-variance weighted random effects meta-analysis of effect size correlations (Comprehensive
+      Meta-Analysis, Version 2)
+    reporting_guideline: Most conventions of the MOOSE and QUOROM statements
+    search:
+      databases:
+      - MEDLINE
+      - Web of Knowledge
+      - PsychINFO
+      date_range: 1990 to April 2010
+      records_screened: 3742
+      records_included: 14
+    inclusion:
+    - Features SBME with DP as an educational intervention
+    - Comparison group with traditional clinical education, or a pre-intervention baseline measurement
+      for single-group designs
+    - Assesses trainee skill acquisition rather than knowledge or attitudes
+    - Sufficient data to calculate an effect size
+    exclusion:
+    - Not original research, no medical learners, or not published in English
+    data_handling:
+    - Four authors independently retrieved and reviewed articles; conflicts resolved by consensus
+    - Studies whose training matched the DP model were included even where the term deliberate practice
+      was not used
+    - 'Comparison-group studies: mean difference divided by the pooled standard deviation; pre-post studies:
+      mean difference divided by the pretest standard deviation; t values used where data were insufficient'
+    - Effect sizes corrected for sample size and turned into correlations by the authors
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-author-manuscript
+  verification: unverified
+appears_in:
+- claim: simulation-based-education-with-deliberate-practice-improves-clinical-outcomes
+  bearing: supports
+  anchor: mcgaghie-et-al-2011
+evidence_base:
+  unit: studies
+  size:
+    value: 14
+    unit: studies
+  additional_sizes:
+  - value: 633
+    unit: participants
+    note: learners across the 14 studies
+  - value: 389
+    unit: participants
+    note: internal medicine, surgical and emergency medicine residents
+  - value: 226
+    unit: participants
+    note: medical students
+  - value: 18
+    unit: participants
+    note: internal medicine fellows
+  population:
+    description: 'Medical learners: residents, medical students and internal medicine fellows.'
+    age_or_stage: Medical school to fellowship; no age figures are printed.
+    age: unreported
+  context:
+    setting: Clinical medical education; training on simulators, assessed on simulators, porcine models
+      or in actual patient care
+  variation:
+  - dimension: Research design (Table 1)
+    distribution: Randomized trials 6, cohort studies 3, case-control 1, pre-post baseline 4
+  - dimension: Comparator (Table 1 footnotes)
+    distribution: 'Traditional clinical education: studies 1 to 10; pre-intervention baseline: studies
+      11 to 14'
+  - dimension: Skill
+    distribution: Laparoscopic surgical skills 6, advanced cardiac life support 2, cardiac auscultation
+      2, invasive procedures (hemodialysis catheter insertion, thoracentesis, central venous catheter
+      insertion) 4
+  arms:
+  - id: sbme-with-dp
+    description: 'Simulation-based medical education with deliberate practice: focused, repetitive practice
+      on a simulator with feedback, in most studies until a proficiency or minimum passing standard was
+      reached.'
+    elements:
+    - term: deliberate practice
+      anchors:
+      - principles/deliberate-practice
+    - term: simulation-based medical education
+      anchors:
+      - elements/simulation
+  - id: traditional-clinical-education
+    description: Traditional clinical education, the comparison in the randomized, cohort and case-control
+      studies.
+  - id: pre-intervention-baseline
+    description: The learners' own performance before the training, the comparison in the four single-group
+      studies.
+comparisons:
+- id: sbme-dp-vs-heterogeneous-comparator
+  kind: other
+  index_arm: sbme-with-dp
+  reference_arm:
+  - traditional-clinical-education
+  - pre-intervention-baseline
+  description: SBME with DP against traditional clinical education or a pre-intervention baseline, pooled
+    across the 14 studies.
+observations:
+- id: pooled-skill-effect
+  sample:
+    value: 633
+    unit: participants
+  comparison_ref: sbme-dp-vs-heterogeneous-comparator
+  outcome:
+    construct: Clinical skill acquisition
+    source_language: clinical skill acquisition
+    measure: Each study's main skill outcome, e.g. checklist scores on simulated or actual procedures,
+      computerized assessment, medical record abstraction
+    scale: effect size correlation
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after training, as measured in the primary studies
+  result:
+    measure_type: correlation
+    estimate: 0.71
+    ci_lower: 0.65
+    ci_upper: 0.76
+    interval_type: confidence
+    p_value: < .001
+    k:
+      value: 14
+      unit: studies
+    model: Random effects, inverse-variance weighted
+    interpretation: The authors call it a large effect size
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  observability_notes: The article prints no heterogeneity statistic, no separate estimate for the pre-post
+    studies and no follow-up timing.
+  source_quote: The overall effect size for the 14 studies evaluating the comparative effectiveness of
+    SBME compared to traditional clinical medical education was 0.71 (95% confidence interval, 0.65–0.76;
+    P < .001).
+  source_location: Abstract, Results; the Results text calls 0.71 the overall effect size correlation
+- id: direction-across-studies
+  sample:
+    value: 14
+    unit: studies
+  comparison_ref: sbme-dp-vs-heterogeneous-comparator
+  outcome:
+    construct: Clinical skill acquisition
+    source_language: clinical skill acquisition
+    measure: Each study's main skill outcome, e.g. checklist scores on simulated or actual procedures,
+      computerized assessment, medical record abstraction
+    scale: effect size correlation
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after training, as measured in the primary studies
+  result:
+    measure_type: qualitative
+    finding: All 14 studies favoured SBME with DP, each with an interval that excluded the null value.
+    collection_method: Forest plot of the individual study effects (Figure 1), as the authors describe
+      it
+    note: Individual effects are in the figure only and were not read off.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: partial
+  source_quote: Without exception and with very high confidence the CER data favor SBME with DP in comparison
+    to traditional clinical education or a pre-intervention baseline measure. Every study exceeds the
+    null value without statistical overlap.
+  source_location: Results
+not_yet_extracted:
+- Individual effect size correlations with 95% CIs for the 14 studies (Figure 1, not in the text).
+- 'Limitations the authors state: only 14 studies; mainly procedural skills, not judgment, decision-making,
+  situation awareness, teamwork or professional behavior; possible bias in the quasi-experimental studies.'

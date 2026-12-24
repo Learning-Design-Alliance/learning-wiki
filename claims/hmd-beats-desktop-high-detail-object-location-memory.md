@@ -43,6 +43,8 @@ Three-way mixed ANOVA on placement error in the object location memory experimen
 Problems in the article itself, found on checking this page against it: Printed results conflict: the avatar effect in the low detail environment is given in opposite directions in the results section and in the abstract and discussion, and its p = 0.026 exceeds the stated alpha of .025; the HMD versus desktop mean difference (-0.083) lies outside its printed 95% CI (-0.254 to -0.089).
 
 ## Related Claims
+
+- [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — the general claim this finding bears on, with the studies behind it
 - [Desktop learners spent far less navigation time inside the object grid than HMD and real-world learners, whose navigation resembled real-world navigation](desktop-navigation-outside-object-grid.md) — related
 - [Participants who learned object locations in the real room made the smallest placement errors, followed by those using a head-mounted display and then those using a desktop](real-world-hmd-desktop-placement-error-ordering.md) — related
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on

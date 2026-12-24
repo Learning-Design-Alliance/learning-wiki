@@ -1,0 +1,754 @@
+# Gentrup, Lorenz, Kristen & Kogan (2020): do inaccurate teacher expectations at
+# school entry predict first graders' achievement a year later, and does teacher
+# feedback carry the effect? A longitudinal study in North Rhine-Westphalia,
+# Germany (the KuL project), with a video subsample of 19 classrooms.
+#
+# Nothing was assigned. "Expectation inaccuracy" is the residual of teachers'
+# ratings after achievement, general cognitive ability and motivation, so its
+# associations are recorded as regression coefficients on a gradient, not as a
+# contrast of treatments. The three arms are the authors' own categories (more
+# than one SD above or below zero, or within it).
+#
+# The coefficients are the printed standardised betas; the unstandardised b and its
+# SE sit in `descriptives`. For the high and low categories the beta is per dummy
+# variable, so it is not comparable with the betas for the metric score.
+#
+# The PDF's text layer drops many spaces between words. The source_quotes keep it
+# as it is; the numbers in them are clean.
+
+schema_version: 2
+
+study:
+  key: gentrup-2020
+  citation: 'Gentrup, S., Lorenz, G., Kristen, C., & Kogan, I. (2020). Self-fulfilling prophecies in the
+    classroom: Teacher expectations, teacher feedback and student achievement. Learning and Instruction,
+    66, 101296.'
+  doi: 10.1016/j.learninstruc.2019.101296
+  design:
+    family: longitudinal
+    design_detail: 'Mini-panel over the first grade in three waves: teacher expectations and student tests
+      just after school entry, video recording of lessons mid-year in a volunteer subsample, and tests
+      again at the end of the year. Associations are estimated by regression with statistical controls;
+      no variable was assigned.'
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: teacher-expectation-effects-on-achievement
+    bearing: supports
+    anchor: gentrup-et-al-2020
+
+evidence_base:
+  unit: participants
+  size:
+    value: 1026
+    unit: participants
+  additional_sizes:
+    - value: 64
+      unit: classes
+      note: classes in the main sample, in 38 schools, with 67 class and subject teachers; classes whose
+        teacher changed during the year were left out
+    - value: 354
+      unit: participants
+      note: students in the video subsample
+    - value: 19
+      unit: classes
+      note: classrooms in the video subsample, in 13 schools
+    - value: 1065
+      unit: participants
+      note: first graders in the whole project sample, from 67 classes, before exclusions
+  population:
+    description: First graders in primary schools in North Rhine-Westphalia, Germany, 48% female, 36%
+      from immigrant families, mean family HISEI 52.51 (SD 19.44), above the state average of 48.10. Teachers
+      were 94% female, on average 42 years old with twelve years of experience.
+    age_or_stage: First grade, from school entry
+    age:
+      unit: years
+      min: 5.58
+      max: 8.08
+      mean: 6.45
+      sd: 0.33
+      note: Appendix A, main sample
+  context:
+    setting: Ordinary German language and mathematics lessons, 2013/2014 school year. Teachers and students
+      took part voluntarily; on average 16 students per class, a participation rate of 68%.
+  arms:
+    - id: inaccurately-high
+      description: 'Students whose teacher expected more than their achievement, ability and motivation
+        predict: residual more than one standard deviation above the mean (17.14% in German language,
+        14.58% in mathematics).'
+    - id: accurate
+      description: Students whose residual was within one standard deviation of the mean (66.81% in German
+        language, 70.80% in mathematics).
+    - id: inaccurately-low
+      description: 'Students whose teacher expected less than predicted: residual more than one standard
+        deviation below the mean (16.04% in German language, 14.62% in mathematics).'
+
+comparisons:
+  - id: expectation-inaccuracy-gradient
+    kind: none
+    description: The residual expectation score as a continuous predictor across all students; no groups
+      are contrasted.
+  - id: high-vs-accurate
+    kind: between-groups
+    index_arm: inaccurately-high
+    reference_arm: accurate
+    description: Students with inaccurately high against accurate expectations, with controls; not assigned.
+  - id: low-vs-accurate
+    kind: between-groups
+    index_arm: inaccurately-low
+    reference_arm: accurate
+    description: Students with inaccurately low against accurate expectations, with controls; not assigned.
+  - id: feedback-gradient
+    kind: none
+    description: A feedback characteristic (percent) as a continuous predictor across the video subsample,
+      controlling for expectation inaccuracy.
+
+observations:
+  - id: expectation-variance-explained-german
+    sample:
+      value: 1026
+      unit: participants
+    comparison_ref: expectation-inaccuracy-gradient
+    outcome:
+      construct: Share of variance in teacher expectations explained by achievement, ability and motivation
+      source_language: variation in teacher expectations was explained by students' achievements, general
+        cognitive abilities, and motivation
+      measure: R squared of the regression of teachers' ratings (5-point items) on measured student characteristics
+      scale: percent of variance
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Beginning of first grade (September to November 2013)
+    result:
+      measure_type: other
+      estimate: 33.85
+      unit: percent of variance explained (R squared)
+      model: Multiple regression, cluster-robust standard errors
+      interpretation: The authors read the unexplained part (approximately 65%) as inaccuracy, and say
+        some of it may be measurement error or student characteristics teachers saw and the study did
+        not measure.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: 'approximately 35% of the variation in teacher expectations was explained by students’
+      achievements, general cogni- tiveabilities,andmotivation(Germanlanguage:33.85%,mathematics: 37.08%'
+    source_location: Section 5.1
+  - id: expectation-variance-explained-maths
+    sample:
+      value: 1004
+      unit: participants
+    comparison_ref: expectation-inaccuracy-gradient
+    outcome:
+      construct: Share of variance in teacher expectations explained by achievement, ability and motivation
+      source_language: variation in teacher expectations was explained by students' achievements, general
+        cognitive abilities, and motivation
+      measure: R squared of the regression of teachers' ratings (5-point items) on measured student characteristics
+      scale: percent of variance
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Beginning of first grade (September to November 2013)
+    result:
+      measure_type: other
+      estimate: 37.08
+      unit: percent of variance explained (R squared)
+      model: Multiple regression, cluster-robust standard errors
+      interpretation: The authors read the unexplained part (approximately 65%) as inaccuracy, and say
+        some of it may be measurement error or student characteristics teachers saw and the study did
+        not measure.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The sample is the n printed for mathematics expectations in Table 2.
+    source_quote: 'approximately 35% of the variation in teacher expectations was explained by students’
+      achievements, general cogni- tiveabilities,andmotivation(Germanlanguage:33.85%,mathematics: 37.08%'
+    source_location: Section 5.1
+  - id: inaccuracy-predicts-reading
+    sample:
+      value: 1026
+      unit: participants
+    comparison_ref: expectation-inaccuracy-gradient
+    outcome:
+      construct: Reading achievement at the end of first grade
+      source_language: reading achievement at the end of the school year
+      measure: FIPS computer-based assessment (German version of PIPS), reading subscale
+      scale: standardised coefficient
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: End of first grade (May and June 2014); expectations rated in September to November 2013
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.21
+      unit: standardised beta
+      p_value: < .001
+      model: Linear regression with cluster-robust standard errors (classrooms), controlling for prior
+        achievement, deductive reasoning, working memory, enjoyment of learning, effort, age, gender,
+        HISEI, Abitur and immigrant status
+      descriptives: b = 9.91 (SE 1.79); 64 classroom clusters
+      note: Adding expectation inaccuracy explained a further 4.07% of the variance in reading (R squared
+        25.60% without it, 29.67% with it).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: In the German language domain, the metric residual ex- pectancy score significantly
+      predicted reading achievement at the end of the school year (model 1, β = 0.21, p < .001).
+    source_location: Section 5.3; Table 4, model 1
+  - id: high-expectations-reading
+    sample:
+      value: 1026
+      unit: participants
+    comparison_ref: high-vs-accurate
+    outcome:
+      construct: Reading achievement at the end of first grade
+      source_language: reading achievement at the end of the school year
+      measure: FIPS computer-based assessment (German version of PIPS), reading subscale
+      scale: standardised coefficient
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: End of first grade (May and June 2014); expectations rated in September to November 2013
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.25
+      unit: standardised beta
+      p_value: '.002'
+      model: Linear regression with cluster-robust standard errors (classrooms), controlling for prior
+        achievement, deductive reasoning, working memory, enjoyment of learning, effort, age, gender,
+        HISEI, Abitur and immigrant status
+      descriptives: b = 9.35 (SE 2.81); outcome standardised, predictor a dummy variable
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: compared to accurate ex- pectations, inaccurately high expectations were related to
+      higher end- of-year reading achievement (β = 0.25, p = .002)
+    source_location: Section 5.3; Table 4, model 2
+  - id: low-expectations-reading
+    sample:
+      value: 1026
+      unit: participants
+    comparison_ref: low-vs-accurate
+    outcome:
+      construct: Reading achievement at the end of first grade
+      source_language: reading achievement at the end of the school year
+      measure: FIPS computer-based assessment (German version of PIPS), reading subscale
+      scale: standardised coefficient
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: End of first grade (May and June 2014); expectations rated in September to November 2013
+    result:
+      measure_type: regression_coefficient
+      estimate: -0.42
+      unit: standardised beta
+      p_value: < .001
+      model: Linear regression with cluster-robust standard errors (classrooms), controlling for prior
+        achievement, deductive reasoning, working memory, enjoyment of learning, effort, age, gender,
+        HISEI, Abitur and immigrant status
+      descriptives: b = -15.93 (SE 3.69); outcome standardised, predictor a dummy variable
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: inaccurately lowexpectationswererelatedtolower(β=-.42,p<.001)end-of-year reading achievement
+    source_location: Section 5.3; Table 4, model 2
+  - id: inaccuracy-predicts-maths
+    sample:
+      value: 1004
+      unit: participants
+    comparison_ref: expectation-inaccuracy-gradient
+    outcome:
+      construct: Mathematics achievement at the end of first grade
+      source_language: end-of-year mathematical achievement
+      measure: FIPS computer-based assessment (German version of PIPS), mathematics subscale
+      scale: standardised coefficient
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: End of first grade (May and June 2014); expectations rated in September to November 2013
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.09
+      unit: standardised beta
+      p_value: '.001'
+      model: Linear regression with cluster-robust standard errors (classrooms), controlling for prior
+        achievement, deductive reasoning, working memory, enjoyment of learning, effort, age, gender,
+        HISEI, Abitur and immigrant status
+      descriptives: b = 0.89 (SE 0.25); 63 classroom clusters
+      note: Adding expectation inaccuracy explained a further 0.62% of the variance in mathematics (R
+        squared 57.13% without it, 57.75% with it).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Teacherexpectationinaccuracysignificantlypredictedgainsinend-of- year mathematical achievement
+      (model 3, β = 0.09, p = .001)
+    source_location: Section 5.3; Table 4, model 3
+  - id: high-expectations-maths
+    sample:
+      value: 1004
+      unit: participants
+    comparison_ref: high-vs-accurate
+    outcome:
+      construct: Mathematics achievement at the end of first grade
+      source_language: end-of-year mathematical achievement
+      measure: FIPS computer-based assessment (German version of PIPS), mathematics subscale
+      scale: standardised coefficient
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: End of first grade (May and June 2014); expectations rated in September to November 2013
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.14
+      unit: standardised beta
+      p_value: '.014'
+      model: Linear regression with cluster-robust standard errors (classrooms), controlling for prior
+        achievement, deductive reasoning, working memory, enjoyment of learning, effort, age, gender,
+        HISEI, Abitur and immigrant status
+      descriptives: b = 0.98 (SE 0.39); outcome standardised, predictor a dummy variable
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: students who were exposed toinaccuratelyhighexpectationsgainedsomewhatmoremathematical
+      skillsduringfirstgrade(β=0.14,p=.014).
+    source_location: Section 5.3; Table 4, model 4
+  - id: low-expectations-maths-null
+    sample:
+      value: 1004
+      unit: participants
+    comparison_ref: low-vs-accurate
+    outcome:
+      construct: Mathematics achievement at the end of first grade
+      source_language: end-of-year mathematical achievement
+      measure: FIPS computer-based assessment (German version of PIPS), mathematics subscale
+      scale: standardised coefficient
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: End of first grade (May and June 2014); expectations rated in September to November 2013
+    result:
+      measure_type: regression_coefficient
+      estimate: -0.1
+      unit: standardised beta
+      p_value: '.188'
+      model: Linear regression with cluster-robust standard errors (classrooms), controlling for prior
+        achievement, deductive reasoning, working memory, enjoyment of learning, effort, age, gender,
+        HISEI, Abitur and immigrant status
+      descriptives: b = -0.71 (SE 0.53); outcome standardised, predictor a dummy variable
+      interpretation: Not statistically significant; the authors report no difference from accurately
+        estimated classmates.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: students for whom their teachers had inaccurately low ... expectations did not differ
+      from their accurately estimated classmates (β = -.10,p=.188)
+    source_location: Section 5.3; Table 4, model 4
+  - id: inaccuracy-performance-feedback-german
+    sample:
+      value: 351
+      unit: participants
+    comparison_ref: expectation-inaccuracy-gradient
+    outcome:
+      construct: Share of teacher feedback that was about performance, not behaviour
+      source_language: performance relatedness of feedback
+      measure: Video event-sampling of two to four lessons per class; performance feedback as a share
+        of all individual feedback to the child
+      scale: standardised coefficient
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Middle of first grade (February and March 2014)
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.12
+      unit: standardised beta
+      p_value: '.031'
+      model: Linear regression with cluster-robust standard errors (classrooms), controlling for prior
+        achievement, deductive reasoning, working memory, enjoyment of learning, effort
+      descriptives: b = 3.39 (SE 1.44); video subsample, 19 classroom clusters
+      note: 'Predictor: expectation inaccuracy in German language.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: 'associated with a higher intraindividual ratio of performance feedback than of behavioral
+      feedback (German language: β = 0.12, p = .031; mathematics: β = 0.13, p = .047)'
+    source_location: Section 5.2.1; Table 3, model 1
+  - id: inaccuracy-performance-feedback-maths
+    sample:
+      value: 351
+      unit: participants
+    comparison_ref: expectation-inaccuracy-gradient
+    outcome:
+      construct: Share of teacher feedback that was about performance, not behaviour
+      source_language: performance relatedness of feedback
+      measure: Video event-sampling of two to four lessons per class; performance feedback as a share
+        of all individual feedback to the child
+      scale: standardised coefficient
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Middle of first grade (February and March 2014)
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.13
+      unit: standardised beta
+      p_value: '.047'
+      model: Linear regression with cluster-robust standard errors (classrooms), controlling for prior
+        achievement, deductive reasoning, working memory, enjoyment of learning, effort
+      descriptives: b = 3.95 (SE 1.84); video subsample, 19 classroom clusters
+      note: 'Predictor: expectation inaccuracy in mathematics.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: 'associated with a higher intraindividual ratio of performance feedback than of behavioral
+      feedback (German language: β = 0.12, p = .031; mathematics: β = 0.13, p = .047)'
+    source_location: Section 5.2.1; Table 3, model 2
+  - id: inaccuracy-positive-feedback-german
+    sample:
+      value: 348
+      unit: participants
+    comparison_ref: expectation-inaccuracy-gradient
+    outcome:
+      construct: Share of performance feedback that was positive
+      source_language: valence of performance feedback
+      measure: Video event-sampling of two to four lessons per class; positive as a share of performance
+        feedback to the child
+      scale: standardised coefficient
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Middle of first grade (February and March 2014)
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.1
+      unit: standardised beta
+      p_value: '.035'
+      model: Linear regression with cluster-robust standard errors (classrooms), controlling for prior
+        achievement, deductive reasoning, working memory, enjoyment of learning, effort
+      descriptives: b = 2.58 (SE 1.12); video subsample, 19 classroom clusters
+      note: 'Predictor: expectation inaccuracy in German language.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: 'with more positive than negative performance feedback (German language: β = 0.10, p=.035;mathematics:β=0.10,p=.021)'
+    source_location: Section 5.2.1; Table 3, model 3
+  - id: inaccuracy-positive-feedback-maths
+    sample:
+      value: 348
+      unit: participants
+    comparison_ref: expectation-inaccuracy-gradient
+    outcome:
+      construct: Share of performance feedback that was positive
+      source_language: valence of performance feedback
+      measure: Video event-sampling of two to four lessons per class; positive as a share of performance
+        feedback to the child
+      scale: standardised coefficient
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Middle of first grade (February and March 2014)
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.1
+      unit: standardised beta
+      p_value: '.021'
+      model: Linear regression with cluster-robust standard errors (classrooms), controlling for prior
+        achievement, deductive reasoning, working memory, enjoyment of learning, effort
+      descriptives: b = 2.84 (SE 1.11); video subsample, 19 classroom clusters
+      note: 'Predictor: expectation inaccuracy in mathematics.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: 'with more positive than negative performance feedback (German language: β = 0.10, p=.035;mathematics:β=0.10,p=.021)'
+    source_location: Section 5.2.1; Table 3, model 4
+  - id: inaccuracy-elaborated-feedback-german
+    sample:
+      value: 297
+      unit: participants
+    comparison_ref: expectation-inaccuracy-gradient
+    outcome:
+      construct: Share of negative performance feedback that came with further elaboration
+      source_language: elaborateness of negative performance feedback
+      measure: Video event-sampling of two to four lessons per class; a hint, prompt or supporting question
+        in the same interaction
+      scale: standardised coefficient
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Middle of first grade (February and March 2014)
+    result:
+      measure_type: regression_coefficient
+      estimate: -0.11
+      unit: standardised beta
+      p_value: '.055'
+      model: Linear regression with cluster-robust standard errors (classrooms), controlling for prior
+        achievement, deductive reasoning, working memory, enjoyment of learning, effort
+      descriptives: b = -5.03 (SE 2.43); video subsample, 19 classroom clusters
+      note: 'Predictor: expectation inaccuracy in German language.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: 'this weak association is significant on the 10%-level only in the German languagedomain(Germanlanguage:β=-.11,p=.055;mathematics:
+      β =-.07,p= .222)'
+    source_location: Section 5.2.1; Table 3, model 5
+  - id: inaccuracy-elaborated-feedback-maths
+    sample:
+      value: 297
+      unit: participants
+    comparison_ref: expectation-inaccuracy-gradient
+    outcome:
+      construct: Share of negative performance feedback that came with further elaboration
+      source_language: elaborateness of negative performance feedback
+      measure: Video event-sampling of two to four lessons per class; a hint, prompt or supporting question
+        in the same interaction
+      scale: standardised coefficient
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Middle of first grade (February and March 2014)
+    result:
+      measure_type: regression_coefficient
+      estimate: -0.07
+      unit: standardised beta
+      p_value: '.222'
+      model: Linear regression with cluster-robust standard errors (classrooms), controlling for prior
+        achievement, deductive reasoning, working memory, enjoyment of learning, effort
+      descriptives: b = -3.58 (SE 2.81); video subsample, 19 classroom clusters
+      note: 'Predictor: expectation inaccuracy in mathematics.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: 'this weak association is significant on the 10%-level only in the German languagedomain(Germanlanguage:β=-.11,p=.055;mathematics:
+      β =-.07,p= .222)'
+    source_location: Section 5.2.1; Table 3, model 6
+  - id: positive-feedback-predicts-maths
+    sample:
+      value: 348
+      unit: participants
+    comparison_ref: feedback-gradient
+    outcome:
+      construct: Mathematics achievement at the end of first grade
+      source_language: end-of-year mathematical achievement
+      measure: FIPS computer-based assessment (German version of PIPS), mathematics subscale
+      scale: standardised coefficient
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: End of first grade (May and June 2014); expectations rated in September to November 2013
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.08
+      unit: standardised beta
+      standard_error: 0.03
+      ci_lower: 0.01
+      ci_upper: 0.14
+      interval_type: confidence
+      p_value: '.020'
+      model: Linear regression with cluster-robust standard errors (classrooms), controlling for prior
+        achievement, deductive reasoning, working memory, enjoyment of learning, effort, age, gender,
+        HISEI, Abitur and immigrant status, and expectation inaccuracy; video subsample, 19 clusters
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: a po- sitive association between the valence of performance feedback and mathematical
+      achievement at the end of the school year (β = 0.08, SE = 0.03, p = .020, 95% CI [0.01, 0.14])
+    source_location: Section 5.4; Table 6, model 2
+  - id: positive-feedback-predicts-reading-null
+    sample:
+      value: 348
+      unit: participants
+    comparison_ref: feedback-gradient
+    outcome:
+      construct: Reading achievement at the end of first grade
+      source_language: reading achievement at the end of the school year
+      measure: FIPS computer-based assessment (German version of PIPS), reading subscale
+      scale: standardised coefficient
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: End of first grade (May and June 2014); expectations rated in September to November 2013
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.04
+      unit: standardised beta
+      standard_error: 0.04
+      ci_lower: -0.05
+      ci_upper: 0.13
+      interval_type: confidence
+      p_value: '.382'
+      model: Linear regression with cluster-robust standard errors (classrooms), controlling for prior
+        achievement, deductive reasoning, working memory, enjoyment of learning, effort, age, gender,
+        HISEI, Abitur and immigrant status, and expectation inaccuracy; video subsample, 19 clusters
+      interpretation: Not statistically significant. Nor were performance relatedness and elaborateness,
+        in either subject.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: In reading,thevalenceofperformancefeedbackdidnotpredictstudents’ learning (β = 0.04,SE=
+      0.04,p= .382, 95% CI [-0.05,0.13]).
+    source_location: Section 5.4; Table 5, model 2
+  - id: feedback-mediation-null
+    sample:
+      value: 354
+      unit: participants
+    comparison_ref: expectation-inaccuracy-gradient
+    outcome:
+      construct: Mediation of the expectancy effect by teacher feedback
+      source_language: mediation of teacher expectancy effects
+      measure: Change in the expectation inaccuracy coefficient when each feedback variable is added;
+        indirect effects from structural equation models with Monte Carlo tests
+      scale: p value of the change
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: End of first grade (May and June 2014); expectations rated in September to November 2013
+    result:
+      measure_type: other
+      p_value: '> .10 for every change in the coefficient'
+      model: Linear regression with cluster-robust standard errors (classrooms), controlling for prior
+        achievement, deductive reasoning, working memory, enjoyment of learning, effort, age, gender,
+        HISEI, Abitur and immigrant status; video subsample, 19 clusters
+      descriptives: 'Mathematics, adding valence of feedback: beta = 0.10 (SE 0.04) fell to beta = 0.09
+        (SE 0.04)'
+      interpretation: No substantial mediation; the authors class it as direct-only nonmediation.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: partial
+    observability_notes: The indirect effects were tested in models the article does not display. Samples
+      were 351, 348 and 297 for the three feedback variables; 354 is the subsample.
+    source_quote: the results did not indicate a substantialmediationofteacherexpectancyeffects,whichcontradicted
+      Hypothesis 4 (for all changes in the coefficient of teacher expectation inaccuracy, p > .10)
+    source_location: Section 5.4; Tables 5 and 6
+
+not_yet_extracted:
+  - Coefficients of performance relatedness and elaborateness of feedback on reading and mathematics,
+    all not significant (Tables 5 and 6)
+  - Robustness checks with a tolerance of 0.5 standard deviations (footnotes 3 and 4)
+  - Agreement of the video raters with the master coding (Appendix C)
+  - Descriptive statistics of expectations and feedback (Table 2)

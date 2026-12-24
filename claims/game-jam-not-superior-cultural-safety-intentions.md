@@ -43,8 +43,9 @@ Intention-to-treat t-test comparison of the trial's primary outcome, self-report
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Hackathon participants reported increases in understanding, interest, skills, and confidence, and most expected to apply what they learned within the following year](hackathon-self-reported-gains-and-adoption.md) — the general claim this finding bears on, with the studies behind it
 - [Self-reported cultural safety intentions and transcultural self-efficacy rose similarly from pre-test to post-test within the game jam and lecture plus interactive workshop groups](both-training-forms-improved-cultural-safety-outcomes.md) — related
 - [Probabilistic transitive closure of the CASCADA results chain showed good progression to the final Discussion outcome with no blocks in both trial arms](cascada-chain-progression-no-blocks.md) — related
 - [Game jam learning was associated with higher transcultural self-efficacy immediately after the intervention, but the between-group difference was not sustained six months later](game-jam-higher-transcultural-self-efficacy-immediately.md) — related

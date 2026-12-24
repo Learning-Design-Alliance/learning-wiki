@@ -44,9 +44,10 @@ The combined analysis pooled z-score standardized comprehension and MW data from
 
 ## Discussion
 
-
 ## Related Claims
+
+- [On-screen instructor presence does not reliably improve learning performance, retention, or transfer](instructor-presence-cognitive-outcomes-inconclusive.md) — the general claim this finding bears on, with the studies behind it
 - [In one randomised experiment, adding a video of the instructor to a 24-minute audio lecture lowered comprehension relative to audio alone and to audio with captions](instructor-visuals-impair-lecture-comprehension.md) — related
-- [Audio-visual lecture clips produce better comprehension than audio-only clips, with no significant interaction between format and playback speed (1x or 2x)](audio-visual-outperforms-audio-only-at-speed.md) — reports the opposite
+- [Undergraduates understand lecture clips with slides and the instructor's image better than audio-only clips](audio-visual-outperforms-audio-only-at-speed.md) — reports the opposite
 - [Learners enjoyed a captioned lecture most, and believed they learned best from it, when the instructor was visible, although their comprehension was no better](instructor-presence-effect-liking-learning-dissociation.md) — a broader claim this one bears on
 - [The review attributes to Wilson et al. a significant comprehension cost for instructor-present video lectures relative to audio-only](instructor-present-comprehension-cost-wilson.md) — possibly the same claim (merge candidate)

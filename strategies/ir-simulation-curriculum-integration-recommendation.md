@@ -46,7 +46,7 @@ The review's forward-looking recommendation is that "Adequately powered, multice
 
 ## Claims
 
-- [Four of five studies testing transfer to real-patient procedures reported significant simulation-attributable gains, but transfer evidence is of very-low certainty](../claims/ir-simulation-clinical-transfer-limited.md) [+W]
+- [In a review of image-guided procedure training, simulator or phantom practice carried over to procedures on real patients in the studies described, but most transfer studies were not randomised](../claims/ir-simulation-clinical-transfer-limited.md) [+W]
 - [In controlled trials, simulation improves technical accuracy and reduces contrast volume, but total procedure time is the least responsive outcome](../claims/ir-simulation-controlled-trials-mixed-outcomes.md) [+W]
 - [Simulation exposure improves learner-reported outcomes, including self-reported confidence, procedural knowledge, and career interest in interventional radiology](../claims/ir-simulation-learner-reported-outcomes.md) [+W]
 - [Simulation training in interventional radiology produces consistent within-learner pre–post improvements, with fluoroscopy time falling 50–72% and procedure time 27–53% across paired-data studies](../claims/ir-simulation-prepost-improvements.md) [+W]

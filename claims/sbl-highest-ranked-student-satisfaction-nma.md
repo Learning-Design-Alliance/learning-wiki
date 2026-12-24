@@ -89,6 +89,10 @@ Problems in the article itself, found on checking this page against it: The prac
 Independent studies agree that students rate simulation above problem-based learning (Ma et al. 2024, nursing students) and above case-based discussion (Couto et al. 2015), though the differences in the nursing study were small and its scale was written for simulation. No independent comparison of simulation with team-based learning was found. The low place of team-based learning here is not stable: a network meta-analysis in pharmacology, which had no simulation arm, ranked it first for satisfaction (Xiao et al. 2023). Satisfaction is not learning: in Couto et al. students preferred simulation but did not learn more from it.
 
 ## Related Claims
+
+- [Students in the SCL group report greater satisfaction than those in the LBL group](scl-greater-student-satisfaction.md) — the general claim this finding bears on, with the studies behind it
+
+- [PBL is superior to conventional instruction for skill development and for satisfaction of students and teachers](pbl-superior-skill-development-satisfaction.md) — the general claim this finding bears on, with the studies behind it
 - [Differences among the six novel teaching strategies are minor, and in pairwise meta-analysis only BOPPPS and SBL significantly beat LBL on all three outcomes](minor-differences-among-novel-strategies-pairwise.md) — related
 - [More PBL than LBL students report satisfaction with improved communication skills (RR = 1.66)](pbl-satisfaction-communication-skills.md) — related
 - [Trainees report higher satisfaction with simulation-based learning than with non-simulation-based learning in endocrinology education](sbl-higher-satisfaction-endocrinology.md) — related

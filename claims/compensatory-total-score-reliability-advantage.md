@@ -64,7 +64,7 @@ Rater consistency was computed as product-moment correlations between raters for
 Problems in the article itself, found on checking this page against it: The text says adjustment raised grade 8 and lowered grade 10 fail rates, but Tables 9 and 10 show the reverse (grade 8 52.2% to 42.6%, grade 10 44.5% to 50.5%); the text's conjunctive agreement figures (.699, .702, .706, .547) also do not match Table 10's proportions.
 
 ## Related Claims
-- [Score reliability of performance assessments tends to be lower, often markedly lower, than rater reliability](claim-score-reliability-lower-than-rater-reliability.md) — related
+- [In direct writing assessments, score reliability tends to be lower, often markedly lower, than rater reliability](claim-score-reliability-lower-than-rater-reliability.md) — related
 - [Factor, correlation, and ANOVA analyses of six-trait writing ratings supported a unifactor interpretation with strong rater halo error](writing-traits-unifactor-halo-interpretation.md) — related
 - [The conjunctive strategy produced higher fail rates and lower decision agreement than either compensatory strategy](conjunctive-strategy-higher-fail-rates.md) — related
 - [A count of stations passed has lower reliability than a total test score, so the MNSP is best treated as a secondary hurdle employed only if reliable enough to add information](stations-passed-lower-reliability.md) — related

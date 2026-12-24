@@ -65,5 +65,5 @@ The same blind marking applied to public-will drafts, one per model and one huma
 
 ## Related Claims
 - [In blind marking, Gemini 2.5 Pro's papers scored above the top human candidate's on Italian bar and judicial written exams, while other LLMs' results were mixed](llms-surpass-human-bar-exam-benchmark-italian-turing-test.md) — related
-- [LLM grading performance relative to human graders is mixed: comparable in 12 reviewed cases, worse in 11, with the strongest alignment on short, straightforward tasks](llm-grading-mixed-against-human-raters.md) — a broader claim this one bears on
+- [In a review of 42 studies, generative AI graded comparably to humans in 12 comparisons and worse in 11](llm-grading-mixed-against-human-raters.md) — a broader claim this one bears on
 - [Large language models scored at or above passing thresholds on some medical exams but performed modestly or poorly on others, with highly variable performance in non-English languages](llm-medical-exam-performance-mixed.md) — a broader claim this one bears on

@@ -67,7 +67,6 @@ Group effect from the repeated-measures ANOVA on strategy-specific adaptivity of
 ## Related Claims
 - [Adaptive use of subtraction strategies increased over time from pretest to the 5-week follow-up](adaptive-use-increases-over-measurement-points.md) — related
 - [Interleaved third graders used shortcut strategies more often while blocked-condition students relied more on the standard written algorithm and stepwise strategy](interleaved-shifts-subtraction-strategy-distribution.md) — related
-- [Interleaved mathematics assignments nearly doubled final test performance compared with blocked assignments in seventh grade (72% vs. 38%, d = 1.05)](interleaved-math-practice-nearly-doubles-test-scores.md) — related
+- [Interleaved mathematics assignments nearly doubled final test performance compared with blocked assignments in seventh grade (72% vs. 38%, d = 1.05)](interleaved-practice-doubled-delayed-test-scores-grade7.md) — related
 - [The interleaving benefit is not caused by spacing, and the benefit extends to delayed tests](interleaving-not-spacing-persists-over-delay.md) — related
-- [Interleaved mathematics practice nearly doubled delayed test scores compared with blocked practice in a grade 7 classroom experiment using superficially dissimilar problems](interleaved-practice-doubled-delayed-test-scores-grade7.md) — related
 - [Mostly interleaved mathematics practice outscored mostly blocked practice on an unannounced delayed test in a large cluster randomized classroom trial](interleaved-practice-beats-blocked-delayed-test-rohrer-2019.md) — related

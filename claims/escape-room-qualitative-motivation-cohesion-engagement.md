@@ -45,6 +45,10 @@ Thematic analysis (Nvivo 10) of open-ended answers from the case-study participa
 Problems in the article itself, found on checking this page against it: printed statistics cannot be right: Kruskal-Wallis on three groups is given 3 degrees of freedom, chi-square 26.171 is given p = .050 and 10.178 p = .04, and mean ranks reach 111 with only 61 participants, with the control group ranked highest although its means are said to be lowest
 
 ## Related Claims
+
+- [The combined escape room significantly improved learning motivation overall and in the affect and executive volition dimensions, but not in value and expectation](escape-room-improves-learning-motivation-affect-volition.md) — the general claim this finding bears on, with the studies behind it
+
+- [Nursing students who played the escape room rated their cooperative learning higher than lecture-taught classes on every dimension except group processing, with small-to-medium effects](escape-room-cooperative-learning-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Students most frequently named collaborative teamwork as the best aspect of escape room teaching, and suggested more briefing, smaller groups and more playing time](escape-room-teamwork-best-aspect.md) — related
 - [Qualitative analysis identifies realism, usability, technical performance, social presence, and engagement as key experience themes with the VP system](qualitative-vp-experience-themes.md) — related
 - [Open-ended responses show the simulator awakens interest and motivates learning](simulator-awakens-interest-motivates.md) — related

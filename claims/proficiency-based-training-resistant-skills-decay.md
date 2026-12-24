@@ -43,8 +43,9 @@ Mixed model with repeated measurements and an unstructured covariance matrix was
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Skills decay over time: twelve level-3 studies fail to find lasting effects and reviewed studies show a predominant decrease in skills](procedural-skills-decay-after-cbe.md) — the general claim this finding bears on, with the studies behind it
 - [Both schedule groups reached proficiency significantly faster at the retention test than during initial training, with no between-group difference in retention level](retention-test-faster-than-initial-training-no-group-effect.md) — possibly the same claim (merge candidate)
 - [Variable practice improves retention: faster return to proficiency after 3-5 weeks than self-directed training](variable-practice-improved-retention-laparoscopy.md) — related
 - [Airway management skills decay significantly after training in both simulation-based and non-simulation based groups, with between-group differences no longer evident at follow-up](airway-skill-decay-both-training-groups.md) — related

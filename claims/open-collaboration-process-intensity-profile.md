@@ -44,7 +44,7 @@ Between-condition comparison of process indicators within the AI-exposed subsamp
 
 
 ## Related Claims
-- [In a six-class writing study, open AI collaboration went with the highest supported writing quality and bounded AI support with the highest independent no-AI performance in Week 8](genai-supported-performance-independent-divergence.md) — related
+- [Open AI use gives as good or better supported work, while limits on the AI improve later unaided work in some studies and not in others](genai-supported-performance-independent-divergence.md) — related
 - [Among AI-exposed students, open collaboration predicted higher aggregate offloading, which was associated with lower Week 8 higher-order thinking (indirect estimate −0.34)](offloading-mediation-lower-independent-hot.md) — related
 - [Open collaboration exceeded bounded support in offloading at all four layers, with the largest differences at the idea and reasoning layers](open-collaboration-deeper-layer-offloading.md) — possibly the same claim (merge candidate)
 - [Bounded AI support outperformed open collaboration on all four Week 8 independent no-AI outcomes, though exact wild-cluster p values sat at the 0.050–0.063 boundary](bounded-beats-open-week8-independent-outcomes.md) — related

@@ -183,6 +183,42 @@
         [
           "mc-testing-effect-and-net-harm-boundary",
           "+"
+        ],
+        [
+          "feedback-reduces-lure-production",
+          "+"
+        ],
+        [
+          "corrective-feedback-beats-second-guess-children-errors",
+          "+"
+        ],
+        [
+          "feedback-retrieval-outperforms-restudy-and-nrp",
+          "+"
+        ],
+        [
+          "quiz-feedback-improved-exam-item-performance",
+          "+"
+        ],
+        [
+          "exp1-feedback-removal-lowers-congruent-recognition",
+          "~"
+        ],
+        [
+          "feedback-benefits-sa-tests-not-mc-tests",
+          "~"
+        ],
+        [
+          "skipping-feedback-fixed-time-improves-recall",
+          "~"
+        ],
+        [
+          "feedback-no-added-benefit-mc-advantage-persists",
+          "-"
+        ],
+        [
+          "lecture-testing-effect-30-day-retention",
+          "-"
         ]
       ]
     },
@@ -268,6 +304,26 @@
         ],
         [
           "task-complexity-negatively-related-child-written-production",
+          "~"
+        ],
+        [
+          "meaning-focused-only-no-accuracy-gain",
+          "+"
+        ],
+        [
+          "metalinguistic-feedback-improves-implicit-knowledge-esl",
+          "+"
+        ],
+        [
+          "feedback-groups-outperform-control-grammar-young-efl",
+          "+"
+        ],
+        [
+          "explicit-correction-improves-feedback-session-responses",
+          "~"
+        ],
+        [
+          "corrective-feedback-nonsignificant-trend-dcall",
           "~"
         ]
       ]

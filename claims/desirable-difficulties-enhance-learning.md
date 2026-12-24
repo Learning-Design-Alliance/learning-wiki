@@ -85,7 +85,7 @@ A multilevel meta-analysis comparing interleaved with blocked presentation of it
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*When the outcome is retention at a delay, should effortful practice be reintroduced once the material is understood, and for which material?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **5 distinct studies** (3 quant-synthesis, 1 theoretical, 1 review), `q2`–`q4`, 3 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*When the outcome is retention at a delay, should effortful practice be reintroduced once the material is understood, and for which material?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **8 distinct studies** (3 quant-synthesis, 3 theoretical, 1 review, 1 causal), `q1`–`q4`, 3 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -94,6 +94,9 @@ A multilevel meta-analysis comparing interleaved with blocked presentation of it
 | [Brunmair & Richter 2019](https://doi.org/10.1037/bul0000209) | q4 · quant-synthesis · r? | i2 · medium effect, g=0.42; i1 | this claim; [Interleaving benefits are small for mathematical tasks and absent or reversed for exposito](interleaving-limited-for-math-texts-and-words.md) (qualifies) |
 | [Joshua Wedlock & Christopher Binnie 2025](https://doi.org/10.55593/ej.29115a5) | q2 · theoretical · r2 | i? | [Desirable difficulty: harder-to-learn conditions yield enhanced long-term retention](desirable-difficulty-enhances-long-term-retention.md) (supports) |
 | [Williams 2017](https://doi.org/10.14786/flr.v5i3.267) | q2 · review · r2 | i? | [Faster rate of learning may be negatively related to long-term retention (efficiency-effec](learning-rate-retention-tradeoff.md) (supports) |
+| [Bjork 2020](https://doi.org/10.1016/j.jarmac.2020.09.003) | q1 · theoretical · r3 | i? | [A difficulty is desirable only if the learner has the prior knowledge or skills to respond](desirable-difficulties-depend-on-prior-learning.md) (qualifies) |
+| [Bjork 2016](https://doi.org/10.1007/s11409-016-9156-8) | q2 · theoretical · r2 | i? | [Whether a difficulty benefits memory depends on whether it exercises processes not already](material-appropriate-processing-difficulty-fit.md) (qualifies) |
+| [John Duplice 2025](https://doi.org/10.29140/vli.v14n1.102482) | q2 · causal · r1 | i? | [Writing original sentences with new L2 words made no reliable difference to recall at thre](generation-no-detriment-l2-recall.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

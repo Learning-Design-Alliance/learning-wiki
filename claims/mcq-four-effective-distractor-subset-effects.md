@@ -43,8 +43,9 @@ Paired analysis of the subset of 15 repeated questions that had four effective d
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Concurrent validity, reliability, and item discrimination do not differ significantly across three-, four-, and five-option MCQ tests](mcq-option-number-no-validity-reliability-difference.md) — the general claim this finding bears on, with the studies behind it
 - [On re-used questions with the least effective distractor removed, three of four courses showed no significant change in student performance](mcq-reused-questions-no-performance-change.md) — related
 - [More non-functioning distractors per item correlate with easier items and lower discrimination in both MCQ formats](nfd-frequency-correlates-with-difficulty-and-discrimination.md) — related
 - [Reducing MCQ distractors from three to two does not compromise item difficulty, discriminative power, or overall quality in second-year medical exams](two-vs-three-distractors-no-psychometric-difference.md) — related

@@ -49,5 +49,5 @@ Field experiment with 122 students in 12 classes randomly assigned to grade-only
 
 ## Related Claims
 - [Reduced autonomous motivation experienced during a graded task mediates the effect of grading on subsequent performance-avoidance goal adoption](autonomous-motivation-mediation-grading-avoidance.md) — related
-- [Comments-only feedback raises intrinsic motivation, while grades alone yield less favorable motivational outcomes than comments](grades-versus-comments-motivation.md) — related
+- [A review reports one experiment with 161 girls in grades 7 to 9 in which intrinsic motivation rose with comments only, and grades alone gave less favourable motivational outcomes than comments](grades-versus-comments-motivation.md) — related
 - [Feedback comments alone raised subsequent interest in learning more than marks or marks plus comments (Butler, attributed)](comments-alone-increase-interest-butler.md) — related

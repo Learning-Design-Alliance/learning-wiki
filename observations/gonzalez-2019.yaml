@@ -1,0 +1,630 @@
+# González, Saux & Burin (2019): decorative images in online expository texts. Two
+# separate within-subject experiments with undergraduates, held in one record; arm and
+# observation ids start with s1- or s2-. evidence_base.size is Study 1 (126); Study 2's 58
+# are in additional_sizes.
+#
+# The article never calls itself a randomised controlled trial: conditions were
+# counterbalanced within participants, with random assignment to order. Hence family: other.
+#
+# Internal inconsistency in the article. In Study 2 a HIGHER visual search score means
+# POORER attentional inhibition, and the printed slopes are -0.14 for text only and -0.01
+# with images. Read literally, poor inhibition went with lower comprehension in the
+# text-only condition, not with images, which is the reverse of the authors' conclusion.
+# The labels may be swapped. Both are recorded as printed.
+#
+# The pilot study that validated the images (N = 28) is not recorded.
+
+schema_version: 2
+
+study:
+  key: gonzalez-2019
+  citation: González, F. M., Saux, G., & Burin, D. (2019). The decorative images' seductive effect in
+    e-learning depends on attentional inhibition. Australasian Journal of Educational Technology, 35(3).
+  doi: 10.14742/ajet.4577
+  design:
+    family: other
+    design_detail: Two counterbalanced within-participants experiments run online. Every participant read
+      one text with and one without decorative images, with random assignment to the order of conditions.
+      In Study 1 prior knowledge of the text topics (high or low) varied between participants; Study 2
+      used low prior knowledge texts only and four cognitive measures as covariates.
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: seductive-details-effect
+    bearing: supports
+    anchor: gonzález-et-al-2019
+
+evidence_base:
+  unit: participants
+  size:
+    value: 126
+    unit: participants
+  additional_sizes:
+    - value: 128
+      unit: participants
+      note: Study 1 recruits; two had incomplete data
+    - value: 65
+      unit: participants
+      note: Study 2 recruits; four cases were excluded and three more had incomplete data
+    - value: 58
+      unit: participants
+      note: Study 2 final sample, a separate sample from Study 1 (size above is Study 1 only)
+  population:
+    description: First-year undergraduate students (Study 1; 82.5% female) and undergraduate psychology
+      students (Study 2; 84% female), taking part for course credit.
+    age_or_stage: Undergraduates
+    age:
+      unit: years
+      mean: 23.21
+      sd: 5.76
+      note: 'Study 1 (the 128 recruited). Study 2 (the 65 recruited): average 22.32, SD 4.31.'
+  context:
+    setting: A Moodle course built for the research, completed remotely at home or the student's usual
+      place of study.
+  arms:
+    - id: s1-with-images
+      description: 'Study 1: expository text of around 720 words on one scrolling page, with five colour
+        decorative images (chosen by topic keyword, containing no words, one a portrait of an author mentioned).'
+      size:
+        value: 126
+        unit: participants
+      elements:
+        - term: decorative images
+    - id: s1-text-only
+      description: 'Study 1: the same kind of text without images, with a hierarchical summary at the
+        beginning linking to its parts.'
+      size:
+        value: 126
+        unit: participants
+    - id: s1-high-prior-knowledge
+      description: 'Study 1: participants given texts on familiar content (language, memory).'
+    - id: s1-low-prior-knowledge
+      description: 'Study 1: participants given texts on unfamiliar content (physics, astronomy).'
+    - id: s2-with-images
+      description: 'Study 2: low prior knowledge text (astronomy or physics) extended to an 8-node hypertext
+        averaging 1600 words over several screens, with the same five decorative images on five different
+        pages.'
+      size:
+        value: 58
+        unit: participants
+      elements:
+        - term: decorative images
+    - id: s2-text-only
+      description: 'Study 2: the same kind of 8-node hypertext without images.'
+      size:
+        value: 58
+        unit: participants
+
+comparisons:
+  - id: s1-images-vs-text-only
+    kind: other
+    index_arm: s1-with-images
+    reference_arm: s1-text-only
+    description: 'Study 1, within-subject and counterbalanced: text with decorative images against text
+      only.'
+  - id: s1-prior-knowledge
+    kind: between-groups
+    index_arm: s1-high-prior-knowledge
+    reference_arm: s1-low-prior-knowledge
+    description: 'Study 1, between participants: familiar against unfamiliar text topics.'
+  - id: s2-images-vs-text-only
+    kind: other
+    index_arm: s2-with-images
+    reference_arm: s2-text-only
+    description: 'Study 2, within-subject and counterbalanced: text with decorative images against text
+      only.'
+  - id: s2-sample
+    kind: none
+    description: Study 2, properties of the whole sample or of the measure; no contrast.
+
+observations:
+  - id: s1-images-main-effect
+    sample:
+      value: 126
+      unit: participants
+    comparison_ref: s1-images-vs-text-only
+    outcome:
+      construct: Text comprehension
+      source_language: comprehension accuracy
+      measure: '12 questions per text: 10 yes/no on literal and bridging inferences, 2 multiple-choice
+        on elaborative global inferences'
+      scale: number correct, 0-12
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: After reading each text, in the same self-paced online session
+    result:
+      measure_type: eta_squared
+      estimate: 0.04
+      statistic: F(1,123) = 4.25
+      p_value: '.041'
+      model: Mixed ANOVA, prior knowledge (low, high) between and text type (text only, image) within
+        subjects
+      descriptives: with images M = 9.24 (SD 1.47); no image M = 9.54 (SD 1.41)
+      interpretation: Lower comprehension with decorative images; the authors call the effect very small
+        in magnitude and name a possible ceiling effect.
+    moderators:
+      reported: []
+      candidate:
+        - 'Ceiling effect: scores averaged around 9 of 12'
+        - Single scrolling page made the task easy
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: A significant effect of text type, F(1,123) = 4.25, p = .041
+    source_location: Study 1, Results and discussion, pp. 171-172
+  - id: s1-mean-with-images
+    sample:
+      value: 126
+      unit: participants
+    arm_ref: s1-with-images
+    outcome:
+      construct: Text comprehension
+      source_language: comprehension accuracy
+      measure: '12 questions per text: 10 yes/no on literal and bridging inferences, 2 multiple-choice
+        on elaborative global inferences'
+      scale: number correct, 0-12
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: After reading each text, in the same self-paced online session
+    result:
+      measure_type: mean
+      estimate: 9.24
+      sd: 1.47
+      unit: questions correct out of 12
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: 'with image M = 9.24, SD = 1.47: no image M = 9.54, SD = 1.41'
+    source_location: Study 1, Results and discussion, pp. 171-172
+  - id: s1-mean-text-only
+    sample:
+      value: 126
+      unit: participants
+    arm_ref: s1-text-only
+    outcome:
+      construct: Text comprehension
+      source_language: comprehension accuracy
+      measure: '12 questions per text: 10 yes/no on literal and bridging inferences, 2 multiple-choice
+        on elaborative global inferences'
+      scale: number correct, 0-12
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: After reading each text, in the same self-paced online session
+    result:
+      measure_type: mean
+      estimate: 9.54
+      sd: 1.41
+      unit: questions correct out of 12
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: 'with image M = 9.24, SD = 1.47: no image M = 9.54, SD = 1.41'
+    source_location: Study 1, Results and discussion, pp. 171-172
+  - id: s1-prior-knowledge-null
+    sample:
+      value: 126
+      unit: participants
+    comparison_ref: s1-prior-knowledge
+    outcome:
+      construct: Text comprehension
+      source_language: comprehension accuracy
+      measure: '12 questions per text: 10 yes/no on literal and bridging inferences, 2 multiple-choice
+        on elaborative global inferences'
+      scale: number correct, 0-12
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: After reading each text, in the same self-paced online session
+    result:
+      measure_type: other
+      statistic: F(1,123) = 0.02
+      p_value: '> .05'
+      model: Mixed ANOVA, prior knowledge (low, high) between and text type (text only, image) within
+        subjects
+      interpretation: Not significant.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: 'No other main effect or interaction reached significance (prior knowledge: F(1,123)
+      = 0.02'
+    source_location: Study 1, Results and discussion, pp. 171-172
+  - id: s1-images-by-prior-knowledge-null
+    sample:
+      value: 126
+      unit: participants
+    comparison_ref: s1-images-vs-text-only
+    outcome:
+      construct: Text comprehension
+      source_language: comprehension accuracy
+      measure: '12 questions per text: 10 yes/no on literal and bridging inferences, 2 multiple-choice
+        on elaborative global inferences'
+      scale: number correct, 0-12
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: After reading each text, in the same self-paced online session
+    result:
+      measure_type: other
+      statistic: F(1,123) = 0.10
+      p_value: '> .05'
+      model: Mixed ANOVA, prior knowledge (low, high) between and text type (text only, image) within
+        subjects
+      descriptives: 'text only: high prior knowledge 9.61 (SD 1.32), low 9.48 (1.49); with images: high
+        9.29 (1.32), low 9.19 (1.61)'
+      interpretation: 'Not significant: the image effect did not depend on prior knowledge of the topic.'
+    moderators:
+      reported:
+        - variable: prior knowledge of the text topic
+          relationship: no significant interaction with decorative images
+          source_quote: No other main effect or interaction reached significance
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: 'No other main effect or interaction reached significance (prior knowledge: F(1,123)
+      = 0.02, text type X prior knowledge: F(1,123) ='
+    source_location: Study 1, Results and discussion, pp. 171-172
+  - id: s2-images-main-effect-null
+    sample:
+      value: 58
+      unit: participants
+    comparison_ref: s2-images-vs-text-only
+    outcome:
+      construct: Text comprehension
+      source_language: accuracy in comprehension
+      measure: Ten multiple-choice questions per text (four options), requiring bridging and elaborative
+        inferences
+      scale: number correct, out of 10
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: After reading each text, in the same self-paced online session
+    result:
+      measure_type: other
+      statistic: F(1, 53) = 0.02
+      p_value: '> .05'
+      model: Mixed ANOVA with text type (text only, image) within subjects and working memory and perceptual,
+        cognitive and response inhibition as covariates
+      descriptives: text only 5.37 (SD 1.98); with images 5.36 (SD 1.61)
+      interpretation: No significant overall effect of decorative images.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: There was no significant effect of text type, F(1, 53) = 0.02, p > .05.
+    source_location: Study 2, Results and discussion, p. 174
+  - id: s2-mean-with-images
+    sample:
+      value: 58
+      unit: participants
+    arm_ref: s2-with-images
+    outcome:
+      construct: Text comprehension
+      source_language: accuracy in comprehension
+      measure: Ten multiple-choice questions per text (four options), requiring bridging and elaborative
+        inferences
+      scale: number correct, out of 10
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: After reading each text, in the same self-paced online session
+    result:
+      measure_type: mean
+      estimate: 5.36
+      sd: 1.61
+      unit: questions correct out of 10
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Comprehension (with images) 5.36 1.61 1 9
+    source_location: Study 2, Table 2, p. 174
+  - id: s2-mean-text-only
+    sample:
+      value: 58
+      unit: participants
+    arm_ref: s2-text-only
+    outcome:
+      construct: Text comprehension
+      source_language: accuracy in comprehension
+      measure: Ten multiple-choice questions per text (four options), requiring bridging and elaborative
+        inferences
+      scale: number correct, out of 10
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: After reading each text, in the same self-paced online session
+    result:
+      measure_type: mean
+      estimate: 5.37
+      sd: 1.98
+      unit: questions correct out of 10
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Comprehension (text only) 5.37 1.98 2 10
+    source_location: Study 2, Table 2, p. 174
+  - id: s2-images-by-attentional-inhibition
+    sample:
+      value: 58
+      unit: participants
+    comparison_ref: s2-images-vs-text-only
+    outcome:
+      construct: Text comprehension
+      source_language: accuracy in comprehension
+      measure: Ten multiple-choice questions per text (four options), requiring bridging and elaborative
+        inferences
+      scale: number correct, out of 10
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: After reading each text, in the same self-paced online session
+    result:
+      measure_type: eta_squared
+      estimate: 0.15
+      statistic: F(1, 53) = 9.18
+      p_value: < .01
+      model: Mixed ANOVA with text type (text only, image) within subjects and working memory and perceptual,
+        cognitive and response inhibition as covariates
+      descriptives: 'slope of comprehension on visual search score: text only B = -0.14 (SE 0.04); with
+        images B = -0.01 (SE 0.03)'
+      interpretation: The authors conclude that decorative images lowered comprehension for students with
+        low attentional inhibition.
+      note: A higher visual search score means less efficient interference control. As printed, the negative
+        slope is in the text-only condition, which does not fit the authors' reading; see the file header.
+    moderators:
+      reported:
+        - variable: attentional (perceptual) inhibition, visual search task
+          relationship: authors report harm from decorative images for students with lower attentional
+            inhibitory control
+          source_quote: These results show a negative impact of decorative images in comprehension for
+            students with lower attentional inhibitory control capacity.
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: Group means by median split are only in Figure 4 and were not read off.
+    source_quote: a significant interaction between text type and visual search accuracy (attentional
+      inhibitory control) was found, F(1, 53) = 9.18, p < .01
+    source_location: Study 2, Results and discussion, p. 174
+  - id: s2-slope-text-only
+    sample:
+      value: 58
+      unit: participants
+    arm_ref: s2-text-only
+    outcome:
+      construct: Text comprehension
+      source_language: accuracy in comprehension
+      measure: Ten multiple-choice questions per text (four options), requiring bridging and elaborative
+        inferences
+      scale: number correct, out of 10
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: After reading each text, in the same self-paced online session
+    result:
+      measure_type: regression_coefficient
+      estimate: -0.14
+      standard_error: 0.04
+      model: Mixed ANOVA with text type (text only, image) within subjects and working memory and perceptual,
+        cognitive and response inhibition as covariates
+      interpretation: Comprehension falls as visual search score (poorer attentional inhibition) rises.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: VS text only B = -0.14, SE = 0.04
+    source_location: Study 2, Results and discussion, p. 174
+  - id: s2-slope-with-images
+    sample:
+      value: 58
+      unit: participants
+    arm_ref: s2-with-images
+    outcome:
+      construct: Text comprehension
+      source_language: accuracy in comprehension
+      measure: Ten multiple-choice questions per text (four options), requiring bridging and elaborative
+        inferences
+      scale: number correct, out of 10
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: After reading each text, in the same self-paced online session
+    result:
+      measure_type: regression_coefficient
+      estimate: -0.01
+      standard_error: 0.03
+      model: Mixed ANOVA with text type (text only, image) within subjects and working memory and perceptual,
+        cognitive and response inhibition as covariates
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: VS image B = -0.01, SE = 0.03
+    source_location: Study 2, Results and discussion, p. 174
+  - id: s2-images-by-working-memory-null
+    sample:
+      value: 58
+      unit: participants
+    comparison_ref: s2-images-vs-text-only
+    outcome:
+      construct: Text comprehension
+      source_language: accuracy in comprehension
+      measure: Ten multiple-choice questions per text (four options), requiring bridging and elaborative
+        inferences
+      scale: number correct, out of 10
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: After reading each text, in the same self-paced online session
+    result:
+      measure_type: other
+      statistic: F(1, 53) = 0.08
+      p_value: '> .05'
+      model: Mixed ANOVA with text type (text only, image) within subjects and working memory and perceptual,
+        cognitive and response inhibition as covariates
+      interpretation: Not significant. The source prints the F with a decimal comma (0,08).
+      note: Cognitive inhibition, F(1, 53) = 0.05, and response inhibition, F(1, 53) = 0.06, also did
+        not interact with images (both p > .05).
+    moderators:
+      reported:
+        - variable: working memory capacity
+          relationship: no significant interaction with decorative images
+          source_quote: No other interactions reached significance
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: 'No other interactions reached significance: cognitive inhibitory control, F(1, 53)
+      = 0.05, p > .05 ... working memory, F(1, 53) = 0,08, p > .05)'
+    source_location: Study 2, Results and discussion, p. 174
+  - id: s2-working-memory-main-effect
+    sample:
+      value: 58
+      unit: participants
+    comparison_ref: s2-sample
+    outcome:
+      construct: Text comprehension
+      source_language: accuracy in comprehension
+      measure: Ten multiple-choice questions per text (four options), requiring bridging and elaborative
+        inferences
+      scale: number correct, out of 10
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: After reading each text, in the same self-paced online session
+    result:
+      measure_type: other
+      statistic: F(1, 53) = 4.63
+      p_value: < .05
+      model: Mixed ANOVA with text type (text only, image) within subjects and working memory and perceptual,
+        cognitive and response inhibition as covariates
+      interpretation: Working memory capacity had an effect on general comprehension, whatever the condition.
+        The source prints the F with a decimal comma (4,63) and no direction or size.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: 'an effect of working memory capacity over general comprehension was found: F(1, 53)
+      = 4,63, p < .05'
+    source_location: Study 2, Results and discussion, p. 174
+  - id: s2-comprehension-reliability
+    sample:
+      value: 58
+      unit: participants
+    comparison_ref: s2-sample
+    outcome:
+      construct: Text comprehension
+      source_language: accuracy in comprehension
+      measure: Ten multiple-choice questions per text (four options), requiring bridging and elaborative
+        inferences
+      scale: number correct, out of 10
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: After reading each text, in the same self-paced online session
+    result:
+      measure_type: reliability
+      estimate: 0.59
+      reliability:
+        statistic: cronbach_alpha
+        over: items
+        form: printed only as alpha
+      note: Study 1 alphas by text were .708 (memory), .786 (language), .777 (astronomy) and .796 (physics).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Reliability of the comprehension measure was α = .59.
+    source_location: Study 2, Results and discussion, p. 174

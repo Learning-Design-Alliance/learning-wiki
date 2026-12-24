@@ -46,4 +46,4 @@ Bayesian model comparison on the Blind Score (number of times a student chose a 
 
 ## Related Claims
 - [A metaconceptual grammar intervention improved 14-year-old Dutch pre-university students' grammatical understanding, with effects most probably between medium and large and replicated across groups by the switching replications design](metaconceptual-intervention-improves-grammatical-understanding.md) — related
-- [Alternative conceptions persist alongside scientific conceptions and resist change even after instruction](alternative-conceptions-persist-coexist.md) — related
+- [A theoretical review of earlier behavioural and brain-imaging work argues that learning science suppresses earlier intuitions rather than replacing them](alternative-conceptions-persist-coexist.md) — related

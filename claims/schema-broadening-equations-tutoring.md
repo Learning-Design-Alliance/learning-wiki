@@ -62,11 +62,12 @@ The review reports Fuchs et al. (2009) randomly assigned 133 third-grade student
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Schema-based instruction significantly improves seventh-grade students' proportional problem solving at posttest compared with business-as-usual instruction](sbi-improves-proportional-problem-solving-posttest.md) — the general claim this finding bears on, with the studies behind it
 - [Explicit multiplication instruction outperformed constructivist and control instruction for students with LD or behavior disorders](explicit-instruction-beats-constructivist-for-ld.md) — related
 - [Students at-risk for or with LD perform significantly worse on word problems than peers without LD](ld-word-problem-difficulty.md) — related
-- [Schema-based instruction outperformed general-strategy instruction on word-problem measures](schema-based-instruction-outperforms-general-strategy.md) — related
+- [Schema-based instruction beats general-strategy instruction on third graders' word problems in one randomised trial and does not differ from it in another](schema-based-instruction-outperforms-general-strategy.md) — related
 - [Single-subject schema-based instruction improved word-problem solving for three students with LD](schema-based-single-subject-jitendra-hoff.md) — related
 - [Combining whole-class schema-broadening instruction with small-group tutoring yields better outcomes than either tier alone](two-tier-schema-instruction-combination.md) — related
 - [Schema-broadening instruction with algebraic equations improved second graders' word-problem skill relative to business-as-usual instruction](sbi-second-grade-word-problem-superior-vsp.md) — related

@@ -57,6 +57,18 @@ Cohort comparison across percentile rank groups; the article explains grades dep
 > "For students targeted by the policy, including students far from the cut-off, there were only negligible changes in grades or failure rates with the policy (GPAs increased by .01 points and failure rates increased by two percentage points)."
 -->
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does a second daily maths period for low scorers raise their results, and who loses by it?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 review), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Nomi & Allensworth 2009](https://doi.org/10.1080/19345740802676739) | q2 / q3 · causal · r? | i?; i1 | this claim; [Double-dose algebra improved algebra test scores for targeted students just below the cuto](double-dose-algebra-test-score-gains-targeted-students.md) (supports); [Policy effects on grades and failure rates differed by incoming ability: most below-norm s](double-dose-effects-vary-by-initial-ability.md) (qualifies); [The double-dose algebra policy adversely affected non-targeted above-norm students: their ](double-dose-policy-harmed-above-norm-grades.md) (qualifies) |
+| Claire Durwood 2010 | q3 · causal · r2 | i? | [Chicago's double-dose algebra policy raised algebra test scores for both low-skill and hig](double-dose-algebra-raised-test-scores-both-skill-groups.md) (supports) |
+| [Bailey Drew 2016](https://doi.org/10.1080/19345747.2016.1232459) | q2 · review · r2 | i? | [Double-dose algebra assignment in Chicago raised high school graduation and college enroll](double-dose-algebra-foot-in-the-door.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

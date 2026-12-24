@@ -46,6 +46,8 @@ Quasi-experimental study with cluster allocation of four classes (97 BOPPPS, 96 
 Problems in the article itself, found on checking this page against it: Total semester performance cannot be right as printed: 89.73 lies outside its own 95% CI [88.00, 89.61] and 84.24 outside [84.47, 86.19], and the stated weights give about 81.4 and 76.6.
 
 ## Related Claims
+
+- [BOPPPS teaching significantly improves final knowledge examination scores compared with LBL with a large effect (SMD 1.56)](boppps-improves-knowledge-examination-scores-vs-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [Nursing students in BOPPPS-based blended classes reported higher academic self-efficacy than those in lecture-based classes, for both learning ability and learning behavior](boppps-blended-higher-academic-self-efficacy.md) — related
 - [Nursing students in BOPPPS-based blended classes reported higher learning engagement than those in lecture-based classes, across vigor, dedication and concentration](boppps-blended-higher-learning-engagement.md) — related
 - [Nursing undergraduates in the smart-classroom blended class scored significantly higher than the lecture-taught class on the theory exam, through its subjective rather than its objective questions](smart-classroom-blended-higher-theory-and-practical-scores.md) — related

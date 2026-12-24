@@ -41,6 +41,22 @@ Descriptive synthesis statement across the review's 42 included studies, coverin
 
 > "All included studies reported as good or better results for simulation education."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Can simulation replace part of clinical or live-model practice without students learning less?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **7 distinct studies** (5 causal, 1 quant-synthesis, 1 review), `q2`–`q3`, 2 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Prothero 2026](https://doi.org/10.1002/nop2.70689) | q2 / q3 · quant-synthesis · r3 | i? | this claim; [Increasing the proportion of simulation within a nursing course shows mixed effects on com](more-vs-less-simulation-mixed.md) (qualifies) |
+| [Olaussen C 2022](https://doi.org/10.1186/s12912-022-00824-2) | q3 · causal · r2 | i2; i3 | [Partial replacement of nursing-home clinical hours with simulation training yields larger ](simulation-partial-replacement-knowledge-gains-nursing-homes.md) (supports) |
+| [Silva Jack Philip 2016](https://doi.org/10.3352/jeehp.2016.13.16) | q3 · causal · r2 | i? | [Substituting eight hours of ultrasound simulation for live-model scanning in a 24-hour int](hour-for-hour-simulation-substitution-no-benefit.md) (supports) |
+| [González-Sanz A 2026](https://doi.org/10.2196/87898) | q2 · review · r2 | i2 | [Manikin-simulation students scored higher than a traditional clinical group in communicati](manikin-simulation-competency-versus-clinical.md) (supports) |
+| [Alyami Wadha 2026](https://doi.org/10.1186/s12909-026-09443-w) | q2 · causal · r1 | i? | [Simulation-trained students had higher mean scores on all four OSCE stations than clinical](sbt-higher-mean-scores-all-osce-stations.md) (supports) |
+| [Zhou Jinguang 2026](https://doi.org/10.1186/s12909-026-08835-2) | q3 · causal · r2 | i? | [Residents trained only on a simulator scored higher when scanning real pregnant volunteers](sbme-transfers-to-real-clinical-obstetric-ultrasound-performance.md) (supports) |
+| [Yang et al. 2018](https://doi.org/10.5430/ijhe.v7n1p10) | q2 · causal · r1 | i? | [Integrated simulation-and-clinical-practice teaching produced no statistically significant](integrated-simulation-clinical-practice-no-score-difference.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: The abstract's statement that all 42 studies had as good or better results for simulation conflicts with the article's own Table 2 (Guerrero 2021 written exam, Terzioglu 2016, some Hayden 2014 ratings).
 

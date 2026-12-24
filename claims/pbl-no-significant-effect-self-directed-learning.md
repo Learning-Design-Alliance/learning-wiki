@@ -43,8 +43,9 @@ Meta-analysis of only 3 studies on self-directed learning, random-effects model 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A scoping review reports that PBL and active learning support self-directed learning while lectures and tests do not, though evidence is inconsistent](pbl-promotes-sdl-lectures-deter.md) — the general claim this finding bears on, with the studies behind it
 - [Nursing students taught with problem-based learning scored slightly higher in critical thinking than students taught by lecture in a pooled analysis of mostly non-equivalent control-group studies (ES=0.29)](pbl-improves-nursing-critical-thinking-small-effect.md) — related
 - [PBL shows no statistically significant effect on nursing students' problem solving compared with traditional lectures (ES=0.39, p=.11).](pbl-no-significant-effect-problem-solving.md) — related
 - [PBL shows significant advantages in critical thinking compared with traditional education or team-based learning in nursing and clinical student populations](pbl-improves-critical-thinking-versus-traditional-teaching.md) — related

@@ -44,8 +44,9 @@ Forty-two primary schools in Oxfordshire were paired and one of each pair was ra
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Dialogic Teaching showed a small gain in Year 5 science, and no reliable difference in English or maths](dialogic-teaching-two-months-english-science-one-month-maths.md) — the general claim this finding bears on, with the studies behind it
 - [Pupils eligible for free school meals scored higher in science in Thinking, Doing, Talking Science schools than in control schools (0.38), a less secure finding](tdts-fsm-pupils-five-months-progress.md) — related
 - [Thinking, Doing, Talking Science raised science scores for pupils with lower (0.30) and higher (0.22) starting scores, with no test of whether the two effects differ](tdts-larger-effect-low-prior-attainment.md) — related
 - [Pupils in Thinking, Doing, Talking Science schools tended to report more positive attitudes to science and practical work than pupils in control schools](tdts-positive-attitudes-to-science.md) — related

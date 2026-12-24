@@ -43,8 +43,9 @@ Grounded-theory analysis of 12 in-depth interviews with EWAPS participants, foll
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review of teacher collaboration finds that productive norms take time to develop and that critical inquiry needs trust](plc-norms-three-categories-trust-prerequisite.md) — the general claim this finding bears on, with the studies behind it
 - [Closed membership restricted by invitation, together with inclusive social activities, was credited by participants with building a friendly collaborative atmosphere that extends beyond the meetings](closed-membership-social-activities-atmosphere-cme.md) — a narrower finding that bears on this claim
 - [District teams reported that meeting the same peers across many convenings built trust and made it easier to give and receive critiques of one another's plans](repeated-convenings-trust-enables-critique.md) — related
 - [Organizational culture, communication and motivational efforts are identified as organizational behaviour factors in department chair performance improvement](dc-organizational-culture-communication-motivation.md) — related

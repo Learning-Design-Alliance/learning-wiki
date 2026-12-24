@@ -66,6 +66,8 @@ Problems in the article itself, found on checking this page against it: src_001.
 
 ## Related Claims
 
+- [Learning-outcome effects of open- versus closed-book generative tasks are mixed](open-closed-book-outcome-effects-mixed.md) — the general claim this finding bears on, with the studies behind it
+
 - [Cheat sheet type was not significantly associated with exam performance on either exam, though a moderate non-significant trend favoured self-created sheets on the final](cheatsheet-type-no-significant-performance-difference.md) — the general claim this finding bears on, with the studies behind it
 
 - [Retrieval practice improves long-term retention](retrieval-practice-improves-retention.md) — the general claim this finding bears on, with the studies behind it

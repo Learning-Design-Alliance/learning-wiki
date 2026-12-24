@@ -21,6 +21,42 @@
         [
           "redundant-text-no-effect-posterior-probability-lesson",
           "~"
+        ],
+        [
+          "ai-mode-outperformed-ait-mode-music-theory",
+          "+"
+        ],
+        [
+          "gn-mode-significantly-outperforms-gt-and-gtn-modes",
+          "+"
+        ],
+        [
+          "modality-redundancy-mixed-for-video",
+          "~"
+        ],
+        [
+          "modal-codal-redundancy-opposing-effects-construction-learning",
+          "~"
+        ],
+        [
+          "no-modality-redundancy-knowledge-gain-dyslexia",
+          "-"
+        ],
+        [
+          "redundancy-spatial-contiguity-negative-effects",
+          "-"
+        ],
+        [
+          "redundancy-effect-comprehension-mobile-learning",
+          "+"
+        ],
+        [
+          "no-interaction-learning-approach-treatment-mode",
+          "+"
+        ],
+        [
+          "expertise-reversal-redundancy-retention",
+          "~"
         ]
       ]
     },
@@ -79,6 +115,14 @@
         [
           "bimodal-captioned-input-improves-segmentation",
           "+"
+        ],
+        [
+          "ai-mode-outperformed-ait-mode-music-theory",
+          "+"
+        ],
+        [
+          "redundant-onscreen-text-spoken-tutoring-dialog-nonsignificant",
+          "~"
         ]
       ]
     },
@@ -232,6 +276,210 @@
         ],
         [
           "audience-prior-knowledge-determines-information-density",
+          "+"
+        ],
+        [
+          "high-prior-knowledge-learners-benefit-from-low-assistance",
+          "+"
+        ],
+        [
+          "expertise-reversal-redundancy-retention",
+          "+"
+        ],
+        [
+          "year6-auditory-only-transfer-advantage-magnetism",
+          "+"
+        ],
+        [
+          "no-expertise-reversal-context",
+          "-"
+        ],
+        [
+          "ivr-signaling-prior-knowledge-cognitive-load-interaction",
+          "+"
+        ],
+        [
+          "full-width-spaces-stronger-facilitation-low-proficiency-readers",
+          "~"
+        ],
+        [
+          "ivr-signaling-interaction-null-motivation-performance",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "modality-effect-narration-over-text",
+      "question": "Should the words be spoken or printed?",
+      "members": [
+        [
+          "modality-principle-mayer-2008",
+          "+"
+        ],
+        [
+          "modality-effect-within-subjects-d073",
+          "+"
+        ],
+        [
+          "modality-effect-holds-middle-school-electricity",
+          "+"
+        ],
+        [
+          "voice-media-outperform-picture-text-overall",
+          "+"
+        ],
+        [
+          "modality-effect-moderated-by-pacing",
+          "~"
+        ],
+        [
+          "modality-effect-field-of-study-moderator",
+          "~"
+        ],
+        [
+          "modality-effect-stronger-in-virtual-reality",
+          "~"
+        ],
+        [
+          "spoken-versus-signaled-written-null",
+          "~"
+        ],
+        [
+          "design-principles-improve-cognitive-load-management",
+          "+"
+        ],
+        [
+          "modality-effect-audiovisual-superiority",
+          "+"
+        ],
+        [
+          "modality-effect-larger-dynamic-than-static-pictures",
+          "~"
+        ],
+        [
+          "modality-effect-reversal-complex-spoken-text",
+          "~"
+        ],
+        [
+          "vr-reverse-modality-effect-recall",
+          "-"
+        ],
+        [
+          "narration-beats-on-screen-text-exp1",
+          "+"
+        ],
+        [
+          "modality-effect-persists-sequential-exp2",
+          "+"
+        ],
+        [
+          "ai-mode-outperformed-ti-mode-music-theory",
+          "+"
+        ],
+        [
+          "gn-mode-significantly-outperforms-gt-and-gtn-modes",
+          "+"
+        ],
+        [
+          "modality-redundancy-mixed-for-video",
+          "~"
+        ],
+        [
+          "vr-reverse-modality-effect-comprehension",
+          "-"
+        ],
+        [
+          "no-modality-redundancy-knowledge-gain-dyslexia",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "split-attention-effect-degrades-learning",
+      "question": "Should words sit next to, and arrive with, the picture they describe?",
+      "members": [
+        [
+          "contiguity-spatial-temporal-large-learning-benefits",
+          "+"
+        ],
+        [
+          "integration-of-related-elements-large-mean-effect",
+          "+"
+        ],
+        [
+          "contiguity-principles-mayer-2008",
+          "+"
+        ],
+        [
+          "temporal-contiguity-lower-cognitive-load",
+          "+"
+        ],
+        [
+          "element-interactivity-moderates-contiguity-effect",
+          "~"
+        ],
+        [
+          "static-dynamic-presentation-no-moderation",
+          "~"
+        ],
+        [
+          "spatial-temporal-contiguity-equivalent-magnitudes",
+          "~"
+        ],
+        [
+          "testing-format-moderates-contiguity-effect",
+          "~"
+        ],
+        [
+          "expertise-reversal-split-attention-redundancy-review",
+          "~"
+        ],
+        [
+          "annotations-not-proximity-drive-illustration-benefit",
+          "~"
+        ],
+        [
+          "illustration-integration-effect-stronger-for-low-experience-learners",
+          "~"
+        ],
+        [
+          "load-effects-vanish-low-element-interactivity",
+          "~"
+        ],
+        [
+          "integrated-text-beats-separated-text-exp1",
+          "+"
+        ],
+        [
+          "concurrent-outperforms-large-bites-multimedia",
+          "+"
+        ],
+        [
+          "small-bites-equivalent-to-concurrent-multimedia",
+          "~"
+        ],
+        [
+          "mayer-anderson-1992-concurrent-problem-solving-pumps",
+          "+"
+        ],
+        [
+          "temporal-contiguity-effects-exp2",
+          "-"
+        ],
+        [
+          "integration-no-benefit-redundant-sources-exp2",
+          "~"
+        ],
+        [
+          "redundancy-spatial-contiguity-negative-effects",
+          "-"
+        ],
+        [
+          "signalling-integrated-pictures-and-pedagogical-agents-probably-improve-learning",
+          "~"
+        ],
+        [
+          "synced-audio-visual-presentation-better-learning",
           "+"
         ]
       ]

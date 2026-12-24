@@ -43,8 +43,9 @@ Observational analysis of sensor-derived participation in seven laboratory secti
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Deliberation produces a substantial gender gap in voice and authority](deliberation-substantial-gender-gap-voice-authority.md) — the general claim this finding bears on, with the studies behind it
 - [Self-formed laboratory groups show demographic homogeneity varying by section: a physics-major section split by gender while a teacher-major section formed heterogeneous groups](lab-group-composition-demographic-variation.md) — related
 - [Major declaration is strongly gendered: around 80% of computer science and physics and astronomy majors are men, and 32% of men versus 11% of women declare an engineering major](gendered-major-declaration-engineering-cs-physics.md) — related
 - [After controlling for preinstruction scores, course level, and major, gender significantly predicts postinstruction E-CLASS scores only for first-year students and only for non-physics majors](eclass-ancova-gender-predictor-fy-nonphysics-only.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "LLM grading performance relative to human graders is mixed: comparable in 12 reviewed cases, worse in 11, with the strongest alignment on short, straightforward tasks"
-description: "LLM grading performance relative to human graders is mixed: comparable in 12 reviewed cases, worse in 11, with the strongest alignment on short, straightforward tasks"
+title: "In a review of 42 studies, generative AI graded comparably to humans in 12 comparisons and worse in 11"
+description: "In a review of 42 studies, generative AI graded comparably to humans in 12 comparisons and worse in 11"
 id: llm-grading-mixed-against-human-raters
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 3
 ---
 
-# LLM grading performance relative to human graders is mixed: comparable in 12 reviewed cases, worse in 11, with the strongest alignment on short, straightforward tasks
+# In a review of 42 studies, generative AI graded comparably to humans in 12 comparisons and worse in 11
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q3`
@@ -46,13 +46,13 @@ The review's synthesis of 42 empirical studies reports the tally of grading comp
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Can a language model score learners' written constructed responses as a trained human marker would, and on which tasks?* This table gathers the studies behind this claim and the 16 narrower claims that bear on it: **12 distinct studies** (5 design, 3 associational, 2 review, 1 causal, 1 qualitative), `q1`–`q3`, 0 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Can a language model score learners' written constructed responses as a trained human marker would, and on which tasks?* This table gathers the studies behind this claim and the 26 narrower claims that bear on it: **22 distinct studies** (8 design, 7 associational, 3 review, 2 causal, 1 qualitative, 1 quant-synthesis), `q1`–`q3`, 0 of 22 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Marcin Jukiewicz and Michał Wyrwa 2026](https://doi.org/10.3390/app16020680) | q2 / q3 · review · r3 | i? | this claim; [Prompt quality and detailed scoring rubrics significantly influence the accuracy and consi](prompt-rubric-quality-drives-llm-grading.md) (qualifies); [Newer LLM generations such as GPT-4 generally outperform GPT-3.5 in short-answer grading a](gpt4-advantage-uneven-across-tasks.md) (qualifies) |
 | [Jerin George Mathew 2026](https://doi.org/10.48550/arxiv.2603.23714) | q2 · associational · r2 | i? | [Out-of-the-box LLMs agree with human essay grades far less than human raters agree with ea](llm-essay-scoring-weak-human-agreement.md) (supports); [LLMs overrate short underdeveloped essays and over-penalize minor language errors in well-](llm-overrate-short-essays-overpenalize-errors.md) (supports); [Different LLMs rely on different subsets of rubric traits when assigning essay scores](llms-weight-rubric-traits-differently.md) (supports) |
-| [Marcin Jukiewicz 2025](https://doi.org/10.48550/arxiv.2509.26483) | q2 · design · r2 | i? | [Even the best LLM grader reaches only moderate agreement with human teachers, below the th](llm-grading-moderate-human-agreement-icc.md) (supports) |
+| Jukiewicz 2025 | q2 · associational · r2 | i? | [Even the best LLM reaches only moderate agreement with human teacher grades (claude-haiku-](moderate-human-ai-grading-agreement.md) (supports) |
 | [Habibullah 2026](https://doi.org/10.48550/arxiv.2609.29333) | q2 · causal · r2 | i? | [Six closed-model configurations grade at or below the human inter-grader floor of 2.61/35 ](closed-llm-graders-below-human-floor.md) (qualifies) |
 | [Pecuchova 2025](https://doi.org/10.1007/s40593-025-00517-2) | q2 · design · r2 | i? | [Claude3 and PaLM2 show substantial agreement but fall short on identifying failing grades](claude3-palm2-substantial-agreement-failing-grades.md) (qualifies) |
 | [Jan Cvengros and Gerd Kortemeyer 2026](https://doi.org/10.1007/s44163-026-01606-4) | q2 · design · r2 | i? | [AI-assigned total scores on a handwritten chemistry exam align strongly with TA-assigned t](ai-total-scores-align-with-ta-grades-chemistry-exam.md) (qualifies) |
@@ -62,6 +62,16 @@ The review's synthesis of 42 empirical studies reports the tally of grading comp
 | [Markus S. Feser & Paul L. Tschisgale 2026](https://doi.org/10.48550/arxiv.2607.28210) | q2 · associational · r2 | i? | [Lower linguistic quality of physics explanations went with higher odds that AI-based scori](ai-scoring-underestimates-linguistically-weak-physics-explanations.md) (supports) |
 | [Long DY 2026](https://doi.org/10.3389/feduc.2025.1648661) | q2 · review · r2 | i? | [In one reviewed study, GPT-4 automated essay scoring showed score inflation, with AI–human](gpt4-essay-score-inflation.md) (supports) |
 | [floden](https://doi.org/10.51388/20.500.12265/293) | q2 · associational · r? | i? | [ChatGPT's exam scores were within 10% of human grades 70% of the time in a study of AI-bas](chatgpt-grading-within-10-percent-human.md) (qualifies) |
+| [Wuan Shuen Yap 2025](https://doi.org/10.3352/jeehp.2025.22.20) | q2 · design · r2 | i? | [GPT-4 makes score calculation errors when grading exam answers, most often on a dosage cal](gpt-4-score-calculation-errors-highest-on-dosage-item.md) (qualifies) |
+| [Reza Farzi 2026](https://doi.org/10.18192/olbij.v15i1.7773) | q2 · associational · r1 | i? | [ChatGPT-3.5 feedback on EAP argumentative essays aligns closely with human instructor scor](chatgpt-feedback-aligns-with-human-scoring-but-weak-on-rhetorical-structure.md) (supports) |
+| Michael Hardy 2026 | q2 · quant-synthesis · r2 | i? | [Meaning-dependent (reading) short-answer items reliably lower LLM agreement with human rat](meaning-dependence-lowers-llm-scoring-agreement.md) (supports) |
+| [Gao Xiaoxing 2026](https://doi.org/10.2196/95578) | q3 · associational · r2 | i? | [LLM-generated total scores showed moderate agreement with faculty ratings of VSP history-t](llm-vsp-scoring-moderate-agreement-faculty.md) (supports) |
+| [Akhund 2026](https://doi.org/10.1080/10872981.2026.2684837) | q3 · associational · r2 | i? | [LLM-generated scores on multimodal OSPE items correlate strongly with human scores in rank](llm-ospe-rank-agreement-paradox.md) (supports) |
+| [Marcos Abreu 2026](https://doi.org/10.1088/1361-6552/ae8110) | q2 · design · r2 | i? | [AI-generated scores show weak agreement with instructor grading of physics lab reports (ρ ](ai-batch-grading-weak-agreement-instructor-scores.md) (qualifies) |
+| [Curi 2026](https://doi.org/10.48550/arxiv.2609.05143) | q2 · design · r2 | i? | [LLM-based scoring of Spanish argumentative writing achieves 60–80% per-item accuracy, slig](llm-scoring-spanish-writing-60-80-accuracy-below-human-agreement.md) (supports) |
+| [Zhang Wenjia (Stella) 2026](https://doi.org/10.2196/92826) | q2 · review · r3 | i? | [Agreement between AI-generated competency scores and human ratings was mixed across studie](ai-ssp-score-agreement-with-human-ratings-mixed.md) (supports) |
+| [Zhongzhou Chen and Tong Wan 2024](https://doi.org/10.1119/perc.2024.pr.chen) | q2 · design · r2 | i? | [Scaffolded COT prompting brings GPT-3.5 grading agreement with human raters to 70%-80%, co](scaffolded-cot-human-level-agreement-gpt35-grading.md) (qualifies) |
+| [Funayama 2025](https://doi.org/10.1007/s40593-025-00474-w) | q2 · causal · r2 | i? | [Cross-prompt finetuning of a pre-finetuned 8B LLM on 50 instances per prompt achieves aver](cross-prompt-finetuning-8b-human-level.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -85,7 +95,7 @@ The review's synthesis of 42 empirical studies reports the tally of grading comp
 - [Newer LLM generations do not consistently agree better with human essay graders](no-consistent-generational-improvement-llm-grading.md) — related
 - [LLMs overrate short underdeveloped essays and over-penalize minor language errors in well-developed essays](llm-overrate-short-essays-overpenalize-errors.md) — related
 - [Claude3 and PaLM2 show substantial agreement but fall short on identifying failing grades](claude3-palm2-substantial-agreement-failing-grades.md) — related
-- [Even the best LLM grader reaches only moderate agreement with human teachers, below the threshold for good reliability](llm-grading-moderate-human-agreement-icc.md) — related
+- [Even the best LLM grader reaches only moderate agreement with human teachers, below the threshold for good reliability](moderate-human-ai-grading-agreement.md) — related
 - [Pooling Repeated LLM Grades Does Not Improve Agreement on Short Answers](pooling-repeated-llm-grades-does-not-improve-agreement.md) — a narrower finding that bears on this claim
 - [ChatGPT 3.5 grading with the best prompt was significantly lower than official IELTS examiner grades, indicating systematic bias in absolute grading](llm-grades-significantly-lower-than-examiners.md) — a narrower finding that bears on this claim
 - [LLMs show discoverability bias: they accurately identify only high-quality open-ended biology responses and miss nuanced misconceptions](llm-discoverability-bias-open-ended-biology-assessment.md) — a narrower finding that bears on this claim

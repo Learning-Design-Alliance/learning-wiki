@@ -85,7 +85,7 @@ A narrative review of the classroom formative assessment literature, the source 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does adjusting instruction to evidence of learners' thinking gathered during teaching raise achievement over teaching the plan unchanged?* This table gathers the studies behind this claim and the 19 narrower claims that bear on it: **21 distinct studies** (5 causal, 4 qualitative, 3 quant-synthesis, 3 review, 3 design, 2 associational, 1 theoretical), `q1`–`q3`, 5 of 21 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does adjusting instruction to evidence of learners' thinking gathered during teaching raise achievement over teaching the plan unchanged?* This table gathers the studies behind this claim and the 32 narrower claims that bear on it: **34 distinct studies** (15 causal, 4 quant-synthesis, 4 review, 4 qualitative, 3 design, 2 theoretical, 2 associational), `q1`–`q3`, 10 of 34 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -110,6 +110,19 @@ A narrative review of the classroom formative assessment literature, the source 
 | Miller 2013 | q2 · design · r2 | i? | [Students attributed improved understanding to the discussion process of the implementation](learning-attributed-to-process-not-technology.md) (qualifies) |
 | [polling-1](https://doi.org/10.1145/3785651.3831486) | q2 · design · r2 | i? | [Attendees correctly identified AI-generated images in 82% of polling responses, and pollin](polling-image-identification-82-percent.md) (qualifies) |
 | [Janis 2025](https://doi.org/10.69772/jes.8.3.1) | q1 · design · r3 | i? | [In a case analysis, probing instructor feedback with required revise-and-resubmit moved on](probing-feedback-revise-resubmit-evidence.md) (qualifies) |
+| [Pinar Karaman 2021](https://doi.org/10.21449/ijate.870300) | q3 · quant-synthesis · r2 | i2 | [Formative assessment interventions have a significant positive effect on student learning ](formative-assessment-positive-effect-turkey-meta-analysis.md) (supports) |
+| [Ozan 2018](https://doi.org/10.12738/estp.2018.1.0216) | q2 · causal · r2 | i2 | [A fifth-grade class taught social studies with formative assessment for 28 weeks scored hi](formative-assessment-increased-achievement-fifth-grade-social-studies.md) (supports) |
+| [Yi 2012](https://doi.org/10.5539/elt.v5n2p27) | q2 · causal · r1 | i? | [Formative evaluation raised adult ESL learners' achievement scores over one semester while](formative-evaluation-raises-adult-esl-achievement.md) (supports) |
+| Apthorp 2016 | q2 · review · r? | i? | [Prior reviews of formative assessment effectiveness report widely different estimates, ran](formative-assessment-effect-estimates-vary-across-reviews.md) (qualifies) |
+| [Offerdahl E. G. 2018](https://doi.org/10.1187/cbe.18-02-0029) | q2 · theoretical · r3 | i? | [Prior reviews of formative assessment effectiveness report widely different estimates, ran](formative-assessment-effect-estimates-vary-across-reviews.md) (qualifies) |
+| [Rakoczy 2019](https://doi.org/10.1016/j.learninstruc.2018.01.004) | q3 · causal · r2 | i? | [The formative assessment intervention did not improve mathematics learning progress relati](fa-intervention-no-achievement-effect.md) (counts against) |
+| Cavalluzzo 2013 | q3 · causal · r2 | i? | [After one year of training school teams to analyse student data together, fourth and fifth](using-data-no-year1-math-achievement-effect.md) (counts against) |
+| [François Molin 2021](https://doi.org/10.1016/j.compedu.2021.104339) | q3 · causal · r2 | i? | [Teacher feedback alone during polling-based formative assessment positively affects learni](teacher-feedback-polling-improves-learning-gains.md) (supports) |
+| Laura B. Lang 2014 | q3 · causal · r2 | i1 | [First graders in schools given formative assessment tasks, rubrics and weekly teacher team](mfas-grade1-student-effect-024.md) (supports); [Kindergartners in schools given formative assessment tasks, rubrics and weekly teacher tea](mfas-kindergarten-student-effect-020.md) (supports) |
+| Kramer 2022 | q3 · causal · r2 | i1 | [PARLO raised ninth-grade end-of-course algebra and geometry test scores by a statistically](parlo-0-33-sd-algebra-geometry-achievement.md) (supports) |
+| Konstantopoulos 2015 | q3 · causal · r2 | i0 | [In grades 3-8, schools randomly given online interim assessments scored about 0.16 to 0.20](acuity-grades-3-8-significant-math-effects-uniform.md) (supports) |
+| [Decristan 2015](https://doi.org/10.3102/0002831215596412) | q3 · causal · r2 | i? | [Curriculum-embedded formative assessment raises third-grade students' science understandin](efa-raises-third-grade-science-understanding.md) (supports) |
+| [Mária Ganajová 2021](https://doi.org/10.33225/jbse/21.20.204) | q2 · causal · r2 | i? | [Upper-secondary classes taught with formative assessment classroom techniques (FACTs) scor](facts-improve-inquiry-skills-teacher-centred.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -144,7 +157,7 @@ Boundary conditions matter. Gains depend on the *use* of assessment information 
 - [Retrieval practice improves long-term retention.](retrieval-practice-improves-retention.md) — low-stakes quizzing is a common formative assessment vehicle
 - [Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](peer-assessment-improves-performance.md) — peer assessment operationalizes formative assessment at scale
 - [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](sel-programs-improve-behavior-and-achievement.md) — related
-- [Project-based learning improves achievement](project-based-learning-improves-achievement.md) — related
+- [Project-based learning raises achievement on average in a meta-analysis and slightly in one large US trial, but a large English trial found no reliable effect](project-based-learning-improves-achievement.md) — related
 - [Reading and writing abilities share substantial overlap, supporting teaching writing based on reading](reading-writing-abilities-overlap.md) — related
 - [High-stakes testing accountability is pervasive in American K-12 schooling while its efficacy remains contested](high-stakes-testing-pervasive-efficacy-contested.md) — related
 - [Incorporating the ACT into high-stakes accountability has not, by itself, produced instructional practices teaching more high-level skills](act-accountability-alone-insufficient-for-rigor.md) — related

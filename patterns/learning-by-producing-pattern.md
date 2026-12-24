@@ -30,7 +30,7 @@ sources:
 # Learning by Producing (multimedia production as learning)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 36 claims (24 for, 11 mixed, 1 against) · 47 studies (21 causal, 10 quant-synthesis, 6 design, 4 theoretical, 3 qualitative, 2 review, 1 associational), `q1`–`q4` · 16 of 47 report an effect size · 25 claims rest on one study
+> **Evidence** · 38 claims (26 for, 11 mixed, 1 against) · 49 studies (22 causal, 11 quant-synthesis, 6 design, 4 theoretical, 3 qualitative, 2 review, 1 associational), `q1`–`q4` · 18 of 49 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 
@@ -122,6 +122,9 @@ Do not rank these against one another: their comparators (traditional instructio
 
 - *Does building a representation of the content teach more than studying one that is provided?* [Learner-constructed graphic organizers are not shown to outperform provided ones: the one direct test, with college readers, favoured provided organizers on transfer](../claims/learner-constructed-graphic-organizers-outperform-provided.md) [~M]
 - *Does writing or presenting for a real reader beyond the teacher-as-grader improve the product?* [Authentic Audiences Improve Student Work](../claims/authentic-audiences-improve-student-work.md) [+M]
+- *Do students learn more in lessons built on digital stories or media they make than in ordinary lessons?* [Students taught with digital stories scored higher on achievement measures than students taught with other methods, by an average of 0.75 standard deviations across 45 studies](../claims/digital-story-high-positive-effect-academic-achievement.md) [+M]
+- *Are students more engaged or motivated when they make digital media than in ordinary lessons or written work?* [Grade 7 EFL learners in an online digital storytelling class reported higher behavioral, emotional and cognitive engagement than a class given conventional instruction](../claims/odst-engagement-dimensions-gains.md) [+W]
+- *Do students run into trouble with time, tools or choosing a topic when they make media to learn?* [Students reported difficulties with time management, material access, and indecision over subject and material selection during SGLM](../claims/sglm-difficulties-time-material-indecision.md) [+W]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->

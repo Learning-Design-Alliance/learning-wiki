@@ -43,8 +43,9 @@ Random-effects meta-analysis of 6 studies (n=345) comparing blended learning (mL
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](blended-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Blended learning outperforms traditional learning for postintervention skill acquisition (pooled SMD=1.06, low-quality evidence)](blended-learning-beats-traditional-skills-smd-1-06.md) — related
 - [mLearning modestly improves postintervention attitudes (self-confidence) versus traditional learning (pooled SMD=0.51, low-quality evidence)](mlearning-improves-attitudes-smd-0-51.md) — related
 - [mLearning outperforms traditional learning for postintervention knowledge in health professions education (pooled SMD=0.43, low-quality evidence)](mlearning-beats-traditional-knowledge-smd-0-43.md) — related

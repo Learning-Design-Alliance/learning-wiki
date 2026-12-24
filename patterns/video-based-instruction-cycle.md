@@ -14,7 +14,7 @@ grain_size: lesson
 # Video-Based Instruction Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 31 claims (17 for, 12 mixed, 2 against) · 31 studies (22 causal, 3 review, 2 associational, 2 qualitative, 2 design), `q1`–`q3` · 7 of 31 report an effect size · 30 claims rest on one study
+> **Evidence** · 33 claims (19 for, 12 mixed, 2 against) · 32 studies (22 causal, 3 review, 2 associational, 2 qualitative, 2 design, 1 quant-synthesis), `q1`–`q3` · 8 of 32 report an effect size · 32 claims rest on one study
 
 ## Description and scope
 
@@ -103,6 +103,13 @@ Ask for three facts when the brief omits them: **what the video is for** (a conc
 | Learners are hearing-impaired adolescents (`classroom`) | Specify captions and the discussion format locally (for example captions on and a signed or written discussion option) and check the choices with learners; a video-guided intervention raised self-reported school engagement at post-test in one trial, but the claim does not say which features did the work. Add a delayed engagement check | [Video-guided intervention raises self-reported school engagement](../claims/video-guided-intervention-improves-school-engagement-hearing-impaired.md) [+W]; delayed check is an untested proposal |
 | Stakes are high, or the goal is to show learning | Rely on an individual question or product answered alone, not ratings or talk | [Video raised judgments of learning, not recognition](../claims/video-instructions-raise-jol-not-learning-exp1.md) [-M] |
 | Large class where whole-class discussion would take too long | Use pair talk or written responses and sample a few for the share | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does learning from video beat the lesson, text or slides it replaces?* [Replacing existing teaching with video produces small improvements in student learning in higher education (g = 0.28)](../claims/video-replacement-small-learning-benefit.md) [+M]
+- *Do questions or prompts built into a video lesson improve learning over only watching it?* [Questions interpolated between video lecture segments improve subsequent test performance and reduce mind wandering](../claims/interpolated-questions-improve-video-learning.md) [+M]
 
 ## Elements and limits
 

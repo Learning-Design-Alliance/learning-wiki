@@ -61,8 +61,9 @@ Authors' check on the post-training year: transfusions were spread evenly across
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Simulation-based CRM training may translate to improved patient outcomes, including decreased mortality, based on a small number of studies](simulation-crm-training-patient-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Diagnosed postpartum hemorrhage incidence, based on visual estimation of blood loss, did not change significantly after training](pph-visual-estimate-unchanged.md) — related
 - [The transfusion-rate reduction remains significant in logistic regression controlling for cesarean section, transfers, maternal age, FGM/C and induced labor](transfusion-reduction-adjusted-regression.md) — a narrower finding that bears on this claim
 - [Multidisciplinary obstetric simulation team training with human factors components is associated with reduced maternal mortality and obstetric adverse outcomes](obstetric-simulation-team-training-outcomes-review.md) — a broader claim this one bears on

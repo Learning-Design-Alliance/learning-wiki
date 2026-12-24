@@ -41,6 +41,18 @@ A mixed treatment comparison meta-analysis of 21 studies (22,622 examinees) pool
 
 > "Mixed treatment comparison pooled estimates revealed significantly higher pass rates with Angoff (OR: 7.48; 95% CI: 3.24–17.28) and norm-referenced mean–2SD methods (OR: 1.79; 95% CI: 1.10–2.91)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does the method used to set a pass mark change how many learners pass?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **3 distinct studies** (1 quant-synthesis, 1 review, 1 associational), `q2`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Kannan 2025](https://doi.org/10.1186/s12909-025-08300-6) | q2 / q3 · quant-synthesis · r2 | i? | this claim; [Mastery Angoff produces the highest cut scores and lowest pass rates among Angoff variants](mastery-angoff-highest-cut-scores.md) (qualifies) |
+| [Lin Galvin Sim Siang 2026](https://doi.org/10.1186/s12903-026-08195-9) | q2 · review · r2 | i? | [The Angoff method produced lower cut-off scores and higher pass rates than Cohen and Hofst](angoff-lower-cutoffs-higher-pass-rates.md) (supports); [Angoff-derived cut-off scores exceeded the arbitrary 60% fixed passing mark, with one stud](angoff-cutoffs-exceed-fixed-60-benchmark.md) (counts against); [The Borderline Regression method produced higher OSCE pass rates than Angoff methods (97.5](borderline-regression-higher-pass-rates-than-angoff-osce.md) (qualifies) |
+| [Shaban Sami 2026](https://doi.org/10.1186/s12909-026-10414-4) | q2 · associational · r2 | i? | [Across 44 MCQ examinations, Cohen cutoffs closely agree with Angoff cutoffs, with a small ](cohen-cutoffs-agree-angoff-overall.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

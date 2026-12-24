@@ -62,7 +62,8 @@ Experiment 2's mixed-effects ANOVA likewise found no significant main effect of 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Encoding variability across varied example contexts produces decontextualization supporting transfer (review reports DiVesta and Peverly)](encoding-variability-decontextualization-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Retrieval practice takes more learning time than worked examples, and variability slows improvement during practice](retrieval-practice-time-cost-and-slower-varied-learning.md) — related
 - [Without initial instruction, varied retrieval practice matches varied worked examples and beats repeated retrieval practice for generalization](varied-retrieval-practice-matches-varied-worked-examples.md) — related

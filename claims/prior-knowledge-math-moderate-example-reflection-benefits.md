@@ -81,14 +81,15 @@ Using a median split on the math assessment in Experiment 1a, "participants who 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Worked-example guidance becomes less effective as learner expertise increases.](worked-examples-less-effective-with-expertise.md) — the general claim this finding bears on, with the studies behind it
 - [Reflection Questions After Examples Improve Learning](reflection-questions-after-examples-improve-learning.md)
 - Elaborated Examples Beat Case Examples
 - [When students got feedback on their answers, strategy-reflection questions asking why the expert acted produced better learning than case-reflection questions asking what the expert did, especially for low-knowledge students](why-questions-beat-what-questions.md) — related
 - [Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them](structured-discussion-methods-improve-comprehension.md) — a broader claim this one bears on
 - [Elaborative interrogation improved true/false test performance in an introductory biology course context](elaborative-interrogation-biology-course-context.md) — related
-- [Elaborative Interrogation Improves Learning](elaborative-interrogation-improves-learning.md) — a broader claim this one bears on
+- [Asking learners why a stated fact is true helps memory in some studies but not others, and evidence from classrooms is limited](elaborative-interrogation-improves-learning.md) — a broader claim this one bears on
 - [Prompting learners to self-explain, one generative strategy, improves learning by a moderate average amount; other generative activities are not tested by the evidence recorded here](generative-processing-improves-learning.md) — a broader claim this one bears on
 - [The number of reflection questions a student answered correctly predicted posttest performance and recall of the examples](question-answering-quality-predicts-learning.md) — related
 - [Case examples yielded the largest percentage of remembered propositions, but the authors interpret that remembering more of an example did not translate into better problem solving](case-example-recall-not-translated-to-problem-solving.md) — related

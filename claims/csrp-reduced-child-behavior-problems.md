@@ -62,8 +62,9 @@ Second teacher-report outcome from the same trial: treatment children showed "si
 
 ## Discussion
 
-
 ## Related Claims
+
+- [SEL programs reduce conduct problems and emotional distress by small amounts](sel-programs-reduce-behavior-problems-distress.md) — the general claim this finding bears on, with the studies behind it
 - [The CSRP classroom intervention produced significantly more emotionally and behaviorally supportive classroom environments in treatment-assigned Head Start sites than in control-assigned sites](csrp-improved-classroom-emotional-behavioral-support.md) — related
 - [CSRP improved low-income children's executive function and pre-academic skills from fall to spring of the Head Start year, with effect sizes ranging from .34 to .63](csrp-improved-executive-function-and-preacademic-skills.md) — related
 - [The CSRP intervention improved low-income preschoolers' attention/impulse control and executive function from fall to spring of the Head Start year, but not effortful control](csrp-improved-attention-impulse-control-and-ef-not-ec.md) — related

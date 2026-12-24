@@ -41,8 +41,11 @@ In the linear mixed model with FCn as reference, the FCS × time interaction was
 
 ## Discussion
 
-
 ## Related Claims
+
+- [SRL scaffolds in computer-based learning environments produce a medium, significantly positive effect on academic performance (ES = 0.438)](srl-scaffolds-positive-effect-academic-performance.md) — the general claim this finding bears on, with the studies behind it
+
+- [In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning outcomes in online and blended environments](srl-interventions-moderate-effect-online-blended.md) — the general claim this finding bears on, with the studies behind it
 - [In a large controlled K-12 mathematics study, flipped classroom with instructional videos but no self-regulation support did not significantly improve learning gains over traditional teaching](fcn-vs-tt-no-significant-learning-gain.md) — related
 - [SRL support modules (progress dashboard and reflection prompts) in a flipped unit produced higher SRL skills, engagement, and learning performance than control](yoon-2021-srl-modules-fc-benefits.md) — related
 - [Flipped classroom and lecture-based teaching showed no significant difference in learning scores](fc-vs-lbt-no-learning-difference.md) — related

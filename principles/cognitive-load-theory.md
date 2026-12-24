@@ -32,7 +32,7 @@ sources:
 # Cognitive Load Theory
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 81 claims (38 for, 41 mixed, 2 against) · 98 studies (57 causal, 19 review, 14 theoretical, 6 quant-synthesis, 2 qualitative), `q1`–`q4` · 26 of 98 report an effect size · 59 claims rest on one study
+> **Evidence** · 83 claims (38 for, 43 mixed, 2 against) · 101 studies (58 causal, 20 review, 14 theoretical, 6 quant-synthesis, 2 qualitative, 1 associational), `q1`–`q4` · 26 of 101 report an effect size · 60 claims rest on one study
 
 ## Conditional relationship
 
@@ -104,6 +104,10 @@ Each question below links a general claim that gathers the studies behind it int
 - Should the same words be given both spoken and written, or other duplicate material be added? [On-screen text that duplicates the narration of a diagram can hurt learning, but spoken–written redundancy is not harmful on average and helps over spoken-only presentation in some conditions](../claims/redundancy-hurts-learning.md) [~S]: 7 distinct studies.
 - For whom: does support that helps novices stop helping as task-specific expertise grows? [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](../claims/expertise-reversal-effect.md) [~S]: 13 distinct studies.
 - Should component knowledge come before the whole task? [Pretraining learners on a system's key parts and terms before the main lesson improved knowledge and real-world transfer in one VR experiment, and is reported second-hand to improve learning in multimedia studies](../claims/pretraining-improves-transfer.md) [~S]: 3 distinct studies.
+- *Do worked examples stop helping, or start to hurt, once learners know the topic?* [Worked-example guidance becomes less effective as learner expertise increases.](../claims/worked-examples-less-effective-with-expertise.md) [+M]
+- *Do learners who report less extraneous load, or designs that lower it, actually learn more?* [Higher extraneous cognitive load predicted lower post-test scores after controlling for prior knowledge](../claims/extraneous-load-predicts-lower-post-test.md) [~W]
+- *Does tracing or gesturing while studying help learners, and does it lighten cognitive load?* [The authors of a narrative review conclude that tracing while studying benefits retention, comprehension and transfer, though cognitive-load hypotheses were not confirmed in all studies](../claims/tracing-review-consistent-benefits-mixed-load.md) [~W]
+- *Does teaching in virtual reality load learners more than video, a screen or an ordinary lesson?* [VR induces higher extraneous cognitive load than video, and extraneous load is negatively associated with self-efficacy](../claims/vr-higher-extraneous-cognitive-load-than-video.md) [+M]
 
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-01 (maintainer's decision): claims this page cited before the 2026-10-01 rewrite, which kept only claims whose sources it had re-read. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
@@ -318,8 +322,8 @@ The pattern is especially useful when material is conceptually dense or when nov
 ### Claims
 #### Supporting
 - [Example–problem sequences reduce cognitive load and improve learning outcomes](../claims/worked-example-problem-sequences.md) [+M]
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M]
-- [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](../claims/part-task-practice-reduces-load-for-novices.md) [+M]
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [+M]
+- [Learners new to a complex task tend to rate its load or complexity lower when they study its parts before the whole, with mixed results on tests](../claims/part-task-practice-reduces-load-for-novices.md) [+M]
 #### Contradicting
 
 - [Worked examples can become redundant or counterproductive for advanced learners.](../claims/worked-examples-less-effective-with-expertise.md) [+M]

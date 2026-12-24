@@ -54,4 +54,4 @@ Cost analysis from the faces task with ninety 8-year-olds in three language grou
 - [Bilingually educated high-school students show smaller switching costs (greater cognitive flexibility) than regularly educated peers](bilingual-education-smaller-switching-costs.md) — related
 - [No bilingual advantage in executive control or working memory in Experiment 2](no-bilingual-advantage-executive-control.md) — reports the opposite
 - [Bilingual children show advantages on EF measures compared to monolingual peers](bilingual-advantage-ef-preschoolers.md) — related
-- [Research comparing bilingual and monolingual people gives mixed evidence of a general cognitive advantage but more consistent evidence of greater metalinguistic awareness](bilingual-cognitive-advantage-mixed-evidence.md) — related
+- [Studies comparing bilingual and monolingual people mostly report associations rather than effects of bilingualism, and any benefit of learning a foreign language at school for other subjects is only tentative](bilingual-cognitive-advantage-mixed-evidence.md) — related

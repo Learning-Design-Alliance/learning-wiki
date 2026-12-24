@@ -45,6 +45,8 @@ Quasi-experiment with two groups of 25 students from intact classes, not randoml
 Problems in the article itself, found on checking this page against it: The article itself prints 'only two students (12%)', but 2 of 25 is 8%; the d values (4.28, 4.62) follow from 2t/√df rather than from the printed means and SDs (about 3.6 and 4.5).
 
 ## Related Claims
+
+- [Written feedback focused on two uses of English articles has a large positive effect on second-language writers' article accuracy about a month later](focused-feedback-large-beneficial-long-term-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Written corrective feedback with an oral metalinguistic tutorial significantly improves Arabic EFL learners' preposition accuracy on an immediate post-test](wcf-improves-preposition-accuracy-immediate-posttest.md) — related
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) — a broader claim this one bears on
 - [All four written CF types, including metalinguistic code CF, outperformed the control group on the delayed posttest of explicit L2 knowledge two weeks later.](cf-type-explicit-long-term-benefits.md) — related

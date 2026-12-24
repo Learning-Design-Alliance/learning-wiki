@@ -45,6 +45,8 @@ Quasi-experimental intervention study of 79 Saudi sixth-grade EFL learners (expe
 Problems in the article itself, found on checking this page against it: The printed partial eta squared values are not the group effect the text says they are: in Table 2 the "group" row is a group-by-pre-tests interaction identical to the Corrected Model. The printed means and SDs also imply a larger between-group sum of squares (about 1,050 for retelling) than the whole model is given (774), so the MANCOVA table cannot be right.
 
 ## Related Claims
+
+- [Students taught with digital stories scored higher on achievement measures than students taught with other methods, by an average of 0.75 standard deviations across 45 studies](digital-story-high-positive-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Saudi young EFL learners taught with talking story books scored higher on reading-based spelling skills than a control group taught traditionally](talking-story-books-spelling-skills.md) — a narrower finding that bears on this claim
 - [Saudi young EFL learners taught with talking story books scored higher on reading-based phonics skills than a control group taught traditionally](talking-story-books-phonics-skills.md) — a narrower finding that bears on this claim
 - [Saudi young EFL learners taught with talking story books scored higher on true-false questions about the stories than a control group taught traditionally](talking-story-books-understanding-true-false.md) — a narrower finding that bears on this claim

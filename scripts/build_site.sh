@@ -16,6 +16,7 @@ ln -s ../CLAUDE.md docs/CLAUDE.md
 ln -s ../evidence.md docs/evidence.md
 ln -s ../checks.md docs/checks.md
 ln -s ../pooled-estimates.md docs/pooled-estimates.md
+ln -s ../disagreements.md docs/disagreements.md
 mkdocs build ${1:-}
 python3 scripts/build_longtail.py --site site
 if [ -z "${SKIP_SEARCH:-}" ]; then

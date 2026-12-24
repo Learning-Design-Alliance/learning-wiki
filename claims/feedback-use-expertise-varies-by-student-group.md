@@ -41,8 +41,9 @@ Thematic analysis of interviews with 27 students in six attendance-by-achievemen
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Coded feedback quality was the only significant predictor of feedback uptake, while perceived source, recognition accuracy and perceptions were unrelated to uptake](feedback-quality-only-predictor-of-uptake.md) — the general claim this finding bears on, with the studies behind it
 - [High-attendance, high-achieving students made good use of tutor feedback to explain automated feedback that was difficult to understand](hh-group-tutor-feedback-explains-automatic-feedback.md) — possibly the same claim (merge candidate)
 - [CPS skill profiles of 166 students fell into three groups and yielded five distinguishable pair compositions among the 83 working dyads](cps-pair-compositions-from-social-cognitive-profiles.md) — related
 - [High-then-high guidance produced stronger understanding of CVS than low-then-low guidance in third graders, including on a 5-month post-test](hh-guidance-beats-ll-cvs-children.md) — related

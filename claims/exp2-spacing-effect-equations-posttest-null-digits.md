@@ -81,8 +81,9 @@ In the same Experiment 2 ANOVA, the memorized-digits measure showed "no signific
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one laboratory word-recall experiment, presenting words in a few long clusters gave no detectable advantage over massing them](distributed-beats-clustered-and-massed.md) — the general claim this finding bears on, with the studies behind it
 - [In Experiment 1, spaced practice led to higher working memory test scores and higher fraction-addition post-test scores than massed practice](exp1-spaced-beats-massed-wm-and-posttest.md) — related
 - [Distributed practice aids digit memorization, but massed practice is preferred for new and short mazes, indicating a boundary condition on the spacing effect](distributed-vs-massed-practice-boundary-1921.md) — related
 - [Spacing mathematics practice across weeks raised Year 7 students' test scores a month later and made their score predictions more accurate than massed practice](spaced-math-practice-raises-scores-and-calibration.md) — related

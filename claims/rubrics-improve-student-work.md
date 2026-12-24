@@ -66,7 +66,7 @@ Two hundred and eighteen third-year pre-service teachers were assigned to design
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does giving learners the criteria, and having them apply them to their own or peers' work, improve the work?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **8 distinct studies** (5 causal, 2 quant-synthesis, 1 review), `q2`–`q4`, 1 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does giving learners the criteria, and having them apply them to their own or peers' work, improve the work?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **13 distinct studies** (8 causal, 3 quant-synthesis, 2 review), `q2`–`q4`, 3 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -78,6 +78,11 @@ Two hundred and eighteen third-year pre-service teachers were assigned to design
 | [Yan et al. 2022](https://doi.org/10.1016/j.edurev.2022.100484) | q4 · quant-synthesis · r2 | i? | [Structured criteria in peer assessment are not shown to improve its effect on academic per](peer-assessment-structured-criteria-improve-learning.md) (qualifies) |
 | [Gielen & De Wever 2015](https://doi.org/10.1016/j.compedu.2015.07.012) | q3 · causal · r2 | i? | [Structured criteria in peer assessment are not shown to improve its effect on academic per](peer-assessment-structured-criteria-improve-learning.md) (qualifies) |
 | [Ying Zhan 2025](https://doi.org/10.1007/s10734-025-01588-9) | q2 · review · r2 | i? | [Students are typically passive users of assessment rubrics in authentic assessment designs](aa-students-passive-users-of-rubrics.md) (qualifies) |
+| [Panadero 2023](https://doi.org/10.1007/s10648-023-09823-4) | q3 · quant-synthesis · r2 | i2; i? | [Using rubrics has a positive, moderate effect on students' academic performance (corrected](rubrics-moderate-positive-effect-academic-performance.md) (supports) |
+| [Gadbail Amol Ramchandra 2026](https://doi.org/10.1186/s12909-026-09218-3) | q3 · review · r3 | i? | [Rubric use was associated with better student performance and skill acquisition in ten of ](rubrics-boost-student-performance-skill-acquisition.md) (supports) |
+| [E. Yerushalmi 2008](https://doi.org/10.1063/1.3021272) | q2 · causal · r1 | i? | [The self-diagnosis treatment produced no significant difference in presentation scores on ](self-diagnosis-no-presentation-score-effect.md) (counts against) |
+| Turgut 2015 | q2 · causal · r1 | i? | [EFL students trained to use a rubric as an instructional tool outperformed control student](rubric-instruction-improves-efl-writing-performance.md) (supports) |
+| [Chen Marie Fung Ying 2026](https://doi.org/10.1186/s12903-026-08667-y) | q3 · causal · r2 | i3 | [Dental students given a structured rubric scored much higher on a crown preparation marked](rubric-assessment-higher-crown-preparation-total-scores.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -107,11 +112,11 @@ Two further open questions for the evidence base: (1) durability — most rubric
 
 - [Students who accessed exemplar examination answers on the LMS achieved higher grades than those who did not](lms-exemplar-access-associated-with-higher-grades.md) — the general claim this finding bears on, with the studies behind it
 
-- [Self Assessment Accuracy Is Low Without Training](self-assessment-accuracy-is-low-without-training.md) — the general claim this finding bears on, with the studies behind it
+- [Students' self-assessments vary widely in accuracy, and studying modeled examples of self-assessment makes them more accurate](self-assessment-accuracy-is-low-without-training.md) — the general claim this finding bears on, with the studies behind it
 
-- [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
 
-- [Self Assessment Improves Self Regulated Learning](self-assessment-improves-self-regulated-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Self-assessment has a small and inconsistent effect on self-regulated learning, and a larger one on self-efficacy](self-assessment-improves-self-regulated-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [Assessment for learning improves achievement.](assessment-for-learning-improves-achievement.md) — rubrics are a core tool for making assessment formative
 - [Clear structure improves learning.](clear-structure-improves-learning.md) — rubrics are one way of making task structure and expectations explicit

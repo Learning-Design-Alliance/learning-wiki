@@ -42,7 +42,7 @@ In the cognitive treatment, learners were shown timelines of situations (e.g. tr
 ## Claims
 
 - [CG-based instruction's gains continued increasing between the immediate and delayed posttest while traditional-instruction gains were only maintained](../claims/cg-gains-kept-increasing-delayed-posttest.md) [+W]
-- [CG-based form-focused instruction is at least moderately effective in fostering mostly explicit grammatical knowledge of the English present tense/progressive](../claims/cg-instruction-effective-explicit-grammar-knowledge.md) [+W]
+- [Cognitive-grammar-based instruction raised Polish senior high school students' mostly explicit knowledge of the English present simple and progressive, but the traditionally taught group gained more by the first posttest](../claims/cg-instruction-effective-explicit-grammar-knowledge.md) [+W]
 - [The three groups did not differ significantly on the pretest, supporting attribution of later differences to treatment](../claims/pretest-no-group-difference-anova.md) [+W]
 
 ## Related Patterns

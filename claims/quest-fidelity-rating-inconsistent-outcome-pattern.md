@@ -43,7 +43,8 @@ On-treatment analysis of 931 observations using lesson-observation fidelity rati
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a meta-analysis of secondary-school SEL programmes, duration, insight building, practice and whole-staff involvement are associated with larger effects](sel-effects-moderators-implementation-delivery.md) — the general claim this finding bears on, with the studies behind it
 - [One evaluation suggests personalized learning works better where schools implement it more fully; another found no clear relationship](personalized-learning-effects-vary-with-fidelity.md) — related
 - [Teachers implemented the PACT components with generally high fidelity, and PACT elements appeared only at low rates in comparison classrooms](pact-implementation-fidelity-high-limited-bau-contamination.md) — related

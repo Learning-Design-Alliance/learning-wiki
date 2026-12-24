@@ -46,6 +46,8 @@ Results overview comparing yearly attendance growth in schools strong (one stand
 
 ## Related Claims
 
+- [In a study of 12 Chicago elementary schools, those with high relational trust are more likely to show marked gains in student learning than those with weak trust](relational-trust-predicts-learning-gains-chicago-elementary.md) — the general claim this finding bears on, with the studies behind it
+
 - [5Essentials Survey measures predict school improvement in elementary and high schools, but not all measures relate to all outcomes](5essentials-measures-positively-associated-improvement.md) — the general claim this finding bears on, with the studies behind it
 
 - [Elementary schools strong in three or more of the five essential supports were ten times more likely to substantially improve student math and reading scores (attributed to Bryk et al., 2010)](schools-strong-three-plus-supports-ten-times-more-likely-improve.md) — the general claim this finding bears on, with the studies behind it

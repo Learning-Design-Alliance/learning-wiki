@@ -59,8 +59,11 @@ Games-Howell post-hoc comparisons following the omnibus test; the article report
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Integrated instruction significantly improves content knowledge of taught science and social studies material (g = 0.89), but not on standardized knowledge measures](integrated-instruction-content-knowledge-g-089.md) — the general claim this finding bears on, with the studies behind it
+
+- [Project-based learning raises achievement on average in a meta-analysis and slightly in one large US trial, but a large English trial found no reliable effect](project-based-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Among the five instructional groups, the experimental Biochemistry–Pharmacy Group D showed the highest mean mathematical performance, while control Groups A and B clustered lowest](group-d-highest-mean-performance-controls-lowest.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [A four-stage STEAM model for cycloidal curves produced significantly better post-test results than traditional frontal teaching in engineering mathematics](mann-whitney-experimental-outperformed-control-cycloidal-curves.md) — related

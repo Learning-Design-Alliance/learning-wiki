@@ -44,5 +44,5 @@ Class-level (between-class) Pearson correlations among class means from 72 class
 
 ## Related Claims
 - [In everyday German eighth-grade mathematics classrooms, more frequent everyday digital tool use is associated with lower post-test mathematics achievement, controlling for prior achievement](everyday-digital-tool-use-negative-achievement-association.md) — related
-- [Perceived instructional quality (classroom management, cognitive activation, student support) is positively associated with mathematics post-test achievement in everyday classrooms](instructional-quality-positive-achievement-everyday-classrooms.md) — related
+- [Students who rated classroom management, cognitive activation or student support higher scored higher in mathematics, but between classes the association was not significant for classroom management](instructional-quality-positive-achievement-everyday-classrooms.md) — related
 - [At the class level, instructional quality does not significantly moderate the relationship between digital tool use frequency and mathematics achievement](no-class-level-moderation-instructional-quality-digital-tool-use.md) — related

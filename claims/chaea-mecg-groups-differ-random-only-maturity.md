@@ -41,6 +41,7 @@ Same paired real-classroom experiment, CHAEA arm: paired t-tests on the Navarro 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A recent study showed no difference in undergraduate biology lab performance between maximally heterogeneous groups and randomly assigned groups.](no-difference-heterogeneous-vs-random-biology-lab.md) — the general claim this finding bears on, with the studies behind it
 - [Master's students rated teams formed by a learning-patterns (LML) grouping algorithm better than randomly formed teams on 4 of 6 scales of how the team worked](lml-mecg-groups-outperform-random-four-scales.md) — related

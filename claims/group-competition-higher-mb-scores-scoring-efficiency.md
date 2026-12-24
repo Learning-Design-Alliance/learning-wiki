@@ -43,8 +43,9 @@ Randomized controlled trial of 60 robotic-naive undergraduates assigned to indep
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Single noncollaborative, noncompetitive play shows the largest learning effects, significantly larger than single competitive play](single-noncompetitive-play-largest-media-effects.md) — the general claim this finding bears on, with the studies behind it
 - [By the end of the study the competition group completed tasks significantly faster than the independent-training group, though overall completion times did not differ significantly](competition-faster-task-completion-end.md) — related
 - [On the harder Thread-the-Rings-1 task the competition group ended with significantly higher scores, but its scoring-efficiency advantage was only slight and not statistically significant](tr-end-scores-higher-efficiency-not-significant.md) — related
 - [Competition training produced significantly better arm-movement work habits, though the workspace-range clutch-pedal parameter itself showed no group difference](competition-better-arm-movement-habits.md) — related

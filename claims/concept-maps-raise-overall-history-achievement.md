@@ -45,6 +45,8 @@ Post-test ANCOVA of overall achievement (multiple-choice and structured question
 Problems in the article itself, found on checking this page against it: The effects are implausibly large: overall post-test means of 36.22 (SD 4.30) and 19.79 (SD 4.54) out of 50 after six weeks, over 3 SD apart. School and method cannot be separated.
 
 ## Related Claims
+
+- [Concept mapping has a moderate overall positive effect on science achievement for elementary and secondary students (g = 0.776)](concept-maps-moderate-overall-science-achievement-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Concept map teaching significantly raised Form Two students' interest in learning History compared with conventional teaching](concept-maps-raise-interest-in-history.md) — related
 - [Form Two students taught History with concept maps scored higher on structured questions than students taught conventionally at another school](concept-maps-raise-structured-question-history-scores.md) — a narrower finding that bears on this claim
 - [Scheffe post-hoc comparisons ranked concept mapping highest, followed by cooperative learning, then conventional teaching, with all pairwise differences significant](scheffe-posthoc-concept-mapping-highest-trigonometry.md) — related

@@ -62,8 +62,9 @@ Upper-division developmental biology study relating question difficulty (Bloom's
 
 ## Discussion
 
-
 ## Related Claims
+
+- [HOCS clicker questions during learning improve performance on LOCS exam questions more than LOCS clicker questions do](hocs-clickers-improve-locs-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Combining peer discussion with instructor explanation yields larger learning gains than peer discussion alone](pi-instructor-explanation-adds-gains.md) — related
 - [A flipped section with active learning answered more questions correctly than a flipped section with minimal discussion at all three Bloom difficulty levels, with the widest gaps on medium and difficult questions](active-learning-gains-across-bloom-difficulty-levels.md) — related
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — related

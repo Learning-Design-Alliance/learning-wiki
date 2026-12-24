@@ -63,8 +63,9 @@ Section 5.5 conditional result from the traceability analysis of chat logs and t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The X1-X2-X3 structure made GenAI use visible and assessable as part of the assessed performance itself](x123-made-ai-use-visible-assessable.md) — the general claim this finding bears on, with the studies behind it
 - [In an advanced astrophysics laboratory, students framed a constrained GenAI tutor through five principal functions: interface interpreter, warrant organiser, report scaffold, unstable authority and resource whose traces may appear in downstream reports](genai-five-functions-advanced-lab.md) — a broader claim this one bears on
 - [AstroTutor functioned as an interface interpreter when students used it to understand Observation Planner fields, and planner quantities were translated into observing constraints in downstream reports](genai-interface-interpreter-planner.md) — related
 - [In unguided GenAI collaboration, ethnic minority preparatory students’ strategy talk co-occurred with passive sharing and uncritical acceptance, forming a plan-and-paste loop](unguided-strategy-talk-plan-and-paste-loop.md) — related

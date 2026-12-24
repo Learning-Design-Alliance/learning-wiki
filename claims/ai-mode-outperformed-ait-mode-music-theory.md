@@ -44,8 +44,9 @@ ANCOVA post hoc pairwise comparison with pre-test covariate among the three trea
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adding on-screen text that repeats the narration of a visualization can impair learning, though results are mixed, while written text added to narration alone helped in most studies](redundancy-principle.md) — the general claim this finding bears on, with the studies behind it
 - [The omnibus ANCOVA showed a statistically significant difference in post-test scores among the three presentation-mode groups](ancova-omnibus-significant-post-test-groups.md) — related
 - [There was no significant difference in music theory post-test scores between pupils using the text-and-image (TI) mode and the audio-image-text (AIT) mode](ti-vs-ait-no-significant-difference.md) — related
 - [On-screen text that duplicates the narration of a diagram can hurt learning, but spoken–written redundancy is not harmful on average and helps over spoken-only presentation in some conditions](redundancy-hurts-learning.md) — a broader claim this one bears on

@@ -18,7 +18,7 @@ sources:
 # Experience with Languaging Activities (ELAs) guided by a sequence of experience-based questions
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 16 claims (9 for, 7 mixed) · 31 studies (16 causal, 7 review, 6 quant-synthesis, 1 associational, 1 design), `q1`–`q4` · 12 of 31 report an effect size · 6 claims rest on one study
+> **Evidence** · 18 claims (11 for, 7 mixed) · 32 studies (16 causal, 7 review, 6 quant-synthesis, 2 design, 1 associational), `q1`–`q4` · 12 of 32 report an effect size · 8 claims rest on one study
 
 ## Description and scope
 
@@ -111,7 +111,10 @@ Do not claim the four-question routine improves learning over reading or discuss
 ## The evidence by question
 
 - *Do task-specific reflection prompts produce better learning or reflection than an open invitation to write?* [Reflective Practice Improves Outcomes When Structured](../claims/reflective-practice-improves-outcomes-when-structured.md) [+S]
-- *Does writing about content during instruction improve learning of that content, compared with instruction without the writing?* [Writing To Learn Improves Understanding](../claims/writing-to-learn-improves-understanding.md) [+S]
+- *Does writing about content during instruction improve learning of that content, compared with instruction without the writing?* [Writing about content during instruction gives a small gain in achievement over conventional teaching](../claims/writing-to-learn-improves-understanding.md) [+S]
+- *Does learning from an experience the learner acts in improve outcomes over being told the same content?* [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](../claims/experiential-learning-engagement-skills-ethical-reasoning.md) [+W]
+- *Do questions or prompts built into a video lesson improve learning over only watching it?* [Questions interpolated between video lecture segments improve subsequent test performance and reduce mind wandering](../claims/interpolated-questions-improve-video-learning.md) [+W]
+- *Does an activity that surfaces prior knowledge before instruction improve learning compared with starting directly?* [Advance organizers aided learning in a 1980 meta-analysis, but activating prior topic knowledge did not improve primary pupils' text comprehension in one experiment](../claims/activation-improves-learning.md) [~S]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -128,7 +131,7 @@ The old page cited no claims. These were read for this rewrite and bear on parts
 - [A 1970 teacher self-analysis programme asserts, without reporting data, that questions referring to direct, concrete experiences are the most effective stimulators of pupil thinking](../claims/direct-experience-questions-stimulate-thinking.md) [+W] — a 1970 early-childhood programme document (`q1`, design) asserting this without data; it agrees with the routine's starting point and tests nothing.
 - [Question prompts improve learning](../claims/question-prompts-improve-learning.md) [~M] — two syntheses: higher-order adjunct questions generalised to related material more than factual ones, and factual pre-questions could depress learning of unquestioned content. Bears on how the four questions are worded; not tested on this routine.
 - [Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them](../claims/structured-discussion-methods-improve-comprehension.md) [~M] — bears on running the steps as discussion: more talk is not the active ingredient.
-- [Metacognitive prompts improve learning](../claims/metacognitive-prompts-improve-learning.md) [+S] — used above only for the self-paced online row; computer-based environments, read from abstracts.
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](../claims/metacognitive-prompts-improve-learning.md) [+S] — used above only for the self-paced online row; computer-based environments, read from abstracts.
 
 ## Illustrative design instance and observation record
 
@@ -145,7 +148,7 @@ This pattern is scoped to a short question routine applied to an experience or t
 ## Claims
 
 - [In studies one essay cites, students given guiding questions while watching a video scored higher on a later test, and students who could control movement through a video learned more and were more satisfied](../claims/guiding-questions-and-video-control-improve-learning.md) [+W]
-- [Post-test MCT mean scores were higher for the two ELA groups (35.53 and 32.79) than for the two CTM groups (25.83 and 24.98)](../claims/ela-post-test-mct-means-higher.md) [+W]
+- [Post-test MCT mean scores were higher for the two ELA groups (35.53 and 32.79) than for the two CTM groups (25.83 and 24.98)](../claims/ela-higher-mathematical-creativity-than-ctm.md) [+W]
 - [In a voluntary mobile mathematics service, the number of questions answered was only very slightly correlated with Grade 10 attainment (r = 0.13) and with the shift in attainment from Grade 9 (r = 0.10)](../claims/weak-correlation-questions-attainment-shift.md) [~W]
 - [Two classes of Egyptian fifth graders scored higher on life skills measures and a learning strategies questionnaire after an eight-week English programme using stories and songs](../claims/within-group-pre-post-gains-life-skills-strategies.md) [~W]
 

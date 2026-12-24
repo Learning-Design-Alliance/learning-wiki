@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "AI and peer feedback differed in complementary ways: AI gave general, rubric-driven, actionable feedback while peers gave more specific, contextual feedback"
-description: "AI and peer feedback differed in complementary ways: AI gave general, rubric-driven, actionable feedback while peers gave more specific, contextual feedback"
+title: "In one study, students often described AI feedback as generic and peer feedback as more specific, contextual and supportive"
+description: "In one study, students often described AI feedback as generic and peer feedback as more specific, contextual and supportive"
 id: ai-and-peer-feedback-complementary
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: "?"
 ---
 
-# AI and peer feedback differed in complementary ways: AI gave general, rubric-driven, actionable feedback while peers gave more specific, contextual feedback
+# In one study, students often described AI feedback as generic and peer feedback as more specific, contextual and supportive
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
@@ -59,6 +59,19 @@ Sperber, Lisa; MacArthur, Marit; Minnillo, Sophia; Stillman, Nicholas; Whithaus,
 Qualitative coding of student reflections; students trusted peers more because of contextual knowledge, and valued peers as an authentic audience (16% of reflections) and for emotional support and relationships.
 
 > "some students found greater value in peer feedback because their peers understood the assignment, course context, and subject matter more deeply than AI (15% of reflections “Understands Assignment/Context”)"
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*How does feedback from peers differ from feedback from an AI tool?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **4 distinct studies** (2 qualitative, 1 design, 1 associational), `q2`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Sperber 2025](https://doi.org/10.1016/j.compcom.2025.102921) | q2 · design · r2 | i? | this claim |
+| [Li 2026](https://doi.org/10.14742/ajet.11467) | q2 · qualitative · r? | i? | [Students perceived peer group feedback as contextually rich but sometimes subjective, and ](student-perceptions-human-contextual-ai-objective-structured.md) (supports); [In the first assessment stage, students rated peer group and ChatGPT-4o feedback as simila](stage1-no-significant-difference-peer-ai-feedback-quality.md) (qualifies) |
+| [MacArthur M 2025](https://doi.org/10.3389/fcomm.2025.1615752) | q2 · qualitative · r2 | i? | [Thematic coding of student reflections shows peers seen as understanding context and AI fe](pairr-reflections-show-critical-interrogation-of-ai-feedback.md) (supports) |
+| [Banihashem 2024](https://doi.org/10.1186/s41239-024-00455-4) | q2 · associational · r2 | i1 | [Peers outperformed ChatGPT in identifying problems within essays](peers-better-problem-identification-feedback.md) (supports); [ChatGPT produced more descriptive feedback than peers on argumentative essays](chatgpt-more-descriptive-feedback-than-peers.md) (qualifies) |
+<!-- synthesis:end -->
 
 ## Discussion
 

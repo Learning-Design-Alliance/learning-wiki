@@ -66,5 +66,5 @@ Review-reported study (Castel et al.): football experts who studied animal names
 ## Related Claims
 - [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](seductive-details-effect.md) — a broader claim this one bears on
 - [Adding relevant pictures or graphics to text improves learning from it, with a small pooled effect on reading comprehension, though whether dual coding explains the benefit is disputed](dual-coding-improves-learning.md) — related
-- [The relevance and level of students' knowledge moderates activation effectiveness: mobilizing irrelevant information impaired comprehension, while open-ended mobilization benefited students with lower topic knowledge more](knowledge-relevance-and-level-moderate-activation-effects.md) — possibly the same claim (merge candidate)
+- [A review citing one study reports that open-ended mobilization lets students activate loosely connected concepts freely, while perspective taking activates one particular schema](knowledge-relevance-and-level-moderate-activation-effects.md) — possibly the same claim (merge candidate)
 - [An irrelevance prompt eliminates the recall cost of seductive details, supporting the diversion explanation](irrelevance-prompt-eliminates-seductive-details-recall-cost.md) — related

@@ -62,11 +62,12 @@ The 2 (Instruction Condition) by 2 (Test Phases) ANOVA on high-element interacti
 
 ## Discussion
 
-
 ## Learner Variables
 - [Working Memory](../learner-variables/working-memory.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Pretraining learners on a system's key parts and terms before the main lesson improved knowledge and real-world transfer in one VR experiment, and is reported second-hand to improve learning in multimedia studies](pretraining-improves-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Exp1 High Element Interactivity Superiority](exp1-high-element-interactivity-superiority.md)
 - [Isolated-interacting elements instruction yielded higher instructional efficiency for novices (Experiment 1)](exp1-instructional-efficiency-advantage.md) — related
 - [Novices in the isolated-interacting elements condition rated mental load lower across both phases (Experiment 1)](exp1-reduced-mental-load-novices.md) — related

@@ -43,10 +43,11 @@ Narrative review subsection on case studies and effectiveness of differentiated 
 
 ## Discussion
 
-
 ## Learner Variables
 - [General Cognitive Ability](../learner-variables/general-cognitive-ability.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Students in the Level 1 and 2 programs scored somewhat higher in academic performance than controls (d = 0.38), with negligible differences in autonomy and personal growth](gift-combined-experimental-vs-control.md) — the general claim this finding bears on, with the studies behind it
 - [Within-class heterogeneity in achievement or interest did not predict later outcomes, but differentiated instruction was more strongly associated with achievement and interest in more heterogeneous German classes, not in mathematics](heterogeneity-null-differentiated-instruction-german-interaction.md) — related
 - [Effectiveness of differentiation-based gifted provision is highly contingent on local conditions, producing significant variability in outcomes](differentiation-model-local-contingency.md) — related

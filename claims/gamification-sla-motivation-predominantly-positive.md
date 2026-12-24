@@ -43,8 +43,9 @@ Meta-analysis of 15 empirical studies of gamification in SLA higher education pu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a review's highest-rated studies, all seven that addressed it found that gamification improves intrinsic motivation](gamification-improves-intrinsic-motivation-review.md) — the general claim this finding bears on, with the studies behind it
 - [Studies of gamification in university second-language courses mostly report better motivation and engagement, but few confirm a link to learning outcomes](gamification-sla-learning-motivation-no-confirmed-correlation.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
 - [Students in gamified mathematics classes report somewhat higher motivation than students taught traditionally in secondary and higher education (g = .383), in mostly quasi-experimental studies](gamification-motivation-mathematics-meta-effect.md) — a broader claim this one bears on

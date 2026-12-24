@@ -44,8 +44,9 @@ Survey studies reviewed by the author report high endorsement: Dekker et al. fou
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Belief in learning styles remains near-universal among educators, with pre-service teachers believing more than qualified teachers](educator-belief-learning-styles-persists.md) — the general claim this finding bears on, with the studies behind it
 - [Some neuroscience knowledge does not protect against neuromyth endorsement](neuroscience-knowledge-not-protective.md) — related
 - [Belief in the meshing hypothesis does not necessarily translate into classroom practice](belief-versus-practice-meshing.md) — related
 - [Abundant non-peer-reviewed literature appears to endorse the meshing hypothesis without testing it](eric-literature-appears-to-endorse-meshing.md) — related

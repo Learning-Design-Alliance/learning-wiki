@@ -43,8 +43,9 @@ A 5-point Likert-scale survey of the moderated AI-generated feedback completed b
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Generative AI-generated hints can be as effective as human-generated hints for mathematics performance, but ensuring accuracy requires validation procedures that discard a substantial share of generated hints](genai-hints-effective-but-require-validation.md) — the general claim this finding bears on, with the studies behind it
 - [Students rate LLM-generated response-level feedback favourably, with clarity and perceived accuracy highest and actionability and usefulness lowest](llm-response-feedback-clarity-accuracy-highest-actionability-usefulness-lowest.md) — related
 - [Sixty percent of AI-generated feedback files required no modification before release, but eight of twenty required amendments including four major corrections](ai-feedback-sixty-percent-no-modification-four-major-errors.md) — related
 - [Under blind conditions, students rated GenAI feedback more positively than tutor-generated feedback, with a statistically significant difference only on Genuineness favouring GenAI](genai-feedback-rated-higher-genuineness-blind.md) — related

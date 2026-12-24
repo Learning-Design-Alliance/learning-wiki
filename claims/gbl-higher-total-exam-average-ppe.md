@@ -45,6 +45,8 @@ Prospective quasi-experimental study in which 233 PPE II pharmacy students self-
 Problems in the article itself, found on checking this page against it: The questionnaire was given only to the game-based group, yet the ROC curve is described as comparing that group with traditional learners; the article does not explain where the comparison scores came from.
 
 ## Related Claims
+
+- [Individually played serious games with objective knowledge assessment outperform traditional learning for health professions knowledge, with moderate-to-large effect sizes](serious-gaming-knowledge-superior-traditional-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Game-based learners scored significantly higher than traditional learners on all four competency-based domain averages of the course exam](gbl-higher-competency-domain-averages.md) — related
 - [Higher motivation to engage in GBL, measured by the ALMAS, is associated with and prognostic of higher attainment of learning outcomes among game-based learners](almas-motivation-predicts-attainment.md) — related
 - [Nursing students who used the digital game-based study guide scored significantly higher on post-intervention practical skills than control students](game-based-study-guide-higher-practical-skills.md) — related

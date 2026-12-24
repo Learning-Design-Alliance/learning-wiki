@@ -43,8 +43,9 @@ Synthesis comparison of efficacy trials using research-staff coaches against the
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a meta-analysis of secondary-school SEL programmes, duration, insight building, practice and whole-staff involvement are associated with larger effects](sel-effects-moderators-implementation-delivery.md) — the general claim this finding bears on, with the studies behind it
 - [In the FSN national effectiveness trial (Sumi et al., 2013), effect sizes were smaller, ranging from 0.21 to 0.67](fsn-rct2-effectiveness-smaller-effects.md) — a narrower finding that bears on this claim
 - [In the FSN elementary efficacy RCT (Walker et al., 2009), effect sizes ranged from 0.44 to 0.87 with all intervention-control differences significant](fsn-rct1-efficacy-effect-sizes.md) — related
 - [FSN's impact was more robust in the school setting than in the home setting across all five RCTs](fsn-school-versus-home-impact.md) — reports the opposite

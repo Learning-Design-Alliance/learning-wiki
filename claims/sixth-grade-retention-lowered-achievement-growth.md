@@ -43,8 +43,9 @@ Regression-discontinuity-style comparisons around the sixth-grade cutoff and a s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Chicago students who were promoted made larger achievement gains than retained students with a similar propensity for retention, in almost all grades, with third grade the notable exception](retention-associated-smaller-gains-than-promotion-chicago.md) — the general claim this finding bears on, with the studies behind it
 - [Mid-year promotions after retention neither helped nor harmed students' tested achievement in basic skills](mid-year-promotions-no-achievement-effect.md) — related
 - [Retained third and sixth graders were placed in special education at about three times the rate of comparable low-achieving students](retention-increases-special-education-placement.md) — related
 - [Neither promotion nor retention significantly closed the achievement gap of low-achieving students close to the cutoff, and the lowest achievers deteriorated further](retention-social-promotion-no-gap-closing.md) — related

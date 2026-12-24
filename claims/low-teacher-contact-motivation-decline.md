@@ -62,8 +62,9 @@ Same regression model. High contact (several times per week or almost every day)
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Positive teacher–student relationships are associated with greater student engagement and, more weakly, with achievement](teacher-student-relationships-improve-engagement.md) — the general claim this finding bears on, with the studies behind it
 - [Pandemic schooling produced negative average effects on first-grade students' intrinsic value and self-concept in reading and writing, but not in math](covid-grade1-motivation-decline-language.md) — related
 - [High teacher–student contact during pandemic school closures was associated with higher math achievement compared with regular schooling](high-teacher-contact-higher-math-achievement.md) — related
 - [Low teacher–student contact combined with low family SES amplified negative motivational effects during pandemic closures](low-contact-ses-motivation-interaction.md) — a narrower finding that bears on this claim

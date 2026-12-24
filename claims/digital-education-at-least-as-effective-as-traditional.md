@@ -52,4 +52,4 @@ A narrative review assertion in the Discussion, attributed by the article to pri
 - [Healthcare professionals report higher satisfaction with digital education than with traditional learning for guideline training](digital-education-guidelines-satisfaction.md) — related
 - [Digital education on clinical practice guidelines improves healthcare professionals' knowledge more than no intervention (pooled SMD 0.85)](digital-education-guidelines-knowledge-vs-no-intervention.md) — related
 - [Evidence on practice and behavior change after digital education for smoking cessation is mixed](mixed-behavior-change-digital-education-smoking-cessation.md) — related
-- [Virtual patient simulations are at least as effective as traditional education for knowledge outcomes (pooled SMD=0.11)](vp-vs-traditional-knowledge-smd-011.md) — a narrower finding that bears on this claim
+- [Virtual patient simulations are at least as effective as traditional education for knowledge outcomes (pooled SMD=0.11)](vp-traditional-knowledge-no-difference.md) — a narrower finding that bears on this claim

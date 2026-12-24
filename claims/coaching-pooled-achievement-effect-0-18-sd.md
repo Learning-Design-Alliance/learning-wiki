@@ -123,7 +123,7 @@ Thirty schools in Kampala and Wakiso, Uganda, were randomly assigned to usual te
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does coaching or sustained professional development raise the achievement of the teachers' students?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **8 distinct studies** (4 causal, 3 review, 1 quant-synthesis), `q2`–`q4`, 5 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does coaching or sustained professional development raise the achievement of the teachers' students?* This table gathers the studies behind this claim and the 18 narrower claims that bear on it: **17 distinct studies** (11 causal, 4 review, 2 quant-synthesis), `q2`–`q4`, 10 of 17 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -134,7 +134,16 @@ Thirty schools in Kampala and Wakiso, Uganda, were randomly assigned to usual te
 | Tina Ehsanipour & Florencia Gomez Zaccarelli 2017 | q3 · review · r2 | i? | [A practitioner review reports a meta-analysis of causal coaching studies as finding positi](coaching-meta-analysis-positive-effects-instruction-achievement.md) (supports) |
 | [Philip Oreopoulos 2024](https://doi.org/10.3386/w32388) | q3 · causal · r2 | i0 | [Weekly coaching of teachers in using computer-assisted learning raised grade 3-6 math scor](cal-teacher-coaching-itt-math-gains-012-022-sd.md) (supports) |
 | [Darling-Hammond 2017](https://doi.org/10.54300/122.311) | q2 / q4 · review · r2 | i? | [Coaching and expert support appeared in 30 of 35 studies, with coached classrooms showing ](pd-coaching-expert-support-gains.md) (supports) |
-| Gall 1994 | q2 · review · r2 | i? | [Experimental staff development programs mostly raised student achievement relative to cont](experimental-staff-development-raises-student-achievement.md) (supports) |
+| Gall 1994 | q2 · review · r2 | i? | [Experimental staff development programs mostly raised student achievement relative to cont](experimental-staff-development-raises-student-achievement.md) (supports); [Widely implemented staff development (Madeline Hunter's ITIP) lacks empirical evidence of ](itip-lacks-empirical-evidence-achievement.md) (counts against) |
+| McCray 2013 | q2 · causal · r2 | i? | [Preschool and kindergarten children whose teachers had a year of early math workshops, cla](emc-pd-children-three-months-additional-growth.md) (supports) |
+| Parkinson 2015 | q3 · causal · r2 | i0 | [Literacy coaching and professional development for teachers raised kindergartners' letter-](cli-improves-kindergarten-letter-word-reading.md) (qualifies); [No reliable difference in first graders' reading achievement was detected after two years ](cli-no-first-grade-achievement-impact.md) (counts against) |
+| Garet 2016 | q4 · causal · r2 | i? | [The PD did not improve fourth-grade student math achievement; treatment students scored 2 ](content-intensive-pd-no-student-achievement-impact.md) (counts against) |
+| Marta Pellegrini; Cynthia Lake; Neitzel Amanda J.; Slavin Robert E 2021 | q3 · quant-synthesis · r2 | i? | [Professional development focused on teachers' understanding of mathematics content and ped](pd-content-pedagogy-little-impact-elementary-math.md) (counts against) |
+| engage2learn (e2L): Evidence Rating 2022 | q2 · causal · r2 | i1 | [Students of e2L-coached teachers outperformed students in comparison schools on end-of-yea](e2l-coaching-staar-math-outperformed.md) (supports) |
+| Laura B. Lang 2014 | q3 · causal · r2 | i1 | [Kindergartners in schools given formative assessment tasks, rubrics and weekly teacher tea](mfas-kindergarten-student-effect-020.md) (qualifies); [First graders in schools given formative assessment tasks, rubrics and weekly teacher team](mfas-grade1-student-effect-024.md) (qualifies) |
+| [Philip M. Gleason 2016](https://doi.org/10.1080/15582159.2017.1395620) | q2 · review · r? | i? | [Frequent feedback and coaching for teachers is positively associated with charter school a](teacher-feedback-coaching-associated-charter-success.md) (supports) |
+| Whalen 2016 | q2 · causal · r2 | i2; i? | [Children enrolled for two years in centers whose leaders and teachers received job-embedde](ece-pdi-two-year-sel-growth-effect.md) (qualifies); [Job-embedded professional development for early education leaders and teachers produced no](ece-pdi-gold-prepost-null.md) (counts against) |
+| Russell Gersten 2013 | q3 · causal · r2 | i2 | [Vocabulary study groups led by trained school literacy staff improved first-grade teachers](tsg-school-facilitator-fidelity-88-percent-variable.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

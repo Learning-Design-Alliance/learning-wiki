@@ -46,7 +46,7 @@ Trained parents attended one 1.5-hour session and received a booklet, weekly boo
 
 ## Related Claims
 - [Lower-achieving Grade 3 and 5 children mailed eight matched books, with parents trained to read with them, reported reading more books over the summer than control children sent none](intervention-children-read-more-books-summer.md) — related
-- [Parent Implemented Intervention Improves Outcomes](parent-implemented-intervention-improves-outcomes.md) — related
+- [Parent-delivered interventions improve outcomes for children with autism spectrum disorder, by small amounts in the early years and more in group studies at school age](parent-implemented-intervention-improves-outcomes.md) — related
 - [Parent involvement is associated with higher academic achievement in meta-analyses of mostly correlational studies](parent-involvement-improves-achievement.md) — related
 - [Both interventions were implemented with high fidelity, good program coverage, high attendance, and low attrition](tier2-interventions-high-fidelity-implementation.md) — related
 - [An eight-week summer program of matched books and parent-guided reading raised reading comprehension in lower-achieving Grade 3 and 5 children compared with no program](summer-parent-book-reading-improves-reading-comprehension.md) — related

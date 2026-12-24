@@ -47,6 +47,10 @@ Random-effects meta-analysis of three differentiated-instruction studies; pooled
 Problems in the article itself, found on checking this page against it: Prints statistics that cannot be right: p>.05 beside z=6.876 (creativity-based learning) and z=3.859 (problem-based learning), and 0.729 as both effect size and standard error for differentiated instruction, whose three study effects were -3.86, 2.65 and 3.39.
 
 ## Related Claims
+
+- [Stratified teaching has a moderate positive effect on Chinese middle and high school students' academic performance (SMD = 0.53)](stratified-teaching-positive-moderate-effect-chinese-secondary.md) — the general claim this finding bears on, with the studies behind it
+
+- [Teacher PD on differentiated instruction produced a small significant positive effect on mathematics achievement growth in Year 1 (β = 0.15, p = .007)](pd-differentiation-year1-positive-growth-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Problem-based learning shows a large positive pooled effect on academic achievement (REM ES = 1.560), with heterogeneous study effects](pbl-large-positive-effect-academic-achievement.md) — related
 - [Creativity-based learning applications show a large, positive pooled effect on students' academic achievement (ES = 0.850)](cbl-large-positive-effect-academic-achievement.md) — related
 - [Self-regulated learning strategies show a large pooled association (d = 0.859) with academic achievement across 21 Turkish studies, 12 of them correlational](srl-strategies-large-effect-academic-achievement.md) — related

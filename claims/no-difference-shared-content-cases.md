@@ -43,8 +43,9 @@ Case-by-case analysis of the formative key feature examination in the same prosp
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The advantage of simulation games shrinks or reverses when the comparison group learns via active instructional methods](active-comparison-instruction-reverses-simulation-game-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Fifth-year medical students who chose training with the Serious Game EMERGE scored significantly higher on a key feature examination than those who chose small-group PBL](emerge-higher-key-feature-exam-than-pbl.md) — related
 - [EMERGE exposed students to eight times more clinical cases than PBL in identical learning time without hampering measured learning outcome](emerge-eightfold-case-exposure-same-time.md) — a broader claim this one bears on
 - [The hybrid CBL-SST-simulator model shows no significant difference from lecture-based learning in theoretical knowledge scores](hybrid-cbl-sst-no-difference-theoretical-knowledge.md) — related

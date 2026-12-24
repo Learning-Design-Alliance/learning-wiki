@@ -43,7 +43,8 @@ RCT estimate of the total effect of the flipped-classroom intervention on the st
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped classroom has a moderately positive effect on college students' academic performance (SMD = 0.66)](flipped-classroom-moderate-positive-effect-college.md) — the general claim this finding bears on, with the studies behind it
 - [Teacher-specific treatment effects of flipped classroom vary substantially, with only a few teachers' effects statistically distinguishable from zero](teacher-specific-treatment-effects-vary-flipped-classroom.md) — related
 - [Flipped classroom tutorials produced a positive but statistically insignificant average effect on both pass rate and final exam grades in undergraduate macroeconomics](flipped-classroom-null-average-effect-macroeconomics.md) — related

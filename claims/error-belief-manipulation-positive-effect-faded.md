@@ -82,11 +82,12 @@ Study 1 results report that "there was no statistically significant difference b
 
 ## Discussion
 
-
 ## Learner Variables
 - [Epistemic Beliefs](../learner-variables/epistemic-beliefs.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Short growth mindset interventions raised core grades of lower-achieving U.S. ninth graders and raised challenge-seeking among U.S. and Norwegian students](growth-mindset-interventions-improve-grades-and-challenge-seeking.md) — the general claim this finding bears on, with the studies behind it
 - [Prompts for adaptive action-related error responses increase metacognitive strategy use (Study 2)](action-related-prompts-increase-metacognitive-strategy-use.md) — related
 - [Neither error-belief inductions nor post-error prompts affected knowledge post-test performance](no-knowledge-gains-from-error-manipulations.md) — related
 - [Inducing negative beliefs about errors reduces action-related responses, persistence, and metacognitive control (Study 1)](negative-error-beliefs-reduce-adaptive-responses.md) — related

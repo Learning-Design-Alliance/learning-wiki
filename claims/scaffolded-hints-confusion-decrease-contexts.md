@@ -51,6 +51,6 @@ Table 1 present-versus-absent Fisher's exact comparisons passing FDR correction 
 - [Direct answers in high-confusion and high-cognitive-load debugging contexts were followed by higher unresolved continuation](direct-answers-unresolved-continuation-high-load-debugging.md) — related
 - [Response-style effectiveness varies far more in high-cognitive-load and debugging contexts than in conceptual contexts](effectiveness-range-larger-high-load-debugging-contexts.md) — related
 - [Stepwise guidance in high-cognitive-load code requests was followed by greater confusion decrease than its absence](stepwise-guidance-confusion-decrease-high-load-code-requests.md) — related
-- [Scaffolding improves learning](scaffolding-improves-learning.md) — a broader claim this one bears on
-- [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md) — a broader claim this one bears on
+- [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](scaffolding-improves-learning.md) — a broader claim this one bears on
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](contingent-scaffolding-improves-learning.md) — a broader claim this one bears on
 - [Verification feedback had the highest productive-continuation rate (82.4%) and direct answers the lowest (62.7%) across response styles](verification-feedback-highest-productive-continuation-rate.md) — related

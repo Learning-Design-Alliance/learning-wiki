@@ -61,6 +61,23 @@ Random-effects pooling of two studies (420 participants) reporting critical thin
 
 > "Two studies reported scores related to critical thinking skills with no significant improvement observed within the BOPPPS group compared to the control group (SMD 0.88, 95% CI -0.12-1.88; P = 0.08; Table 5)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does BOPPPS improve problem solving, clinical reasoning or critical thinking?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **8 distinct studies** (7 causal, 1 quant-synthesis), `q2`–`q3`, 5 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Zhu Jing 2025](https://doi.org/10.1186/s12909-025-07274-9) | q3 · quant-synthesis · r2 | i?; i2 | this claim; [BOPPPS teaching improves clinical thinking ability compared with traditional teaching](boppps-improves-clinical-thinking-ability.md) (counts against) |
+| [Wei Linna 2025](https://doi.org/10.1186/s12909-025-07246-z) | q3 · causal · r2 | i3 | [Residents taught with BOPPPS combined with flipped classroom achieve significantly higher ](boppps-flipped-higher-pta-clinical-thinking.md) (counts against) |
+| [Li J 2026](https://doi.org/10.3389/feduc.2026.1924196) | q3 · causal · r2 | i? | [BOPPPS + flipped classroom training raises scores on all eight PTA clinical thinking dimen](boppps-flipped-pta-clinical-thinking-dimensions.md) (counts against) |
+| [Gao Ning 2024](https://doi.org/10.1038/s41598-024-77432-4) | q3 · causal · r2 | i? | [CBL combined with BOPPPS improved four of five modified Mini-CEX clinical-thinking dimensi](cbl-boppps-mini-cex-clinical-thinking-dimensions.md) (counts against) |
+| [Linyan He 2026](https://doi.org/10.1186/s12909-026-10462-w) | q3 · causal · r3 | i3 | [Nursing interns taught with BOPPPS ward rounds and empathy mapping had higher self-rated c](boppps-empathy-mapping-ward-rounds-critical-thinking-disposition.md) (counts against) |
+| [Fangying Si 2026](https://doi.org/10.1038/s41598-026-70493-7) | q2 · causal · r1 | i1 | [Self-rated critical-thinking disposition rose within the BOPPPS-PBL group, with small but ](boppps-pbl-critical-thinking-gains.md) (qualifies) |
+| [Meichun Tan 2026](https://doi.org/10.1186/s12909-026-08985-3) | q3 · causal · r1 | i? | [Surgical nursing students taught with “BOPPPS + PAD” blended learning scored higher on a s](boppps-pad-critical-thinking-ability.md) (counts against) |
+| [Li Siqiang 2024](https://doi.org/10.1186/s12909-024-06034-5) | q2 · causal · r2 | i2; i? | [Critical thinking gains concentrated in seeking truth, open-mindedness, confidence, curios](wfc-boppps-critical-thinking-dimensions-mixed.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -62,8 +62,9 @@ Delayed retention measurement for the tamponade in the same curricular OSCE; bot
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Peyton’s 4-step teaching approach produces small-to-moderately better procedural skill performance than standard teaching at post-acquisition testing](peyton-four-step-post-acquisition-skill-acquisition.md) — the general claim this finding bears on, with the studies behind it
 - [The See One, Do One group's long-term improvement is attributed to summative assessment driving learning](assessment-drives-learning-sodo-catchup.md) — related
 - [Immediately after training, students taught with the video-based 4-step Approach perform a structured facial examination significantly better than students taught with the video-based See One, Do One approach](video-4-step-sfe-short-term-superiority.md) — related
 - [Immediately after training, students taught with the video-based 4-step Approach insert a modified Bellocq's tamponade significantly better than students taught with the video-based See One, Do One approach](video-4-step-bt-short-term-superiority.md) — related

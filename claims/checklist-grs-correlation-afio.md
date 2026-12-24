@@ -43,8 +43,9 @@ Correlational analysis shown in Figure 2's scatterplot matrix of GRS, checklist 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Checklist and GRS scores correlate very strongly in a high-stakes undergraduate OSCE](checklist-grs-strong-correlation-osce.md) — the general claim this finding bears on, with the studies behind it
 - [Procedural performance differed by procedure type, with higher paracentesis volume and faster lumbar puncture checklist completion](procedure-type-volume-performance-differences.md) — related
 - [Residents were significantly more likely to complete all checklist items than to achieve a GRS score ≥4 for both procedures](checklist-completion-more-likely-than-grs-4.md) — related
 - [No significant correlation between total platform usage time and score improvement](cataract-vsim-usage-time-no-correlation.md) — related

@@ -44,6 +44,7 @@ Survey and focus-group findings from the pilot's mid-evaluation. The article rep
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Hardware and software problems including small screens and system crashes hinder mLearning](hardware-software-problems-hinder-mlearning.md) — the general claim this finding bears on, with the studies behind it
 - [In the pilot, only about 41% of participants used the iPad to access the curriculum, lower than the 88% using it for email, medical apps and medical databases](ipad-curriculum-access-lower-than-other-uses.md) — related

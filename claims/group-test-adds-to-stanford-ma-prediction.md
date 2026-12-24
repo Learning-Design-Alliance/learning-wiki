@@ -45,8 +45,9 @@ Regression and multiple correlation analysis for grades IV-VI. The correlation o
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The cognitive ability test battery (CATB) added small but significant incremental validity over the CPST and SJT](catb-small-incremental-validity.md) — the general claim this finding bears on, with the studies behind it
 - [Non-verbal test materials add little to predicting achievement beyond verbal tests and mental age](non-verbal-tests-add-little.md) — related
 - [Stanford-Binet mental age correlations with achievement rise with grade level, while verbal group test correlations stay about the same](stanford-ma-achievement-correlation-rises-with-grade.md) — related
 - [Verbalness outweighs test length as a factor determining correlations with achievement](verbalness-outweighs-test-length.md) — related

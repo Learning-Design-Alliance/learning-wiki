@@ -42,10 +42,26 @@ Random-effects moderator analysis of group size. Table 4 reports tetrad g = 0.81
 
 > "the mCSCL studies in which group size was a tetrad produced the largest ES, followed by groups with more than four people, learners with mixed group sizes, and triad. In addition, the ES for studies with the dyad group size was not significant."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does the number of learners in a small group change how much they learn from working together?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (2 quant-synthesis, 2 causal), `q2`–`q4`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Sung Yao-Ting 2017](https://doi.org/10.3102/0034654317704307) | q3 · quant-synthesis · r2 | i? | this claim |
+| [Noerholk LM 2022](https://doi.org/10.1111/medu.14791) | q4 · causal · r2 | i2 | [Group size (one to four trainees) did not significantly affect transfer test performance o](group-size-no-effect-skills-transfer.md) (supports) |
+| [Corrégé J-B and Michinov N 2021](https://doi.org/10.3389/feduc.2021.733663) | q2 · causal · r1 | i? | [Students discussing in four-member groups improved their learning more than students in dy](four-member-outperformed-dyads-alone-not-triads.md) (qualifies) |
+| [Lin 2012](https://doi.org/10.14705/rpnet.2012.000048) | q3 · quant-synthesis · r1 | i? | [Small group sizes produced the largest CMC effect compared with no grouping or groups of m](cmc-small-group-sizes-largest-effect.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [In engineering and technology courses, small-group learning showed larger average gains over lecture in studies with self-selected or random groups than in those with ability groups, and with groups of three to five than with pairs](group-formation-and-size-moderate-small-group-effects.md) — the general claim this finding bears on, with the studies behind it
+
+- [Mixed courses show the largest effect among teaching types (ES = 1.34), and effects decline as group size increases beyond 2–3 members](mixed-courses-and-small-groups-strongest-cps-effects.md) — the general claim this finding bears on, with the studies behind it
 - [mCSCL effects are larger in mathematics and science than in social studies and specific abilities](mcscl-domain-subject-moderator.md) — related
 - [mCSCL outperforms individual learning and non-mobile collaborative learning, but shows no significant advantage over desktop CSCL](mcscl-vs-control-group-types.md) — related
 - [Structured and ill-structured mCSCL teaching methods show similar effects; competitive methods (TGT, STAD) were not significant](mcscl-teaching-method-moderator.md) — related

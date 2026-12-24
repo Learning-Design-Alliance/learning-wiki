@@ -82,8 +82,9 @@ For clinical application analysis (21.56 ± 4.53 vs 18.75 ± 5.39 vs 14.59 ± 9.
 
 ## Discussion
 
-
 ## Related Claims
+
+- [AI-powered PBL/CBL outperforms traditional lectures for knowledge acquisition, but shows no significant advantage over AI-free PBL/CBL](ai-pbl-cbl-knowledge-subgroups.md) — the general claim this finding bears on, with the studies behind it
 - [AI-CAS-PBL students scored higher than conventional PBL and LBL students on all four post-intervention clinical reasoning rubric outcomes](ai-cas-pbl-higher-clinical-reasoning-rubric.md) — related
 - [Questionnaire surveys favor PBL over LBL for theoretical knowledge mastery, clinical diagnostic thinking, teamwork, problem solving, document consultation, learning interest, and learning efficiency](pbl-questionnaire-advantages-chinese-srt.md) — related
 - [The PBL-CBL group achieved significantly higher total post-course test scores than the traditional LBL group in fundamental nursing](pbl-cbl-higher-total-test-scores-anaphylactic-shock.md) — related

@@ -44,8 +44,9 @@ Pre/post FCI assessment of algebra-based large lecture sections comparing T labs
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interactive Engagement introductory mechanics courses achieve average normalized gains about twice those of Traditional courses](ie-courses-double-normalized-gain-of-traditional.md) — the general claim this finding bears on, with the studies behind it
 - [Replacing traditional labs with Real Time Physics labs plus recitations doubled algebra-based FCI normalized gain even under traditional lecture, but gains stayed below the interactive-engagement region](rt-labs-double-fci-gain-traditional-lecture.md) — related
 - [The inquiry-based algebra-based section achieved an FCI normalized gain of 0.34, not significantly different from large sections with both RT labs and PERL instruction](inquiry-section-fci-gain-comparable-rt-perl.md) — related
 - [An honors section taught with integrated PER-informed lab and lecture methods achieved an FCI normalized gain of 0.5, well above the large lecture sections](honors-integrated-per-perl-fci-gain-0-5.md) — related

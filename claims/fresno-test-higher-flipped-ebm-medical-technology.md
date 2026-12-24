@@ -43,7 +43,8 @@ Quasi-experiment with 62 medical technology interns (24 traditional, 38 flipped)
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one cluster trial of 147 third-year medical students, blended and didactic teaching of evidence-based medicine showed no reliable difference on the Berlin Questionnaire a month later](bl-vs-dl-no-competency-difference-berlin.md) — the general claim this finding bears on, with the studies behind it
 - [FC-EBM students scored significantly higher on every Fresno component, with the largest gap in clinical application](fresno-component-scores-clinical-application-largest-gap.md) — possibly the same claim (merge candidate)
 - [Blended learning produced higher knowledge gain than traditional lecture in an evidence-based medicine course for medical postgraduates](blended-learning-higher-knowledge-gain-ebm-course.md) — related

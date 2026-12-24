@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Grade incentives in formative assessments were associated with student performance in one group with no comparison group (odds ratio 6.19)
-description: Grade incentives in formative assessments were associated with student performance in one group with no comparison group (odds ratio 6.19)
+title: "In one group of first-year medical students, the association between grade incentives in formative assessment and performance was too imprecise to rely on (odds ratio 6.19, 95% CI 0.43 to 13.61)"
+description: "In one group of first-year medical students, the association between grade incentives in formative assessment and performance was too imprecise to rely on (odds ratio 6.19, 95% CI 0.43 to 13.61)"
 id: grade-incentives-fa-strongest-remediation-predictor-or-6-19
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Grade incentives in formative assessments were associated with student performance in one group with no comparison group (odds ratio 6.19)
+# In one group of first-year medical students, the association between grade incentives in formative assessment and performance was too imprecise to rely on (odds ratio 6.19, 95% CI 0.43 to 13.61)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -38,7 +38,7 @@ Hegde Shreelaxmi V., Shetty Prajna P., Senthilkumar Monikaa, Kandimalla Ramesh, 
 
 `q2 · i?` · `causal · r1`
 
-Binary logistic regression on remediation methods and performance group in the same cohort; the odds ratio of grade incentives in FA on overall performance "was found to be 6.19 (95% CI: 0.43–13.61), indicating a significant impact". No standardised effect size was printed, so impact is coded i? (no magnitude reported; not a null effect).
+Binary logistic regression on remediation methods and performance group in the same cohort; the odds ratio of grade incentives in FA on overall performance "was found to be 6.19 (95% CI: 0.43–13.61), indicating a significant impact". That interval includes 1, so it does not support the article's reading of a significant impact. No standardised effect size was printed, so impact is coded i? (no magnitude reported; not a null effect).
 
 > "The odds ratio of grade incentives in FA on overall performance of the students was found to be 6.19 (95% CI: 0.43–13.61), indicating a significant impact."
 

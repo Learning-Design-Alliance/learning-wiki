@@ -8,7 +8,6 @@ generated:
 id: simulation-based-education-with-deliberate-practice-improves-clinical-outcomes
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-24
 sources:
   - id: mcgaghie-et-al-2011
     resource: "https://doi.org/10.1097/acm.0b013e318217e119"
@@ -52,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r2`, 1 quant-synthesis `r?` · `q3` · `i3` large
-> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
 <!-- title before 2026-11-05 (the meta-analysis measured trainees' clinical skill acquisition, not patient-level clinical outcomes): Simulation Based Education With Deliberate Practice Improves Clinical Outcomes -->
 
 Simulation-based education that incorporates deliberate practice — repeated, goal-directed rehearsal with immediate feedback and increasing difficulty — improves trainees' clinical skill acquisition, mostly procedural and psychomotor skills. The meta-analysis recorded here did not pool patient-level outcomes; the authors discuss such studies only as related evidence outside it.
@@ -72,7 +71,7 @@ McGaghie, W. C., Issenberg, S. B., Cohen, E. R., Barsuk, J. H., & Wayne, D. B. (
 
 `q3 · meta-analysis (14 studies, comparative-effectiveness design, not pre-registered)` · `i3 · large effect, pooled effect size correlation r=0.71` · `n=14 studies` · `quant-synthesis · r?`
 
-Systematic review and meta-analysis of 3,742 identified articles, of which 14 met inclusion criteria comparing simulation-based medical education (SBME) that incorporated deliberate practice (DP) — repeated, goal-directed rehearsal with mastery standards and immediate feedback — with traditional clinical education in ten studies (six randomized trials, three cohort studies, one case-control study) and with a pre-intervention baseline in four single-group pre-post studies, all on procedural and psychomotor clinical skills such as ACLS, laparoscopic and central-line procedures. The pooled effect size correlation favoring SBME with DP was 0.71 (95% CI 0.65–0.76, P < .001), which the authors class as a large effect. The authors describe the result as consistent and "without exception" across the included studies, supporting skill-acquisition outcomes; they note that the number of studies is small and that the analysis does not cover other clinical skills, such as medical decision-making, situation awareness and teamwork.
+Systematic review and meta-analysis of 3,742 identified articles, of which 14 met inclusion criteria comparing simulation-based medical education (SBME) that incorporated deliberate practice (DP) — repeated, goal-directed rehearsal with mastery standards and immediate feedback — with traditional clinical education in ten studies (six randomized trials, three cohort studies, one case-control study) and with a pre-intervention baseline in four single-group pre-post studies, mostly on procedural skills such as ACLS, laparoscopic and central-line procedures; two assessed cardiac auscultation (identifying and interpreting heart sounds and murmurs). The pooled effect size correlation favoring SBME with DP was 0.71 (95% CI 0.65–0.76, P < .001), which the authors class as a large effect. The authors describe the result as consistent and "without exception" across the included studies, supporting skill-acquisition outcomes; they note that the number of studies is small and that the analysis does not cover other clinical skills, such as medical decision-making, situation awareness and teamwork.
 
 ### De Mol et al. 2024
 
@@ -107,7 +106,7 @@ Medical interns were randomised to standard training for central venous catheter
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does training built around deliberate practice (mastery standards, feedback on each attempt, repetition) beat ordinary training?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **16 distinct studies** (8 quant-synthesis, 7 causal, 1 theoretical), `q2`–`q4`, 8 of 16 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does training built around deliberate practice (mastery standards, feedback on each attempt, repetition) beat ordinary training?* This table gathers the studies behind this claim and the 22 narrower claims that bear on it: **31 distinct studies** (14 causal, 10 quant-synthesis, 5 review, 1 theoretical, 1 design), `q2`–`q4`, 9 of 31 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -127,6 +126,21 @@ Medical interns were randomised to standard training for central venous catheter
 | [Joshua Wedlock & Christopher Binnie 2025](https://doi.org/10.55593/ej.29115a5) | q2 · theoretical · r3 | i? | [Accumulated deliberate practice is associated with performance, explaining a domain-depend](deliberate-practice-improves-performance.md) (qualifies) |
 | [Dillon 2023](https://doi.org/10.15858/engtea.78.1.202303.3) | q2 · causal · r2 | i? | [Amount of ASR practice (days per week, session length) showed no observable difference in ](no-dose-response-asr-practice-time.md) (qualifies) |
 | [Ngo et al. 2024](https://doi.org/10.1017/s0958344023000113) | q3 · quant-synthesis · r2 | i2 · medium effect, g=0.69 | [Amount of ASR practice (days per week, session length) showed no observable difference in ](no-dose-response-asr-practice-time.md) (qualifies) |
+| [Pelly T. 2021](https://doi.org/10.1007/s10029-021-02442-4) | q3 · review · r2 | i? | [A simulation-based mastery-learning curriculum using the Guildford MATTU TEP model produce](guildford-mattu-mastery-learning-improves-tep-outcomes.md) (supports) |
+| [Baumberger Marine 2026](https://doi.org/10.1007/s11739-026-04535-3) | q2 · review · r3 | i? | [Mastery-based instruction and a multimodal problem-oriented teaching strategy outperformed](cognitive-enrichment-pocus-formats-superior.md) (supports) |
+| [Burgess A 2020](https://doi.org/10.1186/s12909-020-02284-1) | q3 · review · r2 | i? | [Systematic review shows strong evidence for simulation with repetitive practice, mastery l](simulation-competency-based-strong-evidence.md) (supports) |
+| [Vermylen JH 2026](https://doi.org/10.1097/sih.0000000000000895) | q3 · quant-synthesis · r3 | i2 | [Competency-based simulation effects are large for skills measured in the simulation lab bu](competency-simulation-large-skill-small-clinical-effects.md) (qualifies) |
+| [Kanoksin Suksan 2025](https://doi.org/10.1186/s12909-025-06732-8) | q3 · causal · r2 | i? | [Deliberate practice yields significantly higher OSCE scores than conventional lecture in t](deliberate-practice-higher-osce-trauma-training.md) (supports); [Deliberate practice produces better overall competency grades than conventional lecture, w](deliberate-practice-better-overall-grades-trauma.md) (supports) |
+| [Wickramasinghe D 2025](https://doi.org/10.1186/s12909-025-07613-w) | q2 · review · r3 | i? | [DP-informed simulation-based surgical training is associated with improved psychomotor ski](dp-informed-sbst-improves-laparoscopic-psychomotor-skills.md) (supports); [Laparoscopic simulation programs varied widely in how fully they used deliberate practice,](dp-adherence-variability-influences-outcomes.md) (qualifies) |
+| [Hobbs F. Collin 2013](https://doi.org/10.1187/cbe-13-03-0046) | q2 · causal · r2 | i? | [Students in the years that used deliberate practice assignments had 1.56 times the odds of](deliberate-practice-phylogenetics-exam-odds.md) (supports) |
+| [Carl J. Dunst 2019](https://doi.org/10.3390/educsci9010050) | q3 · quant-synthesis · r2 | i? | [Simulation-based instruction with deliberate practice is far more effective for teaching q](deliberate-practice-simulation-teacher-prep.md) (supports) |
+| [Mascheroni J 2024](https://doi.org/10.1093/europace/euae229) | q4 · causal · r2 | i? | [PBP training significantly reduces Critical Errors, while the reduction in non-critical Er](pbp-critical-error-reduction-not-noncritical.md) (supports) |
+| [Gallagher AG 2020](https://doi.org/10.1371/journal.pone.0231979) | q3 · causal · r2 | i? | [PBP simulation training reduced objectively assessed critical errors by 33% compared with ](pbp-simulation-reduces-critical-errors-33-percent.md) (supports) |
+| [Eskreis-Winkler 2016](https://doi.org/10.1037/pspp0000074) | q3 · causal · r2 | i? | [A 25-minute wise deliberate practice intervention improved online math performance for low](wise-intervention-improves-math-lower-achievers-study2.md) (qualifies) |
+| [Kim T. Edward 2019](https://doi.org/10.4097/kja.d.18.00317) | q2 · review · r2 | i? | [Self-guided simulation practice produced checklist and GRS performance equal to coached si](self-guided-practice-equals-coached-practice.md) (counts against) |
+| [Agrawal 2026](https://doi.org/10.1038/s41390-025-04217-4) | q2 / q3 · design · r1 | i? | [In studies cited by a review of neonatal intubation training, residents taught with rapid ](rcdp-improves-neonatal-resuscitation-performance.md) (supports) |
+| [Wang Xiaoxue 2024](https://doi.org/10.1080/07853890.2023.2301596) | q3 · causal · r2 | i? | [In one randomized trial, skill declined more after rapid cycle deliberate practice than af](rcdp-greater-skill-decay-than-ttm.md) (qualifies) |
+| [Coelho Laila Pinto et al 2024](https://doi.org/10.31744/einstein_journal/2024ao0825) | q3 · causal · r2 | i? | [No significant differences between RCDP and PSD on time to chest compressions: no interact](no-rcdp-psd-difference-primary-outcome.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -166,7 +180,7 @@ Three later trials by other teams agree that deliberate practice on a simulator 
 - [Teachers in AI-guided professional development said that responding to simulated student errors moved them from solving the task to reasoning about the logic behind a student's mistake](simulated-student-reasoning-pck-rehearsal.md) — related
 - [Whether EF gains are seen depends on the amount of time children spend doggedly practicing and pushing themselves to improve](repeated-practice-key-ef-gains.md) — related
 - [Live simulations with real patients showed the greatest effects among simulation types (g = 2.27, medical education only)](simulation-type-moderates-effectiveness.md) — related
-- [Virtual patients more effectively improve skills than traditional education (pooled SMD=0.90)](vp-traditional-skills-advantage.md) — a narrower finding that bears on this claim
+- [Virtual patients improve clinical skills more than traditional education on average (pooled SMD 0.90), but results vary widely and some trials find no difference](vp-traditional-skills-advantage.md) — a narrower finding that bears on this claim
 - [In a medical ABC-VR case, 12 of 14 students met the required learning goals of a post-VR mock knee exam](abc-vr-medical-case-12-of-14-met-goals.md) — a narrower finding that bears on this claim
 - [Medical students using an interactive whiteboard with a structured argument template show deeper collaborative and regulatory discourse and better patient-management outcomes than students using traditional whiteboards](interactive-whiteboard-supports-shared-regulation-medical-decision-making.md) — a narrower finding that bears on this claim
 - [Patient simulation is the most prevalent role in higher education, concentrated in medical training contexts](higher-education-patient-simulator-role.md) — a narrower finding that bears on this claim

@@ -61,6 +61,6 @@ The mixed-ANOVA results section states that interest-enjoyment, perceived compet
 
 
 ## Related Claims
-- [Sport Education produced significant pre-to-post motivation gains for Kuwaiti secondary students in interest-enjoyment, perceived competence and effort/importance, and a significant pressure/tension change that the authors read as decreased tension although the reported scores rose, while the traditional class did not improve and declined significantly in effort/importance and pressure/tension](se-motivation-gains-kuwaiti-students.md) — related
+- [Kuwaiti sixth graders in a Sport Education class gained in interest-enjoyment, perceived competence and effort from before to after, while the traditional class did not improve; their pressure/tension scores rose, which the authors read as decreased tension](se-motivation-gains-kuwaiti-students.md) — related
 - [Country moderated the effort/importance outcome: a significant three-way interaction arose even though the Kuwaiti and American SE groups did not differ at post-test, while the control groups did (higher American scores)](se-effort-importance-country-interaction.md) — related
 - [Kuwaiti and American students perceived SE positively, preferring it to traditional PE across five themes including social aspects and peer tutoring](se-student-perceptions-five-themes.md) — related

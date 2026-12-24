@@ -43,11 +43,12 @@ Multilevel pre-post regression in the nationwide cluster-randomized trial found 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Genre-based instruction produces significantly better post-test writing performance than traditional instruction for Iranian EFL learners](genre-based-instruction-improves-efl-writing-posttest.md) — the general claim this finding bears on, with the studies behind it
 - [SIWI improves grammatical clarity of deaf students' recount writing (WER, d = 0.64), but the effect was not observed for information reports](siwi-improves-recount-grammatical-clarity.md) — related
 - [SIWI professional development shifts teachers' practices: treatment teachers reported more evidence-based writing practices than BAU teachers at posttest](siwi-pd-changes-teacher-practices.md) — related
 - [SIWI improves deaf students' genre writing traits relative to business-as-usual instruction, with effect sizes of d = 0.70 for information reports and d = 1.11 for recounts](siwi-improves-genre-writing-traits.md) — related

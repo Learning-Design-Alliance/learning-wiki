@@ -44,8 +44,9 @@ The article's observational account of the TARDIS project, which used knowledge 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Meeting agenda setting shifted from researchers providing all agenda items to teachers providing the majority](streamline-teacher-agenda-setting-shift.md) — the general claim this finding bears on, with the studies behind it
 - [Deeper co-leadership emerges when staff support lets partners progressively take on responsibility, but recedes when staff carry the process](calibrated-support-co-leadership.md) — a broader claim this one bears on
 - [The value of the student-staff collaboration was explored from student, staff, and institutional perspectives, with benefits, limitations, and recommendations presented](student-staff-collaboration-value-three-perspectives.md) — related
 - [In web-based high-school distance education, e-teachers widened the object of their teaching activity toward more independent and engaged forms of learning](e-teachers-widen-object-toward-independent-learning.md) — related

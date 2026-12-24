@@ -46,7 +46,7 @@ The review suggests that blended learning or flipped classroom models may enable
 
 
 ## Related Claims
-- [Blended Learning Improves Outcomes](blended-learning-improves-outcomes.md) — a broader claim this one bears on
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](blended-learning-improves-outcomes.md) — a broader claim this one bears on
 - [High school courses flipped with a First Principles of Instruction approach showed greater student achievement in three of four subject areas](lo-2018-fpi-fc-greater-achievement.md) — a narrower finding that bears on this claim
 - [Students in a blended/hybrid flipped calculus course with a flipped-classroom orientation module performed better and had more favourable perceptions than in the traditional lecture format](spencer-2022-hybrid-fc-improved-performance.md) — a narrower finding that bears on this claim
 - [Flipped classroom significantly improves practical exam scores over lecture-based learning (pooled SMD 0.50)](fc-practical-exam-smd-050.md) — a narrower finding that bears on this claim

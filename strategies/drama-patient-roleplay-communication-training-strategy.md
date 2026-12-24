@@ -17,7 +17,7 @@ sources:
 # Use a practical role-play unit with standardized drama patients plus an online theory module for one-time communication training
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (4 for, 2 against) · 2 studies (1 causal, 1 review), `q3` · 0 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (4 for, 2 against) · 3 studies (2 causal, 1 review), `q3` · 0 of 3 report an effect size · 5 claims rest on one study
 
 ## Description
 The intervention combined an online theory module (twice 45 minutes, aligned with NKLZ learning objectives) with a practical face-to-face unit in which students conducted counseling sessions with drama patients portraying standardized characters such as an anxious patient, an angry patient, an over-informed patient, a patient with possible HIV infection, a frequent talker and a quiet patient. Students received feedback from the patients, the assistant doctor and fellow students, and each case was recorded on video with consent. The article reports this one-time course already produced measurable subjective and external gains.
@@ -43,7 +43,7 @@ The intervention combined an online theory module (twice 45 minutes, aligned wit
 - [Course tutors rated the intervention group significantly better on four parameters, but could not assess more complex skills](../claims/course-tutors-rate-intervention-group-better.md) [+W]
 - [Patients perceived no differences between trained and untrained students, rating both groups very positively](../claims/patients-perceive-no-communication-training-differences.md) [-W]
 - [Treatment partners rated the intervention group significantly better on conversation structure, nonverbal signals, dealing with behaviour types and questioning techniques](../claims/treatment-partners-rate-intervention-group-better.md) [+W]
-- [Competency-based progression simulation combined with e-learning yields higher communication competence than e-learning alone or standard simulation](../claims/competency-based-progression-simulation-communication.md) [+W]
+- [Competency-based progression simulation combined with e-learning yields higher communication competence than e-learning alone or standard simulation](../claims/pbp-simulation-higher-isbar-proficiency-than-e-learning-or-standard-simulation.md) [+W]
 
 ## Related Strategies
 

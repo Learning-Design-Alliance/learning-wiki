@@ -93,6 +93,42 @@
         [
           "split-attention-effect-in-worked-examples",
           "~"
+        ],
+        [
+          "worked-examples-classroom-exp1-main-effect",
+          "+"
+        ],
+        [
+          "worked-examples-improve-near-transfer-research-methods",
+          "+"
+        ],
+        [
+          "worked-example-textbook-improves-probability-learning",
+          "~"
+        ],
+        [
+          "worked-examples-no-improvement-knowledge-application",
+          "-"
+        ],
+        [
+          "practice-format-no-difference-near-transfer-probability",
+          "-"
+        ],
+        [
+          "we-self-explanation-no-advantage-over-bau",
+          "-"
+        ],
+        [
+          "example-based-assignments-high-minority-classrooms-procedural-gains",
+          "-"
+        ],
+        [
+          "low-prior-knowledge-worked-examples-best-conceptual-understanding",
+          "+"
+        ],
+        [
+          "no-condition-differences-ct-practice-formats",
+          "-"
         ]
       ]
     },
@@ -131,6 +167,46 @@
         [
           "worked-examples-reduce-novice-search",
           "+"
+        ],
+        [
+          "no-prior-knowledge-wmc-moderation-worked-examples",
+          "-"
+        ],
+        [
+          "problem-solving-trend-experts-not-significant",
+          "~"
+        ],
+        [
+          "we-intervention-effective-across-prior-knowledge-gender",
+          "-"
+        ],
+        [
+          "fading-pace-effect-depends-on-prior-knowledge",
+          "+"
+        ],
+        [
+          "redundancy-effect-problem-solving-superior-experienced-learners",
+          "+"
+        ],
+        [
+          "expertise-reversal-effect-worked-examples-redundant",
+          "+"
+        ],
+        [
+          "delayed-test-three-way-interaction-element-interactivity-guidance-expertise",
+          "~"
+        ],
+        [
+          "expertise-reversal-conceptual-understanding-statistics",
+          "+"
+        ],
+        [
+          "prior-knowledge-moderates-worked-example-benefit",
+          "+"
+        ],
+        [
+          "prior-knowledge-math-moderate-example-reflection-benefits",
+          "~"
         ]
       ]
     },
@@ -157,6 +233,192 @@
         [
           "adaptive-fading-worked-examples-benefits",
           "+"
+        ],
+        [
+          "fading-largest-prepost-gain-g108",
+          "+"
+        ],
+        [
+          "fading-pace-effect-depends-on-prior-knowledge",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "split-attention-effect-in-worked-examples",
+      "question": "How should a worked example be presented?",
+      "members": [
+        [
+          "dual-mode-worked-example-presentation",
+          "~"
+        ],
+        [
+          "example-variability-interaction-with-cognitive-load",
+          "~"
+        ],
+        [
+          "variability-effect-format-interaction",
+          "~"
+        ],
+        [
+          "worked-example-effect-split-attention-replication-history",
+          "+"
+        ],
+        [
+          "integrated-beats-split-source-compare-problems",
+          "+"
+        ],
+        [
+          "integrated-examples-inference-making-rereads",
+          "+"
+        ],
+        [
+          "unitary-format-worked-examples-superior-conventional-problems",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "erroneous-examples-delayed-learning-gain-decimals",
+      "question": "Do learners who study and correct erroneous examples learn more than learners who solve problems?",
+      "members": [
+        [
+          "erroneous-examples-no-immediate-difference",
+          "~"
+        ],
+        [
+          "errex-game-no-posttest-advantage",
+          "-"
+        ],
+        [
+          "incorrect-examples-no-overall-learning-effect",
+          "-"
+        ],
+        [
+          "no-condition-differences-ct-practice-formats",
+          "-"
+        ],
+        [
+          "delayed-advantage-mixed-across-schools",
+          "~"
+        ],
+        [
+          "erroneous-examples-benefit-both-prior-knowledge-levels",
+          "+"
+        ],
+        [
+          "con-errex-more-often-effective",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "self-explanation-effect-worked-examples",
+      "question": "What should learners do while studying an example, and which examples should they see?",
+      "members": [
+        [
+          "subgoal-labels-worked-examples-transfer",
+          "+"
+        ],
+        [
+          "erroneous-examples-build-conceptual-knowledge",
+          "+"
+        ],
+        [
+          "self-explanation-improves-conceptual-understanding",
+          "+"
+        ],
+        [
+          "worked-example-self-explanation-journal-transfer",
+          "+"
+        ],
+        [
+          "comparing-contrasting-cases-improves-learning",
+          "+"
+        ],
+        [
+          "multiple-examples-per-problem-type",
+          "+"
+        ],
+        [
+          "self-explanation-higher-posttest-problem-solving-physiotherapy",
+          "+"
+        ],
+        [
+          "concept-map-study-higher-posttest-conceptual-knowledge",
+          "~"
+        ],
+        [
+          "self-explanation-prompts-improve-conceptual-fraction-division-learning",
+          "+"
+        ],
+        [
+          "self-explanation-prompts-no-added-benefit",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "worked-examples-beat-tutored-problem-solving",
+      "question": "Do worked examples still help when learners who solve problems get hints and feedback from a tutor?",
+      "members": [
+        [
+          "adaptive-fading-lab-delayed-transfer-advantage",
+          "~"
+        ],
+        [
+          "examples-plus-problems-beat-examples-alone",
+          "+"
+        ],
+        [
+          "bwe-alone-behaves-like-control",
+          "-"
+        ],
+        [
+          "its-on-demand-features-significant-effects",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "testing-effect-absent-worked-example-study",
+      "question": "After learners have studied examples, does solving a problem beat studying another example?",
+      "members": [
+        [
+          "small-scale-meta-analysis-testing-restudy-imprecise",
+          "+"
+        ],
+        [
+          "problem-solving-beats-example-study-at-delay",
+          "~"
+        ],
+        [
+          "examples-plus-problems-beat-examples-alone",
+          "-"
+        ],
+        [
+          "exp2-no-testing-effect-identical-problems",
+          "+"
+        ],
+        [
+          "exp3-no-testing-effect-after-four-examples",
+          "+"
+        ],
+        [
+          "exp4-no-testing-effect-vocational-probability",
+          "+"
+        ],
+        [
+          "varied-retrieval-practice-matches-varied-worked-examples",
+          "~"
+        ],
+        [
+          "retrieval-practice-beats-worked-examples-with-initial-instruction",
+          "-"
+        ],
+        [
+          "retrieval-practice-delayed-not-immediate-benefit",
+          "~"
         ]
       ]
     }

@@ -41,10 +41,29 @@ Primary outcome of a randomised controlled trial with pre-post-transfer-test des
 
 > "Group size did not significantly influence performance measured by OSAUS scores (F(3,93) = 1.94, p = 0.13, ηp2 = 0.06) or GRS scores (F(3,93) = 1.46, p = 0.23, ηp2 = 0.05) on the transfer test"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners who practise a clinical skill in pairs perform as well alone later as those who practised alone?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 review), `q3`–`q4`, 2 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Noerholk LM 2022](https://doi.org/10.1111/medu.14791) | q4 · causal · r2 | i2 | this claim |
+| [Tolsgaard MG 2015](https://doi.org/10.1111/medu.12624) | q3 · causal · r2 | i? | [Dyad practice is non-inferior to individual practice in transferring simulation-based ultr](dyad-practice-non-inferior-skills-transfer-ultrasound.md) (supports) |
+| [Abbott Eduardo F. 2021](https://doi.org/10.1186/s12909-021-02786-6) | q3 · causal · r2 | i? | [On day 4 individual reassessment, dyad-trained students perform similarly to individual-tr](day4-equivalent-performance-individual-tp-advantage.md) (qualifies) |
+| [Vieira Lais Meirelles Nicoliello 2022](https://doi.org/10.36416/1806-3756/e20210361) | q3 · review · r2 | i? | [Paired and individual bronchoscopy simulation training show no difference in effectiveness](dyad-versus-individual-simulation-training-null.md) (supports) |
+| [Tolsgaard MG 2013](https://doi.org/10.1007/s11606-013-2378-4) | q3 · causal · r2 | i2 | [Dyad practice yields higher patient-encounter performance test scores than single practice](dyad-training-higher-patient-encounter-performance.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [mCSCL effects do not differ significantly by group size, though tetrads show the largest subgroup effect and dyads alone are not significant](mcscl-group-size-moderator.md) — the general claim this finding bears on, with the studies behind it
+
+- [In engineering and technology courses, small-group learning showed larger average gains over lecture in studies with self-selected or random groups than in those with ability groups, and with groups of three to five than with pairs](group-formation-and-size-moderate-small-group-effects.md) — the general claim this finding bears on, with the studies behind it
+
+- [Mixed courses show the largest effect among teaching types (ES = 1.34), and effects decline as group size increases beyond 2–3 members](mixed-courses-and-small-groups-strongest-cps-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Time spent on constructive and interactive learning activities was constant across dyads, triads and tetrads and far higher than for solo trainees](constructive-interactive-time-constant-collaborative-groups.md) — related
 - [OSAUS scores correlate strongly with a Global Rating Scale (r = 0.970) for ultrasound HMD performance](osaus-grs-convergent-validity-r-0970.md) — related
 - [Higher instructor-rated global rating scale scores on several procedure categories were associated with participants rating the cadaver simulation training as more useful](grs-scores-linked-to-perceived-usefulness.md) — related

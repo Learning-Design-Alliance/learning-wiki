@@ -46,4 +46,4 @@ Teacher Survey written responses from the 11 teachers whose classes showed growt
 
 ## Related Claims
 - [Adolescent reading motivation declines over one academic year on nine MRQ dimensions, regardless of instructional beliefs and practices of their ELA teachers.](adolescent-reading-motivation-declines-over-year.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — related

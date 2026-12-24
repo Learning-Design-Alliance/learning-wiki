@@ -45,7 +45,9 @@ Random-effects meta-analysis of 17 randomized controlled trials in undergraduate
 Problems in the article itself, found on checking this page against it: The flipped-classroom subgroup prints SMD = 1.62, 95% CI [0.18, 3.43] but the text says the interval crosses zero; 1.62 is the midpoint of [-0.18, 3.43], so a minus sign was probably dropped.
 
 ## Related Claims
-- [Gamified clinical skill learning produces the largest effects on skill performance, with very high between-study heterogeneity](gamified-learning-skill-performance-largest-effect.md) — related
+
+- [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
+- [In ten randomised trials with nursing students, serious games have a very large average effect on clinical skill that varies widely between trials](gamified-learning-skill-performance-largest-effect.md) — related
 - [Standalone serious games show large, relatively consistent effects on knowledge acquisition compared with other gamification categories](serious-games-consistent-knowledge-effects.md) — a narrower finding that bears on this claim
 - [Gamified clinical skill learning moderately improves student attitudes toward learning, based on a small evidence base](gamified-learning-moderate-attitude-gains.md) — related
 - [Gamified simulation-based learning shows a large knowledge effect but with substantial heterogeneity](gamified-simulation-large-variable-knowledge-effect.md) — a narrower finding that bears on this claim

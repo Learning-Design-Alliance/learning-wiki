@@ -1,0 +1,180 @@
+{
+  "principle": "patterns/dialogic-deliberation-of-authentic-controversial-issues",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "im-dialogue-raises-counterargument-usage-both-domains",
+      "question": "Does practising argument with peers get learners to deal with the opposing view?",
+      "members": [
+        [
+          "counter-critique-strategy-increases-with-practice",
+          "+"
+        ],
+        [
+          "rebuttal-production-increases-after-intervention",
+          "+"
+        ],
+        [
+          "argumentation-improves-reasoning",
+          "+"
+        ],
+        [
+          "dialogic-practice-social-to-individual-gains",
+          "+"
+        ],
+        [
+          "reflection-boosts-weakening-other-argument-skill",
+          "~"
+        ],
+        [
+          "integration-learning-gains-dd-ei-highest",
+          "~"
+        ],
+        [
+          "shift-to-two-sided-reasoning-after-intervention",
+          "~"
+        ],
+        [
+          "more-evaluative-comments-post-intervention-still-biased",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "argumentation-improves-reasoning",
+      "question": "Does structured argument with peers improve learners' individual argument and content learning?",
+      "members": [
+        [
+          "argumentation-prompts-scaffolds-knowledge-gains",
+          "+"
+        ],
+        [
+          "collaborative-argumentation-benefits-summary",
+          "+"
+        ],
+        [
+          "structured-discussion-methods-improve-comprehension",
+          "~"
+        ],
+        [
+          "mad-city-mystery-ar-argumentation-cases",
+          "+"
+        ],
+        [
+          "ar-game-features-scaffold-argumentation",
+          "+"
+        ],
+        [
+          "argumentation-quality-associated-with-reasoning-self-regulation-co-occurrence",
+          "~"
+        ],
+        [
+          "debate-increased-dental-students-topic-knowledge",
+          "~"
+        ],
+        [
+          "dvz-improves-argumentation-writing",
+          "+"
+        ],
+        [
+          "debate-plus-srsd-no-significant-group-by-time-effect-on-writing",
+          "-"
+        ],
+        [
+          "academic-controversy-outperforms-lecture-tuce-macroeconomics",
+          "+"
+        ],
+        [
+          "claims-counterarguments-predict-delayed-dck",
+          "~"
+        ],
+        [
+          "socio-scientific-content-knowledge-gains-pre-post",
+          "~"
+        ],
+        [
+          "dialogic-practice-social-to-individual-gains",
+          "~"
+        ],
+        [
+          "im-dialogue-raises-counterargument-usage-both-domains",
+          "+"
+        ],
+        [
+          "delayed-dck-gains-argumentation-intervention",
+          "~"
+        ],
+        [
+          "cde-modules-increase-content-knowledge-and-argumentation-skill-regardless-of-infusion",
+          "-"
+        ],
+        [
+          "argumentation-infusion-lower-content-knowledge-achievement",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "soie-ssi-improves-chemical-literacy",
+      "question": "Does teaching science through socio-scientific issues improve science learning and decision-making over usual teaching?",
+      "members": [
+        [
+          "ssi-integration-improves-bioethical-decision-making",
+          "+"
+        ],
+        [
+          "manova-pbl-local-wisdom-ssi-significant-multivariate-effect",
+          "+"
+        ],
+        [
+          "ssi-inquiry-between-subjects-literacy-yes-shom-no",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "debate-improves-efl-critical-thinking-skills",
+      "question": "Does debating or discussing controversial issues build critical thinking more than lectures or ordinary lessons?",
+      "members": [
+        [
+          "debate-outperforms-control-ct-and-speaking",
+          "+"
+        ],
+        [
+          "dvz-improves-critical-thinking-post-test",
+          "+"
+        ],
+        [
+          "controversial-religious-issues-improve-critical-thinking",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "open-democratic-classroom-climate-promotes-citizenship",
+      "question": "Does a class where learners can discuss political views freely build civic knowledge and readiness to take part?",
+      "members": [
+        [
+          "open-classroom-climate-boosts-civic-knowledge-conflict-appreciation",
+          "+"
+        ],
+        [
+          "open-classroom-climate-fosters-informed-voter-intention",
+          "+"
+        ],
+        [
+          "no-climate-political-knowledge-association-austria",
+          "-"
+        ],
+        [
+          "immigration-discussion-null-critical-consciousness",
+          "-"
+        ],
+        [
+          "activating-emotions-political-participation-civic",
+          "+"
+        ]
+      ]
+    }
+  ]
+}

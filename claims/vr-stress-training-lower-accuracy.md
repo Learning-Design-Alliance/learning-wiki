@@ -41,8 +41,9 @@ Two-way mixed ANOVA on training-phase accuracy scores in a randomized study of 3
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a systematic review of 20 healthcare simulation studies, 11 found poorer performance under stress, eight found no significant difference and one found better performance](high-stress-simulation-impairs-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Stress-trained firefighters exhibited larger pupil dilation and constriction than control-trained firefighters during familiarization, mainly in the first two trials](stress-training-greater-pupil-response.md) — related
 - [Retrieval of the learned sequence was comparable between stress-trained and control-trained firefighters in both routine and stress retrieval conditions](vr-stress-retrieval-comparable.md) — related
 - [Stress-trained firefighters showed lower stationary gaze entropy than control-trained firefighters during familiarization, especially in initial trials](stress-training-lower-gaze-entropy.md) — related

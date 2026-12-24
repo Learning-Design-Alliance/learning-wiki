@@ -43,8 +43,9 @@ Qualitative interview and focus group findings from trainers, educators/facilita
 
 ## Discussion
 
-
 ## Related Claims
+
+- [People trained to pass on MECC training feel readier to deliver it when it fits their role and strategic goals, and are less motivated by goals imposed on them](preparedness-role-goals-mecc-cascade.md) — the general claim this finding bears on, with the studies behind it
 - [Expert facilitator support alone did not predict programme uptake and could not compensate for unvolunteered trainers or organisational disruption](facilitation-alone-insufficient-for-uptake.md) — related
 - [A train-the-trainer peer education model feasibly trained 28 trainers and 114 care home staff learners across 17 homes in nine months, reaching 56% of the targeted learners](ttt-trained-114-learners-56-percent-of-target.md) — related
 - [In three areas where attendees had trained colleagues no carers received START, with set-up time, staffing shortfalls and competing service priorities cited as barriers](start-implementation-barriers-time-and-resources.md) — related

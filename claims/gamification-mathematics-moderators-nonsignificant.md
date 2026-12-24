@@ -43,8 +43,9 @@ Single-moderator CHE-RVE models (k = 11 clusters) tested educational level, MMAT
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one study, students who played an instructional game with competition reported somewhat higher motivation than students who played it without](competition-increases-motivation-imms.md) — the general claim this finding bears on, with the studies behind it
 - [Students in gamified mathematics classes report somewhat higher motivation than students taught traditionally in secondary and higher education (g = .383), in mostly quasi-experimental studies](gamification-motivation-mathematics-meta-effect.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — related
 - [The effectiveness of personalized gamification varies with gamification element type, degree of personalization, and learner characteristics](personalized-gamification-effectiveness-varies-factors.md) — reports the opposite

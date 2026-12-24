@@ -47,7 +47,7 @@ Random-effects multilevel meta-analysis of 59 randomized controlled trials publi
 ## Related Claims
 - [T-ES effects on knowledge and expert-rated outcomes remained similar to the 2011 Cook et al. meta-analysis despite stricter didactic-teaching control groups](tes-effects-similar-to-cook-2011-update.md) — related
 - [T-ES effects are greatest in nurses, nursing students and resident physicians and smallest in medical students and practicing physicians](tes-effects-greatest-nurses-residents.md) — a narrower finding that bears on this claim
-- [Virtual patients more effectively improve skills than traditional education (pooled SMD=0.90)](vp-traditional-skills-advantage.md) — related
+- [Virtual patients improve clinical skills more than traditional education on average (pooled SMD 0.90), but results vary widely and some trials find no difference](vp-traditional-skills-advantage.md) — related
 - [HF simulation improves ALS knowledge at course conclusion more than LF simulation or traditional training (pooled SMD = 0.38)](hf-simulation-improves-als-knowledge-course-conclusion.md) — related
 - [The effect of high-fidelity simulation on practising nurses' self-confidence is inconclusive, varying by study design](hfs-self-confidence-inconclusive-design-dependent.md) — related
 - [Simulation-based nursing education shows a medium-to-large pooled effect on learning outcomes (SMD = 0.70)](simulation-nursing-education-pooled-effect-070.md) — related

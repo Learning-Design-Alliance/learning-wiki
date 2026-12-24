@@ -43,7 +43,8 @@ Meta-analysis of 31 effect sizes from 26 experimental pretest-posttest studies i
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mathematics video games yield a small, marginally significant achievement advantage over traditional classroom instruction in PreK-12](gbl-math-small-positive-overall-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Game-based mathematics teaching favored experimental groups in 30 of 31 included effect sizes](game-math-30-of-31-positive-effect-sizes.md) — related
 - [Game-based learning has a large positive effect on academic success in Turkish language instruction (REM ES = 1.538)](game-based-learning-large-effect-turkish.md) — related

@@ -24,7 +24,7 @@ The article organizes computer-based scaffolding research along several coded di
 - **Taxonomy of computer-based scaffolding types: conceptual, strategic, metacognitive, and motivational**: The article presents a four-part taxonomy of computer-based scaffolding functions: scaffolding is often designed to (a) help students with what to consider when addressing a problem (conceptual scaffolding), (b) bootstrap a strategy for addressing a problem (strategic scaffolding), (c) invite students to question their own understanding (metacognitive scaffolding), and (d) enhance interest, autonomy, self-efficacy, and other motivational variables (motivational scaffolding). Specific embedded strategies include highlighting critical problem features, modeling expert processes and demonstration, and motivational support such as recruitment, direction maintenance, and controlling frustration. This taxonomy organizes the scaffolding interventions synthesized in the meta-analysis. (Belland Brian R. et al. (2017))
 
 ### Claims
-- [Scaffolding's effect did not vary by customization (fading/adding), change logic, or scope, and motivation scaffolds alone showed no significant effect](../claims/scaffolding-design-features-no-moderation.md) [+M]
+- [In a meta-analysis of scaffolding, motivation scaffolds were the only type whose effect on learning was not significantly greater than zero](../claims/scaffolding-design-features-no-moderation.md) [+M]
 - [Scaffolding's effect was highest in project-based learning contexts; design-based learning was the only context not significantly greater than zero](../claims/project-based-context-highest-scaffolding-effect.md) [+M]
 
 ## Related Research Methods

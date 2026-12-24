@@ -43,8 +43,9 @@ Randomized multigroup latent growth model analysis of 182 seventh- and eighth-gr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Tier 3 interventions produce significant positive effects for K–3 inadequate responders when compared with control groups of also-inadequate responders, in three of four studies with comparable controls](tier3-significant-growth-inadequate-responders.md) — the general claim this finding bears on, with the studies behind it
 - [Tier 3 students receiving the individualized research intervention showed significantly greater gains than typical-school-instruction controls in word reading, word reading efficiency (sight word), and sentence/paragraph comprehension](tier3-individualized-intervention-improves-word-reading-comprehension.md) — related
 - [No statistically significant group differences on untimed word reading, word attack, or passage comprehension measures, though a small effect favored treatment on passage comprehension](no-significant-untimed-reading-measure-differences.md) — related
 - [Intensive, explicit, systematic Tier 3 interventions produce significantly stronger outcomes than control conditions for students who did not respond to Tier 2 intervention](tier-3-intensive-intervention-nonresponders.md) — a broader claim this one bears on

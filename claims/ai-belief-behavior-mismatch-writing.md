@@ -44,8 +44,9 @@ Belief-versus-behavior analysis comparing interviews with AI chat logs and final
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Survey figures cited in one review say 70% of students use AI for brainstorming but only 12% of them tell their teachers](covert-ai-use-disclosure-gap-undergraduates.md) — the general claim this finding bears on, with the studies behind it
 - [Faculty members and students identify both user-related and algorithm-related ethical risks in AI use in education](user-and-algorithm-related-ethical-risks-ai-education.md) — related
 - [GenAI use involves substantial hidden labor of prompting, verification, and correction that remains invisible in productivity evaluation](genai-hidden-verification-labor-invisible.md) — related
 - [Academic integrity and professional-development concerns about AI spanned all surveyed units, though interpreted differently, and several respondents raised equity concerns](integrity-equity-concerns-span-all-units.md) — related

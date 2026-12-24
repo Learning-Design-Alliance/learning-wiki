@@ -13,7 +13,7 @@ generated:
 # Academic and Critical Literacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 117 claims (79 show a difference, 26 mixed, 12 no difference) · 90 studies (38 causal, 18 associational, 10 quant-synthesis, 9 review, 7 qualitative, 4 design, 4 theoretical), `q1`–`q4` · 18 of 90 report an effect size · 114 claims rest on one study
+> **Evidence** · 117 claims (79 show a difference, 26 mixed, 12 no difference) · 91 studies (38 causal, 18 associational, 10 quant-synthesis, 9 review, 7 qualitative, 5 design, 4 theoretical), `q1`–`q4` · 18 of 91 report an effect size · 113 claims rest on one study
 
 ## Description
 This page brings together two related factors from the Learner Variability Navigator; its third, Core Academic Literacies (general fluency across the core subjects), is on [prior knowledge](prior-knowledge.md). Disciplinary literacy is the ability to read, write, speak and present in the ways each discipline uses (proofs, lab reports, historical arguments) and, for adults, in real-world domains such as health and finance. Critical literacy is the ability to identify a text's purpose, motives and possible biases, which supports comprehension and critical thinking and prepares learners for civic participation.

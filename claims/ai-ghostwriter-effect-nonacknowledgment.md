@@ -62,8 +62,9 @@ The essay reports, citing Draxler et al. (2024), that personalization via survey
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Survey figures cited in one review say 70% of students use AI for brainstorming but only 12% of them tell their teachers](covert-ai-use-disclosure-gap-undergraduates.md) — the general claim this finding bears on, with the studies behind it
 - [AI support shifts perceived attribution of ideas and text toward the AI, most strongly for AI-generated drafts, and an AI draft based on the writer's own outline contributed more ideas than expected (27%).](ai-stage-shifts-idea-text-attribution.md) — related
 - [Planning-stage AI ideas were often redundant with or rejected in favor of writers' own ideas: idea attribution was 17.8% among users versus 2.9% among non-users, but ownership did not differ between users and non-users within ai plan.](planning-ai-ideas-redundant-unused.md) — related
 - [Hybridization of authorship blends human and AI-generated content, often without learners' explicit awareness of the boundary, normalizing formulaic rhetorical structures](hybridization-of-authorship-argumentation.md) — related

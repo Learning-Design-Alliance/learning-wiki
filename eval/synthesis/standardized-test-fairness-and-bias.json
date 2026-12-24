@@ -83,6 +83,228 @@
           "~"
         ]
       ]
+    },
+    {
+      "hub": "no-ethnic-bias-blind-grading-quasi-experiment",
+      "question": "Does knowing who the learner is bias the mark, so that work should be graded blind?",
+      "members": [
+        [
+          "no-ethnicity-effect-examiner-scores",
+          "+"
+        ],
+        [
+          "nnea-no-effect-osce-checklist-scores",
+          "+"
+        ],
+        [
+          "ses-bias-teacher-grading-experiment",
+          "-"
+        ],
+        [
+          "selection-assessment-creates-ses-gap",
+          "-"
+        ],
+        [
+          "no-ethnicity-bias-or-error-perception-effect",
+          "+"
+        ],
+        [
+          "no-sex-bias-one-ethnic-bias-examiner",
+          "+"
+        ],
+        [
+          "oral-exam-parallel-reduction-anonymous-marking",
+          "~"
+        ],
+        [
+          "grading-biases-halo-ethnicity",
+          "-"
+        ],
+        [
+          "gender-bias-grading-estimates-male-higher",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "eight-of-2773-questions-notable-dif-mrcpuk",
+      "question": "How many items in an established test work differently for equally able learners from different groups?",
+      "members": [
+        [
+          "spanish-dif-negligible-most-items",
+          "+"
+        ],
+        [
+          "spanish-map-reading-dif-patterns",
+          "~"
+        ],
+        [
+          "male-bias-multidimensional-diagram-questions",
+          "~"
+        ],
+        [
+          "dif-prevalence-three-preclinical-courses",
+          "-"
+        ],
+        [
+          "map-growth-negligible-dif-gender-race-ethnicity",
+          "+"
+        ],
+        [
+          "dif-limited-to-prosimian-penguin-items",
+          "+"
+        ],
+        [
+          "ctck-dif-dtf-results",
+          "~"
+        ],
+        [
+          "fci-dif-large-items-sample1",
+          "-"
+        ],
+        [
+          "fci-14-of-30-items-high-dif-us-south-africa",
+          "-"
+        ],
+        [
+          "mcas-math-word-problems-dif-for-ells",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "gre-no-predict-phd-completion",
+      "question": "Do GRE scores predict which doctoral students finish?",
+      "members": [
+        [
+          "gre-scores-no-prediction-women-stem-phd",
+          "+"
+        ],
+        [
+          "gre-q-negative-predictor-men-stem-phd-completion",
+          "~"
+        ],
+        [
+          "gre-verbal-no-completion-relationship",
+          "+"
+        ],
+        [
+          "gre-quantitative-weak-limited-prediction",
+          "~"
+        ],
+        [
+          "gre-predictive-of-phd-completion-reanalysis",
+          "-"
+        ],
+        [
+          "dropping-both-gres-loses-graduation-predictive-power",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "gre-cutoffs-select-against-underrepresented-groups",
+      "question": "Do admission score cutoffs shut out applicants from some groups more than others?",
+      "members": [
+        [
+          "qgre-cutoff-700-diversity-filter",
+          "+"
+        ],
+        [
+          "gre-cutoff-triage-disproportionately-excluded-urm-applicants",
+          "+"
+        ],
+        [
+          "pgre-cutoff-eliminates-fellows-disproportionately-women",
+          "+"
+        ],
+        [
+          "vgre-ranking-white-overrepresented-iti-pool",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "minority-ethnic-lower-first-attempt-pass-odds",
+      "question": "Do candidates from minority ethnic groups pass medical examinations less often, once prior attainment and background are allowed for?",
+      "members": [
+        [
+          "asian-black-candidates-less-likely-pass-mrcs-part-b",
+          "+"
+        ],
+        [
+          "bme-candidates-underperform-all-five-assessments",
+          "+"
+        ],
+        [
+          "ethnic-differences-actual-performance-osce",
+          "+"
+        ],
+        [
+          "adjustment-explains-theoretical-not-skills-disparities",
+          "~"
+        ],
+        [
+          "broad-sampling-reduces-ethnic-grade-differences",
+          "~"
+        ],
+        [
+          "he-assessment-group-differences-pervasive-but-small",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "problem-type-moderates-gender-difference",
+      "question": "Do multiple-choice questions favour male learners compared with open questions?",
+      "members": [
+        [
+          "cmc-questions-disproportionately-harm-marginalized-groups",
+          "~"
+        ],
+        [
+          "no-female-disadvantage-multiple-choice",
+          "-"
+        ],
+        [
+          "no-gender-gap-final-exam",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "stereotype-threat-not-supported-in-selection",
+      "question": "Do reminders of a group stereotype lower that group's test scores?",
+      "members": [
+        [
+          "gender-inquiry-no-csem-performance-effect",
+          "+"
+        ],
+        [
+          "technical-skills-gender-mixed-training-erases-gaps",
+          "+"
+        ],
+        [
+          "social-identity-threat-working-memory-performance",
+          "-"
+        ],
+        [
+          "stereotype-threat-compromises-performance",
+          "-"
+        ],
+        [
+          "test-order-intervention-reduces-stereotype-threat-girls-math",
+          "-"
+        ],
+        [
+          "stereotype-threat-reverses-boys-reading-gender-gap",
+          "-"
+        ],
+        [
+          "stereotype-threat-partly-explains-ses-achievement-gap",
+          "-"
+        ]
+      ]
     }
   ]
 }

@@ -43,8 +43,9 @@ Multi-arm parallel-group randomized controlled equivalence trial of first-year m
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Both errorful learning methods (self- and other-generated invalid designs) improve near transfer of experimental design principles more than errorless practice, and self-generated deliberate errors yield the best near transfer](deliberate-erring-improves-near-transfer-experimental-design.md) — the general claim this finding bears on, with the studies behind it
 - [Compression-rate performance is significantly equivalent across EM, EA, and no-instruction control arms after BLS training](cr-significant-equivalence-all-arms.md) — related
 - [Error Avoidance instructions produce compression-depth performance equivalent to receiving no error instructions at all](ea-control-cd-equivalence.md) — related
 - [CPR trainees told that errors are part of learning performed chest compressions at least as well a week later as trainees told to avoid errors or told nothing about errors](em-not-detrimental-to-performance.md) — related

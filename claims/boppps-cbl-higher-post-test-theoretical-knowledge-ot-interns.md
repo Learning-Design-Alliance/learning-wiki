@@ -47,6 +47,8 @@ Randomised controlled trial of 60 undergraduate OT interns (30 per group) in a o
 Problems in the article itself, found on checking this page against it: Some printed statistics are implausible: satisfaction correlates with theory score at r = 0.999 in the control group and 0.977 in the experimental group, and the change-score tests, t(30.14) = 22.41 and t(30.04) = 20.49, imply that all 30 control students gained almost exactly the same number of points (about 4 on theory, 5 on skills). The trial was registered retrospectively.
 
 ## Related Claims
+
+- [BOPPPS teaching significantly improves final knowledge examination scores compared with LBL with a large effect (SMD 1.56)](boppps-improves-knowledge-examination-scores-vs-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [BOPPPS-CBL instruction is associated with significantly higher adjusted post-test knowledge scores than lecture-based learning in undergraduate HAI education](boppps-cbl-higher-adjusted-posttest-hai-knowledge.md) — related
 - [Integrated online-PBL-CBL teaching yields higher total theoretical examination scores than traditional lecture-based teaching in breast surgery education](online-pbl-cbl-higher-theoretical-exam-scores-breast-surgery.md) — related
 - [BOPPPS-CBL interns scored significantly higher on OSCE clinical skills, with change-score analysis as the primary analysis due to a significant group × pre-test interaction](boppps-cbl-higher-osce-clinical-skills-ot-interns.md) — related

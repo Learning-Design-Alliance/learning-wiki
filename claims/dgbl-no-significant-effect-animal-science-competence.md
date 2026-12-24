@@ -43,8 +43,9 @@ Quasi-experimental between-groups study in Oklahoma secondary animal science cou
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that students learning with serious games often perform better on content knowledge assessments than those in traditional settings](serious-games-better-content-knowledge-than-traditional.md) — the general claim this finding bears on, with the studies behind it
 - [A serious digital game produced no statistically significant effect on secondary students' mathematics achievement, as measured by a standardized mathematics examination, compared with lecture and discussion](dgbl-no-significant-effect-mathematics-achievement.md) — related
 - [A 10-day digital game on swine diseases gave no significant difference from lecture and discussion in students' animal science or mathematics scores](manova-omnibus-dgbl-effect-negligible.md) — related
 - [Experiential learning and direct instruction produce no statistically significant difference in secondary agriculture students' ARCS motivation](experiential-vs-direct-instruction-no-motivation-difference.md) — related

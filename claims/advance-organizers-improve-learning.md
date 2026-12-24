@@ -86,7 +86,7 @@ Mayer responds to Barnes and Clawson's (1975) conclusion that organizers "do not
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does other material given before the lesson (an organizer, an activation prompt) do the same job?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **23 distinct studies** (14 causal, 4 quant-synthesis, 3 associational, 2 review), `q2`–`q4`, 9 of 23 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does other material given before the lesson (an organizer, an activation prompt) do the same job?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **24 distinct studies** (15 causal, 4 quant-synthesis, 3 associational, 2 review), `q2`–`q4`, 9 of 24 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -113,6 +113,7 @@ Mayer responds to Barnes and Clawson's (1975) conclusion that organizers "do not
 | Dunn et al. 1979 | q2 · associational · r2 | i? | [Information at higher levels of an acquired hierarchical organization is recalled better t](higher-hierarchy-levels-recalled-better.md) (qualifies) |
 | [Amante et al. 2025](https://doi.org/10.1007/s11251-025-09764-1) | q3 · causal · r2 | i3 · large main effect of task on recall, η2 = 0.20 | [After the same reading and interspersed tasks, learners who then rebuilt the organization ](strong-acquisition-tasks-improve-internalization.md) (qualifies) |
 | [Soleimani & Nabizadeh 2012](https://doi.org/10.5539/elt.v5n9p78) | q2 · causal · r1 | i? | [After the same reading and interspersed tasks, learners who then rebuilt the organization ](strong-acquisition-tasks-improve-internalization.md) (qualifies) |
+| [Ausubel 1960](https://doi.org/10.1037/h0046669) | q3 · causal · r1 | i? | [Advance organizers facilitated retention of unfamiliar but meaningful verbal material in c](advance-organizers-retention-college-students.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -145,6 +146,8 @@ Open questions: most of the evidence base predates modern multimedia learning re
 
 ## Related Claims
 
+- [Concept mapping shows a large effect for low-achieving students (g = 2.019) and moderate effect for high-achieving students (g = 0.610), not significantly different](concept-maps-large-effect-low-achieving-students.md) — the general claim this finding bears on, with the studies behind it
+
 - [In the few studies that split by ability, learning techniques helped low-ability students and not high-ability students](learning-techniques-benefit-low-ability-not-high-ability-students.md) — the general claim this finding bears on, with the studies behind it
 
 - [Activation improves learning.](activation-improves-learning.md) — organizers are a designer-led way of activating relevant prior knowledge before instruction
@@ -166,7 +169,7 @@ Open questions: most of the evidence base predates modern multimedia learning re
 - [Using a flexible functional form, the estimated benefit of improving a competency depends on a student's existing strengths and weaknesses in other competencies](competency-benefits-depend-on-other-competencies.md) — related
 - [Learners with high prior knowledge benefit more from segmenting in retention performance than learners with no or low prior knowledge](prior-knowledge-moderates-segmenting-retention.md) — related
 - [Advance organizers facilitate conceptual retention and far transfer of unfamiliar technical material for learners lacking relevant prior knowledge](advance-organizers-far-transfer-unfamiliar-technical-material.md) — related
-- [Well-organized texts following rhetorical schemata are better remembered than disorganized texts, and high-structure information is more likely to be recalled](organized-text-high-structure-recall-advantage.md) — related
+- [Organized texts are better remembered when readers are aware of their structure, and high-level information is more likely to be recalled than details](organized-text-high-structure-recall-advantage.md) — related
 - [Structural signals show no consistent recall benefits but can aid deeper understanding measured by problem-solving tests](structural-signals-aid-problem-solving-not-recall.md) — related
 - [Lower health literacy and weaker cognitive abilities are associated with poorer performance on common healthcare tasks](lower-health-literacy-weaker-cognition-poorer-health-task-performance.md) — related
 - [In one meta-analysis of simulations, reflection phases went with larger effects at higher education levels (g = 1.10 vs 0.52), while examples had nearly the same effect at both levels](prior-knowledge-moderates-scaffolding-effectiveness.md) — related

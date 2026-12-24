@@ -43,7 +43,8 @@ The survey reports study [71], an A/B testing analysis that "challenged altogeth
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching presence is moderately positively correlated with actual learning in online and blended courses (r = .353)](teaching-presence-moderate-correlation-actual-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Forum involvement declines sharply as a MOOC progresses, and instructor participation does not reduce the decline rate](forum-posts-decline-as-course-progresses.md) — related
 - [Course-level factors increasing MOOC effectiveness include discussion forums, multiple resources and delivery systems, interactivity, and teacher communication and support](mooc-course-level-effectiveness-factors.md) — reports the opposite

@@ -43,8 +43,9 @@ Linear mixed-model analysis of the cluster-randomized (with quasi-experimental C
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A significant overall improvement in academic achievement was detected after physical activity programs compared with controls](pa-interventions-improve-overall-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [The intervention effects on mathematics are robust across model specifications and did not differ between RCT and COVID-affected implementation contexts](math-effects-robust-across-rct-and-covid-contexts.md) — related
 - [The intervention does not change general motivation for mathematics measured by the SRQ-A](no-change-general-mathematics-motivation-srq-a.md) — related
 - [In-session autonomy, competence and intrinsic motivation are higher during basketball mathematics than during classroom mathematics](higher-in-session-motivation-during-basketball-mathematics.md) — related

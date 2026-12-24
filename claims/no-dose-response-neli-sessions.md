@@ -43,8 +43,9 @@ Preliminary analyses within the field trial, in which the number of sessions eac
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Tier 2 dosage and scheduling findings are mixed: more frequent kindergarten sessions helped, but first-grade studies found no outcome differences across 16-hour and 32-hour schedules](tier2-dosage-scheduling-mixed-findings.md) — the general claim this finding bears on, with the studies behind it
 - [Number of intervention sessions delivered is not associated with school-pair level impacts on TEMA-3](no-dosage-impact-relationship.md) — related
 - [No relationship was found between treatment dosage variables and students' response to the NS1 intervention](nsl1-no-dose-response-relationship.md) — related
 - [No moderator variable (intervention type, group size, grade level, implementer, or hours of intervention) significantly explained variance in Tier 2 intervention effects, though statistical power was limited](tier2-moderator-analyses-null-findings.md) — related

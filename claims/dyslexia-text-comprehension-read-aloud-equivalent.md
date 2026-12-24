@@ -41,10 +41,11 @@ GL&SCHR text comprehension results, in which the text was presented in print and
 
 ## Discussion
 
-
 ## Learner Variables
 - [Learning Disabilities and Developmental Differences](../learner-variables/learning-disabilities.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Text-to-speech and read-aloud tools have a significant positive average effect on reading comprehension for students with reading disabilities (d̄ = .35)](tts-read-aloud-positive-average-effect-reading-disabilities.md) — the general claim this finding bears on, with the studies behind it
 - [Children with dyslexia read texts significantly more slowly than typical readers in both oral and silent reading](children-dyslexia-slower-both-reading-modes.md) — related
 - [Higher background knowledge enables better reading comprehension for both skilled and low-skilled primary readers](background-knowledge-improves-comprehension-primary.md) — related

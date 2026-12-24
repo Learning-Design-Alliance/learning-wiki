@@ -44,8 +44,9 @@ RM-ANOVA on the knowledge application test (eight open CDR scenarios, administer
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](worked-examples-with-practice-improve-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Self-explaining worked examples improve declarative knowledge of CDR strategies more than solving problems](worked-examples-improve-cdr-declarative-knowledge.md) — related
 - [Worked examples improved the exchange of relevant information in collaborative diagnostic reasoning more than problem solving did, in the initial-situation and hypothesis-generation steps, but not the diagnostic outcome](worked-examples-improve-information-exchange-process.md) — related
 - [Adult players who studied worked examples scored significantly higher on a game-based problem-solving retention question than a control group](worked-examples-improve-problem-solving-strategy-retention-in-a-puzzle-game.md) — related

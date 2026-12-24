@@ -41,6 +41,7 @@ Meta-analysis of additional (non-EF) outcome measures from Table 2, including ea
 
 ## Discussion
 
-
 ## Related Claims
+
+- [False-belief training improved preschoolers' theory of mind scores but not their language skills, according to one study cited in the article](false-belief-training-no-language-effect.md) — the general claim this finding bears on, with the studies behind it
 - [An after-school EF/VS intervention improves directly assessed executive function in kindergarten and first-grade children (intent-to-treat)](after-school-intervention-improves-executive-function.md) — related

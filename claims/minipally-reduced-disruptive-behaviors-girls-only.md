@@ -43,8 +43,9 @@ Cluster-randomized controlled trial in 19 child care centers (n = 361 children);
 
 ## Discussion
 
-
 ## Related Claims
+
+- [SEL programs reduce conduct problems and emotional distress by small amounts](sel-programs-reduce-behavior-problems-distress.md) — the general claim this finding bears on, with the studies behind it
 - [Hispanic children scored significantly lower than non-Hispanic children on post-intervention 12-skills, while boys and girls were not differentially impacted](all4kids-ethnicity-gap-no-sex-difference.md) — related
 - [The intervention had no main effect on children's post-intervention disruptive behaviors](minipally-no-main-effect-disruptive.md) — related
 - [Family socio-economic status did not moderate the intervention's impact on disruptive behaviors](minipally-no-ses-moderation.md) — related

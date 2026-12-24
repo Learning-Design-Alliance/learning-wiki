@@ -14,7 +14,7 @@ grain_size: course
 # Portfolio Assessment Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (16 for, 10 mixed, 4 against) · 18 studies (8 causal, 4 design, 2 qualitative, 2 theoretical, 1 review, 1 associational), `q1`–`q3` · 2 of 18 report an effect size · 30 claims rest on one study
+> **Evidence** · 32 claims (17 for, 11 mixed, 4 against) · 20 studies (9 causal, 4 design, 2 associational, 2 qualitative, 2 theoretical, 1 review), `q1`–`q3` · 2 of 20 report an effect size · 32 claims rest on one study
 
 ## Description and scope
 
@@ -88,6 +88,15 @@ Ask for three facts when the brief omits them: **what the portfolio must evidenc
 | The brief asks for a fixed reflection template for every learner | Offer a few open prompts instead of one fixed format | [Forced, fixed-format reflection](../claims/reflective-portfolio-dissatisfaction-forced-reflection.md) [-W] |
 | The portfolio would span a whole programme, not one course | Start in one course or capstone and expand across several courses over time | [One programme moved ePortfolio from a capstone to four required courses](../claims/philanthropic-studies-epportfolio-curricular-integration.md) [~W] |
 | The class is large and teacher feedback on every piece is not feasible | Add structured peer feedback against the criteria at early checkpoints and keep teacher feedback for selected pieces | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do learners assessed by portfolio achieve more than learners taught and assessed in other ways?* [Portfolio-based instruction improves EFL learners' reading comprehension scores relative to non-portfolio instruction](../claims/portfolio-assessment-improves-efl-reading-comprehension.md) [+W]
+- *Can different raters score the same portfolios consistently?* [Mathematics portfolio total-score rater reliability improved to moderately high levels in 1992-93, particularly in Grade 8](../claims/vermont-math-total-score-reliability-1993.md) [~M]
+- *Does building a portfolio in a course raise learners' engagement, achievement and persistence?* [Compared with non-ePortfolio peers, students in courses requiring ePortfolios were generally more engaged, earned higher grades, and were more likely to complete and persist, per the 26-institution project evidence](../claims/epportfolio-courses-engagement-grades-persistence.md) [+W]
+- *Does having a class review its own shared inquiry deepen what the community and its members learn?* [In one study of four classes, the class using portfolios guided by knowledge-building principles scored higher on a 300-word essay than the other three](../claims/portfolio-principles-higher-conceptual-understanding.md) [+M]
 
 ## Elements and limits
 

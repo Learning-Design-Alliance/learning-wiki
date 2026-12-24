@@ -48,5 +48,5 @@ Descriptive analysis of summarised FOMM process models across the three strategi
 - [Secondary students' essay-writing trace data reveal three SRL strategies, with Read first, write next the most common](secondary-essay-three-srl-strategies.md) — related
 - [Secondary students' SRL strategy use varies across repeated essay-writing sessions one week apart](srl-strategy-variability-across-sessions.md) — related
 - [Pair's self-evaluation performed every four sessions may make students more aware of their reading level and progress, enabling strategies for improvement crucial for modification of the self-concept](pair-self-evaluation-metacognitive-awareness.md) — related
-- [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — related
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](metacognitive-prompts-improve-learning.md) — related
 - [Write intensively, read selectively was associated with significantly higher post-test scores than both other strategies](write-intensively-higher-post-test.md) — related

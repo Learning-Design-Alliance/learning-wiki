@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Teachers' concerns follow a developmental trend from lower to higher stages during curriculum implementation"
-description: "Teachers' concerns follow a developmental trend from lower to higher stages during curriculum implementation"
+title: "In one year-long study of thirty elementary teachers using a new science curriculum, concerns showed a general developmental trend"
+description: "In one year-long study of thirty elementary teachers using a new science curriculum, concerns showed a general developmental trend"
 id: stages-of-concern-developmental-trend
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-09-27
 evidence_strength: moderate
 newest_evidence: 1977
-source_checked: 2026-12-23
 sources:
   - id: loucks-1977
     resource: "https://eric.ed.gov/?id=ED250163"
@@ -21,11 +20,11 @@ sources:
     rigour: 1
 ---
 
-# Teachers' concerns follow a developmental trend from lower to higher stages during curriculum implementation
+# In one year-long study of thirty elementary teachers using a new science curriculum, concerns showed a general developmental trend
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 1977 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 1977 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -46,14 +45,15 @@ One-year longitudinal SoCQ study of the concerns of Kansas elementary teachers w
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do adopters' concerns move in the expected order, from self through task to impact concerns, over a period of use?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **4 distinct studies** (2 associational, 1 qualitative, 1 theoretical), `q1`–`q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do adopters' concerns move in the expected order, from self through task to impact concerns, over a period of use?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **5 distinct studies** (2 associational, 2 qualitative, 1 theoretical), `q1`–`q2`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| Loucks 1977 | q1 / q2 · associational · r1 | i? | this claim; [After a two-week SCIS workshop, participants' concerns were lower at the early stages and ](workshop-shifts-concerns-toward-user-profile.md) (supports); [Individual teachers' concern profiles vary widely and can diverge from group trends during](individual-concern-profiles-vary-widely.md) (qualifies) |
-| Olsen 1990 | q2 · associational · r1 | i? | [Teacher concern development is better characterized as progression and retreat than linear](teacher-concern-progression-and-retreat.md) (qualifies); [In a small volunteer study, unmentored teachers voiced impact concerns by the end of the y](mentors-may-inhibit-concern-development.md) (qualifies) |
+| Loucks 1977 | q1 / q2 · associational · r1 | i? | this claim; [After a two-week SCIS workshop, participants' concerns were lower at the early stages and ](workshop-shifts-concerns-toward-user-profile.md) (supports); [Individual teachers' concern profiles vary widely and can diverge from group trends during](individual-concern-profiles-vary-widely.md) (qualifies); [Anticipating a workshop versus having prior workshop experience differentiates teachers' c](prior-workshop-experience-differentiates-concerns.md) (supports); [Management concerns never predominated for any group in the SCIS implementation, contrary ](management-concerns-never-predominated-scis.md) (qualifies) |
+| Olsen 1990 | q2 · associational · r1 | i? | [Teacher concern development is better characterized as progression and retreat than linear](teacher-concern-progression-and-retreat.md) (qualifies); [In a small volunteer study, unmentored teachers voiced impact concerns by the end of the y](mentors-may-inhibit-concern-development.md) (qualifies); [First-year teachers without mentors showed fewer self concerns and more impact concerns ov](unmentored-first-year-task-concerns-flat.md) (qualifies) |
 | Wesley 1996 | q1 · qualitative · r2 | i? | [Early self- and task-related concerns are maintained alongside later impact concerns as ad](early-concerns-maintained-alongside-later-concerns.md) (qualifies) |
 | Hall 1983 | q1 · theoretical · r2 | i? | [Not all educators develop impact concerns even when colleagues do; concern change cannot b](not-all-educators-develop-impact-concerns.md) (qualifies) |
+| [Gretchen Geng · Junyu Chen 2026](https://doi.org/10.1007/s11423-026-10602-5) | q2 · qualitative · r2 | i? | [Teachers' AI integration followed a developmental trajectory from self to task and impact ](ai-integration-self-task-impact-trajectory.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

@@ -43,8 +43,9 @@ School-randomised trial of Mathematics Mastery, a whole-school approach covering
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Combining this Year 1 trial with a second randomised controlled trial of Mathematics Mastery in Year 7 yields a statistically significant average impact of one additional month's progress](mathematics-mastery-combined-meta-analysis-one-month.md) — related
 - [No reliable sign was found that the effect of Mathematics Mastery in Year 1 depends on pupils' prior achievement](mathematics-mastery-no-differential-effect-by-prior-achievement.md) — related
 - [No reliable difference was detected in Year 6 pupils' national reading or maths tests between Hampshire Hundreds schools and control schools](hampshire-hundreds-ks2-indeterminate-effect.md) — related

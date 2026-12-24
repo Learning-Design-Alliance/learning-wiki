@@ -47,7 +47,7 @@ Authors' interpretation offered without direct tests of the individual factors; 
 ## Related Claims
 - [Students rate the smartphone video learning materials positively, but about half report videos freezing](student-questionnaire-video-freezing-issue.md) — related
 - [Nursing students on clinical placement said a smartphone reflection app made regular reflection easier and lowered their mental workload](reflection-app-lowers-barriers-structural-reflection-nursing-placement.md) — related
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — related
 - [Students perceived flipped learning as having a distinct set of affordances (flexible video access, preparation, interaction) and constraints (video length, lack of guidance while watching)](flipped-learning-affordances-constraints-perceptions.md) — related
 - [Smartphone e-learning video materials produce significantly larger pre-to-post examination score gains than no learning material in dental hygiene students](smartphone-elearning-dental-treatment-videos-outperform-no-material.md) — related
 - [The authors expect the immersive interactive learning setting to significantly improve learning outcomes, pending rigorous user studies](immersive-qc-learning-outcome-expectation.md) — related

@@ -62,8 +62,9 @@ Oral presentation of abstract problems to the Kolkata working children. The arti
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Introductory students can reproduce a just-studied solved isomorphic problem yet still fail to transfer that learning to a three-step isomorphic quiz problem](reproduction-does-not-imply-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Market arithmetic skills transfer to new hypothetical market problems, but with a substantial loss of accuracy](market-skills-transfer-within-domain-with-loss.md) — related
 - [Children working in markets accurately perform complex multi-step arithmetic in real transactions, mostly mentally](market-working-children-accurate-real-transactions.md) — related
 - [Non-working school children show the reverse pattern: accurate on abstract problems but failing applied market problems, relying on inefficient written algorithms](school-children-fail-applied-market-problems.md) — related

@@ -17,7 +17,7 @@ sources:
 # Intelligent tutoring system for fractions used in individual, collaborative, and combined learning conditions
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 theoretical), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 An intelligent tutoring system for fractions served as the core learning environment in this study, deployed with "382 4th and 5th grade students" across three conditions: a combined condition and "individual or collaborative-only learning conditions." The ITS logged process data on students' hints and errors over time, which the authors analyzed to compare conditions, and the activity supported reported situational interest measures.

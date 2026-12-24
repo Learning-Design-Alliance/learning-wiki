@@ -43,8 +43,9 @@ Test items linked to key ideas were analyzed within the learning ANCOVA; "an ite
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Better note quality and quantity relate to better memory, verbatim overlap relates negatively, and noted propositions are far more likely to be recalled](note-quality-quantity-verbatim-overlap-effects.md) — the general claim this finding bears on, with the studies behind it
 - [The unrestricted copy-paste tool was significantly more likely to record ideas together in one selection than the novel restricting and recommending interfaces](fewer-multiple-sentence-selections-with-restrictive-interfaces.md) — related
 - [Initial short-answer tests outperform initial multiple-choice tests mainly when feedback follows them; without feedback, the higher initial success of multiple-choice tests can favor multiple-choice](feedback-determines-whether-short-answer-retrieval-outperforms-multiple-choice.md) — related
 - [Presence of an idea in notes was a significant positive factor for learning, significant only for the two novel tools, while being alone in notes ran positive for unrestricted and negative for click-select](note-behavior-learning-association-varies-by-tool.md) — a narrower finding that bears on this claim

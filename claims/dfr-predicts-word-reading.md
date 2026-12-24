@@ -62,8 +62,9 @@ Same latent growth curve analysis of the field trial: for CM meaning-focused DFR
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The ISI intervention produced greater reading comprehension growth than control, about a two-month grade-equivalent difference (d = .25)](isi-treatment-effect-reading-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Treatment teachers used A2i software only to a moderate level, attending to recommended groupings but not fully following recommended amounts and types of instruction](a2i-fidelity-moderate-usage.md) — related
 - [The more precisely first graders received A2i-recommended amounts of TCM-CF and CM-MF instruction, the stronger their letter-word reading and passage comprehension growth](instruction-precision-predicts-literacy-growth.md) — related
 - [Precision of instruction predicted outcomes regardless of condition, and teacher qualifications and school characteristics did not predict precision or outcomes](precision-effect-invariant-teacher-factors-null.md) — a broader claim this one bears on

@@ -53,6 +53,14 @@
         [
           "modest-in-semester-engagement-genai-feedback-tool",
           "~"
+        ],
+        [
+          "maaps-advising-significant-gains-gpa-credits-graduation",
+          "+"
+        ],
+        [
+          "gps-advising-equity-gap-narrowing",
+          "~"
         ]
       ]
     },

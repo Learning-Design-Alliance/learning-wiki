@@ -81,8 +81,9 @@ Across both conditions, "most participants were predominantly engaged in the pre
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Online students taught discussion strategies and post labels wrote more Phase I and II posts than a non-randomised comparison section, with no significant difference in Phases III to V](intervention-raises-phases-i-ii-not-iii-v.md) — the general claim this finding bears on, with the studies behind it
 - [Social comparison feedback shifted group-regulated focus toward task-related codes in online asynchronous collaboration](scf-enhances-group-task-regulation-focus.md) — related
 - [Group-level feedback visualizations increased shared vocabulary connections, but student metadiscourse remained teacher-dependent](group-level-feedback-visualizations-metadiscourse.md) — related
 - [Anticipated self-referential feedback promotes mastery goal adoption, whereas anticipated normative feedback promotes performance-approach and performance-avoidance goal adoption](anticipated-feedback-shapes-goal-adoption.md) — related

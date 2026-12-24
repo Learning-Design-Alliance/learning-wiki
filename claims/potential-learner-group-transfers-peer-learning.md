@@ -46,5 +46,5 @@ Descriptive flowchart analysis (Fig. 3) of response patterns on the 33 question 
 
 ## Related Claims
 - [Correct-vote switching after peer discussion depends strongly on whether the peer answered correctly, but subsequent isomorphic-question success is similar across peer-correctness subgroups](peer-answer-correctness-moderates-vote-switching.md) — related
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — a broader claim this one bears on
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — a broader claim this one bears on
 - [Learning gains after peer discussion reflect more than copying, but revote improvements may overestimate understanding](pi-peer-discussion-more-than-copying.md) — related

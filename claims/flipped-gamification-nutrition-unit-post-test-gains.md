@@ -43,8 +43,9 @@ Descriptive statistics (Table 4) from the pre-experimental pre-test/post-test st
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Gamification positively and significantly affects students' perceptions of autonomy](gamification-enhances-perceived-autonomy.md) — the general claim this finding bears on, with the studies behind it
 - [The ad hoc 16-item Likert-5 questionnaire measuring motivation, autonomy and self-regulation showed acceptable validity and reliability (KMO = 0.807; α = 0.81)](adhoc-questionnaire-mot-aut-ser-validity.md) — related
 - [School type predicted autonomy and self-regulation but not motivation in regression models, with modest explained variance](school-type-predicts-autonomy-selfregulation-not-motivation.md) — related
 - [PBL and flipped classrooms frequently show better post-test performance and knowledge retention than traditional methods](pbl-flipped-better-post-test-performance.md) — a broader claim this one bears on

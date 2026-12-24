@@ -43,8 +43,9 @@ Two teachers each taught one intact class by cognitive apprenticeship and one by
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that cognitive apprenticeship instructional methods were significantly more effective than traditional methods for college-level writing skills](ca-methods-more-effective-than-traditional-writing-college.md) — the general claim this finding bears on, with the studies behind it
 - [Cognitive apprenticeship students became more anxious about mathematics but reported gains in self-confidence, rapport, and enjoyment](cognitive-apprenticeship-attitude-anxiety-confidence-effects.md) — related
 - [Cognitive apprenticeship instruction produced no significant differences from traditional instruction on post-treatment problem-solving, final, and standardized mathematics exams in community college technical mathematics](cognitive-apprenticeship-no-significant-exam-differences-technical-math.md) — related
 - [Community college technical mathematics classes taught by cognitive apprenticeship scored higher than lecture classes on hourly trigonometry tests, with no reliable difference detected on the end-of-course exams](hourly-exam-differences-trigonometry-not-algebra.md) — related

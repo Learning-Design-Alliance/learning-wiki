@@ -47,7 +47,7 @@ Based on its meta-analytic findings, the review recommends that digital learning
 - [Student self-produced videos improve practical skills for a cervical spine scenario but not for a vestibular implant scenario](../claims/self-produced-videos-practical-skills-scenario-dependent.md) [+W]
 - [Websites improve practical skills performance in physiotherapy education](../claims/websites-improve-practical-skills-physiotherapy.md) [+W]
 - [Other blended learning technologies show mixed effects on theoretical knowledge acquisition across individual studies](../claims/blended-other-technologies-knowledge-mixed.md) [~W]
-- [Distance learning shows no significant difference in knowledge acquisition compared to traditional classroom teaching](../claims/distance-learning-knowledge-null-physiotherapy.md) [~W]
+- [A review found one trial of distance learning in physiotherapy education, with 33 students, and reports no significant difference between the groups, though the result it prints is for baseline knowledge](../claims/distance-learning-knowledge-null-physiotherapy.md) [~W]
 - [Blended learning designs show no significant pooled effect on students' perceptions of learning, though most individual studies favour interventions](../claims/blended-learning-student-perceptions-mixed.md) [~W]
 
 ## Related Strategies

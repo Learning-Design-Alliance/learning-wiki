@@ -43,10 +43,11 @@ Result-analysis section of the systematic review of empathy interventions in hea
 
 ## Discussion
 
-
 ## Learner Variables
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Behavioural empathy interventions for physicians and medical students improve empathy skills with a moderate pooled effect (d = 0.50)](empathy-interventions-physicians-moderate-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Experiential empathy training interventions show improvement across studies, with further evidence of effectiveness against humanistic educational strategies](experiential-empathy-training-improvement-health-students.md) — related
 - [Empathy and communication interventions show short-term gains but evidence on persistence over time is inconsistent](soft-skills-intervention-gains-not-sustained.md) — related

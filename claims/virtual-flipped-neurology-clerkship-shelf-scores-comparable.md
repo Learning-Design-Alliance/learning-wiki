@@ -43,8 +43,9 @@ Retrospective observational cohort comparing 37 EBC students to 284 EAC students
 
 ## Discussion
 
-
 ## Related Claims
+
+- [For college students who can choose between online and in-person sections, taking a course online lowers grades both in that course and in future courses](online-course-lower-grades-current-and-future.md) — the general claim this finding bears on, with the studies behind it
 - [Delayed clinical training after the virtual rotation did not improve shelf exam scores — the EADC cohort scored numerically lower than the EBC cohort](delayed-clinical-training-did-not-raise-shelf-scores.md) — related
 - [Students reported learning clinical skills beyond the virtual rotation's scope poorly or not at all, raising questions about shelf exam validity](shelf-exam-may-miss-clinically-relevant-skills.md) — related
 - [Secondary comparisons — same-year EAC, matched-quarter EAC, and delayed-testing EADC — each showed no significant score difference versus the virtual-rotation cohort](virtual-clerkship-secondary-cohort-comparisons-null.md) — a broader claim this one bears on

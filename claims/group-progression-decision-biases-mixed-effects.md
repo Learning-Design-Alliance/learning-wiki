@@ -81,8 +81,9 @@ Argument that when people work collectively, social interactions and perceived p
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Group settings and guidelines each promoted calibration accuracy and achievement in a high school biology factorial experiment](group-settings-and-guidelines-promote-calibration.md) — the general claim this finding bears on, with the studies behind it
 - [Awareness of biases in combining assessment information could improve the robustness of student progression decisions](awareness-of-biases-improves-progression-decisions.md) — related
 - [Decision-making biases are prevalent in clinical errors but largely ignored in medical education, which teaches them mainly by lecture](decision-biases-prevalent-but-undert-aught-in-medical-education.md) — related
 - [During the debrief, most students reported noticing wrong turns but very few spoke up, illustrating authoritative bias, bandwagon effect and halo effect first-hand](deliberate-getting-lost-evoked-biases-first-hand.md) — related

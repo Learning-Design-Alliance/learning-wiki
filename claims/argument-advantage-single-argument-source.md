@@ -85,7 +85,6 @@ Causal-connective analysis in Experiment 2: "More causal connections were made w
 ## Related Claims
 - [Argument writing produced more transformed and more causal essays than narrative or summary writing (Experiment 1)](argument-writing-transformed-causal-essays.md) — related
 - [Argument writing tasks produce better understanding of multi-source web text than narrative or essay writing on transformed sentences, inference verification, and critical analogy measures](argument-writing-better-understanding-than-narrative-essay.md) — a broader claim this one bears on
-- [Argument writing tasks produce better understanding of electronic text than narrative or essay writing](argument-writing-task-better-understanding-electronic-text.md) — a broader claim this one bears on
 - [Sentence recognition was best when text format matched the writing task in Experiment 1, with no significant writing-task effect in Experiment 2](format-match-sentence-recognition.md) — related
 - [In Experiment 2, the two-window/argument condition outperformed essay conditions on all measures (ps<.08), but the window effect on understanding measures was not evident](two-window-argument-science-window-effect-mixed.md) — related
 - [Reading two narrative texts led tenth graders to include more arguments in their essays than reading two expository texts](narrative-pair-more-arguments-than-expository-pair.md) — related

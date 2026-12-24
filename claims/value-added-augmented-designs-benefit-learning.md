@@ -90,14 +90,28 @@ Value-added meta-analysis of 40 effect sizes from 20 studies comparing augmented
 > "Overall, the comparison of all enhanced versions versus standard versions showed a significant positive effect size for the enhanced designs (g¯ = 0.34, 95% CI [0.17, 0.51])."
 -->
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does adding support to a game teach more than the plain game, and does adapting that support to the player help further?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **5 distinct studies** (2 quant-synthesis, 2 causal, 1 theoretical), `q2`–`q4`, 3 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Clark 2016](https://doi.org/10.3102/0034654315582065) | q3 · quant-synthesis · r3 | i1; i2 | this claim |
+| [Yang Gui 2023](https://doi.org/10.1186/s40594-023-00424-9) | q4 · quant-synthesis · r3 | i1; i? | [Added game-design elements enhance STEM learning over base game versions with a small-to-m](meta2-added-design-elements-enhancement-effect.md) (supports) |
+| [Hou H-T 2026](https://doi.org/10.3389/fpsyg.2026.1950695) | q2 · theoretical · r2 | i2 | [GBL scaffolding improves learning outcomes (g = 0.43) but with high heterogeneity across s](cai-2022-gbl-scaffolding-g-0-43-heterogeneity.md) (supports) |
+| [Faber 2024](https://doi.org/10.1186/s12909-024-05698-3) | q3 / q4 · causal · r2 | i? | [No differences between adaptive and nonadaptive conditions in transfer test performance or](no-transfer-engagement-differences-adaptive-scaffolding.md) (counts against); [Adaptive scaffolding did not significantly change accuracy, scenario completion time, syst](adaptive-vs-nonadaptive-scaffolding-no-differences-gbl.md) (counts against) |
+| [Nergiz Ercil Cagiltay 2015](https://doi.org/10.1016/j.compedu.2015.04.001) | q3 · causal · r2 | i? | [Adding a real-time competition environment to a serious game improves learners' post-test ](competition-improves-post-test-serious-game.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
-
-
 
 ## Related Claims
 
+- [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
+
 - [Digital game conditions produce significantly better learning outcomes than nongame conditions (g = 0.33) in media comparisons](digital-games-outperform-nongame-media-comparisons.md) — related
-- [Multi-session game conditions outperform nongame conditions while single-session games do not, though total play duration shows no association with effect size](multiple-sessions-benefit-single-session-null.md) — related
+- [Multi-session game conditions outperform nongame conditions while single-session games do not, though total play duration shows no association with effect size](multiple-sessions-moderator-games.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — related
 - [Game design, not learner age or linguistic background, determines DGBL effectiveness; adventure games outperform non-adventure games](game-design-moderates-dgbl-effectiveness.md) — related
 - [Added game-design elements enhance STEM learning over base game versions with a small-to-medium pooled effect (g = 0.301)](meta2-added-design-elements-enhancement-effect.md) — possibly the same claim (merge candidate)

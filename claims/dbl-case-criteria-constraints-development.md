@@ -43,7 +43,8 @@ Same worksheet analysis of the Nature and Sea group: after being hesitant in the
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Lesson-plan quality grows steadily across three iterative design rounds, but no product reaches the excellent grade](iterative-design-steady-growth-no-excellent.md) — the general claim this finding bears on, with the studies behind it
 - [In the Soil case, apparent early success in evaluating alternatives was attributed to ready-made matrix tables, while by the last activity the group's decision matrices reflected multi-criteria decision making](dbl-case-decision-matrix-development.md) — related
 - [Students rank understanding-checks, problem identification and interactivity as the top benefits of EVS use, with fun ranked last](evs-benefit-ranking-feedback-top.md) — related

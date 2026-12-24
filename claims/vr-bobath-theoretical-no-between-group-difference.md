@@ -43,8 +43,9 @@ In the same assessor-blinded randomized controlled trial, Mann-Whitney U compari
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Immersive virtual reality environments had a positive, medium effect (d = 0.526) on students' academic achievement](immersive-vr-medium-positive-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Descriptive mean percentage changes from short-term to follow-up were approximately − 7% theoretical and + 3% practical in the virtual reality group versus − 14% theoretical and − 17% practical in the traditional group](vr-bobath-descriptive-percentage-changes.md) — related
 - [In a randomized controlled trial of Bobath concept instruction, between-group comparison of practical examination change scores from short-term to two-week follow-up showed a significant difference favoring immersive virtual reality instruction over traditional instruction](vr-bobath-practical-change-scores-favor-vr.md) — related
 - [From short-term to two-week follow-up, the traditional instruction group declined significantly on both theoretical and practical examinations while the virtual reality group showed no significant change on either outcome](within-group-decline-traditional-stability-vr.md) — related

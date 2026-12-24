@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Reading automaticity (CWPM) rose from pre-test to post-test on trained texts after an adapted repeated reading intervention in one group of adolescents with intellectual disability without a comparison group
-description: Reading automaticity (CWPM) rose from pre-test to post-test on trained texts after an adapted repeated reading intervention in one group of adolescents with intellectual disability without a comparison group
+title: "Three adolescents with mild intellectual disability read trained texts more automatically (more correct words per minute) during a repeated reading intervention than in baseline, in a multiple-baseline single-case study"
+description: "Three adolescents with mild intellectual disability read trained texts more automatically (more correct words per minute) during a repeated reading intervention than in baseline, in a multiple-baseline single-case study"
 id: rr-intervention-increases-cwpm-trained-texts-id
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Reading automaticity (CWPM) rose from pre-test to post-test on trained texts after an adapted repeated reading intervention in one group of adolescents with intellectual disability without a comparison group
+# Three adolescents with mild intellectual disability read trained texts more automatically (more correct words per minute) during a repeated reading intervention than in baseline, in a multiple-baseline single-case study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -43,11 +43,12 @@ Single-case experimental study (multiple baseline across participants) of three 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Reading Fluency](../learner-variables/reading-fluency.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Reading interventions produce a large effect on trained reading for students with disorders of intellectual development (g = 0.95)](reading-interventions-large-trained-reading-effect-id.md) — the general claim this finding bears on, with the studies behind it
 - [Automaticity gains from repeated reading generalize and are maintained on untrained texts with large effect sizes](rr-automaticity-gains-generalize-untrained-texts.md) — related
 - [Errors per minute fell moderately during repeated reading in adolescents with intellectual disability but returned toward baseline on untrained texts](rr-epm-accuracy-small-or-null-generalization.md) — related
 - [A meta-analysis of 18 repeated reading studies found moderate mean fluency gains and smaller comprehension gains, with adult implementation, speed cueing, and three to four readings as effective components](therrien-meta-analysis-repeated-reading-components.md) — a broader claim this one bears on

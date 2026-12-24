@@ -61,4 +61,4 @@ Exploratory comparison of NASA TLX global change scores in the randomized trial 
 - [Self-reported cognitive load (NASA TLX) is high and does not differ between expert and resident anesthetists in simulated PPH](nasa-tlx-no-group-difference-pph.md) — related
 - [Peer attention cues do not significantly change cognitive workload, and workload positively correlates with test accuracy](peer-attention-workload-null-and-positive-correlation.md) — related
 - [The AR-rendered-cube setup did not add to learners' reported cognitive load compared to a regular cube with video tutorials](ar-setup-no-extra-cognitive-load.md) — related
-- [Immersive VR imposes slightly higher global cognitive load than desktop VR, though both remain low-to-moderate](immersive-vr-higher-cognitive-load-than-desktop.md) — related
+- [One study reports higher cognitive load in immersive than in desktop VR, but its printed means are almost equal (4.36 and 4.27 out of 10) and do not fit its test statistic](immersive-vr-higher-cognitive-load-than-desktop.md) — related

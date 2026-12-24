@@ -46,7 +46,7 @@ Survey descriptive statistics (Table 4): medians of 45 min per session (range 15
 
 ## Related Claims
 - [No dose-response effect: video benefits do not systematically increase with intervention length](no-dose-response-video-duration.md) — related
-- [Gains were achieved with a relatively small tutoring dose: about 27 sessions averaging 25–45 minutes, roughly 15–19 hours across one school year](tutoring-dose-27-sessions-15-19-hours.md) — related
+- [In one randomized trial of after-school literacy tutoring, students received about 27 sessions of 25 to 45 minutes on average, and those tutored both semesters received roughly 15 to 19 hours over the school year](tutoring-dose-27-sessions-15-19-hours.md) — related
 - [An interactive forum organized in six 120-minute sessions produced a median pre-post overall score difference of 13% (P<0.001) among medical students](interactive-forum-score-improvement.md) — related
 - [Most surveyed UK therapists (59%) had received some form of selective mutism training, but only 15% received it during their professional qualification](sm-training-received-59-percent-15-percent-qualification.md) — related
 - [VR intervention dosage varied enormously across CRC studies, reflecting the absence of an evidence-based dose-recommendation system](vr-dosing-heterogeneity-no-dose-recommendation.md) — related

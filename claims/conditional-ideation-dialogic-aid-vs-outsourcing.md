@@ -41,6 +41,19 @@ RQ2 thematic analysis of focus groups reports this tension in participants' ethi
 
 > "GenAI could be valued as a dialogic aid that stimulates reflection, but it became ethically problematic when it displaced the researcher's own conceptual labour."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Where do students draw the line between acceptable AI help and AI doing the work?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **4 distinct studies** (2 qualitative, 1 associational, 1 design), `q1`–`q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Wei Dai and Cecilia Ka Yuk Chan 2026](https://doi.org/10.1186/s41239-026-00609-6) | q2 · qualitative · r3 | i? | this claim; [PGR students rejected GenAI generation of research ideas, original arguments, or whole pap](genai-authorship-boundary-rejected-substitution.md) (supports); [Ethical acceptability of GenAI use varied with disciplinary norms: assistance was more acc](disciplinary-norms-shape-genai-acceptability.md) (qualifies) |
+| [Tiina Leino Lindell 2026](https://doi.org/10.1007/s12528-025-09488-8) | q2 · qualitative · r2 | i? | [In interviews with 25 engineering students at one Swedish university, students described G](genai-ethics-reflection-versus-copying-boundaries.md) (supports) |
+| [Ruishi Chen 2026](https://doi.org/10.1007/s11423-026-10587-1) | q2 · associational · r2 | i? | [Students strongly oppose allowing AI chatbots to complete entire assignments, with 82.73% ](students-oppose-ai-complete-entire-assignments.md) (supports) |
+| [Angela Oates · Donna Johnson 2025](https://doi.org/10.1007/s40593-024-00452-8) | q1 · design · r2 | i? | [Focus-group participants preferred creating their own essays while viewing ChatGPT as an i](participants-prefer-own-essays-chatgpt-initial-resource.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -41,6 +41,25 @@ Fixed-effect meta-analysis (Hedges' g in CMA; transfer ratio in weighted least s
 
 > "Overall there was a cost for PTT (TR = 0.87*, k† = 65, g = –.06, k† = 35). This cost was moderated as follows."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does practising or studying a task as a whole beat taking it in parts first?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **10 distinct studies** (6 causal, 2 quant-synthesis, 1 theoretical, 1 review), `q1`–`q3`, 1 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Wickens 2013](https://doi.org/10.1177/0018720812451994) | q3 · quant-synthesis · r2 | i0; i1; i?; i2 | this claim; [The PTT transfer cost was localized in fractionation tasks, with neither cost nor benefit ](ptt-fractionation-cost-segmentation-null.md) (qualifies); [Load-reducing training strategies benefited low-experienced learners more than the full le](id-ptt-experience-moderator.md) (qualifies) |
+| [J. D. Heilman 1916](https://doi.org/10.1037/h0073918) | q1 · theoretical · r2 | i? | [A 1916 essay for teachers reported that most psychological investigations favoured reading](whole-method-study-beats-part-method.md) (supports) |
+| [Leppink 2015](https://doi.org/10.1007/s40037-015-0192-x) | q2 · review · r2 | i? | [A whole-task hypothesis-driven physical examination with somewhat higher intrinsic cogniti](hdpe-whole-task-higher-intrinsic-load-better-diagnostic-reasoning.md) (supports) |
+| [Pechstein 1917](https://doi.org/10.1037/h0071944) | q2 · causal · r1 | i? | [For rats, whole and pure part maze learning show no difference in trials, but the whole me](rats-whole-method-time-errors-advantage.md) (qualifies) |
+| [Pollock et al. 2002](<https://doi.org/10.1016/s0959-4752(01)00016-0>) | q3 · causal · r? | i? | [Learners new to a complex task tend to rate its load or complexity lower when they study i](part-task-practice-reduces-load-for-novices.md) (qualifies); [Isolated-interacting elements instruction produced superior high-element interactivity tes](exp1-high-element-interactivity-superiority.md) (counts against); [No performance benefit of isolated-interacting elements instruction for expert learners wi](exp4-no-benefit-expert-learners.md) (qualifies) |
+| [Sass 2016](https://doi.org/10.17077/etd.bilmdkma) | q2 · causal · r2 | i? | [Learners new to a complex task tend to rate its load or complexity lower when they study i](part-task-practice-reduces-load-for-novices.md) (qualifies) |
+| [Huang 2018](https://doi.org/10.29333/ejmste/90264) | q3 · causal · r2 | i? | [Learners new to a complex task tend to rate its load or complexity lower when they study i](part-task-practice-reduces-load-for-novices.md) (qualifies) |
+| [Sattelmayer Martin 2016](https://doi.org/10.1186/s12909-016-0538-z) | q2 · quant-synthesis · r2 | i? | [Whole practice versus part practice shows no statistically significant difference on proce](whole-vs-part-practice-no-significant-difference.md) (counts against) |
+| [Pechstein 1921](https://doi.org/10.1037/h0070137) | q2 · causal · r1 | i? | [The longer and more difficult the motor problem, the more advisable it is to break it into](difficult-problems-part-method-massed.md) (counts against) |
+| Mayer and Chandler 2000 | q3 · causal · r2 | i? | [Learner-paced part-before-whole presentation yielded better transfer than whole-before-par](exp1-part-whole-transfer-advantage.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -42,7 +42,7 @@ Whether a learner can plan, monitor and adjust without the structure being suppl
 ## Claims
 - [Self-regulated learning improves achievement](../claims/self-regulated-learning-improves-achievement.md) [+M] — the headline association
 - [Self-monitoring improves self-regulation and supports better learning decisions](../claims/self-monitoring-improves-self-regulation.md) [+M] — the mechanism the strategies target
-- [Metacognitive prompts improve learning](../claims/metacognitive-prompts-improve-learning.md) [+M] — prompting beats expecting — the structure has to come from somewhere
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](../claims/metacognitive-prompts-improve-learning.md) [+M] — prompting beats expecting — the structure has to come from somewhere
 - [Goal setting improves performance](../claims/goal-setting-improves-performance.md) [+M] — specific and proximal goals rather than exhortation
 - [Fluency judgments mislead learners](../claims/fluent-illusions-mislead-self-assessment.md) [-M] — why unaided self-assessment is not a signal to design around
 - [Self assessment accuracy is low without training](../claims/self-assessment-accuracy-is-low-without-training.md) [-M] — the same finding stated as a design constraint
@@ -72,7 +72,7 @@ Whether a learner can plan, monitor and adjust without the structure being suppl
 - [Preservice science teachers exposed to explicit reading strategy instruction showed the highest diversity and frequency of cognitive strategy use while reading a science text](../claims/explicit-instruction-highest-cognitive-strategy-use.md) [+M] — instruction changes it
 - [A framework report argues that finding purpose in learning increases engagement, self-regulation, and academic performance](../claims/purpose-increases-engagement-self-regulation-performance.md) [+W] — instruction changes it
 - [Red Light, Purple Light has potentially positive effects on preschool children's self-regulation, with moderate evidence](../claims/red-light-purple-light-potentially-positive-self-regulation.md) [~M] — instruction changes it
-- [Self Assessment Improves Self Regulated Learning](../claims/self-assessment-improves-self-regulated-learning.md) [+W] — instruction changes it
+- [Self-assessment has a small and inconsistent effect on self-regulated learning, and a larger one on self-efficacy](../claims/self-assessment-improves-self-regulated-learning.md) [+W] — instruction changes it
 - [Self Regulated Learning Predicts Achievement](../claims/self-regulated-learning-predicts-achievement.md) [+S] — learners who differ on it differ in outcomes
 - [Self-efficacy and learning motivation serially mediate the link from AIGC affordance to self-regulated learning](../claims/serial-mediation-affordance-efficacy-motivation-srl.md) [+W] — instruction changes it
 - [Some GenAI tools can inhibit productive struggle by reducing cognitive effort (metacognitive laziness)](../claims/genai-metacognitive-laziness.md) [-W] — instruction changes it

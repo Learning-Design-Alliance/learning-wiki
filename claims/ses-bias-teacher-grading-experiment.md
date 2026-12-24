@@ -43,11 +43,12 @@ In the pre-registered 2×2 experiment (N = 416 in-service and trainee teachers),
 
 ## Discussion
 
-
 ## Learner Variables
 - [Identity](../learner-variables/identity.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Blind versus open grading shows no significant ethnic bias in university exam grades](no-ethnic-bias-blind-grading-quasi-experiment.md) — the general claim this finding bears on, with the studies behind it
 - [No evidence of ethnic bias in teachers' judgements of an identical piece of work, and no SES or ethnicity effect on perceived objective errors](no-ethnicity-bias-or-error-perception-effect.md) — related
 - [Teachers allocate lower-SES students to lower ability sets and judge them to be working at a lower level than higher-SES students](ses-bias-set-allocation-and-level.md) — related
 - [Teachers give low-SES students more inflated praise than equally performing high-SES students, though not more total praise](teachers-more-inflated-praise-low-ses-students.md) — related

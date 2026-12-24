@@ -61,8 +61,9 @@ Companion ANCOVA on the same combined two-year dataset, reporting quiz participa
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student-generated MCQ writing shows mostly positive effects on medical students' learning in terms of both perception and performance, with some countervailing results](mcq-writing-positive-learning-medical-students.md) — the general claim this finding bears on, with the studies behind it
 - [Higher Quizzical quiz-participation engagement is associated with higher formal exam performance after controlling for prior GPA](quizzical-participation-exam-performance.md) — related
 - [Students whose Quizzical engagement increased from one exam period to the next earned significantly higher scores on the subsequent exam](increased-engagement-subsequent-exam.md) — related
 - [Deeper engagement in cooperative question authoring with peer feedback predicts metabolism exam performance on both multiple-choice and short-answer sections](cooperative-question-authoring-predicts-metabolism-exam.md) — related

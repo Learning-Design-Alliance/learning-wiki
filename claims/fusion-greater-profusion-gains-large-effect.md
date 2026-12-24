@@ -85,9 +85,9 @@ The article reports the concurrent formal pilot study, in which 89 at-risk first
 
 ## Discussion
 
-
-
 ## Related Claims
+
+- [Meta-analytic evidence attributes a substantively important positive effect of explicit instruction on mathematics achievement for students with math disabilities](explicit-instruction-positive-effect-math-disabilities.md) — the general claim this finding bears on, with the studies behind it
 
 - [Fusion produced no statistically significant gains on proximal procedural fluency (EN-CBM) or distal (SAT-10) measures, though effect sizes were small and positive](fusion-no-significant-gains-en-cbm-sat10.md) — related
 - [Fusion showed positive but nonsignificant effects on some distal measures and negative nonsignificant effects on others in the practitioner implementation](fusion-nonsignificant-distal-measure-effects.md) — related

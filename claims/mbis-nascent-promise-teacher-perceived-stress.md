@@ -65,7 +65,7 @@ Synthesis of anxiety and depression outcomes across the reviewed studies; the si
 
 ## Related Claims
 - [MBIs for teachers show most promise for the intermediary effect of emotion regulation, with larger and more frequently significant effects than for other outcomes](mbis-strongest-promise-teacher-emotion-regulation.md) — related
-- [The evidence base for school mindfulness interventions is promising but too variable for definitive practice recommendations](mbi-evidence-base-variability-limitation.md) — related
+- [School mindfulness programmes share common practices but vary a lot in how they are carried out, for example in length](mbi-evidence-base-variability-limitation.md) — related
 - [Mindfulness interventions in schools show the largest between-group effects for cognitive performance (g = 0.80) and smaller significant effects for stress (g = 0.39) and resilience (g = 0.36)](mindfulness-domain-effects-cognitive-stress-resilience.md) — related
 - [Effects of MBIs on teacher self-efficacy are weak and inconsistent, with significant benefits reported for only 29% of results and no effects on classroom management](mbis-weak-inconsistent-teacher-self-efficacy.md) — related
 - [Mindfulness interventions reduce teachers’ self-reported stress and anxiety, but are not clearly better than other interventions](teacher-mindfulness-interventions-stress-anxiety-synthesis.md) — a broader claim this one bears on

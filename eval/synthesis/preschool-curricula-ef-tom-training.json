@@ -43,6 +43,14 @@
         [
           "embedded-cognitive-flexibility-no-overall-advantage-winter-kindergarten",
           "+"
+        ],
+        [
+          "no-far-transfer-behavior-learning-outcomes",
+          "+"
+        ],
+        [
+          "ef-training-far-transfer-literacy",
+          "-"
         ]
       ]
     }

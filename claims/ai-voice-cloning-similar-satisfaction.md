@@ -41,6 +41,19 @@ Satisfaction was measured on a 4-point Likert scale immediately after viewing. O
 
 > "We found no significant difference in the proportion of “agree” or “strongly agree” responses to satisfaction items between the AI voice cloning group and the audio recording group (Figure 2)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners take to a computer-made voice as well as to a human one?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (4 causal), `q2`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Gavoille et al. 2026](https://doi.org/10.2196/86569) | q3 · causal · r2 | i? | this claim |
+| [Gendo Kumoi 2026](https://doi.org/10.1109/access.2026.3756639) | q2 · causal · r1 | i? | [High school students looking back on three video lessons with different content rated the ](tts-narration-equivalent-instructor-voice-retrospective.md) (supports) |
+| [Lia 2024](https://doi.org/10.48550/arxiv.2412.10384) | q3 · causal · r2 | i?; i3 | [Adult learners report similar affect toward the human instructor video and the AI syntheti](affect-similar-human-and-ai-video.md) (supports) |
+| [Joshi U 2026](https://doi.org/10.1186/s12909-026-10080-6) | q2 · causal · r1 | i? | [Learners valued AI revision podcasts for portability and 'dead time' use but identified ab](podcast-design-barriers-pauses-voice-monotony.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

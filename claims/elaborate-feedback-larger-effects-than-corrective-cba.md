@@ -43,8 +43,9 @@ The review reports a meta-analysis of quantitative achievement improvement for t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [When provided directly after reading, elaborate and knowledge-of-correct-response feedback outperform knowledge-of-response feedback](feedback-type-after-reading-ef-kcr-beat-kor.md) — the general claim this finding bears on, with the studies behind it
 - [A meta-analysis of 40 studies reports elaborated feedback in computer-based learning environments yields an overall effect size of 0.49 (attributed to Van der Kleij et al. 2015)](elaborated-feedback-effect-size-0-49.md) — possibly the same claim (merge candidate)
 - [Feedback Enhances Retrieval Practice](feedback-enhances-retrieval-practice.md) — related
 - [A review reports that in three cued-recall studies pretesting helps paired-associate learning only when correct-answer feedback is immediate, but helps trivia-fact learning even when feedback is delayed up to 24 hours](feedback-timing-moderates-pretesting.md) — related

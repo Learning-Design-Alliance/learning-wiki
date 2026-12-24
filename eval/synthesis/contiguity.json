@@ -33,6 +33,50 @@
         [
           "integrated-illustrations-increase-creative-transfer-solutions",
           "+"
+        ],
+        [
+          "integrated-text-beats-separated-text-exp1",
+          "+"
+        ],
+        [
+          "concurrent-outperforms-large-bites-multimedia",
+          "+"
+        ],
+        [
+          "mayer-anderson-1992-concurrent-problem-solving-pumps",
+          "+"
+        ],
+        [
+          "mayer-anderson-1992-concurrent-problem-solving-brakes",
+          "+"
+        ],
+        [
+          "integrated-format-beats-split-source-exp1",
+          "+"
+        ],
+        [
+          "ldi-integrated-better-recognition-linkages",
+          "+"
+        ],
+        [
+          "annotations-not-proximity-drive-illustration-benefit",
+          "~"
+        ],
+        [
+          "pre-integrated-no-advantage-over-split-source",
+          "-"
+        ],
+        [
+          "temporal-contiguity-effects-exp2",
+          "-"
+        ],
+        [
+          "no-split-attention-effect-mobile-text-picture-versus-text-real-objects",
+          "-"
+        ],
+        [
+          "redundancy-spatial-contiguity-negative-effects",
+          "-"
         ]
       ]
     },
@@ -58,6 +102,14 @@
         ],
         [
           "expertise-reversal-split-attention-redundancy-review",
+          "~"
+        ],
+        [
+          "load-effects-vanish-low-element-interactivity",
+          "+"
+        ],
+        [
+          "integration-no-benefit-redundant-sources-exp2",
           "~"
         ]
       ]
@@ -213,6 +265,72 @@
         [
           "audience-prior-knowledge-determines-information-density",
           "+"
+        ],
+        [
+          "high-prior-knowledge-learners-benefit-from-low-assistance",
+          "+"
+        ],
+        [
+          "expertise-reversal-redundancy-retention",
+          "+"
+        ],
+        [
+          "year6-auditory-only-transfer-advantage-magnetism",
+          "+"
+        ],
+        [
+          "no-expertise-reversal-context",
+          "-"
+        ],
+        [
+          "ivr-signaling-prior-knowledge-cognitive-load-interaction",
+          "+"
+        ],
+        [
+          "full-width-spaces-stronger-facilitation-low-proficiency-readers",
+          "~"
+        ],
+        [
+          "ivr-signaling-interaction-null-motivation-performance",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "captioning-second-language-videos-large-benefits",
+      "question": "Do captions help language learners understand and learn from video?",
+      "members": [
+        [
+          "captions-improve-l2-listening-comprehension-across-genres",
+          "+"
+        ],
+        [
+          "judicious-technology-use-fl-learning",
+          "+"
+        ],
+        [
+          "caption-mode-anova-full-beats-keyword-beats-none",
+          "+"
+        ],
+        [
+          "captions-improve-vocabulary-acquisition-efl",
+          "+"
+        ],
+        [
+          "bimodal-subtitles-outperform-vocabulary-posttest",
+          "+"
+        ],
+        [
+          "captioned-film-clips-improve-incidental-collocation-learning",
+          "+"
+        ],
+        [
+          "bimodal-captioned-input-improves-segmentation",
+          "+"
+        ],
+        [
+          "captions-no-effect-content-comprehension-efl",
+          "-"
         ]
       ]
     }

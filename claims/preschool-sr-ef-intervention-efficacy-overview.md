@@ -46,11 +46,11 @@ Systematic review of 85 studies (12,595 children aged 3–6) following PRISMA me
 
 ## Related Claims
 - [Cognitive challenge, incrementally increased as children gain competence, was a feature of all the most efficacious interventions](cognitive-challenge-high-efficacy-interventions.md) — related
-- [Mindfulness interventions show comparatively robust efficacy for preschool SR/EF, especially for outcomes requiring integrated mobilisation of EFs and SR](mindfulness-preschool-sr-ef-efficacy.md) — a narrower finding that bears on this claim
+- [Most studies of mindfulness activities with preschool children report some gain in self-regulation or executive function, though about a third of the outcomes tested show none](mindfulness-preschool-sr-ef-efficacy.md) — a narrower finding that bears on this claim
 - [Cognitively engaging physical activity shows amongst the strongest support of the profiled approaches for preschool SR/EF](physical-activity-preschool-sr-ef-efficacy.md) — a narrower finding that bears on this claim
 - [Music interventions show moderately strong evidence for EF change including inhibitory control, possibly stronger with greater intensity and longevity](music-interventions-preschool-ef-efficacy.md) — a narrower finding that bears on this claim
 - [Universal self-regulation interventions improve self-regulation in children and adolescents, with a pooled effect size of d = 0.42 (95% CI, 0.32-0.53) on task performance scores.](universal-sr-interventions-improve-sr-pooled-d-042.md) — related
-- [SEL programs with explicit skill teaching and regular practice can promote preschool EF, possibly including inhibitory control](sel-programs-preschool-ef-efficacy.md) — a narrower finding that bears on this claim
+- [Six of eight studies of teacher-led SEL programmes find at least one gain in executive function, with about half of all effects significant](sel-programs-preschool-ef-efficacy.md) — a narrower finding that bears on this claim
 - [Mediated structured play yields relatively robust evidence of efficacy, varying by interventionist, target and measured outcome](mediated-structured-play-efficacy.md) — a narrower finding that bears on this claim
 - [Self-regulation interventions showed positive associations with distal outcomes: academic achievement in 11 of 13 studies (85%), substance abuse in 4 of 5 (80%), and conduct disorders, social skills, depression, behavioral problems, and school suspensions in all reporting studies.](sr-interventions-positive-distal-outcomes-academic-substance-conduct.md) — related
 - [Digitalised task training shows highly inconsistent evidence, appearing particularly suited to improving working memory](digitalised-task-training-inconsistent-wm.md) — a narrower finding that bears on this claim

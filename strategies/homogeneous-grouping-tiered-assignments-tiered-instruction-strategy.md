@@ -43,7 +43,7 @@ The article's concrete recipe: divide students into homogeneous groups by pre-te
 
 ## Claims
 
-- [Differentiated instruction had a very large effect size (Cohen's d = 2.5132) on the experimental group's achievement while one-size-fits-all had a negligible effect (d = 0.009295)](../claims/di-large-effect-size-2-51-vs-0-009.md) [+W]
+- [In a Jordanian study, grade 8 students' English achievement rose greatly from pre-test to post-test under differentiated instruction (within-group d = 2.5132) and hardly at all under one-size-fits-all teaching (d = 0.009295)](../claims/di-large-effect-size-2-51-vs-0-009.md) [+W]
 - [Score spread narrowed in the class taught with differentiated instruction (standard deviation 6.30 to 4.73) and stayed nearly unchanged in the comparison class (6.44 to 6.47)](../claims/di-reduced-classroom-diversity-sd.md) [+W]
 - [Differentiated instruction strategies produced a statistically significant post-test difference in overall English achievement favoring the experimental group over the one-size-fits-all control group](../claims/di-significant-posttest-difference-jordan-grade8.md) [+W]
 - [The experimental group's pre-to-post achievement gain was statistically significant (t = 9.79473, P = 0.0001)](../claims/experimental-group-significant-prepost-gain.md) [+W]

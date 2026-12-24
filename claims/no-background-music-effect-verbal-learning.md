@@ -43,8 +43,9 @@ A 2-way repeated-measures ANOVA on verbal learning data from 75 subjects randoml
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Background music with lyrics lowers recall and reading comprehension relative to silence, with smaller and less consistent decrements for instrumental music, a mini-review reports](lyrical-music-recall-reading-costs-esports-review.md) — the general claim this finding bears on, with the studies behind it
 - [In-tune melodies are rated more pleasant than out-of-tune music and noise, but arousal ratings do not differ between background conditions](background-stimulus-valence-arousal-ratings.md) — related
 - [No hemispheric lateralisation differences in cortical activation across background music conditions](no-lateralisation-background-music.md) — related
 - [Learning with in-tune fast background music produces stronger alpha event-related desynchronization 800-1200 ms after word presentation](intune-fast-music-stronger-erd.md) — related

@@ -44,13 +44,14 @@ Group randomized controlled effectiveness trial in 37 Maryland elementary school
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do schoolwide programmes (a positive behaviour framework, organised recess, a restorative whole-school approach) reduce bullying compared with schools without them?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 review), `q2`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do schoolwide programmes (a positive behaviour framework, organised recess, a restorative whole-school approach) reduce bullying compared with schools without them?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 review), `q2`–`q4`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Waasdorp TE 2012](https://doi.org/10.1001/archpediatrics.2011.755) | q3 · causal · r3 | i? | this claim; [SWPBIS reduces the rate of increase in teacher-reported peer rejection over elementary sch](swpbis-reduces-growth-peer-rejection.md) (supports); [Teacher-rated bullying and peer rejection rose over four years of elementary school in bot](bullying-rejection-increase-approaching-middle-school.md) (qualifies); [Sex and special education status did not significantly moderate SWPBIS effects on teacher-](swpbis-main-effects-robust-across-demographics.md) (qualifies) |
 | Martha Bleeker 2012 | q3 · causal · r? | i? | [Teachers in Playworks schools reported less bullying and exclusionary behavior during rece](playworks-reduced-teacher-reported-recess-bullying.md) (supports) |
 | Fronius 2019 | q2 · review · r3 | i? | [A two-year quasi-experimental study in Hong Kong found full-implementation restorative who](rwsa-hong-kong-less-bullying-empathy-gains.md) (supports) |
+| [Mas-Expósito 2022](https://doi.org/10.3390/educsci12030187) | q4 · causal · r? | i? | [The Learning Together Intervention improves well-being and reduces bullying, police contac](learning-together-intervention-secondary-wellbeing-bullying.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

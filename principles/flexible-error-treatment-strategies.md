@@ -31,7 +31,7 @@ sources:
 # Employ flexible error treatment strategies matched to objectives, competence, affect, and correction effectiveness
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 50 claims (27 for, 23 mixed) · 38 studies (19 causal, 8 review, 4 quant-synthesis, 3 theoretical, 2 qualitative, 1 associational, 1 design), `q1`–`q3` · 8 of 38 report an effect size · 46 claims rest on one study
+> **Evidence** · 51 claims (28 for, 23 mixed) · 39 studies (20 causal, 8 review, 4 quant-synthesis, 3 theoretical, 2 qualitative, 1 associational, 1 design), `q1`–`q3` · 8 of 39 report an effect size · 47 claims rest on one study
 
 ## Conditional relationship
 
@@ -124,6 +124,9 @@ Learners, forms, feedback channels (oral, written, computer-mediated) and outcom
 ## The evidence by question
 
 - *Does corrective feedback on second-language errors improve accuracy, and which form of correction (recast, prompt, metalinguistic clue, explicit correction with or without a rule) works for which target and learner?* [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](../claims/corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) [+S]
+- *Does written correction improve the accuracy of later writing, and does it matter whether it targets one kind of error or all of them?* [Written feedback focused on two uses of English articles has a large positive effect on second-language writers' article accuracy about a month later](../claims/focused-feedback-large-beneficial-long-term-effect.md) [~W]
+- *Do learners perform better after training when they are told that errors are welcome, or when they are told to avoid them?* [CPR trainees told that errors are part of learning performed chest compressions at least as well a week later as trainees told to avoid errors or told nothing about errors](../claims/em-not-detrimental-to-performance.md) [+W]
+- *Does a teacher who treats errors as a normal part of learning make pupils feel safer and better supported when they make mistakes?* [Positive error handling increased primary school pupils' perception of being in a trustful and supportive learning climate compared with neutral error handling](../claims/positive-error-handling-increases-trustful-climate-perception.md) [+W]
 
 ## Further evidence, not yet read against this model
 

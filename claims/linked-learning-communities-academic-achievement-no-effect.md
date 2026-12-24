@@ -63,8 +63,9 @@ Hillsborough Community College RCT (Weiss et al., 2010; 1,071 students) comparin
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Across six randomized trials, one-semester learning communities for community college students in developmental English or math added about half a credit in the targeted subject and had no detectable effect on persistence](learning-communities-short-term-pooled-modest-impacts.md) — the general claim this finding bears on, with the studies behind it
 - [Linked learning communities produced no statistically significant or substantively important effect on degree attainment](linked-learning-communities-degree-attainment-no-effect.md) — related
 - [Linked learning communities produced no statistically significant or substantively important effects on credit accumulation across six studies](linked-learning-communities-credit-accumulation-no-effect.md) — related
 - [Linked learning communities show no overall effect on progress in developmental education, with a statistically significant but non-substantive gender interaction at Houston](linked-learning-communities-developmental-progress-no-effect.md) — related

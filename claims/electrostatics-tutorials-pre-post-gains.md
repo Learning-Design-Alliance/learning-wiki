@@ -42,6 +42,23 @@ Matched pre-/post-test data from three calculus-based introductory physics class
 
 > "Table 1 shows the student performance (on each question and also overall) on the pre-test and post-test in each of the ﬁve tutorials (I-V) in percentage."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do scores rise from before to after a tutorial, in classes with no comparison group?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **8 distinct studies** (6 design, 1 review, 1 causal), `q1`–`q2`, 0 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Zeynep Isvan and Chandralekha Singh 2016](https://doi.org/10.48550/arxiv.1602.06369) | q1 · design · r3 | i? | this claim; [Students who scored 0-33% before research-based electrostatics tutorials scored far higher](tutorials-help-low-pretest-scorers.md) (supports) |
+| [C. Singh 2016](https://doi.org/10.48550/arxiv.1603.02949) | q1 · design · r2 | i? | [Introductory physics students typically scored 40% before and 90% after tutorials designed](student-tutorials-hake-gain-0-8.md) (supports) |
+| [Seth DeVore 2016](https://doi.org/10.48550/arxiv.1601.01314) | q1 · design · r3 | i? | [Physics graduate students' average score on questions asking them to sketch the lock-in ou](lockin-tutorial-predicting-output-gains.md) (supports); [Physics graduate students' average score on questions asking them to work out the input si](lockin-tutorial-predicting-input-gains.md) (supports) |
+| [Chandralekha Singh 2016](https://doi.org/10.48550/arxiv.1603.03108) | q2 · design · r3 | i? | [Working through the time-development QuILT improved average performance from 53% to 85% on](quilt-time-development-pre-post-gain.md) (supports) |
+| [Emily Marshman and Chandralekha Singh 2014](https://doi.org/10.1119/perc.2014.pr.040) | q2 · design · r3 | i? | [In-class evaluation of the quantum eraser QuILT with 18 upper-level undergraduates and 18 ](quantum-eraser-quilt-normalized-gain-0-72.md) (supports) |
+| [Jaya Shivangani Kashyap 2025](https://doi.org/10.3390/educsci15101345) | q2 · design · r3 | i? | [A guided inquiry-based tutorial on Laplace's equation improved upper-level E&M students' a](laplace-tutorial-improves-recognition-and-solving.md) (supports) |
+| [Chen 2025](https://doi.org/10.3390/higheredu4010006) | q2 · review · r2 | i? | [After a tutorial most students solve the identical problem but few solve a similar one; fi](on-ramp-modules-improve-transfer-tutorial-sequence.md) (qualifies) |
+| [Paco Talero 2012](https://doi.org/10.48550/arxiv.1210.7358) | q1 · causal · r? | i? | [Twenty engineering students taught with tutorials for six weeks made only slight, fluctuat](tutorial-methodology-hypothesis-falsified-deaf.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

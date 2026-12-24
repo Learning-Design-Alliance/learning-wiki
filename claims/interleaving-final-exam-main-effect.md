@@ -43,8 +43,9 @@ Regression analysis of final exam z-scores (Model 1) restricted to second-half t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A greater dose of interleaved mathematics practice produces higher final-test scores than blocked practice across more than a dozen randomized controlled studies](interleaved-practice-higher-delayed-test-scores-rcts.md) — the general claim this finding bears on, with the studies behind it
 - [In two calculus sections that swapped homework types mid-term, raw midterm scores did not differ significantly, while the section with interleaved second-half homework scored higher on the final exam (d = 0.32)](interleaved-homework-final-exam-raw-advantage-calculus.md) — related
 - [Interleaving showed robust benefits across a multiverse analysis of data-processing choices, with all key p-values below stated thresholds](interleaving-benefits-robust-multiverse-analysis.md) — related
 - [In a calculus course, the final exam advantage of the interleaved homework section was larger for students with lower midterm scores, though ceiling effects may contribute](interleaving-disproportionately-benefits-lower-midterm-scores.md) — related

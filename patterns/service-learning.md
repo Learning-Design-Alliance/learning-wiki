@@ -14,7 +14,7 @@ grain_size: course
 # Service-Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 37 claims (25 for, 10 mixed, 2 against) · 34 studies (23 causal, 3 qualitative, 2 quant-synthesis, 2 review, 2 associational, 2 design), `q1`–`q3` · 9 of 34 report an effect size · 31 claims rest on one study
+> **Evidence** · 37 claims (26 for, 9 mixed, 2 against) · 34 studies (23 causal, 3 qualitative, 2 quant-synthesis, 2 review, 2 associational, 2 design), `q1`–`q3` · 9 of 34 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -91,6 +91,14 @@ Ask for three facts when the brief omits them: **what the course objectives are 
 | Large class or many small groups | Use group-level service tasks with individual reflections, and add peer mentors if available | untested proposal |
 | High stakes: service work counts for a large share of the grade | Grade individual reflection and course-objective evidence rather than hours or partner satisfaction | untested proposal |
 
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do students in service-learning courses learn the course content better than students taught without it?* [Undergraduates in service-learning courses had better learning outcomes than comparison students across 11 quasi-experimental studies (d = .332)](../claims/service-learning-positive-effect-learning-outcomes.md) [+M]
+- *Does service learning change students' civic commitment, attitudes towards others and self-reported growth?* [Service-learning is reported to improve students' self-efficacy, self-esteem and social responsibility, but controlled school studies give mixed and often unreliable results](../claims/service-learning-improves-civic-and-personal-outcomes.md) [+M]
+- *Do students feel more professionally competent and confident after a service-learning project?* [Perceived professional learning scores rose significantly from pre-test to post-test in four of six IMAPS-AFD-FI dimensions in the experimental group after service learning](../claims/sl-improves-professional-learning-pete.md) [+M]
+
 ## Elements and limits
 
 Elements: [Problem Scenario](../elements/problem-scenario.md), [Guided Inquiry](../elements/guided-inquiry.md), [Act](../elements/act.md), [Reflection Activities](../elements/reflection-activities.md), [Performance-Based Assessment](../elements/performance-based-assessment.md), [Journaling](../elements/journaling.md), [Self-Assessment](../elements/self-assessment.md), [Service-Learning Assistant Mentors](../elements/slam-peer-mentor-role.md). Principles the pattern draws on: [Community-Based Learning](../principles/community-based-learning.md), [Experiential Learning](../principles/experiential-learning.md), [Authentic Audiences & Purposes](../principles/authentic-audiences-purposes.md), [Cooperative Learning](../principles/cooperative-learning.md) and [Formative Assessment](../principles/formative-assessment.md).
@@ -127,7 +135,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 ## Claims
 
 - [Undergraduates in service-learning courses did better than comparison students on both self-reported and concrete measures of learning in a meta-analysis of 11 quasi-experimental studies](../claims/service-learning-effect-regardless-of-measure-type.md) [+W]
-- [In one university's community-based learning courses, students' self-reported civic competence was associated with exploring diversity and with a syllabus that clearly connected the service work to course content](../claims/discussion-common-race-political-topics-underused.md) [~W]
+- [In one university's community-based learning courses, students' self-reported civic competence was associated with exploring diversity and with a syllabus that clearly connected the service work to course content](../claims/syllabus-service-content-connection-strongest-pedagogical-relationship.md) [~W]
 - [Educational trips went with the highest environmental knowledge scores among urban primary pupils, while service learning went with the highest among peri-urban pupils](../claims/treatment-location-interaction-environmental-knowledge.md) [~W]
 
 ## Related Patterns

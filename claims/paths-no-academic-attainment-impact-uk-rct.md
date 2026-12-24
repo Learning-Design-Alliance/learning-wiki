@@ -44,6 +44,7 @@ Trial that randomised 45 Greater Manchester primary schools to teach PATHS, a so
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](sel-programs-improve-behavior-and-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [No reliable evidence was found that PATHS helped pupils eligible for free school meals more than others in maths, reading or English](paths-no-fsm-differential-gains.md) — a narrower finding that bears on this claim

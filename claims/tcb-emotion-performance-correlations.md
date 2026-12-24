@@ -43,8 +43,9 @@ Descriptive and correlation analysis of 702 high school students. All correlatio
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Positive teacher–student relationships are associated with greater student engagement and, more weakly, with achievement](teacher-student-relationships-improve-engagement.md) — the general claim this finding bears on, with the studies behind it
 - [Anxiety negatively mediates the relationship between teacher caring behavior and English academic performance](anxiety-negative-mediation-tcb-eap.md) — related
 - [Boredom negatively mediates the relationship between teacher caring behavior and English academic performance](boredom-negative-mediation-tcb-eap.md) — related
 - [Enjoyment positively mediates the relationship between teacher caring behavior and English academic performance](enjoyment-positive-mediation-tcb-eap.md) — related

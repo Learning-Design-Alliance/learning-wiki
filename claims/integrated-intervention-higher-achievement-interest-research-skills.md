@@ -44,8 +44,11 @@ Quasi-experimental pre-/post-test study of 50 twelfth-grade students (24 experim
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching with STEM practices raised academic achievement compared with traditional teaching in a meta-analysis (mean effect 0.44), with results varying widely between studies](stem-practices-moderate-academic-achievement-effect.md) — the general claim this finding bears on, with the studies behind it
+
+- [Integrated instruction significantly improves content knowledge of taught science and social studies material (g = 0.89), but not on standardized knowledge measures](integrated-instruction-content-knowledge-g-089.md) — the general claim this finding bears on, with the studies behind it
 - [After the intervention, integrated STEM-PjBL students had significantly higher beliefs about physics and learning physics than traditional-instruction peers, with large effect sizes (Cohen's d = 5.42 Malaysia; d = 2.06 Korea)](stem-pjbl-higher-post-beliefs-large-effect.md) — related
 - [Grade 11 students taught a geometrical optics unit via curriculum-integrated STEM PjBL showed significantly higher post-test achievement than students receiving conventional instruction, with a large effect size](stem-pjbl-optics-higher-posttest-achievement.md) — related
 - [Hybrid-PjBL produces significantly higher learning outcomes than lecture-based instruction in an environmental knowledge course for preservice teachers](hybrid-pjbl-higher-learning-outcomes.md) — related

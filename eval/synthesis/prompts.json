@@ -69,6 +69,62 @@
         [
           "adding-explanation-prompts-to-free-recall-retrieval-has-mixed-effects",
           "~"
+        ],
+        [
+          "self-explanation-and-instruction-improve-procedural-learning",
+          "+"
+        ],
+        [
+          "self-explanation-prompts-improve-conceptual-fraction-division-learning",
+          "+"
+        ],
+        [
+          "answer-items-no-difference-self-explanation-tutor",
+          "~"
+        ],
+        [
+          "self-explanation-prompts-no-added-benefit",
+          "-"
+        ],
+        [
+          "self-explanation-prompts-no-learning-benefit-controlled-time",
+          "-"
+        ],
+        [
+          "self-explanation-no-benefit-over-extra-practice",
+          "-"
+        ],
+        [
+          "learning-phase-accuracy-gains",
+          "+"
+        ],
+        [
+          "self-explanation-prompts-geometry-tutor-robust-learning",
+          "+"
+        ],
+        [
+          "supported-self-explaining-improves-magnitude-comparison-accuracy",
+          "+"
+        ],
+        [
+          "self-explanation-advantage-near-transfer-controlling-levels",
+          "~"
+        ],
+        [
+          "prompted-self-explanation-outperforms-rereading-biology",
+          "+"
+        ],
+        [
+          "self-explanation-mixed-elementary",
+          "~"
+        ],
+        [
+          "neither-manipulation-improved-conceptual-knowledge",
+          "-"
+        ],
+        [
+          "self-explanation-alone-no-comprehension-gain",
+          "-"
         ]
       ]
     },
@@ -130,6 +186,46 @@
         ],
         [
           "deep-prompt-advantage-fades-at-follow-up",
+          "~"
+        ],
+        [
+          "prompts-metacognitive-feedback-beat-tools-alone-generative-learning",
+          "+"
+        ],
+        [
+          "metacognitive-prompts-transfer-effects",
+          "+"
+        ],
+        [
+          "prompts-no-effect-strategy-use-outcomes-hypermedia",
+          "-"
+        ],
+        [
+          "prompting-no-recall-performance-effect",
+          "-"
+        ],
+        [
+          "scaffolding-no-domain-knowledge-effect",
+          "-"
+        ],
+        [
+          "scaffolds-increase-metacognitive-activities-equally",
+          "~"
+        ],
+        [
+          "metacognitive-prompts-increase-metacognitive-learning-events",
+          "+"
+        ],
+        [
+          "metacognitive-prompts-no-added-benefit-video-modeling",
+          "-"
+        ],
+        [
+          "strategy-mediation-of-prompt-self-efficacy-not-confirmed",
+          "-"
+        ],
+        [
+          "prior-knowledge-moderates-prompt-direction-self-efficacy",
           "~"
         ]
       ]
@@ -193,6 +289,34 @@
         [
           "expertise-reversal-writing-journal-prompts-fading",
           "+"
+        ],
+        [
+          "scaffolding-customization-fading-adding-highest",
+          "+"
+        ],
+        [
+          "adaptive-fading-lab-delayed-transfer-advantage",
+          "+"
+        ],
+        [
+          "fading-out-prompts-beat-permanent-prompts",
+          "+"
+        ],
+        [
+          "within-teacher-performance-trajectories-as-scaffolds-faded",
+          "~"
+        ],
+        [
+          "fading-pace-effect-depends-on-prior-knowledge",
+          "~"
+        ],
+        [
+          "fading-collaborative-argumentation-mixed-results",
+          "~"
+        ],
+        [
+          "fading-external-scripts-mixed-effects",
+          "~"
         ]
       ]
     }

@@ -58,11 +58,12 @@ ANCOVA between treatment and control groups across all outcome measures "detecte
 
 ## Discussion
 
-
 ## Learner Variables
 - [Epistemic Beliefs](../learner-variables/epistemic-beliefs.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Exposure to field trips to informal science institutions produces small positive effects on middle school students' standardized science test scores](field-trips-small-positive-science-score-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Raw post-test descriptive means rose for the PowerPoint group (59.9 to 68.4) but stayed flat for the control group (58.45 to 58.1)](ppt-listening-pre-post-descriptives.md) — related
 - [Science efficacy and science grades remained stable over the study period for students with ECBD in both treatment and control groups](science-efficacy-grades-maintained-ecbd.md) — related
 - [Teacher-reported attention and behavior of students with ECBD improved significantly over the outdoor EE program and exceeded classroom levels by post-test](outdoor-ee-attention-behavior-improvement-ecbd.md) — related

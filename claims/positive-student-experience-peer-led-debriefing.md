@@ -83,7 +83,7 @@ Student interview theme Lack of professional authority: "Feel that the senior st
 
 
 ## Related Claims
-- [Nursing students in the peer-led debriefing group showed better simulation performance than those in the instructor-led group](peer-led-better-simulation-performance.md) — related
+- [One study reports better simulation performance among nursing students debriefed by peers than by instructors, but its printed test statistic does not support the significance it claims](peer-led-better-simulation-performance.md) — related
 - [Tutees showed high acceptance of the course in post-session questionnaires, with strongly positive ratings for atmosphere, support and integration, and relatively weaker but still positive ratings on exam preparedness and anxiety](peer-exam-prep-high-questionnaire-acceptance.md) — related
 - [Seminar-like session structure, an anxiety-free atmosphere and tutors' personal commitment were the frame conditions tutees perceived as making the course beneficial](peer-exam-prep-frame-conditions.md) — related
 - [Medical students experienced PAL sessions as a safe and egalitarian environment that shaped the type and style of learning](pal-safe-egalitarian-learning-environment.md) — related

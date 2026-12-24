@@ -25,6 +25,92 @@
         [
           "students-avoid-help-seeking-despite-need",
           "~"
+        ],
+        [
+          "si-offer-raises-grades-rct",
+          "+"
+        ],
+        [
+          "si-positive-average-ite-exam-grade",
+          "+"
+        ],
+        [
+          "evening-tutoring-larger-score-gains-calculus-1",
+          "+"
+        ],
+        [
+          "si-benefit-highest-risk-group",
+          "~"
+        ],
+        [
+          "tutoring-visits-no-course-grade-advantage",
+          "-"
+        ],
+        [
+          "tutoring-no-grade-effect-underpowered",
+          "-"
+        ],
+        [
+          "ols-pass-attendance-grade-association",
+          "+"
+        ],
+        [
+          "iv-pass-hour-grade-effect-not-significant",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "teaching-presence-moderate-correlation-actual-learning",
+      "question": "Does an instructor who is present and responsive in an online course go with more learning and satisfaction?",
+      "members": [
+        [
+          "personal-messages-largest-satisfaction-effect",
+          "+"
+        ],
+        [
+          "three-interaction-types-verified-meta-analysis-distance-learning",
+          "+"
+        ],
+        [
+          "facilitating-feedback-higher-cognitive-engagement-original-postings",
+          "+"
+        ],
+        [
+          "presences-correlations-satisfaction",
+          "+"
+        ],
+        [
+          "prior-meta-analyses-social-teaching-presence-outcomes",
+          "+"
+        ],
+        [
+          "three-presences-predict-performance-blended",
+          "+"
+        ],
+        [
+          "tp-enhanced-listening-performance-gamified-efl",
+          "+"
+        ],
+        [
+          "teaching-presence-cognitive-mediation-engagement",
+          "~"
+        ],
+        [
+          "instructor-participation-no-significant-impact",
+          "-"
+        ],
+        [
+          "human-connection-tied-to-online-satisfaction",
+          "+"
+        ],
+        [
+          "instructor-characteristics-predict-satisfaction",
+          "+"
+        ],
+        [
+          "positive-factors-medical-students-elearning-satisfaction",
+          "+"
         ]
       ]
     }

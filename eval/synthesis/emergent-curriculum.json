@@ -57,6 +57,38 @@
         [
           "usf-chemistry-mindset-utility-value-mixed-subgroup-effects",
           "~"
+        ],
+        [
+          "interesting-science-instruction-associated-emotional-engagement",
+          "+"
+        ],
+        [
+          "grade-moderates-interesting-instruction-engagement-link",
+          "~"
+        ],
+        [
+          "intrinsic-value-predicts-four-engagement-dimensions",
+          "~"
+        ],
+        [
+          "utility-value-cognitive-engagement-only",
+          "~"
+        ],
+        [
+          "high-task-value-effort-achievement",
+          "+"
+        ],
+        [
+          "positive-instrumentality-enhances-motivation-learning",
+          "+"
+        ],
+        [
+          "instrumentality-future-attitude-interaction",
+          "~"
+        ],
+        [
+          "value-interest-attributions-predict-attrition-intention",
+          "+"
         ]
       ]
     },
@@ -199,6 +231,124 @@
         [
           "agent-enacted-conflict-shifts-design-thinking",
           "-"
+        ],
+        [
+          "diy-digital-learning-hits-wall",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "personalized-problem-contexts-boost-engagement-grades-4-8",
+      "question": "Does setting problems in contexts drawn from learners' interests raise engagement and performance?",
+      "members": [
+        [
+          "personalization-improves-easy-kc-accuracy-algebra-its",
+          "+"
+        ],
+        [
+          "personalization-improves-hard-kc-accuracy-algebra-its",
+          "+"
+        ],
+        [
+          "personalization-reduces-gaming-behavior",
+          "+"
+        ],
+        [
+          "personalization-reduces-solution-time-efficiency",
+          "+"
+        ],
+        [
+          "personalization-struggling-students-moderation",
+          "~"
+        ],
+        [
+          "localized-names-personalization-subgroup-performance",
+          "~"
+        ],
+        [
+          "personalized-analogies-more-engaging-memorable",
+          "+"
+        ],
+        [
+          "students-report-topic-mismatch-interests",
+          "~"
+        ],
+        [
+          "students-critique-grain-size-personalization-resistance",
+          "~"
+        ],
+        [
+          "ai-relevance-intervention-no-interest-effect",
+          "-"
+        ],
+        [
+          "life-science-examples-increase-interest-and-relevance",
+          "+"
+        ],
+        [
+          "collective-ai-intervention-improves-relevance-identification-math",
+          "+"
+        ],
+        [
+          "individual-ai-condition-no-significant-relevance-effect",
+          "~"
+        ],
+        [
+          "irrelevant-story-larger-effects-than-relevant",
+          "-"
+        ],
+        [
+          "employer-relevant-training-improves-adult-outcomes",
+          "+"
+        ],
+        [
+          "students-want-curricular-relevance-and-life-skills",
+          "+"
+        ],
+        [
+          "low-motivation-formulaic-writing",
+          "+"
+        ],
+        [
+          "context-personalization-increases-interest-learning-content",
+          "+"
+        ],
+        [
+          "gai-personalized-material-motivation-interest",
+          "+"
+        ],
+        [
+          "gai-context-personalized-math-materials-primary-school",
+          "+"
+        ],
+        [
+          "medium-level-personalization-superficial-null",
+          "~"
+        ],
+        [
+          "personalized-math-problems-improve-performance",
+          "+"
+        ],
+        [
+          "gai-personalized-tasks-interest",
+          "+"
+        ],
+        [
+          "gai-personalized-tasks-learning-performance",
+          "+"
+        ],
+        [
+          "gai-personalized-material-learning-performance-mixed",
+          "~"
+        ],
+        [
+          "personalized-podcast-higher-philosophy-test-scores",
+          "~"
+        ],
+        [
+          "favored-context-hypothesis-rejected-sport-vs-geography",
+          "~"
         ]
       ]
     }

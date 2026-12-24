@@ -46,7 +46,7 @@ Authors' discussion (§5.3), an interpretation of dosage rather than a tested do
 
 
 ## Related Claims
-- [Gains were achieved with a relatively small tutoring dose: about 27 sessions averaging 25–45 minutes, roughly 15–19 hours across one school year](tutoring-dose-27-sessions-15-19-hours.md) — related
+- [In one randomized trial of after-school literacy tutoring, students received about 27 sessions of 25 to 45 minutes on average, and those tutored both semesters received roughly 15 to 19 hours over the school year](tutoring-dose-27-sessions-15-19-hours.md) — related
 - [A yearlong Tier 2 reading intervention produced small overall advantages over comparison instruction for sixth-grade struggling readers (median d = +0.16)](tier2-middle-school-reading-small-effects.md) — related
 - [Dosage of SM interventions varied extensively, with median session length 45 minutes, six sessions, across twelve weeks](sm-intervention-dosage-variability.md) — related
 - [A third-grade reading intervention taught in groups of three to four raised reading scores for students near the cutoff, though group size itself was not tested](small-group-3-4-intervention-effective-third-grade.md) — related

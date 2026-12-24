@@ -62,7 +62,7 @@ Low-stakes retrieval opportunities strengthen retention more than rereading or p
 
 ## The evidence by question
 - *In real courses, do quizzes raise achievement, and when, how often and with what questions should they be given?* [Classroom testing (quizzing) significantly boosts student academic achievement to a medium extent (g = 0.499).](../claims/classroom-quizzing-medium-effect-achievement.md) [+M]
-- *Will learners choose to retrieve on their own, and can they be taught to?* [Learners underuse effective learning strategies such as spacing and retrieval practice](../claims/learners-underuse-effective-learning-strategies.md) [~M]
+- *Will learners choose to retrieve on their own, and can they be taught to?* [Most surveyed undergraduates say they test themselves, but many also reread and cram, about half do not space their study, and few quiz themselves in order to learn](../claims/learners-underuse-effective-learning-strategies.md) [~M]
 
 ## Related Elements
 - [Formative Assessment](formative-assessment.md) — the feedback function these activities serve; without feedback they are practice without correction

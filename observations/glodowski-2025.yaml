@@ -1,0 +1,654 @@
+# Glodowski & Hayashi (2025): in-class quizzes and exam scores in one undergraduate behavior
+# analysis course (the testing effect as a within-subject course experiment).
+#
+# Every student experienced all three conditions; class periods (one per chapter), not students,
+# were quasirandomly assigned, so condition is tied to different chapters. 15 students consented;
+# one missed all three exams, so the exam analyses are on 14. The exam items scored come from the
+# same textbook practice-quiz pool as the quizzes, and the ten-question quiz used that whole pool.
+#
+# Table 2 prints differences as first-named minus second-named condition (NQ minus 5Q is negative
+# when the quiz is better) and prints d without a sign. The d values are recorded as printed under
+# comparisons naming the quiz condition as index; the printed difference is in descriptives.
+# Table 3 prints partial eta squared for "Practiced quiz questions" as ".3.68", so that omnibus is
+# left in not_yet_extracted. The source gives ages only as bands, so no structured age is recorded.
+
+schema_version: 2
+
+study:
+  key: glodowski-2025
+  citation: 'Glodowski, K. R., & Hayashi, Y. (2025). Toward cross-disciplinary translation of the testing
+    effect: A systematic replication. Journal of Applied Behavior Analysis, 58(3), 653–663.'
+  doi: 10.1002/jaba.70012
+  design:
+    family: other
+    design_detail: 'Within-subject experimental design in one course: all participants experienced all
+      three quiz conditions, which alternated quasirandomly across quiz class periods (each condition
+      at least once per exam unit, none in consecutive chapters). Analysed by one-way repeated-measures
+      ANOVA with Bonferroni-adjusted post hoc comparisons. The first author was the course instructor.'
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: classroom-quizzing-improves-exam-performance-across-grades-and-content
+    bearing: supports
+    anchor: glodowski-hayashi-2025
+  - claim: quiz-question-number-does-not-moderate-testing-effect
+    bearing: supports
+    anchor: glodowski-2025
+  - claim: quizzes-improve-exam-performance-behavior-analytic-replication
+    bearing: supports
+    anchor: glodowski-2025
+  - claim: quizzes-improve-exam-performance-behavior-analytic-replication
+    bearing: supports
+    anchor: glodowski-2025-2
+
+evidence_base:
+  unit: participants
+  size:
+    value: 15
+    unit: participants
+  additional_sizes:
+    - value: 14
+      unit: participants
+      note: students in the exam analysis; one student missed all three exams
+    - value: 11
+      unit: sessions
+      note: 'quiz class periods assigned to conditions: 3 no-quiz, 4 five-question, 4 ten-question'
+  population:
+    description: Undergraduates enrolled in an Advanced Conditioning and Learning course, Spring 2019;
+      15 of 16 consented. 73.33% female, 80% White, 93.33% junior or senior.
+    age_or_stage: Undergraduate; 86.67% aged 20 to 25, one student under 20 and one aged 26 to 30 (bands
+      only)
+  context:
+    setting: One upper-level university psychology course meeting twice a week for 28 class periods; one
+      chapter a week, a lecture class with guided notes and then a quiz class. Quizzes were 19% of the
+      final grade.
+  arms:
+    - id: no-quiz
+      description: 'No quiz (NQ): the class started directly with application exercises and end-of-chapter
+        review questions, done alone or in small groups and reviewed with instructor feedback.'
+      dose:
+        amount: 3
+        unit: class periods
+    - id: quiz-5
+      description: Five-question quiz (5Q) at the start of class, five fill-in-the-blank questions randomly
+        selected from the ten in the chapter's Practice Quiz; answer key shown and questions answered,
+        then the same exercises as NQ. Graded quizzes returned next class.
+      elements:
+        - term: in-class quizzes
+          anchors:
+            - elements/quizzes
+            - principles/retrieval-practice
+      dose:
+        amount: 4
+        unit: class periods
+        detail: most students finished within 5-10 min
+    - id: quiz-10
+      description: 'Ten-question quiz (10Q): as 5Q, with all ten Practice Quiz questions.'
+      elements:
+        - term: in-class quizzes
+          anchors:
+            - elements/quizzes
+            - principles/retrieval-practice
+      dose:
+        amount: 4
+        unit: class periods
+        detail: most students finished within 10-15 min
+
+comparisons:
+  - id: three-conditions
+    kind: other
+    index_arm:
+      - quiz-5
+      - quiz-10
+    reference_arm: no-quiz
+    description: Within-subject contrast of the three quiz conditions.
+  - id: five-vs-none
+    kind: other
+    index_arm: quiz-5
+    reference_arm: no-quiz
+    description: 'Within-subject: chapters with a five-question quiz against chapters with no quiz.'
+  - id: ten-vs-none
+    kind: other
+    index_arm: quiz-10
+    reference_arm: no-quiz
+    description: 'Within-subject: chapters with a ten-question quiz against chapters with no quiz.'
+  - id: five-vs-ten
+    kind: other
+    index_arm: quiz-5
+    reference_arm: quiz-10
+    description: 'Within-subject: five-question against ten-question quizzes; differences are 5Q minus
+      10Q.'
+  - id: four-class-types
+    kind: other
+    index_arm:
+      - quiz-5
+      - quiz-10
+    reference_arm: no-quiz
+    description: Within-subject omnibus over the three quiz conditions and the lecture classes; the lecture
+      classes are not an assigned condition.
+  - id: scoring
+    kind: none
+    description: Property of the exam scoring; no contrast.
+
+observations:
+  - id: exam-omnibus
+    sample:
+      value: 14
+      unit: participants
+    comparison_ref: three-conditions
+    outcome:
+      construct: Course exam performance on fill-in-the-blank questions
+      source_language: exam scores
+      measure: Fifteen fill-in-the-blank questions per unit exam, five per quiz condition, drawn from
+        the textbook's Practice Quiz sections; three unit exams averaged
+      scale: percent correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: unit exams at the end of each of three exam units
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.528
+      statistic: F(1.19, 15.44) = 14.53
+      p_value: '.001'
+      model: One-way repeated-measures ANOVA, Greenhouse-Geisser corrected
+      note: The article adds that the finding held in subsets of two exams at a time (p < .05, partial
+        eta squared > .355), run because exam difficulty could have varied across conditions.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: F(1.19, 15.44) = 14.53, p = .001, ηp2 = .528
+    source_location: Results
+  - id: exam-five-vs-none-d
+    sample:
+      value: 14
+      unit: participants
+    comparison_ref: five-vs-none
+    outcome:
+      construct: Course exam performance on fill-in-the-blank questions
+      source_language: exam scores
+      measure: Fifteen fill-in-the-blank questions per unit exam, five per quiz condition, drawn from
+        the textbook's Practice Quiz sections; three unit exams averaged
+      scale: percent correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: unit exams at the end of each of three exam units
+    result:
+      measure_type: cohens_d
+      estimate: 1.21
+      p_value: '0.002'
+      descriptives: 'NQ minus 5Q: -15.71 (SE 3.47), 95% CI [-25.23, -6.19]'
+      model: Bonferroni-adjusted post hoc comparison after one-way repeated-measures ANOVA
+      note: The table prints d without a sign and the difference as first-named minus second-named condition;
+        its interval is for the difference, not for d.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: "NQ vs. 5Q\t−15.71\t3.47\t0.002\t[−25.23, −6.19]\t1.21"
+    source_location: Results, Table 2
+  - id: exam-ten-vs-none-d
+    sample:
+      value: 14
+      unit: participants
+    comparison_ref: ten-vs-none
+    outcome:
+      construct: Course exam performance on fill-in-the-blank questions
+      source_language: exam scores
+      measure: Fifteen fill-in-the-blank questions per unit exam, five per quiz condition, drawn from
+        the textbook's Practice Quiz sections; three unit exams averaged
+      scale: percent correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: unit exams at the end of each of three exam units
+    result:
+      measure_type: cohens_d
+      estimate: 0.97
+      p_value: '0.009'
+      descriptives: 'NQ minus 10Q: -16.19 (SE 4.46), 95% CI [-28.44, -3.95]'
+      model: Bonferroni-adjusted post hoc comparison after one-way repeated-measures ANOVA
+      note: The table prints d without a sign and the difference as first-named minus second-named condition;
+        its interval is for the difference, not for d.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: "NQ vs. 10Q\t−16.19\t4.46\t0.009\t[−28.44, −3.95]\t0.97"
+    source_location: Results, Table 2
+  - id: exam-five-vs-ten-d
+    sample:
+      value: 14
+      unit: participants
+    comparison_ref: five-vs-ten
+    outcome:
+      construct: Course exam performance on fill-in-the-blank questions
+      source_language: exam scores
+      measure: Fifteen fill-in-the-blank questions per unit exam, five per quiz condition, drawn from
+        the textbook's Practice Quiz sections; three unit exams averaged
+      scale: percent correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: unit exams at the end of each of three exam units
+    result:
+      measure_type: cohens_d
+      estimate: 0.07
+      p_value: '1.000'
+      descriptives: '5Q minus 10Q: -0.48 (SE 1.78), 95% CI [-5.36, 4.40]'
+      model: Bonferroni-adjusted post hoc comparison after one-way repeated-measures ANOVA
+      note: The table prints d without a sign and the difference as first-named minus second-named condition;
+        its interval is for the difference, not for d.
+      interpretation: No statistically significant difference; equivalence was not tested. The authors
+        suggest students likely studied all practice questions in both quiz conditions.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: "5Q vs. 10Q\t−0.48\t1.78\t1.000\t[−5.36, 4.40]\t0.07"
+    source_location: Results, Table 2
+  - id: exam-five-vs-ten-difference
+    sample:
+      value: 14
+      unit: participants
+    comparison_ref: five-vs-ten
+    outcome:
+      construct: Course exam performance on fill-in-the-blank questions
+      source_language: exam scores
+      measure: Fifteen fill-in-the-blank questions per unit exam, five per quiz condition, drawn from
+        the textbook's Practice Quiz sections; three unit exams averaged
+      scale: percent correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: unit exams at the end of each of three exam units
+    result:
+      measure_type: mean_difference
+      estimate: -0.48
+      unit: percentage points on the exam questions
+      standard_error: 1.78
+      ci_lower: -5.36
+      ci_upper: 4.4
+      interval_type: confidence
+      p_value: '1.000'
+      model: Bonferroni-adjusted post hoc comparison
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: "5Q vs. 10Q\t−0.48\t1.78\t1.000\t[−5.36, 4.40]\t0.07"
+    source_location: Results, Table 2
+  - id: exam-mean-none
+    sample:
+      value: 14
+      unit: participants
+    arm_ref: no-quiz
+    outcome:
+      construct: Course exam performance on fill-in-the-blank questions
+      source_language: exam scores
+      measure: Fifteen fill-in-the-blank questions per unit exam, five per quiz condition, drawn from
+        the textbook's Practice Quiz sections; three unit exams averaged
+      scale: percent correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: unit exams at the end of each of three exam units
+    result:
+      measure_type: mean
+      estimate: 76.67
+      unit: percent correct
+      ci_lower: 66.13
+      ci_upper: 87.21
+      interval_type: confidence
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    source_quote: relative to the NQ condition (M = 76.67%, 95% CI [66.13, 87.21]), both quiz conditions
+      significantly improved the exam scores, but there was no significant difference between the 5Q (M
+      = 92.38%, 95% CI [86.76, 98.00]) and 10Q (M = 92.85%, 95% CI [88.21, 97.50]) conditions.
+    source_location: Results
+  - id: exam-mean-five
+    sample:
+      value: 14
+      unit: participants
+    arm_ref: quiz-5
+    outcome:
+      construct: Course exam performance on fill-in-the-blank questions
+      source_language: exam scores
+      measure: Fifteen fill-in-the-blank questions per unit exam, five per quiz condition, drawn from
+        the textbook's Practice Quiz sections; three unit exams averaged
+      scale: percent correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: unit exams at the end of each of three exam units
+    result:
+      measure_type: mean
+      estimate: 92.38
+      unit: percent correct
+      ci_lower: 86.76
+      ci_upper: 98.0
+      interval_type: confidence
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    source_quote: relative to the NQ condition (M = 76.67%, 95% CI [66.13, 87.21]), both quiz conditions
+      significantly improved the exam scores, but there was no significant difference between the 5Q (M
+      = 92.38%, 95% CI [86.76, 98.00]) and 10Q (M = 92.85%, 95% CI [88.21, 97.50]) conditions.
+    source_location: Results
+  - id: exam-mean-ten
+    sample:
+      value: 14
+      unit: participants
+    arm_ref: quiz-10
+    outcome:
+      construct: Course exam performance on fill-in-the-blank questions
+      source_language: exam scores
+      measure: Fifteen fill-in-the-blank questions per unit exam, five per quiz condition, drawn from
+        the textbook's Practice Quiz sections; three unit exams averaged
+      scale: percent correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: unit exams at the end of each of three exam units
+    result:
+      measure_type: mean
+      estimate: 92.85
+      unit: percent correct
+      ci_lower: 88.21
+      ci_upper: 97.5
+      interval_type: confidence
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    source_quote: relative to the NQ condition (M = 76.67%, 95% CI [66.13, 87.21]), both quiz conditions
+      significantly improved the exam scores, but there was no significant difference between the 5Q (M
+      = 92.38%, 95% CI [86.76, 98.00]) and 10Q (M = 92.85%, 95% CI [88.21, 97.50]) conditions.
+    source_location: Results
+  - id: quiz-scores-five-vs-ten
+    sample:
+      value: 15
+      unit: participants
+    comparison_ref: five-vs-ten
+    outcome:
+      construct: Quiz performance
+      source_language: quiz scores
+      measure: Quizzes of 5 or 10 fill-in-the-blank practice-quiz questions at the start of class
+      scale: percent correct
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: in-class quizzes, the class after the chapter lecture
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.033
+      statistic: F(1, 14) = 0.48
+      p_value: '.502'
+      model: Repeated-measures ANOVA
+      descriptives: 5Q 83.56% (95% CI 74.01 to 93.10); 10Q 79.72% (95% CI 66.72 to 92.73)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: quiz scores did not differ significantly between the two conditions, F(1, 14) = 0.48,
+      p = .502, ηp2 = .033
+    source_location: Results
+  - id: practised-quiz-questions-five-vs-none
+    sample:
+      value: 14
+      unit: participants
+    comparison_ref: five-vs-none
+    outcome:
+      construct: Self-reported studying with practice quiz questions
+      source_language: Practiced quiz questions
+      measure: Student questionnaire on study strategies for each chapter
+      scale: percentage of classes in which the student engaged in the behavior
+      direction: higher-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during lecture and quiz classes across the semester
+    result:
+      measure_type: cohens_d
+      estimate: 0.87
+      p_value: '0.037'
+      descriptives: 'NQ minus 5Q: -34.53 (SE 10.59), 95% CI [-67.42, -1.64]; means 22.61 (NQ), 57.14 (5Q)'
+      model: Bonferroni-adjusted post hoc comparison after one-way repeated-measures ANOVA
+      note: The table prints d without a sign and the difference as first-named minus second-named condition;
+        its interval is for the difference, not for d.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: "NQ vs. 5Q\t−34.53\t10.59\t0.037\t[−67.42, −1.64]\t0.87"
+    source_location: Results, Table 2
+  - id: practised-quiz-questions-ten-vs-none
+    sample:
+      value: 14
+      unit: participants
+    comparison_ref: ten-vs-none
+    outcome:
+      construct: Self-reported studying with practice quiz questions
+      source_language: Practiced quiz questions
+      measure: Student questionnaire on study strategies for each chapter
+      scale: percentage of classes in which the student engaged in the behavior
+      direction: higher-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during lecture and quiz classes across the semester
+    result:
+      measure_type: cohens_d
+      estimate: 0.72
+      p_value: '0.113'
+      descriptives: 'NQ minus 10Q: -30.36 (SE 11.31), 95% CI [-65.50, 4.79]; means 22.61 (NQ), 52.97 (10Q)'
+      model: Bonferroni-adjusted post hoc comparison after one-way repeated-measures ANOVA
+      note: The table prints d without a sign and the difference as first-named minus second-named condition;
+        its interval is for the difference, not for d.
+      interpretation: Not statistically significant
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: "NQ vs. 10Q\t−30.36\t11.31\t0.113\t[−65.50, 4.79]\t0.72"
+    source_location: Results, Table 2
+  - id: attendance-omnibus
+    sample:
+      value: 15
+      unit: participants
+    comparison_ref: four-class-types
+    outcome:
+      construct: Class attendance
+      source_language: Attendance
+      measure: Student's presence in any portion of the class period, recorded by the instructor and an
+        observer
+      scale: percentage of classes in which the student engaged in the behavior
+      direction: higher-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during lecture and quiz classes across the semester
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.15
+      statistic: F = 2.47 (degrees of freedom not printed)
+      p_value: '.108'
+      model: One-way repeated-measures ANOVA over lecture, NQ, 5Q and 10Q classes
+      descriptives: Lecture 79.38 [67.58, 91.18]; NQ 80.00 [64.71, 95.29]; 5Q 88.33 [78.04, 98.62]; 10Q
+        93.33 [85.12, 101.55]
+      interpretation: Not statistically significant
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The analysed n is not printed for this row; 15 is the sample with no attendance
+      data reported missing.
+    source_quote: "Attendance\t‐\t79.38 [67.58, 91.18]\t80.00 [64.71, 95.29]\t88.33 [78.04, 98.62]\t93.33\
+      \ [85.12, 101.55]\t2.47\t.108\t.150"
+    source_location: Results, Table 3
+  - id: participation-omnibus
+    sample:
+      value: 15
+      unit: participants
+    comparison_ref: four-class-types
+    outcome:
+      construct: Class participation
+      source_language: Participation
+      measure: Student asked any question at least once during the class period
+      scale: percentage of classes in which the student engaged in the behavior
+      direction: higher-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during lecture and quiz classes across the semester
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.206
+      statistic: F = 3.62 (degrees of freedom not printed)
+      p_value: '.021'
+      model: One-way repeated-measures ANOVA over lecture, NQ, 5Q and 10Q classes
+      descriptives: Lecture 5.01; NQ 17.78; 5Q 20.00; 10Q 28.33
+      note: Post hoc, only lecture vs 10Q differed (p = 0.039, d 0.82); no quiz condition differed from
+        NQ.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The analysed n is not printed for this row; 15 is the sample with no participation
+      data reported missing.
+    source_quote: "Participation\t‐\t5.01 [−0.42, 10.43]\t17.78 [2.38, 33.17]\t20.00 [5.96, 34.04]\t28.33\
+      \ [15.19, 41.48]\t3.62\t.021\t.206"
+    source_location: Results, Table 3
+  - id: exam-scoring-agreement
+    sample:
+      value: 15
+      unit: participants
+    comparison_ref: scoring
+    outcome:
+      construct: Agreement between two scorers of the exams
+      source_language: Mean interobserver agreement
+      measure: Instructor and research assistant scores, smaller divided by larger, times 100
+      scale: percent
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: unit exams at the end of each of three exam units
+    result:
+      measure_type: reliability
+      estimate: 99.41
+      reliability:
+        statistic: percent_agreement
+        over: raters
+        form: smaller score divided by larger score, times 100
+      note: 'Quiz scores: 92.60%.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    source_quote: Mean interobserver agreement was then calculated for quiz and exam scores, which were
+      92.60% and 99.41%, respectively.
+    source_location: Method, Interobserver agreement
+
+not_yet_extracted:
+  - 'Practiced quiz questions omnibus: F 7.58, p < .001; partial eta squared is misprinted as ".3.68".'
+  - Reading for 10 min or more (F 3.61, p .022, partial eta squared .217; no post hoc comparison significant),
+    reading for 30 min or more, and six other study strategies (all non-significant), Table 3.
+  - Post hoc comparisons with lecture classes for participation, reading and studying, Table 2.
+  - Interobserver agreement for attendance (100), participation (90.95), studying (99.58) and reading
+    (99.38%).
+  - Individual participants' scores (Figure 1 and Supporting Information D); 12 of 14 scored higher in
+    both quiz conditions than in NQ.
+

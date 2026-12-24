@@ -222,7 +222,7 @@ Experiment 1 of the article. Undergraduates at a US university learned to count 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does spreading study or practice over sessions improve later retention more than massing the same amount of it?* This table gathers the studies behind this claim and the 20 narrower claims that bear on it: **25 distinct studies** (15 causal, 6 review, 4 quant-synthesis), `q2`–`q4`, 11 of 25 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does spreading study or practice over sessions improve later retention more than massing the same amount of it?* This table gathers the studies behind this claim and the 29 narrower claims that bear on it: **34 distinct studies** (22 causal, 7 review, 4 quant-synthesis, 1 associational), `q2`–`q4`, 13 of 34 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -251,6 +251,15 @@ Experiment 1 of the article. Undergraduates at a US university learned to count 
 | [Kang 2023](https://doi.org/10.1891/jfcp-2021-0032) | q3 · causal · r2 | i2 | [Spaced retrieval practice outperformed both massed retrieval practice and no-practice cont](spaced-beats-massed-and-control-financial-knowledge.md) (supports) |
 | [Carpenter 2012](https://doi.org/10.1007/s10648-012-9205-z) | q2 · review · r? | i? | [Performance on final tests of learning is improved when multiple study sessions are spaced](spacing-improves-final-test-performance.md) (supports); [Research findings show that various types of learning benefit from spaced study, with demo](spacing-benefits-diverse-learning-educational-settings.md) (supports) |
 | Robert DeKeyser 2010 | q2 · review · r2 | i? | [Distributed practice benefits L2 learning, and one review argues that spreading it over ye](distributed-practice-limits-l2.md) (qualifies) |
+| [Zechmeister 1980](https://doi.org/10.3758/bf03329756) | q3 · causal · r1 | i? | [Distributed presentations are recalled better than massed presentations in free recall (th](spacing-effect-free-recall-dp-beats-mp.md) (supports) |
+| [Seabrook et al. 2005](https://doi.org/10.1002/acp.1066) | q3 · causal · r2 | i? | [In one laboratory word-recall experiment, presenting words in a few long clusters gave no ](distributed-beats-clustered-and-massed.md) (supports) |
+| [Thomas C. Toppino and William DiGeorge 1984](https://doi.org/10.3758/bf03198425) | q3 · causal · r2 | i? | [Preschool children do not exhibit a spacing effect in free recall, although they benefit f](preschoolers-no-spacing-effect-free-recall.md) (qualifies) |
+| [Gates 1921](https://doi.org/10.1037/h0068729) | q2 · review · r2 | i? | [Distributed practice aids digit memorization, but massed practice is preferred for new and](distributed-vs-massed-practice-boundary-1921.md) (qualifies) |
+| O'Hare et al. 2017 | q2 · causal · r2 | i0 | [SMART Spaces lessons combining ten-minute and 24-hour spaces gave slightly higher science ](smart-spaces-significant-benefit-over-no-spaces-control-g019.md) (qualifies) |
+| [Pashler 2003](https://doi.org/10.1037/0278-7393.29.6.1051) | q3 · causal · r2 | i? | [Longer lags between feedback tests significantly improve recall on a delayed final test, g](longer-lags-improve-delayed-final-test-recall.md) (supports) |
+| [Khalafi A 2024](https://doi.org/10.1186/s12909-024-05290-9) | q3 · causal · r2 | i3 | [Spaced lecture produces significantly higher learning outcome and retention than conventio](spaced-lecture-higher-outcome-retention-anesthesia.md) (supports) |
+| [Amabile Amy H. 2021](https://doi.org/10.1186/s12909-021-02925-z) | q2 · associational · r2 | i? | [Spaced and massed anatomy instruction produced no significant difference in long-term know](spaced-massed-anatomy-retention-null-dpt.md) (counts against) |
+| [Snoder 2017](https://doi.org/10.18806/tesl.v34i3.1277) | q2 · causal · r2 | i? | [Expanding spaced schedule not significantly more effective than intensive schedule for col](spacing-no-advantage-collocations.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -397,7 +406,7 @@ Problems in the article itself, found on checking this page against it: abstract
 - [The distributed practice effect appears to depend on task type and task complexity as well as the interval between sessions](distributed-practice-effect-depends-on-task-type-complexity.md) — a narrower finding that bears on this claim
 - [Spacing material at regular separated intervals beats cramming, and multitasking harms learning, according to cognitive psychology research cited by the article](spacing-beats-cramming-multitasking-harms-learning.md) — related
 - [Age at retrieval is not reliably associated with very long-term retention of course knowledge, with retention and confidence measures failing to load on a factor defined by retention interval and age.](age-at-retrieval-not-associated-retention.md) — related
-- [Spacing study opportunities impairs short-term performance but enhances long-term retention of verbal material, including complex materials](spacing-effect-learning-performance-dissociation.md) — a narrower finding that bears on this claim
+- [Spaced study of word pairs gives about the same immediate performance as massed study but better recall a week later](spacing-effect-learning-performance-dissociation.md) — a narrower finding that bears on this claim
 - [At every retention interval, final-test performance first rises and then falls as the gap between study sessions increases, with very large spacing effects when study time is equated](nonmonotonic-gap-effect-long-retention-intervals.md) — a narrower finding that bears on this claim
 - [Retention declined from 1 to 7 days and was significantly better after wider spacing of practice on delayed tests](retention-interval-and-spacing-main-effects.md) — a narrower finding that bears on this claim
 - [The relative benefit of wider spacing increases as the number of practice repetitions increases (in a Japanese–English paired-associate experiment)](spacing-benefit-increases-with-more-practice-repetitions.md) — related

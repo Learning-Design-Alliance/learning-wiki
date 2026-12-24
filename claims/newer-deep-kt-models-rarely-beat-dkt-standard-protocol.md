@@ -55,6 +55,8 @@ The authors built an open-source library (pyKT) with standard preprocessing for 
 The benchmark compares models from the deep learning family only; it does not include logistic regression or Bayesian knowledge tracing baselines. For an adaptive course the practical reading is that a reported accuracy gain for a newer knowledge-tracing model should be checked against DKT under the same protocol, and that a KC-level evaluation done question by question overstates accuracy.
 
 ## Related Claims
+
+- [Which knowledge-tracing model predicts learner performance best depends on the data, with logistic regression leading on smaller datasets and very long learner histories and deep knowledge tracing on large or sequential ones](knowledge-tracing-model-choice-depends-on-dataset.md) — the general claim this finding bears on, with the studies behind it
 - [The survey states that deep learning knowledge tracing models exhibit superior performance to Bayesian and logistic models but have significant room for improvement in interpretability.](deep-learning-knowledge-tracing-outperforms-but-lacks-interpretability.md) — qualifies it
 - [Simple IRT-based models do as well or significantly better than DKT across all three evaluated datasets on online response prediction](irt-models-match-or-beat-dkt-online-prediction.md) — related
 - [Context-aware question and response representations improve AKT's prediction over raw embeddings](akt-context-aware-representations-improve-prediction.md) — related

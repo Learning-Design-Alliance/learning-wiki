@@ -43,8 +43,9 @@ Online quasi-controlled between-subjects experiment: 112 participants randomly a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [On-screen instructor presence does not reliably improve learning performance, retention, or transfer](instructor-presence-cognitive-outcomes-inconclusive.md) — the general claim this finding bears on, with the studies behind it
 - [Instructor video presence produced no significant difference in retention or transfer of Mandarin tone distinction among true-beginner learners](instructor-presence-no-retention-transfer-effect.md) — related
 - [No significant difference between IP and IA lectures in judgement of learning or comprehension](no-ip-ia-difference-jol-comprehension.md) — related
 - [Participants who saw the instructor reported strongly positive affective responses, with 87% rating instructor presence as helpful, useful, or engaging](instructor-presence-positive-affective-response.md) — related

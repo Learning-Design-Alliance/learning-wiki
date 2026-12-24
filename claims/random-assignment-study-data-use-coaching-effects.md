@@ -44,6 +44,7 @@ The executive summary describes the study's design: it is 'a random assignment s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [No reliable difference in state math or reading scores was detected after two years of a programme of interim assessments and data coaching (ANet), compared with schools using their districts' own assessments](anet-no-overall-achievement-impact-two-years.md) — the general claim this finding bears on, with the studies behind it
 - [Teachers integrating a new assessment tool into early childhood practice need a range of supports to act effectively on the information it provides](teachers-need-multiple-supports-integrate-new-assessments.md) — related

@@ -43,8 +43,9 @@ Systematic review conducted according to PRISMA-P of experimental and quasi-expe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [TBL students achieve significantly higher post-test final scores than LBL students in medical education](tbl-higher-post-test-scores-than-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [TBL produces significantly higher academic knowledge or clinical performance scores than LBL in nursing students across all seven trials reporting these outcomes](tbl-higher-academic-knowledge-clinical-performance-nursing.md) — related
 - [Seven reviewed studies highlight TBL effectiveness in improving communication skills, interprofessional learning, and self-directed learning](tbl-generic-competencies-nursing.md) — related
 - [Evidence is not sufficiently strong to warrant that TBL is more effective than other teaching methods in undergraduate nursing education](tbl-not-proven-superior-other-methods-nursing.md) — reports the opposite

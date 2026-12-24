@@ -43,8 +43,9 @@ Randomized controlled trial with 82 healthcare professionals from four nursing h
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Simulation and immersive technology interventions show a moderate, statistically significant positive effect on self-reported empathy in healthcare learners (pooled SMD = 0.43)](simulation-immersive-tech-moderate-empathy-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Both groups' JSPE-HPS scores increased over time, suggesting a general effect of theoretical empathy education](jspe-time-effect-both-groups.md) — related
 - [Aging simulation suit improves the Perspective Taking and Compassionate Care subscales of clinical empathy but not Standing in the Patient's Shoes](aging-suit-perspective-taking-compassionate-care.md) — a narrower finding that bears on this claim
 - [The aging simulation suit intervention did not change dispositional (trait) empathy as measured by the IRI](aging-suit-no-iri-change.md) — related

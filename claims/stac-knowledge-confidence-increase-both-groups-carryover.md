@@ -39,6 +39,19 @@ GLM repeated measures ANOVA in a randomized controlled study of 57 junior high s
 
 > "The interaction effect for Time x Group, however, was not significant, Wilks' Lambda = .98, F(1, 51) = 1.19, p = .28, η 2 p = .02. Contrary to our hypothesis, students in both the intervention group and the control group reported an increase in knowledge of bullying, knowledge of the STAC strategies, and confidence to intervene in bullying situations."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching pupils to step in when they see bullying make them more confident or willing to do it?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 design), `q1`–`q3`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Midgett 2016 | q3 · causal · r1 | i? | this claim |
+| [Elaheh Sanoubari 2026](https://doi.org/10.48550/arxiv.2604.00300) | q2 · design · r2 | i2 | [Children's perceived self-efficacy for defending peers was higher after playing REMind tha](remind-increased-self-efficacy-for-defending.md) (qualifies) |
+| [Espelage 2016](https://doi.org/10.1177/0741932515627475) | q3 · causal · r2 | i2 | [Students with disabilities in SS-SSTP schools reported greater willingness to intervene in](sel-ssstp-willingness-intervene-disabilities.md) (qualifies) |
+| [Peadar Donohoe and Carmel O’Sullivan 2015](https://doi.org/10.33178/scenario.9.1.6) | q1 · causal · r1 | i? | [At the end of the study all learner focus groups said they understood bullying as repeated](learners-learned-definition-and-defending.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

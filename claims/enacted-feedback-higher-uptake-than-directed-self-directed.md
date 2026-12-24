@@ -44,8 +44,11 @@ Quasi-experimental sequential cohorts: each workflow ran in a different semester
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Only 39% of learners used blueprinted feedback to direct further learning, and usefulness ratings declined through the course](low-use-declining-usefulness-blueprinted-feedback.md) — the general claim this finding bears on, with the studies behind it
+
+- [Coded feedback quality was the only significant predictor of feedback uptake, while perceived source, recognition accuracy and perceptions were unrelated to uptake](feedback-quality-only-predictor-of-uptake.md) — the general claim this finding bears on, with the studies behind it
 - [Enacted Feedback produces more post-workflow revisions per resource than the comparison workflows](enacted-feedback-more-revisions-per-resource.md) — related
 - [In the Enacted Feedback workflow most resources moved from AI feedback to suggestion selection, while optional AI assistance was rarely entered](event-flow-selection-versus-optional-assistance-use.md) — related
 - [When EFL learners revised their writing after chatbot feedback, the revision repaired at least one error about 69% of the time](penny-feedback-successful-uptake.md) — related

@@ -62,8 +62,9 @@ One-way ANOVA on error data pooled across trials, task, and sex during acquisiti
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interleaved practice produced lower practice-phase performance than blocked practice, replicating prior findings](interleaved-practice-lower-practice-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Random-acquisition groups transfer better than blocked-acquisition groups, with the advantage most distinct for the more complex transfer task](ci-random-acquisition-better-transfer.md) — related
 - [Only 20% of pooled performance outcomes agree with the paradoxical contextual interference effects](ci-paradox-supported-in-20-percent-outcomes.md) — related
 - [Low (blocked) and high (random/serial) contextual interference practice do not differ significantly in acute skill gains (Δ pre-post) in PE and sports contexts](ci-no-acquisition-advantage-difference.md) — related

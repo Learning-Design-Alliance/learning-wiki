@@ -46,4 +46,4 @@ Comparison of 34 Target Teach schools' ratings on six state tests between 1996-9
 
 
 ## Related Claims
-- [Project-based learning improves achievement](project-based-learning-improves-achievement.md) — related
+- [Project-based learning raises achievement on average in a meta-analysis and slightly in one large US trial, but a large English trial found no reliable effect](project-based-learning-improves-achievement.md) — related

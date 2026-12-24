@@ -64,6 +64,8 @@ Bayesian NMA pairwise results: CBL significantly outperformed PBL, FCM, EBM and 
 Problems in the article itself, found on checking this page against it: Several contrasts are printed with P < 0.001 although their 95% intervals nearly touch zero (for example MD = 6.98, 0.24 to 13.60, and MD = 6.83, 0.36 to 13.35), so those P values cannot be right; the claims rest on the intervals and rankings, not on them.
 
 ## Related Claims
+
+- [In one college biology class, students scored higher on exam questions about topics taught with case studies than about topics taught with lectures and reading](case-based-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [CBL is the highest-ranked strategy for enhancing medical students' theoretical test scores, with CBL, PBL, SBL and FC each significantly outperforming LBL](cbl-highest-ranked-theoretical-test-scores-nma.md) — possibly the same claim (merge candidate)
 - [Eight new teaching methods (PBL + CBL, PBL + CP, CBL + WeChat, PBL + WeChat, TBL, PBL, PBL + EBM, CBL) each significantly outperform LBL on residents' theoretical scores](new-methods-outperform-lbl-theoretical-scores.md) — related
 - [Compared to lecture-based learning, PACS-CBL produced the greatest improvement in theoretical exam scores, with 3D-PBL and 3D-CBL next, but PACS-CBL evidence was low quality](pacs-cbl-greatest-theoretical-exam-gains.md) — related

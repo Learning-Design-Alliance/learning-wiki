@@ -1,0 +1,949 @@
+# Liu, Lin & Kalyuga: pauses placed by the system before or after the complex
+# slides of a narrated slideshow, pausing left to the learner, and no pauses.
+# One randomised experiment, 128 undergraduates in Taiwan, 32 per condition.
+# 
+# The article's own header dates it 2022, 38(1); the wiki cites it as 2021 with
+# the same volume and DOI, and the key follows the wiki.
+# 
+# The p values are those of one-sided tests (t(124) = 1.74 is printed with
+# p = .042), though the article only says that directional hypotheses were tested
+# by planned contrasts. The pause counts it gives for the 10 learners who paused
+# (six once, two twice, three seven times, one 11 times) add to more than 10
+# people, so that breakdown is not recorded.
+
+schema_version: 2
+
+study:
+  key: liu-2021
+  citation: Liu, T.-C., Lin, Y.-C., & Kalyuga, S. (2021). Effects of complexity-determined system pausing
+    on learning from multimedia presentations. Australasian Journal of Educational Technology, 38(1),
+    102–114.
+  doi: 10.14742/ajet.7267
+  design:
+    family: randomized-controlled-trial
+    design_detail: Single-factor between-subjects experiment; 128 undergraduates randomly assigned to
+      four pausing conditions of 32. Learning time fixed at 12 minutes in every condition. Directional
+      hypotheses tested by planned contrasts.
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+- claim: segmenting-improves-multimedia-learning
+  bearing: supports
+  anchor: liu-et-al-2021
+
+evidence_base:
+  unit: participants
+  size:
+    value: 128
+    unit: participants
+  population:
+    description: 'Undergraduates of a national university in northern Taiwan (males and females per group:
+      before 9 and 23, after 11 and 21, learner pausing 8 and 24, continuous 7 and 25), none of whom had
+      learnt about the topic. Prior knowledge did not differ between groups, F(3, 124) = 0.82, p = .487.'
+    age_or_stage: Undergraduates, mean age 20.11
+    age:
+      unit: years
+      mean: 20.11
+  context:
+    setting: 'Individual study of a narrated slideshow on mindfulness and related brain knowledge: 27
+      slides, 2044 words, 7 min 25 s when played continuously, replaying until 12 minutes were up. Eight
+      slides were classed as high in element interactivity and confirmed by three experts. July to September
+      2019.'
+  arms:
+  - id: pause-before
+    description: The presentation paused automatically before the narration of each of the eight complex
+      slides; learners pressed Play to go on and could not pause themselves.
+    size:
+      value: 32
+      unit: participants
+    elements:
+    - term: complexity-determined system pausing
+      anchors:
+      - principles/segmenting
+    dose:
+      amount: 12
+      unit: minutes
+      detail: Number of pauses M = 11.28 (SD = 0.96); total pause M = 112.78 s (SD = 31.49)
+  - id: pause-after
+    description: The presentation paused automatically after the narration of each of the eight complex
+      slides; learners pressed Play to go on and could not pause themselves.
+    size:
+      value: 32
+      unit: participants
+    elements:
+    - term: complexity-determined system pausing
+      anchors:
+      - principles/segmenting
+    dose:
+      amount: 12
+      unit: minutes
+      detail: Number of pauses M = 11.50 (SD = 0.95); total pause M = 84.50 s (SD = 33.50)
+  - id: learner-pausing
+    description: Learners could pause and play the presentation whenever they wanted.
+    size:
+      value: 32
+      unit: participants
+    elements:
+    - term: learner pausing
+      anchors:
+      - principles/segmenting
+    dose:
+      amount: 12
+      unit: minutes
+      detail: Number of pauses M = 1.03 (SD = 2.51); total pause M = 13.53 s (SD = 30.35)
+    implementation_notes:
+    - Only 10 of the 32 participants pressed Pause within the 12 minutes.
+    - 23 of the 33 pauses (69.7%) were at slides with high element interactivity.
+  - id: continuous
+    description: The same presentation without pauses; learners could not pause it.
+    size:
+      value: 32
+      unit: participants
+    dose:
+      amount: 12
+      unit: minutes
+      detail: No pauses
+
+comparisons:
+
+- id: before-vs-continuous
+  kind: between-groups
+  index_arm: pause-before
+  reference_arm: continuous
+  description: Automatic pauses before complex slides against no pauses.
+
+- id: after-vs-continuous
+  kind: between-groups
+  index_arm: pause-after
+  reference_arm: continuous
+  description: Automatic pauses after complex slides against no pauses.
+
+- id: learner-vs-continuous
+  kind: between-groups
+  index_arm: learner-pausing
+  reference_arm: continuous
+  description: Pausing left to the learner against no pauses.
+
+- id: before-vs-learner
+  kind: between-groups
+  index_arm: pause-before
+  reference_arm: learner-pausing
+  description: Automatic pauses before complex slides against pausing left to the learner.
+
+- id: after-vs-learner
+  kind: between-groups
+  index_arm: pause-after
+  reference_arm: learner-pausing
+  description: Automatic pauses after complex slides against pausing left to the learner.
+
+observations:
+
+- id: learner-vs-continuous-immediate
+  comparison_ref: learner-vs-continuous
+  outcome:
+    construct: Understanding of the presentation, immediate
+    source_language: immediate post-test
+    measure: 38 items on concepts of mindfulness and related brain processes (nine matching, 29 multiple-choice);
+      KR-20 = 0.66
+    scale: 0-38 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the 12-minute learning phase
+  result:
+    measure_type: cohens_d
+    estimate: 0.43
+    statistic: t(124) = 1.74
+    p_value: '.042'
+    model: Planned contrast, weights 1 and -1 for the two groups and 0 for the other two; error df from
+      all four groups
+    note: 'The p value corresponds to a one-sided test: the article says directional hypotheses were tested
+      by planned contrasts but does not say the tests are one-sided.'
+    descriptives: learner M = 31.25 (SD = 3.24), continuous M = 29.78 (SD = 3.57)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Contrast between two groups of 32, tested with the error term of all 128 participants.
+  source_quote: immediate post-test score, t(124) = 1.74, p = .042, Cohen's d =0.43
+  source_location: Results, learner pausing vs continuous presentation
+
+- id: learner-vs-continuous-delayed
+  comparison_ref: learner-vs-continuous
+  outcome:
+    construct: Retention of the presentation after one week
+    source_language: delayed post-test
+    measure: The immediate post-test with the items in another order; KR-20 = 0.75
+    scale: 0-38 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 1 week after the experiment
+    offset:
+      value: 1
+      unit: weeks
+      from: the experiment
+  result:
+    measure_type: cohens_d
+    estimate: 0.54
+    statistic: t(124) = 2.04
+    p_value: '.022'
+    model: Planned contrast, weights 1 and -1 for the two groups and 0 for the other two; error df from
+      all four groups
+    note: 'The p value corresponds to a one-sided test: the article says directional hypotheses were tested
+      by planned contrasts but does not say the tests are one-sided.'
+    descriptives: learner M = 29.66 (SD = 3.73), continuous M = 27.47 (SD = 4.37)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Contrast between two groups of 32, tested with the error term of all 128 participants.
+  source_quote: delayed post-test score, t(124) = 2.04, p = .022, Cohen's d = 0.54
+  source_location: Results, learner pausing vs continuous presentation
+
+- id: learner-vs-continuous-cognitive-load
+  comparison_ref: learner-vs-continuous
+  outcome:
+    construct: Mental effort during learning
+    source_language: cognitive load during learning
+    measure: Three 9-point mental effort items after the presentation; Cronbach's alpha 0.76
+    scale: 1 (very very low) to 9 (very very high)
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the 12-minute learning phase
+  result:
+    measure_type: cohens_d
+    estimate: 0.53
+    statistic: t(124) = -2.17
+    p_value: '.016'
+    model: Planned contrast, weights 1 and -1 for the two groups and 0 for the other two; error df from
+      all four groups
+    note: 'The p value corresponds to a one-sided test: the article says directional hypotheses were tested
+      by planned contrasts but does not say the tests are one-sided.'
+    descriptives: learner M = 3.88 (SD = 1.57), continuous M = 4.68 (SD = 1.45)
+    interpretation: Lower load with learner pausing; the article prints the d as positive.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Contrast between two groups of 32, tested with the error term of all 128 participants.
+  source_quote: the learner pausing group perceived significantly lower cognitive load during learning
+    than the continuous presentation group, t(124) = -2.17, p = .016, Cohen's d = 0.53.
+  source_location: Results, learner pausing vs continuous presentation
+
+- id: learner-vs-continuous-efficiency
+  comparison_ref: learner-vs-continuous
+  outcome:
+    construct: Instructional efficiency, immediate post-test
+    source_language: instructional efficiency (immediate post-test)
+    measure: (standardised test score minus standardised mental effort) / √2
+    scale: standardised score
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the 12-minute learning phase
+  result:
+    measure_type: cohens_d
+    estimate: 0.65
+    statistic: t(124) = 2.67
+    p_value: '.004'
+    model: Planned contrast, weights 1 and -1 for the two groups and 0 for the other two; error df from
+      all four groups
+    note: 'The p value corresponds to a one-sided test: the article says directional hypotheses were tested
+      by planned contrasts but does not say the tests are one-sided.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Contrast between two groups of 32, tested with the error term of all 128 participants.
+  source_quote: instructional efficiency (immediate post-test), t(124) = 2.67, p = .004, Cohen's d = 0.65
+  source_location: Results, learner pausing vs continuous presentation
+
+- id: before-vs-continuous-immediate
+  comparison_ref: before-vs-continuous
+  outcome:
+    construct: Understanding of the presentation, immediate
+    source_language: immediate post-test
+    measure: 38 items on concepts of mindfulness and related brain processes (nine matching, 29 multiple-choice);
+      KR-20 = 0.66
+    scale: 0-38 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the 12-minute learning phase
+  result:
+    measure_type: other
+    statistic: t(124) = 1.00
+    p_value: '.159'
+    model: Planned contrast, weights 1 and -1 for the two groups and 0 for the other two; error df from
+      all four groups
+    note: 'The p value corresponds to a one-sided test: the article says directional hypotheses were tested
+      by planned contrasts but does not say the tests are one-sided.'
+    descriptives: before M = 30.63 (SD = 3.28), continuous M = 29.78 (SD = 3.57)
+    interpretation: Not significant.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: Contrast between two groups of 32, tested with the error term of all 128 participants.
+  source_quote: No significant ... differences between the two groups were found in the immediate post-test
+    score, t(124) = 1.00, p = .159
+  source_location: Results, system pausing vs continuous presentation
+
+- id: before-vs-continuous-delayed
+  comparison_ref: before-vs-continuous
+  outcome:
+    construct: Retention of the presentation after one week
+    source_language: delayed post-test
+    measure: The immediate post-test with the items in another order; KR-20 = 0.75
+    scale: 0-38 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 1 week after the experiment
+    offset:
+      value: 1
+      unit: weeks
+      from: the experiment
+  result:
+    measure_type: cohens_d
+    estimate: 0.42
+    statistic: t(124) = 1.66
+    p_value: '.049'
+    model: Planned contrast, weights 1 and -1 for the two groups and 0 for the other two; error df from
+      all four groups
+    note: 'The p value corresponds to a one-sided test: the article says directional hypotheses were tested
+      by planned contrasts but does not say the tests are one-sided.'
+    descriptives: before M = 29.25 (SD = 4.13), continuous M = 27.47 (SD = 4.37)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Contrast between two groups of 32, tested with the error term of all 128 participants.
+  source_quote: the delayed post-test score, t(124) = 1.66, p = .049, Cohen's d =0.42
+  source_location: Results, system pausing vs continuous presentation
+
+- id: before-vs-continuous-cognitive-load
+  comparison_ref: before-vs-continuous
+  outcome:
+    construct: Mental effort during learning
+    source_language: cognitive load during learning
+    measure: Three 9-point mental effort items after the presentation; Cronbach's alpha 0.76
+    scale: 1 (very very low) to 9 (very very high)
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the 12-minute learning phase
+  result:
+    measure_type: other
+    statistic: t(124) = -1.52
+    p_value: '.065'
+    model: Planned contrast, weights 1 and -1 for the two groups and 0 for the other two; error df from
+      all four groups
+    note: 'The p value corresponds to a one-sided test: the article says directional hypotheses were tested
+      by planned contrasts but does not say the tests are one-sided.'
+    descriptives: before M = 4.11 (SD = 1.33), continuous M = 4.68 (SD = 1.45)
+    interpretation: Not significant.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: Contrast between two groups of 32, tested with the error term of all 128 participants.
+  source_quote: and cognitive load during learning, t(124) = -1.52, p = .065.
+  source_location: Results, system pausing vs continuous presentation
+
+- id: after-vs-continuous-immediate
+  comparison_ref: after-vs-continuous
+  outcome:
+    construct: Understanding of the presentation, immediate
+    source_language: immediate post-test
+    measure: 38 items on concepts of mindfulness and related brain processes (nine matching, 29 multiple-choice);
+      KR-20 = 0.66
+    scale: 0-38 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the 12-minute learning phase
+  result:
+    measure_type: cohens_d
+    estimate: 0.46
+    statistic: t(124) = 1.89
+    p_value: '.030'
+    model: Planned contrast, weights 1 and -1 for the two groups and 0 for the other two; error df from
+      all four groups
+    note: 'The p value corresponds to a one-sided test: the article says directional hypotheses were tested
+      by planned contrasts but does not say the tests are one-sided.'
+    descriptives: after M = 31.38 (SD = 3.38), continuous M = 29.78 (SD = 3.57)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Contrast between two groups of 32, tested with the error term of all 128 participants.
+  source_quote: the immediate post-test score, t(124) = 1.89, p = .030, Cohen's d =0.46
+  source_location: Results, system pausing vs continuous presentation
+
+- id: after-vs-continuous-delayed
+  comparison_ref: after-vs-continuous
+  outcome:
+    construct: Retention of the presentation after one week
+    source_language: delayed post-test
+    measure: The immediate post-test with the items in another order; KR-20 = 0.75
+    scale: 0-38 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 1 week after the experiment
+    offset:
+      value: 1
+      unit: weeks
+      from: the experiment
+  result:
+    measure_type: other
+    statistic: t(124) = 1.26
+    p_value: '.106'
+    model: Planned contrast, weights 1 and -1 for the two groups and 0 for the other two; error df from
+      all four groups
+    note: 'The p value corresponds to a one-sided test: the article says directional hypotheses were tested
+      by planned contrasts but does not say the tests are one-sided.'
+    descriptives: after M = 28.81 (SD = 4.83), continuous M = 27.47 (SD = 4.37)
+    interpretation: Not significant.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: Contrast between two groups of 32, tested with the error term of all 128 participants.
+  source_quote: No significant differences were found in the delayed post-test scores, t(124) = 1.26,
+    p = .106
+  source_location: Results, system pausing vs continuous presentation
+
+- id: after-vs-continuous-cognitive-load
+  comparison_ref: after-vs-continuous
+  outcome:
+    construct: Mental effort during learning
+    source_language: cognitive load during learning
+    measure: Three 9-point mental effort items after the presentation; Cronbach's alpha 0.76
+    scale: 1 (very very low) to 9 (very very high)
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the 12-minute learning phase
+  result:
+    measure_type: other
+    statistic: t(124) = -0.82
+    p_value: '.207'
+    model: Planned contrast, weights 1 and -1 for the two groups and 0 for the other two; error df from
+      all four groups
+    note: 'The p value corresponds to a one-sided test: the article says directional hypotheses were tested
+      by planned contrasts but does not say the tests are one-sided.'
+    descriptives: after M = 4.38 (SD = 1.55), continuous M = 4.68 (SD = 1.45)
+    interpretation: Not significant.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: Contrast between two groups of 32, tested with the error term of all 128 participants.
+  source_quote: cognitive load during learning, t(124) = -0.82, p = .207
+  source_location: Results, system pausing vs continuous presentation
+
+- id: before-vs-learner-immediate
+  comparison_ref: before-vs-learner
+  outcome:
+    construct: Understanding of the presentation, immediate
+    source_language: immediate post-test
+    measure: 38 items on concepts of mindfulness and related brain processes (nine matching, 29 multiple-choice);
+      KR-20 = 0.66
+    scale: 0-38 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the 12-minute learning phase
+  result:
+    measure_type: other
+    statistic: t(124) = -0.74
+    p_value: '.230'
+    model: Planned contrast, weights 1 and -1 for the two groups and 0 for the other two; error df from
+      all four groups
+    note: 'The p value corresponds to a one-sided test: the article says directional hypotheses were tested
+      by planned contrasts but does not say the tests are one-sided.'
+    descriptives: before M = 30.63 (SD = 3.28), learner M = 31.25 (SD = 3.24)
+    interpretation: Not significant.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: Contrast between two groups of 32, tested with the error term of all 128 participants.
+  source_quote: no significant differences in the immediate post-test scores, t(124) = - 0.74, p = .230
+  source_location: Results, system pausing vs learner pausing
+
+- id: before-vs-learner-delayed
+  comparison_ref: before-vs-learner
+  outcome:
+    construct: Retention of the presentation after one week
+    source_language: delayed post-test
+    measure: The immediate post-test with the items in another order; KR-20 = 0.75
+    scale: 0-38 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 1 week after the experiment
+    offset:
+      value: 1
+      unit: weeks
+      from: the experiment
+  result:
+    measure_type: other
+    statistic: t(124) = -0.38
+    p_value: '.353'
+    model: Planned contrast, weights 1 and -1 for the two groups and 0 for the other two; error df from
+      all four groups
+    note: 'The p value corresponds to a one-sided test: the article says directional hypotheses were tested
+      by planned contrasts but does not say the tests are one-sided.'
+    descriptives: before M = 29.25 (SD = 4.13), learner M = 29.66 (SD = 3.73)
+    interpretation: Not significant.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: Contrast between two groups of 32, tested with the error term of all 128 participants.
+  source_quote: delayed post-test scores, t(124) = -0.38, p = .353
+  source_location: Results, system pausing vs learner pausing
+
+- id: after-vs-learner-immediate
+  comparison_ref: after-vs-learner
+  outcome:
+    construct: Understanding of the presentation, immediate
+    source_language: immediate post-test
+    measure: 38 items on concepts of mindfulness and related brain processes (nine matching, 29 multiple-choice);
+      KR-20 = 0.66
+    scale: 0-38 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the 12-minute learning phase
+  result:
+    measure_type: other
+    statistic: t(124) = 0.15
+    p_value: '.441'
+    model: Planned contrast, weights 1 and -1 for the two groups and 0 for the other two; error df from
+      all four groups
+    note: 'The p value corresponds to a one-sided test: the article says directional hypotheses were tested
+      by planned contrasts but does not say the tests are one-sided.'
+    descriptives: after M = 31.38 (SD = 3.38), learner M = 31.25 (SD = 3.24)
+    interpretation: Not significant.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: Contrast between two groups of 32, tested with the error term of all 128 participants.
+  source_quote: in immediate post-test scores, t(124) = 0.15, p = .441
+  source_location: Results, system pausing vs learner pausing
+
+- id: after-vs-learner-delayed
+  comparison_ref: after-vs-learner
+  outcome:
+    construct: Retention of the presentation after one week
+    source_language: delayed post-test
+    measure: The immediate post-test with the items in another order; KR-20 = 0.75
+    scale: 0-38 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 1 week after the experiment
+    offset:
+      value: 1
+      unit: weeks
+      from: the experiment
+  result:
+    measure_type: other
+    statistic: t(124) = -0.79
+    p_value: '.216'
+    model: Planned contrast, weights 1 and -1 for the two groups and 0 for the other two; error df from
+      all four groups
+    note: 'The p value corresponds to a one-sided test: the article says directional hypotheses were tested
+      by planned contrasts but does not say the tests are one-sided.'
+    descriptives: after M = 28.81 (SD = 4.83), learner M = 29.66 (SD = 3.73)
+    interpretation: Not significant.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: Contrast between two groups of 32, tested with the error term of all 128 participants.
+  source_quote: delayed post-test scores, t(124) = -0.79, p = .216
+  source_location: Results, system pausing vs learner pausing
+
+- id: mean-immediate-pause-before
+  sample:
+    value: 32
+    unit: participants
+  arm_ref: pause-before
+  outcome:
+    construct: Understanding of the presentation, immediate
+    source_language: immediate post-test
+    measure: 38 items on concepts of mindfulness and related brain processes (nine matching, 29 multiple-choice);
+      KR-20 = 0.66
+    scale: 0-38 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the 12-minute learning phase
+  result:
+    measure_type: mean
+    estimate: 30.63
+    sd: 3.28
+    unit: points out of 38
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: 30.63 3.28 31.38 3.38 31.25 3.24 29.78 3.57
+  source_location: Table 2; columns are pausing before, pausing after, learner pausing, continuous
+
+- id: mean-delayed-pause-before
+  sample:
+    value: 32
+    unit: participants
+  arm_ref: pause-before
+  outcome:
+    construct: Retention of the presentation after one week
+    source_language: delayed post-test
+    measure: The immediate post-test with the items in another order; KR-20 = 0.75
+    scale: 0-38 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 1 week after the experiment
+    offset:
+      value: 1
+      unit: weeks
+      from: the experiment
+  result:
+    measure_type: mean
+    estimate: 29.25
+    sd: 4.13
+    unit: points out of 38
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: 29.25 4.13 28.81 4.83 29.66 3.73 27.47 4.37
+  source_location: Table 2; columns are pausing before, pausing after, learner pausing, continuous
+
+- id: mean-immediate-pause-after
+  sample:
+    value: 32
+    unit: participants
+  arm_ref: pause-after
+  outcome:
+    construct: Understanding of the presentation, immediate
+    source_language: immediate post-test
+    measure: 38 items on concepts of mindfulness and related brain processes (nine matching, 29 multiple-choice);
+      KR-20 = 0.66
+    scale: 0-38 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the 12-minute learning phase
+  result:
+    measure_type: mean
+    estimate: 31.38
+    sd: 3.38
+    unit: points out of 38
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: 30.63 3.28 31.38 3.38 31.25 3.24 29.78 3.57
+  source_location: Table 2; columns are pausing before, pausing after, learner pausing, continuous
+
+- id: mean-delayed-pause-after
+  sample:
+    value: 32
+    unit: participants
+  arm_ref: pause-after
+  outcome:
+    construct: Retention of the presentation after one week
+    source_language: delayed post-test
+    measure: The immediate post-test with the items in another order; KR-20 = 0.75
+    scale: 0-38 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 1 week after the experiment
+    offset:
+      value: 1
+      unit: weeks
+      from: the experiment
+  result:
+    measure_type: mean
+    estimate: 28.81
+    sd: 4.83
+    unit: points out of 38
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: 29.25 4.13 28.81 4.83 29.66 3.73 27.47 4.37
+  source_location: Table 2; columns are pausing before, pausing after, learner pausing, continuous
+
+- id: mean-immediate-learner-pausing
+  sample:
+    value: 32
+    unit: participants
+  arm_ref: learner-pausing
+  outcome:
+    construct: Understanding of the presentation, immediate
+    source_language: immediate post-test
+    measure: 38 items on concepts of mindfulness and related brain processes (nine matching, 29 multiple-choice);
+      KR-20 = 0.66
+    scale: 0-38 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the 12-minute learning phase
+  result:
+    measure_type: mean
+    estimate: 31.25
+    sd: 3.24
+    unit: points out of 38
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: 30.63 3.28 31.38 3.38 31.25 3.24 29.78 3.57
+  source_location: Table 2; columns are pausing before, pausing after, learner pausing, continuous
+
+- id: mean-delayed-learner-pausing
+  sample:
+    value: 32
+    unit: participants
+  arm_ref: learner-pausing
+  outcome:
+    construct: Retention of the presentation after one week
+    source_language: delayed post-test
+    measure: The immediate post-test with the items in another order; KR-20 = 0.75
+    scale: 0-38 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 1 week after the experiment
+    offset:
+      value: 1
+      unit: weeks
+      from: the experiment
+  result:
+    measure_type: mean
+    estimate: 29.66
+    sd: 3.73
+    unit: points out of 38
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: 29.25 4.13 28.81 4.83 29.66 3.73 27.47 4.37
+  source_location: Table 2; columns are pausing before, pausing after, learner pausing, continuous
+
+- id: mean-immediate-continuous
+  sample:
+    value: 32
+    unit: participants
+  arm_ref: continuous
+  outcome:
+    construct: Understanding of the presentation, immediate
+    source_language: immediate post-test
+    measure: 38 items on concepts of mindfulness and related brain processes (nine matching, 29 multiple-choice);
+      KR-20 = 0.66
+    scale: 0-38 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the 12-minute learning phase
+  result:
+    measure_type: mean
+    estimate: 29.78
+    sd: 3.57
+    unit: points out of 38
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: 30.63 3.28 31.38 3.38 31.25 3.24 29.78 3.57
+  source_location: Table 2; columns are pausing before, pausing after, learner pausing, continuous
+
+- id: mean-delayed-continuous
+  sample:
+    value: 32
+    unit: participants
+  arm_ref: continuous
+  outcome:
+    construct: Retention of the presentation after one week
+    source_language: delayed post-test
+    measure: The immediate post-test with the items in another order; KR-20 = 0.75
+    scale: 0-38 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 1 week after the experiment
+    offset:
+      value: 1
+      unit: weeks
+      from: the experiment
+  result:
+    measure_type: mean
+    estimate: 27.47
+    sd: 4.37
+    unit: points out of 38
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: 29.25 4.13 28.81 4.83 29.66 3.73 27.47 4.37
+  source_location: Table 2; columns are pausing before, pausing after, learner pausing, continuous
+
+not_yet_extracted:
+- 'Instructional efficiency for the system pausing conditions: before, immediate d = 0.44 and delayed
+  d = 0.51; after, immediate d = 0.45 and delayed not significant (p = .093).'
+- 'Learner pausing, instructional efficiency on the delayed post-test: d = 0.65.'
+- 'System pausing against learner pausing on cognitive load and instructional efficiency: none significant.'
+- 'Reliabilities: immediate post-test KR-20 0.66, delayed 0.75, mental effort alpha 0.76.'
+- Reasons learners gave for not pausing (no counts printed).

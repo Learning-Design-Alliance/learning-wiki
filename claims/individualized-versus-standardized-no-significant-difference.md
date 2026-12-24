@@ -43,8 +43,9 @@ The review reports Vaughn and Wexler (2009), who randomized Grade 7-8 students w
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The ISI intervention produced greater reading comprehension growth than control, about a two-month grade-equivalent difference (d = .25)](isi-treatment-effect-reading-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [For middle-school readers with reading difficulties, group size was not associated with differential reading outcomes](group-size-not-associated-outcomes-older-readers.md) — related
 - [Extant evidence favors standardized Tier 2 intervention approaches over problem-solving approaches for early reading and mathematics](tier2-standardized-approaches-favored.md) — reports the opposite
 - [Tier 3 students receiving the individualized research intervention showed significantly greater gains than typical-school-instruction controls in word reading, word reading efficiency (sight word), and sentence/paragraph comprehension](tier3-individualized-intervention-improves-word-reading-comprehension.md) — related

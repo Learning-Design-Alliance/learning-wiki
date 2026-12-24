@@ -62,8 +62,9 @@ Secondary analyses in the same NAEP study found "students with better reading pr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Text-to-speech and read-aloud tools have a significant positive average effect on reading comprehension for students with reading disabilities (d̄ = .35)](tts-read-aloud-positive-average-effect-reading-disabilities.md) — the general claim this finding bears on, with the studies behind it
 - [Large-scale admissions-test studies found extended-time score gains for students with disabilities several times larger than gains for students without disabilities retesting under standard conditions](admissions-test-extended-time-gains-swd.md) — related
 - [Read-aloud accommodation shows mixed support for the interaction hypothesis: some experiments found larger significant gains for students with disabilities while others found both groups gained with no significant interaction](oral-accommodation-mixed-interaction-support.md) — related
 - [In a yoked repeated-measures experiment, students without disabilities given accommodations also made substantial score gains, though gains for students with disabilities were larger](schulte-accommodation-gains-both-groups.md) — related

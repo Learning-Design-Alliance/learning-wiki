@@ -46,3 +46,5 @@ Descriptive statistics tracked exam and overall course grades and retention for 
 Problems in the article itself, found on checking this page against it: The results say the groups did not differ at the start, but Table 1 prints p = 0.02 for Resilience (61.67 against 48.82), and the printed df (35, 18, 15) imply 19 and 16 or 18 students where the text says 18 and 15.
 
 ## Related Claims
+
+- [Across six randomized trials, one-semester learning communities for community college students in developmental English or math added about half a credit in the targeted subject and had no detectable effect on persistence](learning-communities-short-term-pooled-modest-impacts.md) — the general claim this finding bears on, with the studies behind it

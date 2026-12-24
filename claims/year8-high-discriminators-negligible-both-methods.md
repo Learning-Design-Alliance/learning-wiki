@@ -45,5 +45,5 @@ Post-test-only analysis of the three high-discriminator questions for the year 8
 
 
 ## Related Claims
-- [A year 8 class taught by inducing cognitive dissonance scored higher on the whole post-test than a class taught with the p-prim approach (effect size 0.92)](year8-cognitive-dissonance-outperforms-pprim-whole-test.md) — related
+- [A year 8 class taught by inducing cognitive dissonance scored higher on the whole post-test than a class taught with the p-prim approach (effect size 0.92), but it was the higher ability set and there was no pre-test](year8-cognitive-dissonance-outperforms-pprim-whole-test.md) — related
 - [In year 9, classes taught by cognitive dissonance and by the p-prim approach gained about the same on the whole test (15 vs 14 percentage points), and only the cognitive dissonance class gained on deep-understanding questions, not significantly](year9-cognitive-dissonance-outperforms-pprim-and-deep-learning.md) — related

@@ -40,7 +40,7 @@ The article adopts, for the use of new media in centers, the strategies it attri
 ## Claims
 
 - [Learning environments have a decisive impact on teaching processes and students' own learning.](../claims/enhanced-learning-environments-positive-impact.md) [+W]
-- [Learning Space Redesign Alone Insufficient](../claims/learning-space-redesign-alone-insufficient.md) [~W]
+- [In one Australian secondary school, two of three mathematics classes taught in redesigned rooms outperformed matched classes and the third did not, a difference the authors link to how far teachers changed their teaching](../claims/learning-space-redesign-alone-insufficient.md) [~W]
 
 ## Related Strategies
 

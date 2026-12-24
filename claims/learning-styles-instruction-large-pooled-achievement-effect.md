@@ -45,6 +45,8 @@ Meta-analysis of 29 studies of achievement from Turkey (2004–2014). The review
 Problems in the article itself, found on checking this page against it: Table 7 and its paragraph print the retention effect as d = 1.763, which is the upper confidence limit; the correct value is 1.290 (abstract, discussion, interval midpoint).
 
 ## Related Claims
+
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](learning-styles-matching-does-not-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [The effect of learning-styles-tailored instruction on academic achievement does not differ significantly by course type](achievement-effect-independent-of-course-type.md) — related
 - [The effect of learning-styles-tailored instruction on academic achievement does not differ significantly by learning style model](achievement-effect-independent-of-learning-style-model.md) — a narrower finding that bears on this claim
 - [Learning-styles-tailored instruction shows a large pooled effect on students' attitudes toward courses (d = 1.113)](learning-styles-instruction-large-pooled-attitude-effect.md) — related

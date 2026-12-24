@@ -43,7 +43,8 @@ Independent samples t-test on post-test procedural knowledge questions of the AD
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students whose teachers were trained to teach geometry with dynamic geometry software scored higher on a geometry test than students of teachers given equal training without technology, with a larger effect in regular-level classes](dg-approach-raises-student-geometry-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Geogebra-assisted instruction improves conceptual knowledge of applications of derivative compared to traditional instruction](geogebra-improves-conceptual-knowledge-applications-derivative.md) — related
 - [Geogebra-assisted instruction improves overall post-test scores on applications of derivative](geogebra-improves-overall-scores-applications-derivative.md) — related

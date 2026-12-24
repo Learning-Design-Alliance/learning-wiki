@@ -45,6 +45,8 @@ Quasi-experimental study at SMA HKBP 1 Tarutung with one class per condition, as
 Problems in the article itself, found on checking this page against it: Prints statistics that cannot be right: Table 10 gives F = 78.19 for mean squares 457.59 and 58.52 (which give 7.82), and other F values elsewhere; the totals 1218, 1389 and 1341 match the stated means only for 18 students, while the tables list 20; the within-group df of 48 implies 51 students.
 
 ## Related Claims
+
+- [In one randomised study of 120 Iranian EFL learners, writing scores differed greatly across four kinds of pre-task planning and no planning](pre-task-planning-improves-essay-organization.md) — the general claim this finding bears on, with the studies behind it
 - [ANOVA shows a statistically significant difference in writing scores across buzz group, clustering, and control groups](anova-significant-writing-difference-three-groups.md) — related
 - [Clustering pre-writing technique improves descriptive writing scores more than conventional teaching](clustering-improves-descriptive-writing-scores.md) — related
 - [Conventional teaching produces a smaller writing score gain than either experimental technique](conventional-teaching-smaller-writing-gain.md) — related

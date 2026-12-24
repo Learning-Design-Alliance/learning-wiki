@@ -49,6 +49,8 @@ Problems in the article itself, found on checking this page against it: Table 3 
 - [Geometric Reasoning](../learner-variables/geometric-reasoning.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Retention scores of mastery learning students fall significantly below their posttest scores in circle geometry](mastery-learning-retention-decline-circle-geometry.md) — related
 - [No significant gender difference in achievement among students taught circle geometry with mastery learning](mastery-learning-no-gender-difference-circle-geometry.md) — related
 - [No significant difference in achievement across high, medium and low scoring students taught with mastery learning](mastery-learning-levels-scoring-students-equally.md) — related

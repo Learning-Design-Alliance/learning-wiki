@@ -43,8 +43,9 @@ Meta-analysis of four non-randomized studies (594 participants) synthesized with
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Sixth-graders taught science in English learned the content, with no reliable difference detected from classes taught in their first language](content-knowledge-gains-both-groups.md) — the general claim this finding bears on, with the studies behind it
 - [Evidence for bilingual immunology teaching rests on few, mostly moderate-quality non-randomized studies with substantial heterogeneity](bilingual-immunology-evidence-base-limited-heterogeneous.md) — related
 - [Bilingual immunology teaching significantly improves professional English proficiency among Chinese undergraduates](bilingual-immunology-teaching-improves-professional-english-proficiency.md) — related
 - [Bilingual immunology teaching significantly improves undergraduates' competence in English application](bilingual-immunology-teaching-improves-english-application.md) — related

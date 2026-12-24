@@ -43,8 +43,9 @@ Pilot of the Phage Discovery lab in two of seven BIOL 101 lab sections (32 stude
 
 ## Discussion
 
-
 ## Related Claims
+
+- [CUREs develop students' critical thinking, experimental design, and quantitative analysis skills and provide a more inclusive research environment](cures-develop-skills-inclusive-environment.md) — the general claim this finding bears on, with the studies behind it
 - [One-semester Phage Discovery students report similar or lower research-related gains than students who complete both SEA-PHAGES semesters](one-semester-gains-lower-than-two-semester.md) — related
 - [Students in the one-semester Phage Discovery course show significantly higher content-test scores after the course than before](phage-discovery-content-test-gains.md) — related
 - [One-semester Phage Discovery students report learning gains comparable to or higher than national CRE-course and summer-research students, except in primary-literature reading and oral presentation](phage-discovery-cure-gains-comparable.md) — related

@@ -64,6 +64,8 @@ Results section naming group size among the moderator variables examined: "task 
 Problems in the article itself, found on checking this page against it: Five-page proceedings paper: moderator results are not reported ("due to the limitation of space"), and it labels both 34% and 46% of studies as having "large" effects, an evident misprint for small.
 
 ## Related Claims
+
+- [mCSCL effects do not differ significantly by group size, though tetrads show the largest subgroup effect and dyads alone are not significant](mcscl-group-size-moderator.md) — the general claim this finding bears on, with the studies behind it
 - [A majority of CMC studies (79%) produced effect sizes favoring CMC, while 21% favored face-to-face or non-computer-mediated communication](cmc-79-percent-positive-21-negative.md) — related
 - [Mixed courses show the largest effect among teaching types (ES = 1.34), and effects decline as group size increases beyond 2–3 members](mixed-courses-and-small-groups-strongest-cps-effects.md) — possibly the same claim (merge candidate)
 - [Among language-only interventions, instructional practices and one-on-one or small-group delivery produced significantly larger language gains than curricula and large-group or whole-class delivery](small-group-language-instruction-larger-effects.md) — related

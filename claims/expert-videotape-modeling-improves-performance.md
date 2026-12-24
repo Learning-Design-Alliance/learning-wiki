@@ -43,8 +43,9 @@ The review cites a modeling study (Custers et al.) in which watching expert surg
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Observational learning is more effective than no observational learning for students' motor skill learning in physical education (strong evidence)](observational-learning-improves-pe-motor-skills.md) — the general claim this finding bears on, with the studies behind it
 - [An instructional video as a stand-alone first exposure yields higher practical skill scores than unsupervised self-study in last-year medical students](instructional-video-standalone-beats-self-study-first-exposure.md) — possibly the same claim (merge candidate)
 - [Medical students who watched the bag mask ventilation demonstration video before class achieved higher BMV performance scores than those who did not](pre-class-video-higher-bmv-performance.md) — related
 - [Feedback based on videotaped interviews was more successful than verbal feedback alone in teaching clinical skills (Ozcakar 2009)](videotape-feedback-superior-verbal-alone.md) — related

@@ -63,8 +63,9 @@ Same RCT, Grade 12 KTEA math outcome via mixed-model regression. The article rep
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom structure interventions produce significant positive average effects on achievement and engagement and reduce disengagement, with a non-significant effect on competence beliefs](classroom-structure-intervention-average-effects.md) — the general claim this finding bears on, with the studies behind it
 - [The classroom-centered first-grade intervention is associated with reduced odds of special education service use between Grades 1 and 12.](cc-intervention-reduced-special-education-use.md) — related
 - [The Family–School Partnership first-grade intervention shows few significant long-term academic effects, with only overall math performance reaching significance.](fsp-intervention-few-significant-academic-effects.md) — related
 - [The classroom-centered first-grade intervention is associated with higher odds of high school graduation and college attendance by age 19.](cc-intervention-graduation-college-odds.md) — related

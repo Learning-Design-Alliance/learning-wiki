@@ -41,6 +41,19 @@ Random-effects meta-analysis of 56 between-participants media comparisons (169,5
 
 > "The mean effect size of the sample was significant (Hedges' g = -0.21; 95% CI: -0.28, -0.14; k = 56), revealing an advantage of paper-based reading over digital-based reading."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do people understand a text less well when they read it on a screen than on paper?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **4 distinct studies** (3 quant-synthesis, 1 causal), `q3`–`q4`, 3 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Delgado 2018](https://doi.org/10.1016/j.edurev.2018.09.003) | q3 / q4 · quant-synthesis · r2 | i1 | this claim; [The paper advantage replicates in within-participants designs (dc = -0.21)](paper-advantage-within-participants-meta-analysis.md) (supports); [The paper advantage holds for informational or mixed-genre texts but not for narrative-onl](text-genre-moderates-paper-advantage.md) (qualifies); [The paper-based reading advantage is significantly larger under time-constrained reading t](time-frame-moderates-paper-advantage.md) (qualifies) |
+| [Clinton 2019](https://doi.org/10.1111/1467-9817.12269) | q3 · quant-synthesis · r2 | i1 | [Reading text from screens has a small, significant negative effect on reading performance ](screen-reading-performance-disadvantage.md) (supports) |
+| [Salmerón 2023](https://doi.org/10.1037/edu0000830) | q3 · quant-synthesis · r? | i0 | [Reading comprehension is slightly worse on handheld devices than in print in between-parti](handheld-print-gap-between-participants-meta-analysis.md) (supports) |
+| [Costanza Ruffini 2025](https://doi.org/10.1016/j.learninstruc.2025.102186) | q3 · causal · r2 | i? | [Third graders show no significant difference in text comprehension between reading on scre](third-graders-no-medium-effect-comprehension.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -41,6 +41,18 @@ Content analysis of the same post-application interviews (Table 12, total f=14);
 
 > "it is time consuming and boring (f=5), Good for the teacher, difficult for the learner (f=4), Creates a negative impact on students with low performance (f=3), Necessitates continuous participation (f=2)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*What do students find hard or dislike about jigsaw?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (3 causal), `q1`–`q2`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Er 2017](https://doi.org/10.13189/ujer.2017.050516) | q1 · causal · r1 | i? | this claim |
+| Ataman Karacop 2017 | q1 · causal · r2 | i? | [Experimental group students valued expert roles and group knowledge exchange but reported ](jigsaw-group-opinions-expert-roles-and-drawbacks.md) (supports) |
+| [Tran 2012](https://doi.org/10.5430/ijhe.v1n2p9) | q2 · causal · r2 | i? | [A few students in a six-week jigsaw course disliked staying in the same group, and the aut](permanent-groups-reduce-motivation-rotation-recommended.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: Printed statistics cannot be right: final-test t = 41.318 for means 83.04 and 71.96 (SD 6.61 and 6.17, n = 23 each), which give t of about 5.9; the jigsaw final mean is 83.70 in Table 7 and 83.04 in Table 8; the 22.18-point rise matches neither.
 

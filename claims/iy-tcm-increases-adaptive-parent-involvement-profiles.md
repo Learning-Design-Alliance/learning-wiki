@@ -44,11 +44,12 @@ Latent transition analysis with treatment condition as covariate in a group rand
 
 ## Discussion
 
-
 ## Learner Variables
 - [Home Learning Environment](../learner-variables/home-learning-environment.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [In a rural randomized trial, TAPP strengthens both teacher-reported and parent-reported family-school relationships](tapp-strengthens-parent-teacher-relationships.md) — the general claim this finding bears on, with the studies behind it
 - [Four parent involvement profiles emerged, and the Low Contact/Low Comfort profile had the worst academic and behavioral correlates](four-parent-involvement-profiles-low-low-worst.md) — related
 - [Progression to more adaptive involvement profiles was more likely in the intervention group and digression more likely in the control group](iy-tcm-progressors-digressors-chi-square.md) — possibly the same claim (merge candidate)
 - [The Low Contact/Low Comfort profile was more likely to contain parents of FRL and African American students](low-low-profile-demographic-correlates.md) — related

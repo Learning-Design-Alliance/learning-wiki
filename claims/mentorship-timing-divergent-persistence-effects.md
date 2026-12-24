@@ -43,8 +43,9 @@ Generalized ordered logistic regression on survey and administrative data for pe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mentoring relationships in undergraduate research are highly influential in students' campus connection, retention in their major, and persistence to graduation](ur-mentoring-retention-persistence.md) — the general claim this finding bears on, with the studies behind it
 - [Extracurricular involvement and adult mentorship are associated with reversal of gifted underachievement](extracurriculars-mentoring-reverse-underachievement.md) — related
 - [Higher coding aptitude scores and some prior coding experience were associated with higher odds of completing a free coding course and its apprenticeship](test-scores-prior-coding-experience-predict-lc101-persistence.md) — related
 - [Time constraints (47.3%) and course difficulty (27.7%) are the two largest barriers to completing the LC101 coursework phase](time-and-difficulty-largest-coursework-barriers.md) — related

@@ -41,6 +41,19 @@ Quasi-experimental, non-randomized, non-equivalent pre-test/post-test control gr
 
 > "the calculated t-value was 7.80 and the ttab was 1.96 at α = 0.05 significant level. Since the calculated t-value is greater than that of the table value (i.e., 7.80>1.96) it means that there was significant differ ence in the post-test mean scores of the experimental and the control groups."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does telling learners the lesson's objectives beforehand raise their achievement?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (4 causal), `q2`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [M. F. Salman 2012](https://doi.org/10.5539/jel.v1n2p121) | q2 · causal · r2 | i? | this claim |
+| Mbah 2015 | q2 · causal · r2 | i? | [Nigerian secondary students given each lesson's topic and objectives a day ahead, and told](prior-objectives-raise-literature-achievement.md) (supports) |
+| Nandwa et al. 2015 | q2 · causal · r1 | i? | [Secondary students taught proportion and rates of work with stated behavioural objectives,](bob-pict-similar-achievement.md) (supports) |
+| Martin 2003 | q3 · causal · r2 | i? | [Individually removing objectives, examples, or review from a well-designed computer-based ](single-event-removal-no-achievement-effect.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -45,6 +45,8 @@ In the RCT’s 6-month arms, blinded video checklist scoring showed BPSL6M 89.0%
 Problems in the article itself, found on checking this page against it: The text says the d values 1.32/1.36 and 1.57/1.64 hold 'after 3 and 6 months', but Table 2 gives them for the assessment immediately after teaching; the follow-up values are 1.59/2.87 and 2.64/2.07.
 
 ## Related Claims
+
+- [Peyton’s 4-step teaching approach produces small-to-moderately better procedural skill performance than standard teaching at post-acquisition testing](peyton-four-step-post-acquisition-skill-acquisition.md) — the general claim this finding bears on, with the studies behind it
 - [BPSL-trained students show significantly better skill retention than TRAD students at 3-month follow-up](bpsl-better-retention-3-months.md) — related
 - [Best-practice skills lab training produces significantly higher checklist performance than a “see one, do one” approach for both nasogastric tube insertion and i.v. cannulation, with large effect sizes at training and follow-up](bpsl-immediate-checklist-superiority.md) — related
 - [BPSL students are more often rated clinically competent on a global rating scale than TRAD students at all assessment times for both skills](bpsl-more-competent-global-rating.md) — related

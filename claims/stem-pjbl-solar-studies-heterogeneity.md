@@ -45,6 +45,8 @@ Heterogeneity analysis of the 15-study random-effects meta-analysis. The article
 Problems in the article itself, found on checking this page against it: The printed overall I2 of 58% cannot follow from Q = 82.4 with df = 14 (that gives about 83%), and Table 4 prints Q = 186.86 and I2 = 92.51% for the same intercept-only model.
 
 ## Related Claims
+
+- [Project-based learning raises achievement on average in a meta-analysis and slightly in one large US trial, but a large English trial found no reliable effect](project-based-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Meta-analysis of 15 STEM project-based learning studies finds a large pooled effect (d = 1.75) on student outcomes, falling to 1.07 after adjustment for small-study effects](stem-pjbl-solar-energy-meta-analysis-large-effect.md) — related
 - [Effect sizes show substantial residual heterogeneity across and within studies of dialogue-based CALL](dialogue-based-call-heterogeneity-substantial.md) — a broader claim this one bears on
 - [Effect size distributions were heterogeneous for knowledge-based, ability-based, and attitude-belief outcomes but homogeneous for skill-based outcomes](problem-posing-effect-heterogeneity.md) — a broader claim this one bears on

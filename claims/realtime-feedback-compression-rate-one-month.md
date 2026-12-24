@@ -43,8 +43,9 @@ One-month retention phase of the randomized simulation study, both groups compre
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Training with corrective feedback devices improves retention of chest compression depth at 3 months, with a pooled mean difference of 17.99% in depth score](cpr-feedback-devices-retention-3-months.md) — the general claim this finding bears on, with the studies behind it
 - [Feedback device use lowers chest compression rate toward the guideline-recommended range in simulated CPR](truecpr-feedback-lowers-compression-rate.md) — related
 - [One month after BLS training, students who trained with real-time feedback achieved deeper chest compressions than controls (50 mm vs 39 mm, p = 0.001)](realtime-feedback-better-compression-depth-one-month.md) — related
 - [The 6 months pre-trained group delivered no chest compression cycles at incorrect frequencies in the first scenario, while 54% of control-group cycles were incorrectly paced](mvw-pretraining-correct-compression-frequency.md) — related

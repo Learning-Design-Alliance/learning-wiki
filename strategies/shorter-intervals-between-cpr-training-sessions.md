@@ -38,7 +38,7 @@ Because simulated pediatric CPR performance deteriorated after a 5-6-week washou
 
 ## Claims
 
-- [Simulated pediatric CPR performance deteriorated after a 5-6-week washout in both groups](../claims/cpr-performance-decay-after-5-week-washout.md) [+W]
+- [After a 5-6-week washout, residents took significantly longer to start chest compressions in simulated pediatric CPR in the rapid cycle deliberate practice group, but not significantly longer in the postsimulation debriefing group](../claims/cpr-performance-decay-after-5-week-washout.md) [+W]
 
 ## Related Patterns
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Maintain

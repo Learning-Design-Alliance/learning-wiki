@@ -43,8 +43,9 @@ Regression analysis of final exam z-scores (Model 2) including the Homework Type
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one experiment, an exploratory correlation suggests that learners with lower prior knowledge benefit more from interleaved practice](prior-knowledge-moderates-interleaving.md) — the general claim this finding bears on, with the studies behind it
 - [On a calculus final exam, gaps by URM status, first-generation status, mother's education and high school mathematics preparation were smaller or reversed in the section with interleaved homework than in the section with blocked homework](interleaving-reduces-prior-knowledge-gaps-final-exam.md) — related
 - [Interleaving showed robust benefits across a multiverse analysis of data-processing choices, with all key p-values below stated thresholds](interleaving-benefits-robust-multiverse-analysis.md) — related
 - [On the midterm, interleaving significantly reduced the gap between URM and non-URM students relative to blocked homework](interleaving-reduces-urm-gap-midterm.md) — related

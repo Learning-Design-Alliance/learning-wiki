@@ -52,9 +52,9 @@ Problems in the article itself, found on checking this page against it: The arti
 
 ## Related Claims
 
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — the general claim this finding bears on, with the studies behind it
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — the general claim this finding bears on, with the studies behind it
 - [Finding another job (29.1%) and low apprenticeship pay (13.9%) were the reasons most often given for not completing the LC101 apprenticeship phase](job-and-pay-largest-apprenticeship-barriers.md) — related
-- [Students in interdisciplinary design studio courses reported high authentic motivation stemming from the problems rather than grades](studio-authentic-motivation-beyond-grades.md) — related
+- [Students in design studio courses report high personal motivation and attribute it to world impact, authentic career-relevant work, autonomy and outside collaboration](studio-authentic-motivation-beyond-grades.md) — related
 - [An adult-education market report asserts, quoting earlier research it does not detail, that adult training yields better results the more closely it relates to a real job or occupation](employer-relevant-training-improves-adult-outcomes.md) — related
 - [An IES practice-guide presentation recommends personalized problem contexts, asserting without cited studies that students engage more actively and perform better in them](personalized-problem-contexts-boost-engagement-grades-4-8.md) — related
 - [Time constraints (47.3%) and course difficulty (27.7%) were the reasons non-completers gave most often for not finishing the LC101 coursework phase](time-and-difficulty-largest-coursework-barriers.md) — related

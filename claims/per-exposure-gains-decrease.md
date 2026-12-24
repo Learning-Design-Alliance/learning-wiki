@@ -43,8 +43,9 @@ ANOVAs on difference scores divided by exposure number (two through eight) in th
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learners pick up a small share of unknown words from reading, and words met more often tend to be learned more often](vocabulary-knowledge-grows-incrementally-with-repeated-encounters-in-varied-contexts.md) — the general claim this finding bears on, with the studies behind it
 - [Participants respond increasingly faster to stimuli presented more often during the incidental letter-search task](faster-rt-more-exposures.md) — related
 - [The incidental learning advantage occurs from as little as two exposures to multimodal stimuli in complete beginners](incidental-learning-from-two-exposures.md) — related
 - [No significant overall linear trend of exposure number on the incidental learning effect, though two exposures yield a significantly smaller effect than eight in block 1](no-linear-trend-two-versus-eight-exposures.md) — related

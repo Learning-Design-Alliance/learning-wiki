@@ -44,11 +44,12 @@ Efficiency analysis from the task-test phase, with completion times recorded by 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Hardware and software problems including small screens and system crashes hinder mLearning](hardware-software-problems-hinder-mlearning.md) — the general claim this finding bears on, with the studies behind it
 - [International students successfully completed less than half of pre-defined tasks on the evaluated library website (mean completion 47.22%)](library-website-task-completion-47-percent.md) — related
 - [The search box design requiring database selection before searching was a main reason users failed to access desired results](database-selection-search-design-causes-failure.md) — a narrower finding that bears on this claim
 - [Participant satisfaction with the library website averaged a SUS score of 46.5, graded F on the curved scale](library-website-sus-46-5-grade-f.md) — related

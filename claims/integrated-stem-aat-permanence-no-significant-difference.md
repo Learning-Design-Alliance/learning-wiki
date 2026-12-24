@@ -45,6 +45,8 @@ Independent t-test on AAT permanence-test scores one year after the last test in
 Problems in the article itself, found on checking this page against it: Table 9 cannot be right: t = 4.095 with 21 df is printed as p = 0.124 (it is below .001), and its delayed-test means (10.25, 12.86) differ from Table 8 (9.50, 11.86).
 
 ## Related Claims
+
+- [Teaching with STEM practices raised academic achievement compared with traditional teaching in a meta-analysis (mean effect 0.44), with results varying widely between studies](stem-practices-moderate-academic-achievement-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Integrated STEM education and constructivist teaching did not differ significantly on the academic achievement post-test in 6th-grade science](integrated-stem-aat-posttest-no-significant-difference.md) — related
 - [Integrated STEM education and constructivist teaching did not differ significantly on one-year permanence of reflective thinking skills towards problem solving](integrated-stem-rtssps-permanence-no-significant-difference.md) — related
 - [Within the integrated STEM group, academic achievement declined significantly from post-test to one-year permanence test, while the control group's decline was not significant](stem-group-aat-posttest-permanence-decline-significant.md) — related

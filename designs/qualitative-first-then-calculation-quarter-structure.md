@@ -16,7 +16,7 @@ sources:
 # Qualitative-first quarter structure: concept introduction and qualitative discussion in the first 60% of the quarter, calculation practice on all topics in the final 40%
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size
 
 ## Description
 This pattern reorganizes a course so that, for each topic, the instructor first introduces ideas and develops qualitative understanding, deferring computationally complicated problem solving. As the article puts it, the treatment "takes steps i) and ii) for each topic and puts them into the first 60% of the school quarter and then puts step iii) in the final 40% of the quarter." Weeks 7-10 were devoted to review and calculations across all topics.
@@ -37,7 +37,7 @@ This pattern reorganizes a course so that, for each topic, the instructor first 
 - conceptual understanding of Newtonian mechanics
 
 ### Claims
-- [Qualitative First Organization Higher Final Exam Scores](../claims/qualitative-first-organization-higher-final-exam-scores.md) [+M]
+- [Qualitative First Organization Higher Final Exam Scores](../claims/ideas-first-sequencing-final-exam-advantage.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -12,7 +12,7 @@ generated:
 # Generalizability theory (G-theory) for multi-facet reliability analysis
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 15 claims (15 for) · 8 studies (5 associational, 1 review, 1 design, 1 theoretical), `q2`–`q3` · 1 of 8 report an effect size · 15 claims rest on one study
+> **Evidence** · 15 claims (15 for) · 9 studies (6 associational, 1 review, 1 design, 1 theoretical), `q2`–`q3` · 1 of 9 report an effect size · 13 claims rest on one study
 
 ## Description
 Generalizability theory (G-theory), developed by Cronbach, models an observed score as a universal score plus multiple sources of variation called facets. Unlike Cronbach's alpha, which "estimates only one facet as a source of measurement error", G-theory "enables the calculation of multiple sources of error with a single measurement" using ANOVA techniques, yielding a G coefficient for relative reliability and a dependability (D) index for absolute reliability. In OSCEs the facets can include stations, standardized patients, examiners, scenarios/sites, and occasions.
@@ -41,8 +41,8 @@ Generalizability theory (G-theory), developed by Cronbach, models an observed sc
 - [D Studies show adding items, not raters, is the best way to improve FASCI reliability: doubling items to ten raises relative reliability to about 0.71 (FA) and 0.64 (SCI)](../claims/d-study-adding-items-beats-adding-raters.md) [+M]
 - [The major source of measurement error in performance assessment stability is the person by occasion (residual) interaction](../claims/person-by-occasion-residual-dominant-error.md) [+M]
 - [Generalizability of single hands-on science investigation scores across occasions 5 months apart is moderate, averaging 0.52 for observed investigations and 0.50 for notebook surrogates](../claims/performance-assessment-moderate-occasion-generalizability.md) [+M]
-- [Task-sampling variability is the major source of measurement error in performance assessments across subject matters and levels of analysis](../claims/task-sampling-major-source-of-error.md) [+M]
-- [Measurement methods do not converge: the average convergent validity coefficient between randomly sampled method pairs was .42, with only notebooks a reasonable surrogate for observation](../claims/methods-do-not-converge.md) [+M]
+- [Task-sampling variability is the major source of measurement error in performance assessments across subject matters and levels of analysis](../claims/task-sampling-major-error-source.md) [+M]
+- [Measurement methods do not converge: the average convergent validity coefficient between randomly sampled method pairs was .42, with only notebooks a reasonable surrogate for observation](../claims/methods-do-not-converge-science.md) [+M]
 - [The variance component labeled pupil-by-task interaction in many assessments partly reflects unstable pupil performance across occasions, not reproducible interaction](../claims/pt-component-confounds-interaction-with-occasion-instability.md) [+M]
 - [The traditional standard error understates uncertainty for absolute, standards-based score interpretations](../claims/traditional-se-underestimates-absolute-uncertainty.md) [+M]
 - [Combining WBA tools in a portfolio reaches a reliability coefficient of 0.80 with seven mini-CEX, eight DOPS, and one MSF round (six DOPS and five mini-CEX for the year-1 portfolio)](../claims/portfolio-composite-reliability-g08.md) [+M]

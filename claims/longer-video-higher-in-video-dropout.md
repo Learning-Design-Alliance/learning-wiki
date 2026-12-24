@@ -47,4 +47,4 @@ The survey reports a data-mining study of video watching activities [21] that fo
 ## Related Claims
 - [Students' video watching profile summarized from clickstream predicts in-video dropout](behavioral-vectors-predict-in-video-dropout.md) — related
 - [Greater IPI, increased rewatching and greater video play proportion each associate with lower MOOC dropout hazard](ipi-survival-dropout-hazard.md) — related
-- [Completion rates of viewing videos per learner negatively correlate with average video length across eight MOOCs](video-length-negative-correlation-completion-rate.md) — possibly the same claim (merge candidate)
+- [Completion rates of viewing videos per learner negatively correlate with average video length across eight MOOCs](mooc-engagement-declines-with-video-length.md) — possibly the same claim (merge candidate)

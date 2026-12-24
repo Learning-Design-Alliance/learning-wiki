@@ -44,8 +44,9 @@ Descriptive observational analysis of postcourse reports from the NetworkZ natio
 
 ## Discussion
 
-
 ## Related Claims
+
+- [ISS used to assess performance and identify risks: eighteen studies, mostly observational, reported positive benefits for identifying hazards, latent safety threats and guideline non-adherence](iss-assessment-identifies-risks.md) — the general claim this finding bears on, with the studies behind it
 - [In 18% of postcourse reports, instructors described specific local countermeasures taken after in situ simulation, including equipment repair, clarifying emergency processes, and staff training](insitu-sim-prompts-local-countermeasures.md) — a narrower finding that bears on this claim
 - [Individual staff knowledge and skill gaps are the most common latent safety threat in operating theater simulations, reported in 82% of reports and 90% of sites](staff-knowledge-skills-most-common-lst.md) — a narrower finding that bears on this claim
 - [Team factors, including gaps in verbal communication and task distribution, are common operating theater LSTs, reported in 77% of reports and 95% of sites](team-factors-common-lst-operating-theaters.md) — a narrower finding that bears on this claim

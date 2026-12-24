@@ -14,7 +14,7 @@ grain_size: lesson
 # Socratic Tutoring Dialogue
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (13 for, 17 mixed) · 24 studies (13 causal, 6 design, 2 review, 2 qualitative, 1 associational), `q1`–`q3` · 2 of 24 report an effect size · 27 claims rest on one study
+> **Evidence** · 33 claims (14 for, 19 mixed) · 27 studies (14 causal, 6 design, 3 review, 2 associational, 2 qualitative), `q1`–`q3` · 3 of 27 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 
@@ -89,6 +89,16 @@ Ask for three facts when the brief omits them: **what kind of goal it is** (a `c
 | Limited time or `workplace` training with one short session | Set a turn cap with a bottom-out answer, and scope the tutor to the question asked. | [Three-attempt bottom-out tactic](../claims/tutor-tactics-three-attempt-bottom-out.md) [~W]; [more back-and-forth without context](../claims/ai-ta-query-volume-and-message-length.md) [~M] |
 | The learner cannot take part in a live exchange | Offer a recorded dialogue with deep-level questions before each content statement, then a problem answered alone. | [Vicarious learners hearing deep-level questions outperformed interactive AutoTutor learners](../claims/full-questions-vicarious-outperforms-interactive-autotutor.md) [~S] |
 | Stakes are high, or the session will be reported as evidence of learning | Treat the dialogue as practice; judge learning from a new problem solved alone, not from tutor-guided success. | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does a tutor that answers with guiding questions, rather than giving answers or explanations, produce more learning?* [In an immediate post-test design, participants with an unrestricted chatbot achieved significantly higher learning deltas than participants with a Socratic chatbot (d = 0.80) or an EEG-adaptive exercise system (d = 0.85)](../claims/unrestricted-chatbot-higher-learning-delta-than-socratic-and-adaptive.md) [~M]
+- *Do learners learn more by talking a topic through with a computer tutor than by reading about it?* [AutoTutor yields average learning gains of 0.3 to 0.8 sigma compared to reading text for an equivalent amount of time](../claims/autotutor-learning-gains-0-3-to-0-8-sigma-vs-reading.md) [+M]
+- *Can watching or hearing a dialogue built around deep questions teach as much as taking part in one?* [Vicarious learners hearing deep-level questions before every content sentence outperformed interactive AutoTutor learners and other vicarious conditions](../claims/full-questions-vicarious-outperforms-interactive-autotutor.md) [~M]
+- *Does an AI tutor give the answer away unless it is set up not to?* [A general-purpose LLM used as a tutor without pedagogical prompting overwhelmingly provides high assistance, with more than 95% of responses classified as Explaining or Solving](../claims/default-llm-tutoring-high-assistance-concentration.md) [~W]
+- *Does a tutor that withholds the answer frustrate learners or put them off?* [Withholding direct answers frustrated some pre-service teachers, while an updated tutor with adaptive scaffolding received an overwhelmingly positive reception from approximately 95 in-service teachers](../claims/socratic-tutor-motivation-frustration-reception.md) [~W]
 
 ## Elements and limits
 

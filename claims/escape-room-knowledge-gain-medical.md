@@ -43,8 +43,9 @@ Cross-sectional pre-post evaluation of an interdisciplinary medical escape room 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reviewed studies, most of them single-group, report higher engagement, motivation, knowledge and confidence among medical students after educational escape rooms](er-engagement-motivation-knowledge-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Higher semester of study correlated with higher pre- and post-test knowledge but not with greater knowledge gain from the escape room](escape-room-semester-knowledge-correlation.md) — related
 - [Higher pre-test scores were associated with lower knowledge gain from pre-test to post-test after an escape room, in one single-group pre-post study](escape-room-lower-prior-knowledge-greater-gain.md) — related
 - [Peer-assisted simulation workshops significantly improve immediate workshop-specific knowledge test scores in undergraduate medical students](peer-simulation-workshops-immediate-knowledge-gain.md) — related

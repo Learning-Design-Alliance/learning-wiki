@@ -63,8 +63,9 @@ Follow-up decomposition of the Experiment 2 interaction: the advantage was "sign
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Maternity staff whose hands-on vacuum-delivery practice was instructed one-to-one kept their skills 4-8 weeks later, while those who practised on their own after the same presentation deteriorated significantly](practice-based-vad-training-superior-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Providing a syringe pump during e-Learning and instructing trainees to repeat the presented content showed no significant difference from e-Learning only in procedural skills, knowledge, confidence, or assistance needs, in one experiment](concurrent-hands-on-repeat-no-benefit.md) — related
 - [The structured alternating hands-on procedure does not improve knowledge or confidence in operating the pump compared with e-Learning only](structured-hands-on-no-knowledge-confidence-benefit.md) — related
 - [The structured alternating e-Learning plus hands-on procedure reduces the assistance needed during a skills test compared with e-Learning only, significantly so immediately after learning](structured-hands-on-reduces-assistance.md) — related

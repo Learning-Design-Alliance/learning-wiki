@@ -62,8 +62,9 @@ CPRE's account of the Leader Teacher diffusion strategy: success depended on sel
 
 ## Discussion
 
-
 ## Related Claims
+
+- [After train-the-trainer workshops, 44% of attendees reported scheduled or actual implementation of research mentor training at their institutions (58% responding)](rmt-implementation-forty-four-percent.md) — the general claim this finding bears on, with the studies behind it
 - [Non-participation in intensive professional development reflected enjoyment, preparation, and conceptions of professional development, not experience or science background](nonparticipant-barriers-professional-development.md) — related
 - [Semesters of college science, not years of teaching experience, predicted teachers’ self-reported reform-based science teaching practice](content-familiarity-predicts-reform-practice-experience-does-not.md) — related
 - [Without clear expectations and support from district leaders, coaches might not devote sufficient time to the full range of coaching activities needed to improve teachers' instruction](coaches-need-district-expectations-full-activities.md) — related

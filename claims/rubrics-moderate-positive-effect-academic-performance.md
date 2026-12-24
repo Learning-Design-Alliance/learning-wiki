@@ -62,8 +62,9 @@ Second meta-analysis of 30 standardized mean changes from 12 studies reporting p
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-assessing against a rubric improved the quality of student work in two non-randomised studies, one of which also found more stress and performance-avoidance](rubrics-improve-student-work.md) — the general claim this finding bears on, with the studies behind it
 - [For standardized mean changes, rubric effects on performance decrease with mean age, yet secondary-education studies show larger effects than primary and middle school — contradictory moderator results](rubric-effect-age-educational-level-contradictory.md) — a narrower finding that bears on this claim
 - [Most moderator variables are not significantly related to rubric effects on academic performance, including rubric design specifics](rubric-moderators-mostly-non-significant.md) — related
 - [Structured criteria in peer assessment are not shown to improve its effect on academic performance over freeform review](peer-assessment-structured-criteria-improve-learning.md) — related

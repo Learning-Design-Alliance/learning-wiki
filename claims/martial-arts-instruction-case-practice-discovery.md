@@ -43,8 +43,9 @@ Qualitative case evidence from martial arts instruction in New York City and the
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher Guided Inquiry Outperforms Student Led](teacher-guided-inquiry-outperforms-student-led.md) — the general claim this finding bears on, with the studies behind it
 
 - [Direct instruction and discovery are complementary rather than opposite, linked by repetitive yet explorative practice](direct-instruction-discovery-complementary-explorative-practice.md) — related
 - [Strong guidance and repetition may be needed to discover what cannot be told (Trninic's martial arts case)](repetition-guided-discovery-martial-arts-case.md) — possibly the same claim (merge candidate)

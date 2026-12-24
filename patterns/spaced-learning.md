@@ -14,7 +14,7 @@ grain_size: course
 # Spaced Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 104 claims (45 for, 53 mixed, 6 against) · 87 studies (51 causal, 13 review, 8 quant-synthesis, 8 associational, 4 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 25 of 87 report an effect size · 92 claims rest on one study
+> **Evidence** · 107 claims (47 for, 54 mixed, 6 against) · 90 studies (51 causal, 15 review, 9 quant-synthesis, 8 associational, 4 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 25 of 90 report an effect size · 95 claims rest on one study
 
 ## Description
 
@@ -91,6 +91,11 @@ Ask for three facts when the brief omits them: **when the learners will need the
 - *In a flashcard or review system, how many new items should enter and how should reviews be shared out?* [Under the Leitner Queue Network model, raising the rate of new-item introduction beyond a threshold causes a phase transition in learning rate](../claims/leitner-queue-network-phase-transition-in-learning-rate.md) [~M]: one model and one crowd-worker experiment.
 - *Can an item leave practice once it is recalled?* [The effectiveness of dropout retrieval schedules may depend on the interval between presentations of an item: a 23-item initial interval matched conventional recall in fewer trials, a 5-item interval lowered recall](../claims/dropout-effectiveness-depends-on-interval.md) [~W]: one lab study, two experiments.
 - *Will learners space their study on their own?* [Learners Misjudge Spacing Benefits](../claims/learners-misjudge-spacing-benefits.md) [~M]
+- *Does spacing still help in real courses and classrooms?* [Research findings show that various types of learning benefit from spaced study, with demonstrations of these benefits in educational settings](../claims/spacing-benefits-diverse-learning-educational-settings.md) [+M]
+- *Does spreading out practice help clinical and other hands-on skills more than practising in one block?* [Distributed (spaced) practice retains surgical skills better than massed practice, though no optimal gap has been identified](../claims/distributed-practice-retains-surgical-skills-better-than-massed.md) [+M]
+- *Does letting a memory model or the learner's own answers set the review times beat a fixed schedule?* [Review scheduled by a model of each student's memory improved end-of-semester retention in a middle-school language course more than massed or uniformly spaced review of the same duration](../claims/personalized-spaced-review-improves-course-retention.md) [+M]
+- *How soon do practical skills fade without practice, so that a refresher is needed?* [Procedural skill performance declines significantly from immediately after simulation to 6 months after training](../claims/skill-decay-6-months-after-simulation.md) [+M]
+- *Can an item be dropped from practice once the learner has recalled it?* [Allowing learners to drop flashcards they deem learned slightly lowered later recall (59% vs. 63%), and learners rated dropped items only about 50% likely to be recalled](../claims/dropping-flashcards-hurts-recall.md) [~W]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->

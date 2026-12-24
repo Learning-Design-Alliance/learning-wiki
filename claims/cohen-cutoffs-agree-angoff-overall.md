@@ -43,8 +43,9 @@ Retrospective exam-level comparison of four-year average cutoffs for 44 MCQ exam
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Angoff methods produce significantly higher pass rates than conventional fixed standard-setting methods](angoff-higher-pass-rates-than-fixed.md) — the general claim this finding bears on, with the studies behind it
 - [Agreement between Cohen and Angoff is not uniform across assessment categories: NBME pass-rate agreement is weak (ICC 0.451) and course-final cutoff agreement moderate (ICC 0.682)](category-specific-agreement-varies.md) — reports the opposite
 - [Cohen pass rates closely agree with Angoff pass rates overall, with a mean paired difference of -0.76 percentage points](cohen-pass-rates-agree-angoff-overall.md) — related
 - [Most examinations show small Cohen-Angoff cutoff differences: 63.6% within 2 points and all 44 within 5 points](cutoff-differences-descriptive-bands.md) — a narrower finding that bears on this claim

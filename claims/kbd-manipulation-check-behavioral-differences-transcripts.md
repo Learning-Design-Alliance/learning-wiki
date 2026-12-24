@@ -83,8 +83,9 @@ Same qualitative manipulation check: roles reversed across conditions — in the
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A general-purpose LLM used as a tutor without pedagogical prompting overwhelmingly provides high assistance, with more than 95% of responses classified as Explaining or Solving](default-llm-tutoring-high-assistance-concentration.md) — the general claim this finding bears on, with the studies behind it
 - [Students perceive a KBD-configured generative social robot tutor as more aligned with responsible tutoring behavior than an identical non-KBD control robot](kbd-robot-perceived-more-responsible-tutoring-behavior.md) — related
 - [Participants required GSR context-knowledge of learning materials, educational strategies, and course information, with optional physical-environment perception](gsr-context-knowledge-materials-strategies-environment.md) — related
 - [Twelve semi-structured interviews with university students and lecturers identified twelve knowledge-based design requirements for tutoring GSRs across three knowledge types](twelve-kbd-requirements-gsr-higher-education.md) — related

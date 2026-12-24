@@ -62,7 +62,8 @@ Longitudinal follow-up surveys at 3 days, 3 weeks, 6 weeks, and 3 months after t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Inducing empathy or teaching perspective-taking improves self-reported attitudes toward outgroups in several experiments, though publication bias and mostly light-touch tests leave the usual size of the effect uncertain](building-empathy-improves-intergroup-attitudes.md) — the general claim this finding bears on, with the studies behind it
 - [The canvassing intervention's effects generalized across political party, prior support level, canvasser transgender identity, and canvasser experience](canvassing-effects-generalize-across-subgroups.md) — related
 - [The intervention increased support for a nondiscrimination law once the term 'transgender' was defined in the survey question](canvassing-increased-nondiscrimination-law-support.md) — related

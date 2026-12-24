@@ -179,6 +179,22 @@
         [
           "cognitive-disequilibrium-motivates-conceptual-change",
           "~"
+        ],
+        [
+          "discussion-based-instruction-improves-beyond-lesson-transfer-efl",
+          "+"
+        ],
+        [
+          "study2-proximal-gains-no-standardized-transfer",
+          "~"
+        ],
+        [
+          "discussion-based-instruction-improves-interpretive-comprehension-efl",
+          "~"
+        ],
+        [
+          "discussion-based-instruction-no-factual-comprehension-advantage",
+          "~"
         ]
       ]
     }

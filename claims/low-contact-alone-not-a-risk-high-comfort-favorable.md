@@ -63,8 +63,9 @@ The authors' interpretation of the person-centered profile results in the Discus
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a study of 12 Chicago elementary schools, those with high relational trust are more likely to show marked gains in student learning than those with weak trust](relational-trust-predicts-learning-gains-chicago-elementary.md) — the general claim this finding bears on, with the studies behind it
 - [Four parent involvement profiles emerged, and the Low Contact/Low Comfort profile had the worst academic and behavioral correlates](four-parent-involvement-profiles-low-low-worst.md) — reports the opposite
 - [IY TCM intervention teachers were more likely to rate parents in the most adaptive involvement profiles at follow-up compared to control teachers](iy-tcm-increases-adaptive-parent-involvement-profiles.md) — related
 - [The Low Contact/Low Comfort profile was more likely to contain parents of FRL and African American students](low-low-profile-demographic-correlates.md) — related

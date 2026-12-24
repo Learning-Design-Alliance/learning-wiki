@@ -43,7 +43,8 @@ The review's own synthesis of studies favoring bodily movement (e.g. Mavilidi et
 
 ## Discussion
 
-
 ## Related Claims
+
+- [High-level embodied learning has a greater effect than low-level embodied learning](embodied-learning-level-moderator.md) — the general claim this finding bears on, with the studies behind it
 - [Amount of sensorimotor engagement, target language, proficiency, and type of embodied interaction do not significantly moderate embodied vocabulary learning effects](non-significant-moderators-embodied-vocabulary.md) — a narrower finding that bears on this claim
 - [Integrated physical learning tasks yield higher performance than bodily exercise unrelated to learning content](task-integration-improves-embodied-learning-outcomes.md) — related

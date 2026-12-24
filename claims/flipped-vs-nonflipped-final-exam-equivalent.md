@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Flipped and nonflipped active classrooms perform equally on a comprehensive final exam, on both low-level and high-level items
-description: Flipped and nonflipped active classrooms perform equally on a comprehensive final exam, on both low-level and high-level items
+title: "Flipped and nonflipped sections of a biology course that both used active learning did not differ significantly on a comprehensive final exam, on either low-level or high-level items"
+description: "Flipped and nonflipped sections of a biology course that both used active learning did not differ significantly on a comprehensive final exam, on either low-level or high-level items"
 id: flipped-vs-nonflipped-final-exam-equivalent
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Flipped and nonflipped active classrooms perform equally on a comprehensive final exam, on both low-level and high-level items
+# Flipped and nonflipped sections of a biology course that both used active learning did not differ significantly on a comprehensive final exam, on either low-level or high-level items
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -62,9 +62,10 @@ ANOVA on the 40 high-level items found no difference (p = 0.48; ANCOVA p = 0.86)
 
 ## Discussion
 
-
 ## Related Claims
-- [Active flipped and active nonflipped classrooms produce equivalent unit exam scores when the instructor's role is the only varied factor](flipped-vs-nonflipped-unit-exams-equivalent.md) — possibly the same claim (merge candidate)
+
+- [In a low-certainty meta-analysis of 44 studies with very high heterogeneity (I² = 98%), undergraduate health professional students in flipped classes score higher than those in traditional classes (SMD = 0.57)](flipped-classroom-improves-academic-performance-hpe.md) — the general claim this finding bears on, with the studies behind it
+- [Flipped and nonflipped sections of a biology course that both used active learning did not differ significantly on any of three unit exams](flipped-vs-nonflipped-unit-exams-equivalent.md) — possibly the same claim (merge candidate)
 - [Scientific reasoning gains (LCTSR) are equal between flipped and nonflipped active classrooms and significant within both](lctsr-reasoning-gains-equal-flipped-nonflipped.md) — related
 - [The highly structured active-learning conditions outperformed the less-structured original format only on low-level recall items](structured-active-learning-outperformed-original-low-level-only.md) — related
 - [Students in both conditions rank in-class instructor-facilitated activities as more influential to learning than at-home work, regardless of phase](in-class-activities-ranked-more-influential-both-conditions.md) — related

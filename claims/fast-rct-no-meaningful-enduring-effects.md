@@ -50,6 +50,8 @@ Problems in the article itself, found on checking this page against it: The repo
 
 ## Related Claims
 
+- [In a rural randomized trial, TAPP strengthens both teacher-reported and parent-reported family-school relationships](tapp-strengthens-parent-teacher-relationships.md) — the general claim this finding bears on, with the studies behind it
+
 - [Parent involvement is associated with higher academic achievement in meta-analyses of mostly correlational studies](parent-involvement-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Being offered FAST was followed by slightly more reported family conflict in one cohort and slightly better parent-teacher joining in the other, but neither effect lasted or recurred and both may be spurious](fast-isolated-small-effects-possibly-spurious.md) — a narrower finding that bears on this claim
 - [The impact of FAST did not differ significantly by student subgroups or school characteristics in the RCT](fast-no-subgroup-differential-impact.md) — related

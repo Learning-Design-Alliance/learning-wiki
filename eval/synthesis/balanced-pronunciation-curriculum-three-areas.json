@@ -9,6 +9,46 @@
         [
           "form-and-meaning-focus-beats-form-only",
           "+"
+        ],
+        [
+          "instruction-plus-monitor-improves-pronunciation-accuracy",
+          "+"
+        ],
+        [
+          "spontaneous-speech-gains-smaller-than-reading",
+          "+"
+        ],
+        [
+          "both-instruction-types-beat-control-consonant-clusters",
+          "+"
+        ],
+        [
+          "phonics-prosody-course-improves-l2-pronunciation",
+          "+"
+        ],
+        [
+          "contrastive-stress-instruction-improves-comprehensibility",
+          "+"
+        ],
+        [
+          "phonetic-transcription-improves-word-stress-learning",
+          "+"
+        ],
+        [
+          "reduced-forms-instruction-improves-production",
+          "+"
+        ],
+        [
+          "aam-gains-not-maintained-routine-classroom",
+          "~"
+        ],
+        [
+          "lecture-based-pronunciation-teaching-no-significant-change-non-english-majors",
+          "-"
+        ],
+        [
+          "explicit-beats-implicit-consonant-cluster-instruction",
+          "+"
         ]
       ]
     },
@@ -38,6 +78,94 @@
         ],
         [
           "individual-work-best-asr-pronunciation-training",
+          "~"
+        ],
+        [
+          "software-gains-segmental-over-suprasegmental",
+          "+"
+        ],
+        [
+          "ai-gfca-english-speaking-skills",
+          "~"
+        ],
+        [
+          "ai-reading-progress-speed-accuracy-large-effects-prosody-null",
+          "~"
+        ],
+        [
+          "asr-outperforms-regular-pronunciation-instruction",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "word-stress-errors-discriminate-all-comprehensibility-levels",
+      "question": "Do stress, rhythm and intonation decide how easily listeners understand a learner?",
+      "members": [
+        [
+          "contrastive-stress-instruction-improves-comprehensibility",
+          "+"
+        ],
+        [
+          "ns-raters-focus-on-prosodic-elements",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "reduced-forms-instruction-improves-production",
+      "question": "Does teaching learners to link and reduce words change how they speak and what they hear?",
+      "members": [
+        [
+          "reduced-forms-instruction-improves-listening-comprehension",
+          "+"
+        ],
+        [
+          "english-verbal-songs-improve-connected-speech-production",
+          "+"
+        ],
+        [
+          "song-education-phonological-gains",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "task-repetition-fluency-complexity-same-task-only",
+      "question": "Does repeating a speaking task make learners more fluent, and only on that task?",
+      "members": [
+        [
+          "immediate-repetition-benefits-oral-performance",
+          "+"
+        ],
+        [
+          "carousel-task-immediate-repetition-benefits",
+          "~"
+        ],
+        [
+          "structured-repetition-fluency-task-specific",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "native-language-interference-shapes-pronunciation-errors",
+      "question": "Do learners' errors follow their first language, so that it can guide which features to teach?",
+      "members": [
+        [
+          "l1-absence-and-categorization-cause-mispronunciations",
+          "+"
+        ],
+        [
+          "english-phonology-interferes-pinyin-pronunciation-english-speaking-children",
+          "+"
+        ],
+        [
+          "l1-interference-errors-fossilization-risk",
+          "+"
+        ],
+        [
+          "error-sources-interlingual-intralingual-cultural",
           "~"
         ]
       ]

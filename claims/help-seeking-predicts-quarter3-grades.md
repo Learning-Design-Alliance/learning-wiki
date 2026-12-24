@@ -62,8 +62,9 @@ Second-step regression of Time 3 G.P.A. in the avoidant model; avoidant help see
 
 ## Discussion
 
-
 ## Related Claims
+
+- [AHS is frequently positively associated with academic performance among preservice teachers, but one study found a negative association explained by help-abuse](ahs-academic-performance-mixed-pst.md) — the general claim this finding bears on, with the studies behind it
 - [Academic self-efficacy predicts teacher-rated help-seeking tendencies above and beyond prior achievement](self-efficacy-unique-predicts-help-seeking.md) — related
 - [Prior achievement predicts teacher-rated help-seeking: higher Time 1 G.P.A. predicts more adaptive and less avoidant help seeking](prior-gpa-predicts-help-seeking-tendencies.md) — related
 - [Adaptive help seeking contributes to problem-solving performance over and above math achievement, but only among third graders given learning goals](adaptive-help-seeking-performance-third-graders-learning-goals.md) — related

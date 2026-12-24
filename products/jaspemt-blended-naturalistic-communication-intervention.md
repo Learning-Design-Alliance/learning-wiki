@@ -22,7 +22,7 @@ A therapist-delivered and parent-supported naturalistic communication interventi
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Beginning treatment with a speech-generating device within blended JASP+EMT produced more spontaneous communicative utterances than beginning with spoken intervention alone](../claims/sgd-first-greater-tscu-week-24.md) [+M]
+- [The week-24 advantage in spontaneous communicative utterances from beginning blended JASP+EMT with a speech-generating device shrank but remained significant when only spoken utterances were counted for that group (effect size 0.51)](../claims/sgd-first-greater-tscu-week-24.md) [+M]
 - [Beginning with the speech-generating device also increased novel word roots and comments at week 24](../claims/sgd-first-greater-novel-words-comments.md) [+M]
 
 ## Related Products and Programmes

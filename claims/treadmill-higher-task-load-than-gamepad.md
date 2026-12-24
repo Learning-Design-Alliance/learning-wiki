@@ -51,4 +51,4 @@ Repeated-measures comparison of raw NASA-TLX training task load between Virtuali
 - [The AI+Robot condition is associated with lower perceived workload than AI-Only on effort, frustration, temporal demand, physical demand, and Raw TLX](ai-robot-condition-lower-workload.md) — related
 - [Perceived task load on the NASA-TLX is higher for novices than beginners and experienced endoscopists](endonix-nasa-tlx-higher-novices.md) — related
 - [Just-in-time coaching significantly lowered trainee cognitive load on the mental demand, temporal demand, effort, and frustration NASA-TLX domains](jit-coaching-lowers-cognitive-load-nasa-tlx.md) — related
-- [Immersive VR imposes slightly higher global cognitive load than desktop VR, though both remain low-to-moderate](immersive-vr-higher-cognitive-load-than-desktop.md) — related
+- [One study reports higher cognitive load in immersive than in desktop VR, but its printed means are almost equal (4.36 and 4.27 out of 10) and do not fit its test statistic](immersive-vr-higher-cognitive-load-than-desktop.md) — related

@@ -27,7 +27,7 @@ Dual coding is the element in which verbal and visual representations are used t
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Adding relevant pictures or graphics to text improves learning from it, with a small pooled effect on reading comprehension, though whether dual coding explains the benefit is disputed](../claims/dual-coding-improves-learning.md) [+S]
-- [Multiple representations improve learning](../claims/multiple-representations-improve-learning.md) [+M]
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](../claims/multiple-representations-improve-learning.md) [+M]
 
 ## Related Elements
 - [Graphic Organizers](graphic-organizers.md)

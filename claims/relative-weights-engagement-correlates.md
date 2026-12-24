@@ -43,8 +43,9 @@ The relative weights analysis tested the unique and relative predictive contribu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Overall student engagement is positively correlated with academic achievement (r = .269)](overall-engagement-achievement-r269.md) — the general claim this finding bears on, with the studies behind it
 - [Agentic engagement is the strongest predictor of teacher support but not of peer support](agentic-engagement-strongest-predictor-teacher-support.md) — a narrower finding that bears on this claim
 - [Emotional engagement is the strongest predictor of motivation, especially need-based motivations](emotional-engagement-strongest-predictor-motivation.md) — related
 - [Emotional engagement is the strongest predictor of student well-being](emotional-engagement-strongest-predictor-well-being.md) — possibly the same claim (merge candidate)

@@ -51,7 +51,7 @@ The article reports this from an earlier study (Jonassen, Cole and Bamford, 1992
 - [Cognitive Load Management](cognitive-load-management.md) — related
 - [Cognitive Load Reduction Improves Learning](cognitive-load-reduction-improves-learning.md) — related
 - [Task performance and learning are related but fundamentally different processes](task-performance-and-learning-are-different-processes.md) — related
-- [Learning with multiple representations imposes high demands and often fails to produce expected results because learners do not integrate the representations](multi-representational-learning-integration-failure.md) — related
+- [The authors of a study of self-explanation prompts state, without citing data in the abstract, that learning with multiple representations often falls short because learners do not integrate the representations](multi-representational-learning-integration-failure.md) — related
 - [Counter to hypothesis, learners with low-salience concept maps were more time-efficient than high-salience learners](low-salience-map-higher-learning-efficiency.md) — related
 - [The authors interpret that ceaseless interactive actions caused cognitive overload that disrupted student learning](ceaseless-interactive-actions-cognitive-overload.md) — related
 - [The authors hypothesize that the cognitive load of complex procedures dilutes the additional visual repetitions of Peyton's 4-step approach](cognitive-load-hypothesis-peyton-complex-procedures.md) — related

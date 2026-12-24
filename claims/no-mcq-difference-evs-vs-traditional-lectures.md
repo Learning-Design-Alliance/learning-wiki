@@ -62,8 +62,9 @@ Delayed on-line testing 8–12 weeks after lectures in the same randomised trial
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — the general claim this finding bears on, with the studies behind it
 - [The electronic voting system showed no consistent effect on short-term multiple-choice knowledge or on multiple-choice retention](evs-no-consistent-mcq-effect.md) — possibly the same claim (merge candidate)
 - [Student satisfaction with EVS versus traditional lectures depends on the lecturer: EVS ranked higher for one lecturer's topic and traditional higher for the other's](evs-satisfaction-depends-on-lecturer.md) — related
 - [Tutorials with an electronic voting system produced small but significant benefits in long-term retention of problem-solving understanding for both tutorial topics](evs-small-significant-retention-problem-solving.md) — related

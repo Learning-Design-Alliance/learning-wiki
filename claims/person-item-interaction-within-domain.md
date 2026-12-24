@@ -49,4 +49,4 @@ A series of p x i G studies using Measurement and Place Value data from the math
 - [Students' rules of operation for signed-number arithmetic are applied inconsistently by non-masters and stably by masters](arithmetic-rule-use-inconsistent-below-mastery-stable-at-mastery.md) — related
 - [In a person x rater x task x occasion G study, the person x task x occasion interaction was the largest error source (59%) and one-task G coefficients were very low (.04)](occasion-study-pxto-interaction.md) — related
 - [At the school level, the person:school x task interaction is the major error source (41%) and within-school variation (22%) far exceeds between-school variation (7%)](school-level-task-sampling-error.md) — related
-- [Task-sampling variability is the major source of measurement error in performance assessments across subject matters and levels of analysis](task-sampling-major-source-of-error.md) — a broader claim this one bears on
+- [Task-sampling variability is the major source of measurement error in performance assessments across subject matters and levels of analysis](task-sampling-major-error-source.md) — a broader claim this one bears on

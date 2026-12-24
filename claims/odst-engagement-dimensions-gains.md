@@ -63,6 +63,21 @@ Follow-up ANCOVAs on the three engagement subscales, each with its pretest as co
 
 > "For engagement, parallel ANCOVAs for each dimension showed significant Group effects: behavioral engagement, F (1, 55) = 10.42, p =.002, ηp² = 0.15; emotional engagement, F(1, 55) = 14.03, p <.001, ηp² = 0.20; and cognitive engagement, F(1, 55) = 9.15, p =.004, ηp² = 0.14."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Are students more engaged or motivated when they make digital media than in ordinary lessons or written work?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (4 causal, 1 review, 1 qualitative), `q2`–`q3`, 3 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Weiwei Wang 2026](https://doi.org/10.1038/s41598-026-36913-4) | q2 · causal · r1 | i?; i3 | this claim |
+| [Samah Zakareya Ahmad 2019](https://doi.org/10.5539/jel.v8n4p169) | q3 · causal · r2 | i? | [A 12-week digital-poster programme with team reading, online discussion and peer feedback ](digital-posters-improve-efl-engagement.md) (supports) |
+| [Carbonaro 2008](https://doi.org/10.1016/j.compedu.2010.05.007) | q2 · causal · r1 | i? | [Students enjoyed interactive game adventure writing significantly more than traditional st](enjoyment-interactive-over-traditional.md) (supports) |
+| [Adrie A. Koehler 2023](https://doi.org/10.1007/s11423-021-10060-1) | q3 · review · r2 | i3 | [Creating educational Vlogs improved trainee teachers' motivational beliefs relative to wri](vlogs-improved-trainee-teacher-motivational-beliefs.md) (supports) |
+| [Liang X 2026](https://doi.org/10.3389/fpsyg.2026.1878796) | q2 · causal · r2 | i2; i? | [Chinese English majors taught with DSTNCA digital storytelling reported higher Ideal L2 Se](dstnca-ideal-l2-self-motivation.md) (supports); [Ought-to L2 Self motivation did not change significantly in the DSTNCA group](dstnca-ought-to-self-no-change.md) (qualifies) |
+| [Serhatlıoğlu Seda 2026](https://doi.org/10.1186/s12909-026-09749-9) | q2 · qualitative · r3 | i? | [Students’ emotional experience of SGLM was mixed: most found it enjoyable while about half](sglm-mixed-enjoyment-and-stress.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: The listening ANCOVA prints F(1, 55) = 16.45 with an adjusted difference of 6.40, 95% CI [4.85, 7.95]; that interval implies an F near 69, and the posttest means and SDs (21.80 vs 15.40, SDs about 3) imply a d above 2. The printed statistics disagree with each other, so the F and partial eta squared may be wrong.
 

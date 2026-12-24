@@ -48,6 +48,6 @@ Multivariable regression models testing intervention-in-context variables (site,
 - [Acceptance of serious gaming was lower in older patients](gaming-acceptance-lower-in-older-patients.md) — related
 - [Mindfulness changes were positively associated with patient involvement in the serious game](mindfulness-change-associated-with-gaming-involvement.md) — related
 - [Blended mindfulness-based serious gaming during rehabilitation produced very small average improvements in depression, pain, and fatigue that were mediated by small mindfulness gains](serious-gaming-small-outcome-gains-mediated-by-mindfulness.md) — related
-- [Adding instructor-standardized debriefing to a serious-game session did not improve learning efficacy beyond traditional teaching in this trial](sg-debriefing-no-added-efficacy.md) — related
+- [A serious-game session followed by a debriefing gave nursing students learning results similar to traditional teaching; the trial did not test the debriefing separately](sg-debriefing-no-added-efficacy.md) — related
 - [Teachers found user-generated microgames acceptable for short serious gaming sessions despite limitations to one player with basic interfaces](teachers-found-microgames-acceptable-despite-limits.md) — related
 - [Nursing students report significantly greater satisfaction and motivation after serious-game simulation than after traditional teaching](sg-greater-satisfaction-motivation.md) — related

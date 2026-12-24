@@ -39,7 +39,7 @@ The review briefly outlines Gardner's MI theory before presenting critics. Gardn
 ### Claims
 
 - [Children scoring highly on one intelligence tend to score highly on others, consistent with general intelligence](../claims/high-scorers-across-intelligences-support-g.md) [-M]
-- [Learning Styles Matching Does Not Improve Learning](../claims/learning-styles-matching-does-not-improve-learning.md) [-M]
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](../claims/learning-styles-matching-does-not-improve-learning.md) [-M]
 - [Critics of multiple intelligences theory argue that little empirical research has tested whether its intelligences are autonomous faculties](../claims/mi-lacks-empirical-theory-testing.md) [-M]
 - [The Theory of Multiple Intelligences is weak in stressing science and social sciences as fields of talent, and existing subject categories could nurture pupils' talents](../claims/multiple-intelligences-weak-on-science-talent.md) [-W]
 

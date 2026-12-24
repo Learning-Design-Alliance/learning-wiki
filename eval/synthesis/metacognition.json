@@ -29,6 +29,42 @@
         [
           "tefa-t-improves-metacognitive-skills",
           "~"
+        ],
+        [
+          "metacognitive-instruction-near-transfer-packet-problems",
+          "+"
+        ],
+        [
+          "metacognitive-questioning-biology-comprehension-gains",
+          "+"
+        ],
+        [
+          "srl-approach-higher-basic-science-achievement",
+          "+"
+        ],
+        [
+          "srl-problem-solving-metacognitive-effect",
+          "+"
+        ],
+        [
+          "metacognitive-instruction-fifth-grade-posttest-advantage",
+          "+"
+        ],
+        [
+          "metacognitive-training-vocabulary-posttest-gain",
+          "+"
+        ],
+        [
+          "srl-training-subject-level-followup-effects",
+          "~"
+        ],
+        [
+          "metacognitive-strategy-instruction-improves-listening-comprehension",
+          "+"
+        ],
+        [
+          "no-overall-mlta-difference-mtl-conventional",
+          "~"
         ]
       ]
     },
@@ -90,6 +126,46 @@
         ],
         [
           "deep-prompt-advantage-fades-at-follow-up",
+          "~"
+        ],
+        [
+          "prompts-metacognitive-feedback-beat-tools-alone-generative-learning",
+          "+"
+        ],
+        [
+          "metacognitive-prompts-transfer-effects",
+          "+"
+        ],
+        [
+          "prompts-no-effect-strategy-use-outcomes-hypermedia",
+          "-"
+        ],
+        [
+          "prompting-no-recall-performance-effect",
+          "-"
+        ],
+        [
+          "scaffolding-no-domain-knowledge-effect",
+          "-"
+        ],
+        [
+          "scaffolds-increase-metacognitive-activities-equally",
+          "~"
+        ],
+        [
+          "metacognitive-prompts-increase-metacognitive-learning-events",
+          "+"
+        ],
+        [
+          "metacognitive-prompts-no-added-benefit-video-modeling",
+          "-"
+        ],
+        [
+          "strategy-mediation-of-prompt-self-efficacy-not-confirmed",
+          "-"
+        ],
+        [
+          "prior-knowledge-moderates-prompt-direction-self-efficacy",
           "~"
         ]
       ]
@@ -196,6 +272,18 @@
         ],
         [
           "exp2-signed-metacognitive-bias-not-replicated",
+          "~"
+        ],
+        [
+          "overconfidence-evaluating-self-generated-examples",
+          "+"
+        ],
+        [
+          "poor-correlation-self-perceived-objective-ebm-searching",
+          "+"
+        ],
+        [
+          "students-rate-empathy-higher-than-sps",
           "~"
         ]
       ]

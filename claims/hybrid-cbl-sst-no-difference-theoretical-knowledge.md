@@ -44,8 +44,11 @@ Written exam administered one week after the six-week Endodontics module in the 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Case-based scenario simulation teaching produced higher theoretical CPR exam scores than conventional lecture-based instruction in medical and nursing interns](case-scenario-simulation-higher-cpr-theoretical-scores.md) — the general claim this finding bears on, with the studies behind it
+
+- [In one college biology class, students scored higher on exam questions about topics taught with case studies than about topics taught with lectures and reading](case-based-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [A hybrid CBL-SST-simulator model produces significantly higher clinical thinking scores than lecture-based learning in preclinical endodontics](hybrid-cbl-sst-higher-clinical-thinking-than-lbl.md) — related
 - [A hybrid CBL-SST-simulator model produces significantly higher doctor-patient communication scores than lecture-based learning on the SEGUE Framework](hybrid-cbl-sst-higher-segue-communication-than-lbl.md) — related
 - [The hybrid CBL-SST-simulator model shows no significant difference from lecture-based learning in clinical operational skills](hybrid-cbl-sst-no-difference-clinical-skills.md) — related

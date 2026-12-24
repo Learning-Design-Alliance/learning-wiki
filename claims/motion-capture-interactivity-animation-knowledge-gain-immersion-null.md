@@ -63,8 +63,9 @@ The same ANOVA on knowledge gain: "immersion was not significant, F(1, 113) = 2.
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — the general claim this finding bears on, with the studies behind it
 - [Adding motion-capture control raised students' self-reported control and reflective thinking more on a monitor than in a VR headset, a pattern of diminishing returns](motion-capture-control-diminishing-returns-vr-self-reported-active-learning-reflection.md) — related
 - [Headset immersion lowered animation students' self-reported agency when they only watched, and raised it when they controlled the character by motion capture](vr-immersion-agency-depends-on-motion-capture-control.md) — related
 - [Motion-capture control and headset immersion each raised animation students' self-reported presence, additively and with a larger effect for control](motion-capture-control-and-vr-immersion-additive-self-reported-presence.md) — related

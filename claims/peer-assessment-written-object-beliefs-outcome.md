@@ -46,7 +46,7 @@ Frequency analysis of assessment objects (Table 6) across the reviewed studies. 
 
 ## Related Claims
 
-- [AI and peer feedback differed in complementary ways: AI gave general, rubric-driven, actionable feedback while peers gave more specific, contextual feedback](ai-and-peer-feedback-complementary.md) — related
+- [In one study, students often described AI feedback as generic and peer feedback as more specific, contextual and supportive](ai-and-peer-feedback-complementary.md) — related
 - [Students gave an AI course companion their highest mean rating for help with assignments (M = 3.38 of 4) and their lowest for assessing knowledge and skills (M = 2.88)](assignment-support-highest-rated-ai-companion-function.md) — related
 - [Latent class analysis of 27 design elements yields a five-class solution in which only ten instructional design elements significantly contribute (R² .204–.880), showing peer assessment designs are less diverse than theoretically possible](lca-five-class-ten-design-elements.md)
 - [Peer review was the least-reported core element, with almost half of reviewed articles not reporting on it and some explicitly not implementing it](tbl-peer-review-least-reported.md) — related

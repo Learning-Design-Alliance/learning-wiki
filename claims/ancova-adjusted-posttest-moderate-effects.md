@@ -49,6 +49,8 @@ Problems in the article itself, found on checking this page against it: The ANCO
 - [Creativity](../learner-variables/creativity.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Students learning chemistry with project-based e-learning show higher critical thinking skills than students learning with direct e-learning](pjbel-higher-critical-thinking-than-del.md) — the general claim this finding bears on, with the studies behind it
 - [Children in a project-based STEAM kindergarten gained significantly in flexibility over a year, with non-significant rises in fluency, originality and total creative potential; the theme-based comparison group showed no significant change](steam-pbl-gains-flexibility-fluency-originality-preschool.md) — related
 - [Total creative potential rose more over the year in a project-based STEAM kindergarten than in a theme-based one (Group × Time interaction, ηp² = 0.072)](group-time-interaction-creative-potential.md) — related
 - [A theme-based group scored somewhat higher than a STEAM group on creative potential at pre-test; a year later the STEAM group's means were higher, but not significantly](baseline-disadvantage-reversed-posttest.md) — related

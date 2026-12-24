@@ -57,6 +57,18 @@ Supplementary 2 × 2 mixed ANOVA on the same pilot RCT sample confirmed the grou
 
 > "mixed ANOVA also revealed a signiĕcant group  time interaction, F1,23 D 12.00, p D 0.002, η2p D 0.343, indicating that although the two groups were equivalentatpre-intervention,theinterventiongroupdemonstrated a signiĕcantly greater improvement than the control group at post- intervention"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do planned exercise programmes improve the movement skills of people with intellectual disabilities?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (3 causal), `q2`–`q3`, 3 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Yang H and Lee K 2026](https://doi.org/10.3389/fpsyg.2026.2050008) | q3 · causal · r2 | i3 | this claim |
+| [Genç H 2026](https://doi.org/10.3389/fpubh.2026.1830603) | q2 · causal · r1 | i3 | [Boys with mild intellectual disability who added eight weeks of Life Kinetik to weekly phy](life-kinetik-bilateral-coordination-mid-improvement.md) (supports) |
+| [Zurita-Ortega 2020](https://doi.org/10.3390/ijerph17155296) | q2 · causal · r1 | i?; i1; i2 | [Strength, speed, endurance, balance and coordination scores were statistically significant](kin-ball-program-improves-physical-fitness-intellectual-disabilities.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

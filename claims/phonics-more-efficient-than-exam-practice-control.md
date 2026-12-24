@@ -43,7 +43,8 @@ Small randomised trial comparing pre- to post-test change in spelling errors on 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Phonics instruction shows a small but statistically significant effect on spelling performance in children and adolescents with reading disabilities](phonics-instruction-significant-spelling-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Italian high school students given a 20-hour English phonics course reduced their pronunciation errors when reading aloud more than students given exam practice, mainly on digraphs](phonics-prosody-course-improves-l2-pronunciation.md) — a narrower finding that bears on this claim
 - [Italian high school students given a 20-hour English phonics course improved more on a short speaking interview than students given exam practice, with no reliable difference in grammar](phonics-prosody-course-improves-interview-skills.md) — a narrower finding that bears on this claim

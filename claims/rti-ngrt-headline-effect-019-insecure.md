@@ -43,8 +43,11 @@ Trial that randomised 61 English primary schools to use Response to Intervention
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Curriculum-based measurement progress monitoring is associated with improved academic outcomes when used by classroom teachers](cbm-progress-monitoring-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
+
+- [Tier 2 type reading interventions in grades K-3 show a moderate positive effect on standardized measures of foundational reading skills (mean ES = 0.49)](tier2-standardized-foundational-skills-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Sub-group effect sizes for FSM-eligible pupils (+0.48) and boys only (+0.26) were larger but based on very small numbers and deemed not secure](rti-subgroup-effects-fsm-boys-not-secure.md) — related
 - [Struggling Year 7 readers given Butterfly Phonics scored higher on reading comprehension than controls (effect size 0.43), but the evaluators could not rule out chance](butterfly-phonics-reading-comprehension-effect-0-43.md) — related
 - [School programmes tested by the Education Endowment Foundation gave pupils on free school meals a very small average gain in literacy (0.06 SD)](eef-interventions-fsm-literacy-pooled-006.md) — a broader claim this one bears on

@@ -43,8 +43,11 @@ Posterior estimates across the same randomized experiment with 100 participants 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Process goals lead to better skill acquisition for novices than outcome goals.](process-goals-outperform-outcome-goals-for-novices.md) — the general claim this finding bears on, with the studies behind it
+
+- [Goal setting improves performance](goal-setting-improves-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Self-efficacy co-varies with generalized task self-efficacy and satisfaction, and negative robot perceptions correlate with softness and unassisted performance](residual-correlations-motivational-outcomes-exoskeleton.md) — related
 - [Perceived robot softness relates to generalized task self-efficacy and confidence, per the authors' discussion-level interpretation](perceived-softness-generalized-self-efficacy.md) — related
 - [Outcome, shift, and transform goal conditions produce higher self-efficacy than the process goal condition in exoskeleton-assisted boccia practice](outcome-shift-transform-goals-higher-self-efficacy-than-process.md) — reports the opposite

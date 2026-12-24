@@ -41,6 +41,24 @@ Systematic review of 15 K-12 flipped classroom studies, focusing on 11 compariso
 
 > "Four studies found no significant difference in student achievement between the flipped classroom and traditional classroom (Chen 2016; Clark 2015; DeSantis et al. 2015; Kirvan et al. 2015). In the present review, no study reported a detrimental or inferior effect of flipped classrooms on student achievement."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do flipped lessons raise achievement in primary and secondary schools?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **9 distinct studies** (7 causal, 1 review, 1 theoretical), `q2`–`q4`, 3 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Lo 2017](https://doi.org/10.1186/s41039-016-0044-2) | q2 · review · r3 | i? | this claim |
+| Rudd 2017 | q4 · causal · r2 | i0 | [MathsFlip, a flipped-learning programme, gave no reliable difference in Key Stage 2 maths](mathsflip-no-significant-ks2-maths-impact.md) (supports) |
+| [Wiesner P 2026](https://doi.org/10.3389/feduc.2026.1741733) | q3 · causal · r2 | i? | [In a large controlled K-12 mathematics study, flipped classroom with instructional videos ](fcn-vs-tt-no-significant-learning-gain.md) (supports) |
+| [Sarah S. Al-Harbi & Yousif A. Alshumaimeri 2016](https://doi.org/10.5539/elt.v9n10p60) | q2 · causal · r1 | i? | [Flipped classroom grammar students scored higher on the post-test than traditional-class s](flipped-classroom-grammar-posttest-not-significant-saudi-secondary.md) (supports) |
+| [Ali H. Najmi 2020](https://doi.org/10.5539/ies.v13n9p66) | q2 · causal · r2 | i? | [Fifth-grade students taught with a flipped classroom approach achieved significantly highe](flipped-classroom-higher-english-achievement-border-schools.md) (supports) |
+| [Annette Akuamoah Boateng 2022](https://doi.org/10.3390/educsci12020131) | q3 · causal · r2 | i3 | [First-year senior high school students in a flipped-classroom weaving class scored higher ](fc-enhances-weaving-achievement-shs.md) (supports) |
+| [Wael I. Seitan 2020](https://doi.org/10.5539/ies.v13n2p1) | q3 · causal · r2 | i2 | [Integrating flipped learning with ICT tools produced significantly higher academic achieve](flipped-learning-ict-higher-adt-achievement.md) (supports) |
+| [Atwa 2022](https://doi.org/10.29333/iji.2022.15240a) | q3 · causal · r2 | i? | [Flipped classroom implementation improves grade 9 students' Math achievement but not Scien](fc-improves-math-not-other-subjects.md) (supports) |
+| [Yan Shen 2025](https://doi.org/10.1007/s11423-025-10485-y) | q2 · theoretical · r2 | i? | [High school courses flipped with a First Principles of Instruction approach showed greater](lo-2018-fpi-fc-greater-achievement.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

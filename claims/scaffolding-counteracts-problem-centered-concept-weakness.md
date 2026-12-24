@@ -43,8 +43,9 @@ Discussion section interpreting the assessment-level results: unlike problem-bas
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Computer-based scaffolding improves cognitive outcomes in problem-based learning in STEM education with an overall effect of g = 0.385](cbs-pbl-stem-overall-effect-g-0-385.md) — the general claim this finding bears on, with the studies behind it
 - [Scaffolding produces strong pre–post gains across all assessment levels (concept ḡ = 0.87 to application ḡ = 0.74), with only minor differences among levels](scaffolding-assessment-level-minor-differences.md) — possibly the same claim (merge candidate)
 - [Computer-based scaffolding produces consistently strong within-subject (pre–post) cognitive gains in STEM education across student populations, disciplines, and assessment levels](scaffolding-strong-prepost-gains-stem.md) — a broader claim this one bears on
 - [Scaffolding yields strong pre–post gains with most problem-centered instructional models, with project-based learning highest (ḡ = 1.21), but exceptions for inquiry-based learning (ḡ = 0) and modeling/visualization (ḡ = 0.28)](scaffolding-problem-centered-model-moderation.md) — a narrower finding that bears on this claim

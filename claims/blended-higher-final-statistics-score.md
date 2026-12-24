@@ -45,6 +45,8 @@ Prospective study of the 440 third-year medical students who passed the course, 
 Problems in the article itself, found on checking this page against it: Table 2: the overall final-score mean (88.72) cannot be the average of the group means 89.36 (n=87) and 86.06 (n=353), which give about 86.7.
 
 ## Related Claims
+
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](blended-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Blended learning students were less likely to leave the final exam unattempted during the school year (9.4% vs. 21.4%)](blended-group-timelier-course-completion.md) — related
 - [Medical students who chose a blended statistics course scored higher on the knowledge test than on-site students (d = 0.28), but not after adjusting for prior grades](blended-higher-knowledge-test-score.md) — related
 - [Students taught with a blended MOOC-virtual simulation model scored higher on a Structured Clinical Skills Assessment than students taught traditionally, in a non-randomised comparison](mooc-virtual-simulation-higher-clinical-skills-assessment-scores.md) — related

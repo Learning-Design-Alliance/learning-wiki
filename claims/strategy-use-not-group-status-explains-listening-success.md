@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Successful and unsuccessful listening performance in this study is associated with learners' strategic behaviour rather than with heritage or non-heritage status"
-description: "Successful and unsuccessful listening performance in this study is associated with learners' strategic behaviour rather than with heritage or non-heritage status"
+title: "The authors of a study of Portuguese learners interpret success in listening as linked mainly to strategy use while listening rather than to heritage or non-heritage status, an association they did not test"
+description: "The authors of a study of Portuguese learners interpret success in listening as linked mainly to strategy use while listening rather than to heritage or non-heritage status, an association they did not test"
 id: strategy-use-not-group-status-explains-listening-success
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Successful and unsuccessful listening performance in this study is associated with learners' strategic behaviour rather than with heritage or non-heritage status
+# The authors of a study of Portuguese learners interpret success in listening as linked mainly to strategy use while listening rather than to heritage or non-heritage status, an association they did not test
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q1`

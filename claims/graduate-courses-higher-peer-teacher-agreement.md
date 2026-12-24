@@ -62,8 +62,9 @@ Same meta-analytic model, undergraduate versus K-12 contrast: the difference 'wa
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools](peer-feedback-accuracy-depends-on-expertise.md) — the general claim this finding bears on, with the studies behind it
 - [Peer assessment procedure factors: group assessees and non-random matching lower agreement, while voluntary participation, non-anonymity, and scores-plus-comments raise it](peer-assessment-procedure-factors-agreement.md) — related
 - [Peer-rater training, explicit rating criteria, and rater/teacher counts show no significant effect on peer-teacher agreement](peer-assessment-null-predictors-training-criteria-counts.md) — related
 - [Involving peer raters in developing rating criteria yields much higher peer-teacher agreement](peer-rater-involvement-criteria-higher-agreement.md) — related

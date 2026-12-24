@@ -45,6 +45,8 @@ Randomized controlled non-inferiority trial at Philipps University Marburg; 118 
 Problems in the article itself, found on checking this page against it: The knowledge comparison prints p = 0.35, but its means, SDs and group sizes give p of about 0.63 two-sided; the conclusion (no significant difference) is unchanged.
 
 ## Related Claims
+
+- [Across trials of community nurse training, hybrid programmes show a larger effect on nurses' skills than onsite programmes, each compared with its own control group](hybrid-training-larger-skill-effects-than-onsite.md) — the general claim this finding bears on, with the studies behind it
 - [Blended-learning students scored lower than conventional-course students in the device handling OSCE domain](blended-lower-device-handling-osce.md) — related
 - [Theoretical knowledge did not differ significantly between blended-learning and conventional ultrasound course groups](blended-ultrasound-knowledge-no-difference.md) — related
 - [Both curriculum groups rated knowledge and skills gain highly, with nearly identical perceived practical skills gain and comparable course organization ratings](blended-ultrasound-high-acceptance.md) — related

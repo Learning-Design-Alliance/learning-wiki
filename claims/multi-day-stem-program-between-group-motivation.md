@@ -43,8 +43,9 @@ Participants were randomly assigned to a multi-day STEM programme or the regular
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Lower secondary pupils in design-based cross-domain STEM lessons reported higher intrinsic motivation than pupils in reconstruction-based or biology-only lessons](design-group-higher-intrinsic-motivation-than-reconstruction-biology.md) — the general claim this finding bears on, with the studies behind it
 - [Multi Day Stem Program Self Reported Interest Age 10 11](multi-day-stem-program-self-reported-interest-age-10-11.md)
 - [Multi Day Stem Program Self Reported Stem Career Orientation](multi-day-stem-program-self-reported-stem-career-orientation.md)
 - [Multi Day Stem Program Delayed Self Reported Curiosity](multi-day-stem-program-delayed-self-reported-curiosity.md)

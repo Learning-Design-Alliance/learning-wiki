@@ -43,8 +43,9 @@ Moderator synthesis citing four studies: children with lower baseline social com
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Most studies of mindfulness activities with preschool children report some gain in self-regulation or executive function, though about a third of the outcomes tested show none](mindfulness-preschool-sr-ef-efficacy.md) — the general claim this finding bears on, with the studies behind it
 - [Most reviewed yoga and mindfulness interventions improved at least one social-emotional outcome in preschool-aged children](ymp-improve-at-least-one-sel-outcome-preschool.md) — related
 - [Children with the weakest executive functions benefit the most from EF interventions, so early training may reduce social disparities in EFs](weakest-efs-benefit-most-from-training.md) — related
 - [Mindfulness training improves EFs most in 7–9 year-olds with initially poorer EFs, and yoga improves EFs where physical training alone does not](mindfulness-yoga-ef-gains-poorest-gain-most.md) — related

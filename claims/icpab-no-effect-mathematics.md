@@ -41,13 +41,29 @@ Random-effects meta-analysis of six intervention samples (n = 725 students) from
 
 > "The quantitative synthesis indicated trivial to small effects (SMD = 0.15, 95% CI [−0.13 to 0.43], p = 0.30) favoring the mathematics performance (Panel 1 in Figure 2) of intervention groups"
 
-## Discussion
+## Studies bearing on this claim
 
+<!-- synthesis:start -->
+*Do movement breaks in class, without lesson content, raise academic test scores?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (4 quant-synthesis, 1 causal, 1 review), `q2`–`q3`, 3 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Peiris D. L. I. H. K. 2022](https://doi.org/10.3390/ijerph19159479) | q3 · quant-synthesis · r3 | i? | this claim |
+| [Melguizo-Ibáñez 2026](https://doi.org/10.1007/s10648-026-10146-3) | q3 · quant-synthesis · r? | i0 | [Classroom active breaks show no reliable effect on mathematical fluency](active-breaks-null-effect-mathematical-fluency.md) (supports) |
+| [Watson Amanda 2017](https://doi.org/10.1186/s12966-017-0569-9) | q2 · quant-synthesis · r3 | i1; i? | [Dose-response evidence suggests 10-minute active breaks, moderate intensity, and twice-dai](active-break-dose-response-academic-outcomes.md) (qualifies) |
+| [Sneck S. 2019](https://doi.org/10.1186/s12966-019-0866-6) | q2 · quant-synthesis · r3 | i? | [Acute PA before mathematics testing shows mixed effects: 10- and 20-min exercise breaks ra](acute-pa-timing-dose-math-performance.md) (qualifies) |
+| [Egger Fabienne 2019](https://doi.org/10.1371/journal.pone.0212482) | q3 · causal · r2 | i2 | [Both cognitively engaging PA break programs (combo and cognition) improve children's mathe](cognitively-engaging-pa-breaks-improve-math.md) (qualifies) |
+| [Deng Qianting; Wu Chongyun; Yang Luodan 2026](https://doi.org/10.1186/s12966-026-01936-7) | q2 · review · r3 | i? | [Effects of classroom physical activity breaks on academic performance in university studen](pa-breaks-academic-performance-mixed.md) (qualifies) |
+<!-- synthesis:end -->
+
+## Discussion
 
 ## Related Claims
 
+- [A significant overall improvement in academic achievement was detected after physical activity programs compared with controls](pa-interventions-improve-overall-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
+
 - [In-classroom physical activity breaks significantly improve primary school children's foreign language learning](icpab-improve-foreign-language.md) — related
-- [In-classroom physical activity breaks significantly improve primary school children's spelling performance](icpab-improve-spelling.md) — related
+- [In a review that found one spelling study, with two intervention arms and 188 primary school children, in-classroom physical activity breaks improved spelling (SMD = 2.13, 95% CI 0.21 to 4.05)](icpab-improve-spelling.md) — related
 - [Classroom active breaks show no reliable effect on mathematical fluency](active-breaks-null-effect-mathematical-fluency.md) — a narrower finding that bears on this claim
 - [School-based physical activity programs significantly improve mathematics achievement in children and adolescents (SMD = 0.11)](school-based-physical-activity-improves-mathematics-achievement.md) — a broader claim this one bears on
 - [In-classroom physical activity breaks show no significant pooled gains in children's executive function or attention](icpab-no-effect-cognition.md) — related

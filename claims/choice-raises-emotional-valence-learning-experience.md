@@ -43,8 +43,9 @@ Two-way ANOVA (algo x choice) on the summative Emotional Scale Score from the RC
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Providing meaningful choice during a lesson increases perceived autonomy and triggered situational interest in undergraduates learning statistics](choice-increases-autonomy-triggered-situational-interest.md) — the general claim this finding bears on, with the studies behind it
 - [Negative emotions are not uniformly detrimental; differentiation by valence, arousal, and object focus is needed](negative-emotions-not-uniformly-detrimental.md) — a broader claim this one bears on
 - [Participants rated happy and content instructors higher on positive than negative emotion scales, supporting the positivity hypothesis](positivity-effect-positive-instructors-rated-higher-on-positive-scales.md) — related
 - [Participants detected emotional valence but did not distinguish between discrete emotions of the same valence](valence-detected-without-discrete-emotion-distinction.md) — related

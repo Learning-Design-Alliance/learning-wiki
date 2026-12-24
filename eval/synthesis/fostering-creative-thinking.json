@@ -49,6 +49,14 @@
         [
           "reward-effects-hold-across-individual-tasks",
           "~"
+        ],
+        [
+          "superfluous-extrinsic-incentives-undermine-later-interest",
+          "+"
+        ],
+        [
+          "post-training-near-transfer-effort-vs-performance-only",
+          "~"
         ]
       ]
     },
@@ -75,6 +83,140 @@
         [
           "prototype-generation-linked-ownership-loss",
           "~"
+        ]
+      ]
+    },
+    {
+      "hub": "strategy-instruction-improves-divergent-thinking",
+      "question": "Does teaching students a creative-thinking method (metacognitive strategies, brainstorming, staged idea-generation models) raise their fluency, flexibility and originality more than ordinary lessons?",
+      "members": [
+        [
+          "create-omnibus-immediate-effect-creative-thinking",
+          "~"
+        ],
+        [
+          "create-transfer-effects-all-components",
+          "+"
+        ],
+        [
+          "brainstorming-improves-fluency-flexibility-originality",
+          "+"
+        ],
+        [
+          "treffinger-rme-better-creative-thinking-and-math-outcome-simultaneously",
+          "+"
+        ],
+        [
+          "citp-affects-creative-thinking-skills",
+          "~"
+        ],
+        [
+          "ck-theory-lesson-plans-higher-creativity-scores",
+          "+"
+        ],
+        [
+          "experimental-higher-creative-thinking-than-control",
+          "+"
+        ],
+        [
+          "creact-between-group-subcomponents-significant",
+          "+"
+        ],
+        [
+          "creact-experimental-subcomponent-mixed-gains",
+          "~"
+        ],
+        [
+          "scamper-prompts-increase-individual-brainstorming-originality",
+          "~"
+        ],
+        [
+          "ind8108-ceda-significant-gains-fluidity-flexibility-usefulness-not-originality",
+          "~"
+        ],
+        [
+          "cps-ball-originality-no-significant-difference",
+          "-"
+        ],
+        [
+          "classroom-activities-interventions-improve-divergent-thinking",
+          "+"
+        ],
+        [
+          "teacher-creativity-training-enhances-children-divergent-thinking",
+          "+"
+        ],
+        [
+          "six-hats-training-improves-creative-thinking-gifted",
+          "+"
+        ],
+        [
+          "explicit-creativity-training-programs-effective",
+          "+"
+        ],
+        [
+          "creact-improves-creative-thinking-drawing-arts",
+          "~"
+        ],
+        [
+          "ideation-training-domain-specific-transfer",
+          "~"
+        ],
+        [
+          "create-immediate-originality-gain",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "implicit-pedagogies-foster-creativity",
+      "question": "Do inquiry, open-ended and problem-based lessons raise creativity without teaching a creativity method?",
+      "members": [
+        [
+          "structured-inquiry-worksheets-critical-creative-thinking",
+          "+"
+        ],
+        [
+          "problem-solving-strategy-more-effective-creativity",
+          "+"
+        ],
+        [
+          "open-ended-vba-excel-creativity-better-than-expository",
+          "+"
+        ],
+        [
+          "pbl-simulation-highest-n-gain-improvement",
+          "+"
+        ],
+        [
+          "escape-room-improves-verbal-creative-thinking",
+          "~"
+        ],
+        [
+          "steam-improves-fluency-flexibility-not-originality",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "rewards-reduce-task-performance",
+      "question": "Do rewards, grades or competition lower the quality or number of ideas people produce?",
+      "members": [
+        [
+          "concrete-reward-increases-mean-ideational-fluency",
+          "-"
+        ],
+        [
+          "competition-main-effect-originality-not-fluency",
+          "-"
+        ],
+        [
+          "grades-detrimental-creative-thinking-retention",
+          "+"
+        ],
+        [
+          "grading-harms-maker-education-outcomes",
+          "+"
         ]
       ]
     }

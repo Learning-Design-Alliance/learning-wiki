@@ -45,6 +45,50 @@
         [
           "learners-prefer-incremental-hints-over-solutions",
           "~"
+        ],
+        [
+          "hint-factory-mdp-hints-effective",
+          "+"
+        ],
+        [
+          "guided-hints-largest-learning-gains",
+          "+"
+        ],
+        [
+          "personalized-hints-improve-success-rate-pilot",
+          "+"
+        ],
+        [
+          "gai-hints-improve-low-achievers-compulsory-recommendation",
+          "~"
+        ],
+        [
+          "uncontrolled-hint-use-reduces-learning",
+          "~"
+        ],
+        [
+          "hints-in-multiple-try-feedback-increase-learning-phase-performance",
+          "+"
+        ],
+        [
+          "hints-improve-delayed-testing-one-week-later",
+          "+"
+        ],
+        [
+          "hints-no-significant-immediate-testing-effect",
+          "-"
+        ],
+        [
+          "session-performance-predicts-exam-no-treatment-effect",
+          "-"
+        ],
+        [
+          "its-on-demand-features-significant-effects",
+          "~"
+        ],
+        [
+          "hints-beneficial-at-medium-skill-level",
+          "~"
         ]
       ]
     },
@@ -130,6 +174,62 @@
         ],
         [
           "hint-avoidance-related-greater-wheel-spinning",
+          "~"
+        ],
+        [
+          "gpt-tutor-exam-effect-null",
+          "+"
+        ],
+        [
+          "genai-design-patterns-outcome-valence",
+          "+"
+        ],
+        [
+          "proactive-critical-ai-engagement-higher-exam-scores",
+          "+"
+        ],
+        [
+          "offloading-mediation-lower-independent-hot",
+          "+"
+        ],
+        [
+          "bounded-beats-open-week8-independent-outcomes",
+          "+"
+        ],
+        [
+          "guided-llm-no-help-quiz-advantage-exploratory",
+          "~"
+        ],
+        [
+          "delayed-final-exam-directional-nonconfirmatory",
+          "-"
+        ],
+        [
+          "gpt-base-harms-unassisted-exam-performance",
+          "~"
+        ],
+        [
+          "gpt-base-crutch-mechanism",
+          "+"
+        ],
+        [
+          "chatgpt-unrestricted-lower-delayed-retention-rct",
+          "+"
+        ],
+        [
+          "unrestricted-chatbot-higher-learning-delta-than-socratic-and-adaptive",
+          "-"
+        ],
+        [
+          "ai-assisted-performance-no-unassisted-transfer",
+          "+"
+        ],
+        [
+          "ai-writing-reliance-reduces-comprehension-accuracy",
+          "+"
+        ],
+        [
+          "prior-genai-use-poorer-unaided-reasoning",
           "~"
         ]
       ]

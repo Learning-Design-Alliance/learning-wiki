@@ -64,6 +64,8 @@ Subgroup analysis of skill performance by participant seniority (Supplement 5). 
 Problems in the article itself, found on checking this page against it: Printed results conflict: skill SMD = 0.63 (I2 = 92%) lies outside both its comparator subgroups (0.36 and -0.08, each I2 = 0%); the text calls it non-significant with P = 0.003; and knowledge versus traditional training is 0.71 in the results but 0.51 in the abstract.
 
 ## Related Claims
+
+- [Four longitudinal studies give no clear answer on whether less experienced users gain more from XR training](novices-benefit-more-from-xr-training.md) — the general claim this finding bears on, with the studies behind it
 - [HF simulation improves ALS knowledge at course conclusion more than LF simulation or traditional training (pooled SMD = 0.38)](hf-simulation-improves-als-knowledge-course-conclusion.md) — a broader claim this one bears on
 - [Knowledge benefit of HF simulation is greater against traditional training (SMD = 0.71 in the results, 0.51 in the abstract) than against LF simulation (SMD = 0.22)](hf-vs-traditional-knowledge-subgroup.md) — related
 - [VR benefits examination scores for medical students but not significantly for residents](vr-anatomy-benefit-medical-students-not-residents.md) — related

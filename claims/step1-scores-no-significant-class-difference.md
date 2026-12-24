@@ -43,8 +43,9 @@ Results table 2B reports class-average USMLE Step 1 scores of 224 (SD 18), 229 (
 
 ## Discussion
 
-
 ## Related Claims
+
+- [First-year spiral-curriculum students, who had more hours of concussion teaching, identified long-term consequences of repetitive concussive injury (dementia, second impact syndrome, Parkinsonism, CTE) more often than block-curriculum students in years 2–4](spiral-curriculum-better-long-term-sequelae-knowledge.md) — the general claim this finding bears on, with the studies behind it
 - [Medical students who actually received a pre-clerkship Spiral Curriculum rated it significantly lower (neutral) than control classes who rated it favorably as a hypothetical proposal](receptivity-neutral-after-spiral-implementation.md) — related
 - [All three classes endorsed neutral confidence in Step 1 preparation and neutral perceived retention of previous block material, with no statistically significant between-class differences](neutral-confidence-retention-no-class-differences.md) — related
 - [Students in accelerated 18-month pre-clerkship curricula reported significantly lower perceived time for wellness than the 24-month class](accelerated-preclerkship-lower-perceived-wellness.md) — related

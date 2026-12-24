@@ -18,7 +18,7 @@ sources:
 # Social Interdependence
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 29 claims (11 for, 17 mixed, 1 against) · 36 studies (14 causal, 9 quant-synthesis, 5 review, 3 associational, 3 design, 2 theoretical), `q1`–`q4` · 14 of 36 report an effect size · 18 claims rest on one study
+> **Evidence** · 30 claims (12 for, 17 mixed, 1 against) · 36 studies (13 causal, 10 quant-synthesis, 5 review, 3 associational, 3 design, 2 theoretical), `q1`–`q4` · 16 of 36 report an effect size · 20 claims rest on one study
 
 ## Conditional relationship
 
@@ -101,13 +101,17 @@ Learners, settings and outcomes differ (school maths, early adolescents' general
 ## The evidence by question
 
 - *Which structure matters: group rewards tied to each member's learning, assigned roles, or interdependence of any kind?* [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](../claims/cooperative-learning-group-rewards-and-individual-accountability.md) [+M]
+- *Does structured cooperative group work raise achievement more than individualistic, competitive or traditional whole-class instruction?* [Cooperative Learning Improves Achievement](../claims/cooperative-learning-improves-achievement.md) [+S]
+- *Do undergraduates in science, technology, engineering and maths courses learn more when they work in small groups than in lectures or alone?* [Small-group learning improves undergraduate STEM achievement](../claims/small-group-learning-improves-stem-achievement.md) [+M]
+- *Do mixed groups learn more than groups of similar learners?* [A review reports more benefits for heterogeneously than for homogeneously formed teams, but two controlled studies in college biology detected no overall difference in learning](../claims/heterogeneous-teams-more-benefits-than-homogeneous.md) [~W]
+- *How large can a learning group be before the benefit shrinks?* [Mixed courses show the largest effect among teaching types (ES = 1.34), and effects decline as group size increases beyond 2–3 members](../claims/mixed-courses-and-small-groups-strongest-cps-effects.md) [~M]
+- *Does cooperative learning improve learners' teamwork and social skills, or their attitudes to working together?* [Cooperative learning techniques in university classrooms improve teamwork social skills overall, while students in traditionally organised group work significantly decline in total score, self-assertion and imparting information](../claims/cooperative-learning-improves-teamwork-social-skills-university.md) [+M]
 
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-05: claims this page cited before the 2026-10-05 rewrite, and neighbouring claims found while rewriting it. Each marker keeps its old direction where it had one, capped by the claim's recorded evidence (strength_cap). -->
 Claims this page cited before it was rewritten, and neighbours found while rewriting it. None is part of the model above.
 
 - [Worked-example guidance becomes less effective as learner expertise increases.](../claims/worked-examples-less-effective-with-expertise.md) [+S] — cited by the earlier page as an analogy (support should change with learner capability). It is about worked examples in individual study, not interdependence, and does not bear on this page's relationship directly. Its entries are read from abstracts.
-- [Studying worked examples improves novices' algebra performance on problems with the same structure as the examples](../claims/worked-examples-improve-math-performance.md) [~S] — cited by the earlier page as an analogy for structured guidance. It is about studying worked algebra examples individually and does not bear on interdependence. In regular Algebra I classrooms the examples did not raise scores overall.
 - [Science-classroom studies of cooperative learning show mixed results](../claims/cooperative-learning-science-studies-mixed.md) [~W] — second-hand digest of three science studies with null or negative comparisons; it says the expectation can fail in a given implementation, not why.
 - [Cooperative learning has drawbacks including slow learners depending on fast achievers](../claims/cooperative-learning-versus-individual-endeavors.md) [~W] — an opinion essay (q1, no data); the dependence it names is the freeloading failure mode.
 - [A review reports more benefits for heterogeneously than for homogeneously formed teams, but two controlled studies in college biology detected no overall difference in learning](../claims/heterogeneous-teams-more-benefits-than-homogeneous.md) [~W] — a chapter's one-line citation of other research (q1); no study details.
@@ -192,7 +196,6 @@ Johnson and Johnson (1998; see also Smith et al., 2005) operationalize the requi
 
 ### Claims
 - [Worked-example guidance becomes less effective as learner expertise increases.](../claims/worked-examples-less-effective-with-expertise.md) [+S] — Collaboration structures need to be responsive to learner capability; fixed guidance can become redundant or poorly matched over time.
-- [Worked examples improve mathematics performance, especially for novices.](../claims/worked-examples-improve-math-performance.md) [~S] — Well-structured guidance can improve outcomes more than leaving learners to rely on loosely organized collaboration alone.
 
 ## Related Principles
 - [Collaborative Learning](collaborative-learning.md)

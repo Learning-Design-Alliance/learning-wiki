@@ -45,4 +45,6 @@ Planned t test in Experiment 3 comparing presentation modes for the interleaved 
 Problems in the article itself, found on checking this page against it: The article prints "d = 48" for t(68) = 2.02; it is a misprint for .48.
 
 ## Related Claims
+
+- [Comparing cases side by side improves learning and transfer by a moderate average amount, though in one algebra study it raised procedural knowledge and flexibility but not conceptual knowledge](comparing-contrasting-cases-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [With the previous item kept on screen, interleaved study was better for high-similarity categories and study order made no difference for low-similarity ones in one experiment, though a follow-up again favoured blocking for low-similarity categories](simultaneous-presentation-eliminates-blocking-advantage-low-similarity.md) — related

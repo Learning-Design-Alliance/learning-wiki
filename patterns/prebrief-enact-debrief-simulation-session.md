@@ -14,7 +14,7 @@ grain_size: lesson
 # Prebrief-Enact-Debrief Simulation Session
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (23 for, 6 mixed, 1 against) · 24 studies (13 qualitative, 7 causal, 2 design, 1 review, 1 theoretical), `q1`–`q3` · 2 of 24 report an effect size · 30 claims rest on one study
+> **Evidence** · 33 claims (26 for, 6 mixed, 1 against) · 31 studies (13 qualitative, 10 causal, 3 quant-synthesis, 2 review, 2 design, 1 theoretical), `q1`–`q4` · 7 of 31 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -82,6 +82,14 @@ Ask for three facts when the brief omits them: **what learners already know abou
 | A large group with few facilitators | Split learners into teams, with some acting as observers and others enacting, each with assigned roles, and keep one shared summary of the case's steps | untested proposal |
 | The simulation is a group activity used in assessment | Keep the debrief and structured reflection after the case; whether and how to link the debrief to the grade is an untested proposal | [Reflection after assessment](../claims/debrief-reflection-benefited-professional-development.md) [+M] |
 | The simulation is a recurring part of a programme (`skill`, `procedure`) | Embed it in the curriculum with set goals by level, protected time and trained facilitators | [Curriculum integration](../claims/simulation-curriculum-integration-protected-time-feedback.md) [+M] |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does a feedback and reflection step after a simulation or shared exercise add to what learners gain from the experience itself?* [The review reports that embedded analytics, timely feedback, and structured reflection strengthen conceptual consolidation and learning gains](../claims/analytics-feedback-reflection-strengthen-learning-gains.md) [+W]
+- *Does a simulation teach more than discussing the same cases or problems?* [Learners taught by simulation outscored problem-based or case-discussion groups on application or simulated-performance tests in three studies, and on a knowledge test in a fourth](../claims/simulation-larger-application-gains.md) [+M]
+- *Does practising in a simulation improve knowledge and skill more than no simulation or conventional training, and for which skills and horizons?* [Simulation Based Education Improves Outcomes](../claims/simulation-based-education-improves-outcomes.md) [+S]
 
 ## Elements and limits
 

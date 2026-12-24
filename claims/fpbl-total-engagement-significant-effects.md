@@ -42,8 +42,9 @@ Mixed-design repeated measures ANOVA (Table 5) in the quasi-experiment with 60 e
 
 ## Discussion
 
-
 ## Related Claims
+
+- [TBL students show significantly higher classroom engagement than LBL students](tbl-higher-engagement-than-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [Engagement gains in the FPBL group occurred mainly between the first and second measurements and persisted, with no significant change from the second to third measurement](fpbl-engagement-gains-early-stage.md) — related
 - [Students' self-rated historical critical thinking rose more in the FPBL class than in the conventionally taught class, with significant time, group, and time×group effects](fpbl-historical-critical-thinking-significant-effects.md) — related
 - [Vocational students in AI-supported classes gained more on a composite engagement index over 10 weeks than students in conventional classes](ai-teaching-raises-vocational-engagement.md) — related

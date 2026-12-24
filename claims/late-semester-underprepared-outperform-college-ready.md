@@ -43,8 +43,9 @@ Quasi-experiment in one semester at one university, with 14 common multiple-choi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Pre-experimental availability of prerequisite material improved routine and transfer problem solving, persisting despite repeated re-introduction of criterion material](prelearned-prerequisite-availability-improves-problem-solving.md) — the general claim this finding bears on, with the studies behind it
 - [Students underprepared in math who took college chemistry with required weekly support sessions showed no reliable difference from college-ready students on common exam questions, among those who finished the course](embedded-support-equivalent-overall-achievement.md) — related
 - [Students underprepared in math who finished chemistry with required weekly support sessions scored higher than college-ready students on open-ended final exam questions, with no reliable difference on multiple-choice questions](final-exam-open-ended-underprepared-significantly-higher.md) — related
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — a broader claim this one bears on

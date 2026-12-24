@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-24
 sources:
   - id: donoghue-hattie-2021
     resource: "https://doi.org/10.3389/feduc.2021.581216"
@@ -35,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 quant-synthesis `r3` · `q3`–`q4` · `i1`–`i2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 Relative effectiveness of the ten learning techniques Dunlosky et al. (2013) reviewed, re-analysed as a meta-analysis of the studies they cited.
 
@@ -52,7 +51,7 @@ Donoghue, G. M., & Hattie, J. A. C. (2021). A Meta-Analysis of Ten Learning Tech
 
 `q3 · meta-analysis (242 studies, 1,619 effects)` · `i2 · medium effect, overall d = 0.56; 0.85 distributed practice, 0.74 practice testing` · `n=242 studies` · `quant-synthesis · r?`
 
-The authors meta-analysed the studies cited in Dunlosky et al.'s (2013) review of ten learning techniques: 242 studies, 1,619 effects and 169,179 participants. The ranking matched Dunlosky's high, moderate and low ratings: distributed practice (d = 0.85) and practice testing (0.74) highest; elaborative interrogation, imagery and self-explanation in the middle (0.54–0.56); mnemonics, re-reading, interleaved practice, underlining and summarization lowest (0.44–0.50). Heterogeneity was high (I² around 85%), so moderators matter more than the averages.
+The authors meta-analysed the studies cited in Dunlosky et al.'s (2013) review of ten learning techniques: 242 studies, 1,619 effects and 169,179 participants. The authors report much correspondence with Dunlosky's high, moderate and low ratings, although by their introduction interleaved practice had been rated moderate and imagery low, the reverse of where they came out here: distributed practice (d = 0.85) and practice testing (0.74) highest; elaborative interrogation, imagery and self-explanation in the middle (0.54–0.56); mnemonics, re-reading, interleaved practice, underlining and summarization lowest (0.44–0.50). Heterogeneity was high (I² around 85%), so moderators matter more than the averages.
 
 > "The most effective techniques are Distributed Practice and Practice Testing and the least effective (but still with relatively high effects) are Underlining and Summarization."
 
@@ -76,6 +75,8 @@ The two syntheses answer different questions. Donoghue and Hattie (2021) pooled 
 
 ## Related Claims
 
+- [Research findings show that various types of learning benefit from spaced study, with demonstrations of these benefits in educational settings](spacing-benefits-diverse-learning-educational-settings.md) — the general claim this finding bears on, with the studies behind it
+
 - [Training in text structure improves college students' summaries, but summarizing has not been shown here to improve recall or writing more than rereading or other active reading](summarization-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [Mnemonic Instruction Improves Recall For Students With Disabilities](mnemonic-instruction-improves-recall-for-students-with-disabilities.md) — the general claim this finding bears on, with the studies behind it
@@ -85,7 +86,7 @@ The two syntheses answer different questions. Donoghue and Hattie (2021) pooled 
 - [Retrieval practice improves long-term retention](retrieval-practice-improves-retention.md) — the general claim this finding bears on, with the studies behind it
 
 - [Distributed Practice Improves Retention](spaced-practice-improves-retention.md) — related
-- [Learning techniques have much smaller effects on deep learning and far transfer than on surface learning and near transfer](learning-techniques-smaller-effects-on-deep-learning-and-far-transfer.md) — the same synthesis
+- [Learning techniques have smaller average effects on deep than on surface outcomes, and somewhat smaller effects on far than on near transfer](learning-techniques-smaller-effects-on-deep-learning-and-far-transfer.md) — the same synthesis
 - [In the few studies that split by ability, learning techniques helped low-ability students and not high-ability students](learning-techniques-benefit-low-ability-not-high-ability-students.md) — the same synthesis
 - [Learning-technique effects do not shrink across test delays from the same day to six months](learning-technique-effects-stable-over-test-delays-up-to-six-months.md) — the same synthesis
 - [Ten-year-old readers predominantly underline subordinate passage details rather than superordinate conceptual material, even when conceptual postquestions focus attention on topic sentences](children-underline-subordinate-details-not-superordinate-material.md) — a narrower finding that bears on this claim
@@ -93,7 +94,7 @@ The two syntheses answer different questions. Donoghue and Hattie (2021) pooled 
 - [Highlighting shows low utility for improving learning outcomes](highlighting-low-utility.md) — related
 - [Training seventh graders to elaborate produced better long-term recall than questions stimulating elaboration, and the training transferred to new passages](trained-elaboration-beats-question-stimulated-elaboration.md) — related
 - [Underlining and adjunct questions may hinder rather than help recall in young readers, reflecting a comprehension rather than a metacomprehension deficit](underlining-adjunct-questions-hinder-young-readers-comprehension-deficit.md) — related
-- [Elaborative Interrogation Improves Learning](elaborative-interrogation-improves-learning.md) — related
+- [Asking learners why a stated fact is true helps memory in some studies but not others, and evidence from classrooms is limited](elaborative-interrogation-improves-learning.md) — related
 - [The interleaving effect generalizes to visual materials, with the largest effects for paintings](interleaving-strongest-for-paintings-visual-materials.md) — related
 - [Practice testing and distributed practice receive high utility assessments because their benefits generalize widely across learners, tasks, and educational contexts](practice-testing-distributed-practice-high-utility.md) — related
 - [Undergraduate students reported using relatively effective strategies (elaboration, organisation, spacing) more than less effective ones, with elaboration most endorsed and self-testing least endorsed](nz-undergrads-endorse-effective-strategies-more.md) — related

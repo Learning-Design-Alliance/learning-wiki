@@ -1,0 +1,804 @@
+# Hinnant, O'Brien & Ghazarian (2009): longitudinal regressions of later reading
+# and mathematics test scores on teacher expectancy scores in the NICHD Study of
+# Early Child Care and Youth Development, Grades 1 to 5.
+#
+# "Teacher expectation" is the residual of the teacher's rating on the child's test
+# score in the same spring. Estimates are the standardised betas; the B and SE of
+# each are kept in descriptives, since the printed SE belongs to B, not beta.
+# Read from the PMC author manuscript. Its text prints one simple slope without
+# its decimal point ("-12", minority girls); that value is only mentioned in a
+# descriptives field. The article prints no n per regression, only degrees of
+# freedom, so observations carry no sample.
+
+schema_version: 2
+study:
+  key: hinnant-2009
+  citation: Hinnant, J. B., O'Brien, M., & Ghazarian, S. R. (2009). The longitudinal relations of teacher
+    expectations to achievement in the early school years. Journal of Educational Psychology, 101(3),
+    662–670.
+  doi: 10.1037/a0014306
+  design:
+    family: longitudinal
+    design_detail: Secondary analysis of the NICHD Study of Early Child Care and Youth Development, children
+      followed from birth to Grade 5. Teacher expectancy scores (residuals of teacher rating on test score)
+      in Grades 1 and 3 predict later test scores in hierarchical regressions with controls. No manipulation
+      of expectations.
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-author-manuscript
+  verification: unverified
+appears_in:
+- claim: teacher-expectation-effects-on-achievement
+  bearing: supports
+  anchor: hinnant-et-al-2009
+evidence_base:
+  unit: participants
+  size:
+    value: 966
+    unit: participants
+  additional_sizes:
+  - value: 1364
+    unit: participants
+    note: families enrolled when the infant was 1 month old
+  - value: 971
+    unit: participants
+    note: children with school observations in Grade 3
+  - value: 955
+    unit: participants
+    note: children with school observations in Grade 5
+  - value: 10
+    unit: sites
+    note: recruitment locations in the United States
+  population:
+    description: Children born in 1991 at ten US sites. The size recorded is the number with school observations
+      in Grade 1; analysis samples varied with missing data and are not printed. 83% European American,
+      non-Hispanic, 17% minority; mean income-to-needs ratio 4.01 at Grade 1. Participants were less often
+      from minority groups and had higher family incomes than those recruited but not analysed.
+    age_or_stage: Grades 1, 3 and 5 (preschool test at 4.5 years)
+    age: unreported
+  context:
+    setting: Children in many different schools; it was highly unusual for a teacher to report on more
+      than one child. Ratings and tests were both collected in spring.
+  arms: []
+comparisons:
+- id: whole-sample
+  kind: none
+  description: Regression and correlation within the whole sample, or simple slopes from its interaction
+    models; no contrast between conditions.
+observations:
+- id: math-g1-to-g5
+  comparison_ref: whole-sample
+  outcome:
+    construct: Later mathematics achievement
+    source_language: child math performance
+    measure: Woodcock-Johnson Revised, Applied Problems
+    scale: W score
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Grade 1 expectation, Grade 5 achievement, four years later
+    offset:
+      value: 4
+      unit: years
+      from: spring of Grade 1
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.091
+    unit: standardized beta
+    p_value: < .01
+    statistic: 'whole model: Adj. R2 = .351, F(8, 638) = 45.01, p < .001'
+    model: 'Hierarchical regression: Woodcock-Johnson at 4.5 years, sex, ethnicity, income/needs, social
+      skills, Grade 3 expectancy score, its square, and Grade 1 expectancy score'
+    descriptives: B = 1.012, SE = .357, change in R2 = .008
+    note: The text calls these effects "small in magnitude" and still present over and above the third-grade
+      teacher's expectations.
+  moderators:
+    reported:
+    - variable: child characteristics
+      relationship: None of the interactions with sex, ethnicity, income or social skills was significant
+        for Grade 5 mathematics.
+      source_quote: none of the interactions between teacher expectations and child characteristics were
+        significant for fifth grade math performance
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The article prints no n for this analysis; children were included if they had complete
+    data at each grade.
+  source_quote: G1 Teacher expectancy score .743 .575 .045 002 1.012 .357 .091** .008**
+  source_location: Table 4b, Math columns
+- id: math-g3-to-g5
+  comparison_ref: whole-sample
+  outcome:
+    construct: Later mathematics achievement
+    source_language: child math performance
+    measure: Woodcock-Johnson Revised, Applied Problems
+    scale: W score
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Grade 3 expectation, Grade 5 achievement, two years later
+    offset:
+      value: 2
+      unit: years
+      from: spring of Grade 3
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.06
+    unit: standardized beta
+    p_value: < .05
+    statistic: 'whole model: Adj. R2 = .351, F(8, 638) = 45.01, p < .001'
+    model: 'Hierarchical regression: Woodcock-Johnson at 4.5 years, sex, ethnicity, income/needs, social
+      skills, Grade 3 expectancy score, its square, and Grade 1 expectancy score'
+    descriptives: B = .693, SE = .390, change in R2 = .006
+    note: The Discussion calls this relation marginal; the table marks it p < .05.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The article prints no n for this analysis; children were included if they had complete
+    data at each grade.
+  source_quote: G3 Teacher expectancy score −.141 .600 −.008 .000 .693 .390 .060* .006*
+  source_location: Table 4b, Math columns
+- id: math-g1-to-g3
+  comparison_ref: whole-sample
+  outcome:
+    construct: Later mathematics achievement
+    source_language: child math performance
+    measure: Woodcock-Johnson Revised, Applied Problems
+    scale: W score
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Grade 1 expectation, Grade 3 achievement, two years later
+    offset:
+      value: 2
+      unit: years
+      from: spring of Grade 1
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.356
+    unit: standardized beta
+    p_value: < .01
+    statistic: 'whole model: Adj. R2 = .395, F(13, 720) = 36.13, p < .001'
+    model: 'Hierarchical regression: Woodcock-Johnson at 4.5 years, sex, ethnicity, income/needs, social
+      skills, expectancy score, its square, and interactions'
+    descriptives: B = 4.575, SE = 1.692, change in R2 = .014
+    note: From the model that also holds the interaction terms, so it is a conditional coefficient and
+      not comparable with the Grade 5 betas.
+  moderators:
+    reported:
+    - variable: family income
+      relationship: The link was present for children from low- and average-income families and absent
+        for high-income children (interaction beta = -.068, p < .05).
+      source_quote: for children from families with low and average incomes, teacher expectations were
+        significantly and positively related to later math performance (β = .20, p < .001; β = .12, p
+        < .01, respectively) whereas teacher expectations were unrelated to later math performance for
+        high income children (β = .04, p = .38)
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The article prints no n for this analysis; children were included if they had complete
+    data at each grade.
+  source_quote: G1 Teacher expectancy score 2.542 2.076 .138 .000 4.575 1.692 .356** .014***
+  source_location: Table 4a, Math columns
+- id: math-g1-to-g3-low-income
+  comparison_ref: whole-sample
+  outcome:
+    construct: Later mathematics achievement
+    source_language: child math performance
+    measure: Woodcock-Johnson Revised, Applied Problems
+    scale: W score
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Grade 1 expectation, Grade 3 achievement, two years later
+    offset:
+      value: 2
+      unit: years
+      from: spring of Grade 1
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.2
+    unit: standardized beta
+    p_value: < .001
+    model: Simple slope from the Grade 3 mathematics regression (expectancy by income interaction)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Slope for children from low-income families, estimated within the interaction model;
+    the income values used are not printed.
+  source_quote: teacher expectations were significantly and positively related to later math performance
+    (β = .20, p < .001; β = .12, p < .01, respectively) whereas teacher expectations were unrelated to
+    later math performance for high income children (β = .04, p = .38).
+  source_location: Results, Math
+- id: math-g1-to-g3-average-income
+  comparison_ref: whole-sample
+  outcome:
+    construct: Later mathematics achievement
+    source_language: child math performance
+    measure: Woodcock-Johnson Revised, Applied Problems
+    scale: W score
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Grade 1 expectation, Grade 3 achievement, two years later
+    offset:
+      value: 2
+      unit: years
+      from: spring of Grade 1
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.12
+    unit: standardized beta
+    p_value: < .01
+    model: Simple slope from the Grade 3 mathematics regression (expectancy by income interaction)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Slope for children from average-income families, estimated within the interaction
+    model; the income values used are not printed.
+  source_quote: teacher expectations were significantly and positively related to later math performance
+    (β = .20, p < .001; β = .12, p < .01, respectively) whereas teacher expectations were unrelated to
+    later math performance for high income children (β = .04, p = .38).
+  source_location: Results, Math
+- id: math-g1-to-g3-high-income
+  comparison_ref: whole-sample
+  outcome:
+    construct: Later mathematics achievement
+    source_language: child math performance
+    measure: Woodcock-Johnson Revised, Applied Problems
+    scale: W score
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Grade 1 expectation, Grade 3 achievement, two years later
+    offset:
+      value: 2
+      unit: years
+      from: spring of Grade 1
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.04
+    unit: standardized beta
+    p_value: '.38'
+    model: Simple slope from the Grade 3 mathematics regression (expectancy by income interaction)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Slope for children from high-income families, estimated within the interaction
+    model; the income values used are not printed.
+  source_quote: teacher expectations were significantly and positively related to later math performance
+    (β = .20, p < .001; β = .12, p < .01, respectively) whereas teacher expectations were unrelated to
+    later math performance for high income children (β = .04, p = .38).
+  source_location: Results, Math
+- id: math-g1-to-g3-income-interaction
+  comparison_ref: whole-sample
+  outcome:
+    construct: Later mathematics achievement
+    source_language: child math performance
+    measure: Woodcock-Johnson Revised, Applied Problems
+    scale: W score
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Grade 1 expectation, Grade 3 achievement, two years later
+    offset:
+      value: 2
+      unit: years
+      from: spring of Grade 1
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.068
+    unit: standardized beta
+    p_value: < .05
+    statistic: 'whole model: Adj. R2 = .395, F(13, 720) = 36.13, p < .001'
+    model: 'Hierarchical regression: Woodcock-Johnson at 4.5 years, sex, ethnicity, income/needs, social
+      skills, expectancy score, its square, and interactions'
+    descriptives: B = -.258, SE = .116
+    note: Coefficient of the expectancy by family income/needs interaction.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The article prints no n for this analysis; children were included if they had complete
+    data at each grade.
+  source_quote: G1 Tchr expectancy × income −.209 .180 −.038 −.258 .116 −.068*
+  source_location: Table 4a, Math columns
+- id: math-g1-to-g3-squared
+  comparison_ref: whole-sample
+  outcome:
+    construct: Later mathematics achievement
+    source_language: child math performance
+    measure: Woodcock-Johnson Revised, Applied Problems
+    scale: W score
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Grade 1 expectation, Grade 3 achievement, two years later
+    offset:
+      value: 2
+      unit: years
+      from: spring of Grade 1
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.051
+    unit: standardized beta
+    statistic: 'whole model: Adj. R2 = .395, F(13, 720) = 36.13, p < .001'
+    model: 'Hierarchical regression: Woodcock-Johnson at 4.5 years, sex, ethnicity, income/needs, social
+      skills, expectancy score, its square, and interactions'
+    descriptives: B = .554, SE = .316, change in R2 = .003
+    note: Squared term testing whether under- and overestimation differ. Printed with "+", which the table
+      note does not define; not marked at p < .05.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The article prints no n for this analysis; children were included if they had complete
+    data at each grade.
+  source_quote: G1 Tchr expectancy score squared −.543 .417 −.040 .002 .554 .316 .051+ .003
+  source_location: Table 4a, Math columns
+- id: reading-g1-to-g5
+  comparison_ref: whole-sample
+  outcome:
+    construct: Later reading achievement
+    source_language: child reading performance
+    measure: Woodcock-Johnson Revised, Letter-Word Identification
+    scale: W score
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Grade 1 expectation, Grade 5 achievement, four years later
+    offset:
+      value: 4
+      unit: years
+      from: spring of Grade 1
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.045
+    unit: standardized beta
+    statistic: 'whole model: Adj. R2 = .284, F(8, 648) = 33.47, p < .001'
+    model: 'Hierarchical regression: Woodcock-Johnson at 4.5 years, sex, ethnicity, income/needs, social
+      skills, Grade 3 expectancy score, its square, and Grade 1 expectancy score'
+    descriptives: B = .743, SE = .575
+    note: Not significant; no p value printed.
+  moderators:
+    reported:
+    - variable: child characteristics
+      relationship: None of the interactions with sex, ethnicity, income or social skills was significant
+        for Grade 5 reading.
+      source_quote: None of the interactions between teacher expectations and child characteristics were
+        significant in the analysis of fifth grade reading performance.
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The article prints no n for this analysis; children were included if they had complete
+    data at each grade.
+  source_quote: G1 Teacher expectancy score .743 .575 .045 002 1.012 .357 .091** .008**
+  source_location: Table 4b, Reading columns
+- id: reading-g3-to-g5
+  comparison_ref: whole-sample
+  outcome:
+    construct: Later reading achievement
+    source_language: child reading performance
+    measure: Woodcock-Johnson Revised, Letter-Word Identification
+    scale: W score
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Grade 3 expectation, Grade 5 achievement, two years later
+    offset:
+      value: 2
+      unit: years
+      from: spring of Grade 3
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.008
+    unit: standardized beta
+    statistic: 'whole model: Adj. R2 = .284, F(8, 648) = 33.47, p < .001'
+    model: 'Hierarchical regression: Woodcock-Johnson at 4.5 years, sex, ethnicity, income/needs, social
+      skills, Grade 3 expectancy score, its square, and Grade 1 expectancy score'
+    descriptives: B = -.141, SE = .600, change in R2 = .000
+    note: Not significant; no p value printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The article prints no n for this analysis; children were included if they had complete
+    data at each grade.
+  source_quote: G3 Teacher expectancy score −.141 .600 −.008 .000 .693 .390 .060* .006*
+  source_location: Table 4b, Reading columns
+- id: reading-g1-to-g3
+  comparison_ref: whole-sample
+  outcome:
+    construct: Later reading achievement
+    source_language: child reading performance
+    measure: Woodcock-Johnson Revised, Letter-Word Identification
+    scale: W score
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Grade 1 expectation, Grade 3 achievement, two years later
+    offset:
+      value: 2
+      unit: years
+      from: spring of Grade 1
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.138
+    unit: standardized beta
+    statistic: 'whole model: Adj. R2 = .318, F(13, 725) = 27.42, p < .001'
+    model: 'Hierarchical regression: Woodcock-Johnson at 4.5 years, sex, ethnicity, income/needs, social
+      skills, expectancy score, its square, and interactions'
+    descriptives: B = 2.542, SE = 2.076, change in R2 = .000
+    note: Not significant; from the model that also holds the interaction terms.
+  moderators:
+    reported:
+    - variable: child sex by ethnicity
+      relationship: The three-way interaction was significant; only for minority boys was there a positive,
+        marginally significant link.
+      source_quote: showed a significant three-way interaction between first grade teacher expectations,
+        child sex, and child ethnicity
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The article prints no n for this analysis; children were included if they had complete
+    data at each grade.
+  source_quote: G1 Teacher expectancy score 2.542 2.076 .138 .000 4.575 1.692 .356** .014***
+  source_location: Table 4a, Reading columns
+- id: reading-g1-to-g3-three-way
+  comparison_ref: whole-sample
+  outcome:
+    construct: Later reading achievement
+    source_language: child reading performance
+    measure: Woodcock-Johnson Revised, Letter-Word Identification
+    scale: W score
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Grade 1 expectation, Grade 3 achievement, two years later
+    offset:
+      value: 2
+      unit: years
+      from: spring of Grade 1
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.245
+    unit: standardized beta
+    p_value: < .05
+    statistic: 'whole model: Adj. R2 = .318, F(13, 725) = 27.42, p < .001'
+    model: 'Hierarchical regression: Woodcock-Johnson at 4.5 years, sex, ethnicity, income/needs, social
+      skills, expectancy score, its square, and interactions'
+    descriptives: B = 6.939, SE = 2.960
+    note: Coefficient of the expectancy by sex by ethnicity interaction.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The article prints no n for this analysis; children were included if they had complete
+    data at each grade.
+  source_quote: G1 Tchr expectancy × sex × ethnicity 6.939 2.960 .245* 2.86 2.246 .149
+  source_location: Table 4a, Reading columns
+- id: reading-g1-to-g3-minority-boys
+  comparison_ref: whole-sample
+  outcome:
+    construct: Later reading achievement
+    source_language: child reading performance
+    measure: Woodcock-Johnson Revised, Letter-Word Identification
+    scale: W score
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Grade 1 expectation, Grade 3 achievement, two years later
+    offset:
+      value: 2
+      unit: years
+      from: spring of Grade 1
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.19
+    unit: standardized beta
+    p_value: '.088'
+    model: Simple slope from the Grade 3 reading regression (expectancy by sex by ethnicity interaction)
+    descriptives: 'Other groups, as printed: white boys .004 (p = .92), white girls .038 (p = .42), minority
+      girls "-12" (p = .21; the decimal point is missing in the text)'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Slope for minority boys; the number of minority boys is not printed.
+  source_quote: This relation was positive and marginally significant (β = .19, p = .088) while for other
+    groups of children there were no significant links between first grade teacher expectations and third
+    grade reading performance
+  source_location: Results, Reading
+- id: social-skills-reading-expectation-g1
+  comparison_ref: whole-sample
+  outcome:
+    construct: Teacher expectation of reading ability (over- or underestimation)
+    source_language: teacher expectancy score
+    measure: Residual from regressing the teacher rating of reading ability (Academic Skills questionnaire)
+      on the Woodcock-Johnson score in the same grade; positive = overestimation
+    scale: residual score
+    direction: contextual
+    role: other
+    role_basis: ambiguous
+    valued_by: []
+  time:
+    label: Grade 1, rating and test in the same spring
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.427
+    unit: standardized beta
+    p_value: < .001
+    statistic: 'whole model: Adj. R2 = .192, F(5, 866) = 42.61, p < .001'
+    model: 'Hierarchical regression: Woodcock-Johnson at 4.5 years, sex, ethnicity, income/needs, teacher-rated
+      social skills'
+    descriptives: B = .031, SE = .002, change in R2 = .171
+    note: 'Predictor: teacher-rated social skills (SSRS), rated by the same teacher.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The article prints no n for this analysis; children were included if they had complete
+    data at each grade.
+  source_quote: Child social skills – teacher G1 .031 .002 .427*** .171*** .022 .003 .293*** .078***
+  source_location: Table 3a, Reading columns
+- id: social-skills-math-expectation-g1
+  comparison_ref: whole-sample
+  outcome:
+    construct: Teacher expectation of mathematics ability (over- or underestimation)
+    source_language: teacher expectancy score
+    measure: Residual from regressing the teacher rating of mathematics ability (Academic Skills questionnaire)
+      on the Woodcock-Johnson score in the same grade; positive = overestimation
+    scale: residual score
+    direction: contextual
+    role: other
+    role_basis: ambiguous
+    valued_by: []
+  time:
+    label: Grade 1, rating and test in the same spring
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.293
+    unit: standardized beta
+    p_value: < .001
+    statistic: 'whole model: Adj. R2 = .079, F(5, 862) = 15.85, p < .001'
+    model: 'Hierarchical regression: Woodcock-Johnson at 4.5 years, sex, ethnicity, income/needs, teacher-rated
+      social skills'
+    descriptives: B = .022, SE = .003, change in R2 = .078
+    note: 'Predictor: teacher-rated social skills (SSRS), rated by the same teacher.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The article prints no n for this analysis; children were included if they had complete
+    data at each grade.
+  source_quote: Child social skills – teacher G1 .031 .002 .427*** .171*** .022 .003 .293*** .078***
+  source_location: Table 3a, Math columns
+- id: sex-reading-expectation-g5
+  comparison_ref: whole-sample
+  outcome:
+    construct: Teacher expectation of reading ability (over- or underestimation)
+    source_language: teacher expectancy score
+    measure: Residual from regressing the teacher rating of reading ability (Academic Skills questionnaire)
+      on the Woodcock-Johnson score in the same grade; positive = overestimation
+    scale: residual score
+    direction: contextual
+    role: other
+    role_basis: ambiguous
+    valued_by: []
+  time:
+    label: Grade 5, rating and test in the same spring
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.15
+    unit: standardized beta
+    p_value: < .001
+    statistic: 'whole model: Adj. R2 = .237, F(5, 755) = 48.20, p < .001'
+    model: 'Hierarchical regression: Woodcock-Johnson at 4.5 years, sex, ethnicity, income/needs, teacher-rated
+      social skills'
+    descriptives: B = .293, SE = .062
+    note: 'Predictor: child sex; the text says girls were more likely to be overestimated.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The article prints no n for this analysis; children were included if they had complete
+    data at each grade.
+  source_quote: Child sex .293 .062 .150*** .178 .070 .090*
+  source_location: Table 3c, Reading columns
+- id: ethnicity-math-expectation-g5
+  comparison_ref: whole-sample
+  outcome:
+    construct: Teacher expectation of mathematics ability (over- or underestimation)
+    source_language: teacher expectancy score
+    measure: Residual from regressing the teacher rating of mathematics ability (Academic Skills questionnaire)
+      on the Woodcock-Johnson score in the same grade; positive = overestimation
+    scale: residual score
+    direction: contextual
+    role: other
+    role_basis: ambiguous
+    valued_by: []
+  time:
+    label: Grade 5, rating and test in the same spring
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.089
+    unit: standardized beta
+    p_value: < .05
+    statistic: 'whole model: Adj. R2 = .072, F(5, 747) = 13.31, p < .001'
+    model: 'Hierarchical regression: Woodcock-Johnson at 4.5 years, sex, ethnicity, income/needs, teacher-rated
+      social skills'
+    descriptives: B = -.242, SE = .101
+    note: 'Predictor: ethnicity; the text says children from minority families were perceived as less
+      competent at math than their scores indicate.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The article prints no n for this analysis; children were included if they had complete
+    data at each grade.
+  source_quote: Ethnicity .037 .088 .014 −.242 .101 −.089*
+  source_location: Table 3c, Math columns
+- id: rating-accuracy-reading-g1
+  comparison_ref: whole-sample
+  outcome:
+    construct: Accuracy of teacher ratings of reading ability
+    source_language: the accuracy of teacher reports of academic ability
+    measure: Teacher rating of reading ability (Academic Skills questionnaire) correlated with the Woodcock-Johnson
+      score
+    scale: correlation
+    direction: contextual
+    role: other
+    role_basis: ambiguous
+    valued_by: []
+  time:
+    label: Grade 1, rating and test in the same spring
+  result:
+    measure_type: correlation
+    estimate: 0.64
+    descriptives: 'Grades 3 and 5: .67 and .53'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The article prints no n for this analysis; children were included if they had complete
+    data at each grade.
+  source_quote: for both reading (r = .64, .67, and .53 for grades 1, 3, and 5, respectively) and math
+    (r = .54, .57, and .56 for grades 1, 3, and 5, respectively)
+  source_location: Results, first paragraph
+- id: rating-accuracy-mathematics-g1
+  comparison_ref: whole-sample
+  outcome:
+    construct: Accuracy of teacher ratings of mathematics ability
+    source_language: the accuracy of teacher reports of academic ability
+    measure: Teacher rating of mathematics ability (Academic Skills questionnaire) correlated with the
+      Woodcock-Johnson score
+    scale: correlation
+    direction: contextual
+    role: other
+    role_basis: ambiguous
+    valued_by: []
+  time:
+    label: Grade 1, rating and test in the same spring
+  result:
+    measure_type: correlation
+    estimate: 0.54
+    descriptives: 'Grades 3 and 5: .57 and .56'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The article prints no n for this analysis; children were included if they had complete
+    data at each grade.
+  source_quote: for both reading (r = .64, .67, and .53 for grades 1, 3, and 5, respectively) and math
+    (r = .54, .57, and .56 for grades 1, 3, and 5, respectively)
+  source_location: Results, first paragraph
+not_yet_extracted:
+- Correlations among expectancy scores and test scores over time (Tables 1 and 2); the bold that marks
+  significance is lost in the text.
+- Predictors of teacher expectations in Grade 3 and the remaining predictors in Grades 1 and 5 (Table
+  3).
+- Coefficients of the control variables and the other interaction terms (Table 4).

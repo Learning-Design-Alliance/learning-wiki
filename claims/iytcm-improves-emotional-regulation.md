@@ -45,11 +45,10 @@ Hierarchical linear model analysis of the TOCA-C Poor Emotional Regulation subsc
 
 
 ## Related Claims
-- [Training and coaching K-3 teachers in Incredible Years classroom management slightly improved teacher-rated student social competence and prosocial behavior compared with a wait-list](iytcm-improves-social-competence.md) — related
-- [No reliable difference was detected in teacher-rated disruptive behavior or concentration problems when K-3 teachers were trained and coached in Incredible Years classroom management](iytcm-no-effect-disruptive-concentration.md) — related
+- [Training and coaching K-3 teachers in Incredible Years classroom management slightly improved teacher-rated student social competence and prosocial behavior compared with a wait-list](iy-tcm-increased-prosocial-and-social-competence.md) — related
+- [No reliable difference was detected in teacher-rated disruptive behavior or concentration problems when K-3 teachers were trained and coached in Incredible Years classroom management](iy-tcm-no-effect-disruptive-concentration.md) — related
 - [Distributional re-analysis of the IY TCM trial reveals a general decrease in average disruptive behavior for at-risk students that the traditional mean-focused analysis did not detect](distributional-reanalysis-at-risk-decrease.md) — related
 - [IY TCM teachers implement higher rates of proactive classroom management strategies over time than control teachers](iytcm-teachers-more-proactive-strategies.md) — related
-- [The IY TCM program increased teacher-reported prosocial behavior and overall social competence (d = 0.13 each)](iy-tcm-increased-prosocial-and-social-competence.md) — related
 - [The IY TCM program reduced teacher-reported student emotional dysregulation compared to control classrooms (d = −0.14)](iy-tcm-reduced-emotional-dysregulation.md) — possibly the same claim (merge candidate)
 - [Prior trials of the Incredible Years TCM course alone detected changes in teacher behaviour but little evidence of change in teacher-rated child well-being](tcm-prior-trials-teacher-behaviour-change-limited-child-evidence.md) — reports the opposite
 - [Training teachers in Incredible Years classroom management improved teacher-rated emotion regulation for kindergarteners receiving free or reduced-price lunch, with no main effect across K-2 students](iyt-emotion-regulation-kindergarten-frl-benefit.md) — related

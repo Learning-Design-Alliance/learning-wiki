@@ -63,6 +63,21 @@ Multiple linear regression (OLS) on 101 secondary students from two Chilean scho
 
 > "On model A we used degree centrality of the collaboration network as the main predictor, yielding a positive coefﬁcient (.29, p < . 01) and thus, suggesting that more working partners foster success in physics."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do students who work with more classmates get better grades?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (6 associational), `q2`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Javier Pulgar 2022](https://doi.org/10.1103/physrevphyseducres.18.010146) | q2 · associational · r2 | i? | this claim |
+| [Javier Pulgar 2021](https://doi.org/10.48550/arxiv.2109.06245) | q2 · associational · r2 | i? | this claim; [Collaboration degree centrality and strong friendship ties predict mathematics grades, wit](strong-ties-predict-math-grades-weak-ties-null.md) (qualifies) |
+| [Williams 2017](https://doi.org/10.48550/arxiv.1706.04121) | q2 · associational · r2 | i? | [Closeness centrality is the strongest correlate of final grade, with a midsemester closene](closeness-centrality-best-grade-predictor.md) (supports) |
+| [Saqr 2021](https://doi.org/10.1007/s11412-021-09356-4) | q2 · associational · r2 | i? | [Prior SNA studies of centrality-achievement links in CSCL show inconsistent, mostly small-](traditional-centralities-inconsistent-literature.md) (qualifies) |
+| [J. Pulgar 2019](https://doi.org/10.48550/arxiv.1912.06923) | q2 · associational · r2 | i? | [Students who seek information from more peers earn lower grades on well-structured (algebr](information-seeking-outdegree-negative-physics-grades.md) (counts against) |
+| [Williams Adrienne E. 2026](https://doi.org/10.1187/cbe.25-04-0074) | q3 · associational · r2 | i? | [Studying with friends is not associated with exam performance after controlling for demogr](study-friends-no-exam-score-association.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

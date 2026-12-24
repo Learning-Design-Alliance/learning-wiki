@@ -44,7 +44,7 @@ The block curriculum replaced purely didactic delivery with blended modalities i
 - [Block teaching students reported higher self-assessed application of basic statistical methods, but not for analysis of variance or nonparametric tests](../claims/block-teaching-self-assessed-statistical-ability.md) [+W]
 - [Structural equation modeling in the block group showed course value positively predicted self-assessed statistical ability, which weakly predicted exam achievement](../claims/sem-perceptions-predict-biostatistics-achievement.md) [+W]
 - [Students favored a blended instructional approach combining lectures with games or case studies rather than replacing lectures with games](../claims/students-favor-blended-lecture-game-approach.md) [+W]
-- [Blended Learning Improves Outcomes](../claims/blended-learning-improves-outcomes.md) [+M]
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](../claims/blended-learning-improves-outcomes.md) [+M]
 
 ## Related Strategies
 

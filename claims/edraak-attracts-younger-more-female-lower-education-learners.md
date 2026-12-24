@@ -44,8 +44,9 @@ Comparative analysis combining data from the main edX platform and regional prov
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Open access does not equalize benefit: MOOCs are disproportionately used by high-SES students, but social-belonging and value-affirmation interventions increased persistence and completion for students from less developed countries](mooc-ses-gap-belonging-intervention.md) — the general claim this finding bears on, with the studies behind it
 - [The UDMOOC reaches a learner demographic unlike typical MOOC cohorts, with a 42% completion rate](udmooc-reaches-underserved-demographics-42-percent-completion.md) — related
 - [LLM learners are younger, more likely male, and score higher on technology affinity than non-learners](llm-learners-younger-male-higher-tech-affinity.md) — related
 - [Edraak learners value local courses because the courses cater to their interests and learning needs](edraak-learners-value-local-courses-interests-needs.md) — related

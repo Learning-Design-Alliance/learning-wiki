@@ -63,8 +63,9 @@ Mann–Whitney-based between-group effect sizes showed "a low effect size for ex
 
 ## Discussion
 
-
 ## Related Claims
+
+- [SEL programs reduce conduct problems and emotional distress by small amounts](sel-programs-reduce-behavior-problems-distress.md) — the general claim this finding bears on, with the studies behind it
 - [Swimming training reduces parent-rated externalizing behavior problems in children with ADHD](swimming-reduces-externalizing-behavior-adhd.md) — related
 - [The intervention group showed significantly greater improvement than the control group on externalizing problems at posttest](play-program-greater-externalizing-improvement.md) — related
 - [EMT reduces parent-reported externalizing behaviors 12 months after intervention](emt-reduces-externalizing-behaviors-12-months.md) — related

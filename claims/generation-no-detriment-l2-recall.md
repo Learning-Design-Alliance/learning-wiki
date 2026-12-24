@@ -50,6 +50,8 @@ Classroom study of 23 Japanese university students who met half the words in eac
 
 ## Related Claims
 
+- [Retrieval practice and spaced retrieval improve achievement and retention by medium amounts, while interleaving helps category learning only for some materials and blocking beats it for words](desirable-difficulties-enhance-learning.md) — the general claim this finding bears on, with the studies behind it
+
 - [Generation Effect Improves Retention](generation-effect-improves-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Generation tasks show no significant overall treatment effect on L2 vocabulary Knowledge scores compared with baseline non-generative tasks](generation-no-overall-knowledge-effect-l2-vocabulary.md) — a narrower finding that bears on this claim
 - [Desirable difficulty: harder-to-learn conditions yield enhanced long-term retention](desirable-difficulty-enhances-long-term-retention.md) — a broader claim this one bears on

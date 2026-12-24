@@ -49,6 +49,8 @@ Problems in the article itself, found on checking this page against it: The arti
 - [Decoding](../learner-variables/decoding.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Text-to-speech and read-aloud tools have a significant positive average effect on reading comprehension for students with reading disabilities (d̄ = .35)](tts-read-aloud-positive-average-effect-reading-disabilities.md) — the general claim this finding bears on, with the studies behind it
 - [Reading-profile subgroups with decoding difficulty show approximately 20-point TTS gains while subgroups without decoding difficulty gain only 5-7 points](tts-gain-varies-reading-profile-subgroups.md) — related
 - [English (L2) decoding shows a strong linear relationship with English reading comprehension, with the correlation decreasing as children get older](l2-decoding-strong-relationship-english-comprehension.md) — related
 - [Decoding fluency did not uniquely predict reading comprehension in any grade 4–10, though it correlated moderately with comprehension (.47–.74)](decoding-fluency-no-unique-prediction-grades-4-10.md) — related

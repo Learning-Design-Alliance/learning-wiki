@@ -44,11 +44,12 @@ The authors' carry-away message for educators, an interpretation of the study's 
 
 ## Discussion
 
-
 ## Learner Variables
 - [General Cognitive Ability](../learner-variables/general-cognitive-ability.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Direct CT instruction combined with modeling, coaching, and discussion yields more consistent CT improvement than implicit teaching strategies](direct-ct-instruction-outperforms-implicit-strategies.md) — the general claim this finding bears on, with the studies behind it
 - [In physics-based courses for non-science majors taught with active-engagement pedagogy, normalized gains were 0.38–0.42 on content tests but 0.06 on a scientific-reasoning test](reformed-pedagogy-content-gains-but-no-reasoning-gains.md) — a narrower finding that bears on this claim
 - [US and Chinese freshmen score almost identically on the Lawson scientific reasoning test (effect size 0.10, p = 0.201), despite large differences in physics content training](lawson-test-no-us-china-difference.md) — a narrower finding that bears on this claim
 - [Pre-instruction LCTSR scores correlate with normalized learning gains, most strongly for theoretical content (TUG-K r=0.59) and more weakly for descriptive content (DIRECT r=0.50)](lctsr-prescore-correlates-content-gains-theoretical-strongest.md) — related

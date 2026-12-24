@@ -43,8 +43,9 @@ Randomized controlled experiment with 73 first-year nursing students (interventi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that students learning with serious games often perform better on content knowledge assessments than those in traditional settings](serious-games-better-content-knowledge-than-traditional.md) — the general claim this finding bears on, with the studies behind it
 - [Both instructional methods yield high descriptive satisfaction and self-confidence scores](both-methods-high-satisfaction-confidence-descriptive.md) — related
 - [Control group reports higher satisfaction with current learning than the 3D game-simulation group (p = 0.047, r = 0.23)](traditional-methods-higher-satisfaction-current-learning.md) — related
 - [Students learning a system analysis unit with a 3D game-based learning system achieve higher post-test scores than students taught by traditional face-to-face instruction](3d-game-based-learning-higher-posttest-software-engineering.md) — reports the opposite

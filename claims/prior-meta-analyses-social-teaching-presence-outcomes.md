@@ -43,8 +43,9 @@ The review reports, citing Richardson et al. (2017), a meta-analysis of 26 studi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching presence is moderately positively correlated with actual learning in online and blended courses (r = .353)](teaching-presence-moderate-correlation-actual-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Cognitive presence (r = .586) and teaching presence (r = .510) correlate strongly with satisfaction, and social presence moderately (r = .447), with no significant differences among the three](presences-correlations-satisfaction.md) — related
 - [Cognitive presence is strongly correlated with perceived learning (r = .663), significantly more so than social presence (r = .432) and teaching presence (r = .392)](cognitive-presence-strongest-perceived-learning.md) — related
 - [Instructor presence did not raise self-reported social presence or perceived learning, contrary to a recent meta-analytic finding](instructor-presence-no-social-presence-effect.md) — related

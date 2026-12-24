@@ -141,6 +141,10 @@
         [
           "agent-enacted-conflict-shifts-design-thinking",
           "-"
+        ],
+        [
+          "diy-digital-learning-hits-wall",
+          "+"
         ]
       ]
     },
@@ -175,6 +179,30 @@
         [
           "teacher-support-benefits-conditional-on-autonomy-balance",
           "~"
+        ],
+        [
+          "guided-inquiry-outperforms-open-inquiry-review",
+          "+"
+        ],
+        [
+          "edt-benefits-low-prior-knowledge-learners",
+          "~"
+        ],
+        [
+          "subtle-teacher-guidance-not-imposition-enables-interdisciplinary-integration",
+          "~"
+        ],
+        [
+          "twelve-unanswered-conceptual-questions",
+          "+"
+        ],
+        [
+          "dialogic-teacher-support-cultivates-statistical-modeling-practice",
+          "+"
+        ],
+        [
+          "martial-arts-instruction-case-practice-discovery",
+          "+"
         ]
       ]
     },
@@ -237,6 +265,114 @@
         [
           "pf-greater-representation-flexibility-graphical",
           "+"
+        ],
+        [
+          "generating-solutions-beats-studying-peer-failures",
+          "~"
+        ],
+        [
+          "exp2-explicit-first-superior-similar-and-transfer",
+          "-"
+        ],
+        [
+          "no-posttest-differences-mvc-convergence",
+          "-"
+        ],
+        [
+          "di-ps-outperforms-ps-di-supplier-reasoning-criteria",
+          "-"
+        ],
+        [
+          "overall-problem-solving-performance-no-significant-difference",
+          "~"
+        ],
+        [
+          "pf-outperformed-di-variance-conceptual-transfer",
+          "+"
+        ],
+        [
+          "solution-rate-moderates-ps-i-benefits",
+          "~"
+        ],
+        [
+          "pf-effect-not-replicated-non-stem-research-methods",
+          "-"
+        ],
+        [
+          "micro-productive-failure-improves-isomorphic-procedural-problems",
+          "~"
+        ],
+        [
+          "input-timing-no-effect-knowledge-case-comparison",
+          "-"
+        ],
+        [
+          "pf-no-advantage-young-students-conceptual-knowledge",
+          "-"
+        ],
+        [
+          "exploration-first-versus-instruction-first-sequencing-mixed",
+          "~"
+        ],
+        [
+          "icc-greater-ratio-transfer",
+          "+"
+        ],
+        [
+          "telling-first-reduces-deep-structure-recall",
+          "+"
+        ],
+        [
+          "equal-word-problem-proficiency",
+          "~"
+        ],
+        [
+          "invention-vs-tell-and-practice-learning-performance",
+          "~"
+        ],
+        [
+          "procedural-knowledge-unaffected-by-order",
+          "~"
+        ],
+        [
+          "solve-before-instruct-better-conceptual-knowledge",
+          "+"
+        ],
+        [
+          "pf-beats-di-complex-systems-explanatory-knowledge",
+          "+"
+        ],
+        [
+          "ps-i-beats-i-ps-near-transfer-low-prior-knowledge",
+          "+"
+        ],
+        [
+          "exploration-first-transfer-mvc-reasoning",
+          "+"
+        ],
+        [
+          "instruction-order-no-effect-math-equivalence-second-grade",
+          "-"
+        ],
+        [
+          "ps-i-no-effect-conceptual-bayesian-replication",
+          "-"
+        ],
+        [
+          "i-ps-beats-ps-i-near-transfer-higher-prior-knowledge",
+          "-"
+        ],
+        [
+          "exp1-explicit-first-superior-similar-questions",
+          "-"
+        ],
+        [
+          "practice-problems-favor-ps-i-first-worksheets",
+          "~"
+        ],
+        [
+          "worked-example-preparation-higher-transfer-than-inventing",
+          "-"
         ]
       ]
     },
@@ -391,6 +527,34 @@
         [
           "audience-prior-knowledge-determines-information-density",
           "+"
+        ],
+        [
+          "high-prior-knowledge-learners-benefit-from-low-assistance",
+          "+"
+        ],
+        [
+          "expertise-reversal-redundancy-retention",
+          "+"
+        ],
+        [
+          "year6-auditory-only-transfer-advantage-magnetism",
+          "+"
+        ],
+        [
+          "no-expertise-reversal-context",
+          "-"
+        ],
+        [
+          "ivr-signaling-prior-knowledge-cognitive-load-interaction",
+          "+"
+        ],
+        [
+          "full-width-spaces-stronger-facilitation-low-proficiency-readers",
+          "~"
+        ],
+        [
+          "ivr-signaling-interaction-null-motivation-performance",
+          "-"
         ]
       ]
     },
@@ -409,6 +573,18 @@
         [
           "direct-instruction-lock-in-constrains-exploration",
           "~"
+        ],
+        [
+          "explicit-l2-grammar-instruction-superior-to-implicit",
+          "-"
+        ],
+        [
+          "tsi-maintenance-temporal-transfer",
+          "-"
+        ],
+        [
+          "structured-input-output-durable-gains",
+          "-"
         ]
       ]
     },
@@ -426,6 +602,22 @@
         ],
         [
           "itip-lacks-empirical-evidence-achievement",
+          "~"
+        ],
+        [
+          "kinder-meta-analysis-direct-instruction-special-needs",
+          "+"
+        ],
+        [
+          "di-music-literacy-significant-improvement-year7",
+          "~"
+        ],
+        [
+          "flexible-and-scripted-first-grade-interventions-both-effective",
+          "~"
+        ],
+        [
+          "fidelity-quality-null-associations-gains",
           "~"
         ]
       ]
@@ -521,6 +713,416 @@
         [
           "grammar-as-skill-is-a-conflation",
           "-"
+        ],
+        [
+          "instructed-learners-outperform-others-simple-rules",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "explicit-teaching-beats-implicit-for-pragmatic-routines",
+      "question": "Do second-language learners pick up polite routines such as refusals and apologies better when taught them explicitly?",
+      "members": [
+        [
+          "explicit-outperforms-implicit-refusal-instruction",
+          "+"
+        ],
+        [
+          "explicit-apology-instruction-improves-pragmatic-appropriateness",
+          "+"
+        ],
+        [
+          "implicit-refusal-instruction-significant-smaller-gain",
+          "~"
+        ],
+        [
+          "instruction-type-comparison-inconclusive-implicit-slight-edge",
+          "-"
+        ],
+        [
+          "explicit-instruction-thanking-outperforms-implicit-iranian-efl",
+          "+"
+        ],
+        [
+          "explicit-metapragmatic-instruction-improves-request-awareness",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "cvs-training-probe-improves-cvs-use",
+      "question": "Do children need to be told how to run a fair test, or will they learn to control variables by experimenting?",
+      "members": [
+        [
+          "cvs-training-produces-good-experimenters",
+          "+"
+        ],
+        [
+          "probes-alone-no-cvs-improvement",
+          "+"
+        ],
+        [
+          "control-of-variables-instruction-transfers-seven-months",
+          "+"
+        ],
+        [
+          "age-moderator-cvs-learning-effects",
+          "~"
+        ],
+        [
+          "cvs-explicit-teaching-no-advantage",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "student-centred-methods-outperform-teacher-centred",
+      "question": "Do guided inquiry and other student-centred methods raise achievement more than teacher-led instruction?",
+      "members": [
+        [
+          "inquiry-more-effective-than-direct-conceptual-knowledge",
+          "+"
+        ],
+        [
+          "guided-discovery-most-effective-physics-transfer",
+          "+"
+        ],
+        [
+          "gitm-beats-conventional-light-sound-waves",
+          "+"
+        ],
+        [
+          "structured-inquiry-higher-geometry-concept-understanding",
+          "+"
+        ],
+        [
+          "7e-model-higher-science-achievement-secondary",
+          "+"
+        ],
+        [
+          "guided-inquiry-prior-evidence-mixed",
+          "~"
+        ],
+        [
+          "pisa-curvilinear-inquiry-achievement",
+          "~"
+        ],
+        [
+          "play-based-learning-improves-outcomes",
+          "~"
+        ],
+        [
+          "correlational-studies-negative-inquiry-achievement-association",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "explicit-instruction-positive-effect-math-disabilities",
+      "question": "Does explicit, step-by-step teaching raise mathematics achievement for learners who struggle with it?",
+      "members": [
+        [
+          "direct-instruction-improves-math-achievement-learning-difficulties",
+          "+"
+        ],
+        [
+          "effective-intervention-characteristics-co-occurring",
+          "+"
+        ],
+        [
+          "early-explicit-intervention-math-disabilities-review",
+          "+"
+        ],
+        [
+          "fusion-greater-profusion-gains-large-effect",
+          "+"
+        ],
+        [
+          "fusion-no-significant-gains-en-cbm-sat10",
+          "-"
+        ],
+        [
+          "fusion-nonsignificant-distal-measure-effects",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "reading-strategy-instruction-improves-comprehension",
+      "question": "Does explicitly teaching reading strategies (modelled, practised and named) improve comprehension beyond reading practice alone, and how far does that hold in ordinary classrooms?",
+      "members": [
+        [
+          "explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension",
+          "+"
+        ],
+        [
+          "teacher-modeling-internalizes-reading-strategies",
+          "+"
+        ],
+        [
+          "explicit-instruction-highest-cognitive-strategy-use",
+          "+"
+        ],
+        [
+          "strategy-instruction-increases-metacognitive-strategy-use",
+          "+"
+        ],
+        [
+          "3-2-1-strategy-improves-efl-reading-comprehension",
+          "+"
+        ],
+        [
+          "no-strategy-effect-reading-achievement-nigerian-undergraduates",
+          "-"
+        ],
+        [
+          "strategy-instruction-improves-grade11-esl-reading-comprehension",
+          "+"
+        ],
+        [
+          "metacognitive-strategy-instruction-improves-esl-reading-comprehension",
+          "+"
+        ],
+        [
+          "l2-strategy-instruction-improves-english-reading-comprehension",
+          "+"
+        ],
+        [
+          "strategy-instruction-significant-prepost-gain-efl",
+          "~"
+        ],
+        [
+          "strategy-training-posttest-group-differences",
+          "~"
+        ],
+        [
+          "web-based-strategy-training-improved-hypertext-comprehension",
+          "+"
+        ],
+        [
+          "metacognitive-strategy-instruction-raises-efl-reading-posttest",
+          "+"
+        ],
+        [
+          "strategies-training-improves-literal-comprehension-efl",
+          "+"
+        ],
+        [
+          "reciprocal-teaching-improves-reading-comprehension",
+          "+"
+        ],
+        [
+          "strategy-effects-require-background-knowledge",
+          "~"
+        ],
+        [
+          "learning-strategies-instruction-no-comprehension-gains-ae",
+          "-"
+        ],
+        [
+          "rap-alone-no-significant-gain",
+          "-"
+        ],
+        [
+          "istart-no-effect-posttest-comprehension",
+          "-"
+        ],
+        [
+          "metacognitive-strategy-literary-books-posttest-reading-comprehension",
+          "+"
+        ],
+        [
+          "houtveen-grift-metacognitive-instruction-dutch-students",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "guidance-improves-inquiry-learning-outcomes",
+      "question": "Does adding guidance to inquiry improve what learners learn, and does the kind of guidance matter?",
+      "members": [
+        [
+          "hh-guidance-beats-ll-cvs-children",
+          "+"
+        ],
+        [
+          "guidance-improves-inquiry-performance-success",
+          "+"
+        ],
+        [
+          "guidance-improves-inquiry-learning-activities",
+          "+"
+        ],
+        [
+          "unscaffolded-problem-solving-exploratory-hypotheses-versus-failures",
+          "~"
+        ],
+        [
+          "mercury-case-hypothesis-discarding-limit",
+          "~"
+        ],
+        [
+          "teacher-guided-inquiry-larger-effects",
+          "+"
+        ],
+        [
+          "teacher-guided-inquiry-outperforms-student-led",
+          "+"
+        ],
+        [
+          "pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction",
+          "~"
+        ],
+        [
+          "mentored-inquiry-supports-transition-from-intuitive-to-formal-equation-reasoning",
+          "+"
+        ],
+        [
+          "guided-discovery-outperformed-both-extremes",
+          "+"
+        ],
+        [
+          "minimal-guidance-inquiry-inferior-explicit-instruction",
+          "+"
+        ],
+        [
+          "enhanced-discovery-beats-other-instruction",
+          "+"
+        ],
+        [
+          "guidance-advantage-recedes-with-high-prior-knowledge",
+          "~"
+        ],
+        [
+          "guided-inquiry-computational-model-overcomes-amplitude-misconception",
+          "~"
+        ],
+        [
+          "students-criticize-inquiry-worksheets-low-thinking",
+          "~"
+        ],
+        [
+          "minimal-guidance-less-effective-for-novices",
+          "+"
+        ],
+        [
+          "expertise-reversal-effect",
+          "~"
+        ],
+        [
+          "implicit-scaffolding-supports-immediate-exploration",
+          "~"
+        ],
+        [
+          "cscl-simulation-conceptual-change-cognitive-engagement",
+          "~"
+        ],
+        [
+          "inquiry-advance-organizer-improves-problem-solving",
+          "+"
+        ],
+        [
+          "stage-level-n-gain-inquiry-ao",
+          "+"
+        ],
+        [
+          "video-modeling-improves-inquiry-products-training",
+          "~"
+        ],
+        [
+          "significant-difference-among-inquiry-levels-2-3-4-process-skills",
+          "+"
+        ],
+        [
+          "guidance-moderates-digital-inquiry",
+          "~"
+        ],
+        [
+          "scaffolding-added-value-partly-supported",
+          "~"
+        ],
+        [
+          "prior-knowledge-moderates-scaffolding-effectiveness",
+          "~"
+        ],
+        [
+          "guided-inquiry-class-higher-physics-posttest-than-cubing",
+          "+"
+        ],
+        [
+          "student-led-inquiry-least-effective-instructional-element",
+          "+"
+        ],
+        [
+          "assimilators-gain-most-vr-guided-exploration",
+          "~"
+        ],
+        [
+          "inksurvey-sims-scaffolded-gains",
+          "+"
+        ],
+        [
+          "structuring-discovery-process-effects",
+          "~"
+        ],
+        [
+          "model-progression-complexity-boundary",
+          "~"
+        ],
+        [
+          "modelling-examples-no-effect-complex-diagnostic-strategy",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "explicit-communicative-pronunciation-instruction-works",
+      "question": "Does explicit second-language pronunciation instruction improve pronunciation, and does the gain carry into spontaneous speech?",
+      "members": [
+        [
+          "form-and-meaning-focus-beats-form-only",
+          "+"
+        ],
+        [
+          "instruction-plus-monitor-improves-pronunciation-accuracy",
+          "+"
+        ],
+        [
+          "spontaneous-speech-gains-smaller-than-reading",
+          "+"
+        ],
+        [
+          "both-instruction-types-beat-control-consonant-clusters",
+          "+"
+        ],
+        [
+          "phonics-prosody-course-improves-l2-pronunciation",
+          "+"
+        ],
+        [
+          "contrastive-stress-instruction-improves-comprehensibility",
+          "+"
+        ],
+        [
+          "phonetic-transcription-improves-word-stress-learning",
+          "+"
+        ],
+        [
+          "reduced-forms-instruction-improves-production",
+          "+"
+        ],
+        [
+          "aam-gains-not-maintained-routine-classroom",
+          "~"
+        ],
+        [
+          "lecture-based-pronunciation-teaching-no-significant-change-non-english-majors",
+          "-"
+        ],
+        [
+          "explicit-beats-implicit-consonant-cluster-instruction",
+          "+"
         ]
       ]
     }

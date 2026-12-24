@@ -43,8 +43,9 @@ Randomized controlled trial at a rural Georgia high school in which intervention
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Morphological Instruction Improves Vocabulary](morphological-instruction-improves-vocabulary.md) — the general claim this finding bears on, with the studies behind it
 - [ACT/SAT test preparation and coaching programs have positive effects on general academic achievement (high school), based on six studies averaging a +9 improvement index](actsat-prep-positive-effects-high-school-achievement.md) — a broader claim this one bears on
 - [Two computerized SAT coaching programs showed no statistically significant effect on SAT scores (McClain, 1999)](computerized-sat-coaching-no-effect-mcclain.md) — related
 - [Embedding test-taking strategies and ACT practice items in algebra improved practice ACT mathematics scores (McMann, 1994; effect size 0.34)](algebra-embedded-act-strategies-improve-math-mcmann.md) — related

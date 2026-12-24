@@ -43,8 +43,9 @@ Quasi-experimental comparison for the electrical energy topic; EC and CC receive
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In controlled studies from Turkish theses, students taught through context-based learning achieve more than control groups (g = 0.97)](cbl-positive-overall-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [NSP effects on motivation and learning are robust, largely unaffected by gender, grades, prior motivation/knowledge, teacher and school type](nsp-effects-robust-across-pupil-characteristics.md) — related
 - [Newspaper story problems foster transfer of learning, a core CBSE objective of overcoming inert knowledge](nsp-foster-transfer.md) — related
 - [Newspaper story problems raise pupils' motivation more than conventional textbook tasks, and the effect is sustainable at follow-up](nsp-raise-motivation-over-conventional-tasks.md) — related

@@ -41,6 +41,20 @@ HLM analysis of the earlier cluster-randomized trial (Connor et al., 2007a) repo
 
 > "Children in the ISI intervention classrooms demonstrated greater growth in reading comprehension (i.e., residualized changed) than did children in the control classrooms, on average. This difference represented about a two month difference in grade equivalent scores (effect size, d = .25)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does giving each child the kind and amount of reading instruction their assessment calls for improve their reading?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **5 distinct studies** (3 causal, 1 associational, 1 review), `q2`–`q3`, 2 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Connor Carol McDonald 2009](https://doi.org/10.1111/j.1467-8624.2008.01247.x) | q3 · causal · r2 | i1; i? | this claim; [The more precisely first graders received A2i-recommended amounts of TCM-CF and CM-MF inst](instruction-precision-predicts-literacy-growth.md) (supports) |
+| [Connor 2011](https://doi.org/10.1080/19345747.2010.510179) | q3 · causal · r2 | i3; i2 | [The precision with which students received the A2i recommended amounts of instruction (sma](dfr-predicts-word-reading.md) (supports) |
+| [Connor 2022](https://doi.org/10.1037/edu0000758) | q2 · associational · r2 | i? | [Teachers' time spent using A2i predicted students' word reading gains, with about 0.1 GE p](a2i-teacher-usage-predicts-gains.md) (supports) |
+| [Vaughn 2010](https://doi.org/10.1002/pits.20481) | q2 · review · r2 | i? | [Individualized and standardized intervention approaches showed no statistically significan](individualized-versus-standardized-no-significant-difference.md) (counts against) |
+| [Vaughn Sharon 2011](https://doi.org/10.1177/001440291107700401) | q3 · causal · r2 | i? | [Individualized and standardized Tier 3 reading treatments did not differ significantly on ](individualized-versus-standardized-reading-intervention-no-difference.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

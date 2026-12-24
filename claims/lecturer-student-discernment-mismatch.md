@@ -44,8 +44,9 @@ Conclusion drawn from the comparative analysis of lecturer and student descripti
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Expert and novice literary readers share basic meaning-making processes but differ in depth of knowledge and conception of the interpretive task](expert-novice-literary-reading-differences.md) — the general claim this finding bears on, with the studies behind it
 - [An alarming 43% of first-year astronomy undergraduates focused on non-disciplinary things in presented representations](first-year-non-disciplinary-discernment-43-percent.md) — related
 - [Analysis of 137 participants' descriptions of a galaxy simulation yielded five qualitatively different categories of disciplinary discernment](five-categories-disciplinary-discernment.md) — related
 - [The more disciplinary knowledge participants have, the less non-disciplinary discernment they reported](less-non-disciplinary-discernment-with-education-level.md) — a narrower finding that bears on this claim

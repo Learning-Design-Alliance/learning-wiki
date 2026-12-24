@@ -14,7 +14,7 @@ grain_size: lesson
 # Just-in-Time Teaching Feedback Loop
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 23 claims (13 for, 10 mixed) · 17 studies (6 causal, 6 design, 3 review, 2 qualitative), `q1`–`q3` · 1 of 17 report an effect size · 23 claims rest on one study
+> **Evidence** · 24 claims (14 for, 10 mixed) · 21 studies (6 causal, 6 design, 4 review, 3 quant-synthesis, 2 qualitative), `q1`–`q4` · 4 of 21 report an effect size · 23 claims rest on one study
 
 ## Description and scope
 
@@ -84,6 +84,14 @@ Ask for three facts when the brief omits them: **what the learners can already s
 | Coverage pressure leaves little room to change the plan after reading responses | Plan a flexible slot, and expect some instructors to see a tension between coverage and depth | [Some instructors saw coverage against depth](../claims/some-instructors-not-goal-iteration-breadth-depth-tension.md) [~W] |
 | `advanced` learners or `workplace` training with limited time for review | Fewer questions, fewer scaffolds, and re-answer only items that were difficult | untested proposal |
 
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do students in Just-in-Time Teaching courses learn more, or fail less often, than in the usual course?* [Studies cited in a medical physics teaching report link just-in-time teaching to larger cognitive gains than traditional teaching, and to lower failure and attrition rates](../claims/jitt-improves-gains-decreases-failure-attrition.md) [+W]
+- *Do questions answered before class raise later scores?* [Both preclass (g = 0.186) and postclass (g = 0.536) quizzes enhance learning, with postclass quizzes more effective; benefits increase with treatment duration.](../claims/postclass-quizzes-and-longer-duration-larger-gains.md) [+M]
+- *Does using assessment evidence during instruction raise achievement compared with the usual teaching?* [Assessment for learning improves achievement](../claims/assessment-for-learning-improves-achievement.md) [+M]
+
 ## Elements and limits
 
 Core elements: [Pre-Class Preparation](../elements/pre-class-preparation.md), [Just-in-Time Information](../elements/just-in-time-information.md), [Addressing Student Misconceptions](../elements/addressing-student-misconceptions.md) and [Reassessment](../elements/reassessment.md). Supporting elements: [In-Class Activities](../elements/in-class-activities.md), [Individual Response](../elements/individual-response.md), [Submission](../elements/submission.md), [Provide Feedback](../elements/provide-feedback.md), [ConcepTest](../elements/conceptest.md) and [Formative Assessment](../elements/formative-assessment.md). Principles the loop draws on: [Feedback Loops](../principles/feedback-loops.md), [Responsive Teaching](../principles/responsive-teaching.md), [Assessment for Learning](../principles/assessment-for-learning.md), [Flipped Learning](../principles/flipped-learning.md) and [Active Learning](../principles/active-learning.md).
@@ -99,7 +107,7 @@ This pattern is scoped to a lesson-level cycle that needs an instructor who can 
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [The authors conclude that students in Just-in-Time Teaching courses better understand Newton's Third Law after instruction than students in traditional lecture courses](../claims/jitt-better-newtons-third-law-understanding.md) [+M]
+- [The authors conclude that students in Just-in-Time Teaching courses better understand Newton's Third Law after instruction than students in traditional lecture courses](../claims/jitt-newtons-third-law-question-gains.md) [+M]
 - [Pre-service teachers' mean grade rose from 6.93 to 7.54 of 10 in a flipped STEM course using an online formative assessment interface, with no comparison-group result reported](../claims/formative-assessment-interface-increased-pst-performance.md) [+W]
 - [Instructional changes from automated feedback emerge with delay, peaking in week 3 of the five-week course](../claims/feedback-effects-emerge-by-week-three.md) [~M]
 - [In 23 interviews, students generally said the digital tutor supported their learning](../claims/qualitative-interviews-support-learning-support.md) [+W]

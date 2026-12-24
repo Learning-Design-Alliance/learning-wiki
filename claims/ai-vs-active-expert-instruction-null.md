@@ -43,8 +43,9 @@ Exploratory subgroup of the meta-analysis including two studies (Fazlollahi et a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [ITS significantly outperform large-group human instruction, individual computer-based instruction, and textbooks or workbooks, but not small-group or individual human tutoring](its-beats-large-group-cbi-textbooks-not-human-tutoring.md) — the general claim this finding bears on, with the studies behind it
 - [AI-assisted surgical training outperforms passive or non-AI training conditions (SMD = 0.94, 95% CI 0.30 to 1.59), an exploratory finding](ai-vs-passive-non-ai-comparators-positive.md) — related
 - [AI tutoring yields a small, statistically significant improvement in expert-rated OSATS scores versus expert instruction, with low certainty](ai-tutoring-small-osats-advantage-low-certainty.md) — reports the opposite
 - [The effect of AI-assisted surgical training differs significantly by comparator type in an exploratory subgroup test (χ² = 4.51, df = 1, P = 0.03)](comparator-type-subgroup-interaction.md) — related

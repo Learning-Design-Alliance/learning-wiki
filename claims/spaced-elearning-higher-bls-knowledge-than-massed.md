@@ -43,8 +43,9 @@ Quasi-experimental two-group study of 106 first-year nursing students; intervent
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Spaced online education yields a small advantage in knowledge retention over massed education at follow-up](spaced-online-education-knowledge-retention-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Student satisfaction with the online BLS course did not differ between spaced and massed learning groups](no-satisfaction-difference-spaced-massed-bls.md) — related
 - [Spacing mathematics practice across weeks raised Year 7 students' test scores a month later and made their score predictions more accurate than massed practice](spaced-math-practice-raises-scores-and-calibration.md) — related
 - [Mass and spaced learning groups show no significant difference in time taken to complete the 1-month test strip](no-difference-test-strip-time-mass-vs-spaced.md) — related

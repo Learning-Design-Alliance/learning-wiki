@@ -43,8 +43,9 @@ Recognition task with 24 matched and 16 mismatched pairs per painting; ANCOVA co
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Presenting related material contiguously in space and time yields large learning benefits](contiguity-spatial-temporal-large-learning-benefits.md) — the general claim this finding bears on, with the studies behind it
 - [The effects of LDI structure on recall and recognition of linkages are fully mediated by fixation times on the referred-to picture elements](fixation-times-fully-mediate-ldi-linkage-memory.md) — related
 - [Audio explanations with an LDI integrated structure lead to longer fixation times on referred-to picture elements during interpretation phases than LDI separated structures](ldi-integrated-longer-fixations-interpretation.md) — related
 - [Time to first fixation of referred-to picture elements during interpretation phases is shorter with an LDI integrated than an LDI separated audio structure](ldi-integrated-faster-first-fixation.md) — related

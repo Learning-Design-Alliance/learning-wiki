@@ -42,6 +42,18 @@ T tests on school-level Maryland School Assessment gain scores (proficient plus 
 
 > "t tests comparing cumulative gains in test scores between students in SWPBIS and comparison schools indicate no difference for third-grade math and reading or fifth-grade reading, although the improvement in scores tended to be greater for SWPBIS schools than for comparison schools"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does a school-wide or class-wide behaviour programme raise reading and mathematics scores?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 quant-synthesis), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Catherine P. Bradshaw 2010](https://doi.org/10.1177/1098300709334798) | q3 · causal · r2 | i? | this claim |
+| [Ryoo 2018](https://doi.org/10.1002/pits.22134) | q2 · causal · r2 | i? | [SW-PBIS implementation showed no statistically significant longitudinal effects on element](swpbis-no-significant-academic-achievement-effects-minnesota.md) (supports) |
+| What Works Clearinghouse 2023 | q2 · quant-synthesis · r1 | i0 | [Good Behavior Game shows uncertain effects on literacy achievement, with a pooled effect s](gbg-uncertain-literacy-effects.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

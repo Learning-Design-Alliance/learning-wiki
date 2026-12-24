@@ -62,8 +62,9 @@ Simple-slopes probing of the same regression interaction showed effort self-talk
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-talk interventions improve performance on tasks, mostly in sport, by a medium amount on average](self-talk-improves-learning-and-performance.md) — the general claim this finding bears on, with the studies behind it
 - [The ability versus no self-talk contrast showed no benefit for mathematics performance at any level of competence beliefs](ability-self-talk-no-math-benefit.md) — related
 - [The competence-belief component measures' interactions with the effort self-talk contrasts remained significant when analyzed separately](competence-belief-moderation-robust-without-aggregation.md) — a narrower finding that bears on this claim
 - [Effort self-talk, compared to ability self-talk, benefited the mathematics performance of children with negative competence beliefs](effort-over-ability-self-talk-negative-beliefs.md) — related

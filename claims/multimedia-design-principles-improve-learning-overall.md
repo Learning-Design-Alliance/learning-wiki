@@ -117,8 +117,8 @@ In two offerings of a physics seminar (32 and 17 students), the authors compared
 | [Zeitlhofer et al. 2026](https://doi.org/10.1007/s10212-026-01176-0) | q3 · causal · r2 | i2 · medium to large effects on moves, η2 = .38, .11 and .06 | [Pretraining principle: in a review of five experiments, pre-lessons on names, locations, a](pretraining-principle-mayer-2008.md) (supports) |
 | [Jiang et al. 2026](https://doi.org/10.3389/fpsyg.2026.1692135) | q2 · causal · r1 | i? | [Pretraining principle: in a review of five experiments, pre-lessons on names, locations, a](pretraining-principle-mayer-2008.md) (supports) |
 | [Sweller 1988](https://doi.org/10.1207/s15516709cog1202_4) | q3 · causal · r? | i? | [Cognitive Overload Degrades Learning](cognitive-overload-degrades-learning.md) (supports) |
-| [Ginns 2006](https://doi.org/10.1016/j.learninstruc.2006.10.001) | q3 · quant-synthesis · r2 | i2 | [The learning benefit of increasing integration is substantially larger for high element in](element-interactivity-moderates-contiguity-effect.md) (qualifies) |
-| [Guzmán & Zambrano 2024](https://doi.org/10.3390/educsci14091035) | q3 · causal · r2 | i1 · small effect of integration with low interactivity tasks at the delayed test, partial eta squared = 0.05 | [The learning benefit of increasing integration is substantially larger for high element in](element-interactivity-moderates-contiguity-effect.md) (qualifies) |
+| [Ginns 2006](https://doi.org/10.1016/j.learninstruc.2006.10.001) | q3 · quant-synthesis · r2 | i2 | [A meta-analysis finds integration helps more with high than low element interactivity mate](element-interactivity-moderates-contiguity-effect.md) (qualifies) |
+| [Guzmán & Zambrano 2024](https://doi.org/10.3390/educsci14091035) | q3 · causal · r2 | i1 · small effect of integration with low interactivity tasks at the delayed test, partial eta squared = 0.05 | [A meta-analysis finds integration helps more with high than low element interactivity mate](element-interactivity-moderates-contiguity-effect.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -127,13 +127,13 @@ Two later studies outside the reviews found less. A preregistered experiment tha
 
 ## Related Claims
 - [Multimedia design interventions yield small average improvements in cognitive load management (g = 0.22), with personalisation and modality showing the largest effects](design-principles-improve-cognitive-load-management.md) — a narrower finding that bears on this claim
-- [Signaling Improves Learning](signaling-improves-learning.md) — a narrower finding that bears on this claim
+- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](signaling-improves-learning.md) — a narrower finding that bears on this claim
 - [Cognitive Overload Degrades Learning](cognitive-overload-degrades-learning.md) — related
 - [2D pedagogical agents tended to be more effective than 3D agents (g+ = 0.38 vs. g+ = 0.11), as predicted by the redundancy effect and the coherence principle](2d-agents-tend-more-effective-than-3d.md) — related
 - [Pretraining principle: in a review of five experiments, pre-lessons on names, locations, and characteristics of key components improved transfer](pretraining-principle-mayer-2008.md) — a narrower finding that bears on this claim
 - [Design principle effects are larger in system-paced and in complex media, and learner prior knowledge was not a significant moderator (p = 0.14)](design-principle-effects-moderated-by-pacing-and-complexity.md) — related
-- [The learning benefit of increasing integration is substantially larger for high element interactivity (complex) materials than for low element interactivity materials](element-interactivity-moderates-contiguity-effect.md) — a narrower finding that bears on this claim
-- [Clear Structure Improves Learning](clear-structure-improves-learning.md) — a narrower finding that bears on this claim
+- [A meta-analysis finds integration helps more with high than low element interactivity materials, but one classroom experiment found a benefit only for low interactivity tasks](element-interactivity-moderates-contiguity-effect.md) — a narrower finding that bears on this claim
+- [Signals that mark how a material is organised give a small average learning gain in multimedia lessons, while in text they mainly change what is recalled and not how much](clear-structure-improves-learning.md) — a narrower finding that bears on this claim
 - [Learning with multimedia pedagogical agents is more effective than learning without these agents, with a small overall effect (g+ = 0.20)](pedagogical-agents-small-overall-learning-benefit.md) — a narrower finding that bears on this claim
 - [CTML multimedia design principles show much smaller effects on quiz performance in an authentic physics classroom than in Mayer's laboratory studies](ctml-principles-muted-effects-physics-classroom.md) — a narrower finding that bears on this claim
 - [Signaling and segmenting principles positively affected learning in roughly two-thirds or more of reviewed studies](signaling-segmenting-positive-effects.md) — a systematic review counting results by principle

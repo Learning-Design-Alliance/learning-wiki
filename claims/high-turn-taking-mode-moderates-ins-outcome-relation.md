@@ -62,6 +62,6 @@ Author interpretation of the mode moderator: "High turn-taking frequency might m
 ## Related Claims
 - [Interactive engagement requires both partners' utterances to be primarily constructive and a sufficient degree of turn taking](interactive-requires-constructive-turn-taking.md) — a broader claim this one bears on
 - [Students' relative frequencies of interactive, constructive, and active utterances during collaborative PF correlated positively with their conceptual knowledge posttest scores](relative-utterance-frequencies-conceptual-knowledge.md) — related
-- [In ABSI-taught lessons, student turn-taking frequency is high (71%) while in conventionally taught lessons it is low (14%), with the teacher dominant in the control group](absi-raises-student-dialogue-share.md) — related
+- [In ABSI-taught lessons, student turn-taking frequency is high (71%) while in conventionally taught lessons it is low (14%), with the teacher dominant in the control group](absi-conclusion-success-practice.md) — related
 - [Interpersonal neural synchronization during teaching-learning interaction is positively correlated with learning outcomes (r = 0.444)](ins-positive-correlation-learning-outcomes-meta-analysis.md) — related
 - [Interaction style moderates the INS-learning-outcome relationship: significant for face-to-face teaching, not for non-face-to-face teaching](interaction-style-moderates-ins-outcome-relation.md) — related

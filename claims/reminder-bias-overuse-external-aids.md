@@ -64,13 +64,14 @@ The review reports correlational evidence across multiple studies (Gilbert et al
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do learners rely on external aids more, or less, than their own performance warrants?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (1 review, 1 causal, 1 theoretical), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do learners rely on external aids more, or less, than their own performance warrants?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (2 causal, 1 review, 1 theoretical), `q2`–`q3`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Yufei Guo & Qun Ye 2026](https://doi.org/10.1057/s41599-026-06621-5) | q2 · review · r? | i? | this claim |
 | [Ceri Ngai and Sam J. Gilbert 2026](https://doi.org/10.1186/s41235-026-00714-0) | q2 / q3 · causal · r? | i1; i? | [In Experiment 1, participants in both groups were significantly biased towards excessive r](excessive-reminder-bias-both-groups-exp1.md) (supports); [People less confident in their memory used more reminders than their performance justified](confidence-predicts-offloading-no-feedback-only.md) (supports) |
 | [Lin J and Al-Hada NM 2026](https://doi.org/10.3389/fpsyg.2026.1906070) | q2 · theoretical · r3 | i? | [Review reports a developmental shift in cognitive offloading: children under-use external ](developmental-shift-cognitive-offloading.md) (qualifies) |
+| [Lea Fröscher 2022](https://doi.org/10.1186/s41235-022-00416-3) | q3 · causal · r3 | i2 | [Participants still offload more than optimal under loss framing](reminder-bias-persists-under-loss-framing.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

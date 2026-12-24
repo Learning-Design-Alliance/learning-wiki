@@ -43,8 +43,9 @@ In the achievement path model of the cluster-randomized trial, the intervention 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Assessment for learning improves achievement](assessment-for-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [A formative assessment intervention made students perceive their teacher's feedback as more useful than in the control condition](fa-intervention-increases-perceived-usefulness-of-feedback.md) — related
 - [Practitioner-implemented Fusion produced a statistically significant positive effect on the proximal ProFusion mathematics measure in a quasi-experimental study](fusion-practitioner-implementation-significant-profusion-effect.md) — related
 - [Assigning schools to use RM-CC5 as their core Grade 5 mathematics curriculum for a full year did not significantly change state assessment achievement compared with business-as-usual schools](rm-cc5-core-curriculum-null-achievement-effect.md) — related

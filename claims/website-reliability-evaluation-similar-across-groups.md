@@ -44,8 +44,9 @@ Qualitative analysis of the Inquiry Stage website-evaluation task, in which stud
 
 ## Discussion
 
-
 ## Related Claims
+
+- [An analytical strategy training program embedded in a digital literacy course improved university students' performance on online search and evaluation tasks, though to varying extent.](analytical-strategy-training-improves-online-reading-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Scaffolded and unscaffolded groups showed few differences in knowledge of flu symptoms, home resources and self-care medicines during the Inquiry Stage](few-group-differences-inquiry-stage-knowledge.md) — related
 - [Scaffolded student teachers were more effective in searching for information for their presentation, while the unscaffolded group had difficulties finding relevant information](scaffolding-improves-information-seeking-in-collaborative-inquiry.md) — related
 - [Self- and peer-assessment showed no big differences between groups, though the scaffolded group was rated higher on its inquiry process and its decision-making argumentation](self-peer-assessment-inquiry-process-scaffolded-advantage.md) — related

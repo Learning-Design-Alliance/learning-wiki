@@ -41,7 +41,8 @@ The WWC's mathematics achievement synthesis combines the Steele et al. (2017) tr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching students in a language they understand benefits both language learning and broader learning](cl-teaching-in-language-students-understand-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Literacy benefits of dual language programs did not extend to the English learner subsample in the strongest study](dual-language-literacy-null-for-english-learners.md) — related
 - [Dual language programs showed uncertain effects on science achievement](dual-language-programs-uncertain-science-effects.md) — related

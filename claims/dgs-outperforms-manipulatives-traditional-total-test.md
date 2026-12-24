@@ -43,8 +43,9 @@ Gül Kaleli Yılmaz. (2015). The Effect of Dynamic Geometry Software and Physica
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students whose teachers were trained to teach geometry with dynamic geometry software scored higher on a geometry test than students of teachers given equal training without technology, with a larger effect in regular-level classes](dg-approach-raises-student-geometry-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [All three instruction groups (DGS, manipulatives, traditional) significantly increased their transformational geometry achievement from pre-test to post-test](all-groups-significant-tg-gains-pre-post.md) — related
 - [In the construction section, DGS and manipulatives instruction were equally effective and both significantly outperformed traditional instruction](construction-dgs-equals-manipulatives-beat-traditional.md) — related
 - [DGS instruction was most effective for recognizing transformations and stating their features, where it beat both manipulatives and traditional instruction](dgs-best-recognition-features-sections.md) — related

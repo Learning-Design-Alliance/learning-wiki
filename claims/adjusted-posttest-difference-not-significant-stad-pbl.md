@@ -47,6 +47,8 @@ Baseline-adjusted multiple linear regression with posttest score as dependent va
 Problems in the article itself, found on checking this page against it: The printed adjusted means (68.75 and 63.73) differ by 5.02, but the group coefficient from the same model is printed as B = 4.04; the article does not explain the mismatch.
 
 ## Related Claims
+
+- [The advantage of simulation games shrinks or reverses when the comparison group learns via active instructional methods](active-comparison-instruction-reverses-simulation-game-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Both Edu-Board Game-Assisted STAD and ice-cream-stick-assisted PBL produced substantial pretest-to-posttest improvement in Grade IV mathematical problem solving](both-active-conditions-substantial-lcm-gcf-gains.md) — related
 - [The experimental group achieved a significantly higher normalized gain than the PBL comparison group, with a large standardized difference](n-gain-significantly-higher-edu-board-game-stad.md) — related
 - [The two intact classes differed significantly in pretest mathematical problem-solving performance, favoring the experimental group](baseline-difference-intact-classes-lcm-gcf.md) — related

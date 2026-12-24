@@ -46,6 +46,8 @@ The article's abstract reports the evaluation outcome: the prototype "is easy to
 Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
+
+- [Students rated a user-centred redesign prototype of a university information system about 6 points more usable than the current system, though still below the acceptable level](ucd-redesign-significant-sus-improvement-ais.md) — the general claim this finding bears on, with the studies behind it
 - [Users preferred the VuFind discovery layer interface over the classic catalogue](vufind-preferred-over-classic-catalogue.md) — related
 - [Expert review of a library website before user testing led to clearer menu labels, a home link placed first and the same menu on every page](ucd-lis-site-iterative-redesign.md) — related
 - [Usability tests with ten UNLV students found the library website was not as conducive to discovery of resources and services as hoped](unlv-student-usability-tests-site-hindered-discovery.md) — related

@@ -171,21 +171,38 @@ def merge(keep: str, fold: str, apply: bool) -> str:
         fm = pid.add_alias(fm, a)
     kp.write_text("---\n" + fm + rest, encoding="utf-8")
     fp.unlink()
+    return f"folded {fold} into {keep}: +{moved} evidence entr{'y' if moved == 1 else 'ies'}"
+
+
+def relink(pairs: list) -> None:
+    """Point every link at the pages the folds went into, in one pass over the wiki for the whole list: a pass per
+    pair took 25 seconds each at 150,000 pages (2026-12-24)."""
+    keeps = {k for k, _ in pairs}
     with tempfile.NamedTemporaryFile("w", suffix=".tsv", delete=False) as t:
-        t.write(f"claims/{fold}.md\tclaims/{keep}.md\n")
+        t.writelines(f"claims/{fold}.md\tclaims/{keep}.md\n" for keep, fold in pairs)
     subprocess.run([sys.executable, str(Path(__file__).parent / "update_links_for_renames.py"),
                     "--map", t.name, "--apply"], cwd=WIKI_ROOT, check=True, capture_output=True)
+    # A contract view names its claims by slug, and the fixture test fails on one that has no page.
+    to = {fold: keep for keep, fold in pairs}
+    slug = re.compile(r"(?<![\w-])(" + "|".join(map(re.escape, sorted(to, key=len, reverse=True))) + r")(?![\w-])")
+    for y in (WIKI_ROOT / "eval" / "contracts").glob("*.yaml"):
+        text = y.read_text(encoding="utf-8")
+        new = slug.sub(lambda m: to[m.group(1)], text)
+        if new != text:
+            y.write_text(new, encoding="utf-8")
     # <keep>'s own links to <fold> are now links to itself; drop them. A page that
     # linked both now lists <keep> twice; keep the first bullet.
-    text = kp.read_text(encoding="utf-8")
-    kp.write_text("\n".join(l for l in text.split("\n")
-                            if not (l.startswith("- [") and f"]({keep}.md)" in l)), encoding="utf-8")
+    for keep in keeps:
+        kp = WIKI_ROOT / "claims" / f"{keep}.md"
+        text = kp.read_text(encoding="utf-8")
+        kp.write_text("\n".join(l for l in text.split("\n")
+                                if not (l.startswith("- [") and f"]({keep}.md)" in l)), encoding="utf-8")
     for page in (WIKI_ROOT / "claims").glob("*.md"):
         lines = page.read_text(encoding="utf-8").split("\n")
         seen, out, dup = set(), [], False
         for l in lines:
-            m = re.match(r"^- \[[^\]]*\]\(([^)]+)\)", l)
-            if m and m.group(1) == f"{keep}.md":
+            m = re.match(r"^- \[[^\]]*\]\(([^)]+)\.md\)", l)
+            if m and m.group(1) in keeps:
                 if m.group(1) in seen:
                     dup = True
                     continue
@@ -193,7 +210,6 @@ def merge(keep: str, fold: str, apply: bool) -> str:
             out.append(l)
         if dup:
             page.write_text("\n".join(out), encoding="utf-8")
-    return f"folded {fold} into {keep}: +{moved} evidence entr{'y' if moved == 1 else 'ies'}"
 
 
 def main() -> None:
@@ -208,7 +224,11 @@ def main() -> None:
                   if l.strip() and not l.startswith("#")]
     for keep, fold in pairs:
         print(merge(keep.strip(), fold.strip(), args.apply))
-    if args.apply and pairs:
+    # A pair an interrupted run already folded is relinked too, which is a no-op where it had finished.
+    done = [(k.strip(), f.strip()) for k, f in pairs if (WIKI_ROOT / "claims" / f"{k.strip()}.md").exists()
+            and not (WIKI_ROOT / "claims" / f"{f.strip()}.md").exists()]
+    if args.apply and done:
+        relink(done)
         for step in (["sync_evidence_codes.py", "--apply"], ["add_evidence_summary.py", "--apply"],
                      ["fix_dead_anchors.py", "--apply"], ["build_indexes.py"]):
             subprocess.run([sys.executable, str(Path(__file__).parent / step[0]), *step[1:]],

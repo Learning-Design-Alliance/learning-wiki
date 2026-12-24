@@ -24,7 +24,7 @@ sources:
 # Transfer of Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 43 claims (28 for, 14 mixed, 1 against) · 59 studies (30 causal, 11 review, 7 quant-synthesis, 5 theoretical, 3 qualitative, 2 associational, 1 design), `q1`–`q4` · 15 of 59 report an effect size · 35 claims rest on one study
+> **Evidence** · 46 claims (30 for, 15 mixed, 1 against) · 62 studies (30 causal, 14 review, 7 quant-synthesis, 5 theoretical, 3 qualitative, 2 associational, 1 design), `q1`–`q4` · 15 of 62 report an effect size · 38 claims rest on one study
 
 ## Conditional relationship
 
@@ -60,7 +60,7 @@ The three facts that most change the decision:
 
 | If the brief says… | Then change… | Basis |
 |---|---|---|
-| Learners are `novice` on this task, or the task is high in element interactivity | Secure the taught case first with worked examples and guided practice; start with two cases, not four; practise parts briefly before integrating; delay mixing until each type has been introduced | [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](../claims/part-task-practice-reduces-load-for-novices.md) [~M] (load, not transfer); [interleaving](../claims/interleaving-improves-inductive-learning.md) [~M] (claim page notes novel material can reverse the benefit) |
+| Learners are `novice` on this task, or the task is high in element interactivity | Secure the taught case first with worked examples and guided practice; start with two cases, not four; practise parts briefly before integrating; delay mixing until each type has been introduced | [Learners new to a complex task tend to rate its load or complexity lower when they study its parts before the whole, with mixed results on tests](../claims/part-task-practice-reduces-load-for-novices.md) [~M] (load, not transfer); [interleaving](../claims/interleaving-improves-inductive-learning.md) [~M] (claim page notes novel material can reverse the benefit) |
 | Learners are `advanced`, or already solve the taught case unaided | Skip the early stage; give unprompted varied and far cases with selective feedback, and ask learners to generate their own cases | [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](../claims/expertise-reversal-effect.md) [~M] (review of cognitive-load studies; not about transfer designs) |
 | Learners are `child` (primary age) | Use concrete, familiar surface forms; give the comparison prompt every time and state the principle yourself; keep to two cases per session | untested; the case-comparison and retrieval-transfer evidence here is mostly with undergraduates |
 | Learners are `adult` or professionals | Take the late-stage cases from their own work; ask them to bring one; check that their workplace offers the cases and equipment to use the skill | [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W] (interviews with neurosurgical nurses; perceived, not measured) |
@@ -108,8 +108,12 @@ Taken together: comparing provided cases, mixing confusable types, retrieval on 
 
 ## The evidence by question
 
-- *Does instruction that raises near transfer also raise far transfer to a different domain or form?* [Learning techniques have much smaller effects on deep learning and far transfer than on surface learning and near transfer](../claims/learning-techniques-smaller-effects-on-deep-learning-and-far-transfer.md) [~M]
+- *Does instruction that raises near transfer also raise far transfer to a different domain or form?* [Learning techniques have smaller average effects on deep than on surface outcomes, and somewhat smaller effects on far than on near transfer](../claims/learning-techniques-smaller-effects-on-deep-learning-and-far-transfer.md) [~M]
 - *Does learning across varied contexts or varied tasks of a type, rather than repeating one, produce transfer to new cases?* [Encoding variability across varied example contexts produces decontextualization supporting transfer (review reports DiVesta and Peverly)](../claims/encoding-variability-decontextualization-transfer.md) [+W]
+- *Do learners apply what they learned to a new problem on their own, or only when prompted?* [In Gick and Holyoak's radiation-problem studies, most trained participants did not transfer a solution without a hint, but virtually all solved the problem once told to use the earlier one](../claims/hinted-analogical-transfer-spontaneous-failure.md) [+M]
+- *Does training general mental abilities (working memory, attention, brain games) improve untrained skills or schoolwork?* [Cognitive training produces no far-transfer effect once publication bias and control-group type are corrected for](../claims/cognitive-training-far-transfer-null.md) [~M]
+- *Do clinical skills practised on a simulator carry over to real patients?* [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](../claims/simulation-training-translates-laparoscopic-skills-to-or.md) [+M]
+- *Does comparing analogous cases improve transfer more than studying cases one at a time?* [Comparing cases side by side improves learning and transfer by a moderate average amount, though in one algebra study it raised procedural knowledge and flexibility but not conceptual knowledge](../claims/comparing-contrasting-cases-improves-learning.md) [+S]
 
 ## Further evidence, not yet read against this model
 
@@ -149,7 +153,7 @@ Recall of the taught items, near transfer, far transfer, delayed transfer and us
 
 - [The training-by-content interaction did not differ between fact and skill test questions, which the authors read as some transfer between skill and fact learning](../claims/no-three-way-interaction-test-question-type-transfer.md) [~W]
 - [Transfer of test-enhanced learning is greatest across test formats, to application and inference questions, to medical diagnosis problems, and to mediator and related word cues](../claims/transfer-greatest-test-formats-application-inference-medical-mediator-cues.md) [+W]
-- [Learning techniques have much smaller effects on deep learning and far transfer than on surface learning and near transfer](../claims/learning-techniques-smaller-effects-on-deep-learning-and-far-transfer.md) [~M]
+- [Learning techniques have smaller average effects on deep than on surface outcomes, and somewhat smaller effects on far than on near transfer](../claims/learning-techniques-smaller-effects-on-deep-learning-and-far-transfer.md) [~M]
 - [Variation-theory-based teaching significantly improves students' alternation of points of view on novel, untaught societal issues (transfer), with smaller effects than on the taught task](../claims/variation-theory-transfer-novel-issues.md) [+W]
 - [Structure-emphasizing example sets, using varied cover stories across problem types, lead students to categorize problems by structure rather than surface features](../claims/structure-emphasizing-cover-stories-categorization.md) [+W]
 - [A review of approximately 80 studies found cognitive training teaching both discrimination and generalization effective for inductive reasoning and problem-solving transfer](../claims/cognitive-training-discrimination-generalization-review.md) [+W]

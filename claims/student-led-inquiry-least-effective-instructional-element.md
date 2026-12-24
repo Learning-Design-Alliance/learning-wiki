@@ -43,8 +43,9 @@ The commentary reports, citing Forbes et al. (2020), an analysis of PISA 2015 in
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Guidance during inquiry learning improves post-inquiry learning outcomes (d = 0.50)](guidance-improves-inquiry-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [A review of PISA 2015 analyses reports that science scores rise with inquiry activities only up to a point and most where inquiry goes with direct instruction, but in six English-speaking countries the overall relation was negative](pisa-curvilinear-inquiry-achievement.md) — related
 - [Correlational studies using large international datasets find negative associations between inquiry-based investigation involvement and science achievement](correlational-studies-negative-inquiry-achievement-association.md) — possibly the same claim (merge candidate)
 - [Guided inquiry was positively associated with science achievement in all 16 PISA 2015 regions where it was applied](guided-inquiry-positive-all-regions.md) — reports the opposite

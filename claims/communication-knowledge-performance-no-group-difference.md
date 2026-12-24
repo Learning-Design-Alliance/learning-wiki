@@ -82,8 +82,9 @@ Within-group paired comparisons (N=64) revealed "significant improvements in com
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Virtual simulations and real persons show no significant difference in enhancing communication skills](vs-rp-no-difference-communication-skills.md) — the general claim this finding bears on, with the studies behind it
 - [AI-powered VRS produced higher sepsis care knowledge than human-controlled VRS in nursing students](ai-vrs-higher-sepsis-care-knowledge.md) — related
 - [Human-controlled VRS produced significantly higher self-efficacy in interprofessional communication than AI-powered VRS](human-vrs-higher-communication-self-efficacy.md) — related
 - [VR-based nurse-physician team training led to communication performance similar to live simulation, with similar gains in interprofessional attitudes](vr-noninferior-live-simulation-team-communication.md) — related

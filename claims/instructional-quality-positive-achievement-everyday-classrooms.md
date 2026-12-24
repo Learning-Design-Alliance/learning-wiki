@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Perceived instructional quality (classroom management, cognitive activation, student support) is positively associated with mathematics post-test achievement in everyday classrooms
-description: Perceived instructional quality (classroom management, cognitive activation, student support) is positively associated with mathematics post-test achievement in everyday classrooms
+title: "Students who rated classroom management, cognitive activation or student support higher scored higher in mathematics, but between classes the association was not significant for classroom management"
+description: "Students who rated classroom management, cognitive activation or student support higher scored higher in mathematics, but between classes the association was not significant for classroom management"
 id: instructional-quality-positive-achievement-everyday-classrooms
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 2
 ---
 
-# Perceived instructional quality (classroom management, cognitive activation, student support) is positively associated with mathematics post-test achievement in everyday classrooms
+# Students who rated classroom management, cognitive activation or student support higher scored higher in mathematics, but between classes the association was not significant for classroom management
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
@@ -41,8 +41,9 @@ Student-level results of two-level path Models 1.1–1.3 (N = 1,627 students, 72
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom structure interventions produce significant positive average effects on achievement and engagement and reduce disengagement, with a non-significant effect on competence beliefs](classroom-structure-intervention-average-effects.md) — the general claim this finding bears on, with the studies behind it
 - [In everyday German eighth-grade mathematics classrooms, more frequent everyday digital tool use is associated with lower post-test mathematics achievement, controlling for prior achievement](everyday-digital-tool-use-negative-achievement-association.md) — related
 - [At the class level, instructional quality does not significantly moderate the relationship between digital tool use frequency and mathematics achievement](no-class-level-moderation-instructional-quality-digital-tool-use.md) — related
 - [At the class level, everyday digital tool use frequency is not positively correlated with instructional quality, providing no support for the instructional quality enhancement mechanism (M1)](no-class-level-digital-tool-use-instructional-quality-correlation.md) — related

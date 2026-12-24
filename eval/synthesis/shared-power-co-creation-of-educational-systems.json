@@ -17,6 +17,18 @@
         [
           "active-community-engagement-over-passive-feedback",
           "+"
+        ],
+        [
+          "student-consultation-embeds-unwitting-manipulation",
+          "+"
+        ],
+        [
+          "exclusive-governance-produces-ignored-policies",
+          "+"
+        ],
+        [
+          "seernet-initiatives-buy-in-not-ownership",
+          "+"
         ]
       ]
     },
@@ -46,6 +58,54 @@
         ],
         [
           "inclusive-innovation-implementation-barriers",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "collaboration-buy-in-student-leadership",
+      "question": "Do people brought into design and decisions say it gives them voice, ownership and leadership?",
+      "members": [
+        [
+          "centering-teacher-of-color-voice-distributed-leadership",
+          "+"
+        ],
+        [
+          "cgpt-co-creation-enhances-student-agency-ownership",
+          "+"
+        ],
+        [
+          "ownership-tailoring-facilitates-cascade",
+          "+"
+        ],
+        [
+          "dialogic-leadership-democratic-decision-making",
+          "+"
+        ],
+        [
+          "seernet-initiatives-buy-in-not-ownership",
+          "~"
+        ],
+        [
+          "student-consultation-embeds-unwitting-manipulation",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "pd-student-change-question-differences",
+      "question": "Do the people who co-design a change judge that it made things better, and do those outside the design group agree?",
+      "members": [
+        [
+          "inclusive-innovation-solutions-perceived-met-outcomes",
+          "+"
+        ],
+        [
+          "teachers-positive-perception-codesign-ai-materials",
+          "+"
+        ],
+        [
+          "pd-discrepancy-negative-for-rest-of-class",
           "~"
         ]
       ]

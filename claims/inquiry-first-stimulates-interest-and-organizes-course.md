@@ -51,7 +51,7 @@ This is the author's experiential claim in the WHAT NEXT? section, offered witho
 
 ## Related Claims
 - [Advance organizers aided learning in a 1980 meta-analysis, but activating prior topic knowledge did not improve primary pupils' text comprehension in one experiment](activation-improves-learning.md) — related
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — related
 - [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](discussion-promotes-more-active-thought-than-lecture.md) — related
 - [One instructor reported that students' pre-reading annotations in VPEN showed him their prior knowledge and preparation and helped him plan the lecture](prereading-annotations-inform-instructor.md) — a narrower finding that bears on this claim
 - [Surgeons at a small workshop reported that problem-based presentation formats such as Cry for help and My worst experience promoted interaction, prior-knowledge recall and creative problem solving](problem-based-presentation-axes-promote-interaction.md) — related

@@ -44,8 +44,9 @@ Paired-samples t-test on correctly executed steps in the same within-subjects st
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](physical-experience-enhances-science-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Replacing one week of a physical biology lab with an accurate computer simulation raises posttest scores by about 1.59 SD over a control lab in undergraduate enzyme-kinetics instruction](simulation-week-raises-biology-lab-posttest-1-59-sd.md) — related
 - [Scores rose after virtual lab simulations for blood typing, with reported motivation benefits and technical and language barriers](virtual-labs-improve-blood-typing-knowledge-motivation.md) — related
 - [Placing the simulation week after the physical experiment week (E-to-S) shows a slightly larger posttest effect (d = 1.46) than simulation first (S-to-E, d = 1.11), a small 0.35 difference of uncertain meaning](simulation-order-e-to-s-slightly-larger-effect.md) — related

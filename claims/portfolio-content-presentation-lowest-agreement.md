@@ -43,8 +43,9 @@ Category-level ICC analysis of the four evaluators' scores for the two portfolio
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mathematics portfolio total-score rater reliability improved to moderately high levels in 1992-93, particularly in Grade 8](vermont-math-total-score-reliability-1993.md) — the general claim this finding bears on, with the studies behind it
 - [Evaluators agreed more with each other when scoring preclinical endodontic work with an analytic rubric than with a numeric rating scale](analytic-rubric-higher-inter-evaluator-agreement-endodontics.md) — related
 - [Using an analytic rubric lowers students' overall portfolio scores compared with a numeric rating scale](analytic-rubric-lowers-overall-scores.md) — related
 - [Inter-rater agreement among pre-service teachers is low regardless of grading approach or essay quality](low-inter-rater-agreement-preservice-grading.md) — a broader claim this one bears on

@@ -62,8 +62,9 @@ Overview of the Gevarter et al. (2013) review of 28 single-subject studies compa
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Aided versus unaided AAC does not statistically moderate AAC effects, though exclusive aided AAC descriptively yields the largest estimates](aided-vs-unaided-aac-no-significant-difference.md) — the general claim this finding bears on, with the studies behind it
 - [Aided AAC systems show advantages over manual signs for acquiring requests, and motor imitation and matching skills predict manual sign acquisition](aided-systems-advantage-over-manual-signs.md) — related
 - [Individuals with developmental disabilities tend to prefer speech-generating devices over picture exchange and manual signs, with substantial individual differences](sgd-preference-over-pe-and-manual-signs.md) — related
 - [PECS and speech-generating devices produced larger effects than other picture-based AAC systems, which nonetheless showed small effects](pecs-sgd-larger-than-other-picture-based-systems.md) — reports the opposite

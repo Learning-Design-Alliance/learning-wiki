@@ -47,4 +47,4 @@ Best evidence synthesis across seven studies comparing presence versus absence o
 ## Related Claims
 - [No significant difference between observing an expert model and a self-model on students' motor skill learning in PE (moderate evidence)](expert-versus-self-model-no-difference-pe.md) — related
 - [Observational learning is more effective than no observational learning for students' motor skill learning in physical education (strong evidence)](observational-learning-improves-pe-motor-skills.md) — related
-- [Self Talk Improves Learning And Performance](self-talk-improves-learning-and-performance.md) — related
+- [Self-talk interventions improve performance on tasks, mostly in sport, by a medium amount on average](self-talk-improves-learning-and-performance.md) — related

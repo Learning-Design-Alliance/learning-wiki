@@ -65,5 +65,7 @@ In the experimental group, grammar, intelligibility, fluency and task achievemen
 Problems in the article itself, found on checking this page against it: Table 8 pairs F values with Sig. values that look like those of the test for equal variances, not of the t-test: the printed post-test means and SDs (81.65, 12.97, 20 students; 72.83, 14.70, 24 students) give t of about 2.1, not p = .93. The conclusion also says Second Life surpasses classroom lessons, against its own reported result.
 
 ## Related Claims
+
+- [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [The experimental group gained substantially in speaking scores from pre-test to post-test](experimental-group-pre-post-speaking-gain.md) — possibly the same claim (merge candidate)
 - [Control group showed only slight speaking gains from pre-test to post-test](control-group-slight-speaking-gain.md) — related

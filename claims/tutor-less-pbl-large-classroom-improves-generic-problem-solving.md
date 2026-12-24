@@ -62,8 +62,9 @@ Blinded marking of the three control courses' tests by a single independent mark
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL is more effective than lecture-based learning for problem-solving and self-learning skills in undergraduate medical education](pbl-superior-problem-solving-self-learning.md) — the general claim this finding bears on, with the studies behind it
 - [The two PISA-based generic problem-solving tests were of equal difficulty, as beginning-of-term scores on test 1 versus test 2 did not differ significantly](parallel-pisa-problem-solving-tests-equal-difficulty.md) — related
 - [Problem-based learning tends to help students apply and explain knowledge more than lectures do, while its effect on basic knowledge ranges from none or negative to positive across studies](pbl-null-basic-knowledge-positive-transfer.md) — a broader claim this one bears on
 - [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](pbl-overall-effect-modest-large-heterogeneity.md) — a broader claim this one bears on

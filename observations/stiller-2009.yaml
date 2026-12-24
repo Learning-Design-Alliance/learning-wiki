@@ -1,0 +1,879 @@
+# Stiller, Freitag, Zinnbauer & Freitag (2009): text modality and pacing in a
+# picture lesson on the eye. One online 2 x 2 experiment, 110 university students.
+#
+# The text layer runs the columns of Table 4 together ("51.5328.4068.0625.46"):
+# each value has two decimals, so they separate without doubt into mean and SD for
+# system paced visual, system paced auditory, learner paced visual and learner
+# paced auditory text. The quotes keep the run-together form. "hp 2" in the quotes
+# is partial eta squared.
+#
+# Post-hoc t tests are recorded as `measure_type: other` with the statistic only,
+# because the article prints no standardised effect for them. Group sizes are the
+# random-assignment counts it prints (29, 28, 25, 28); the sample of each two-group
+# test is the sum of its two groups and agrees with its degrees of freedom.
+
+schema_version: 2
+
+study:
+  key: stiller-2009
+  citation: 'Stiller, K. D., Freitag, A., Zinnbauer, P., & Freitag, C. (2009). How pacing of multimedia
+    instructions can influence modality effects: A case of superiority of visual texts. Australasian Journal
+    of Educational Technology, 25(2), 184-203.'
+  doi: 10.14742/ajet.1149
+  design:
+    family: randomized-controlled-trial
+    design_detail: 'Online experiment, 2 x 2 between subjects: text modality (visual or auditory) by pacing
+      (system or learner). Participants were randomly assigned to one of four groups after a prior knowledge
+      test. Eight students were left out of the analysis (seven with a perfect prior knowledge score,
+      one with zero on the performance tests). Groups did not differ in prior knowledge, which was dropped
+      as a covariate because regression slopes were unequal. Post-hoc modality tests are one sided.'
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: modality-effect-moderated-by-pacing
+    bearing: supports
+    anchor: stiller-et-al-2009
+  - claim: spoken-versus-signaled-written-null
+    bearing: qualifies
+    anchor: stiller-et-al-2009
+  - claim: voice-media-outperform-picture-text-overall
+    bearing: qualifies
+    anchor: stiller-et-al-2009
+
+evidence_base:
+  unit: participants
+  size:
+    value: 110
+    unit: participants
+  additional_sizes:
+    - value: 118
+      unit: participants
+      note: students who participated, before eight were left out
+  population:
+    description: Students of German universities (60 TU Dortmund, 35 University of Regensburg, 15 other),
+      most studying psychology or pedagogical subjects; 84 female, 26 male; mean semester 4.4 (SD = 2.9).
+      Mean prior knowledge score 40.23 of 100.
+    age_or_stage: University students
+    age:
+      unit: years
+      mean: 23.2
+      sd: 3.5
+  context:
+    setting: Taken over the web, unsupervised; a lesson on the structure of the human eye (812 words,
+      twelve parts), about 7 minutes, then up to 30 minutes of tests; the whole took about 21 minutes
+      on average
+  arms:
+    - id: system-visual
+      description: On-screen text, system paced. Each part of the picture was highlighted while its text
+        was shown; duration equal to the matching spoken text.
+      size:
+        value: 29
+        unit: participants
+      elements:
+        - term: visual (on-screen) text with static picture
+          anchors:
+            - principles/modality
+        - term: 'system pacing: units followed one another without a break'
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+    - id: system-auditory
+      description: Spoken text (about 119 words per minute), system paced; the same highlighting.
+      size:
+        value: 28
+        unit: participants
+      elements:
+        - term: auditory text with static picture
+          anchors:
+            - principles/modality
+        - term: 'system pacing: units followed one another without a break'
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+    - id: learner-visual
+      description: On-screen text, learner paced; the same highlighting.
+      size:
+        value: 25
+        unit: participants
+      elements:
+        - term: visual (on-screen) text with static picture
+          anchors:
+            - principles/modality
+        - term: 'learner pacing: the learner chose when the next unit was presented'
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+    - id: learner-auditory
+      description: Spoken text, learner paced, replay allowed; the same highlighting.
+      size:
+        value: 28
+        unit: participants
+      elements:
+        - term: auditory text with static picture
+          anchors:
+            - principles/modality
+        - term: 'learner pacing: the learner chose when the next unit was presented'
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+
+comparisons:
+  - id: pacing-by-modality
+    kind: other
+    index_arm:
+      - system-auditory
+      - learner-visual
+    reference_arm:
+      - system-visual
+      - learner-auditory
+    contrast:
+      method: 2 x 2 interaction
+      note: No weights are printed
+    description: Whether the difference between spoken and written text depends on pacing.
+  - id: auditory-vs-visual
+    kind: between-groups
+    index_arm:
+      - system-auditory
+      - learner-auditory
+    reference_arm:
+      - system-visual
+      - learner-visual
+    description: Main effect of text modality over both pacings.
+  - id: learner-vs-system-pacing
+    kind: between-groups
+    index_arm:
+      - learner-visual
+      - learner-auditory
+    reference_arm:
+      - system-visual
+      - system-auditory
+    description: Main effect of pacing over both text modalities.
+  - id: modality-system-paced
+    kind: between-groups
+    index_arm: system-auditory
+    reference_arm: system-visual
+    description: Spoken against written text, system paced.
+  - id: modality-learner-paced
+    kind: between-groups
+    index_arm: learner-auditory
+    reference_arm: learner-visual
+    description: Spoken against written text, learner paced.
+  - id: pacing-visual-text
+    kind: between-groups
+    index_arm: learner-visual
+    reference_arm: system-visual
+    description: Learner against system pacing, written text only.
+
+observations:
+  - id: labelling-pacing-by-modality
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: pacing-by-modality
+    outcome:
+      construct: Labelling parts of a picture
+      source_language: labelling pictures
+      measure: 'Labelling task: naming nine marked parts on the picture of the eye used in the lesson'
+      scale: share of items correct, normed to 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: performance test straight after the lesson
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.05
+      statistic: F(1,106) = 5.71
+      p_value: <= .05
+      model: 2 x 2 between-subjects ANOVA, text modality by pacing
+      descriptives: 'System paced: visual M = 51.53 (SD 28.40), auditory M = 68.06 (SD 25.46). Learner
+        paced: visual M = 74.22 (SD 20.72), auditory M = 67.46 (SD 26.22)'
+      interpretation: Spoken text ahead with system pacing, no reliable difference with learner pacing
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Labelling pictures 5.14* .05 1.00 .01 5.71* .05
+    source_location: Table 3
+  - id: correct-details-pacing-by-modality
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: pacing-by-modality
+    outcome:
+      construct: Structural knowledge, relevant elements listed
+      source_language: 'Verbal structure: correct details'
+      measure: Listing in order the seven eye structures a visual stimulus passes
+      scale: share of items correct, normed to 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: performance test straight after the lesson
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.05
+      statistic: F(1,106) = 5.93
+      p_value: <= .05
+      model: 2 x 2 between-subjects ANOVA, text modality by pacing
+      descriptives: 'System paced: visual M = 51.72 (SD 27.11), auditory M = 65.82 (SD 22.11). Learner
+        paced: visual M = 66.29 (SD 18.84), auditory M = 56.12 (SD 33.20)'
+      interpretation: Spoken text ahead with system pacing; written text tended to be ahead with learner
+        pacing
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: 'Verbal structure: correct details .24 .00 .16 .00 5.93* .05'
+    source_location: Table 3
+  - id: retention-pacing-by-modality
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: pacing-by-modality
+    outcome:
+      construct: Verbal retention
+      source_language: Verbal retention
+      measure: Five open questions on the lesson, coded into six items
+      scale: share of items correct, normed to 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: performance test straight after the lesson
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.02
+      statistic: F(1,106) = 1.90
+      model: 2 x 2 between-subjects ANOVA, text modality by pacing
+      descriptives: 'System paced: visual M = 35.06 (SD 26.48), auditory M = 45.83 (SD 29.87). Learner
+        paced: visual M = 55.33 (SD 27.52), auditory M = 50.89 (SD 31.29)'
+      interpretation: Not significant
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Verbal retention 5.28* .05 .33 .00 1.90 .02
+    source_location: Table 3
+  - id: transfer-pacing-by-modality
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: pacing-by-modality
+    outcome:
+      construct: Transfer
+      source_language: transfer performance
+      measure: Listing possible reasons for one eye seeing badly; 16 accepted reasons coded into nine
+        items (alpha .30)
+      scale: share of items correct, normed to 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: performance test straight after the lesson
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.0
+      statistic: F(1,106) = .36
+      model: 2 x 2 between-subjects ANOVA, text modality by pacing
+      descriptives: 'System paced: visual M = 17.67 (SD 10.31), auditory M = 20.98 (SD 10.65). Learner
+        paced: visual M = 20.75 (SD 10.00), auditory M = 21.65 (SD 10.96)'
+      interpretation: Not significant
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Transfer .87 .01 1.10 .01 .36 .00
+    source_location: Table 3
+  - id: labelling-modality-system-paced
+    sample:
+      value: 57
+      unit: participants
+    comparison_ref: modality-system-paced
+    outcome:
+      construct: Labelling parts of a picture
+      source_language: labelling pictures
+      measure: 'Labelling task: naming nine marked parts on the picture of the eye used in the lesson'
+      scale: share of items correct, normed to 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: performance test straight after the lesson
+    result:
+      measure_type: other
+      statistic: t(55) = 2.31
+      p_value: <= .01, one sided
+      descriptives: auditory M = 68.06 (SD 25.46), visual M = 51.53 (SD 28.40)
+      interpretation: Spoken text better
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The article prints no standardised effect size for this post-hoc test.
+    source_quote: a clear modality effect with system paced ... presentations was revealed (post-hoc t-test;
+      t(55) = 2.31, p ≤ .01, one sided)
+    source_location: Results, p. 198
+  - id: labelling-modality-learner-paced
+    sample:
+      value: 53
+      unit: participants
+    comparison_ref: modality-learner-paced
+    outcome:
+      construct: Labelling parts of a picture
+      source_language: labelling pictures
+      measure: 'Labelling task: naming nine marked parts on the picture of the eye used in the lesson'
+      scale: share of items correct, normed to 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: performance test straight after the lesson
+    result:
+      measure_type: other
+      statistic: t(51) = -1.03
+      p_value: '> .15, one sided'
+      descriptives: auditory M = 67.46 (SD 26.22), visual M = 74.22 (SD 20.72)
+      interpretation: No reliable difference
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The article prints no standardised effect size for this post-hoc test.
+    source_quote: with learner paced presentations, modality effect vanished (post-hoc t-test; t(51) =
+      - ... 1.03, p > .15, one sided)
+    source_location: Results, p. 198
+  - id: correct-details-modality-system-paced
+    sample:
+      value: 57
+      unit: participants
+    comparison_ref: modality-system-paced
+    outcome:
+      construct: Structural knowledge, relevant elements listed
+      source_language: 'Verbal structure: correct details'
+      measure: Listing in order the seven eye structures a visual stimulus passes
+      scale: share of items correct, normed to 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: performance test straight after the lesson
+    result:
+      measure_type: other
+      statistic: Welch t(53.53) = 2.15
+      p_value: <= .02, one sided
+      descriptives: auditory M = 65.82 (SD 22.11), visual M = 51.72 (SD 27.11)
+      interpretation: Spoken text better
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The article prints no standardised effect size for this post-hoc test.
+    source_quote: a modality effect occurred with system paced ... presentations (post-hoc Welch test;
+      t(53.53) = 2.15, p ≤ .02, one sided)
+    source_location: Results, p. 197
+  - id: correct-details-modality-learner-paced
+    sample:
+      value: 53
+      unit: participants
+    comparison_ref: modality-learner-paced
+    outcome:
+      construct: Structural knowledge, relevant elements listed
+      source_language: 'Verbal structure: correct details'
+      measure: Listing in order the seven eye structures a visual stimulus passes
+      scale: share of items correct, normed to 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: performance test straight after the lesson
+    result:
+      measure_type: other
+      statistic: Welch t(43.61) = -1.39
+      p_value: <= .09, one sided
+      descriptives: auditory M = 56.12 (SD 33.20), visual M = 66.29 (SD 18.84)
+      interpretation: Written text ahead, short of significance; the article says the effect "seems to
+        invert"
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The article prints no standardised effect size for this post-hoc test.
+    source_quote: In the learner paced conditions, the effect seems to invert (post-hoc Welch test; ...
+      t(43.61) = -1.39, p ≤ .09, one sided)
+    source_location: Results, p. 197
+  - id: labelling-pacing-visual-text
+    sample:
+      value: 54
+      unit: participants
+    comparison_ref: pacing-visual-text
+    outcome:
+      construct: Labelling parts of a picture
+      source_language: labelling pictures
+      measure: 'Labelling task: naming nine marked parts on the picture of the eye used in the lesson'
+      scale: share of items correct, normed to 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: performance test straight after the lesson
+    result:
+      measure_type: other
+      statistic: Welch t(50.70) = 3.38
+      p_value: < .001, one sided
+      descriptives: learner paced M = 74.22 (SD 20.72), system paced M = 51.53 (SD 28.40)
+      interpretation: Learner pacing better with written text; with spoken text pacing made no difference,
+        t(54) = -.09, ns
+    moderators:
+      reported:
+        - variable: Text modality
+          relationship: Pacing helped with written text and not with spoken text
+          source_quote: for auditory ... texts, pacing did not affect labelling performance (post-hoc
+            t-test; t(54) = -.09, ns)
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The article prints no standardised effect size for this post-hoc test.
+    source_quote: learner pacing only fostered the labelling of pictures when visual texts were used in
+      ... instructions (post-hoc Welch test; t(50.70) = 3.38, p < .001, one sided)
+    source_location: Results, p. 198
+  - id: retention-pacing-main
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: learner-vs-system-pacing
+    outcome:
+      construct: Verbal retention
+      source_language: Verbal retention
+      measure: Five open questions on the lesson, coded into six items
+      scale: share of items correct, normed to 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: performance test straight after the lesson
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.05
+      statistic: F(1,106) = 5.28
+      p_value: <= .05
+      model: 2 x 2 between-subjects ANOVA, text modality by pacing
+      descriptives: 'System paced: visual M = 35.06 (SD 26.48), auditory M = 45.83 (SD 29.87). Learner
+        paced: visual M = 55.33 (SD 27.52), auditory M = 50.89 (SD 31.29)'
+      interpretation: Learner pacing better; the article says this is mainly due to the written-text groups
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Verbal retention 5.28* .05 .33 .00 1.90 .02
+    source_location: Table 3
+  - id: superfluous-details-pacing-main
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: learner-vs-system-pacing
+    outcome:
+      construct: Structural knowledge, irrelevant elements listed
+      source_language: superfluous details
+      measure: Elements listed in the structure task that are not among the correct answers
+      scale: count of elements
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: performance test straight after the lesson
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.06
+      statistic: F(1,106) = 6.42
+      p_value: <= .01
+      model: 2 x 2 between-subjects ANOVA, text modality by pacing
+      descriptives: 'System paced: visual M = .83 (SD .80), auditory M = .75 (SD .89). Learner paced:
+        visual M = .48 (SD .51), auditory M = .36 (SD .78)'
+      interpretation: Fewer irrelevant elements listed with learner pacing
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: 'Verbal structure: superfluous details 6.42** .06 .47 .00 .02 .00'
+    source_location: Table 3
+  - id: extraneous-load-pacing-main
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: learner-vs-system-pacing
+    outcome:
+      construct: Extraneous cognitive load
+      source_language: extraneous load
+      measure: 'One rating: how pleasant or bothersome the presentation format was'
+      scale: 7-point rating, 7 = very bothersome
+      direction: lower-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: rating straight after the lesson, before the performance test
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.06
+      statistic: F(1,106) = 6.43
+      p_value: <= .01
+      model: 2 x 2 between-subjects ANOVA, text modality by pacing
+      descriptives: 'System paced: visual M = 3.48 (SD 1.38), auditory M = 3.29 (SD 1.41). Learner paced:
+        visual M = 2.84 (SD 1.14), auditory M = 2.68 (SD 1.19)'
+      interpretation: Lower load with learner pacing; text modality and the interaction had no significant
+        effect on any load rating
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Extraneous load 6.43** .06 .53 .00 .01 .00
+    source_location: Table 3
+  - id: labelling-modality-main
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: auditory-vs-visual
+    outcome:
+      construct: Labelling parts of a picture
+      source_language: labelling pictures
+      measure: 'Labelling task: naming nine marked parts on the picture of the eye used in the lesson'
+      scale: share of items correct, normed to 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: performance test straight after the lesson
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.01
+      statistic: F(1,106) = 1.00
+      model: 2 x 2 between-subjects ANOVA, text modality by pacing
+      descriptives: 'System paced: visual M = 51.53 (SD 28.40), auditory M = 68.06 (SD 25.46). Learner
+        paced: visual M = 74.22 (SD 20.72), auditory M = 67.46 (SD 26.22)'
+      interpretation: Not significant; text modality had no significant main effect on any performance
+        measure
+    moderators:
+      reported:
+        - variable: Pacing (system or learner)
+          relationship: The modality effect appeared with system pacing and vanished or tended to reverse
+            with learner pacing
+          source_quote: modality effects on performance were moderated by pacing.
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Labelling pictures 5.14* .05 1.00 .01 5.71* .05
+    source_location: Table 3
+  - id: transfer-modality-main
+    sample:
+      value: 110
+      unit: participants
+    comparison_ref: auditory-vs-visual
+    outcome:
+      construct: Transfer
+      source_language: transfer performance
+      measure: Listing possible reasons for one eye seeing badly; 16 accepted reasons coded into nine
+        items (alpha .30)
+      scale: share of items correct, normed to 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: performance test straight after the lesson
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.01
+      statistic: F(1,106) = 1.10
+      model: 2 x 2 between-subjects ANOVA, text modality by pacing
+      descriptives: 'System paced: visual M = 17.67 (SD 10.31), auditory M = 20.98 (SD 10.65). Learner
+        paced: visual M = 20.75 (SD 10.00), auditory M = 21.65 (SD 10.96)'
+      interpretation: Not significant; pacing had no significant effect on transfer either, F(1,106) =
+        .87
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Both pacing and text modality had no significant effects on transfer performance ...
+      Transfer .87 .01 1.10 .01 .36 .00
+    source_location: Results, p. 198, and Table 3
+  - id: study-time-modality-learner-paced
+    sample:
+      value: 53
+      unit: participants
+    comparison_ref: modality-learner-paced
+    outcome:
+      construct: Study time
+      source_language: study time
+      measure: Time needed for the presentation, registered by the computer
+      scale: minutes and seconds
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the lesson
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.39
+      statistic: t(51) = -5.76
+      p_value: < .001
+      descriptives: visual M = 5:49 (SD 1:34), auditory M = 8:22 (SD 1:38), minutes and seconds
+      interpretation: Learners setting their own pace finished faster with written than with spoken text
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: students learned significantly faster with visual than with auditory text (see Table
+      4; ... post-hoc t-test; t(51) = -5.76, p < .001, hp 2 = .39)
+    source_location: Results, p. 198
+  - id: study-time-modality-system-paced
+    sample:
+      value: 57
+      unit: participants
+    comparison_ref: modality-system-paced
+    outcome:
+      construct: Study time
+      source_language: study time
+      measure: Time needed for the presentation, registered by the computer
+      scale: minutes and seconds
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the lesson
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.15
+      statistic: t(55) = -3.17
+      p_value: < .003
+      descriptives: visual M = 7:09 (SD 0:13), auditory M = 7:20 (SD 0:13), minutes and seconds
+      interpretation: A small difference the article puts down to web transfer rate; the presentations
+        were set to equal length
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: t-test; t(55) = -3.17, p < .003, hp 2 = .15)
+    source_location: Results, p. 198
+  - id: labelling-mean-system-visual
+    sample:
+      value: 29
+      unit: participants
+    arm_ref: system-visual
+    outcome:
+      construct: Labelling parts of a picture
+      source_language: labelling pictures
+      measure: 'Labelling task: naming nine marked parts on the picture of the eye used in the lesson'
+      scale: share of items correct, normed to 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: performance test straight after the lesson
+    result:
+      measure_type: mean
+      estimate: 51.53
+      unit: percent of labels correct
+      sd: 28.4
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Labelling pictures 51.5328.4068.0625.4674.2220.7267.4626.22
+    source_location: 'Table 4, columns: system paced visual, system paced auditory, learner paced visual,
+      learner paced auditory (M, SD each)'
+  - id: labelling-mean-system-auditory
+    sample:
+      value: 28
+      unit: participants
+    arm_ref: system-auditory
+    outcome:
+      construct: Labelling parts of a picture
+      source_language: labelling pictures
+      measure: 'Labelling task: naming nine marked parts on the picture of the eye used in the lesson'
+      scale: share of items correct, normed to 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: performance test straight after the lesson
+    result:
+      measure_type: mean
+      estimate: 68.06
+      unit: percent of labels correct
+      sd: 25.46
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Labelling pictures 51.5328.4068.0625.4674.2220.7267.4626.22
+    source_location: 'Table 4, columns: system paced visual, system paced auditory, learner paced visual,
+      learner paced auditory (M, SD each)'
+  - id: labelling-mean-learner-visual
+    sample:
+      value: 25
+      unit: participants
+    arm_ref: learner-visual
+    outcome:
+      construct: Labelling parts of a picture
+      source_language: labelling pictures
+      measure: 'Labelling task: naming nine marked parts on the picture of the eye used in the lesson'
+      scale: share of items correct, normed to 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: performance test straight after the lesson
+    result:
+      measure_type: mean
+      estimate: 74.22
+      unit: percent of labels correct
+      sd: 20.72
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Labelling pictures 51.5328.4068.0625.4674.2220.7267.4626.22
+    source_location: 'Table 4, columns: system paced visual, system paced auditory, learner paced visual,
+      learner paced auditory (M, SD each)'
+  - id: labelling-mean-learner-auditory
+    sample:
+      value: 28
+      unit: participants
+    arm_ref: learner-auditory
+    outcome:
+      construct: Labelling parts of a picture
+      source_language: labelling pictures
+      measure: 'Labelling task: naming nine marked parts on the picture of the eye used in the lesson'
+      scale: share of items correct, normed to 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: performance test straight after the lesson
+    result:
+      measure_type: mean
+      estimate: 67.46
+      unit: percent of labels correct
+      sd: 26.22
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Labelling pictures 51.5328.4068.0625.4674.2220.7267.4626.22
+    source_location: 'Table 4, columns: system paced visual, system paced auditory, learner paced visual,
+      learner paced auditory (M, SD each)'
+
+not_yet_extracted:
+  - Overall and intrinsic cognitive load (no significant effects)
+  - 'Post-hoc pacing tests for correct details: written text t(49.40) = 2.32, spoken text t(47.01) = -1.29'
+  - Scale reliabilities and rater correlations in Table 2
+  - Pacing by modality interaction on study time, F(1,106) = 30.20, partial eta squared .22

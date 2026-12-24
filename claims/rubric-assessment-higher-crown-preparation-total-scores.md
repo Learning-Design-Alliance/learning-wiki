@@ -43,8 +43,9 @@ Randomized controlled trial of 90 fourth-year dental students randomized 1:1 to 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-assessing against a rubric improved the quality of student work in two non-randomised studies, one of which also found more stress and performance-avoidance](rubrics-improve-student-work.md) — the general claim this finding bears on, with the studies behind it
 - [Rubric group scored significantly higher on every individual crown preparation parameter post-training](rubric-group-higher-all-individual-crown-parameters.md) — a narrower finding that bears on this claim
 - [Both groups improved from baseline, with substantially greater gains in the rubric group](rubric-group-greater-pre-post-gains-crown-preparation.md) — related
 - [PUC-FC students scored highest on all three practical skill examinations (full crown preparation, pit and fissure sealing, intraoral suture)](puc-fc-skill-exam-advantage.md) — related

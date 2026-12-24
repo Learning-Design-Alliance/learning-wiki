@@ -44,8 +44,11 @@ Qualitative cross-case analysis of facilitator contact and uptake across partici
 
 ## Discussion
 
-
 ## Related Claims
+
+- [People trained to pass on MECC training feel readier to deliver it when it fits their role and strategic goals, and are less motivated by goals imposed on them](preparedness-role-goals-mecc-cascade.md) — the general claim this finding bears on, with the studies behind it
+
+- [In a review of therapist training studies, training that addressed only the therapist improved rated skill in some studies but left trainees below proficiency](behavior-change-requires-all-sc-levels-active-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Care homes with stable leadership and staffing trained significantly more learners than unstable homes during a train-the-trainer end of life care programme](care-home-stability-associated-with-training-uptake.md) — related
 - [Training uptake was greater when teaching could be integrated with trainers' everyday working patterns and when trainers had ring-fenced time](workflow-integrated-teaching-greater-engagement.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — a broader claim this one bears on

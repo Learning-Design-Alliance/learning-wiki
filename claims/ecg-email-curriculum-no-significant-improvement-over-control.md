@@ -43,8 +43,9 @@ Multi-institutional randomized controlled trial over 6 months at three academic 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Spaced online education yields a small advantage in knowledge retention over massed education at follow-up](spaced-online-education-knowledge-retention-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [The effect of the ECG email curriculum on test performance varied significantly by number of cardiology rotations, benefiting cardiology-naive learners most](ecg-curriculum-benefit-varies-by-cardiology-rotations.md) — related
 - [All intervention-group posttest completers reported they would recommend the ECG email curriculum and reported learning from it](ecg-email-curriculum-high-satisfaction.md) — related
 - [Baseline interest in cardiology and self-reported ECG confidence did not correlate with ECG test improvement](interest-and-confidence-not-correlated-with-improvement.md) — related

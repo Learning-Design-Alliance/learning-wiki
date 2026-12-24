@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Truth sandwich and bottom-loaded refutation produced equivalent belief reduction immediately after correction
-description: Truth sandwich and bottom-loaded refutation produced equivalent belief reduction immediately after correction
+title: "Belief immediately after correction did not differ between truth sandwiches and bottom-loaded refutations, with Bayesian evidence supporting no difference"
+description: "Belief immediately after correction did not differ between truth sandwiches and bottom-loaded refutations, with Bayesian evidence supporting no difference"
 id: no-belief-difference-truth-sandwich-vs-refutation-immediate
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 3
 ---
 
-# Truth sandwich and bottom-loaded refutation produced equivalent belief reduction immediately after correction
+# Belief immediately after correction did not differ between truth sandwiches and bottom-loaded refutations, with Bayesian evidence supporting no difference
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r3` · `q3`

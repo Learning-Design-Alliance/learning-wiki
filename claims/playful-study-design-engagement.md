@@ -48,7 +48,7 @@ The review reports, citing Wang et al. (2023), a study of weekly playful study d
 ## Related Claims
 - [A quasi-experimental PSD training intervention increased students' use of fun and competition when studying, with greater active learning, study task proactivity and absorption over time](psd-training-intervention-increases-use.md) — related
 - [Both PSD dimensions explain variance in study engagement and subjective well-being beyond core self-evaluations and PsyCap, with designing competition contributing most to engagement](psd-engagement-wellbeing-incremental.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [Instruction should present the learning task as engaging and meaningful and promote positive expectations of success, because effort requires that learners value the task and believe they can succeed](effort-requires-task-value-and-expectation-of-success-arcs-rationale.md) — a broader claim this one bears on
 - [Study crafting is fostered by study resources via engagement and improves engagement and well-being, including in a randomized intervention](study-crafting-engagement-gain-spiral.md) — related
 - [Student assembly of 3D-printed apparatus at the start of the activity fosters a playful, participatory learning process](student-assembly-3d-kits-playful-learning.md) — a narrower finding that bears on this claim

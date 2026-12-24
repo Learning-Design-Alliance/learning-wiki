@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Differentiated instruction had a very large effect size (Cohen's d = 2.5132) on the experimental group's achievement while one-size-fits-all had a negligible effect (d = 0.009295)"
-description: "Differentiated instruction had a very large effect size (Cohen's d = 2.5132) on the experimental group's achievement while one-size-fits-all had a negligible effect (d = 0.009295)"
+title: "In a Jordanian study, grade 8 students' English achievement rose greatly from pre-test to post-test under differentiated instruction (within-group d = 2.5132) and hardly at all under one-size-fits-all teaching (d = 0.009295)"
+description: "In a Jordanian study, grade 8 students' English achievement rose greatly from pre-test to post-test under differentiated instruction (within-group d = 2.5132) and hardly at all under one-size-fits-all teaching (d = 0.009295)"
 id: di-large-effect-size-2-51-vs-0-009
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Differentiated instruction had a very large effect size (Cohen's d = 2.5132) on the experimental group's achievement while one-size-fits-all had a negligible effect (d = 0.009295)
+# In a Jordanian study, grade 8 students' English achievement rose greatly from pre-test to post-test under differentiated instruction (within-group d = 2.5132) and hardly at all under one-size-fits-all teaching (d = 0.009295)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large

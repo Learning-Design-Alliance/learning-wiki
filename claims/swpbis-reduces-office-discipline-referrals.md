@@ -45,7 +45,7 @@ Multilevel logistic regression in the 4-year group RCT on aggregated dichotomous
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does school-wide PBIS reduce office discipline referrals and exclusions compared with schools not running it?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **6 distinct studies** (5 causal, 1 design), `q1`–`q3`, 3 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does school-wide PBIS reduce office discipline referrals and exclusions compared with schools not running it?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **7 distinct studies** (6 causal, 1 design), `q1`–`q3`, 3 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -55,6 +55,7 @@ Multilevel logistic regression in the 4-year group RCT on aggregated dichotomous
 | Gage 2025 | q2 · causal · r2 | i2; i? | [Schools implementing all three PBIS tiers with fidelity had significantly fewer students w](pbis-three-tiers-fidelity-fewer-oss-pandemic.md) (supports); [Implementing PBIS with at least Tier 1 fidelity showed no statistically significant effect](pbis-tier1-fidelity-no-effect-pandemic-disciplinary-exclusions.md) (qualifies) |
 | Gage 2024 | q2 · causal · r2 | i2 | [Students in MTSS-coached schools were significantly less likely than matched students in u](mtss-coaching-lower-likelihood-behavior-incident.md) (supports) |
 | [Brundidge 2025](https://doi.org/10.20429/nyarj.2025.080103) | q1 · design · r2 | i? | [Out-of-school suspensions fell 41%, from 976 to 580, at one middle school using PBIS along](pbis-suspensions-decreased-41-percent.md) (supports) |
+| [Ryoo 2018](https://doi.org/10.1002/pits.22134) | q2 · causal · r2 | i? | [SW-PBIS showed no significant effect on school-level suspension rates in Minnesota](swpbis-no-significant-suspension-rate-effects.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

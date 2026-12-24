@@ -45,7 +45,7 @@ Finding from case studies and interviews in schools using weekly one-to-one onli
 
 
 ## Related Claims
-- [Classroom Design Affects Learning Progress](classroom-design-affects-learning-progress.md) — a broader claim this one bears on
+- [In English primary schools, pupils' yearly progress is associated with the physical features of their classrooms](classroom-design-affects-learning-progress.md) — a broader claim this one bears on
 - [School staff saw Tutor Trust tuition as most effective when tutors had strong teaching skills and subject knowledge, engaged pupils and pitched sessions appropriately](tutor-quality-perceived-driver-of-tuition-impact.md) — related
 - [GCSE pupils tutored in English by the Tutor Trust scored lower in GCSE English than comparison pupils (−0.16), but the groups were not randomised and the report does not attribute the gap to the tuition](tutor-trust-english-gcse-lower-not-attributable.md) — related
 - [No reliable difference in Key Stage 2 maths was detected between Year 6 pupils offered Third Space Learning's weekly online one-to-one tuition and pupils in control schools](tsl-no-impact-ks2-maths.md) — related

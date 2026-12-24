@@ -44,8 +44,9 @@ Two-arm cluster randomized controlled trial of 106 primary healthcare nurses in 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Individually played serious games with objective knowledge assessment outperform traditional learning for health professions knowledge, with moderate-to-large effect sizes](serious-gaming-knowledge-superior-traditional-learning.md) — the general claim this finding bears on, with the studies behind it
 - [More rural older adults reached the HIV knowledge threshold after board game sessions (93.7%) than after lectures (73.4%)](board-game-hiv-education-knowledge-awareness-rural-older-adults.md) — related
 - [Dengue preventive attitudes improved over time but did not differ between board game and lecture groups (non-significant group-by-time interaction)](dengue-attitudes-improved-similarly-both-groups.md) — related
 - [Both the board game and the lecture significantly improved AMR knowledge immediately after the intervention, with no significant difference between the two formats at T1 or T2.](both-formats-improve-amr-knowledge-immediately.md) — related

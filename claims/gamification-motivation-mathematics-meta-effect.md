@@ -43,8 +43,9 @@ Meta-analysis of 29 effect sizes from 11 studies using a three-level CHE model w
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a review's highest-rated studies, all seven that addressed it found that gamification improves intrinsic motivation](gamification-improves-intrinsic-motivation-review.md) — the general claim this finding bears on, with the studies behind it
 - [Educational level, methodological quality, and competitiveness of design do not significantly moderate gamification's effect on mathematics motivation](gamification-mathematics-moderators-nonsignificant.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
 - [Most of the 45 reviewed studies report positive gamification effects on motivation and engagement in mathematics; only four report negative effects](gamification-mathematics-mostly-positive-four-negative.md) — related

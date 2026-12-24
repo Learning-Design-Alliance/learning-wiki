@@ -143,6 +143,26 @@
         [
           "task-complexity-negatively-related-child-written-production",
           "~"
+        ],
+        [
+          "meaning-focused-only-no-accuracy-gain",
+          "+"
+        ],
+        [
+          "metalinguistic-feedback-improves-implicit-knowledge-esl",
+          "+"
+        ],
+        [
+          "feedback-groups-outperform-control-grammar-young-efl",
+          "+"
+        ],
+        [
+          "explicit-correction-improves-feedback-session-responses",
+          "~"
+        ],
+        [
+          "corrective-feedback-nonsignificant-trend-dcall",
+          "~"
         ]
       ]
     },

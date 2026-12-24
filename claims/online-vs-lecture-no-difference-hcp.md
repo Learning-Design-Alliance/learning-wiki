@@ -42,6 +42,26 @@ Random-effects meta-analysis of RCTs comparing online training with taught lectu
 
 > "For Knowledge (4 RCTS, n = 184) and practical skills (2 RCTs, n = 34) we found very low quality evidence that there was no difference between online training and taught lectures (knowledge: SMD 0.22; 95% CI: -0.08, 0.51, practical skills: SMD -0.25; 95% CI: -0.93, 0.43)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners know as much after an online course or module as after a taught lecture on the same content?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **11 distinct studies** (7 causal, 2 quant-synthesis, 2 review), `q2`–`q3`, 1 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Richmond Helen 2017](https://doi.org/10.1186/s12909-017-1047-4) | q3 · quant-synthesis · r3 | i? | this claim |
+| [Jørgensen Rasmus 2021](https://doi.org/10.1186/s13049-021-00897-z) | q2 · review · r3 | i? | [A one-hour web-based e-learning program was equally efficient as a one-hour traditional cl](elearning-equally-efficient-classroom-usg-pvc.md) (supports) |
+| [Coleman E. 2019](https://doi.org/10.1186/s12909-019-1706-8) | q2 · review · r2 | i? | [In the one controlled pre/post comparison, WhatsApp learning and didactic lectures both im](whatsapp-versus-lectures-no-between-group-difference.md) (supports) |
+| [Soper 2017](https://doi.org/10.1002/nop2.73) | q3 · causal · r2 | i? | [Lecture, teacher‐guided e‐learning and self‐study take‐home packets produce no significant](no-difference-three-instructional-methods-nurse-knowledge.md) (supports) |
+| [Davis J 2007](https://doi.org/10.1186/1472-6920-7-23) | q3 · causal · r2 | i? | [A small trial found no significant difference in knowledge gains between computer-based an](computer-based-ebm-teaching-equivalent-knowledge-gains.md) (supports) |
+| [Nkenke Emeka 2012](https://doi.org/10.1186/1472-6920-12-18) | q3 · causal · r2 | i? | [Examination results do not differ between students in a flexible technology-enhanced learn](tel-exam-results-comparable-to-traditional.md) (supports) |
+| [Chaves Juan 2020](https://doi.org/10.3390/ijerph17207681) | q2 · causal · r2 | i? | [Blended ALS training with e-learning and traditional face-to-face training led to knowledg](blended-als-knowledge-posttest-equivalent.md) (supports) |
+| [Abualadas 2023](https://doi.org/10.1002/ca.23942) | q2 · quant-synthesis · r2 | i? | [Students' academic performance in online anatomy teaching shows no statistically significa](online-anatomy-teaching-no-performance-difference.md) (supports) |
+| Omrani 2012 | q2 · causal · r2 | i? | [Physicians learning via the model-based e-learning program scored significantly higher on ](ecme-posttest-higher-than-lecture.md) (counts against) |
+| Jorczak and Dupuis 2011 | q2 · causal · r1 | i2 | [Undergraduate students in online sections using asynchronous peer text discussion scored s](asynchronous-discussion-online-sections-higher-exam-scores.md) (counts against) |
+| Gambari 2017 | q2 · causal · r1 | i? | [Sidak post hoc tests showed blended learning and e-learning each significantly outperforme](sidak-posthoc-blended-elearning-traditional.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

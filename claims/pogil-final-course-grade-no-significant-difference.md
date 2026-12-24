@@ -43,6 +43,7 @@ Descriptive comparison of final course grades in the same comparative study (N=5
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students taught with POGIL score slightly but significantly higher on achievement measures than students in standard lecture (g = 0.29)](pogil-small-achievement-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Students in POGIL classrooms have roughly twice the odds of passing a course as students in standard lecture classrooms (OR = 2.02)](pogil-doubles-course-pass-odds.md) — related

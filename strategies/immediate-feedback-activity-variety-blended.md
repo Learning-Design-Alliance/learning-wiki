@@ -39,7 +39,7 @@ Based on their findings, the researchers recommend that when using blended learn
 
 ## Claims
 
-- [Blended Learning Improves Outcomes](../claims/blended-learning-improves-outcomes.md) [+M]
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](../claims/blended-learning-improves-outcomes.md) [+M]
 
 ## Related Patterns
 - [Blended Learning](../patterns/blended-learning.md): carries out the whole pattern

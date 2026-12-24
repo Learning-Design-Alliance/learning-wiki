@@ -19,7 +19,7 @@ sources:
 # Link program elements to workforce entry points and employer-recognized credentials so learners see an immediate economic payoff
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 22 claims (15 for, 7 mixed) · 12 studies (3 qualitative, 2 causal, 2 associational, 2 design, 1 quant-synthesis, 1 review, 1 theoretical), `q1`–`q3` · 0 of 12 report an effect size · 22 claims rest on one study
+> **Evidence** · 24 claims (17 for, 7 mixed) · 15 studies (3 causal, 3 quant-synthesis, 3 qualitative, 2 associational, 2 design, 1 review, 1 theoretical), `q1`–`q4` · 2 of 15 report an effect size · 23 claims rest on one study
 
 ## Conditional relationship
 
@@ -106,6 +106,8 @@ These differ in learners, sectors, designs and outcomes (ninth-quarter earnings,
 ## The evidence by question
 
 - *Does training tied closely to a real job, through apprenticeship, career pathways or employer-recognized credentials, improve adults' entry into work and their earnings, compared with other routes?* [An adult-education market report asserts, quoting earlier research it does not detail, that adult training yields better results the more closely it relates to a real job or occupation](../claims/employer-relevant-training-improves-adult-outcomes.md) [+M]
+- *Do job-training programmes with built-in support get more adults to an industry-recognized credential?* [I-BEST has positive effects on industry-recognized credential, certificate, or license completion (improvement index +18 across three studies)](../claims/ibest-positive-effects-credential-completion.md) [+M]
+- *Do bridge programmes before college help underprepared students stay and finish?* [Summer bridge programs have potentially positive effects on college degree attainment, with graduation rates of 70% for participants versus 67% for non-participants](../claims/summer-bridge-potentially-positive-degree-attainment.md) [+W]
 
 ## Further evidence, not yet read against this model
 
@@ -165,7 +167,7 @@ The article argues that pathway programs should tie every design element to empl
 
 - [Breaking Through Cohorts Enter Apprenticeships](../claims/breaking-through-cohorts-enter-apprenticeships.md) [+W]
 - [Adult training yields better results the more closely it is related to a real job or occupation](../claims/employer-relevant-training-improves-adult-outcomes.md) [+M] — attached 2026-10-09 from DeSchryver et al. (2015), which proposed "Adult ed-tech should enable stackable, portable micro-credentials and employer-connected accelerated learning"; tests this page's relationship.
-- [In Georgia, a two-month accelerated manufacturing program with micro-credentials led to recent high school graduates being hired, including employers making an exception to their under-21 hiring practice](../claims/tcsg-manufacturing-microcredentials-led-to-hiring.md) [+W]
+- [In a Georgia pilot, two of seven recent high school graduates in a two-month manufacturing program with micro-credentials were offered jobs, and employers made an exception to their practice of not hiring anyone under 21](../claims/tcsg-manufacturing-microcredentials-led-to-hiring.md) [+W]
 - [Workforce-context micro-credential success depends on sustained partnerships, employer recognition, higher-education credit linkage, and time-cost flexibility](../claims/workforce-micro-credential-success-practices.md) [+W]
 
 ## Related Principles

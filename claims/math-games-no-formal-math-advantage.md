@@ -43,8 +43,11 @@ Null finding from the randomized field experiment: the article reports trained c
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that simulation games support near transfer of knowledge but evidence for long-term or far transfer is less robust](simulation-near-transfer-robust-far-transfer-weak.md) — the general claim this finding bears on, with the studies behind it
+
+- [Mathematics video games yield a small, marginally significant achievement advantage over traditional classroom instruction in PreK-12](gbl-math-small-positive-overall-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Four months of preschool math game play yields marked and enduring improvement on exercised intuitive mathematical abilities relative to no-treatment and active controls](math-games-durable-intuitive-gains.md) — related
 - [Math-trained preschool children show immediate gains on symbolic mathematical skills](math-games-immediate-symbolic-gains.md) — related
 - [Brief practice on non-symbolic approximate numerical addition or comparison tasks speeds subsequent exact symbolic arithmetic in first graders compared with non-numerical magnitude tasks](brief-ans-practice-speeds-symbolic-arithmetic-children.md) — related

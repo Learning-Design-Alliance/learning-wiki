@@ -46,9 +46,10 @@ Quasi-experiment with nonequivalent control group design: two classes of geograp
 Problems in the article itself, found on checking this page against it: Pretest means differ by 7.7 points with SDs of 4.88 and 5.94, yet the groups are called equivalent on Levene's test, which compares variances. The printed gain means, SDs and t = 4.53 fit about 28 students per class, not the stated 40.
 
 ## Related Claims
+
+- [The 5E and related instructional models significantly improve pre-K–12 science achievement (g = 0.82)](5e-model-improves-science-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [In a quasi-experiment with 40 fifth-grade girls in Kermanshah, Iran, those taught science through inquiry-based instruction supported by the 5E learning cycle achieved significantly higher post-test scores than those taught by traditional methods](5e-inquiry-higher-achievement-than-traditional.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
-- [Descriptive post-test means favoured the 5E inquiry group (7.30 vs 6.35) over the traditional group](5e-study-descriptive-posttest-means.md) — related
 - [5E-model teaching of lamp brightness produced higher posttest achievement than traditional teaching in a quasi-experiment with 62 11th-grade students](5e-model-lamp-brightness-posttest-achievement.md) — related
 - [Learning cycle approach-based science teaching produced higher academic achievement post-test scores than teacher-centered teaching in 4th-grade students](learning-cycle-higher-achievement-posttest.md) — related
 - [Nigerian secondary students in two schools taught mathematics with the 5E model scored higher on a post-test than students in two schools taught traditionally](5e-model-improves-math-achievement-nigeria.md) — related

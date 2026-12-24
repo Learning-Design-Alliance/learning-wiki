@@ -8,15 +8,15 @@ This wiki is written by language models, from published research, and checked by
 
 | | |
 |---|---|
-| Claims | 107,065, from 27,143 sources |
+| Claims | 106,969, from 27,143 sources |
 | Reviewed by a person | 0 |
-| Every evidence entry compared with its source by the faithfulness judge | 9,927 claims (9%) |
-| Claims citing at least one DOI | 98,585 claims (92%) |
+| Every evidence entry compared with its source by the faithfulness judge | 9,835 claims (9%) |
+| Claims citing at least one DOI | 98,621 claims (92%) |
 | Sources whose citations went through the Crossref identity gate | 26,289 of 27,143 |
 | Sources read for impossible statistics and invented references | 6,251 of 7,135 (2026-10-25) |
 | Cited DOIs checked for retraction | 6,793 of 6,793 (2026-10-25) |
 | Retracted sources found and acted on | 13 |
-| Claims past their recheck year (fast-ageing kinds only) | 7,821 of 17,492 with one |
+| Claims past their recheck year (fast-ageing kinds only) | 7,817 of 17,487 with one |
 | Claims removed by a check, all time | 24,257 |
 
 ## The checks, in the order a claim meets them
@@ -51,7 +51,7 @@ A claim whose evidence has no DOI after a Crossref and DataCite search is remove
 
 **Cannot catch.** Whether the DOI'd source is any good.
 
-**Coverage.** 98,585 of 107,065 claims (92%) cite a DOI; 8,076 claims removed for having none.
+**Coverage.** 98,621 of 106,969 claims (92%) cite a DOI; 8,076 claims removed for having none.
 
 ### 5. Faithfulness to the source
 
@@ -59,7 +59,7 @@ A second model, from a different provider, reads each evidence entry beside the 
 
 **Cannot catch.** A claim checked only against an abstract, for detail an abstract does not carry. The judge is a model and has been wrong; its failures are read before they are acted on.
 
-**Coverage.** 9,927 claims (9%) have had every evidence entry compared with its source and passed; 672 judge failures were read and recorded with a reason. Each claim states this on its page, in its *Currency* line.
+**Coverage.** 9,835 claims (9%) have had every evidence entry compared with its source and passed; 672 judge failures were read and recorded with a reason. Each claim states this on its page, in its *Currency* line.
 
 ### 6. Can the source be believed?
 
@@ -83,7 +83,7 @@ Each evidence entry carries a design tier (`q1`–`q4`), an impact code (`i0`–
 
 **Cannot catch.** Whether a study's conclusion is true. The codes describe how a study was done, not whether it was right.
 
-**Coverage.** 130,862 evidence entries; 19,981 rest on a printed effect size and 110,913 report none (`i?`); 123,579 carry a rigour rating.
+**Coverage.** 130,859 evidence entries; 19,981 rest on a printed effect size and 110,910 report none (`i?`); 123,576 carry a rigour rating.
 
 ### 9. Duplicates and merges
 
@@ -99,7 +99,7 @@ Each claim states the year of its newest study and when its sources were last ch
 
 **Cannot catch.** A finding superseded by newer research the wiki has not ingested.
 
-**Coverage.** 17,492 claims carry a recheck year; 7,821 are past it.
+**Coverage.** 17,487 claims carry a recheck year; 7,817 are past it.
 
 ### 11. Structure
 
@@ -108,6 +108,20 @@ A lint run on every change fails on broken links, misfiled pages, missing identi
 **Cannot catch.** Anything about content.
 
 **Coverage.** Every change to the wiki.
+
+## Which design pages meet the checking standard
+
+A principle or pattern page meets it when all of this holds today: its evidence is gathered in study tables; every general claim heading a table was *read back* (a reader shown only the evidence wrote down what it shows, and the claim's title said the same) and has not changed since; every study entry on those claims was compared with its source; and none cites a retracted paper. It is worked out from the records by `scripts/page_standard.py`, never declared. It means the page's evidence was checked by machines in these ways, not that the page is right.
+
+**2 of 306 pages meet it.** What the others lack:
+
+| Lacking | Pages |
+|---|---|
+| A general claim not fully compared with its sources | 303 |
+| A general claim not read back since it last changed | 92 |
+| A general claim whose title failed the read-back | 48 |
+
+Pages that meet it: [boppps](patterns/boppps.md), [generate compare revise cycles](patterns/generate-compare-revise-cycles.md).
 
 ## Removed by a check
 

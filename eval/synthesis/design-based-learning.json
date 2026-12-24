@@ -1,0 +1,92 @@
+{
+  "principle": "patterns/design-based-learning",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "learning-by-design-medium-large-effects-stem",
+      "question": "Does learning through a design process raise achievement over ordinary teaching?",
+      "members": [
+        [
+          "ilst-instruction-mean-effect-0-43",
+          "+"
+        ],
+        [
+          "design-thinking-vr-outperforms-traditional-drawing-ability",
+          "+"
+        ],
+        [
+          "dt-flipped-chapter-test-scores-significantly-improved",
+          "+"
+        ],
+        [
+          "dt-flipped-overall-course-grades-no-significant-difference",
+          "-"
+        ],
+        [
+          "dt-tl-questionnaire-workshop-project-differences",
+          "~"
+        ],
+        [
+          "dt-flipped-classroom-no-quiz-score-difference",
+          "-"
+        ],
+        [
+          "dinsmore-project-based-declarative-only",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "iterative-design-steady-growth-no-excellent",
+      "question": "Do learners' designs get better when they go round the design cycle again?",
+      "members": [
+        [
+          "claim-user-testing-generative-communicative-designs",
+          "+"
+        ],
+        [
+          "dbl-case-criteria-constraints-development",
+          "+"
+        ],
+        [
+          "iteration-frequency-correlates-design-quality-gain",
+          "+"
+        ],
+        [
+          "no-iteration-improvement-design-grades",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "design-group-higher-intrinsic-motivation-than-reconstruction-biology",
+      "question": "Do design and hands-on making projects motivate learners more than ordinary lessons?",
+      "members": [
+        [
+          "multi-day-stem-program-between-group-motivation",
+          "+"
+        ],
+        [
+          "educational-robotics-effect-learning-attitudes",
+          "+"
+        ],
+        [
+          "all-three-stem-interventions-raise-intrinsic-motivation",
+          "~"
+        ],
+        [
+          "design-motivation-advantage-carried-by-girls",
+          "~"
+        ],
+        [
+          "dinsmore-project-based-declarative-only",
+          "-"
+        ],
+        [
+          "hybrid-pjbl-motivation-null",
+          "-"
+        ]
+      ]
+    }
+  ]
+}

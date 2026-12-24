@@ -1,0 +1,186 @@
+{
+  "principle": "patterns/part-based-decomposition-of-complex-terms",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "morphological-instruction-improves-vocabulary",
+      "question": "Does teaching learners to break words into roots, prefixes and suffixes improve their vocabulary?",
+      "members": [
+        [
+          "smtv-outperforms-dmtv-posttest",
+          "+"
+        ],
+        [
+          "l1tt-posttest-word-part-instruction-effect",
+          "+"
+        ],
+        [
+          "root-word-computer-program-improves-sat-verbal-holmes-keffer",
+          "+"
+        ],
+        [
+          "morphological-instruction-extended-writing-transfer-limited",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "morphological-instruction-improves-literacy",
+      "question": "Does teaching word parts improve reading and spelling, and does it reach reading comprehension?",
+      "members": [
+        [
+          "morphology-instruction-improves-spelling-posttest",
+          "+"
+        ],
+        [
+          "morphology-instruction-improves-reading-posttest",
+          "+"
+        ],
+        [
+          "morphology-instruction-no-reading-comprehension-effect",
+          "+"
+        ],
+        [
+          "morphological-instruction-correct-spelling-gains",
+          "+"
+        ],
+        [
+          "no-significant-reading-comprehension-gains",
+          "+"
+        ],
+        [
+          "alias-greater-response-for-low-initial-vocabulary",
+          "~"
+        ],
+        [
+          "emi-raises-efl-reading-comprehension",
+          "-"
+        ],
+        [
+          "preschool-morpheme-training-grade6-reading-comprehension",
+          "-"
+        ],
+        [
+          "emi-raises-efl-morphological-awareness",
+          "+"
+        ],
+        [
+          "wst-posttest-word-part-instruction-effect",
+          "+"
+        ],
+        [
+          "l1tt-posttest-word-part-instruction-effect",
+          "+"
+        ],
+        [
+          "alias-academic-vocabulary-improves-morphological-awareness",
+          "+"
+        ],
+        [
+          "large-treatment-effect-root-recognition-grade-6",
+          "+"
+        ],
+        [
+          "morphological-instruction-gains-across-three-languages",
+          "+"
+        ],
+        [
+          "rct-morphological-programs-improve-affix-knowledge-equally",
+          "~"
+        ],
+        [
+          "literacy-morphemes-no-literacy-impact",
+          "~"
+        ],
+        [
+          "morphology-transfer-untrained-words-spelling-not-reading",
+          "~"
+        ],
+        [
+          "morphology-followup-retention-limited-evidence",
+          "~"
+        ],
+        [
+          "morphological-instruction-extended-writing-transfer-limited",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "vocabulary-instruction-limited-transfer",
+      "question": "Do learners taught words or word parts understand words and texts they were not taught?",
+      "members": [
+        [
+          "no-transfer-to-independent-reading",
+          "+"
+        ],
+        [
+          "teaching-effect-exceeds-transfer-effect-cloze",
+          "+"
+        ],
+        [
+          "vip-null-ppvt-morphology-impacts",
+          "+"
+        ],
+        [
+          "morphology-transfer-untrained-words-spelling-not-reading",
+          "~"
+        ],
+        [
+          "semantic-radical-strategy-transfer-untaught-radicals",
+          "~"
+        ],
+        [
+          "alias-academic-vocabulary-improves-morphological-awareness",
+          "~"
+        ],
+        [
+          "vocabulary-instruction-no-generalization",
+          "+"
+        ],
+        [
+          "alias-vocabulary-improves-written-expression",
+          "+"
+        ],
+        [
+          "integrated-instruction-standardized-vocabulary-null",
+          "+"
+        ],
+        [
+          "study1-vocabulary-gain-no-standardized-transfer",
+          "+"
+        ],
+        [
+          "vefp-no-significant-impact-reading-ability",
+          "+"
+        ],
+        [
+          "morphological-instruction-extended-writing-transfer-limited",
+          "+"
+        ],
+        [
+          "inductive-vocabulary-model-itbs-vocabulary-effect",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "smtv-outperforms-dmtv-posttest",
+      "question": "Do learners taught words through their parts learn the taught words better than learners given definitions or another kind of word study?",
+      "members": [
+        [
+          "smtv-achiever-levels-retention",
+          "~"
+        ],
+        [
+          "mpa-extract-base-words-advantage",
+          "~"
+        ],
+        [
+          "explicit-definitions-largest-definition-recall-gains",
+          "-"
+        ]
+      ]
+    }
+  ]
+}

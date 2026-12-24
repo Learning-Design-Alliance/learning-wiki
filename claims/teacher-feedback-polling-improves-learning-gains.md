@@ -43,9 +43,10 @@ Randomized experiment in upper-secondary physics with Socrative polling; multiva
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Assessment for learning improves achievement](assessment-for-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Peer discussion followed by teacher feedback yields larger learning gains than teacher feedback alone in polling-based formative assessment](peer-discussion-plus-teacher-feedback-largest-gains.md) — related
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — related
 - [Teacher feedback alone during Socrative polling shows no significant effect on metacognition or motivation](individual-teacher-feedback-no-significant-effect.md) — related
 - [Girls show lower learning gains than boys in polling-based formative assessment, and prior physics achievement negatively predicts gains](gender-gap-learning-gains-polling-physics.md) — related

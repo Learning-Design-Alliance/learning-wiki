@@ -29,8 +29,6 @@ sources:
 
 `q1 i?` The introduction quotes Daniel (2003) that children beginning education in their mother tongue make a better start and continue to perform better than those starting with a new language. [→ Behrmann 2018](#behrmann-2018)
 
-
-
 ## Evidence
 
 ### Behrmann 2018
@@ -57,9 +55,9 @@ Narrative literature review in Chapter 2 attributing this finding to Daniel (200
 
 ## Discussion
 
-
-
 ## Related Claims
+
+- [Teaching students in a language they understand benefits both language learning and broader learning](cl-teaching-in-language-students-understand-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [A literature review states that first-language and bilingual programs in Peru, Bolivia, and the United States leave students better off for acquiring knowledge in their mother tongues](international-mother-tongue-programs-better-off.md) — related
 - [Preservation of the mother tongue predicts second-language achievement among migrant children](mother-tongue-preservation-predicts-l2-achievement.md) — related

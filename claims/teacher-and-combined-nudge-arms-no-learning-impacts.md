@@ -44,8 +44,9 @@ Same school-randomized trial (2246 observations, school-clustered SEs). The arti
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher-to-parent communication increases the probability that students earn course credit in a summer credit recovery program](teacher-parent-communication-increases-credit-earning.md) — the general claim this finding bears on, with the studies behind it
 - [The nudge intervention had no statistically significant effects on parenting mechanisms of motivation and engagement](nudge-no-effects-parenting-mechanisms.md) — related
 - [Parents-only SMS/audio nudges produced statistically non-significant learning gains of d = 0.081 in rural Cote d'Ivoire](ivorian-parents-only-nudge-nonsignificant-learning-gains.md) — related
 - [Teacher-targeted nudges showed significant negative interactions with child sex, with negative learning impacts for girls](teacher-only-nudge-negative-learning-girls.md) — related

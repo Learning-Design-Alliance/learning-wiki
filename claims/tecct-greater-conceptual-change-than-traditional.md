@@ -43,8 +43,9 @@ Pre-test/post-test quasi-experiment with one control group (n=20) and one experi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](misconceptions-interfere-with-new-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Students hold specific documented misconceptions about buoyancy, including that gases do not exert a buoyant force](buoyancy-misconception-list-gases.md) — related
 - [Effectiveness of conceptual change in misconceptions was determined to be the same in both groups, with one misconception favouring the control group](conceptual-change-effectiveness-same-both-groups.md) — reports the opposite
 - [All students in the study held buoyancy misconceptions at pretest, and misconceptions were reduced or eliminated after instruction in both groups](buoyancy-misconceptions-prevalent-reduced.md) — related

@@ -43,6 +43,7 @@ Bayesian structural equation modeling component of the same 100-participant expe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Process goals lead to better skill acquisition for novices than outcome goals.](process-goals-outperform-outcome-goals-for-novices.md) — the general claim this finding bears on, with the studies behind it
 - [Goal condition showed no credible effects on post-test performance, robot-specific self-efficacy, softness, negative perceptions, or satisfaction](goal-condition-null-on-performance-and-other-outcomes.md) — related

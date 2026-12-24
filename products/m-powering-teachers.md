@@ -22,7 +22,7 @@ M-Powering Teachers is an automated NLP-based classroom-audio analysis and feedb
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Checking automated feedback improves instructors’ uptake of student contributions by about 13% (TOT) with a 7% intent-to-treat effect](../claims/automated-feedback-improves-teacher-uptake.md) [+M]
+- [Automated feedback emails raise instructors' uptake of student contributions slightly, by about 7% of the control mean](../claims/automated-feedback-improves-teacher-uptake.md) [+M]
 
 ## Related Products and Programmes
 -

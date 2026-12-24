@@ -44,12 +44,13 @@ Second-hand summary: the paper quotes Kuh's foreword to Eynon and Gambino's book
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does building a portfolio in a course raise learners' engagement, achievement and persistence?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **2 distinct studies** (1 design, 1 causal), `q1`–`q3`, 1 of 2 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does building a portfolio in a course raise learners' engagement, achievement and persistence?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 design), `q1`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | kuh-foreword | q1 / q2 · design · r2 | i? | this claim; [Students in ePortfolio-based Personal Development Plan sections had significantly higher f](epdp-pilot-gpa-retention-gains-not-sustained.md) (qualifies); [ePortfolio outcomes were reported as stronger where faculty and staff had extended intensi](intensive-professional-development-stronger-epportfolio-outcomes.md) (qualifies); [In one capstone, the authors report that public ePortfolio showcases gave students an auth](public-capstone-epportfolio-showcase-audience-effect.md) (supports) |
 | [I Putu Yoga Laksana 2026](https://doi.org/10.29140/tltl.2026.103616) | q2 / q3 · causal · r1 | i3 | [Experimental-group students outperformed control-group students on post-test speaking perf](cea-improved-speaking-performance.md) (supports); [Vocational college English students who used ChatGPT with an e-portfolio rated their feedb](cea-improved-feedback-literacy.md) (supports); [The CEA learning model has a significant simultaneous effect on EFL students' speaking per](cea-simultaneous-effect-speaking-feedback-literacy.md) (supports) |
+| [Hosna Hosseini & Zargham Ghabanchi 2014](https://doi.org/10.5539/elt.v7n5p110) | q2 · causal · r2 | i? | [Portfolio-based instruction raises EFL learners' motivation in reading comprehension cours](portfolio-assessment-raises-efl-motivation.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

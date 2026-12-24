@@ -49,4 +49,4 @@ In the same micro-randomized trial, a "categorical rubric to rate plan quality" 
 - [Transformative feedback on planning improved next-day planning in exploratory analyses](transformative-planning-feedback-next-day-planning.md) — related
 - [Confirmative and transformative feedback predicted better next-day SRL, whereas informative feedback largely did not](feedback-type-differential-next-day-effects.md) — related
 - [In two studies of children aged 10–12 and 9–13, students were more likely to study vocabulary on days they received a mobile-app study reminder than on days they did not](reminder-days-boost-same-day-study-probability.md) — related
-- [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — a broader claim this one bears on
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](metacognitive-prompts-improve-learning.md) — a broader claim this one bears on

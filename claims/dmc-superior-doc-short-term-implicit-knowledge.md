@@ -43,8 +43,9 @@ Scheffe posthoc tests on time-pressured picture-cued writing test scores for 92 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Immediate task success does not establish learning that persists without AI support](immediate-performance-not-evidence-of-independent-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Written corrective feedback facilitates acquisition of both explicit and implicit knowledge of English articles among low-intermediate EFL learners.](written-cf-facilitates-explicit-and-implicit-knowledge-articles.md) — related
 - [DOC and DMC have the same effects on the development of explicit knowledge of English articles.](doc-and-dmc-same-effects-explicit-knowledge.md) — related
 - [Language analytic ability mediated the effectiveness of DOC rather than that of DMC.](language-analytic-ability-mediated-doc-not-dmc.md) — related

@@ -63,8 +63,9 @@ Table 2 statistics for the first four PTA dimensions, with printed "Effect size 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [BOPPPS shows no significant improvement in problem-solving or critical thinking skills compared with traditional teaching](boppps-no-gain-problem-solving-critical-thinking.md) — the general claim this finding bears on, with the studies behind it
 - [Obstetrics and gynecology residents taught with BOPPPS combined with flipped classroom score significantly higher than traditionally taught residents on consultation, clinical thinking assessment, and clinical practice skill assessment](boppps-flipped-higher-og-resident-assessment-scores.md) — related
 - [BOPPPS/FC-CBL residents self-rated their teamwork and clinical thinking higher than LBL residents on a five-point questionnaire](boppps-fc-cbl-higher-teamwork-clinical-thinking.md) — related
 - [Residents taught with BOPPPS combined with flipped classroom show significantly higher self-directed learning readiness (SDLRS) than traditionally taught residents](boppps-flipped-higher-sdlrs-self-directed-learning.md) — related

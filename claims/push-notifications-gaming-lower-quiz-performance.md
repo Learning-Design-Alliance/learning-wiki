@@ -43,8 +43,9 @@ Randomized laboratory experiment with 93 students (after exclusions) watching a 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interruptions during reading disrupt reading comprehension when questions require connecting and synthesizing information across the passage](interruptions-disrupt-reading-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [The gaming group as a whole did not differ significantly from the control group in quiz performance, though the contrast showed a small-to-medium effect size](gaming-overall-quiz-difference-not-significant.md) — related
 - [Quiz performance did not differ significantly between gaming with push notifications and gaming without notifications](notification-vs-self-timed-gaming-quiz-no-difference.md) — related
 - [The authors argue push notifications from game apps are an impediment to attending to lectures, and that effects may grow over full-length lectures](push-messages-impediment-lecture-attention.md) — possibly the same claim (merge candidate)

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Alternative conceptions persist alongside scientific conceptions and resist change even after instruction
-description: Alternative conceptions persist alongside scientific conceptions and resist change even after instruction
+title: "A theoretical review of earlier behavioural and brain-imaging work argues that learning science suppresses earlier intuitions rather than replacing them"
+description: "A theoretical review of earlier behavioural and brain-imaging work argues that learning science suppresses earlier intuitions rather than replacing them"
 id: alternative-conceptions-persist-coexist
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-27
 evidence_strength: weak
 newest_evidence: 2018
-source_checked: 2026-12-05
 recheck_by: 2023
 sources:
   - id: alexandra-renouard-and-yves-mazabraud-2018
@@ -22,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# Alternative conceptions persist alongside scientific conceptions and resist change even after instruction
+# A theoretical review of earlier behavioural and brain-imaging work argues that learning science suppresses earlier intuitions rather than replacing them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2023**: baselines and conditions change
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2023**: baselines and conditions change
 
 ## Subclaims
 `q1 i?` The individual conceptual system is marked by the coexistence of scientific conceptions and persisting alternative conceptions, with inhibition varying by expertise, and classical instruction shows limits in efficiency at replacing conceptions. [→ Alexandra Renouard and Yves Mazabraud 2018](#alexandra-renouard-and-yves-mazabraud-2018)
@@ -42,6 +41,25 @@ Alexandra Renouard and Yves Mazabraud. (2018). Context-based learning for Inhibi
 Theoretical argument in the article, attributed to prior behavioral and brain-imaging literature (e.g., work cited as showing scientific knowledge suppresses but does not supplant earlier intuitions). The article offers this synthesis: the system is "a conﬂictual, but dynamic and evolving system". Not a new empirical result.
 
 > "the individual conceptual system is a conﬂictual, but dynamic and evolving system, marked by the coexistence of scientiﬁc conceptions and persisting alternative conceptions, more or less inhibited according to the individual ’s expertize."
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do science misconceptions survive ordinary teaching?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **10 distinct studies** (3 causal, 2 theoretical, 2 design, 1 qualitative, 1 review, 1 associational), `q1`–`q2`, 0 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Alexandra Renouard and Yves Mazabraud 2018](https://doi.org/10.1038/s41539-018-0026-9) | q1 · theoretical · r2 | i? | this claim |
+| [Lei Bao and Joseph C. Fritchman 2021](https://doi.org/10.48550/arxiv.2104.05944) | q2 · theoretical · r3 | i? | [Common N3L misconceptions, including the dominance principle, persist after instruction](n3l-misconceptions-persist-after-instruction.md) (supports) |
+| [Hyunju Lee & Stephen E. Schneider 2015](https://doi.org/10.1103/physrevstper.11.020101) | q2 · design · r3 | i? | [Galaxy and spectra misconceptions persist after instruction, with similar patterns across ](misconceptions-persist-after-instruction.md) (supports) |
+| [Ceylan 2018](https://doi.org/10.33828/sei.v29.i4.6) | q2 · causal · r2 | i? | [Control-group students' cognitive structures grew in size, richness and integratedness ove](control-group-flowmap-gains-but-misconceptions-unchanged.md) (supports) |
+| Eser Ültay & Nedim Alev 2017 | q1 · causal · r1 | i? | [After instruction on impulse and momentum, prospective science teachers still held some al](alternative-conceptions-persist-emerge-posttest.md) (qualifies) |
+| [Michael C. Wittmann 1999](https://doi.org/10.1119/1.880142) | q2 · qualitative · r2 | i? | [After instruction on waves, a majority of university students still believe hand motion af](hand-motion-wave-speed-persists-after-instruction.md) (supports) |
+| [Hasan Ozgur Kapici 2025](https://doi.org/10.1007/s11251-025-09711-0) | q2 · causal · r2 | i? | [Students in computer-based inquiry environments still held misconceptions about force and ](persistent-misconceptions-computer-based-ibl.md) (supports) |
+| Tao 1997 | q2 · design · r2 | i? | [Alternative conceptions in force and motion were very difficult to change: of 14 students,](force-motion-conceptions-difficult-to-change.md) (qualifies) |
+| [A. Sule 2025](https://doi.org/10.1007/s12036-025-10048-w) | q2 · review · r1 | i? | [Students' astronomical misconceptions persist and they revert to them unless the alternati](astronomy-misconceptions-persist-unless-confronted.md) (qualifies) |
+| [A.I. Morales | P. Tuzón 2020](https://doi.org/10.48550/arxiv.2001.07746) | q2 · associational · r1 | i? | [Formal instruction mitigates the misconception that radioactivity is artificial-only: comp](formal-instruction-amends-artificial-only-misconception.md) (counts against) |
+<!-- synthesis:end -->
 
 ## Discussion
 

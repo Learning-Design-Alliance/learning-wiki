@@ -43,7 +43,7 @@ One worksheet introduction type presents an everyday situation containing a phys
 
 ## Claims
 
-- [Alternative conceptions persist alongside scientific conceptions and resist change even after instruction](../claims/alternative-conceptions-persist-coexist.md) [~W]
+- [A theoretical review of earlier behavioural and brain-imaging work argues that learning science suppresses earlier intuitions rather than replacing them](../claims/alternative-conceptions-persist-coexist.md) [~W]
 - [Verification-lab predictions derive from authoritative sources rather than students' own ideas, so students may never confront their misconceptions](../claims/verification-lab-predictions-authoritative-source.md) [~W]
 
 ## Related Strategies

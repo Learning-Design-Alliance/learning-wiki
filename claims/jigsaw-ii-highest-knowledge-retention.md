@@ -43,8 +43,9 @@ Delayed posttest (AAT-permanence) administered two months after instruction to a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Jigsaw cooperative learning produces greater knowledge retention than lecture-based teaching in delayed testing](jigsaw-greater-retention-vietnam-mae.md) — the general claim this finding bears on, with the studies behind it
 - [Jigsaw II and animations improved epistemological beliefs more than reading-writing-presentation](jigsaw-ii-animations-improve-epistemological-beliefs.md) — related
 - [Jigsaw II students achieved significantly higher academic achievement than animation students in the Light unit](jigsaw-ii-higher-achievement-than-animations-light-unit.md) — related
 - [Computer animations produced more positive attitude gains toward science than Jigsaw II and reading-writing-presentation](animations-most-positive-attitude-gains.md) — related

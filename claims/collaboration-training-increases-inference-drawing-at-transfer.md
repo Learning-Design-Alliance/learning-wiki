@@ -44,11 +44,12 @@ Two-way mixed model ANOVA on testing-phase inference-drawing frequency across th
 
 ## Discussion
 
-
 ## Learner Variables
 - [Inferencing](../learner-variables/inferencing.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Groups with prior collaborative experience on similar tasks outperform inexperienced groups on individual retention tests after collaborative learning of complex tasks](zambrano-2019-experienced-groups-outperform-inexperienced.md) — the general claim this finding bears on, with the studies behind it
 - [The training's effect on inference drawing was not limited to collaborative inferences but generally enhanced inference drawing of all types](training-enhanced-all-inference-types-not-only-collaborative.md) — a narrower finding that bears on this claim
 - [Training improved inference drawing by increasing the efficiency of transforming pooled information into inferences rather than by increasing how often information was pooled](training-increased-inference-efficiency-not-pooling.md) — related
 - [Reflected case-based training combined with explicit strategy instruction and adaptive tutoring yields the best transfer performance, whereas strategy instruction without tutoring adds no benefit over case-based training alone](tutored-strategy-training-most-effective-for-inference-drawing.md) — related

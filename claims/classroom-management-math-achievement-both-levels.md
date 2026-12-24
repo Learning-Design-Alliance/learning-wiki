@@ -43,8 +43,9 @@ Final MSEM Model C5 added BOOKS, LANG and GENDER controls. The study reports cla
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom structure interventions produce significant positive average effects on achievement and engagement and reduce disengagement, with a non-significant effect on competence beliefs](classroom-structure-intervention-average-effects.md) — the general claim this finding bears on, with the studies behind it
 - [At the classroom level in the joint Model E, only aggregated classroom management, aggregated SES and aggregated language background related significantly to mathematics achievement](classroom-level-model-e-composition-effects.md) — related
 - [SES and language spoken at home are strongly related to mathematics achievement especially at the classroom level, and teaching-quality estimates reduce these background estimates](ses-language-achievement-gap-teaching-quality-reduction.md) — related
 - [In the joint final model, instructional clarity shows an unexpected negative and significant relation with mathematics achievement at the student level](instructional-clarity-negative-achievement-student-level.md) — related

@@ -43,8 +43,9 @@ Trial that randomised 48 primary schools, 22 to about one P4C session a week for
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Dialogic Teaching showed a small gain in Year 5 science, and no reliable difference in English or maths](dialogic-teaching-two-months-english-science-one-month-maths.md) — the general claim this finding bears on, with the studies behind it
 - [Philosophy for Children showed no clear overall gain on the Cognitive Abilities Test (0.07), with a small gain only for pupils who started in Year 5](p4c-cat-scores-mixed-by-year-group.md) — related
 - [Philosophy for Children: Key Stage 2 progress gains were larger among pupils eligible for free school meals than across all pupils](p4c-gains-greater-for-fsm-pupils.md) — related
 - [Philosophy for Children: no reliable difference was detected in Key Stage 2 writing progress (0.03)](p4c-no-ks2-writing-improvement.md) — related

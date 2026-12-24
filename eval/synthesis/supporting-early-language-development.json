@@ -41,6 +41,202 @@
         [
           "dialogic-reading-small-evidence-base-disabilities",
           "~"
+        ],
+        [
+          "bs-training-cdi-expressive-gain",
+          "+"
+        ],
+        [
+          "adr-effective-language-early-literacy-low-ses-kindergarteners",
+          "+"
+        ],
+        [
+          "link-prepost-vocabulary-gains-spanish-english",
+          "~"
+        ],
+        [
+          "posttest-between-group-expressive-significant-receptive-null",
+          "~"
+        ],
+        [
+          "adr-treatment-intensity-moderates-language-literacy-outcomes",
+          "~"
+        ],
+        [
+          "comparable-vocabulary-gains-across-storytelling-conditions",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "conversational-turns-predict-language-development",
+      "question": "Is it how much adults talk to young children, or how they talk with them, that goes with language growth?",
+      "members": [
+        [
+          "within-ses-quality-over-quantity",
+          "+"
+        ],
+        [
+          "parent-language-growth-correlates-child-language",
+          "+"
+        ],
+        [
+          "related-turns-stronger-vocabulary-relation",
+          "~"
+        ],
+        [
+          "rare-word-use-30-months-predicts-vocabulary-42-months",
+          "+"
+        ],
+        [
+          "child-directed-speech-predicts-vocabulary-low-ses",
+          "~"
+        ],
+        [
+          "maternal-input-quantity-predicts-vocabulary-gains-spanish-learners",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "book-sharing-receptive-language-small-effect",
+      "question": "Does training parents and carers to read and talk with their child raise the child's language?",
+      "members": [
+        [
+          "bs-training-cdi-comprehension-gain",
+          "+"
+        ],
+        [
+          "bebs-child-language-gains",
+          "+"
+        ],
+        [
+          "coached-children-more-words-18-months",
+          "+"
+        ],
+        [
+          "caregiver-emt-improves-receptive-language-toddlers",
+          "+"
+        ],
+        [
+          "home-plus-preschool-beats-preschool-only-spanish",
+          "+"
+        ],
+        [
+          "summer-parent-book-reading-improves-receptive-vocabulary",
+          "+"
+        ],
+        [
+          "shared-reading-intervention-tadi-language-effect",
+          "+"
+        ],
+        [
+          "caregiver-emt-observational-expressive-vocabulary-gain",
+          "~"
+        ],
+        [
+          "book-sharing-dosage-moderates-language-outcomes",
+          "~"
+        ],
+        [
+          "implementer-moderates-intervention-effect",
+          "~"
+        ],
+        [
+          "caregiver-emt-no-broad-expressive-language-effect",
+          "-"
+        ],
+        [
+          "crain-thoreson-dale-1999-parent-led-null-effects",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "vocabulary-programs-insufficient-to-close-vocabulary-gap",
+      "question": "Do preschool language and vocabulary programmes raise children's vocabulary beyond the words they teach?",
+      "members": [
+        [
+          "no-distal-language-effects-ppvt-celf",
+          "+"
+        ],
+        [
+          "no-group-difference-receptive-vocabulary-ppvt-gains",
+          "+"
+        ],
+        [
+          "waterford-level-one-no-discernible-oral-language-effects",
+          "+"
+        ],
+        [
+          "ubc-no-significant-child-outcomes",
+          "+"
+        ],
+        [
+          "posttest-between-group-expressive-significant-receptive-null",
+          "~"
+        ],
+        [
+          "world-of-words-expressive-vocabulary-significant",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "ready4k-texts-improve-preschool-literacy",
+      "question": "Do text messages to parents raise children's attainment?",
+      "members": [
+        [
+          "pep-texting-small-maths-attainment-gain",
+          "~"
+        ],
+        [
+          "gamification-plus-texting-beats-gamification-only",
+          "~"
+        ],
+        [
+          "tips-by-text-no-reading-improvement",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "tools-of-the-mind-mixed-evaluation-results",
+      "question": "Does a play-based self-regulation curriculum such as Tools of the Mind improve young children's executive function and learning?",
+      "members": [
+        [
+          "tools-ef-gains-moderated-by-hyperactivity",
+          "~"
+        ],
+        [
+          "tools-mind-kindergarten-academic-gains",
+          "+"
+        ],
+        [
+          "tools-mind-faster-ef-reaction-time",
+          "+"
+        ],
+        [
+          "tools-montessori-curricula-improve-efs",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "false-belief-training-no-language-effect",
+      "question": "Does training executive function or theory of mind in early childhood improve language and literacy?",
+      "members": [
+        [
+          "embedded-cognitive-flexibility-no-overall-advantage-winter-kindergarten",
+          "+"
+        ],
+        [
+          "no-far-transfer-behavior-learning-outcomes",
+          "+"
+        ],
+        [
+          "ef-training-far-transfer-literacy",
+          "-"
         ]
       ]
     }

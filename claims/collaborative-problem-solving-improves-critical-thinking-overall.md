@@ -41,6 +41,21 @@ Random-effects meta-analysis of 79 effect quantities from 36 experimental or qua
 
 > "the cumulative impact size of cooperative problem-solving is 0.82, which is statistically significant (z = 12.78, P < 0.01, 95% CI [0.69, 0.95]), and can encourage learners to practice critical thinking."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does learning in cooperative or collaborative groups improve critical thinking?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (5 causal, 1 quant-synthesis), `q2`–`q4`, 4 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Xu 2023](https://doi.org/10.1057/s41599-023-01508-1) | q3 / q4 · quant-synthesis · r2 | i3; i? | this claim; [Teaching type, intervention duration, subject area, group size, and learning scaffold sign](five-significant-moderators-cps-critical-thinking.md) (qualifies) |
+| [Silva 2022](https://doi.org/10.26822/iejee.2022.274) | q2 · causal · r2 | i3; i? | [Cooperative learning with Think-Pair-Share and RoundTable was followed by larger critical ](tps-roundtable-cooperative-learning-critical-thinking-gains.md) (supports); [Cooperative learning gains were large for observation and interpretation but small for ana](cooperative-learning-skill-specific-ct-gains.md) (qualifies); [Cooperative learning, with or without concept maps, produced significantly greater critica](cl-greater-cct-gains-than-lecture.md) (supports) |
+| [Aslan 2026](https://doi.org/10.14812/cuefd.1736673) | q2 · causal · r2 | i2 · medium effect, η² = .09 | [Cooperative learning with Think-Pair-Share and RoundTable was followed by larger critical ](tps-roundtable-cooperative-learning-critical-thinking-gains.md) (supports) |
+| Kaddoura 2013 | q2 · causal · r2 | i? | [Cooperative learning with Think-Pair-Share and RoundTable was followed by larger critical ](tps-roundtable-cooperative-learning-critical-thinking-gains.md) (supports) |
+| [Silva 2023](https://doi.org/10.29333/iji.2023.16315a) | q2 · causal · r1 | i?; i3 | [Critical and creative thinking scores rose from pre-test to post-test in Portuguese underg](cooperative-methods-raise-cct-skills-over-lecture.md) (supports) |
+| [Ghufron 2023](https://doi.org/10.29333/iji.2023.1614a) | q2 · causal · r1 | i? | [STAD-type cooperative learning with an electronic learning tool significantly improved fif](stad-elt-raises-critical-thinking-posttest.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

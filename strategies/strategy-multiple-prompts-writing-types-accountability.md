@@ -40,7 +40,7 @@ For accountability uses such as high school graduation writing requirements, the
 
 - [Correlations among performance tasks are low and drop as tasks become more heterogeneous, in writing and hands-on science assessments](../claims/claim-low-cross-task-correlations-performance-assessments.md) [+M]
 - [Adding tasks raises score reliability markedly and regularly, while adding raters yields irregular gains depending on the rater-to-score reliability ratio](../claims/claim-adding-tasks-raises-score-reliability-more-than-raters.md) [+M]
-- [Score reliability of performance assessments tends to be lower, often markedly lower, than rater reliability](../claims/claim-score-reliability-lower-than-rater-reliability.md) [~M]
+- [In direct writing assessments, score reliability tends to be lower, often markedly lower, than rater reliability](../claims/claim-score-reliability-lower-than-rater-reliability.md) [~M]
 - [Rater reliability varies widely with scoring rubric specificity, scale points, and administrative conditions](../claims/claim-rater-reliability-varies-with-rubrics-and-conditions.md) [~M]
 
 ## Related Strategies

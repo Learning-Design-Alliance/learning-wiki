@@ -43,7 +43,8 @@ Between-subjects repeated-measures ANOVA of a 2×2 (A×E) factorial experiment w
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Randomized controlled trials show automated real-time and AI-based feedback improves surgical skill acquisition, particularly for under-performers](automated-feedback-rct-improves-surgical-skills.md) — the general claim this finding bears on, with the studies behind it
 - [The effect of Aim Assist guidance is invariant of expertise: the A × E interaction is not significant for either performance measure](guidance-effect-invariant-of-expertise.md) — related
 - [Shooting accuracy was inversely related to target distance and speed, with no effect of direction of movement](accuracy-inversely-distance-speed.md) — related

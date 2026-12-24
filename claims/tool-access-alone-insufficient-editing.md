@@ -43,8 +43,9 @@ Descriptive examination of control-group pre-/posttest responses in the randomiz
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mobile device-based interventions are very effective for individuals with intellectual disabilities, with a mean PND of 91.8 across 140 observed cases](mobile-devices-very-effective-id-mean-pnd-91-8.md) — the general claim this finding bears on, with the studies behind it
 - [EDIT Strategy instruction significantly improves total editing errors corrected by college students with IDD at posttest](edit-strategy-improves-total-editing-errors-posttest.md) — related
 - [Interviewed students valued idea generation and peer evaluation but reported difficulties with editing checklists and unhelpful peer feedback](mixed-interview-perceptions-peer-evaluation.md) — related
 - [EDIT Strategy effects maintained at 5 weeks for total, spelling, punctuation, and substance errors](edit-strategy-maintenance-5-weeks.md) — related

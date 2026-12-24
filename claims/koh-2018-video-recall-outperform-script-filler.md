@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In Koh et al.'s experiment, instructional video and free-recall groups outperformed teaching-script and filler-task groups in comprehension, but did not differ from each other"
-description: "In Koh et al.'s experiment, instructional video and free-recall groups outperformed teaching-script and filler-task groups in comprehension, but did not differ from each other"
+title: "In Koh et al.'s experiment, learners who made an instructional video without materials or took a free-recall test comprehended more than those who read a teaching script aloud or did a filler task, and did not differ from each other"
+description: "In Koh et al.'s experiment, learners who made an instructional video without materials or took a free-recall test comprehended more than those who read a teaching script aloud or did a filler task, and did not differ from each other"
 id: koh-2018-video-recall-outperform-script-filler
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# In Koh et al.'s experiment, instructional video and free-recall groups outperformed teaching-script and filler-task groups in comprehension, but did not differ from each other
+# In Koh et al.'s experiment, learners who made an instructional video without materials or took a free-recall test comprehended more than those who read a teaching script aloud or did a filler task, and did not differ from each other
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2` · `i0`–`i2`

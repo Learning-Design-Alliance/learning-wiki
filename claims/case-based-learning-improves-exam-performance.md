@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Case-based learning improves exam performance
+title: "In one college biology class, students scored higher on exam questions about topics taught with case studies than about topics taught with lectures and reading"
 status: review
 generated:
   by: claude/unspecified
@@ -29,11 +29,11 @@ sources:
     rigour: 3
 ---
 
-# Case-based learning improves exam performance
+# In one college biology class, students scored higher on exam questions about topics taught with case studies than about topics taught with lectures and reading
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r2`, 1 review `r3` · `q2`–`q3`
-> **Currency** · newest study 2015 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 This claim concerns [case-based learning](../elements/case-based-learning.md) — instruction organized around the analysis of realistic, contextualized cases — and its effect on performance on course examinations relative to conventional instruction.
 
@@ -64,13 +64,32 @@ A Best Evidence Medical Education review of case-based learning in prequalificat
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does teaching through realistic cases, by itself, raise learning?* This table gathers the studies behind this claim and the 1 narrower claims that bear on it: **3 distinct studies** (2 review, 1 causal), `q2`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does teaching through realistic cases, by itself, raise learning?* This table gathers the studies behind this claim and the 23 narrower claims that bear on it: **22 distinct studies** (11 causal, 7 quant-synthesis, 3 review, 1 design), `q2`–`q4`, 5 of 22 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Bonney 2015](https://doi.org/10.1128/jmbe.v16i1.846) | q2 · causal · r2 | i? | this claim |
 | [Thistlethwaite et al. 2012](https://doi.org/10.3109/0142159x.2012.680939) | q3 · review · r3 | i? | this claim |
 | [Zhao J 2026](https://doi.org/10.3389/feduc.2026.1907589) | q2 · review · r2 | i? | [Case-based learning benefits were reported particularly when GenAI was embedded in faculty](genai-cbl-faculty-guided-conditional-benefits.md) (qualifies) |
+| [Wu Fanghui 2023](https://doi.org/10.1186/s12909-023-04525-5) | q4 · quant-synthesis · r2 | i2 | [Case-based learning yields significantly higher psychology exam scores than lecture-based ](cbl-psychology-exam-scores-pooled-effect.md) (supports) |
+| [Zhang Shuai-Long 2024](https://doi.org/10.1186/s12909-024-06291-4) | q3 · quant-synthesis · r3 | i3 | [CBL is the highest-ranked strategy for enhancing medical students' theoretical test scores](cbl-highest-ranked-theoretical-test-scores-nma.md) (supports) |
+| [Li Xiangyu 2024](https://doi.org/10.1186/s12909-024-06397-9) | q3 · quant-synthesis · r2 | i? | [CBL shows the largest effect on theoretical exam scores versus LBL (MD = 13.12) and ranks ](cbl-largest-theoretical-exam-effect-neurology-nma.md) (supports) |
+| [Dong Haitao 2022](https://doi.org/10.1136/bmjopen-2020-048497) | q3 / q4 · quant-synthesis · r3 | i3 | [CBL significantly increases knowledge scores compared with LBL in Chinese dental education](cbl-increases-knowledge-scores-chinese-dental.md) (supports); [CBL improves knowledge scores for senior and 5th-year students but not significantly for j](cbl-knowledge-scores-by-training-level.md) (qualifies) |
+| [Chen Min 2025](https://doi.org/10.1186/s12909-025-07927-9) | q2 / q3 · quant-synthesis · r2 | i2; i? | [CBL produces significantly higher exam scores than LBL in pharmacy education (SMD = 0.58)](cbl-higher-exam-scores-than-lbl-pharmacy.md) (supports); [Both case-based learning and traditional lecture significantly increase residents' knowled](cbl-and-lecture-both-improve-residents-research-integrity-knowledge.md) (counts against) |
+| [Pang Xuefei 2024](https://doi.org/10.1016/j.identj.2024.05.016) | q4 · quant-synthesis · r3 | i? | [Case-based learning and combined emerging methods show non-significant pooled advantages o](cbl-combined-methods-nonsignificant-dental.md) (qualifies) |
+| [Kulak 2015](https://doi.org/10.5430/ijhe.v4n4p13) | q3 · causal · r1 | i? | [The CBL group performed significantly better on the final exam than the non-CBL group](cbl-improves-final-exam-performance-biochemistry.md) (supports) |
+| [İlhan-Beyaztaş and Özdemir 2018](https://doi.org/10.11114/jets.v6i3.3035) | q2 · causal · r1 | i? | [Two case-based learning classes scored significantly higher on the post-test than three co](cbl-higher-posttest-than-control-teacher-education.md) (supports) |
+| [Gao Jie 2026](https://doi.org/10.1186/s12909-026-09665-y) | q3 · causal · r2 | i? | [Orthodontic students randomly assigned to case review-based learning scored higher on the ](cbl-improves-orthodontic-exam-scores.md) (supports) |
+| [Prajna K. Shetty 2026](https://doi.org/10.1186/s12909-025-08334-w) | q2 · causal · r2 | i? | [CBPD-CM students outperformed didactic-lecture students on immediate posttests for both pa](cbpd-cm-outperformed-dl-posttest.md) (supports) |
+| [Liu Zhipeng 2024](https://doi.org/10.1186/s12909-024-06372-4) | q2 · design · r2 | i? | [Medical students in a joint programme taught preventive medicine with case-based learning ](cbl-higher-final-exam-preventive-medicine.md) (supports) |
+| [Abraham R 2008](https://doi.org/10.1186/1472-6920-8-40) | q2 · causal · r1 | i? | [Medical students taught physiology with added clinical cases and critical-thinking questio](copt-experimental-outperformed-control.md) (qualifies) |
+| [Sandelowsky Hanna 2018](https://doi.org/10.1136/bmjopen-2018-021982) | q3 · causal · r2 | i? | [No statistically significant difference between case method and traditional lecture CME in](no-difference-case-method-vs-lectures-copd.md) (counts against) |
+| [Shen Y 2025](https://doi.org/10.3389/feduc.2025.1521548) | q2 · causal · r1 | i? | [Case-based otolaryngology teaching that integrates ideological and political education sho](case-based-ideological-education-otolaryngology-exam-scores-null.md) (counts against) |
+| [Tang Shiying 2026](https://doi.org/10.1186/s12909-026-08730-w) | q2 · causal · r2 | i0 | [MDT-CBL interns scored numerically higher than traditionally taught interns on a urology k](mdt-cbl-knowledge-test-null-pilot.md) (counts against) |
+| [Rao Lijia 2026](https://doi.org/10.1186/s12909-026-08937-x) | q3 · causal · r1 | i? | [The hybrid CBL-SST-simulator model shows no significant difference from lecture-based lear](hybrid-cbl-sst-no-difference-theoretical-knowledge.md) (counts against) |
+| [Vundum Jonathon 2025](https://doi.org/10.1007/s13187-025-02651-w) | q2 · review · r2 | i? | [In a randomised trial of 80 first-year postgraduate oncology trainees, a CBL group that al](bi-rct-cbl-higher-posttest-scores-satisfaction.md) (qualifies) |
+| [Tsekhmister Y 2023](https://doi.org/10.29333/ejgm/13315) | q3 · quant-synthesis · r1 | i? | [Pooled total across subgroups: case-based learning vs comparators MD 1.26 (-0.20, 2.72), n](cbl-pooled-md-1-26-not-significant.md) (qualifies) |
+| [Yu B 2026](https://doi.org/10.1186/s12909-026-09602-z) | q2 · causal · r1 | i? | [Students taught with integrated Rain Classroom and CBL scored significantly lower on objec](rain-classroom-cbl-lower-objective-scores.md) (counts against); [Students taught with integrated Rain Classroom and CBL scored significantly higher on subj](rain-classroom-cbl-higher-subjective-scores.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

@@ -62,8 +62,9 @@ Meta-regression (Table 8) adding controls for schooling-level-by-subject, assess
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Tutoring programs conducted during school tend to have larger impacts than after-school programs](during-school-tutoring-larger-impacts.md) — the general claim this finding bears on, with the studies behind it
 - [Blueprint Math Fellows tutoring raised middle school students' math test scores by 0.12 standard deviations relative to nonparticipant peers](blueprint-tutoring-012-sd-math-gain.md) — related
 - [Smaller tutoring programs serve larger percentages of historically marginalized students, consistent with heterogeneous effects attenuating impacts as programs scale](smaller-programs-serve-more-marginalized-students.md) — related
 - [Pooled tutoring effects are smaller in larger programs, from 0.55 SD for programs under 100 students to 0.25 SD at 400-999 and a non-significant 0.14 SD at 1,000 or more](tutoring-effects-decline-with-program-scale.md) — related

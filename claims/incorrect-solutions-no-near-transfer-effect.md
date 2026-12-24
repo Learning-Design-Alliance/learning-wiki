@@ -62,8 +62,9 @@ Experiment 2 (39 students after one exclusion; two groups) near-transfer GLM: "n
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Comparing incorrect with correct examples can improve understanding more than studying correct examples only, as in one experiment on decimals](erroneous-examples-build-conceptual-knowledge.md) — the general claim this finding bears on, with the studies behind it
 - [Highlighting the specific error enhanced near transfer for low-prior-knowledge learners but not for high-prior-knowledge learners, and did not foster far transfer](error-highlighting-helps-low-prior-knowledge-near-transfer.md) — related
 - [Mixing correct and incorrect solutions in worked examples fosters far transfer only for learners with high prior knowledge and hinders low-prior-knowledge learners](erroneous-examples-prior-knowledge-interaction.md) — related
 - [When learning with incorrect solutions, the quality of self-explanations was strongly related to transfer performance](self-explanation-quality-transfer-incorrect-solutions.md) — related

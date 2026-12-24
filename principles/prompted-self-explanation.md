@@ -71,6 +71,18 @@ Ask for three facts when the brief omits them: **what will learners be studying 
 | Several units follow one another in a course (physics) | Keep prompting in the first unit even if the later unit has none; in one study prompting in electricity accelerated learning of magnetism | [Prompting accelerated future learning in physics](../claims/self-explanation-accelerated-future-learning-physics.md) [+M] |
 | The learners are adults or university students | Carry the average gain over with more confidence than for children; the meta-analytic effect was largest at university level | [Effects are slightly smaller for elementary and high school than university](../claims/self-explanation-mixed-elementary.md) [~M] |
 
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does prompting learners to explain what they study or solve improve their understanding, and on which outcomes?* [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [+S]
+- *When is self-explaining worth its extra time, and what can it cost compared with being given an explanation or practising retrieval?* [Self-explanation prompts beat unguided studying for equal time, but show no overall advantage over instructional explanations and can be weaker than repeated testing](../claims/instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) [~M]
+- *Does prompting learners to self-explain help them solve new kinds of problems, and does that last?* [Prompted self-explanation improves children's procedural transfer on mathematical equivalence problems regardless of instructional condition, and the benefit persists over a 2-week delay](../claims/self-explanation-promotes-transfer-regardless-of-condition.md) [+M]
+- *When learners already study worked examples, does adding self-explanation prompts help them learn more?* [Self-explanation prompts improve undergraduates' conceptual learning of fraction division from worked examples](../claims/self-explanation-prompts-improve-conceptual-fraction-division-learning.md) [+M]
+- *Do learners who explain better, or more, learn more?* [Learning gains from worked-out examples are substantially predicted by qualitative differences in self-explanation characteristics even when time-on-task is controlled](../claims/self-explanation-quality-predicts-learning-gains.md) [+M]
+- *Which kinds of self-explanation prompt produce the best explanations and learning?* [The assisting self-explanation prompt effect: assisting prompts elicit high-quality self-explanations and deep understanding](../claims/assisting-self-explanation-prompt-effect.md) [+M]
+- *Does self-explaining help learners judge how well they understand?* [A self-explanation instruction during rereading improves monitoring accuracy for all readers above mere rereading (Experiment 2)](../claims/self-explanation-improves-metacomprehension-accuracy.md) [+M]
+
 ## Default design, while the dose is untested
 
 A proposal a designer can act on and revise. The wiki's claims test whether a prompt helps, and which form; none of them tests the number of prompts or the progression across sessions, so those steps are labelled untested.

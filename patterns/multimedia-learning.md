@@ -25,7 +25,7 @@ sources:
 # Multimedia Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 125 claims (52 for, 69 mixed, 4 against) · 121 studies (84 causal, 14 review, 11 quant-synthesis, 5 theoretical, 3 associational, 2 qualitative, 2 design), `q1`–`q4` · 40 of 121 report an effect size · 96 claims rest on one study
+> **Evidence** · 131 claims (53 for, 74 mixed, 4 against) · 124 studies (84 causal, 16 review, 12 quant-synthesis, 5 theoretical, 3 associational, 2 qualitative, 2 design), `q1`–`q4` · 41 of 124 report an effect size · 102 claims rest on one study
 
 ## Description and scope
 
@@ -107,6 +107,14 @@ Ask for four facts when the brief omits them: **who controls the pace** (system-
 - *Animation or a static picture?* [Animation beats static pictures for identifying motions](../claims/animation-beats-static-pictures-for-identifying-motions.md) [+M] against [a single picture beats animation for spatial arrangements](../claims/single-picture-beats-animation-for-spatial-arrangements.md) [~M]
 - *Does adding a picture help at all?* [Words with graphics beat words alone on transfer](../claims/generative-processing-principles-mayer-2008.md) [+M], qualified by [instructional visuals did not affect test performance](../claims/instructional-visuals-no-effect-test-performance-or-test-explain-accuracy.md) [~M]
 - *Will learners use pause and replay?* [Strategy guidance beats unguided learner control](../claims/strategy-guidance-beats-unguided-learner-control-immediate.md) [+M]
+- *Do words with a relevant picture beat words alone?* [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](../claims/multimedia-principle-improves-learning.md) [+M]
+- *Does an animation teach better than still pictures?* [Animation produces a small overall learning advantage over static graphics in multimedia instruction](../claims/animation-small-overall-advantage-over-static-graphics.md) [+M]
+- *Do learners learn more from a video than from text or an illustrated text on the same content?* [Video replacing static media (e.g., text) benefits learning more than video replacing a teacher](../claims/video-vs-static-media-stronger-than-vs-teacher.md) [~M]
+- *Should learners control the pace of an animation or video, or should it run at a set pace?* [Several meta-analyses broadly agree that whether learner control helps depends on what learners control and under which conditions](../claims/learner-control-pace-versus-pedagogical.md) [~M]
+- *Does breaking a continuous presentation into segments improve learning over presenting it whole?* [Segmenting Improves Multimedia Learning](../claims/segmenting-improves-multimedia-learning.md) [~M]
+- *Does showing the instructor on screen help learners learn from a video?* [On-screen instructor presence does not reliably improve learning performance, retention, or transfer](../claims/instructor-presence-cognitive-outcomes-inconclusive.md) [~M]
+- *Should a picture be realistic and detailed, or simplified?* [Realism effects on learning depend on knowledge type: advantages for surface learning, disadvantages for abstract content](../claims/knowledge-type-moderates-realism-effects.md) [~W]
+- *Can learners listen to or watch a lecture faster than normal speed without understanding less?* [Comprehension of audio-only podcast-style clips is not significantly impaired at playback speeds up to 2.5x, though performance numerically declines with speed](../claims/audio-only-comprehension-preserved-up-to-2-5x.md) [~W]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -128,7 +136,7 @@ Claims linked to this page later go here until they are read against the model.
 - [Readers judge a diagram's argumentative position above chance in all conditions except when both text and color are absent, and deleting graphics is more detrimental than deleting text](../claims/reading-position-judgments-cue-conditions.md) [~W] — read 2026-10-19: perception of argument diagrams in 4-second judgments, not learning from an explanation; does not change the model.
 - [Prior research failed to find clear evidence that animated graphics improve comprehension over static graphics](../claims/animation-research-lacks-clear-evidence-over-static.md) [~W] — read 2026-10-19: an article's introductory characterisation of earlier work, no new data; the animation-or-static rule above rests on the experiments and meta-analysis.
 - [Students adapted representation choices to task: the model was viewed more for the three-dimensional dihedral animation, the graph more for the two-dimensional bending and stretching animations](../claims/representation-choice-varies-with-animation-content.md) [~W] — read 2026-10-19: ten chemistry students choosing among linked representations; multiple representations are scoped out of this page.
-- [Learning with multiple representations imposes high demands and often fails to produce expected results because learners do not integrate the representations](../claims/multi-representational-learning-integration-failure.md) [~W] — read 2026-10-19: an article's motivating statement with no data printed; consistent with the scope note on multiple representations.
+- [The authors of a study of self-explanation prompts state, without citing data in the abstract, that learning with multiple representations often falls short because learners do not integrate the representations](../claims/multi-representational-learning-integration-failure.md) [~W] — read 2026-10-19: an article's motivating statement with no data printed; consistent with the scope note on multiple representations.
 - [In Chun and Plass's CyberBuch studies, the text + picture annotation group significantly outperformed text-definition and text + video groups on a vocabulary test](../claims/chun-plass-text-picture-outperformed-text-video.md) [+W] — read 2026-10-19: vocabulary glosses, reported second-hand; language-learning glosses are scoped out of this page.
 - [In Yoshii's study, text + picture glosses beat text-only glosses only on a definition-supply test, with no L1 versus L2 gloss difference](../claims/yoshii-text-picture-definition-supply-only.md) [+W] — read 2026-10-19: vocabulary glosses, reported second-hand; scoped out with the item above.
 - [The segmentation advantage is maintained across repeated readings and is widespread across participants](../claims/segmentation-effect-maintained-repeated-readings.md) [~W] — read 2026-10-19: "segmentation" here is printing text in phrase units for children's reading, not dividing a narrated presentation, so it does not bear on the segmentation rule.
@@ -270,8 +278,8 @@ Multimedia Learning is the short-form canonical target for patterns that combine
 - [Dual Coding](../principles/dual-coding.md)
 - [Cognitive Load Management](../principles/cognitive-load-management.md)
 - [Different media combinations significantly affect the recall and retention of information](../claims/media-combinations-affect-recall-and-retention.md) [+W]
-- [Multimedia Principle Improves Learning](../claims/multimedia-principle-improves-learning.md) [+S]
-- [Multiple representations improve learning](../claims/multiple-representations-improve-learning.md) [+M]
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](../claims/multimedia-principle-improves-learning.md) [+S]
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](../claims/multiple-representations-improve-learning.md) [+M]
 - [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](../claims/modality-effect-narration-over-text.md) [+M]
 
 ## Design

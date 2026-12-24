@@ -44,11 +44,12 @@ Quasi-experimental pre-test/post-test control-group study of 162 9th-graders in 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Emotional Intelligence](../learner-variables/emotional-intelligence.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [An emotional intelligence program significantly increased adolescent emotional intelligence (attention, clarity, repair) relative to control](ei-program-increases-adolescent-ei.md) — the general claim this finding bears on, with the studies behind it
 - [Descriptively, experimental-group students' emotional intelligence totals rose over the program while control-group totals fell, with divergent sub-dimension patterns](descriptive-ei-gains-experimental-declines-control.md) — related
 - [A 16-week SEM-SEL volleyball program produced significantly higher posttest emotional intelligence scores than the current curriculum, favoring the experimental group](sem-sel-volleyball-raises-emotional-intelligence.md) — related
 - [Observed-violence perceptions differed in favour of the TPSR experimental group at post-test](tpsr-observed-violence-posttest-advantage.md) — related

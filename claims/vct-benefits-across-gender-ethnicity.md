@@ -41,6 +41,20 @@ Repeated-measures ANOVA by gender and minority status (N=525, Table 7) of high s
 
 > "Female students enjoyed the simulation a little more than their male counterparts (Male: M = 3.50, SD  = 0.67; Female: M = 3.75, SD  = 0.74, partial eta squared = .027)  and Minority students reported slightly higher levels of engagement with the simulation than White students (Non-minority: M = 3.43, SD  = 0.66; Minority: M = 3.56, SD  = 0.63, partial eta squared = .027)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do boys and girls, and other groups, gain about equally from learning games and simulations?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (5 causal), `q2`–`q3`, 2 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Bowling 2017 | q2 · causal · r1 | i? | this claim |
+| [Ming-Hsiu Mia Chen; Shih-Ting Tsai; Chi-Cheng Chang 2019](https://doi.org/10.3390/educsci9020079) | q2 · causal · r1 | i? | [Gender had no significant effect on learning outcomes under game-based instruction after a](gender-no-significant-effect-game-based-outcomes.md) (supports) |
+| McKinney 2026 | q3 · causal · r2 | i2 | [NBA Math Hoops math gains are larger for students entering with stronger incoming math sco](nba-math-hoops-greater-gains-stronger-incoming-math.md) (qualifies) |
+| Okpube Nnaemeka Michael 2016 | q2 · causal · r2 | i? | [In a non-randomised comparison in Nigeria, the algebra test advantage of students taught w](method-gender-interaction-algebra-games.md) (counts against) |
+| [Yanjun Pan 2024](https://doi.org/10.1007/s11423-024-10400-x) | q2 · causal · r1 | i2; i3 | [CT self-efficacy gains varied by gender, grade, and prior Minecraft experience, with signi](gbl-ct-self-efficacy-moderators.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

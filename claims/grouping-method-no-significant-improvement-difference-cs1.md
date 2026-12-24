@@ -43,8 +43,9 @@ Session-level analysis across 11 sessions of an 11-session in-class experiment i
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review reports more benefits for heterogeneously than for homogeneously formed teams, but two controlled studies in college biology detected no overall difference in learning](heterogeneous-teams-more-benefits-than-homogeneous.md) — the general claim this finding bears on, with the studies behind it
 - [Active group discussion correlated only inconsistently with improvement of poor-performing students in CS1 collaborative coding sessions](active-discussion-inconsistent-improvement-cs1.md) — related
 - [75% of productive CS1 discussion groups (active discussion plus poor-performer improvement) were led by expert students](expert-led-productive-groups-75-percent.md) — related
 - [Relevant discussion was associated with somewhat higher improvement rates than irrelevant discussion, but the advantage was inconsistent across CS1 sessions](relevant-vs-irrelevant-discussion-inconsistent-improvement.md) — related

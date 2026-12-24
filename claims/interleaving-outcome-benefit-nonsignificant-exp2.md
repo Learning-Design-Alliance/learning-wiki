@@ -45,6 +45,8 @@ Experiment 2 independent t-test (Bonferroni-corrected p < 0.025) on the 10-item 
 Problems in the article itself, found on checking this page against it: Experiment 2 prints the blocked test score as M = 5.83, SD = 1.60, the same figures as that group's predicted score a few lines earlier. With the interleaved mean of 6.92 (SD 2.06) they do not give the printed t = -1.99 or d = -0.23, so the blocked mean looks like a copying error in the article.
 
 ## Related Claims
+
+- [Interleaving category examples improves inductive category learning for visual and mathematical materials, but not for expository texts or word categories](interleaving-improves-inductive-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Interleaved practice produces higher mathematics test scores than blocked practice in a classroom experiment](interleaved-practice-higher-math-test-scores.md) — related
 - [At a 1-day test delay, interleaved practice yields a moderate benefit over blocked practice (d = 0.42)](interleaved-benefit-one-day-delay-d042.md) — related
 - [The interleaving benefit appears in three of four problem-type-by-delay comparisons; the slope-problem effect at 1 day was not statistically significant](interleaving-benefit-by-problem-type-and-delay.md) — related

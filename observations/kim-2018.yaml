@@ -1,0 +1,1293 @@
+# Kim, Belland & Walker (2018): Bayesian meta-analysis of computer-based
+# scaffolding in problem-based learning for STEM education.
+#
+# Intervals are Bayesian 95% credible intervals. The k of each subgroup is the
+# number of outcomes in Table 4 (p. 408), not a number of studies. The
+# subgroups of one moderator split the same 47 outcomes, so the subgroup
+# estimates are not independent of the overall one or of each other's moderator.
+# No test between subgroups is printed, and their intervals overlap: "higher"
+# in a moderator's relationship is the authors' reading of point estimates.
+# The lower bounds for metacognitive (0.17) and strategic (0.14) scaffolding
+# are recorded as printed.
+# "BNones^" in one quote is the text layer's rendering of a quoted "Nones".
+
+schema_version: 2
+
+study:
+  key: kim-2018
+  citation: 'Kim, N. J., Belland, B. R., & Walker, A. E. (2018). Effectiveness of Computer-Based Scaffolding
+    in the Context of Problem-Based Learning for STEM Education: Bayesian Meta-analysis. Educational Psychology
+    Review, 30, 397-429.'
+  doi: 10.1007/s10648-017-9419-1
+  design:
+    family: meta-analysis
+    design_detail: Bayesian random-effects meta-analysis of 21 studies with 47 outcomes comparing computer-based
+      scaffolding in problem-based STEM learning with a control group. Six moderators, each analysed in
+      its own subgroup model. The article does not say how many of the included studies randomised learners.
+  synthesis:
+    model: Random-effects Bayesian meta-analysis with non-informative priors chosen by deviance information
+      criterion (DuMouchel for customization methods, uniform for the rest); WinBUGS 1.4.3 and STATA 14
+    search:
+      databases:
+      - Education Source
+      - PsycInfo
+      - Digital dissertation
+      - CiteSeer
+      - ERIC
+      - PubMed
+      - Academic Search Premier
+      - IEEE
+      - Google scholar
+      date_range: Published January 1, 1990 to December 31, 2015
+      records_included: 21
+    inclusion:
+    - Published between January 1, 1990 and December 31, 2015
+    - Enough information for a Bayesian meta-analysis (treatment-control difference, number of participants,
+      study design)
+    - Conducted in the context of problem-based learning within STEM education
+    - Clearly reveals which types of scaffolding were used
+    - Higher-order thinking skills as the intended outcome of the scaffold
+    data_handling:
+    - Two coders coded independently and reached consensus by discussion; Krippendorff's alpha at or above
+      0.8 for all moderators
+    - Several outcomes from one study enter the analysis where they fall at different moderator levels;
+      the article describes no adjustment for their dependence
+    attempted_but_precluded:
+    - analysis: Effect of motivational scaffolding as a subcategory of scaffolding intervention
+      reason: No included study involved motivational scaffolding
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+- claim: analysis-level-scaffolding-outperforms-synthesis-evaluation
+  bearing: supports
+  anchor: nam-ju-kim-2018
+- claim: cbs-pbl-stem-overall-effect-g-0-385
+  bearing: supports
+  anchor: nam-ju-kim-2018
+- claim: discipline-moderator-scaffolding-effects-bma
+  bearing: supports
+  anchor: nam-ju-kim-2018
+- claim: discipline-moderator-scaffolding-effects-bma
+  bearing: supports
+  anchor: nam-ju-kim-2018-2
+- claim: scaffolding-customization-fading-adding-highest
+  bearing: supports
+  anchor: nam-ju-kim-2018
+- claim: scaffolding-intervention-type-moderator-bma
+  bearing: supports
+  anchor: nam-ju-kim-2018
+- claim: scaffolding-intervention-type-moderator-bma
+  bearing: supports
+  anchor: nam-ju-kim-2018-2
+- claim: scaffolding-strategy-moderator-question-prompts-null
+  bearing: supports
+  anchor: nam-ju-kim-2018
+- claim: scaffolding-strategy-moderator-question-prompts-null
+  bearing: supports
+  anchor: nam-ju-kim-2018-2
+- claim: self-selected-customization-highest-effect
+  bearing: supports
+  anchor: nam-ju-kim-2018
+
+evidence_base:
+  unit: studies
+  size:
+    value: 21
+    unit: studies
+  additional_sizes:
+  - value: 47
+    unit: effect-sizes
+    note: outcomes across the 21 studies
+  population:
+    description: Students in problem-based STEM learning. The article gives neither the number of participants
+      pooled nor their educational levels.
+    age: unreported
+  context:
+    setting: Problem-based learning in Science, Technology, Engineering, Mathematics or integrated STEM
+      education
+  variation:
+  - dimension: Discipline (outcomes, Table 4)
+    distribution: Science 25, Technology 7, Engineering 3, Mathematics 5, integrated STEM 7
+  - dimension: Scaffolding intervention (outcomes, Table 4)
+    distribution: Conceptual 31, metacognitive 4, strategic 12, motivational 0
+  - dimension: Scaffolding customization (outcomes, Table 4)
+    distribution: None 32, fading 5, adding 3, fading/adding 7
+  arms:
+  - id: computer-based-scaffolding
+    description: Any computer-based scaffolding used within problem-based learning in STEM education.
+    size:
+      value: 47
+      unit: effect-sizes
+  - id: no-scaffolding
+    description: The control group of each study, which did not receive any scaffolding.
+  - id: metacognitive
+    description: 'Metacognitive scaffolding: lets students reflect on their learning process and encourages
+      them to consider possible problem solutions.'
+    size:
+      value: 4
+      unit: effect-sizes
+  - id: strategic
+    description: 'Strategic scaffolding: helps students identify, find and evaluate information for problem-solving
+      and guides a suitable approach.'
+    size:
+      value: 12
+      unit: effect-sizes
+  - id: conceptual
+    description: 'Conceptual scaffolding: expert hints, concept mapping and visualization that help students
+      identify what to consider when solving the problem.'
+    size:
+      value: 31
+      unit: effect-sizes
+  - id: fading-adding
+    description: Scaffolding that increases or is pulled away depending on students' current learning
+      status and requests (fading/adding).
+    size:
+      value: 7
+      unit: effect-sizes
+  - id: fading
+    description: Scaffolding introduced and then pulled away (fading).
+    size:
+      value: 5
+      unit: effect-sizes
+  - id: adding
+    description: Scaffolding whose frequency or elements increase as the intervention goes on (adding).
+    size:
+      value: 3
+      unit: effect-sizes
+  - id: no-customization
+    description: Scaffolding that neither increased nor decreased in nature or frequency (none).
+    size:
+      value: 32
+      unit: effect-sizes
+  - id: self-selected
+    description: Customization (fading and/or adding) requested by the students themselves.
+    size:
+      value: 3
+      unit: effect-sizes
+  - id: performance-adapted
+    description: Customization based on students' current learning performance and status.
+    size:
+      value: 8
+      unit: effect-sizes
+  - id: fixed-interval
+    description: Customization after a predetermined number of events or a fixed time interval.
+    size:
+      value: 4
+      unit: effect-sizes
+  - id: expert-modeling
+    description: Scaffolding that presents how an expert performs the task.
+    size:
+      value: 2
+      unit: effect-sizes
+  - id: feedback
+    description: Scaffolding that gives students information about their performance.
+    size:
+      value: 6
+      unit: effect-sizes
+  - id: hints
+    description: Clues or suggestions that help students go forward.
+    size:
+      value: 6
+      unit: effect-sizes
+  - id: multiple-strategies
+    description: Several scaffolding strategies combined in one system.
+    size:
+      value: 9
+      unit: effect-sizes
+  - id: question-prompts
+    description: Question prompts that direct attention to important problem elements and encourage elaboration.
+    size:
+      value: 24
+      unit: effect-sizes
+  - id: analysis
+    description: Scaffolding intended to improve analysis (identifying components of information and relations
+      between them).
+    size:
+      value: 11
+      unit: effect-sizes
+  - id: synthesis
+    description: Scaffolding intended to improve synthesis (recognising patterns of components and forming
+      a new whole).
+    size:
+      value: 14
+      unit: effect-sizes
+  - id: evaluation
+    description: Scaffolding intended to improve evaluation (judging the value of material on definite
+      criteria).
+    size:
+      value: 22
+      unit: effect-sizes
+  - id: engineering
+    description: Scaffolding used in Engineering.
+    size:
+      value: 3
+      unit: effect-sizes
+  - id: mathematics
+    description: Scaffolding used in Mathematics.
+    size:
+      value: 5
+      unit: effect-sizes
+  - id: technology
+    description: Scaffolding used in Technology.
+    size:
+      value: 7
+      unit: effect-sizes
+  - id: science
+    description: Scaffolding used in Science.
+    size:
+      value: 25
+      unit: effect-sizes
+  - id: integrated-stem
+    description: Scaffolding used in integrated STEM education.
+    size:
+      value: 7
+      unit: effect-sizes
+
+comparisons:
+- id: scaffolding-vs-none
+  kind: between-groups
+  index_arm: computer-based-scaffolding
+  reference_arm: no-scaffolding
+  description: Computer-based scaffolding against a control group without scaffolding, all outcomes pooled.
+- id: metacognitive-vs-none
+  kind: between-groups
+  index_arm: metacognitive
+  reference_arm: no-scaffolding
+  description: 'Scaffolding intervention subgroup: metacognitive against control groups without scaffolding.'
+- id: strategic-vs-none
+  kind: between-groups
+  index_arm: strategic
+  reference_arm: no-scaffolding
+  description: 'Scaffolding intervention subgroup: strategic against control groups without scaffolding.'
+- id: conceptual-vs-none
+  kind: between-groups
+  index_arm: conceptual
+  reference_arm: no-scaffolding
+  description: 'Scaffolding intervention subgroup: conceptual against control groups without scaffolding.'
+- id: fading-adding-vs-none
+  kind: between-groups
+  index_arm: fading-adding
+  reference_arm: no-scaffolding
+  description: 'Scaffolding customization subgroup: fading-adding against control groups without scaffolding.'
+- id: fading-vs-none
+  kind: between-groups
+  index_arm: fading
+  reference_arm: no-scaffolding
+  description: 'Scaffolding customization subgroup: fading against control groups without scaffolding.'
+- id: adding-vs-none
+  kind: between-groups
+  index_arm: adding
+  reference_arm: no-scaffolding
+  description: 'Scaffolding customization subgroup: adding against control groups without scaffolding.'
+- id: no-customization-vs-none
+  kind: between-groups
+  index_arm: no-customization
+  reference_arm: no-scaffolding
+  description: 'Scaffolding customization subgroup: no-customization against control groups without scaffolding.'
+- id: self-selected-vs-none
+  kind: between-groups
+  index_arm: self-selected
+  reference_arm: no-scaffolding
+  description: 'Scaffolding customization method subgroup: self-selected against control groups without
+    scaffolding.'
+- id: performance-adapted-vs-none
+  kind: between-groups
+  index_arm: performance-adapted
+  reference_arm: no-scaffolding
+  description: 'Scaffolding customization method subgroup: performance-adapted against control groups
+    without scaffolding.'
+- id: fixed-interval-vs-none
+  kind: between-groups
+  index_arm: fixed-interval
+  reference_arm: no-scaffolding
+  description: 'Scaffolding customization method subgroup: fixed-interval against control groups without
+    scaffolding.'
+- id: expert-modeling-vs-none
+  kind: between-groups
+  index_arm: expert-modeling
+  reference_arm: no-scaffolding
+  description: 'Scaffolding strategy subgroup: expert-modeling against control groups without scaffolding.'
+- id: feedback-vs-none
+  kind: between-groups
+  index_arm: feedback
+  reference_arm: no-scaffolding
+  description: 'Scaffolding strategy subgroup: feedback against control groups without scaffolding.'
+- id: hints-vs-none
+  kind: between-groups
+  index_arm: hints
+  reference_arm: no-scaffolding
+  description: 'Scaffolding strategy subgroup: hints against control groups without scaffolding.'
+- id: multiple-strategies-vs-none
+  kind: between-groups
+  index_arm: multiple-strategies
+  reference_arm: no-scaffolding
+  description: 'Scaffolding strategy subgroup: multiple-strategies against control groups without scaffolding.'
+- id: question-prompts-vs-none
+  kind: between-groups
+  index_arm: question-prompts
+  reference_arm: no-scaffolding
+  description: 'Scaffolding strategy subgroup: question-prompts against control groups without scaffolding.'
+- id: analysis-vs-none
+  kind: between-groups
+  index_arm: analysis
+  reference_arm: no-scaffolding
+  description: 'Higher-order thinking skill subgroup: analysis against control groups without scaffolding.'
+- id: synthesis-vs-none
+  kind: between-groups
+  index_arm: synthesis
+  reference_arm: no-scaffolding
+  description: 'Higher-order thinking skill subgroup: synthesis against control groups without scaffolding.'
+- id: evaluation-vs-none
+  kind: between-groups
+  index_arm: evaluation
+  reference_arm: no-scaffolding
+  description: 'Higher-order thinking skill subgroup: evaluation against control groups without scaffolding.'
+- id: engineering-vs-none
+  kind: between-groups
+  index_arm: engineering
+  reference_arm: no-scaffolding
+  description: 'Discipline subgroup: engineering against control groups without scaffolding.'
+- id: mathematics-vs-none
+  kind: between-groups
+  index_arm: mathematics
+  reference_arm: no-scaffolding
+  description: 'Discipline subgroup: mathematics against control groups without scaffolding.'
+- id: technology-vs-none
+  kind: between-groups
+  index_arm: technology
+  reference_arm: no-scaffolding
+  description: 'Discipline subgroup: technology against control groups without scaffolding.'
+- id: science-vs-none
+  kind: between-groups
+  index_arm: science
+  reference_arm: no-scaffolding
+  description: 'Discipline subgroup: science against control groups without scaffolding.'
+- id: integrated-stem-vs-none
+  kind: between-groups
+  index_arm: integrated-stem
+  reference_arm: no-scaffolding
+  description: 'Discipline subgroup: integrated-stem against control groups without scaffolding.'
+
+observations:
+- id: overall-scaffolding-effect
+  sample:
+    value: 47
+    unit: effect-sizes
+  comparison_ref: scaffolding-vs-none
+  outcome:
+    construct: Cognitive learning outcome (higher-order thinking)
+    source_language: cognitive outcomes
+    measure: Outcome measures of the included studies addressing higher-order thinking skills
+    scale: Hedges's g, scaffolding minus control
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: hedges_g
+    estimate: 0.385
+    ci_lower: 0.022
+    ci_upper: 0.802
+    interval_type: credible
+    k:
+      value: 47
+      unit: effect-sizes
+    statistic: Posterior printed as normal with theta = 0.385, sigma = 0.254, tau2 (0, 1000)
+    publication_bias:
+      method: 'Egger''s regression test for small-study effects (Table 5: bias coefficient 1.13, SE .52,
+        t 2.18)'
+      p_value: '0.04'
+      finding: The null hypothesis of no small-study effects was rejected; the authors argue that the
+        Bayesian approach can address this
+    model: Random-effects Bayesian meta-analysis, uniform non-informative prior, 22,000 MCMC iterations
+      with the first 2000 discarded
+  moderators:
+    reported:
+    - variable: Scaffolding customization
+      relationship: Effects read as noticeably higher with customized scaffolding than without customization;
+        fading/adding highest
+      source_quote: when students received customized scaffolding, the effects of scaffolding were noticeably
+        higher than no customized scaffolding and no scaffolding
+    - variable: Scaffolding strategy
+      relationship: Question prompts had the smallest effect of the strategies
+      source_quote: question prompts had the smallest effect size (g = 0.078) among the scaffolding strategies
+    - variable: Higher-order thinking skill
+      relationship: Larger effect for analysis than for synthesis or evaluation
+      source_quote: its effect size (g = 0.537) was much higher than when supporting the recognition of
+        the patterns of components (synthesis level) (g = 0.156)
+    - variable: Discipline
+      relationship: Lower effect in Science than in Technology, Engineering and Mathematics
+      source_quote: BMA showed a relatively lower effect size (g = .146) than for other disciplines (i.e.,
+        Technology, Engineering, and Mathematics)
+    - variable: Scaffolding intervention
+      relationship: Largest for metacognitive, then strategic; conceptual did not show a large effect
+      source_quote: conceptual scaffolding did not show large overall effects (g = 0.126) on learning
+        as compared to the control groups
+    candidate: []
+  observability:
+    population_detail: unreported
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  observability_notes: The number of participants pooled is not printed. The discipline, strategy and
+    customization contrasts are read by the authors from the point estimates; no test between subcategories
+    is printed.
+  source_quote: The general effects of computer-based scaffolding compared to the group who did not receive
+    any scaffolding was g = 0.385 (95% CrI = 0.022 to 0.802) based on 20,000 simulated iterations
+  source_location: Results, Overall Effect Size of Computer-Based Scaffolding, p. 409
+- id: effect-metacognitive
+  sample:
+    value: 4
+    unit: effect-sizes
+  comparison_ref: metacognitive-vs-none
+  outcome:
+    construct: Cognitive learning outcome (higher-order thinking)
+    source_language: cognitive outcomes
+    measure: Outcome measures of the included studies addressing higher-order thinking skills
+    scale: Hedges's g, scaffolding minus control
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: hedges_g
+    estimate: 0.384
+    ci_lower: 0.17
+    ci_upper: 0.785
+    interval_type: credible
+    k:
+      value: 4
+      unit: effect-sizes
+    model: Bayesian subgroup analysis by scaffolding intervention, uniform non-informative prior
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: unreported
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: The effect size was largest for metacognitive scaffolding (g = 0.384, 95% CrI = 0.17 to
+    0.785)
+  source_location: Results, Subgroup Analysis, p. 409; k from Table 4, p. 408
+- id: effect-strategic
+  sample:
+    value: 12
+    unit: effect-sizes
+  comparison_ref: strategic-vs-none
+  outcome:
+    construct: Cognitive learning outcome (higher-order thinking)
+    source_language: cognitive outcomes
+    measure: Outcome measures of the included studies addressing higher-order thinking skills
+    scale: Hedges's g, scaffolding minus control
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: hedges_g
+    estimate: 0.345
+    ci_lower: 0.14
+    ci_upper: 0.692
+    interval_type: credible
+    k:
+      value: 12
+      unit: effect-sizes
+    model: Bayesian subgroup analysis by scaffolding intervention, uniform non-informative prior
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: unreported
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: followed by strategic (g = 0.345, 95% CrI = 0.14 to 0.692)
+  source_location: Results, Subgroup Analysis, p. 409; k from Table 4, p. 408
+- id: effect-conceptual
+  sample:
+    value: 31
+    unit: effect-sizes
+  comparison_ref: conceptual-vs-none
+  outcome:
+    construct: Cognitive learning outcome (higher-order thinking)
+    source_language: cognitive outcomes
+    measure: Outcome measures of the included studies addressing higher-order thinking skills
+    scale: Hedges's g, scaffolding minus control
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: hedges_g
+    estimate: 0.126
+    ci_lower: 0.003
+    ci_upper: 0.26
+    interval_type: credible
+    k:
+      value: 31
+      unit: effect-sizes
+    model: Bayesian subgroup analysis by scaffolding intervention, uniform non-informative prior
+    note: The authors say conceptual scaffolding did not show large overall effects compared with the
+      control groups.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: unreported
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: and conceptual scaffolding (g = 0.126, 95% CrI = 0.003 to 0.260)
+  source_location: Results, Subgroup Analysis, p. 409; k from Table 4, p. 408
+- id: effect-fading-adding
+  sample:
+    value: 7
+    unit: effect-sizes
+  comparison_ref: fading-adding-vs-none
+  outcome:
+    construct: Cognitive learning outcome (higher-order thinking)
+    source_language: cognitive outcomes
+    measure: Outcome measures of the included studies addressing higher-order thinking skills
+    scale: Hedges's g, scaffolding minus control
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: hedges_g
+    estimate: 0.59
+    ci_lower: 0.155
+    ci_upper: 0.985
+    interval_type: credible
+    k:
+      value: 7
+      unit: effect-sizes
+    model: Bayesian subgroup analysis by scaffolding customization, uniform non-informative prior
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: unreported
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: fading/adding showed the highest effect sizes (g = 0.590, 95% CrI = 0.155 to 0.985)
+  source_location: Results, Subgroup Analysis, p. 410; k from Table 4, p. 408
+- id: effect-fading
+  sample:
+    value: 5
+    unit: effect-sizes
+  comparison_ref: fading-vs-none
+  outcome:
+    construct: Cognitive learning outcome (higher-order thinking)
+    source_language: cognitive outcomes
+    measure: Outcome measures of the included studies addressing higher-order thinking skills
+    scale: Hedges's g, scaffolding minus control
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: hedges_g
+    estimate: 0.429
+    ci_lower: 0.015
+    ci_upper: 0.865
+    interval_type: credible
+    k:
+      value: 5
+      unit: effect-sizes
+    model: Bayesian subgroup analysis by scaffolding customization, uniform non-informative prior
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: unreported
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: compared to fading (g =0.429,95% CrI = 0.015 to 0.865)
+  source_location: Results, Subgroup Analysis, p. 410; k from Table 4, p. 408
+- id: effect-adding
+  sample:
+    value: 3
+    unit: effect-sizes
+  comparison_ref: adding-vs-none
+  outcome:
+    construct: Cognitive learning outcome (higher-order thinking)
+    source_language: cognitive outcomes
+    measure: Outcome measures of the included studies addressing higher-order thinking skills
+    scale: Hedges's g, scaffolding minus control
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: hedges_g
+    estimate: 0.443
+    ci_lower: 0.012
+    ci_upper: 0.957
+    interval_type: credible
+    k:
+      value: 3
+      unit: effect-sizes
+    model: Bayesian subgroup analysis by scaffolding customization, uniform non-informative prior
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: unreported
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: and adding scaffolding (g = 0.443, 95% CrI = 0.012 to 0.957)
+  source_location: Results, Subgroup Analysis, p. 410; k from Table 4, p. 408
+- id: effect-no-customization
+  sample:
+    value: 32
+    unit: effect-sizes
+  comparison_ref: no-customization-vs-none
+  outcome:
+    construct: Cognitive learning outcome (higher-order thinking)
+    source_language: cognitive outcomes
+    measure: Outcome measures of the included studies addressing higher-order thinking skills
+    scale: Hedges's g, scaffolding minus control
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: hedges_g
+    estimate: 0.162
+    k:
+      value: 32
+      unit: effect-sizes
+    model: Bayesian subgroup analysis by scaffolding customization, uniform non-informative prior
+    note: The same 32 outcomes gave g = 0.122 under the DuMouchel prior in the customization-methods model;
+      the authors attribute the difference to the prior. The intervals are only in Figs. 6 and 8.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: unreported
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: the effect sizes between two BNones^ from scaffolding customization (g = 0.162) and scaffolding
+    customization methods (g = 0.122) were slightly different
+  source_location: Results, Subgroup Analysis, p. 411; k from Table 4, p. 408
+- id: effect-self-selected
+  sample:
+    value: 3
+    unit: effect-sizes
+  comparison_ref: self-selected-vs-none
+  outcome:
+    construct: Cognitive learning outcome (higher-order thinking)
+    source_language: cognitive outcomes
+    measure: Outcome measures of the included studies addressing higher-order thinking skills
+    scale: Hedges's g, scaffolding minus control
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: hedges_g
+    estimate: 0.519
+    ci_lower: 0.167
+    ci_upper: 0.989
+    interval_type: credible
+    k:
+      value: 3
+      unit: effect-sizes
+    model: Bayesian subgroup analysis by scaffolding customization method, DuMouchel non-informative prior
+    note: DuMouchel prior, unlike the other moderators (uniform prior).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: unreported
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: When scaffolding was customized based on self-selection, the effect sizes of scaffolding
+    were higher (g = 0.519, 95% CrI = 0.167 to 0.989)
+  source_location: Results, Subgroup Analysis, p. 411; k from Table 4, p. 408
+- id: effect-performance-adapted
+  sample:
+    value: 8
+    unit: effect-sizes
+  comparison_ref: performance-adapted-vs-none
+  outcome:
+    construct: Cognitive learning outcome (higher-order thinking)
+    source_language: cognitive outcomes
+    measure: Outcome measures of the included studies addressing higher-order thinking skills
+    scale: Hedges's g, scaffolding minus control
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: hedges_g
+    estimate: 0.434
+    ci_lower: 0.013
+    ci_upper: 0.863
+    interval_type: credible
+    k:
+      value: 8
+      unit: effect-sizes
+    model: Bayesian subgroup analysis by scaffolding customization method, DuMouchel non-informative prior
+    note: DuMouchel prior, unlike the other moderators (uniform prior).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: unreported
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: and performance-adaption (g = 0.434, 95% CrI = 0.013 to 0.863)
+  source_location: Results, Subgroup Analysis, p. 411; k from Table 4, p. 408
+- id: effect-fixed-interval
+  sample:
+    value: 4
+    unit: effect-sizes
+  comparison_ref: fixed-interval-vs-none
+  outcome:
+    construct: Cognitive learning outcome (higher-order thinking)
+    source_language: cognitive outcomes
+    measure: Outcome measures of the included studies addressing higher-order thinking skills
+    scale: Hedges's g, scaffolding minus control
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: hedges_g
+    estimate: 0.376
+    ci_lower: 0.018
+    ci_upper: 0.713
+    interval_type: credible
+    k:
+      value: 4
+      unit: effect-sizes
+    model: Bayesian subgroup analysis by scaffolding customization method, DuMouchel non-informative prior
+    note: DuMouchel prior, unlike the other moderators (uniform prior).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: unreported
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: fixed time interval (g = 0.376, 95% CrI = 0.018 to 0.713)
+  source_location: Results, Subgroup Analysis, p. 411; k from Table 4, p. 408
+- id: effect-expert-modeling
+  sample:
+    value: 2
+    unit: effect-sizes
+  comparison_ref: expert-modeling-vs-none
+  outcome:
+    construct: Cognitive learning outcome (higher-order thinking)
+    source_language: cognitive outcomes
+    measure: Outcome measures of the included studies addressing higher-order thinking skills
+    scale: Hedges's g, scaffolding minus control
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: hedges_g
+    estimate: 0.523
+    ci_lower: 0.03
+    ci_upper: 0.979
+    interval_type: credible
+    k:
+      value: 2
+      unit: effect-sizes
+    model: Bayesian subgroup analysis by scaffolding strategy, uniform non-informative prior
+    note: Rests on two outcomes (Table 4).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: unreported
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: the effect size for expert modeling (g = 0.523, 95% CrI = 0.030 to 0.979)
+  source_location: Results, Subgroup Analysis, p. 411; k from Table 4, p. 408
+- id: effect-feedback
+  sample:
+    value: 6
+    unit: effect-sizes
+  comparison_ref: feedback-vs-none
+  outcome:
+    construct: Cognitive learning outcome (higher-order thinking)
+    source_language: cognitive outcomes
+    measure: Outcome measures of the included studies addressing higher-order thinking skills
+    scale: Hedges's g, scaffolding minus control
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: hedges_g
+    estimate: 0.474
+    ci_lower: 0.026
+    ci_upper: 0.968
+    interval_type: credible
+    k:
+      value: 6
+      unit: effect-sizes
+    model: Bayesian subgroup analysis by scaffolding strategy, uniform non-informative prior
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: unreported
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: and feedback (g = 0.474, 95% CrI = 0.026 to 0.968) approached a middle level
+  source_location: Results, Subgroup Analysis, p. 411; k from Table 4, p. 408
+- id: effect-hints
+  sample:
+    value: 6
+    unit: effect-sizes
+  comparison_ref: hints-vs-none
+  outcome:
+    construct: Cognitive learning outcome (higher-order thinking)
+    source_language: cognitive outcomes
+    measure: Outcome measures of the included studies addressing higher-order thinking skills
+    scale: Hedges's g, scaffolding minus control
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: hedges_g
+    estimate: 0.375
+    ci_lower: 0.013
+    ci_upper: 0.742
+    interval_type: credible
+    k:
+      value: 6
+      unit: effect-sizes
+    model: Bayesian subgroup analysis by scaffolding strategy, uniform non-informative prior
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: unreported
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: hints (g = 0.375, 95% CrI = 0.013 to 0.742)
+  source_location: Results, Subgroup Analysis, p. 411; k from Table 4, p. 408
+- id: effect-multiple-strategies
+  sample:
+    value: 9
+    unit: effect-sizes
+  comparison_ref: multiple-strategies-vs-none
+  outcome:
+    construct: Cognitive learning outcome (higher-order thinking)
+    source_language: cognitive outcomes
+    measure: Outcome measures of the included studies addressing higher-order thinking skills
+    scale: Hedges's g, scaffolding minus control
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: hedges_g
+    estimate: 0.34
+    ci_lower: 0.012
+    ci_upper: 0.698
+    interval_type: credible
+    k:
+      value: 9
+      unit: effect-sizes
+    model: Bayesian subgroup analysis by scaffolding strategy, uniform non-informative prior
+    note: The Results call this a relatively higher effect than no scaffolding; the Discussion calls combining
+      strategies counter-productive.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: unreported
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: multi-forms (g = 0.340, 95% CrI = 0.012 to 0.698)
+  source_location: Results, Subgroup Analysis, p. 411; k from Table 4, p. 408
+- id: effect-question-prompts
+  sample:
+    value: 24
+    unit: effect-sizes
+  comparison_ref: question-prompts-vs-none
+  outcome:
+    construct: Cognitive learning outcome (higher-order thinking)
+    source_language: cognitive outcomes
+    measure: Outcome measures of the included studies addressing higher-order thinking skills
+    scale: Hedges's g, scaffolding minus control
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: hedges_g
+    estimate: 0.078
+    ci_lower: 0.003
+    ci_upper: 0.156
+    interval_type: credible
+    k:
+      value: 24
+      unit: effect-sizes
+    model: Bayesian subgroup analysis by scaffolding strategy, uniform non-informative prior
+    note: Read by the authors as no evident difference from the control group.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: unreported
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: in the case of question prompts, there was no evident ... difference (g = 0.078, 95% CrI
+    = 0.003 to 0.156) as compared to the control group
+  source_location: Results, Subgroup Analysis, pp. 411-412; k from Table 4, p. 408
+- id: effect-analysis
+  sample:
+    value: 11
+    unit: effect-sizes
+  comparison_ref: analysis-vs-none
+  outcome:
+    construct: Analysis skill
+    source_language: higher-order thinking skills
+    measure: Outcome measures of the included studies addressing higher-order thinking skills
+    scale: Hedges's g, scaffolding minus control
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: hedges_g
+    estimate: 0.537
+    ci_lower: 0.038
+    ci_upper: 0.981
+    interval_type: credible
+    k:
+      value: 11
+      unit: effect-sizes
+    model: Bayesian subgroup analysis by higher-order thinking skill, uniform non-informative prior
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: unreported
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: the effect size was highest at the population level (g = 0.537, 95% CrI = 0.038 to ...
+    0.981)
+  source_location: Results, Subgroup Analysis, pp. 412-413; k from Table 4, p. 408
+- id: effect-synthesis
+  sample:
+    value: 14
+    unit: effect-sizes
+  comparison_ref: synthesis-vs-none
+  outcome:
+    construct: Synthesis skill
+    source_language: higher-order thinking skills
+    measure: Outcome measures of the included studies addressing higher-order thinking skills
+    scale: Hedges's g, scaffolding minus control
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: hedges_g
+    estimate: 0.156
+    ci_lower: 0.004
+    ci_upper: 0.329
+    interval_type: credible
+    k:
+      value: 14
+      unit: effect-sizes
+    model: Bayesian subgroup analysis by higher-order thinking skill, uniform non-informative prior
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: unreported
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: higher-order thinking skills related to synthesis (g = 0.156, 95% CrI = 0.004 to 0.329)
+  source_location: Results, Subgroup Analysis, p. 413; k from Table 4, p. 408
+- id: effect-evaluation
+  sample:
+    value: 22
+    unit: effect-sizes
+  comparison_ref: evaluation-vs-none
+  outcome:
+    construct: Evaluation skill
+    source_language: higher-order thinking skills
+    measure: Outcome measures of the included studies addressing higher-order thinking skills
+    scale: Hedges's g, scaffolding minus control
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: hedges_g
+    estimate: 0.147
+    ci_lower: 0.003
+    ci_upper: 0.288
+    interval_type: credible
+    k:
+      value: 22
+      unit: effect-sizes
+    model: Bayesian subgroup analysis by higher-order thinking skill, uniform non-informative prior
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: unreported
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: and evaluation (g = 0.147, 95% CrI = 0.003 to 0.288)
+  source_location: Results, Subgroup Analysis, p. 413; k from Table 4, p. 408
+- id: effect-engineering
+  sample:
+    value: 3
+    unit: effect-sizes
+  comparison_ref: engineering-vs-none
+  outcome:
+    construct: Cognitive learning outcome (higher-order thinking)
+    source_language: cognitive outcomes
+    measure: Outcome measures of the included studies addressing higher-order thinking skills
+    scale: Hedges's g, scaffolding minus control
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: hedges_g
+    estimate: 0.528
+    ci_lower: 0.025
+    ci_upper: 0.983
+    interval_type: credible
+    k:
+      value: 3
+      unit: effect-sizes
+    model: Bayesian subgroup analysis by discipline, uniform non-informative prior
+    note: Rests on three outcomes (Table 4).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: unreported
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: Scaffolding had higher effect sizes when it was used in Engineering (g = 0.528, 95% CrI
+    = 0.025 to 0.983)
+  source_location: Results, Subgroup Analysis, p. 413; k from Table 4, p. 408
+- id: effect-mathematics
+  sample:
+    value: 5
+    unit: effect-sizes
+  comparison_ref: mathematics-vs-none
+  outcome:
+    construct: Cognitive learning outcome (higher-order thinking)
+    source_language: cognitive outcomes
+    measure: Outcome measures of the included studies addressing higher-order thinking skills
+    scale: Hedges's g, scaffolding minus control
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: hedges_g
+    estimate: 0.425
+    ci_lower: 0.024
+    ci_upper: 0.883
+    interval_type: credible
+    k:
+      value: 5
+      unit: effect-sizes
+    model: Bayesian subgroup analysis by discipline, uniform non-informative prior
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: unreported
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: Mathematics education (g = 0.425, 95% CrI = 0.024 to 0.883)
+  source_location: Results, Subgroup Analysis, p. 413; k from Table 4, p. 408
+- id: effect-technology
+  sample:
+    value: 7
+    unit: effect-sizes
+  comparison_ref: technology-vs-none
+  outcome:
+    construct: Cognitive learning outcome (higher-order thinking)
+    source_language: cognitive outcomes
+    measure: Outcome measures of the included studies addressing higher-order thinking skills
+    scale: Hedges's g, scaffolding minus control
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: hedges_g
+    estimate: 0.379
+    ci_lower: 0.011
+    ci_upper: 0.782
+    interval_type: credible
+    k:
+      value: 7
+      unit: effect-sizes
+    model: Bayesian subgroup analysis by discipline, uniform non-informative prior
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: unreported
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: Technology (g = 0.379, 95% CrI = 0.011 to 0.782)
+  source_location: Results, Subgroup Analysis, p. 413; k from Table 4, p. 408
+- id: effect-science
+  sample:
+    value: 25
+    unit: effect-sizes
+  comparison_ref: science-vs-none
+  outcome:
+    construct: Cognitive learning outcome (higher-order thinking)
+    source_language: cognitive outcomes
+    measure: Outcome measures of the included studies addressing higher-order thinking skills
+    scale: Hedges's g, scaffolding minus control
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: hedges_g
+    estimate: 0.146
+    ci_lower: 0.003
+    ci_upper: 0.295
+    interval_type: credible
+    k:
+      value: 25
+      unit: effect-sizes
+    model: Bayesian subgroup analysis by discipline, uniform non-informative prior
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: unreported
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: than when it was utilized in Science (g = 0.146, 95% CrI = 0.003 to 0.295)
+  source_location: Results, Subgroup Analysis, p. 413; k from Table 4, p. 408
+- id: effect-integrated-stem
+  sample:
+    value: 7
+    unit: effect-sizes
+  comparison_ref: integrated-stem-vs-none
+  outcome:
+    construct: Cognitive learning outcome (higher-order thinking)
+    source_language: cognitive outcomes
+    measure: Outcome measures of the included studies addressing higher-order thinking skills
+    scale: Hedges's g, scaffolding minus control
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: hedges_g
+    estimate: 0.201
+    ci_lower: 0.005
+    ci_upper: 0.428
+    interval_type: credible
+    k:
+      value: 7
+      unit: effect-sizes
+    model: Bayesian subgroup analysis by discipline, uniform non-informative prior
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: unreported
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: the effect size was relatively lower (g = 0.201, 95% CrI = 0.005 to 0.428)
+  source_location: Results, Subgroup Analysis, p. 413; k from Table 4, p. 408
+
+not_yet_extracted:
+- 'Table 7: the effect size and coding of each of the 47 outcomes'
+- Intervals for the two no-customization estimates, shown only in Figs. 6 and 8
+

@@ -64,5 +64,4 @@ An internal meta-analysis across the four experiments confirmed the function-of-
 
 
 ## Related Claims
-- [The SES achievement gap produced by evaluators occurs even in the absence of actual performance differences](gap-created-absent-performance-differences.md) — a narrower finding that bears on this claim
-- [Evaluators using assessment for selection find more mistakes in tests attributed to low-SES than high-SES students, creating an artificial SES achievement gap](selection-assessment-creates-ses-gap.md) — a narrower finding that bears on this claim
+- [The SES achievement gap produced by evaluators occurs even in the absence of actual performance differences](selection-assessment-creates-ses-gap.md) — a narrower finding that bears on this claim

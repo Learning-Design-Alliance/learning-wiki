@@ -43,11 +43,12 @@ School-randomised trial of Mathematics Mastery, a whole-school approach covering
 
 ## Discussion
 
-
 ## Learner Variables
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Lower-aptitude students gained more than higher-aptitude students from mastery learning on average in one meta-analysis, but not significantly, and score spread was usually narrower in mastery classes](mastery-learning-effects-larger-for-lower-aptitude-students.md) — the general claim this finding bears on, with the studies behind it
 - [Quantile regression estimates show little evidence of heterogeneous Mathematics Mastery treatment effects across the post-test score distribution](mathematics-mastery-quantile-regression-little-heterogeneity.md) — related
 - [Mathematics Mastery gave no reliable difference in Year 1 number knowledge after one year (0.10 standard deviations, interval including zero)](mathematics-mastery-year1-small-nonsignificant-positive-effect.md) — related
 - [No strong evidence that Mathematics Mastery had a greater impact on lower-attaining than higher-attaining pupils](maths-mastery-no-differential-effect-by-attainment.md) — possibly the same claim (merge candidate)

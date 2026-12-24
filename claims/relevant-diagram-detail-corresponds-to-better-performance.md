@@ -60,6 +60,21 @@ On problem 1 in both the quiz and the midterm, comparisons of RD1 or RD2 against
 
 > "the difference in performance between students who drew relevant detail 1 diagrams and students who drew relevant detail 2 diagrams is not statistically signi ﬁcant"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do students who draw a detailed diagram of their own solve physics problems better?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (5 causal, 1 qualitative), `q1`–`q3`, 2 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Alexandru Maries and Chandralekha Singh 2018](https://doi.org/10.1088/1361-6404/aa9038) | q2 · causal · r1 | i3 | this claim |
+| [Alexandru Maries and Chandralekha Singh 2016](https://doi.org/10.48550/arxiv.1601.05467) | q2 · causal · r1 | i? | [Students who draw expert-like diagrams perform better on an introductory electric field an](expert-like-diagrams-better-physics-scores.md) (supports); [In this study, the correctness of the vector arrows in students' diagrams did not signific](diagram-vector-correctness-no-score-effect.md) (counts against) |
+| Vanes Mešić 2017 | q2 · causal · r2 | i3 | [Among students not provided with diagrams, self-construction of free-body diagrams strongl](self-constructed-fbd-correlates-with-performance.md) (supports) |
+| [Alexandru Maries and Chandralekha Singh 2013](https://doi.org/10.1119/perc.2013.inv.006) | q1 · causal · r1 | i? | [Think-aloud interviews suggest students drawing productive diagrams were engaged in concep](interviews-diagram-sense-making.md) (supports) |
+| [Vignal 2022](https://doi.org/10.1103/physrevphyseducres.18.010104) | q3 · qualitative · r2 | i? | [Unprompted diagram detail was not strongly correlated with selecting the correct answer on](diagram-detail-not-strongly-correlated-correctness.md) (qualifies) |
+| [Alex Maries and Chandralekha Singh 2016](https://doi.org/10.48550/arxiv.1601.04357) | q3 · causal · r1 | i? | [Among comparison-group students on problem 2, those who drew diagrams scored better but no](drawing-diagrams-null-difference-comparison-group.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

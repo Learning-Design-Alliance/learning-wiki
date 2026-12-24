@@ -43,11 +43,14 @@ The editorial describes the Rummel, Spada and Hauser experiment with dyads of a 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Collaboration](../learner-variables/collaboration.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [In a meta-analysis of scaffolding, expert modeling and feedback had close to medium effects, while question prompts had a negligible effect](scaffolding-strategy-moderator-question-prompts-null.md) — the general claim this finding bears on, with the studies behind it
+
+- [CSCL scripts have a medium significant positive effect on collaboration skills compared to unstructured collaborative learning](cscl-scripts-medium-positive-collaboration-skills-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Neither the external collaboration script nor the reflection scaffold increased the quality of interaction in the subsequent (testing-phase) collaboration](no-script-or-reflection-effect-on-interaction-quality.md) — related
 - [Learners who reflected collaboratively on their prior collaboration gained more knowledge about effective collaboration than unsupported learners; their gain did not differ significantly from that of learners guided by an external script](reflection-scaffold-beats-script-collaboration-knowledge.md) — related
 - [Groups asked to back their collaboration rubric scores with evidence had more high-quality discussion than groups asked to plan improvements](evidence-based-rubric-scripting-more-quality-discussion.md) — related

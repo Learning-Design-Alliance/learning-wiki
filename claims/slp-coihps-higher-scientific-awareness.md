@@ -64,5 +64,7 @@ Same matched-cohort survey; the article reports Cohen d and r effect sizes "grea
 Problems in the article itself, found on checking this page against it: Printed P for doubting awareness (.51) cannot be right: t = 2.01 with 44 df gives P of about .05.
 
 ## Related Claims
+
+- [Perceived professional learning scores rose significantly from pre-test to post-test in four of six IMAPS-AFD-FI dimensions in the experimental group after service learning](sl-improves-professional-learning-pete.md) — the general claim this finding bears on, with the studies behind it
 - [Self-rated doubting awareness did not differ significantly between nursing students in a service-learning project and matched controls, though the result was borderline](doubting-awareness-no-group-difference.md) — a narrower finding that bears on this claim
 - [Postgraduate nursing students in a service-learning project rated their research innovation capabilities higher than matched controls did (Cohen d of 0.94 overall)](slp-coihps-higher-research-innovation.md) — a broader claim this one bears on

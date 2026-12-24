@@ -46,6 +46,8 @@ Comparison of three-point ordinal PTA scale dimension scores between randomized 
 Problems in the article itself, found on checking this page against it: SDLRS totals do not fit together: baseline about 80 in both groups (Table 1) but 154.2 and 140.0 at post-test (Table 4), so the lecture group would have gained 60 points on a 40-200 scale. The abstract also gives control satisfaction as 34.3%-54.3%, while Table 5 shows 36.7%-55.0%.
 
 ## Related Claims
+
+- [BOPPPS shows no significant improvement in problem-solving or critical thinking skills compared with traditional teaching](boppps-no-gain-problem-solving-critical-thinking.md) — the general claim this finding bears on, with the studies behind it
 - [Residents taught with BOPPPS combined with flipped classroom achieve significantly higher PTA clinical thinking ability scores than traditionally taught residents across all eight PTA dimensions](boppps-flipped-higher-pta-clinical-thinking.md) — possibly the same claim (merge candidate)
 - [Obstetrics and gynecology residents taught with BOPPPS combined with flipped classroom score significantly higher than traditionally taught residents on consultation, clinical thinking assessment, and clinical practice skill assessment](boppps-flipped-higher-og-resident-assessment-scores.md) — related
 - [BOPPPS/FC-CBL residents self-rated their teamwork and clinical thinking higher than LBL residents on a five-point questionnaire](boppps-fc-cbl-higher-teamwork-clinical-thinking.md) — related

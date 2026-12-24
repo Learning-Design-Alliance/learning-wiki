@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Mindfulness interventions show comparatively robust efficacy for preschool SR/EF, especially for outcomes requiring integrated mobilisation of EFs and SR
-description: Mindfulness interventions show comparatively robust efficacy for preschool SR/EF, especially for outcomes requiring integrated mobilisation of EFs and SR
+title: "Most studies of mindfulness activities with preschool children report some gain in self-regulation or executive function, though about a third of the outcomes tested show none"
+description: "Most studies of mindfulness activities with preschool children report some gain in self-regulation or executive function, though about a third of the outcomes tested show none"
 id: mindfulness-preschool-sr-ef-efficacy
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 3
 ---
 
-# Mindfulness interventions show comparatively robust efficacy for preschool SR/EF, especially for outcomes requiring integrated mobilisation of EFs and SR
+# Most studies of mindfulness activities with preschool children report some gain in self-regulation or executive function, though about a third of the outcomes tested show none
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q3`
@@ -41,6 +41,20 @@ Rosalyn A. Muir · Steven J. Howard · Lisa Kervin. (2023). Interventions and Ap
 Synthesis of 12 mindfulness intervention studies in the review (all conducted since 2015; median dose 10 h; mostly teacher-led with a mean of 16 h training). The review reports "10 (83.3%) of the studies" had significant outcomes and 17 of 26 evaluated outcomes (65.4%) were significant; four interventions were classified as high efficacy.
 
 > "Significant outcomes were reported in 10 (83.3%) of the studies. Across the interventions, 26 outcomes were evaluated, of which 17 (65.4%) were significant."
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do mindfulness activities improve preschool children's self-control and executive function?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **5 distinct studies** (3 causal, 2 review), `q2`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Rosalyn A. Muir · Steven J. Howard · Lisa Kervin 2023](https://doi.org/10.1007/s10648-023-09740-6) | q3 · review · r3 | i? | this claim |
+| [Zelazo PD 2018](https://doi.org/10.3389/fpsyg.2018.00208) | q3 · causal · r2 | i? | [No significant Mindfulness + Reflection advantage on Peg Tapping or the MEFS at any time p](no-condition-advantage-peg-tapping-mefs.md) (counts against) |
+| [Courbet 2025](https://doi.org/10.1007/s10802-024-01220-x) | q3 · causal · r3 | i? | [The mindfulness-based SEL program showed no significant effect on preschoolers' positive s](mindfulness-sel-null-self-management-relationships-tasks.md) (counts against) |
+| [Flook Lisa 2015](https://doi.org/10.1037/a0038256) | q3 · causal · r2 | i?; i1 | [The Kindness Curriculum did not selectively improve inhibitory control on the Flanker task](kc-no-selective-inhibitory-control-improvement.md) (counts against); [Effect sizes favored the Kindness Curriculum group on delay of gratification and post-swit](kc-effect-sizes-delay-gratification-cognitive-flexibility.md) (qualifies) |
+| [Sun Yaoyao 2021](https://doi.org/10.3390/ijerph18116091) | q2 · review · r3 | i? | [Children with lower baseline social-emotional functioning showed the largest gains from YM](ymp-lower-baseline-children-benefit-most.md) (qualifies) |
+<!-- synthesis:end -->
 
 ## Discussion
 

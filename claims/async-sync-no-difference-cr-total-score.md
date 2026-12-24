@@ -43,8 +43,9 @@ Randomised controlled trial with 50 speech therapy students (25 per group) compa
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Synchronous online learning produces a statistically significant small advantage over asynchronous online learning for cognitive outcomes (g = 0.37)](sol-beats-asynchronous-cognitive-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Neither the formal nor the content subscore of clinical record quality differed between asynchronous and synchronous groups](async-sync-no-difference-formal-content-subscores.md) — a narrower finding that bears on this claim
 - [Synchronous online forum discussion produces no statistically significant difference in lexical density compared with asynchronous blog writing](ofd-blog-no-difference-lexical-density.md) — related
 - [Synchronous online forum discussion produces no statistically significant difference in syntactic complexity compared with asynchronous blog writing, though the OFD mean was slightly higher](ofd-blog-no-difference-syntactic-complexity.md) — related

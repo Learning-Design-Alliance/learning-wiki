@@ -43,8 +43,9 @@ Secondary-outcome comparison of BOSATS scores in the same randomized-controlled 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Dyad practice is non-inferior to individual practice in transferring simulation-based ultrasound skills to clinical performance with patients](dyad-practice-non-inferior-skills-transfer-ultrasound.md) — the general claim this finding bears on, with the studies behind it
 - [The advantage of pair training on reaching proficiency was strongest at the fourth repetition and diminished by the fifth in ITT analysis](itt-pair-training-effect-fourth-repetition.md) — related
 - [Medical students training MIS RYGB on a VR trainer in pairs reached proficiency with significantly fewer exercise repetitions than students training solo](pair-training-fewer-repetitions-rygb-proficiency.md) — related
 - [Within pairs, the second-performing participant outperformed their partner and solo-trained participants on some BOSATS comparisons](second-participant-bosats-advantage.md) — related

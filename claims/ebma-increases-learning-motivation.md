@@ -46,6 +46,8 @@ Between-subjects MANOVA on 21-item four-point Likert motivation questionnaires i
 Problems in the article itself, found on checking this page against it: The conclusion on reading is contradicted by the article’s own Table 1: the app group led by 11.3 points at pre-test and gained half as much as the control group. The text also prints Sig. 0.000 for reading where Table 3 gives .031, and R-square 0.39 where it gives .039.
 
 ## Related Claims
+
+- [Game-based learning in primary and early secondary STEM education shows moderate positive effects on cognition, motivation, and behaviour compared to traditional classrooms](games-stem-moderate-positive-effects-cognition-motivation-behaviour.md) — the general claim this finding bears on, with the studies behind it
 - [The multivariate group effect of EBMA on the combined reading achievement and motivation outcomes was statistically significant](ebma-omnibus-manova-significant.md) — a broader claim this one bears on
 - [Eighth graders who used an English-game mobile app scored higher on a reading post-test than a conventionally taught group, but they had started 11 points ahead and gained less](ebma-improves-reading-achievement-jhs.md) — related
 - [Each of the four ARCS motivational components (attention, relevance, confidence, satisfaction) was rated significantly higher in the e-learning group](arcs-components-all-higher-ecme.md) — related

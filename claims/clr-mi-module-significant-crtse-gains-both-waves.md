@@ -65,6 +65,8 @@ Repeated measures ANOVA (Huynh–Feldt corrected) for the Wave 2 waitlist group,
 Problems in the article itself, found on checking this page against it: The Wave 1 MKT time effect is printed as F(2) = 2.412, p = 0.052; with 34 participants that F gives p of about 0.10, so the printed p is wrong (the result is non-significant either way). The race and ethnicity percentages sum to 24%.
 
 ## Related Claims
+
+- [Following school-wide Double Check professional development, all teachers reported improved culturally responsive teaching self-efficacy, multicultural efficacy, behavior management self-efficacy, and lower stress](double-check-pd-improves-teacher-efficacy-prepost.md) — the general claim this finding bears on, with the studies behind it
 - [Participation in the CLR-MI module was followed by statistically significant within-group increases in pre-service teachers' culturally responsive teaching outcome expectancy in both groups](clr-mi-module-significant-crtoe-gains-both-waves.md) — related
 - [The CLR-MI module produced a statistically significant between-group advantage in outcome expectancy at the matched time point, with a significant Time*Group interaction — the only measure with a significant main effect between groups](crtoe-significant-between-group-and-interaction.md) — related
 - [At the matched time point, the between-group difference in culturally responsive teaching self-efficacy favoring the treated group was not statistically significant](crtse-between-group-not-significant.md) — related

@@ -47,5 +47,5 @@ Problems in the article itself, found on checking this page against it: The arti
 
 ## Related Claims
 - [On the USA alternating-current frequency question, 16 players (72%) who did not know the answer pretest chose the correct 60 Hz after the escape room](eerp-60hz-question-gain.md) — a narrower finding that bears on this claim
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — related
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — related
 - [Students' averaged number of correct physics answers was statistically significantly higher at posttest than pretest after completing the Eurogame escape room in physics, in one uncontrolled pre-post study](eerp-significant-knowledge-increase.md) — related

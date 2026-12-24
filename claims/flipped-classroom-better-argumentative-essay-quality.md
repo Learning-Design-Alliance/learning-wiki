@@ -43,11 +43,12 @@ Experimental study with a pre-test-treatment-posttest-delayed posttest design; 5
 
 ## Discussion
 
-
 ## Learner Variables
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Flipped language classrooms show a large overall positive effect on language learning outcomes in higher education compared with non-flipped instruction](flipped-language-classrooms-large-overall-effect.md) — the general claim this finding bears on, with the studies behind it
 - [The flipped classroom's advantage in argumentative essay quality was maintained over time through the delayed posttest](flipped-advantage-maintained-delayed-posttest.md) — related
 - [Flipped instruction produced higher grammar posttest scores than lecture-based instruction among low-achieving adult basic users of English](flipped-vs-nonflipped-grammar-posttest.md) — related
 - [EFL students taught paper-and-pencil concept mapping before writing raised their argumentative essay scores significantly on five writing aspects, while the randomly assigned control group did not](concept-mapping-prewriting-improves-efl-argumentative-essays.md) — related

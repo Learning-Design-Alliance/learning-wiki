@@ -43,8 +43,9 @@ Repeated-measures ANOVA on the first four S1 trials (practice condition × S1 sp
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Spaced study of word pairs gives about the same immediate performance as massed study but better recall a week later](spacing-effect-learning-performance-dissociation.md) — the general claim this finding bears on, with the studies behind it
 - [Wider-spaced presentation sequences showed less forgetting from pre-test to post-test, in one group with no comparison group: a crossover interaction between spacing condition and trial across the retention interval](spacing-crossover-interaction-less-forgetting.md) — related
 - [The relative benefit of wider spacing increases as the number of practice repetitions increases (in a Japanese–English paired-associate experiment)](spacing-benefit-increases-with-more-practice-repetitions.md) — related
 - [Relearning-to-criterion designs confound distribution of practice with amount of second-session practice](relearning-confound-distributed-practice-designs.md) — related

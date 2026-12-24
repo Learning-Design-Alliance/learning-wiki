@@ -62,8 +62,9 @@ Authors' integration discussion of the qualitative dataset. Students reported na
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Some medical students experienced the digital escape rooms as overwhelming, with cognitive overload and a few quitting within 20–25 minutes](escape-rooms-overwhelming-cognitive-overload.md) — the general claim this finding bears on, with the studies behind it
 - [Knowledge scores of nursing students increased significantly after the ToddMed® digital escape room, with a large effect size but only a one-point median change on a low-reliability 10-item test](toddmed-escape-room-knowledge-increase.md) — related
 - [Qualitative thematic analysis yielded three categories — motivation, group cohesion, and engagement — linked to the escape-room experience](escape-room-qualitative-motivation-cohesion-engagement.md) — related
 - [Medical students found curriculum-aligned digital escape rooms exciting, engaging, and motivating in a pilot implementation](escape-rooms-exciting-medical-students.md) — related

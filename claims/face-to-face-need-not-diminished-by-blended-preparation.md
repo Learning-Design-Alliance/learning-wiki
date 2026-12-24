@@ -46,4 +46,4 @@ Authors' discussion of the informal teacher assessment after the face-to-face me
 
 ## Related Claims
 - [Most responding postgraduates most liked interacting online with peers and faculty over individual passive homework](online-social-interaction-valued-over-passive-homework.md) — related
-- [Blended Learning Improves Outcomes](blended-learning-improves-outcomes.md) — a broader claim this one bears on
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](blended-learning-improves-outcomes.md) — a broader claim this one bears on

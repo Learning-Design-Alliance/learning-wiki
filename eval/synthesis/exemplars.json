@@ -13,6 +13,18 @@
         [
           "rubrics-improve-student-work",
           "+"
+        ],
+        [
+          "correct-exemplars-improve-pst-fraction-explanations",
+          "~"
+        ],
+        [
+          "condition3-exemplar-self-evaluation-higher-odds-time1",
+          "~"
+        ],
+        [
+          "sample-work-training-improved-calculus-outcomes",
+          "+"
         ]
       ]
     },
@@ -38,6 +50,70 @@
         ],
         [
           "example-variability-interaction-with-cognitive-load",
+          "~"
+        ],
+        [
+          "comparison-beats-separate-case-study",
+          "+"
+        ],
+        [
+          "schema-induction-facilitates-remote-transfer",
+          "+"
+        ],
+        [
+          "schema-aids-beneficial-with-two-analogs",
+          "+"
+        ],
+        [
+          "comparison-support-dose-response-transfer",
+          "+"
+        ],
+        [
+          "two-models-comparison-far-across-domain-transfer",
+          "+"
+        ],
+        [
+          "self-explanation-analogy-conceptual-gains-classroom-physics",
+          "~"
+        ],
+        [
+          "joint-presentation-alone-partial-effect",
+          "~"
+        ],
+        [
+          "mixed-problem-solving-transfer-worked-example-conditions",
+          "~"
+        ],
+        [
+          "unguided-contrasting-cases-no-learning-effect",
+          "-"
+        ],
+        [
+          "case-comparisons-higher-learning-gain-low-prior-knowledge",
+          "~"
+        ],
+        [
+          "comparison-no-procedural-knowledge-gain-estimation",
+          "-"
+        ],
+        [
+          "simultaneous-improves-interleaved-low-similarity",
+          "~"
+        ],
+        [
+          "contrasting-cases-alone-no-fraction-division-benefit",
+          "-"
+        ],
+        [
+          "comparison-greater-flexibility-estimation",
+          "+"
+        ],
+        [
+          "general-rule-beats-case-by-case-magnitude-midtest",
+          "~"
+        ],
+        [
+          "gr-advantage-persists-after-direct-instruction",
           "~"
         ]
       ]
@@ -77,6 +153,46 @@
         [
           "worked-examples-reduce-novice-search",
           "+"
+        ],
+        [
+          "no-prior-knowledge-wmc-moderation-worked-examples",
+          "-"
+        ],
+        [
+          "problem-solving-trend-experts-not-significant",
+          "~"
+        ],
+        [
+          "we-intervention-effective-across-prior-knowledge-gender",
+          "-"
+        ],
+        [
+          "fading-pace-effect-depends-on-prior-knowledge",
+          "+"
+        ],
+        [
+          "redundancy-effect-problem-solving-superior-experienced-learners",
+          "+"
+        ],
+        [
+          "expertise-reversal-effect-worked-examples-redundant",
+          "+"
+        ],
+        [
+          "delayed-test-three-way-interaction-element-interactivity-guidance-expertise",
+          "~"
+        ],
+        [
+          "expertise-reversal-conceptual-understanding-statistics",
+          "+"
+        ],
+        [
+          "prior-knowledge-moderates-worked-example-benefit",
+          "+"
+        ],
+        [
+          "prior-knowledge-math-moderate-example-reflection-benefits",
+          "~"
         ]
       ]
     }

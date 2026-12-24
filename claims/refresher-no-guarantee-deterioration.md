@@ -43,9 +43,10 @@ The review's discussion of strategies supporting retention notes this count of 2
 
 ## Discussion
 
-
 ## Related Claims
-- [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — related
+
+- [Task exposure during the retention interval mitigates procedural skill loss](intervening-performance-opportunities-mitigate-decay.md) — the general claim this finding bears on, with the studies behind it
+- [A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed](cpr-skills-decay-3-6-months.md) — related
 - [Tertiary-facility status and no prior resuscitation training predict loss of OSCE B skills, while catch-up training and the Nagpur site predict retention](hbb-skill-loss-risk-factors.md) — related
 - [Among birth attendants, OSCE B resuscitation skill pass rates rose from 81% before to 99% after a half-day refresher training, in one group with no comparison group](hbb-refresher-training-restores-skills.md) — related
 - [Frequent clinical practice, refresher sessions and structured longitudinal training are associated with better ultrasound skill retention](reinforcement-associated-with-retention.md) — reports the opposite

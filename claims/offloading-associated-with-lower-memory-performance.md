@@ -42,6 +42,19 @@ A series of computer-based visual pattern copying experiments (Grinschgl, Papenm
 
 > "Those participants who did not experience a temporal cost of offloading used this strategy more often but were less successful in a memory test."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does handing information to an external store weaken a learner's own memory of it?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (3 review, 1 causal), `q1`–`q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Alexander Skulmowski 2023](https://doi.org/10.1007/s10648-023-09818-1) | q2 · causal · r? | i? | this claim |
+| [Kougioumtzis K 2026](https://doi.org/10.3389/feduc.2026.1811569) | q2 · review · r2 | i? | [Cognitive offloading via gesture can exceed manipulatives but carries long-term skill cost](cognitive-offloading-gesture-vs-manipulatives.md) (supports) |
+| [Chen 2026](https://doi.org/10.1007/s10648-026-10132-9) | q2 · review · r2 | i? | [Cognitive offloading does not guarantee representational permanence and memory can suffer ](offloading-does-not-guarantee-permanence.md) (supports) |
+| [Yufei Guo & Qun Ye 2026](https://doi.org/10.1057/s41599-026-06621-5) | q1 · review · r2 | i? | [Substitutive offloaders show severe performance decline when external stores become unavai](substitutive-duplicative-offloading-outcomes.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

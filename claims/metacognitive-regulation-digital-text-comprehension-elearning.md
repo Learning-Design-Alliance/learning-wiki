@@ -52,7 +52,7 @@ Study of 219 college students reading two low previous knowledge hypertexts at h
 - [Verbal ability and Internet experience predict correct answering of comprehension questions about digital texts in e-learning](verbal-ability-internet-experience-predict-elearning-comprehension.md) — related
 - [The metacognitive scale yields two factors: Global/Monitoring and Problem Solving](metacognitive-scale-two-factors-global-monitoring-problem-solving.md) — related
 - [Metacognitive strategy instruction, which includes comprehension monitoring, improves academic performance by a medium amount, and in one non-randomised study comprehension-monitoring training raised low achievers' reading scores](self-monitoring-comprehension-improves-learning.md) — a broader claim this one bears on
-- [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — related
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](metacognitive-prompts-improve-learning.md) — related
 - [Teaching between study phases contributes to comprehension more than teaching after the study phase](teaching-timing-between-study-phases.md) — related
 - [Metacognitive activity scores were neither associated with verbal ability nor with Internet experience](metacognitive-scores-unrelated-verbal-ability-internet-experience.md) — related
 - [Most new physics education students and a majority of in-service physics teachers failed a metacognitive knowledge ability test](mkat-failure-students-teachers.md) — related

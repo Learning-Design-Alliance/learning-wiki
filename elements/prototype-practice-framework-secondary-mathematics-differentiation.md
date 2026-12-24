@@ -46,7 +46,7 @@ The article presents a prototype practice framework developed within a broader s
 - [Teacher efficacy underpins the ability to differentiate instruction effectively, with efficacy dependent on pedagogical content knowledge](../claims/teacher-efficacy-pck-underpin-differentiation.md) [+W]
 - [A practice-framework article reports, citing Boaler and Staples (2008), that students in heterogeneous mathematics classrooms learn more, enjoy mathematics more and reach higher understanding than in streamed settings](../claims/heterogeneous-mathematics-classrooms-benefit-students.md) [+W]
 - [A practice-framework article, quoting Johnston and Wildy (2016), reports that the literature generally finds attainment grouping (streaming) harms learning outcomes, while noting the research is contested](../claims/streaming-impacts-negatively-on-learning-outcomes.md) [+W]
-- [Effective implementation of formative assessment is hindered by its complexity, summative-assessment pressure, and teachers' negative early experiences](../claims/formative-assessment-implementation-barriers.md) [~W]
+- [Formative assessment is demanding to carry out, and adjusting later teaching from its information is very difficult, one article on secondary mathematics reports](../claims/formative-assessment-implementation-barriers.md) [~W]
 
 ## Related Elements
 - [Reach Differentiation Practice Framework](../products/reach-practice-framework-for-differentiated-instruction.md)

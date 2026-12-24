@@ -63,8 +63,9 @@ Blueprint-fulfilment analysis shown in Figure 3 and discussed in the Discussion.
 
 ## Discussion
 
-
 ## Related Claims
+
+- [75% of student-authored physics questions met combined high-quality criteria (clear, correct, plausible distractors, above recall, adequate explanation)](peerwise-student-questions-75-percent-high-quality.md) — the general claim this finding bears on, with the studies behind it
 - [Student-generated MCQs written for a competency-based progress test show high quality in post-review: of 118 student-written items in a 144-item test, 3 were corrected and 4 excluded](student-generated-mcq-high-quality-post-review.md) — related
 - [The 140-item competency-based formative progress test shows very high internal consistency (Cronbach's α = 0.954)](competency-progress-test-high-reliability.md) — related
 - [Communication skills are a common weak competency across all level-of-care practicum sites](communication-shortfall-all-practicum-sites.md) — related

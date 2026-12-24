@@ -44,11 +44,12 @@ Quasi-experiment in the Geography Education Program at Kanjuruhan University Mal
 
 ## Discussion
 
-
 ## Learner Variables
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [PBL is more effective than lecture-based learning for problem-solving and self-learning skills in undergraduate medical education](pbl-superior-problem-solving-self-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Problem-based learning together with problem-solving skills significantly influences students' scientific writing skills](pbl-and-problem-solving-influence-scientific-writing.md) — related
 - [PBL combined with computer simulation significantly improves students’ problem-solving skills compared with PBL only and conventional instruction](pbl-simulation-improves-problem-solving-physics.md) — related
 - [Problem-based learning has a significant effect on university students' scientific writing skills compared with conventional instruction](pbl-improves-scientific-writing-skills-geography-higher-ed.md) — related

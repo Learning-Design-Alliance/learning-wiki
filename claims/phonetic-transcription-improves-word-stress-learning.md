@@ -44,6 +44,7 @@ Quasi-experimental post-test comparison of two intact first-semester EFL classes
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Explicit pronunciation instruction improves controlled production of targeted sounds and prosody, with smaller and less certain gains in spontaneous speech](explicit-communicative-pronunciation-instruction-works.md) — the general claim this finding bears on, with the studies behind it
 - [Explicit reduced-forms instruction improves Iranian EFL learners' overall listening comprehension more than regular listening instruction alone](reduced-forms-instruction-improves-listening-comprehension.md) — related

@@ -17,6 +17,10 @@
         [
           "developmental-shift-cognitive-offloading",
           "~"
+        ],
+        [
+          "reminder-bias-persists-under-loss-framing",
+          "+"
         ]
       ]
     },
@@ -38,6 +42,180 @@
         ],
         [
           "effort-based-reward-no-effect-offloading-or-unaided-performance",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "gpt4-access-harms-learning-after-withdrawal",
+      "question": "Does performing with an aid at hand leave learners able to do the task once the aid is removed?",
+      "members": [
+        [
+          "immediate-performance-not-evidence-of-independent-learning",
+          "+"
+        ],
+        [
+          "answer-offloading-associated-lower-unaided-performance-exploratory",
+          "+"
+        ],
+        [
+          "ai-assistance-lower-comprehension-17-percent",
+          "+"
+        ],
+        [
+          "trainee-experience-moderates-aiding-transfer",
+          "~"
+        ],
+        [
+          "llm-access-no-significant-lower-unaided-performance",
+          "-"
+        ],
+        [
+          "ai-gains-carry-over-followup-not-pure-delegation",
+          "-"
+        ],
+        [
+          "genai-access-raises-immediate-test-scores",
+          "-"
+        ],
+        [
+          "ai-practice-improved-writing-skill-persisted-one-day",
+          "-"
+        ],
+        [
+          "gpt-base-harms-unassisted-exam-performance",
+          "~"
+        ],
+        [
+          "ai-assistance-peer-feedback-overreliance",
+          "+"
+        ],
+        [
+          "gpt-hints-programming-reliance",
+          "+"
+        ],
+        [
+          "exam-environment-moderates-genai-learning-effects",
+          "~"
+        ],
+        [
+          "ai-assisted-performance-no-unassisted-transfer",
+          "~"
+        ],
+        [
+          "prior-genai-use-poorer-unaided-reasoning",
+          "~"
+        ],
+        [
+          "delayed-final-exam-directional-nonconfirmatory",
+          "-"
+        ],
+        [
+          "chatgpt-unrestricted-lower-delayed-retention-rct",
+          "+"
+        ],
+        [
+          "genai-learning-gain-persists-one-week",
+          "-"
+        ],
+        [
+          "genai-supported-performance-independent-divergence",
+          "~"
+        ],
+        [
+          "offloading-mediation-lower-independent-hot",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "collective-working-memory-effect-complexity-dependent",
+      "question": "When does working in a group lighten the load of a task compared with working alone?",
+      "members": [
+        [
+          "task-complexity-moderates-group-learning-advantage",
+          "+"
+        ],
+        [
+          "collaborative-learning-collective-working-memory-advantage",
+          "+"
+        ],
+        [
+          "dyad-cognitive-load-similar-complex-task",
+          "-"
+        ],
+        [
+          "task-complexity-moderates-group-versus-individual-gains",
+          "+"
+        ],
+        [
+          "triads-vs-individual-writing-mental-load-efficiency-no-difference",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "gd-tool-higher-quality-representations",
+      "question": "Does a shared visual tool for laying out arguments or information improve what a group or writer produces?",
+      "members": [
+        [
+          "joint-workspace-multitouch-hidden-profile",
+          "+"
+        ],
+        [
+          "diagramming-increases-opposing-evidence",
+          "+"
+        ],
+        [
+          "gd-essays-total-grounds-conceptual-quality",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "cheatsheet-type-no-significant-performance-difference",
+      "question": "Should learners take a cheat sheet or notes into the final, and does making their own sheet help?",
+      "members": [
+        [
+          "cheatsheets-boost-confidence-efficiency",
+          "~"
+        ],
+        [
+          "self-created-cheatsheets-longer-midterm-prep-time-only",
+          "~"
+        ],
+        [
+          "cheatsheet-continuous-reference-dominant-usage",
+          "~"
+        ],
+        [
+          "closed-book-versions-of-quizzes-and-concept-maps-outperform-open-book-versions",
+          "~"
+        ],
+        [
+          "student-prepared-aids-beat-instructor-aids-and-open-textbook",
+          "~"
+        ],
+        [
+          "student-prepared-aids-not-significantly-better-than-no-aids",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "offloading-associated-with-lower-memory-performance",
+      "question": "Does handing information to an external store weaken a learner's own memory of it?",
+      "members": [
+        [
+          "cognitive-offloading-gesture-vs-manipulatives",
+          "+"
+        ],
+        [
+          "offloading-does-not-guarantee-permanence",
+          "+"
+        ],
+        [
+          "substitutive-duplicative-offloading-outcomes",
           "~"
         ]
       ]

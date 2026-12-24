@@ -85,7 +85,7 @@ This panel followed 214,000 students in school districts that licensed a Khan Ac
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*What makes an adaptive design fail in practice?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **6 distinct studies** (2 causal, 2 associational, 1 review, 1 design), `q1`–`q2`, 3 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*What makes an adaptive design fail in practice?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **7 distinct studies** (3 causal, 2 associational, 1 review, 1 design), `q1`–`q2`, 4 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -95,6 +95,7 @@ This panel followed 214,000 students in school districts that licensed a Khan Ac
 | Constantakis 2016 | q2 · associational · r1 | i? | [Adult education programs used product-generated learner data minimally, mostly tracking us](adult-ed-minimal-learner-data-use.md) (supports) |
 | [Tripathi 2026](https://doi.org/10.48550/arxiv.2605.21962) | q1 · review · r2 | i? | [An analytical chapter identifies reward hacking, engagement optimization over learning, an](rl-reward-misalignment-failure-modes.md) (supports) |
 | [Haley Noh 2026](https://doi.org/10.48550/arxiv.2605.21613) | q2 · design · r2 | i? | [In simulated mastery learning, system constraints left most other task-selection strategie](constraints-selectively-affect-inefficient-strategies.md) (qualifies) |
+| [Sibley 2025](https://doi.org/10.1016/j.learninstruc.2025.102141) | q2 · causal · r2 | i2; i1 | [Technology-supported adaptive units outperformed parallel classes only when they held more](degree-of-adaptivity-moderates-adaptive-teaching-effect.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

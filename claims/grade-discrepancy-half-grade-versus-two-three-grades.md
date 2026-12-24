@@ -46,6 +46,6 @@ Descriptive and bootstrap results for A–F grades from the same ten-examiner vi
 
 
 ## Related Claims
-- [AI scoring shows a quality-conditioned pattern: strong agreement on fully correct and fully incorrect responses but substantial degradation on mid-range responses](ai-mid-range-scoring-degradation-u-shape.md) — related
+- [On two test items, AI graders agree well with the gold label on most of the best and worst answers and are usually more than two categories off on mid-range answers](ai-mid-range-scoring-degradation-u-shape.md) — related
 - [Simple heuristics applied to examiner pairs reproduce the ten-examiner majority verdict better than random decisions](heuristics-improve-examiner-pair-decisions.md) — related
 - [Rater disagreement is significantly larger for low-performing candidates than for high-performing candidates in rater-based assessment](rater-disagreement-larger-for-low-performers.md) — a broader claim this one bears on

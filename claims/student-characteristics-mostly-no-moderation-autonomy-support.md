@@ -47,6 +47,6 @@ The randomized study tested conditional effects for each of these "potential mod
 ## Related Claims
 - [Students' prior physics grades moderated the intervention's effects on three outcomes, with higher-grade students reporting greater optional choices, joy, and effort](prior-grades-moderate-autonomy-support-effects.md) — possibly the same claim (merge candidate)
 - [Prior knowledge and intervention condition predict repeated cognitive load and interest measures: prior knowledge lowers effort and difficulty and raises interest and understanding, and prompting groups perceive tasks as more difficult](prior-knowledge-and-prompting-moderate-load-and-interest.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — related
 - [Math self-concept is a stronger predictor of math achievement, whereas value beliefs are stronger predictors of self-reported effort](self-concept-predicts-achievement-value-predicts-effort.md) — related
 - [Adolescents with greater average perceived autonomy show higher motivation to invest effort in learning and higher self-reported academic motivation](average-autonomy-predicts-motivation-between-person.md) — related

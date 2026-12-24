@@ -43,10 +43,11 @@ In the same Experiment 2, principle-only subjects (n = 29) produced the converge
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Providing key features during case comparison improves student teachers' ability to explain teacher behavior with operant conditioning principles, but not lower levels of understanding](key-features-improve-explanation-in-case-comparison.md) — the general claim this finding bears on, with the studies behind it
 - [Diagrams paired with a story analog do not aid spontaneous transfer, and diagram information presented alone is applied only after a hint](diagrams-alone-never-spontaneously-noticed.md) — related
 - [Guided analogical encoding training enables novices to transfer negotiation principles to a novel test case relative to no training](guided-analogy-training-novice-transfer.md) — related
 - [Reading an analogous story analog substantially increases production of the analogous solution to a transfer problem](story-analog-facilitates-analogous-solution.md) — related
 - [Spontaneous noticing of a disparate-domain analogy is rare even when the analog is available and applicable](spontaneous-analogy-noticing-gap.md) — related
-- [Most trained participants do not transfer spontaneously, but virtually all solve the transfer problem when explicitly told to think about the training problem](hinted-analogical-transfer-spontaneous-failure.md) — related
+- [In Gick and Holyoak's radiation-problem studies, most trained participants did not transfer a solution without a hint, but virtually all solved the problem once told to use the earlier one](hinted-analogical-transfer-spontaneous-failure.md) — related

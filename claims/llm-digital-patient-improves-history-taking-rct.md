@@ -9,7 +9,6 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-04
 sources:
   - id: jiang-juming-2026
     resource: "https://doi.org/10.2196/82756"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Medical students using the LLM-based digital patient scored significantly higher on history-taking than controls (mean difference 10.50 points, P<.001). [→ Jiang Juming 2026](#jiang-juming-2026)
@@ -38,14 +37,15 @@ Jiang Juming, Ye Megan Zichen, Kwok Tyrone Tai-On, Wong Janet Yuen Ha. (2026). G
 
 `q2 · i?` · `review · r3`
 
-RCT reported in the review's Table 3 (Luo et al, n=13 per group, 1-hour session): the LLM-based digital patient group outperformed controls on history-taking, with the review noting "The LLMDP group showed significantly higher MHTAn scores". No standardized effect size is printed.
+RCT reported in the review's Table 3 (Luo et al, 1-hour session; the review prints n=13 per group, but the trial's own report gives 84 students randomised): the LLM-based digital patient group outperformed controls on history-taking, with the review noting "The LLMDP group showed significantly higher MHTAn scores". No standardized effect size is printed.
 
 > "The LLMDP group showed significantly higher MHTAn scores (mean 64.62, SD 9.52) vs control (54.12, SD 8.80), mean difference 10.50 points (95% CI 4.66‐16.33, P<.001)."
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Virtual patients improve clinical skills more than traditional education on average (pooled SMD 0.90), but results vary widely and some trials find no difference](vp-traditional-skills-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal](genai-virtual-patient-short-term-gains-mixed.md) — related
 - [In one randomised trial, multi-agent AI standardized patient training gave higher final OSCE-aligned examination scores than a structured non-LLM control condition](ma-scaffolding-improves-osce-exam-score.md) — related
 - [In an RCT reviewed here, adding AI-generated feedback to a GenAI virtual patient improved medical students' clinical decision-making relative to simulation alone](ai-feedback-improves-clinical-decision-making-rct.md) — related

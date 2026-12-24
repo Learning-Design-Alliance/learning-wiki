@@ -10,7 +10,6 @@ generated:
   at: 2026-10-11
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-24
 sources:
   - id: mutlu-cukurova-2026
     resource: "https://orcid.org/0000-0001-5843-4854"
@@ -50,7 +49,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 theoretical `r3`, 1 review `r2`, 1 qualitative `r1` · `q1`–`q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 
@@ -181,7 +180,7 @@ The paper reports, citing a large randomised experiment in high school mathemati
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does performing with an aid at hand leave learners able to do the task once the aid is removed?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **11 distinct studies** (5 causal, 2 theoretical, 2 review, 1 qualitative, 1 design), `q1`–`q4`, 2 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does performing with an aid at hand leave learners able to do the task once the aid is removed?* This table gathers the studies behind this claim and the 19 narrower claims that bear on it: **29 distinct studies** (17 causal, 3 theoretical, 3 review, 3 associational, 1 qualitative, 1 design, 1 quant-synthesis), `q1`–`q4`, 11 of 29 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -194,8 +193,26 @@ The paper reports, citing a large randomised experiment in high school mathemati
 | [Rohit Mehra 2026](https://doi.org/10.48550/arxiv.2607.06101) | q2 · design · r1 | i? | [Developers who used AI assistance scored 17% lower on a subsequent comprehension assessmen](ai-assistance-lower-comprehension-17-percent.md) (supports) |
 | Rouse 1980 | q2 · causal · r1 | i? | [First-semester maintenance trainees showed no transfer from computer-aided to unaided simp](trainee-experience-moderates-aiding-transfer.md) (qualifies) |
 | [Guillermo Cruces 2026](https://doi.org/10.2139/ssrn.6246347) | q3 · causal · r3 | i? | [AI-induced gains are not purely delegation: treated participants do not perform worse once](ai-gains-carry-over-followup-not-pure-delegation.md) (counts against) |
-| [Zara Contractor and Germán Reyes 2026](https://doi.org/10.48550/arxiv.2607.08849) | q4 · causal · r3 | i1 | [AI access raises immediate unaided test scores by 7.2 percentage points (0.28 SD) after a ](genai-access-raises-immediate-test-scores.md) (counts against) |
+| [Zara Contractor and Germán Reyes 2026](https://doi.org/10.48550/arxiv.2607.08849) | q4 · causal · r3 | i1; i1 · small effect, 0.21 SD (not significant, p = 0.068) | [AI access raises immediate unaided test scores by 7.2 percentage points (0.28 SD) after a ](genai-access-raises-immediate-test-scores.md) (counts against); [In one randomised experiment, the lead of students allowed to use AI shrank to 3.9 pp (0.2](genai-learning-gain-persists-one-week.md) (counts against) |
 | [Benjamin Lira 2025](https://doi.org/10.48550/arxiv.2502.02880) | q4 · causal · r3 | i1; i2 | [Practicing cover letter writing with an AI tool improved unassisted writing skill more tha](ai-practice-improved-writing-skill-persisted-one-day.md) (counts against) |
+| [Bastani Hamsa 2025](https://doi.org/10.1073/pnas.2422633122) | q3 · causal · r3 | i? | [Unfettered GPT-4 access during practice harms subsequent unassisted exam performance in hi](gpt-base-harms-unassisted-exam-performance.md) (qualifies); [Open AI use gives as good or better supported work, while limits on the AI improve later u](genai-supported-performance-independent-divergence.md) (qualifies) |
+| [Polydoros 2026](https://doi.org/10.21203/rs.3.rs-9806549/v1) | q2 · causal · r2 | i? | [Unfettered GPT-4 access during practice harms subsequent unassisted exam performance in hi](gpt-base-harms-unassisted-exam-performance.md) (qualifies) |
+| [Huntington-Klein 2026](https://doi.org/10.48550/arxiv.2605.08812) | q2 · associational · r2 | i? | [Unfettered GPT-4 access during practice harms subsequent unassisted exam performance in hi](gpt-base-harms-unassisted-exam-performance.md) (qualifies) |
+| [Rismanchian et al. 2026](https://doi.org/10.48550/arxiv.2605.21629) | q2 · associational · r2 | i? | [Unfettered GPT-4 access during practice harms subsequent unassisted exam performance in hi](gpt-base-harms-unassisted-exam-performance.md) (qualifies) |
+| [darvishi](https://doi.org/10.51388/20.500.12265/293) | q2 · causal · r? | i? | [Students given AI assistance in peer feedback tended to rely on the AI-generated feedback ](ai-assistance-peer-feedback-overreliance.md) (supports) |
+| [Yuang Wei 2024](https://doi.org/10.48550/arxiv.2412.00691) | q2 · review · r2 | i? | [GPT-3.5-generated personalized hints for programming assignments improved task-solving but](gpt-hints-programming-reliance.md) (supports) |
+| [Maier 2026](https://doi.org/10.48550/arxiv.2605.04779) | q3 · quant-synthesis · r2 | i2 | [Exam environment critically moderates GenAI learning effects: significant large gains when](exam-environment-moderates-genai-learning-effects.md) (qualifies) |
+| [Lovett 2026](https://doi.org/10.1177/15344843261470602) | q3 · theoretical · r3 | i? | [AI-assisted performance during skill-building does not transfer to subsequent unassisted p](ai-assisted-performance-no-unassisted-transfer.md) (qualifies) |
+| [Dawid Ratajczyk 2026](https://doi.org/10.31234/osf.io/83jum_v1) | q3 · causal · r3 | i1; i? | [Prior genAI access shows only exploratory evidence of poorer subsequent unaided reasoning,](prior-genai-use-poorer-unaided-reasoning.md) (qualifies) |
+| [Mohammad Amanlou 2026](https://doi.org/10.48550/arxiv.2606.01375) | q2 · causal · r2 | i2 | [No reliable difference was detected on a statistics exam two weeks after the course betwee](delayed-final-exam-directional-nonconfirmatory.md) (counts against) |
+| [Lin J and Al-Hada NM 2026](https://doi.org/10.3389/fpsyg.2026.1906070) | q2 · causal · r? | i2 | [Review reports a randomized trial in which unrestricted ChatGPT study produced lower delay](chatgpt-unrestricted-lower-delayed-retention-rct.md) (supports) |
+| [Kalam et al. 2025](https://doi.org/10.7759/cureus.85767) | q3 · causal · r2 | i2 · medium across the three groups, not significant, f = 0.37 | [In one randomised experiment, the lead of students allowed to use AI shrank to 3.9 pp (0.2](genai-learning-gain-persists-one-week.md) (counts against) |
+| [Padmavathi et al. 2026](https://doi.org/10.7759/cureus.114362) | q2 · causal · r1 | i3 · large, d = 1.39 at one week, but topic and order differed between conditions | [In one randomised experiment, the lead of students allowed to use AI shrank to 3.9 pp (0.2](genai-learning-gain-persists-one-week.md) (counts against) |
+| [Bergh et al. 2026](https://doi.org/10.48550/arxiv.2609.21194) | q3 · causal · r2 | i2 · medium, g = 0.77 in favour of the group without AI | [In one randomised experiment, the lead of students allowed to use AI shrank to 3.9 pp (0.2](genai-learning-gain-persists-one-week.md) (counts against) |
+| [Chen X 2026](https://doi.org/10.3389/fpsyg.2026.1906199) | q2 · causal · r2 | i? | [Open AI use gives as good or better supported work, while limits on the AI improve later u](genai-supported-performance-independent-divergence.md) (qualifies); [Among AI-exposed students, open collaboration predicted higher aggregate offloading, which](offloading-mediation-lower-independent-hot.md) (qualifies) |
+| [Fan & Chang 2026](https://doi.org/10.3390/bs16091671) | q3 · causal · r2 | i1 · small effect, d = 0.35 for AI drafting over AI evaluating; i2 · medium association, r = -0.31 | [Open AI use gives as good or better supported work, while limits on the AI improve later u](genai-supported-performance-independent-divergence.md) (qualifies); [Among AI-exposed students, open collaboration predicted higher aggregate offloading, which](offloading-mediation-lower-independent-hot.md) (qualifies) |
+| [Sankaranarayanan 2026](https://doi.org/10.48550/arxiv.2602.20206) | q3 · causal · r2 | i? | [Open AI use gives as good or better supported work, while limits on the AI improve later u](genai-supported-performance-independent-divergence.md) (qualifies) |
+| [Li 2026](https://doi.org/10.3390/computers15110827) | q2 · associational · r2 | i1 · small association, r = -0.267 | [Among AI-exposed students, open collaboration predicted higher aggregate offloading, which](offloading-mediation-lower-independent-hot.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -258,7 +275,7 @@ The trial itself (Bastani et al. 2025, PNAS) tested students in the closing, clo
 - [Meta-reviews reach contradictory conclusions on whether AI reliance harms or helps critical thinking, with substantial design limitations limiting generalizability](contradictory-meta-reviews-ai-critical-thinking.md) — related
 - [Calibrated epistemic vigilance, given adequate prior knowledge, is the binding constraint on productive augmentation with AI](calibrated-vigilance-binding-constraint-augmentation.md) — related
 - [Productive cognitive offloading to AI can shift into cognitive surrender, abdicating learner intellectual agency](cognitive-offloading-shifts-to-cognitive-surrender.md) — a broader claim this one bears on
-- [Scaffolding improves learning](scaffolding-improves-learning.md) — a broader claim this one bears on
+- [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](scaffolding-improves-learning.md) — a broader claim this one bears on
 - [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) — a broader claim this one bears on
 - [In one experiment with 18 class sections (256 undergraduates), computer-based lesson versions that included practice with feedback produced significantly higher posttest scores than versions without practice](practice-presence-raises-cbi-posttest-achievement.md) — related
 - [Review reports a developmental shift in cognitive offloading: children under-use external aids while adolescents over-rely on them](developmental-shift-cognitive-offloading.md) — related

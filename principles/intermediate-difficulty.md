@@ -23,7 +23,7 @@ sources:
 # Intermediate Difficulty (Goldilocks)
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 30 claims (8 for, 20 mixed, 2 against) · 27 studies (8 theoretical, 7 causal, 5 quant-synthesis, 3 review, 2 associational, 2 qualitative), `q1`–`q4` · 6 of 27 report an effect size · 29 claims rest on one study
+> **Evidence** · 32 claims (9 for, 21 mixed, 2 against) · 29 studies (8 causal, 8 theoretical, 6 quant-synthesis, 3 review, 2 associational, 2 qualitative), `q1`–`q4` · 8 of 29 report an effect size · 31 claims rest on one study
 
 ## Conditional relationship
 
@@ -49,6 +49,14 @@ Ask for three facts when the brief omits them: **how will the learner's current 
 | A difficult task where learners watch a model first | Show a coping model (one who struggles and recovers) rather than only a flawless one | [Coping models helped more than mastery models on a difficult task](../claims/coping-versus-mastery-models-task-difficulty.md) [+M] |
 | Learners choose their own difficulty (games, self-paced practice) | Expect learners to abandon what feels insurmountable and lose interest in what is too easy; self-report only | [Optimal challenge sustained gaming engagement](../claims/optimal-challenge-sustains-gaming-engagement.md) [~M]; [Students said skill-matched challenge and accomplishment made learning fun](../claims/challenge-accomplishment-fun-primary.md) [~W] |
 | The goal is transfer and self-regulation, and the system would set all difficulty | Leave some control of progression to the learner; system-controlled adaptation does not necessarily yield more transfer | [System control is not superior for transfer](../claims/system-control-not-superior-transfer.md) [~M]; [Adaptable task progression descriptively beat fixed progression in simulations](../claims/adaptable-task-progression-higher-effects.md) [~M] |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does fitting task difficulty to the learner teach more than giving everyone the same difficulty?* [Increasing-difficulty training benefited transfer when difficulty increased adaptively but cost transfer when increased in fixed steps](../claims/id-adaptive-benefit-fixed-cost.md) [+M]
+- *Do harder tasks lower learners' interest and willingness to take them on?* [Difficult math exercises impair elementary children's motivational, cognitive and affective task experiences relative to easier exercises](../claims/difficult-math-tasks-impair-motivation-engagement.md) [~M]
+- *When the outcome is retention at a delay, does making practice harder help, and for whom and which material?* [Retrieval practice and spaced retrieval improve achievement and retention by medium amounts, while interleaving helps category learning only for some materials and blocking beats it for words](../claims/desirable-difficulties-enhance-learning.md) [+S]
 
 ## Default design, while the target level is untested
 

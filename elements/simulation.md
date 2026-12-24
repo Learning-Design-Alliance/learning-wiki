@@ -243,7 +243,7 @@ Simulations support learning by making system dynamics explorable: learners buil
 - [Neonatal resuscitation skill performance was much higher right after high-fidelity simulation than before it in single-arm pre-post studies (pooled SMD 1.34)](../claims/hf-simulation-large-skill-benefit-pre-post.md) [+W]
 - [In a randomised controlled trial reported within the review, trainees who trained with the Eyesi achieved significant improvements in wet-lab capsulorhexis performance compared with a no-training control group.](../claims/eyesi-training-improved-capsulorhexis-versus-no-training-control.md) [+W]
 - [Improved performance in the simulation environment may not transfer to real-life clinical settings, with almost no studies assessing translated clinical performance](../claims/hf-simulation-transfer-untested.md) [-W]
-- [High-fidelity simulation shows only small-to-moderate benefits over low-fidelity simulation in skill performance (SMD 0.64) and knowledge (SMD 0.39)](../claims/hf-vs-lf-small-moderate-benefit.md) [~W]
+- [In neonatal resuscitation training, high-fidelity simulation gives moderately better skill and slightly better knowledge than low-fidelity simulation, with three trials behind each result](../claims/hf-vs-lf-small-moderate-benefit.md) [~W]
 - [HFPS based on life-threatening clinical scenarios produces significantly larger knowledge gains than other teaching methods in nursing students (d=0.49)](../claims/hfps-life-threatening-scenarios-knowledge-gains.md) [+W]
 - [No evidence currently supports transfer of simulator-based VRS training to the operating room](../claims/no-evidence-vrs-simulator-transfer-operating-room.md) [-W]
 - [HFPS based on life-threatening scenarios shows no significant difference from other teaching methods on nursing students' satisfaction](../claims/hfps-no-significant-satisfaction-difference.md) [~W]
@@ -282,7 +282,7 @@ Simulations support learning by making system dynamics explorable: learners buil
 - [Procedure-related complications do not differ significantly between simulation-based and non-simulation based training groups](../claims/sbt-no-complication-difference-airway.md) [-W]
 - [Simulation-based training reduces intraoperative errors in laparoscopic surgery](../claims/simulation-training-reduces-intraoperative-errors.md) [+W]
 - [In one small trial, novices trained on a virtual endoscopy simulator required assistance more often in colonoscopy than controls (RR 2.51, 95% CI 1.38–4.55, P=0.002), which the reviewers attribute to controls who were not true novices](../claims/simulator-training-increases-colonoscopy-assistance.md) [-W]
-- [Simulation-based training translates laparoscopic surgical skills to the operating room](../claims/simulation-training-translates-laparoscopic-skills-to-or.md) [+W]
+- [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](../claims/simulation-training-translates-laparoscopic-skills-to-or.md) [+W]
 - [Interactivity level in virtual patients is related to the navigation model, with branching allowing the highest level](../claims/vp-authenticity-interactivity-feedback.md) [~W]
 - [VR training simulators develop perceptual-motor skills for machinery operation, but real-world skill transfer remains difficult to assess](../claims/vr-simulators-perceptual-motor-skills-transfer-challenge.md) [~W]
 - [For affective outcomes, high-fidelity simulation (0.80) and standardized patients (0.73) show the largest effect sizes](../claims/hfs-sp-largest-affective-outcome-effect.md) [+W]
@@ -940,7 +940,7 @@ Simulations support learning by making system dynamics explorable: learners buil
 ## The evidence by question
 - *Does practising in a simulation improve knowledge and skill more than no simulation or conventional training, and for which skills and horizons?* [Simulation Based Education Improves Outcomes](../claims/simulation-based-education-improves-outcomes.md) [+M]
 - *How much guidance should learners get while they explore a simulation, and does the answer change with what they already know?* [Supplementing simulation-based inquiry with learner guidance has a modest effect on learning outcomes (d = 0.49) and inquiry skills (d = 0.41), independent of guidance type (review attribution to D'Angelo et al., 2014)](../claims/guidance-improves-inquiry-learning-outcomes.md) [+M]
-- *Can a virtual simulation stand in for physical materials or authentic situations, and what does each format do better?* [Physical Experience Enhances Science Learning](../claims/physical-experience-enhances-science-learning.md) [~M]
+- *Can a virtual simulation stand in for physical materials or authentic situations, and what does each format do better?* [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](../claims/physical-experience-enhances-science-learning.md) [~M]
 
 ## Related Elements
 - [Practice](practice.md) — simulation is a structured environment for deliberate practice with built-in consequences

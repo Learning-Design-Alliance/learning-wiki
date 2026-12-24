@@ -62,8 +62,9 @@ Parallel path analysis for teacher-rated avoidant help seeking; Time 1 G.P.A. wa
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Math achievement is negatively related to avoidance of help seeking, suggesting students who need help most are least likely to ask for it](math-achievement-negatively-related-avoidance-help-seeking.md) — the general claim this finding bears on, with the studies behind it
 - [Help-seeking tendencies predict third-quarter grades controlling for first-quarter grades](help-seeking-predicts-quarter3-grades.md) — related
 - [Academic self-efficacy predicts teacher-rated help-seeking tendencies above and beyond prior achievement](self-efficacy-unique-predicts-help-seeking.md) — related
 - [A social demonstration-approach goal negatively predicts adaptive help seeking](social-demonstration-approach-hinders-adaptive-help-seeking.md) — related

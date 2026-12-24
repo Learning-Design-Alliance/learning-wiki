@@ -43,6 +43,7 @@ Editorial summary of the study by Mingzhu Qiu, Jim Hewitt, and Clare Brett in th
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mixed courses show the largest effect among teaching types (ES = 1.34), and effects decline as group size increases beyond 2–3 members](mixed-courses-and-small-groups-strongest-cps-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Discussion thread length is strongly linearly related to the number of players contributing, indicating collective rather than small-group collaboration](wow-thread-length-linear-with-contributors.md) — reports the opposite

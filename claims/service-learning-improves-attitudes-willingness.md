@@ -43,8 +43,9 @@ Wilcoxon signed-rank tests on a 6-item 5-point Likert scale (Cronbach's α = 0.8
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Service-learning is reported to improve students' self-efficacy, self-esteem and social responsibility, but controlled school studies give mixed and often unreliable results](service-learning-improves-civic-and-personal-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Dental interns report strongly positive attitudes toward early detection of OPMDs and oral cancer](dental-interns-positive-attitudes-opmd-early-detection.md) — related
 - [MI-based instruction significantly improved students' attitudes toward learning English relative to traditional instruction](mi-instruction-improves-attitude-toward-english.md) — a broader claim this one bears on
 - [Service learning participation is associated with improved dental knowledge scores in fourth-year dental students](service-learning-improves-dental-knowledge-scores.md) — related

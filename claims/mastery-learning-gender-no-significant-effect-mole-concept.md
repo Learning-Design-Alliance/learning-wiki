@@ -41,6 +41,18 @@ Analysis of Covariance (ANCOVA) conducted to assess whether the effect of master
 
 > "the co-variance between Gender and Group (Gender*Group) yielded F= 0.423 and p=0.517 which was not significant since p>.05"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do male and female students do equally well under mastery learning?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (3 causal), `q2`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Lamidi et al. 2015 | q2 · causal · r1 | i? | this claim |
+| [Adeniji 2018](https://doi.org/10.12973/iji.2018.11460a) | q2 · causal · r1 | i? | [No significant gender difference in achievement among students taught circle geometry with](mastery-learning-no-gender-difference-circle-geometry.md) (supports) |
+| Guskey 1982 | q2 · causal · r1 | i? | [In an undergraduate education course, being female was related to higher final test scores](sex-advantage-diminishes-under-mastery-learning.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: Group sizes conflict in the article: the text gives the experimental class as 60 students (29 females and 41 males, which is 70) and the control class as 50, while Table 1 gives control 70 and experimental 50.
 

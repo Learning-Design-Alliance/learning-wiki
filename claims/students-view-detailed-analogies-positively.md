@@ -45,4 +45,8 @@ Questionnaire given to the experimental group after the post-test assessing opin
 Problems in the article itself, found on checking this page against it: Table 2 is inconsistent: the female and male post-test means (57.18 and 55.92; 73.12 and 82.22) cannot average to the printed totals of 61.97 and 84.18; they give about 56.4 and 78.8, which also fit the ANCOVA sums of squares. The direction and size of the difference hold.
 
 ## Related Claims
+
+- [Analogical reasoning aids initial quantum comprehension for young students and non-specialists, but over-applied classical intuition risks misconceptions](quantum-analogies-aid-comprehension-risk-misconceptions.md) — the general claim this finding bears on, with the studies behind it
+
+- [In interviews with ten computing students, some say a personalised analogy that fits makes a concept more memorable or intuitive](personalized-analogies-more-engaging-memorable.md) — the general claim this finding bears on, with the studies behind it
 - [Students responded positively to ASR pronunciation training and the Rainbow passage, but were mixed on technical aspects of recording and voice typing](positive-student-response-asr-pronunciation-training.md) — related

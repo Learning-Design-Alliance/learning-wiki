@@ -17,7 +17,7 @@ sources:
 # Conduct well-designed long-term randomized controlled trials of PBL in oral radiology
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 quant-synthesis), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 quant-synthesis), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 Because the included interventions were mainly short-term and the review found no long-term evidence on effectiveness, the authors recommend that future research use well-designed long-term randomized controlled trials to establish whether PBL methods are superior to traditional teaching in oral radiology among dental students. They also note subgroup and sensitivity analyses could not be performed due to the small number of studies under similar outcomes.
@@ -41,9 +41,9 @@ Because the included interventions were mainly short-term and the review found n
 ## Claims
 
 - [The review rejects the null hypothesis that PBL and traditional teaching do not differ in improving radiographic interpretation skills](../claims/null-hypothesis-rejected-pbl-vs-tt.md) [+W]
-- [PBL methods produce significantly better knowledge scores than traditional teaching among dental students (pooled MD 4.15)](../claims/pbl-improves-knowledge-scores.md) [+W]
+- [Across four studies of dental students, knowledge scores averaged higher with PBL than with traditional teaching (pooled mean difference 4.15), but the printed range of -0.35 to 8.65 includes zero](../claims/pbl-improves-knowledge-scores.md) [+W]
 - [PBL methods produce significantly better radiographic interpretation skills than traditional teaching among dental students (pooled MD 0.54)](../claims/pbl-improves-radiographic-interpretation-skills.md) [+W]
-- [Student satisfaction favours traditional teaching over PBL methods (pooled MD -0.14), conflicting with the skills and knowledge findings](../claims/satisfaction-favours-traditional-teaching.md) [+W]
+- [A meta-analysis of two studies with dental students found no reliable difference in satisfaction between problem-based and traditional teaching (pooled difference -0.14, range -0.36 to 0.08)](../claims/satisfaction-favours-traditional-teaching.md) [~W]
 
 ## Related Strategies
 

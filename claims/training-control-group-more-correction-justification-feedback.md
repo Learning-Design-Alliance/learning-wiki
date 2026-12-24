@@ -76,8 +76,9 @@ A t-test on correction feedback scores, which followed a normal distribution, sh
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Coached peer review improves the specificity of reviewer comments and receivers' uptake of feedback](coached-peer-review-improves-comment-quality-and-uptake.md) — the general claim this finding bears on, with the studies behind it
 - [No Group Difference Grade Improvement Control Higher Grades](no-group-difference-grade-improvement-control-higher-grades.md)
 - [Pre-written prompts increase Justifications and Alternative ideas in children's pair-programming talk and shift the role of Simple questions](prompts-increase-exploratory-talk-elements-pair-programming.md) — reports the opposite
 - [Component frequencies: elaboration, other transactivity and expert authority are frequent; multiple justification, personal positioning and questioning are rare](openness-component-frequency-pattern.md) — related

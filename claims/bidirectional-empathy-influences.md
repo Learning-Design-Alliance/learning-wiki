@@ -81,11 +81,12 @@ Descriptive theme from the thematic synthesis (Table 3, n = 8 studies). Peers re
 
 ## Discussion
 
-
 ## Learner Variables
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Behavioural empathy interventions for physicians and medical students improve empathy skills with a moderate pooled effect (d = 0.50)](empathy-interventions-physicians-moderate-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Trainees who adopted a tick-box goal generally took an opportunistic approach in the translation phase and consequently perceived less positive mini-CEX outcomes](tick-box-goal-opportunistic-poorer-outcomes.md) — related
 - [Raters perceive that OSCE shortcomings drive students to learn to pass the exam rather than to practise medicine, encouraging superficial learning](osce-flaws-drive-superficial-student-learning.md) — related
 - [A paper on assessing maker education argues, citing Kohn, that grading can diminish interest, encourage easier paths and reduce quality of thinking](grading-harms-maker-education-outcomes.md) — a broader claim this one bears on

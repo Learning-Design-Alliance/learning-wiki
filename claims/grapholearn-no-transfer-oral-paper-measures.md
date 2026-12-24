@@ -61,11 +61,16 @@ Even on the GL-word reading task containing trained in-game items, "the GL group
 
 ## Discussion
 
-
 ## Learner Variables
 - [Phonological Awareness](../learner-variables/phonological-awareness.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [The review reports that simulation games support near transfer of knowledge but evidence for long-term or far transfer is less robust](simulation-near-transfer-robust-far-transfer-weak.md) — the general claim this finding bears on, with the studies behind it
+
+- [Simulation games are effective as a supplement to other instruction but not as standalone instruction, where comparison groups learned slightly more (a difference not statistically significant)](simulation-games-as-supplement-not-standalone.md) — the general claim this finding bears on, with the studies behind it
+
+- [The review reports that students learning with serious games often perform better on content knowledge assessments than those in traditional settings](serious-games-better-content-knowledge-than-traditional.md) — the general claim this finding bears on, with the studies behind it
 - [Both the GraphoLearn-Rime and math-control groups improved significantly over time on oral- and paper-based English literacy measures during the 7-week intervention](both-groups-gains-oral-paper-literacy-india.md) — related
 - [In the GraphoLearn group, in-game progress showed medium-to-large positive correlations with reading subskills](grapholearn-progress-correlates-reading-subskills.md) — related
 - [Grade 2 students playing GraphoLearn-Rime alongside classroom phonics instruction outperformed math-game controls on in-game literacy measures with large effect sizes](grapholearn-rime-in-game-gains-grade2-india.md) — reports the opposite

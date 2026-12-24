@@ -47,5 +47,5 @@ Summary of the study's clustering analyses of DEMRE pre-admission data from 2,29
 
 ## Related Claims
 - [Academic failure in Introduction to Algebra and Introduction to Calculus ranged between 31% and 66% (2018–2022), and existing identification of struggling cases took 4–6 weeks](ia-ic-failure-31-66-percent-slow-identification.md) — related
-- [AI-powered predictive analytics improves academic performance by enabling early identification of at-risk students and timely intervention](ai-predictive-analytics-improves-academic-performance.md) — a broader claim this one bears on
+- [AI models can flag at-risk students early, according to a narrative review that does not show whether acting on the flags improves performance](ai-predictive-analytics-improves-academic-performance.md) — a broader claim this one bears on
 - [Ninth-grade early warning systems around course grades and attendance led to substantial improvements in grades, graduation rates, and test-measured learning gains](ninth-grade-early-warning-systems-improvements.md) — related

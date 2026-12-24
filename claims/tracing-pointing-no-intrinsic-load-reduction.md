@@ -43,8 +43,9 @@ ANCOVA on the 4-item intrinsic load scale (omega = 0.90) with self-reported prio
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The authors of a narrative review conclude that tracing while studying benefits retention, comprehension and transfer, though cognitive-load hypotheses were not confirmed in all studies](tracing-review-consistent-benefits-mixed-load.md) — the general claim this finding bears on, with the studies behind it
 - [Tracing and pointing does not significantly raise intrinsic motivation, though the point estimate resembles prior meta-analytic estimates](tracing-pointing-intrinsic-motivation-null.md) — related
 - [Tracing and pointing lowers extraneous cognitive load under a floor-effect-adjusted test, but not in the unadjusted comparison](tracing-pointing-lower-extraneous-load-floor-effect.md) — related
 - [Students using ChatGPT 3.5 experience lower intrinsic cognitive load than students using Google during a web research task](llm-search-lower-intrinsic-cognitive-load.md) — related

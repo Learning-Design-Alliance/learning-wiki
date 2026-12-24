@@ -43,8 +43,9 @@ Transfer-phase test using the diagonal-line serve after the retention test; the 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [High and low contextual interference (CI) practice do not differ significantly in overall relatively permanent gains (Δ pre-retention) in PE and sports skills](ci-no-long-term-gain-difference.md) — the general claim this finding bears on, with the studies behind it
 - [A background interference effect exists in real volleyball teaching and affects beginners in the sport](background-interference-effect-verified-volleyball-teaching.md) — related
 - [Mixed (medium-interference) practice produced the best volleyball serve performance in the skill retention stage](mixed-practice-best-retention-stage-volleyball-serve.md) — related
 - [Block (low-interference) practice produced the best volleyball serve performance in the skill formation stage](blocked-practice-best-formation-stage-volleyball-serve.md) — related

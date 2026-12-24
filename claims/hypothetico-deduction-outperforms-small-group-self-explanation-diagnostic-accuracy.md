@@ -43,8 +43,9 @@ A randomized experiment with 88 second-year medical students (49 female, 39 male
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-explanation prompts beat unguided studying for equal time, but show no overall advantage over instructional explanations and can be weaker than repeated testing](instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) — the general claim this finding bears on, with the studies behind it
 - [Second-year medical students showed very low absolute diagnostic accuracy (means near 0.20 on a 0–1 scale) on unfamiliar cardiovascular cases](low-absolute-diagnostic-accuracy-second-year-students.md) — related
 - [Elstein acknowledged in 2002 that medical problem-solving is based largely on pattern recognition and mental-model construction grounded in knowledge, not hypothetico-deduction](elstein-2002-recantation-hypothetico-deduction-pattern-recognition.md) — related
 - [Elstein and Shulman's research found no evidence that expert clinicians generate hypotheses better than novices; expertise lay in domain content knowledge](pbl-hypothetico-deduction-experts-no-better-hypothesis-generation.md) — related

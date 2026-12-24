@@ -43,8 +43,9 @@ One‐way ANOVA comparing ACS quiz scores of 87 registered nurses randomly assig
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Online training and taught lectures showed no significant difference in knowledge or practical skills among licensed health professionals, on very low quality evidence](online-vs-lecture-no-difference-hcp.md) — the general claim this finding bears on, with the studies behind it
 - [All three instructional method groups scored at the acceptable level for certification, with a high overall mean ACS score](all-method-groups-acceptable-certification-level.md) — related
 - [Lecture yielded the highest mean ACS score and teacher‐guided e‐learning the lowest, but the difference was minimal](lecture-highest-mean-minimal-gap-elearning.md) — a narrower finding that bears on this claim
 - [High-fidelity simulation training improves knowledge acquisition among practising registered nurses (moderate pooled effect)](hfs-knowledge-acquisition-practising-nurses.md) — related

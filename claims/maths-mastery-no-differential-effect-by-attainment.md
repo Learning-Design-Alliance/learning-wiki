@@ -43,6 +43,7 @@ Exploratory quantile regression, not named in the trial protocol, on the non-cal
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Lower-aptitude students gained more than higher-aptitude students from mastery learning on average in one meta-analysis, but not significantly, and score spread was usually narrower in mastery classes](mastery-learning-effects-larger-for-lower-aptitude-students.md) — the general claim this finding bears on, with the studies behind it
 - [Quantile regression estimates show little evidence of heterogeneous Mathematics Mastery treatment effects across the post-test score distribution](mathematics-mastery-quantile-regression-little-heterogeneity.md) — possibly the same claim (merge candidate)

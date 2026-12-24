@@ -41,8 +41,9 @@ Registered cluster-randomized controlled trial in 20 YMCA childcare sites with 2
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Tools of the Mind effects are mixed across randomised evaluations: none in a larger prekindergarten trial, substantial in high-poverty kindergarten schools](tools-of-the-mind-mixed-evaluation-results.md) — the general claim this finding bears on, with the studies behind it
 - [Tools of the Mind speeds children's reaction time on an executive function interference composite, with no overall accuracy effect but larger reaction-time and accuracy effects in high-poverty schools](tools-mind-faster-ef-reaction-time.md) — related
 - [The effect of Tools of the Mind did not vary with children's initial language skills](tools-effect-not-moderated-by-initial-language.md) — related
 - [The Tools and YMCA PTL groups were statistically equivalent at baseline except for a small teacher-rated anxiety-withdrawal difference](tools-ptl-baseline-equivalence-small-anxiety-difference.md) — related

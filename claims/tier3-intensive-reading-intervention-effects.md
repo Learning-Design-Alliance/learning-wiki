@@ -62,8 +62,9 @@ Tier 3 study by Denton et al. (Table 9): certified teachers delivered 45-min Res
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Tier 3 interventions produce significant positive effects for K–3 inadequate responders when compared with control groups of also-inadequate responders, in three of four studies with comparable controls](tier3-significant-growth-inadequate-responders.md) — the general claim this finding bears on, with the studies behind it
 - [Two reviewed Tier 2 RtI reading programmes reported higher word-reading scores after instruction, but one group already led at pretest and the other's gains were measured against its own pretest](tier2-reading-interventions-effective.md) — related
 - [Students initially eligible for Tier 2 in Dynamic RTI had significantly higher reading outcomes than Tier 2-eligible students in Typical RTI who had to wait](tier2-eligible-dynamic-outperform-waiting-tier2.md) — related
 - [Students initially eligible for Tier 3 who received Tier 3 intervention immediately achieved higher Brief Reading scores than Tier 3-eligible students who waited until Session 3](tier3-immediate-higher-brief-reading.md) — related

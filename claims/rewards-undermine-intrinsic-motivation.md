@@ -133,7 +133,7 @@ Responding directly to Cameron and Pierce's (1994) conclusion that the undermini
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do rewards and praise undermine voluntary engagement?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **18 distinct studies** (6 review, 4 causal, 3 quant-synthesis, 3 theoretical, 1 associational, 1 design), `q1`–`q4`, 3 of 18 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do rewards and praise undermine voluntary engagement?* This table gathers the studies behind this claim and the 13 narrower claims that bear on it: **20 distinct studies** (7 review, 5 causal, 3 quant-synthesis, 3 theoretical, 1 associational, 1 design), `q1`–`q4`, 4 of 20 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -155,6 +155,8 @@ Responding directly to Cameron and Pierce's (1994) conclusion that the undermini
 | Knight 1985 | q2 · theoretical · r2 | i? | [Positive reinforcement and praise correlate positively with learning while criticism corre](praise-positive-criticism-negative-learning.md) (supports) |
 | [Filges 2018](https://doi.org/10.4073/csr.2018.10) | q2 · associational · r1 | i? | [Smaller classes related to more interactions; task-directed and praising interactions link](annevelink-personalised-instruction-path-test.md) (supports) |
 | Guided Self-Analyses Early Childhood Education Program: Teaching Young Children. Overview 1970 | q1 · design · r1 | i? | [A 1970 teacher self-analysis programme asserts, without data, that teacher responses inclu](teacher-responses-can-close-off-pupil-thinking.md) (qualifies) |
+| Lepper 1988 | q2 · review · r2 | i? | [Functionally superfluous extrinsic incentives undermine later interest in activities of in](superfluous-extrinsic-incentives-undermine-later-interest.md) (supports) |
+| Lin et al. 2024 | q3 · causal · r? | i1 | [Rewarding effort increased post-training hard-task choice relative to performance rewards ](post-training-near-transfer-effort-vs-performance-only.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -194,7 +196,7 @@ Responding directly to Cameron and Pierce's (1994) conclusion that the undermini
 - [A narrative review asserts, citing an earlier source second-hand, that behaviorist reinforcement methods are very effective in creating positive behavior in almost any learning environment](behaviorist-reinforcement-effective-positive-behavior.md) — reports the opposite
 - [The article argues extrinsic rewards such as grades can reduce intrinsic motivation and should be phased out](extrinsic-rewards-undermine-intrinsic-motivation-argument.md) — a broader claim this one bears on
 - [Praise for intelligence, rather than for effort, after success undermines children's motivation and performance after a later failure](feedback-praise-reduces-learning.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — reports the opposite
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — reports the opposite
 - [A 1970 teacher self-analysis programme asserts, without data, that teacher responses including verbal rewards can close off pupil thinking](teacher-responses-can-close-off-pupil-thinking.md) — related
 - [Students who generate their own research question are apt to be more invested and more engaged](ur-student-generated-question-engagement.md) — related
 - [Early ability to delay gratification predicts later life outcomes](early-delay-of-gratification-predicts-later-outcomes.md) — both concern how external structure interacts with a learner's own self-regulation of motivation
@@ -214,7 +216,7 @@ Responding directly to Cameron and Pierce's (1994) conclusion that the undermini
 - [A paper on assessing maker education argues, citing Kohn, that grading can diminish interest, encourage easier paths and reduce quality of thinking](grading-harms-maker-education-outcomes.md) — related
 - [Extrinsic incentives have mixed results on effort and achievement, working better when immediate and larger](extrinsic-incentives-mixed-results-effort-achievement.md) — related
 - [Autonomy-supportive teaching contrasts with controlling teaching, and controlled students do poorly compared to autonomous students](autonomy-support-versus-controlling-teaching.md) — related
-- [People expecting a reward for a task perform worse than those expecting nothing, especially on tasks requiring cognitive sophistication and open-ended thinking](rewards-reduce-task-performance.md) — related
+- [A review reports that people who expect a reward for completing a task perform it less well than people who expect nothing](rewards-reduce-task-performance.md) — related
 - [Financial incentives do not decrease intrinsic motivation, though point estimates are too imprecise to detect any effect](incentives-no-intrinsic-motivation-harm.md) — reports the opposite
 - [Intrinsic reasons made up 68.7% of the motivations African students gave for enrolling in the SuaCode smartphone coding course, and extrinsic reasons 31.3%](suacode-african-students-intrinsically-motivated.md) — a narrower finding that bears on this claim
 - [Teachers provided targeted extra support, immediate feedback, and reinforcers to learners with DD](targeted-support-feedback-reinforcers-dd.md) — related

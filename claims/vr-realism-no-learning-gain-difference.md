@@ -43,7 +43,8 @@ MANCOVA on pretest-to-posttest learning gain (13 questions on procedural knowled
 
 ## Discussion
 
-
 ## Related Claims
+
+- [High-authenticity simulations show larger average effects than low-authenticity ones across studies, but direct trials of realistic against simple manikins give mixed results](high-authenticity-simulations-higher-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Students reported higher perceived enjoyment in the minimalistic VR environment than in the authentic environment, with no difference in perceived value](minimalistic-vr-higher-enjoyment.md) — related
 - [A minimalistic VR environment and an authentic, highly realistic VR environment produced no significant difference in extraneous cognitive load in secondary vocational VR training](vr-realism-no-cognitive-load-difference.md) — related

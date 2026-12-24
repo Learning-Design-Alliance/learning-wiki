@@ -41,6 +41,19 @@ NLP analysis using bag-of-words vectorization and cosine distance to distinguish
 
 > "Thus, students tended to make more edits than substantive revisions when responding to MI Write's automated feedback."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Left to themselves, do students rework their ideas when they revise, or mostly fix the surface?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (2 qualitative, 1 associational, 1 design), `q1`–`q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Wilson 2024](https://doi.org/10.1016/j.compedu.2023.104985) | q1 · associational · r2 | i? | this claim |
+| [Madjid Sadallah 2024](https://doi.org/10.48550/arxiv.2412.11944) | q2 · design · r2 | i? | [Problem detection and diagnosis are the hardest revision steps, and novices focus on surfa](revision-problem-detection-novice-difficulty.md) (supports) |
+| [Sturm 2016](https://doi.org/10.17239/jowr-2016.08.02.05) | q2 · qualitative · r? | i? | [Struggling adult writers show limited planning and revision in their writing process, simi](struggling-adult-writers-limited-planning-revision.md) (qualifies) |
+| Yu-Ling You; Shih-Guey Joe 2001 | q1 · qualitative · r2 | i? | [Skilled EFL writers report brainstorming, organizing, and outlining before writing, and pa](skilled-writers-planning-revising-strategies.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

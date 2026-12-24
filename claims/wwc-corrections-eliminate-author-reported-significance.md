@@ -41,6 +41,20 @@ WWC footnote on its re-analysis of both randomized controlled trials. The WWC ca
 
 > "In both studies reviewed for Too Good for Drugs™ Bacon reported statistically significant positive findings for several student outcomes, but after correcting for clustering and multiple comparisons the WWC found that the differences between the groups were not statistically significant."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do significant results stay significant once clustering and multiple comparisons are corrected for?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 review), `q2`–`q3`, 2 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| What Works Clearinghouse 2006 | q3 · review · r? | i? | this claim |
+| ClassWide Peer Tutoring: WWC Intervention Report 2007 | q3 · causal · r? | i1 | [Greenwood et al. (1993) reported a statistically significant CWPT effect on CTBS-Reading, ](cwpt-ctbs-effect-significance-discrepancy.md) (supports) |
+| What Works Clearinghouse 2007 | q2 · causal · r2 | i? | [After WWC corrections, two classroom behavior effects in one study of the Child Developmen](wwc-recalculation-nullifies-reported-cdp-effects.md) (qualifies) |
+| waite-subtests | q2 · causal · r2 | i1 | [Everyday Mathematics® showed positive effects on TAAS math subtests (Concepts, Operations,](everyday-mathematics-taas-subtest-effects-nonsignificant.md) (supports) |
+| [Chen J 2026](https://doi.org/10.1097/md.0000000000049908) | q3 · causal · r2 | i? | [All 4 principal between-group comparisons remain statistically significant after explorato](spoc-blended-package-sensitivity-analyses-robust.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 ## Related Claims

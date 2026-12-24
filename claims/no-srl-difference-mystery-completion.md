@@ -43,8 +43,9 @@ Chi-squared analysis of mystery completion rates across three self-regulated lea
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self Regulated Learning Predicts Achievement](self-regulated-learning-predicts-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [High and Medium SRL students show significantly better learning gains than Low SRL students](high-medium-srl-better-learning-gains.md) — related
 - [Problem solving accuracy showed age-related declines but no significant main effect of feedback; a marginal Age × Feedback interaction reflected age differences only within the high-PFB group](problem-solving-accuracy-age-declines-no-feedback-effect.md) — related
 - [Mystery boxes are reported to be effective for teaching NoS across a wide age range and to boost understanding of models and modelling](mystery-boxes-effective-nos-wide-age-range.md) — related

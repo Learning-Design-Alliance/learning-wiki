@@ -43,6 +43,7 @@ The review attributes this to Bodily et al. (2018), a study of learning dashboar
 
 ## Discussion
 
-
 ## Related Claims
-- [Formative assessment shows gains in student self-efficacy and motivation and particular benefits for disadvantaged and low-achieving students](formative-assessment-self-efficacy-low-achievers.md) — related
+
+- [Only 39% of learners used blueprinted feedback to direct further learning, and usefulness ratings declined through the course](low-use-declining-usefulness-blueprinted-feedback.md) — the general claim this finding bears on, with the studies behind it
+- [A review chapter reports, citing a few studies, that formative assessment can raise students' self-efficacy and motivation](formative-assessment-self-efficacy-low-achievers.md) — related

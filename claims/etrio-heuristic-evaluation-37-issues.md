@@ -43,8 +43,9 @@ Heuristic evaluation by the researchers against Nielsen-recognized usability pri
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Heuristic evaluation was effective in the number and nature of problems identified in a web-based learning application by a complementary team of experienced experts](he-effective-wbl-problem-identification.md) — the general claim this finding bears on, with the studies behind it
 - [Heuristic evaluation by a human factors engineer identified no critical usability issues but several major or moderate issues, which were addressed through simulator refinement](dka-simulator-usability-testing.md) — a narrower finding that bears on this claim
 - [Patients and carers rated the eTRIO-pc module's usability as good, with a mean System Usability Scale score of 78](etrio-pc-sus-78.md) — related
 - [Heuristic Evaluation by one usability expert identified 28 interface problems in the VULMS e-learning system](heuristic-evaluation-28-interface-problems-vulms.md) — related

@@ -49,4 +49,4 @@ Narrative synthesis in the review's literature section. The review reports that 
 - [The ESL curriculum within Bangladesh's CLT framework overlooks explicit pronunciation instruction, ignoring speaking and listening skills](clt-curriculum-overlooks-explicit-pronunciation-bangladesh.md) — related
 - [ESL teachers in Bangladesh lack adequate pronunciation-instruction training, leaving them unprepared to teach pronunciation](esl-teachers-bangladesh-unprepared-pronunciation.md) — related
 - [Resource scarcity and large class sizes limit individualized pronunciation feedback in Bangladeshi classrooms](resource-scarcity-large-classes-limit-pronunciation-feedback.md) — related
-- [Teachers attribute students' lack of pronunciation progress mainly to instruction and practice factors rather than learner factors](teachers-blame-instruction-over-learners-for-progress.md) — related
+- [In a survey of 14 instructors in one intensive English program, 56% of the reasons given for students' lack of pronunciation progress concerned instruction and practice, and 40% concerned the learner](teachers-blame-instruction-over-learners-for-progress.md) — related

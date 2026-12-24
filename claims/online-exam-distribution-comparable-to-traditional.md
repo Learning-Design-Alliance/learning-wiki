@@ -43,6 +43,7 @@ Grading analysis comparing the share of students versus relative points obtained
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Proctored online exams show no effect on students' exam performance](proctoring-no-effect-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Examination results in the digital-teaching semester were significantly worse than in prior face-to-face semesters, though the authors attribute part of the difference to normal fluctuation and pandemic conditions](e-visite-semester-exam-results-worse.md) — reports the opposite

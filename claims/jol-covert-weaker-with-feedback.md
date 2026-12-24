@@ -43,8 +43,9 @@ Experiment 2 planned comparisons (50 subjects, feedback provided): the overt-res
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Overt retrieval practice produces higher delayed recall of definitions than covert retrieval practice for learners studying declarative concepts](overt-beats-covert-retrieval-definitions.md) — the general claim this finding bears on, with the studies behind it
 - [Covert retrieval produces a testing effect equivalent to overt retrieval when covert retrieval is enforced (Experiment 3)](covert-retrieval-equivalent-testing-effect.md) — reports the opposite
 - [First-test response mode (typed vs. spoken) does not affect delayed final-test performance](first-test-response-mode-no-final-test-effect.md) — related
 - [Both overt and covert retrieval practice outperform restudy when practice and test match (the testing effect)](both-retrieval-formats-beat-restudy.md) — a broader claim this one bears on

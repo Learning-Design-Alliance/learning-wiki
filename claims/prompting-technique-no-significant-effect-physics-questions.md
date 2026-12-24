@@ -43,8 +43,9 @@ ANOVA of overall scores by prompting technique across the 1337-question evaluati
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Higher-quality prompt engineering skills predict the quality of LLM output in goal-directed use of generative AI tools](prompt-engineering-skill-predicts-llm-output-quality.md) — the general claim this finding bears on, with the studies behind it
 - [Confirmatory Check prompting produces the most concise LLM answers, though refinement sometimes reduced quality](confirmatory-check-most-concise-answers.md) — related
 - [LLM performance differs significantly across question types at GCSE and A-Level, but which type is best is inconsistent between levels](question-type-affects-llm-physics-accuracy-inconsistently.md) — related
 - [Few-shot chain-of-thought prompting outperforms zero-shot prompting for detecting teacher questions](few-shot-cot-outperforms-zero-shot-question-detection.md) — related

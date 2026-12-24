@@ -43,6 +43,7 @@ The author's abstract reports a comprehensive analysis combining evaluation of e
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students taught with digital stories scored higher on achievement measures than students taught with other methods, by an average of 0.75 standard deviations across 45 studies](digital-story-high-positive-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Co-involvement in lessons' podcasting was associated with higher levels of competitive agency, better understanding of theoretical issues, and more effective practical skills](podcasting-competitive-agency-gains.md) — related

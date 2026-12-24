@@ -48,7 +48,7 @@ Planned comparison from the testing-phase ANOVA of the 36-dyad experiment: "the 
 ## Related Claims
 - [Training in collaboration strategies increases the frequency with which student dyads draw inferences during subsequent unscaffolded collaborative problem solving](collaboration-training-increases-inference-drawing-at-transfer.md) — related
 - [Correct solutions on the transfer case increased from control to tutored training, but instructed training dyads solved the case least often and the overall difference was not statistically significant](solution-correctness-rose-with-training-except-instructed.md) — related
-- [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md) — related
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](contingent-scaffolding-improves-learning.md) — related
 - [System-controlled adaptive instruction does not necessarily yield higher transfer than nonadaptive static approaches](system-control-not-superior-transfer.md) — reports the opposite
 - [Adding error-analysis strategy instruction to error-tolerant culture training yields no additional benefit over culture training alone](no-differential-benefit-strategy-instruction.md) — related
 - [Increasing the degree of comparison support increases the rate of transfer in a face-to-face dynamic negotiation exercise](comparison-support-dose-response-transfer.md) — related

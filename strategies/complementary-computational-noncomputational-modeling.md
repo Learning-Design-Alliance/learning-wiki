@@ -44,7 +44,7 @@ The authors recommend pairing computational modeling platforms with physical and
 - [Students developed a class norm that a good video for measuring motion must keep the camera still and show the whole motion, enabling frame-by-frame measures of acceleration](../claims/good-video-norm-acceleration.md) [+W]
 - [Students shifted from canonical representations toward invented, visually communicative models of acceleration, using co-variation of turtle variables such as pen-width with step-size](../claims/invented-communicative-models-covariation.md) [+W]
 - [The review reports that real-world experiential simulations offer affordances beyond virtual-only formats, including heightened presence through embodiment, place, and face-to-face social immersion](../claims/real-world-simulations-embodiment-affordances.md) [+W]
-- [Physical Experience Enhances Science Learning](../claims/physical-experience-enhances-science-learning.md) [+M]
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](../claims/physical-experience-enhances-science-learning.md) [+M]
 
 ## Related Strategies
 

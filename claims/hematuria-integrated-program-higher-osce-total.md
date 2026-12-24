@@ -62,8 +62,9 @@ Covariate-adjusted linear regression with HC3 robust standard errors on OSCE tot
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Multidisciplinary integration of basic science courses improved pharmacology understanding, retention and performance](multidisciplinary-integration-pharmacology-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [The vertically integrated teaching program is associated with better formative assessment performance (higher mean weekly test and case presentation scores) among urology clerkship students.](hematuria-program-better-formative-assessment.md) — related
 - [The OSCE score advantage of the vertically integrated program is concentrated in station 2 (management and communication) and in the safe management and communication/follow-up domains.](osce-advantage-station2-safe-management-communication.md) — a narrower finding that bears on this claim
 - [The 10-minute two-station four-domain modified OSCE is more sensitive than the end-of-rotation comprehensive score in detecting key competency differences from pathway-driven training.](modified-osce-more-sensitive-than-comprehensive-score.md) — related

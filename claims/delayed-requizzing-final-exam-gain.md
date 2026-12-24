@@ -43,8 +43,9 @@ Secondary hierarchical regression with final exam (20% of grade, high-stakes) as
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Weekly spaced recall quizzes on fundamental concepts significantly improve 6-month retention of those concepts in a precalculus course](spaced-recall-quizzes-improve-long-term-retention-fundamental-math-concepts.md) — the general claim this finding bears on, with the studies behind it
 - [Delayed re-quizzing predicts higher low-stakes cumulative posttest scores when controlling for preparation](delayed-requizzing-posttest-gain.md) — related
 - [Delayed re-quizzing benefits final exam performance more for students who previously struggled in General Chemistry I](requizzing-benefit-lower-chemistry-students.md) — related
 - [Re-quizzing benefits differ by question type: significant for closed-response items regardless of preparation, and for free-response items mainly among lower prior performers](question-type-moderation-requizzing.md) — related

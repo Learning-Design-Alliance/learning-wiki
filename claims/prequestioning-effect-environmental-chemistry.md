@@ -61,8 +61,9 @@ Violin and box plots of postquestion performance (Figure 3) show the tested-vers
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong](pretesting-enhances-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Students' performance rose substantially from prequestions to tested postquestions on the same concepts in one uncontrolled pre-post study (overall d = 2.11)](prequestion-to-postquestion-improvement.md) — related
 - [The prequestioning effect was statistically significant in five of ten lecture sessions (d = 0.57 to 1.62) and favored tested concepts in nine of ten](prequestioning-effect-by-session.md) — a narrower finding that bears on this claim
 - [Prequestioning showed no significant benefit for the Climate Change topic](prequestioning-null-climate-change-topic.md) — related

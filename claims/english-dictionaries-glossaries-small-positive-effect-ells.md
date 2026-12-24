@@ -81,8 +81,9 @@ Relating the effect size to the achievement-gap estimates, the authors estimate 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Greater linguistic complexity increases the difficulty of English-language math items for ELLs compared to non-ELLs of equivalent math proficiency](linguistic-complexity-increases-ell-math-item-difficulty.md) — the general claim this finding bears on, with the studies behind it
 - [Test accommodations for ELLs do not threaten the validity of inferences based on native English speakers' scores](accommodations-ell-validity-native-speakers-null.md) — related
 - [Bilingual dictionaries or glossaries show no positive effect on ELLs' performance, with effects moderated by study design](bilingual-dictionaries-glossaries-null-effect-design-moderated.md) — related
 - [ELLs score substantially below native English speakers on unaccommodated large-scale math and science assessments](ell-native-speaker-achievement-gap-math-science.md) — related

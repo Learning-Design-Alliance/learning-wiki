@@ -43,8 +43,9 @@ Behavioral evidence from Zheng et al. examining the interplay between WMC and WM
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Test-enhanced learning generalizes across education levels, from elementary school (g = 0.328) through university/college (g = 0.486).](testing-effect-generalizes-education-levels.md) — the general claim this finding bears on, with the studies behind it
 - [Feedback moderates the role of WMC in the testing effect, reducing WM load for low-WMC learners](feedback-as-wm-aid-for-retrieval-practice.md) — related
 - [In high-frequency (low WM demand) associations, the testing effect occurred regardless of working memory capacity, with no Condition by WM interaction](testing-effect-high-frequency-regardless-wm.md) — a narrower finding that bears on this claim
 - [In low-frequency (high WM demand) associations, the testing effect depended on WM capacity: higher-capacity participants showed it, lower-capacity participants showed a non-significant trend toward a negative effect](wm-capacity-by-condition-interaction-low-frequency.md) — a narrower finding that bears on this claim

@@ -43,8 +43,9 @@ Authors' interpretation (type e) from the Discussion of the RCT: instructor-led 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-regulated versus instructor-guided feedback in competency-based simulation shows a negligible, non-significant pooled difference](self-regulated-vs-instructor-feedback-negligible.md) — the general claim this finding bears on, with the studies behind it
 - [CRL dyads performed significantly worse than IRL dyads on the Module B pre-test after VR training](crl-worse-than-irl-module-b-pretest.md) — related
 - [Combining VR and layered model training produced no statistically significant additive benefit over either modality alone in this short-term trial](no-additive-effect-dual-modality-simulation.md) — related
 - [No significant difference between CRL and IRL groups after identical supervised porcine-model training](no-posttest-difference-crl-irl.md) — related

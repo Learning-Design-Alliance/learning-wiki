@@ -62,8 +62,9 @@ Independent samples tests comparing the experimental and control groups on T2 an
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Explicit pronunciation instruction improves controlled production of targeted sounds and prosody, with smaller and less certain gains in spontaneous speech](explicit-communicative-pronunciation-instruction-works.md) — the general claim this finding bears on, with the studies behind it
 - [The control group showed no significant improvement in pronunciation accuracy without instruction or monitor training](control-group-no-pronunciation-improvement.md) — related
 - [Pronunciation gains from instruction plus monitoring are smaller in spontaneous speech than in vocabulary and sentence reading](spontaneous-speech-gains-smaller-than-reading.md) — related
 - [Instruction plus monitor training produced positive transfer of pronunciation knowledge to uninstructed words](positive-transfer-pronunciation-knowledge.md) — related

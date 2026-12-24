@@ -44,8 +44,9 @@ Narrative synthesis in the discussion, drawing on cited studies (Leasa 2014; Saa
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning styles measured by Kolb's inventory showed no significant change over one year of varied instruction](kolb-learning-style-stable-over-one-year.md) — the general claim this finding bears on, with the studies behind it
 - [Measured cognitive styles differ between cultural groups, so cultural and linguistic background should be considered in style assessment](cultural-background-influences-learning-style-measurement.md) — related
 - [Visual learning styles are dominant among surveyed physics students, reaching 53.06% at SHS A](visual-learning-style-dominant-physics-survey.md) — a narrower finding that bears on this claim
 - [In this Informatics sample, Kinesthetic was the predominant VARK preference (72.97%), reflecting disciplinary context](kinesthetic-predominant-vark-informatics-sample.md) — related

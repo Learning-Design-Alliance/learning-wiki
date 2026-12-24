@@ -43,5 +43,7 @@ Subgroup analysis in Table 3 of the meta-analysis by student level. Junior stude
 
 ## Discussion
 ## Related Claims
+
+- [In one college biology class, students scored higher on exam questions about topics taught with case studies than about topics taught with lectures and reading](case-based-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Problem-solving benefits of modern methods hold across durations, designs, sample sizes, and sophomore/senior grades, but not third-year students](problem-solving-benefits-robust-across-moderators.md) — related
 - [PBL implementation shows the best performance in sophomore students, with a nonsignificant effect in juniors](pbl-sophomore-grade-best-performance.md) — related

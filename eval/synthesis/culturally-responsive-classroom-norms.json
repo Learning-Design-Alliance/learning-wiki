@@ -13,6 +13,10 @@
         [
           "questioning-strategies-improve-learning",
           "+"
+        ],
+        [
+          "wait-time-increases-participation",
+          "+"
         ]
       ]
     },
@@ -35,6 +39,98 @@
         [
           "sociocultural-sla-demonizes-socially-resistant-learners",
           "+"
+        ]
+      ]
+    },
+    {
+      "hub": "cold-calling-volunteering-highest-anxiety",
+      "question": "Does being called on, or having to volunteer, in front of the class make students more anxious than other ways of taking part?",
+      "members": [
+        [
+          "anxiogenic-practices-rated-least-educational-value",
+          "+"
+        ],
+        [
+          "unsafe-environment-condescending-cold-calling",
+          "+"
+        ],
+        [
+          "social-anxiety-predicts-practice-anxiety-ratings",
+          "~"
+        ],
+        [
+          "random-call-anxiety-mitigated-by-implementation",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "deliberation-substantial-gender-gap-voice-authority",
+      "question": "Do men and boys take more of the talk in groups and classes, and does that depend on how the talk is set up?",
+      "members": [
+        [
+          "men-speak-more-than-women-in-groups",
+          "+"
+        ],
+        [
+          "men-speak-more-discussions-competence-perceptions",
+          "+"
+        ],
+        [
+          "gender-gap-disappears-rule-composition-interaction",
+          "~"
+        ],
+        [
+          "two-gendered-classroom-cultures",
+          "~"
+        ],
+        [
+          "gender-distribution-participation-profiles",
+          "-"
+        ],
+        [
+          "lab-network-demographics-equal-participation",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "hazardous-crossing-classroom-congruence",
+      "question": "Do learners do worse in class when its norms differ from those of their home or community?",
+      "members": [
+        [
+          "school-home-discontinuities-inequality-superdiverse-classrooms",
+          "+"
+        ],
+        [
+          "moll-greenberg-culture-laden-evaluative-mediation",
+          "+"
+        ],
+        [
+          "reticent-students-academically-superior-duff",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "linguistic-cultural-barriers-sbl-cald-students",
+      "question": "Do unfamiliar language and cultural norms get in the way of students from other backgrounds in simulation classes?",
+      "members": [
+        [
+          "cald-cultural-identity-negotiation-sbl",
+          "~"
+        ],
+        [
+          "language-barriers-delayed-translation-sbl",
+          "+"
+        ],
+        [
+          "simulation-anxiety-stress-cultural-evaluative-factors",
+          "~"
+        ],
+        [
+          "vs-challenges-realism-and-usability",
+          "~"
         ]
       ]
     }

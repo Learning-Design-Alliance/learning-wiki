@@ -17,6 +17,14 @@
         [
           "repeated-listening-improves-oral-reading-fluency",
           "~"
+        ],
+        [
+          "listening-only-harder-than-reading-modes",
+          "-"
+        ],
+        [
+          "reading-while-listening-beats-reading-only-collocations",
+          "~"
         ]
       ]
     }

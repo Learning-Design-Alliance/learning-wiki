@@ -67,5 +67,5 @@ Wilcoxon signed-rank comparison of GPT-4 and human scores: "Item 3 showed no sig
 ## Related Claims
 - [Gpt 4 Score Calculation Errors Highest On Dosage Item](gpt-4-score-calculation-errors-highest-on-dosage-item.md)
 - [Gpt 4 Grading Agreement Weaker For High Scoring Answers](gpt-4-grading-agreement-weaker-for-high-scoring-answers.md)
-- [LLM grading performance relative to human graders is mixed: comparable in 12 reviewed cases, worse in 11, with the strongest alignment on short, straightforward tasks](llm-grading-mixed-against-human-raters.md) — a broader claim this one bears on
-- [AI scoring shows a quality-conditioned pattern: strong agreement on fully correct and fully incorrect responses but substantial degradation on mid-range responses](ai-mid-range-scoring-degradation-u-shape.md) — related
+- [In a review of 42 studies, generative AI graded comparably to humans in 12 comparisons and worse in 11](llm-grading-mixed-against-human-raters.md) — a broader claim this one bears on
+- [On two test items, AI graders agree well with the gold label on most of the best and worst answers and are usually more than two categories off on mid-range answers](ai-mid-range-scoring-degradation-u-shape.md) — related

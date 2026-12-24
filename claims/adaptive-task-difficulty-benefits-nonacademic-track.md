@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Adaptive task difficulty significantly improved performance for students at non-academic-track schools compared to control
-description: Adaptive task difficulty significantly improved performance for students at non-academic-track schools compared to control
+title: "Adaptive task difficulty had no significant main effect on students' fraction performance, but its advantage over the control condition was larger at non-academic-track schools"
+description: "Adaptive task difficulty had no significant main effect on students' fraction performance, but its advantage over the control condition was larger at non-academic-track schools"
 id: adaptive-task-difficulty-benefits-nonacademic-track
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-26
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-05
 sources:
   - id: bach-2025
     resource: "https://doi.org/10.1038/s41539-025-00358-7"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# Adaptive task difficulty significantly improved performance for students at non-academic-track schools compared to control
+# Adaptive task difficulty had no significant main effect on students' fraction performance, but its advantage over the control condition was larger at non-academic-track schools
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The adaptive task difficulty × school type interaction was significant, with higher performance at non-academic-track schools in the adaptive condition than in control. [→ Bach 2025](#bach-2025)
@@ -44,9 +43,12 @@ Students were randomly assigned to conditions. In a linear mixed model of the lo
 
 ## Discussion
 
-
 ## Related Claims
-- [Adaptive task difficulty significantly improved fraction knowledge for students in the inattentive unfavorable (lower-SES-associated) profile compared to no scaffolding](adaptive-task-difficulty-benefits-unfavorable-profile.md) — related
+
+- [Increasing-difficulty training benefited transfer when difficulty increased adaptively but cost transfer when increased in fixed steps](id-adaptive-benefit-fixed-cost.md) — the general claim this finding bears on, with the studies behind it
+
+- [Personalized sequencing gains are larger for beginners and for students in lower-tier schools](sequencing-gains-larger-for-beginners-and-lower-tier-schools.md) — the general claim this finding bears on, with the studies behind it
+- [Adaptive task difficulty had no significant main effect on students' fraction knowledge, but students in the inattentive unfavorable profile did better with it than in the control condition](adaptive-task-difficulty-benefits-unfavorable-profile.md) — related
 - [Adaptive task difficulty in an ITS did not improve second-graders' mathematics posttest performance compared with an identical non-adaptive ITS](task-difficulty-adaptation-no-learning-benefit-second-grade.md) — related
 - [Exploratory ANCOVA controlling for mastery probability favored the adaptive condition, but is not interpretable as a causal treatment effect](mastery-probability-covariate-ancova-favors-adaptive.md) — related
 - [Latent learner profiles did not moderate the effectiveness of the adaptive ITS](learner-profiles-no-moderation-adaptive-its.md) — related

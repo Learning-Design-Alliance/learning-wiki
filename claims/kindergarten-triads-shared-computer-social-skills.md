@@ -44,8 +44,9 @@ Editorial summary of Gómez, Nussbaum, Weitz, Lopez, Mena and Torres's experimen
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cooperative learning techniques in university classrooms improve teamwork social skills overall, while students in traditionally organised group work significantly decline in total score, self-assertion and imparting information](cooperative-learning-improves-teamwork-social-skills-university.md) — the general claim this finding bears on, with the studies behind it
 - [An editorial reports significant collaborative-learning gains when a whole class shared one projected display with multiple mice and worked together silently](multiple-mice-shared-display-collaborative-gains.md) — related
 - [In one online experiment, groups without structured interdependence had the most cognitive interactions, role groups the most group processing and reward groups the most off-task behavior](interdependence-type-shifts-interaction-nature.md) — related
 - [No reliable difference in posttest achievement was detected between role, reward, combined or no structured interdependence for undergraduate business majors in asynchronous online small group work](interdependence-type-no-achievement-effect-asynchronous.md) — related

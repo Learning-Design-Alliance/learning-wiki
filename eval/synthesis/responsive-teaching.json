@@ -81,6 +81,106 @@
         [
           "probing-feedback-revise-resubmit-evidence",
           "~"
+        ],
+        [
+          "formative-assessment-positive-effect-turkey-meta-analysis",
+          "+"
+        ],
+        [
+          "formative-assessment-increased-achievement-fifth-grade-social-studies",
+          "+"
+        ],
+        [
+          "formative-evaluation-raises-adult-esl-achievement",
+          "+"
+        ],
+        [
+          "formative-assessment-effect-estimates-vary-across-reviews",
+          "~"
+        ],
+        [
+          "fa-intervention-no-achievement-effect",
+          "-"
+        ],
+        [
+          "using-data-no-year1-math-achievement-effect",
+          "-"
+        ],
+        [
+          "teacher-feedback-polling-improves-learning-gains",
+          "+"
+        ],
+        [
+          "mfas-grade1-student-effect-024",
+          "+"
+        ],
+        [
+          "parlo-0-33-sd-algebra-geometry-achievement",
+          "+"
+        ],
+        [
+          "acuity-grades-3-8-significant-math-effects-uniform",
+          "+"
+        ],
+        [
+          "efa-raises-third-grade-science-understanding",
+          "+"
+        ],
+        [
+          "mfas-kindergarten-student-effect-020",
+          "+"
+        ],
+        [
+          "facts-improve-inquiry-skills-teacher-centred",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "automated-feedback-improves-teacher-uptake",
+      "question": "Can feedback, training or a working protocol help teachers and tutors build more on what learners say?",
+      "members": [
+        [
+          "tutor-feedback-raises-eliciting-uptake-reasoning",
+          "+"
+        ],
+        [
+          "generative-preservation-protocol-raises-uptake",
+          "+"
+        ],
+        [
+          "tutor-copilot-shifts-tutors-toward-understanding-fostering-strategies",
+          "+"
+        ],
+        [
+          "pd-intervention-increases-teacher-dialogue-noticing",
+          "~"
+        ],
+        [
+          "stem-plc-instructional-practice-shifts",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "genai-tutors-struggle-infer-student-knowledge",
+      "question": "Can a generative AI tell what a learner does and does not know?",
+      "members": [
+        [
+          "learner-state-conditioning-weak-sensitivity-drift",
+          "+"
+        ],
+        [
+          "llm-optimism-bias-knowledge-tracing",
+          "+"
+        ],
+        [
+          "five-error-types-llm-diagnosis-vague-evidence",
+          "+"
+        ],
+        [
+          "gpt4-diagnosis-accuracy-varies-by-error-type",
+          "~"
         ]
       ]
     }

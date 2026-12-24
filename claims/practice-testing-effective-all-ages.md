@@ -43,8 +43,9 @@ The review reports meta-analyses of practice testing: Rowland (2014) found an ef
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Test-enhanced learning generalizes across education levels, from elementary school (g = 0.328) through university/college (g = 0.486).](testing-effect-generalizes-education-levels.md) — the general claim this finding bears on, with the studies behind it
 - [The learning benefit of control over studying emerges around age six and increases across the elementary-school years](control-benefit-emerges-age-six-increases.md) — related
 - [Generating questions is effective for university students but likely ineffective for younger elementary students, working at intermediate ages only with instructional scaffolding](question-generation-ineffective-young.md) — related
 - [Self-explanation benefits learning across ages, but evidence is mixed for elementary-school children and effects shrink when time on task is equated](self-explanation-mixed-elementary.md) — related

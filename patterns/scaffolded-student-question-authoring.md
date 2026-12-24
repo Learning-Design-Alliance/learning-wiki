@@ -14,7 +14,7 @@ grain_size: course
 # Scaffolded Student Question Authoring
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 23 claims (11 for, 8 mixed, 4 against) · 13 studies (4 causal, 4 design, 3 associational, 1 review, 1 qualitative), `q1`–`q3` · 1 of 13 report an effect size · 23 claims rest on one study
+> **Evidence** · 25 claims (13 for, 8 mixed, 4 against) · 13 studies (4 causal, 4 design, 3 associational, 1 review, 1 qualitative), `q1`–`q3` · 1 of 13 report an effect size · 25 claims rest on one study
 
 ## Description and scope
 
@@ -85,6 +85,14 @@ Ask for three facts when the brief omits them: **what the authored questions are
 | Younger learners (elementary stage) | Start with group authoring, not solo drafting, and keep options short and concrete; the solo-first order is untested for this age | [Small groups wrote quiz questions in Forms](../claims/forms-peer-collaboration-quiz-authoring.md) [+W] |
 | Graded work, or the question quota counts toward the grade | Keep the weight small, grade on meeting criteria after revision, and do not grade on peer ratings alone | [Required authorship, each question worth 4%](../claims/mcq-authoring-course-performance.md) [+W]; [few and mostly brief peer comments](../claims/shallow-peer-feedback-student-mcqs.md) [-W] |
 | Little time per module | Do not cut phases on a guess: one regression found only answering significant, another found authoring quality significant. Keep a brief authoring step and answering; shorten the primer first | [Authoring and rating not significant predictors](../claims/peerwise-authoring-rating-not-significant-predictors.md) [-W]; [authoring quality predicts MCQ exam](../claims/question-authoring-quality-predicts-mcq-exam.md) [+W] |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do students who write their own test questions do better on the exam?* [Student-generated MCQ writing shows mostly positive effects on medical students' learning in terms of both perception and performance, with some countervailing results](../claims/mcq-writing-positive-learning-medical-students.md) [+W]
+- *Do students who answer more of their classmates' questions do better on the exam?* [Answering PeerWise questions significantly predicts Stage 4 exam performance in fourth-year medical students after controlling for Stage 3 performance](../claims/peerwise-answering-predicts-stage4-exam.md) [+W]
+- *Can learners write good questions of their own, and what support do they need to?* [75% of student-authored physics questions met combined high-quality criteria (clear, correct, plausible distractors, above recall, adequate explanation)](../claims/peerwise-student-questions-75-percent-high-quality.md) [+M]
 
 ## Elements and limits
 

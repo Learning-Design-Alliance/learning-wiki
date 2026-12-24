@@ -44,8 +44,9 @@ Controlled experiment with 68 UCLA undergraduates learning Swahili–English pai
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback Enhances Retrieval Practice](feedback-enhances-retrieval-practice.md) — the general claim this finding bears on, with the studies behind it
 - [Final recall does not differ reliably between participant-controlled and computer-controlled feedback skipping](participant-computer-controller-no-recall-difference.md) — related
 - [Participants' willingness to skip feedback after correct responses increases substantially across retrieval-practice cycles](skipping-after-correct-increases-across-cycles.md) — related
 - [Permitting feedback skipping increases the number of retrieval attempts completed within a fixed learning time](skipping-permits-more-retrieval-attempts.md) — related

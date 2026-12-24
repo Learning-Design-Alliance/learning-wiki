@@ -62,7 +62,8 @@ Descriptive pass/fail counts at T1 in the same randomized trial: "only one stude
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A brief video just before splinting beats textbook reading in one study, while results of just-in-time training for infant intubation and lumbar puncture conflict](jitt-videos-faster-learning-procedural-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Students who first attempted radial artery puncture without a video improved dramatically after later viewing it](control-group-video-late-improvement.md) — related
 - [An instructional video as a stand-alone first exposure yields higher practical skill scores than unsupervised self-study in last-year medical students](instructional-video-standalone-beats-self-study-first-exposure.md) — related

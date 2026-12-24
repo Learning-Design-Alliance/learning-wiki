@@ -64,8 +64,9 @@ Fisher's LSD post hoc tests on the Study 1 follow-up showed "students in the Cha
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Across 133 studies, mostly in higher education and with ChatGPT, learners who use a language model score higher on knowledge and skill outcomes than those who do not (g = 0.75), with widely varying results](qualification-moderators-role-duration.md) — the general claim this finding bears on, with the studies behind it
 - [In Study 1, ChatTutor students answered significantly more new follow-up conceptual knowledge items correctly than teaching-as-usual students, controlling for the testing effect](chattutor-new-items-testing-effect-study1.md) — related
 - [In Study 1, the three conditions did not differ significantly on the immediate post-test of conceptual knowledge](chattutor-immediate-posttest-null-study1.md) — related
 - [In Study 1, ChatTutor produced significantly higher trust, enjoyment, and behavioral intentions than ChatGPT, while students were blind to condition](chattutor-trust-enjoyment-intentions-study1.md) — related

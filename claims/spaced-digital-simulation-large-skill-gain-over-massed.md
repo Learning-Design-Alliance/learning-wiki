@@ -43,8 +43,9 @@ Meta-analysis of 2 studies (microsurgical suturing; nursing skills) comparing sp
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Distributed (spaced) practice retains surgical skills better than massed practice, though no optimal gap has been identified](distributed-practice-retains-surgical-skills-better-than-massed.md) — the general claim this finding bears on, with the studies behind it
 - [Spaced online education produces a small improvement in postintervention knowledge compared with massed online education in health professionals](spaced-online-education-small-knowledge-advantage-over-massed.md) — related
 - [Spaced online education modestly improves learners' confidence compared with massed online education](spaced-online-education-improves-confidence.md) — related
 - [Spaced online education yields a small advantage in knowledge retention over massed education at follow-up](spaced-online-education-knowledge-retention-advantage.md) — related

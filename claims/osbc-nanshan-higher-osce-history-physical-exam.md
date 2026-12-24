@@ -61,6 +61,8 @@ Same Wilcoxon rank sum test comparison in Results. On Physical Examination the N
 Problems in the article itself, found on checking this page against it: In the gender and grade subgroup results the paired medians are labelled "Clinical Medicine" and "Nanshan" where the two genders or two grades belong, so those printed medians cannot be assigned to a group from the text; only the stated directions are usable.
 
 ## Related Claims
+
+- [Multidisciplinary integration of basic science courses improved pharmacology understanding, retention and performance](multidisciplinary-integration-pharmacology-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [OSCE gender differences: males scored higher on theory, females scored higher on Medical History Collection, Basic Operational Skills and total OSCE score](osbc-osce-gender-differences.md) — related
 - [No significant differences between Nanshan and traditional classes on any National Medical Licensing Examination outcome](osbc-nanshan-nmle-no-significant-difference.md) — related
 - [RTCi students scored significantly higher on the OSCE clinical skills examination than OSBC students](rtci-higher-osce-scores-than-osbc.md) — related

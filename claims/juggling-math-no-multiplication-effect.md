@@ -62,8 +62,13 @@ Table 4 of the trial reports post-intervention multiplication performance of 25.
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Physically active lessons produce a small, significant improvement in overall educational outcomes (academic achievement)](active-lessons-small-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [A significant overall improvement in academic achievement was detected after physical activity programs compared with controls](pa-interventions-improve-overall-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [An article on STEAM teaching cites, through another paper, a meta-analysis of 30 studies (Hartzler, 2000) as evidence that integrated instruction raises student achievement, and gives no effect size](hartzler-2000-meta-analysis-integrated-instruction-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Teachers implemented on average 98% of juggling-math lessons and 99% of control math lessons over the 5-week program](juggling-math-high-implementation-rates.md) — related
 - [The juggling-math program significantly increased children's enjoyment of math lessons compared with the sedentary math program](juggling-math-increased-enjoyment.md) — related
 - [70% of children in the juggling-math group wanted to follow the program more often, compared with 20% in the sedentary control group](juggling-math-desire-repeat-lessons.md) — related

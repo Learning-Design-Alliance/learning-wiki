@@ -43,8 +43,9 @@ Primary comparison of a prospective non-randomized controlled cohort study (IG n
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adding video to verbal debriefing gave mixed results in resuscitation training: faster skills in one study, no added benefit in another, and better knowledge retention with verbal debriefing alone](video-plus-verbal-feedback-enhances-retention.md) — the general claim this finding bears on, with the studies behind it
 - [CPR correct percentage improved in both groups; the between-group difference in change descriptively favoured the intervention group but was not statistically significant, with significant within-group gains only in the intervention group](cpr-correct-percentage-between-group-change-not-significant.md) — related
 - [The group-by-scenario interaction across all scenarios was not statistically significant for any AS-NTS dimension or for CPR correct percentage](group-by-scenario-interaction-not-significant-nts-cpr.md) — related
 - [No statistically detectable differences in academic motivation between cohorts across the seven AMS-D subscales](no-motivation-difference-digital-assessment.md) — related

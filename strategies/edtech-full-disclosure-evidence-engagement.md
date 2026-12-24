@@ -42,7 +42,7 @@ The authors recommend that, in evaluation processes, schools, procurement teams 
 ## Claims
 
 - [Most popular EdTech products lack research evidence of positive learning impact](../claims/edtech-products-lack-evidence-base.md) [+W]
-- [No readily accessible sources of rigorous evidence exist for most ed-tech products](../claims/no-rigorous-evidence-ed-tech-products.md) [+W]
+- [School district staff report having no readily accessible source of rigorous evidence on ed-tech products and rely largely on peers' and their own educators' recommendations](../claims/no-rigorous-evidence-ed-tech-products.md) [+W]
 
 ## Related Strategies
 

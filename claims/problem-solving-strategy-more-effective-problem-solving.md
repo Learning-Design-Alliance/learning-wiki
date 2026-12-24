@@ -49,6 +49,8 @@ Problems in the article itself, found on checking this page against it: The prin
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Teaching problem-solving strategies shows positive effects, with larger ranges for reflection on problem solving than for multiple-strategy instruction](problem-solving-strategies-positive-effects.md) — the general claim this finding bears on, with the studies behind it
 - [10th-grade students taught with a problem solving strategy scored higher in mathematical communication than students taught with the scientific approach in a quasi-experiment](problem-solving-strategy-more-effective-communication.md) — related
 - [10th-grade students taught with a problem solving strategy scored higher in mathematical creativity than students taught with the scientific approach in a quasi-experiment](problem-solving-strategy-more-effective-creativity.md) — related
 - [10th-grade students taught with a problem solving strategy scored higher in mathematical reasoning than students taught with the scientific approach in a quasi-experiment](problem-solving-strategy-more-effective-reasoning.md) — related

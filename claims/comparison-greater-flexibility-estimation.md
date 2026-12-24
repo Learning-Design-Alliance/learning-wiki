@@ -42,12 +42,13 @@ Repeated-measures ANCOVA in a randomized classroom experiment (n = 157, compare 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Mathematical Flexibility](../learner-variables/mathematical-flexibility.md) — outcome: measured as an outcome of the instruction studied
 - [Operations and Place Value](../learner-variables/operations-and-place-value.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Alternative-strategy practices are most effective for improving procedural flexibility, with weaker evidence for conceptual and procedural knowledge](alternative-strategies-most-effective-for-procedural-flexibility.md) — the general claim this finding bears on, with the studies behind it
 - [Comparing solution strategies did not improve accuracy of computational estimates relative to sequential study](comparison-no-procedural-knowledge-gain-estimation.md) — related
 - [Comparing cases side by side improves learning and transfer by a moderate average amount, though in one algebra study it raised procedural knowledge and flexibility but not conceptual knowledge](comparing-contrasting-cases-improves-learning.md) — a broader claim this one bears on
 - [The comparison manipulation changed intervention activity: compare students' explanations referenced multiple strategies and made more explicit comparisons, and comparison frequency predicted flexibility gains](comparison-manipulation-check-explanations.md) — a narrower finding that bears on this claim

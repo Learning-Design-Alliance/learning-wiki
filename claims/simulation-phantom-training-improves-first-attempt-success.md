@@ -44,8 +44,9 @@ Assessor-blinded randomized controlled trial: 21 anesthesiology residents random
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — the general claim this finding bears on, with the studies behind it
 - [Simulation training improved dynamic needle-tip positioning ability in real patients](simulation-training-improves-dynamic-needle-tip-positioning.md) — related
 - [Procedure time did not differ significantly between simulation and control groups](procedure-time-no-significant-difference.md) — related
 - [Simulation-group residents reported increased self-confidence after training](simulation-training-self-confidence-gains.md) — related

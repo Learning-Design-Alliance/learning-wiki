@@ -65,6 +65,8 @@ Independent-samples t-tests on pretest Biology Attitude Questionnaire scores sho
 Problems in the article itself, found on checking this page against it: Table 2 cannot be right: the GIBLEI group's biology-as-a-process pretest mean is 3.82, but its male and female means are 2.70 and 3.75. The text on Table 4 (correlations stronger in the GIBLEI group) also disagrees with the table.
 
 ## Related Claims
+
+- [IBSE has a demonstrably positive impact on the affective dimensions of learning (systematic review of studies published 2015–2025)](review-ibse-positive-impact-affective-dimensions.md) — the general claim this finding bears on, with the studies behind it
 - [GIBLEI students' largest attitude advantage over traditionally taught students was on viewing biology as a process](giblei-biology-as-process-posttest-advantage.md) — a narrower finding that bears on this claim
 - [GIBLEI did not significantly change students' views of biology as a career](giblei-career-attitude-non-significant.md) — related
 - [GIBLEI students reported higher enthusiasm toward biology at posttest than students in traditional laboratory instruction](giblei-enthusiasm-posttest-advantage.md) — related

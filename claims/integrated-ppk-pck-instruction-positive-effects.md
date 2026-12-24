@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Integrating pedagogical/psychological knowledge with PCK in instruction showed positive effects on teacher training outcomes
-description: Integrating pedagogical/psychological knowledge with PCK in instruction showed positive effects on teacher training outcomes
+title: "A review reports one experiment with 60 mathematics students in which teaching pedagogical and psychological knowledge together with pedagogical content knowledge led to wider use of the former than teaching them separately"
+description: "A review reports one experiment with 60 mathematics students in which teaching pedagogical and psychological knowledge together with pedagogical content knowledge led to wider use of the former than teaching them separately"
 id: integrated-ppk-pck-instruction-positive-effects
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Integrating pedagogical/psychological knowledge with PCK in instruction showed positive effects on teacher training outcomes
+# A review reports one experiment with 60 mathematics students in which teaching pedagogical and psychological knowledge together with pedagogical content knowledge led to wider use of the former than teaching them separately
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`

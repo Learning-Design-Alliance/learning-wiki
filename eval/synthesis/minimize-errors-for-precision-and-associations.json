@@ -61,6 +61,120 @@
         [
           "mc-testing-effect-and-net-harm-boundary",
           "+"
+        ],
+        [
+          "feedback-reduces-lure-production",
+          "+"
+        ],
+        [
+          "corrective-feedback-beats-second-guess-children-errors",
+          "+"
+        ],
+        [
+          "feedback-retrieval-outperforms-restudy-and-nrp",
+          "+"
+        ],
+        [
+          "quiz-feedback-improved-exam-item-performance",
+          "+"
+        ],
+        [
+          "exp1-feedback-removal-lowers-congruent-recognition",
+          "~"
+        ],
+        [
+          "feedback-benefits-sa-tests-not-mc-tests",
+          "~"
+        ],
+        [
+          "skipping-feedback-fixed-time-improves-recall",
+          "~"
+        ],
+        [
+          "feedback-no-added-benefit-mc-advantage-persists",
+          "-"
+        ],
+        [
+          "lecture-testing-effect-30-day-retention",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "deliberate-erring-improves-near-transfer-experimental-design",
+      "question": "Does practice that invites or includes errors lead to better later performance than practice that avoids them?",
+      "members": [
+        [
+          "errorful-learning-improves-design-critique",
+          "+"
+        ],
+        [
+          "derring-far-transfer-facorial-design-advantage",
+          "~"
+        ],
+        [
+          "difficult-emt-improves-adaptive-expertise-head-ct",
+          "~"
+        ],
+        [
+          "em-not-detrimental-to-performance",
+          "~"
+        ],
+        [
+          "em-framing-cd-equivalence-trend-superiority",
+          "~"
+        ],
+        [
+          "encouraged-mistakes-better-simulation-transfer",
+          "+"
+        ],
+        [
+          "errorless-discrimination-learning-transfer-advantage",
+          "-"
+        ],
+        [
+          "task-type-moderates-induction-error-usefulness",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "response-errors-not-needed-procedural-learning",
+      "question": "Does practice arranged to keep errors rare still teach the skill or the association?",
+      "members": [
+        [
+          "motor-intervention-accelerates-object-control-growth",
+          "+"
+        ],
+        [
+          "errorless-discrimination-learning-transfer-advantage",
+          "+"
+        ],
+        [
+          "celp-within-group-cognitive-gains-early-alzheimers",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "imagery-instructions-improve-paired-associate-recall",
+      "question": "Does giving learners a mediator, such as an image or keyword, to link two items improve recall of the pair?",
+      "members": [
+        [
+          "keyword-instruction-main-effect-final-test",
+          "+"
+        ],
+        [
+          "mnemonic-instruction-improves-recall-for-students-with-disabilities",
+          "+"
+        ],
+        [
+          "noncompliance-imagery-instructions-no-recall-increase",
+          "~"
+        ],
+        [
+          "five-techniques-low-utility",
+          "~"
         ]
       ]
     }

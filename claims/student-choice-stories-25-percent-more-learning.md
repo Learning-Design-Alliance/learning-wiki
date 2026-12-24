@@ -62,8 +62,9 @@ Scale of the observational dataset: per-student models were fit to log data from
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Perceived control and choice benefit motivation and simple-fact learning, but most students do not manage their learning effectively when given choice](choice-benefits-motivation-but-learners-manage-poorly.md) — the general claim this finding bears on, with the studies behind it
 - [Students finished 47% of self-selected versus 38% of tutor-selected stories, and the authors argue this differential attrition biases tutor-chosen stories toward looking more effective](differential-story-completion-bias-tutor-chosen.md) — related
 - [Student story selection is worth its time cost: comparable time on task under tutor choice falls below the hours students actually spent reading](learner-control-time-cost-worth-it-reading-tutor.md) — related
 - [Student-chosen and tutor-chosen stories were at nearly the same difficulty, ruling out pedagogical appropriateness as the explanation for the learning difference](story-difficulty-comparable-across-selection-type.md) — related

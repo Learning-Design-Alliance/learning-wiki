@@ -44,8 +44,9 @@ Focus group study of 60 Indonesian preclinical students: 30 partly trained in PH
 
 ## Discussion
 
-
 ## Related Claims
+
+- [ECE improves theoretical knowledge, clinical practice performance and self-efficacy, with the largest effect on self-efficacy](ece-competency-domain-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Both ECE participants and skills-laboratory-only students believe the effectiveness of early clinical experience depends on the quality of supervision in the primary health care centers.](ece-effectiveness-depends-on-supervision-quality.md) — related
 - [In first clerkships, skills-laboratory-only students report far more difficulties applying clinical skills than peers with early clinical experience in primary health care centers.](npt-more-clerkship-difficulties-than-pt.md) — related
 - [Clerkship supervisors gave students with early PHC clinical experience more opportunities to perform clinical skills than their skills-laboratory-only peers.](supervisors-give-pt-more-performance-opportunities.md) — related

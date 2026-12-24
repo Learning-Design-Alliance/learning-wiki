@@ -19,7 +19,7 @@ sources:
 # Preserve Heritage Language While Acquiring an Additional Language
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 42 claims (36 for, 5 mixed, 1 against) · 31 studies (9 review, 6 associational, 5 theoretical, 4 causal, 4 quant-synthesis, 3 qualitative), `q1`–`q3` · 4 of 31 report an effect size · 40 claims rest on one study
+> **Evidence** · 45 claims (37 for, 7 mixed, 1 against) · 34 studies (11 review, 6 associational, 5 quant-synthesis, 5 theoretical, 4 causal, 3 qualitative), `q1`–`q3` · 4 of 34 report an effect size · 43 claims rest on one study
 
 ## Conditional relationship
 
@@ -116,6 +116,9 @@ Learners, languages, countries and decades differ across these claims (Finnish c
 
 - *Does maintaining and developing a learner's heritage language cost their acquisition of the school language, or support it?* [Reviews and clinical guidance recommend supporting a bilingual student's heritage language alongside English; no study cited here tests whether doing so aids English acquisition](../claims/heritage-language-preservation-supports-english-acquisition.md) [+W]
 - *Does teaching through the learner's home language (dual language or mother-tongue instruction), rather than early transfer to the school language, improve school-language and subject learning?* [Teaching students in a language they understand benefits both language learning and broader learning](../claims/cl-teaching-in-language-students-understand-improves-learning.md) [+M]
+- *Do language and reading skills in the home language carry over to the school language?* [L1 orthographic, phonological, and morphological awareness each significantly predict the corresponding L2 skill (construct-level transfer facilitation), with PA showing the largest path coefficient](../claims/construct-level-transfer-metalinguistic-awareness.md) [+M]
+- *Does growing up with two languages bring advantages in thinking or in awareness of how language works?* [Studies comparing bilingual and monolingual people mostly report associations rather than effects of bilingualism, and any benefit of learning a foreign language at school for other subjects is only tentative](../claims/bilingual-cognitive-advantage-mixed-evidence.md) [~M]
+- *Are bilingual children behind in vocabulary, or does testing one language hide what they know?* [Bilingual children on average have lower skill in each language than monolinguals, but equal or exceed monolinguals in total language knowledge across both languages](../claims/bilingual-per-language-lag-total-knowledge-equal.md) [~M]
 
 ## Further evidence, not yet read against this model
 
@@ -135,7 +138,7 @@ Claims this page cited before, or found while rewriting it, that bear on it less
 - [Heritage learners showed broader attention to the passage and selective second-listening attention, while non-heritage learners focused on local information](../claims/hlls-broader-and-selective-listening-attention.md) [+W]
 - [Both learner groups were more successful on listening tasks requiring local understanding than on tasks requiring integration of information or inference](../claims/local-understanding-easier-than-integration-inference.md) [+W]
 - [All participants believed heritage learners perform differently in classroom listening, generally better or faster, but some heritage learners reported trouble with unfamiliar dialects that non-heritage learners did not seem to notice](../claims/perceived-hll-advantage-and-dialect-difficulty.md) [+W]
-- [Successful and unsuccessful listening performance in this study is associated with learners' strategic behaviour rather than with heritage or non-heritage status](../claims/strategy-use-not-group-status-explains-listening-success.md) [+W]
+- [The authors of a study of Portuguese learners interpret success in listening as linked mainly to strategy use while listening rather than to heritage or non-heritage status, an association they did not test](../claims/strategy-use-not-group-status-explains-listening-success.md) [+W]
 - [Heritage and non-heritage learners perceive textbook listening activities in reversed ways: no HLL found them difficult and no NHLL found them easy](../claims/reversed-perceptions-textbook-listening-activities.md) [+W]
 - [Spanish-speaking language-minority preschoolers show a common underlying proficiency for phonological awareness, with bifactor models fitting better than correlated-factors models](../claims/common-underlying-proficiency-phonological-awareness.md) [+W] — attached 2026-10-24 from Goodrich J. Marc (2017), which proposed "Evidence-based instruction in either language should build code-related skills in both languages for language-minority preschoolers, but language instruction benefits only the language of instruction"; tests this page's relationship.
 - [A monograph on Haitian schooling quotes Daniel (2003) that children who begin their education in their mother tongue make a better start and continue to perform better than those who start in a new language](../claims/mother-tongue-better-start-better-performance.md) [+W] — attached 2026-11-02 from Behrmann (2018), which proposed "Use students' mother tongue as the medium of instruction so they can grasp concepts and later transfer knowledge to other languages"; a cited statement, not a test.
@@ -275,7 +278,7 @@ Because heritage and non-heritage learners are commonly placed in single-track c
 - [Heritage learners showed broader attention to the passage and selective second-listening attention, while non-heritage learners focused on local information](../claims/hlls-broader-and-selective-listening-attention.md) [+W]
 - [Both learner groups were more successful on listening tasks requiring local understanding than on tasks requiring integration of information or inference](../claims/local-understanding-easier-than-integration-inference.md) [+W]
 - [All participants believed heritage learners perform differently in classroom listening, generally better or faster, but some heritage learners reported trouble with unfamiliar dialects that non-heritage learners did not seem to notice](../claims/perceived-hll-advantage-and-dialect-difficulty.md) [+W]
-- [Successful and unsuccessful listening performance in this study is associated with learners' strategic behaviour rather than with heritage or non-heritage status](../claims/strategy-use-not-group-status-explains-listening-success.md) [+W]
+- [The authors of a study of Portuguese learners interpret success in listening as linked mainly to strategy use while listening rather than to heritage or non-heritage status, an association they did not test](../claims/strategy-use-not-group-status-explains-listening-success.md) [+W]
 - [Heritage and non-heritage learners perceive textbook listening activities in reversed ways: no HLL found them difficult and no NHLL found them easy](../claims/reversed-perceptions-textbook-listening-activities.md) [+W]
 
 ## Related Principles

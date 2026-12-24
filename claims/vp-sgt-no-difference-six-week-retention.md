@@ -43,8 +43,9 @@ Six-week retention test embedded in a formative clerkship examination after the 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Virtual patients and traditional education show no significant difference in knowledge outcomes (pooled SMD=0.11, 95% CI −0.17 to 0.39)](vp-traditional-knowledge-no-difference.md) — the general claim this finding bears on, with the studies behind it
 - [Dental students taught with virtual patients significantly outperform small-group teaching peers on a theoretical test immediately after the intervention](vp-outperform-sgt-immediate-theoretical-test.md) — related
 - [Both VP and SGT interventions produce significant growth in self-assessed competence with no between-group difference after the intervention](vp-sgt-equal-self-assessed-competence-growth.md) — related
 - [VP and SGT groups show no significant baseline difference in theoretical knowledge before the intervention](vp-sgt-equivalent-baseline-theoretical-knowledge.md) — related

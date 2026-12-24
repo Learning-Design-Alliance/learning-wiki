@@ -29,6 +29,50 @@
         [
           "proximal-goals-feedback-peer-models-build-learning-efficacy",
           "~"
+        ],
+        [
+          "learning-plans-effects-limited-goal-setting",
+          "~"
+        ],
+        [
+          "reflective-goal-setting-increases-course-credits",
+          "+"
+        ],
+        [
+          "goal-setting-increases-elementary-math-fact-fluency",
+          "+"
+        ],
+        [
+          "goal-specificity-difficulty-performance-d-0-4441",
+          "+"
+        ],
+        [
+          "goal-setting-moderate-effect-size",
+          "+"
+        ],
+        [
+          "goal-setting-intervention-boosts-ects-credits",
+          "+"
+        ],
+        [
+          "goal-setting-training-improves-english-performance-enugu",
+          "+"
+        ],
+        [
+          "word-targets-increase-treatment-reading-amount",
+          "+"
+        ],
+        [
+          "smart-goal-setting-groups-differ-from-control-retention-soccer-pass-novices",
+          "+"
+        ],
+        [
+          "smart-goal-setting-no-group-by-phase-effect-acquisition-soccer-pass-novices",
+          "-"
+        ],
+        [
+          "goal-condition-null-on-performance-and-other-outcomes",
+          "-"
         ]
       ]
     },
@@ -43,6 +87,22 @@
         [
           "goal-orientations-predict-engagement-ai-efl",
           "~"
+        ],
+        [
+          "pre-post-with-robot-negative-control-outcome",
+          "+"
+        ],
+        [
+          "process-transitional-goals-outperform-outcome-goals-dart-throwing",
+          "+"
+        ],
+        [
+          "process-goals-alone-no-significant-retention-advantage-soccer-pass-novices",
+          "~"
+        ],
+        [
+          "goal-condition-null-on-performance-and-other-outcomes",
+          "-"
         ]
       ]
     }

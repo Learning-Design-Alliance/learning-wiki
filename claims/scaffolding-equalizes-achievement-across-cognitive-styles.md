@@ -1,7 +1,7 @@
 ---
 type: claim
-title: With motivational scaffolding, students of different FDI cognitive styles achieve equivalent learning
-description: With motivational scaffolding, students of different FDI cognitive styles achieve equivalent learning
+title: "Among 31 students who received motivational scaffolding, no significant difference in learning achievement was found between field-dependent, intermediate and field-independent students"
+description: "Among 31 students who received motivational scaffolding, no significant difference in learning achievement was found between field-dependent, intermediate and field-independent students"
 id: scaffolding-equalizes-achievement-across-cognitive-styles
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# With motivational scaffolding, students of different FDI cognitive styles achieve equivalent learning
+# Among 31 students who received motivational scaffolding, no significant difference in learning achievement was found between field-dependent, intermediate and field-independent students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In the scaffolding group, cognitive style showed no significant effect on learning achievement, so performances of field-dependent, intermediate, and field-independent novices were equivalent. [→ Valencia-Vallejo et al. 2017](#valencia-vallejo-et-al-2017)
+`q3 i?` In the scaffolding group, cognitive style showed no significant effect on learning achievement, so no difference was detected between field-dependent, intermediate, and field-independent novices; with 31 students this does not show they were equivalent. [→ Valencia-Vallejo et al. 2017](#valencia-vallejo-et-al-2017)
 
 ## Evidence
 
@@ -43,10 +43,11 @@ A complementary ANOVA within the scaffolding group (n = 31) found no significant
 
 ## Discussion
 
-
 ## Learner Variables
 - [Learning-Style Preferences](../learner-variables/learning-style-preferences.md) — predictor: learners reporting different styles differed here; not a test of matching instruction to style
 
 ## Related Claims
+
+- [No interaction between learning strategy (PBL vs Direct Instruction) and cognitive style on problem-solving ability](no-interaction-learning-strategy-cognitive-style-problem-solving.md) — the general claim this finding bears on, with the studies behind it
 - [Without scaffolding, field-independent students outperform field-dependent students in learning achievement](control-group-field-independent-outperform-field-dependent.md) — related
 - [Cognitive style in the FDI dimension shows no significant main effect on self-efficacy or achievement when the scaffolding condition is pooled](fdi-cognitive-style-no-main-effect-pooled.md) — related

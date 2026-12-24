@@ -43,8 +43,11 @@ Abstract-level summary of the Part II experiments, in which verbal principle sta
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Providing key features during case comparison improves student teachers' ability to explain teacher behavior with operant conditioning principles, but not lower levels of understanding](key-features-improve-explanation-in-case-comparison.md) — the general claim this finding bears on, with the studies behind it
+
+- [Comparing cases side by side improves learning and transfer by a moderate average amount, though in one algebra study it raised procedural knowledge and flexibility but not conceptual knowledge](comparing-contrasting-cases-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Diagrams paired with a story analog do not aid spontaneous transfer, and diagram information presented alone is applied only after a hint](diagrams-alone-never-spontaneously-noticed.md) — related
 - [Two prior analogs lead subjects to derive a problem schema as an incidental product of comparing them, and induced-schema quality predicts transfer](two-analogs-induce-schema-predicting-transfer.md) — a broader claim this one bears on
 - [Comparing multiple remote analogs under questions highlighting abstract structural commonalities enables spontaneous analogical transfer after a one-week delay](schema-induction-facilitates-remote-transfer.md) — related

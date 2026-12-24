@@ -13,7 +13,7 @@ generated:
 # Cooperative Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 73 claims (42 for, 29 mixed, 2 against) · 66 studies (36 causal, 20 quant-synthesis, 6 review, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 24 of 66 report an effect size · 59 claims rest on one study
+> **Evidence** · 73 claims (42 for, 29 mixed, 2 against) · 67 studies (37 causal, 20 quant-synthesis, 6 review, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 25 of 67 report an effect size · 59 claims rest on one study
 
 ## Conditional relationship
 
@@ -69,6 +69,10 @@ Each question below links a general claim that gathers the studies behind it int
 - Does the effect differ by setting, outcome or learner? [The effect of cooperative learning did not differ statistically by teaching style, outcome type, publication quality, bias status, or report type](../claims/cooperative-learning-nonsignificant-moderators.md) [~M]: 3 distinct studies.
 - Which structure matters: group rewards tied to each member's learning, assigned roles, or interdependence of any kind? [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](../claims/cooperative-learning-group-rewards-and-individual-accountability.md) [~S]: 7 distinct studies.
 - Does structured peer tutoring, a paired form of cooperative work, raise achievement, and does its structure matter? [Peer Tutoring Improves Achievement](../claims/peer-tutoring-improves-achievement.md) [~S]: 4 distinct studies.
+- *Do the gains from cooperative learning still show on a delayed test?* [Students taught with the Learning Together technique retained significantly more psychology knowledge on a delayed test than lecture-taught students](../claims/learning-together-greater-knowledge-retention.md) [+W]
+- *Does cooperative learning improve critical thinking more than traditional teaching?* [Cooperative learning with Think-Pair-Share and RoundTable was followed by larger critical thinking gains than traditional teaching in 4th graders, in a two-class quasi-experiment](../claims/tps-roundtable-cooperative-learning-critical-thinking-gains.md) [+W]
+- *Does cooperative learning improve how learners get on with each other and how they feel?* [Cooperative learning reduced students' self-reported emotional problems and raised peer relatedness across the whole sample, not mainly among marginalized students](../claims/cooperative-learning-main-effects-emotional-problems-relatedness.md) [+W]
+- *How large should a cooperative group be?* [In engineering and technology courses, small-group learning showed larger average gains over lecture in studies with self-selected or random groups than in those with ability groups, and with groups of three to five than with pairs](../claims/group-formation-and-size-moderate-small-group-effects.md) [~W]
 
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-01 (maintainer's decision): claims this page cited before the 2026-10-01 rewrite, which kept only claims whose sources it had re-read. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
@@ -131,7 +135,7 @@ Immediate group performance, individual achievement at the end of a unit, delaye
 - [Cooperative learning, computer-supported collaborative learning, and digital games probably improve learning.](../claims/cooperative-learning-cscl-and-digital-games-probably-improve-learning.md) [+W]
 - [Sixth graders' science achievement scores rose significantly from pre-test to post-test in the control group taught with Jigsaw II](../claims/jigsaw-ii-significant-pre-post-gain.md) [~W]
 - [In a small quasi-experiment, STAD cooperative learning alone did not raise first-year undergraduates' electrochemical cells scores significantly above traditional teaching](../claims/stad-alone-equals-traditional-teaching-electrochemical-cells.md) [-W]
-- [Descriptive post-test means showed cooperative learning students scoring substantially higher than control students](../claims/posttest-descriptive-means-cooperative-vs-control.md) [+W]
+- [Descriptive post-test means showed cooperative learning students scoring substantially higher than control students](../claims/cooperative-learning-improves-financial-accounting-achievement.md) [+W]
 - [All three groups gained from pretest to posttest, with the computer-assisted STAD group showing the highest mean gain score in physics achievement](../claims/stad-highest-mean-gain-achievement.md) [+W]
 - [The teacher of a cooperative-learning geometry class reported more participation, effort and confidence, including among weak and shy students](../claims/cooperative-learning-teacher-observations-participation-confidence.md) [+W]
 - [In a comparison of two college mathematics classes, the class taught with STAD cooperative learning scored slightly higher on mathematics achievement after the course than the class taught with problem-based learning](../claims/stad-cooperative-learning-higher-math-achievement-than-pbl.md) [+W]
@@ -141,7 +145,7 @@ Immediate group performance, individual achievement at the end of a unit, delaye
 - [Cooperative learning showed a significant cross-level interaction with pretest computation competence at posttest, with higher-pretest students benefiting more from CL than control peers](../claims/cl-pretest-cross-level-interaction-posttest.md) [~W]
 - [A 10-week structured intervention including cooperative learning produced no statistically significant main effects on non-counting computation competence of grade-2 persistent counters relative to a control group at posttest](../claims/structured-cooperative-intervention-no-main-effect-posttest.md) [-W]
 - [The cross-level interaction favoring cooperative learning for higher-pretest students was not found at follow-up, indicating no long-term impact](../claims/cl-interaction-not-persistent-follow-up.md) [~W]
-- [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics understanding than a conventionally taught group, but not five weeks after it stopped](../claims/tgt-improves-mathematics-understanding.md) [+W]
+- [In one trial, Grade 11 students taught with Teams-Games-Tournament score higher in mathematics understanding after five weeks than a conventionally taught group](../claims/tgt-improves-mathematics-understanding.md) [+W]
 - [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics communication than a conventionally taught group, but the two groups' mean scores were almost equal five weeks after it stopped](../claims/tgt-improves-mathematics-communication.md) [+W]
 - [Five weeks after cooperative Teams-Games-Tournament lessons stopped, Grade 11 students' lead over a conventionally taught group in mathematics understanding and communication had gone](../claims/tgt-gains-not-sustained-after-withdrawal.md) [~W]
 

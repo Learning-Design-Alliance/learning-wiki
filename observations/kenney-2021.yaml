@@ -1,0 +1,673 @@
+# Kenney & Bailey (2021): daily review questions in one cognitive psychology course, one semester.
+#
+# The four conditions are kinds of final-exam ITEM, not groups of students: every student answered all
+# four, so arm sizes are item counts and each result's sample is the students. The article calls it a
+# within-subjects quasi-experimental design and does not say that topics were assigned at random.
+# "Exam only" and "both" differ in the unit exam as well as the daily review, so the study has no
+# condition that isolates two daily reviews. The article prints no effect size for any single pair.
+# The Results call the exam-only condition "E" once; the quotes keep that.
+
+schema_version: 2
+study:
+  key: kenney-2021
+  citation: Kenney, K. L., & Bailey, H. (2021). Low-Stakes Quizzes Improve Learning and Reduce Overconfidence
+    in College Students. Journal of the Scholarship of Teaching and Learning, 21(2), 79-92.
+  doi: 10.14434/josotl.v21i2.28650
+  design:
+    family: quasi-experimental
+    design_detail: '"One-way within-subjects quasi-experimental design": question condition (daily review
+      only, exam only, daily review and exam, none) varied within student across the items of one final
+      exam. One class, no separate control group.'
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: classroom-quizzing-improves-exam-performance-across-grades-and-content
+  bearing: qualifies
+  anchor: kenney-bailey-2021
+evidence_base:
+  unit: participants
+  size:
+    value: 45
+    unit: participants
+  additional_sizes:
+  - value: 47
+    unit: participants
+    note: students enrolled in the course
+  - value: 44
+    unit: participants
+    note: students who also gave confidence ratings, used in the confidence analyses
+  - value: 52
+    unit: items
+    note: items on the final exam
+  population:
+    description: Undergraduates in an upper-level cognitive psychology course, mostly juniors and seniors;
+      40 women and 5 men took the final exam.
+    age: unreported
+  context:
+    setting: Kansas State University; lectures twice a week, 75 minutes each, with four unit exams, 20
+      daily reviews and a cumulative final exam.
+  arms:
+  - id: review-and-exam
+    description: Final-exam items whose content had been on both a daily review and a unit exam.
+    size:
+      value: 13
+      unit: items
+    elements:
+    - term: daily review questions with correct answers given
+    - term: unit exam
+  - id: review-only
+    description: Final-exam items whose content had been on a daily review only.
+    size:
+      value: 8
+      unit: items
+    elements:
+    - term: daily review questions with correct answers given
+    dose:
+      amount: 20
+      unit: daily reviews in the semester
+      detail: Two to four short-answer questions on the previous week, three to five minutes at the start
+        of class
+    delivery:
+      grouping: individual
+      role: core-curriculum
+      basis: inferred
+    implementation_notes:
+    - Credit was for completion, not correctness; ten reviews chosen at random gave an extra credit point
+      if all answers were right.
+    - Notes and textbook were discouraged but allowed.
+  - id: exam-only
+    description: Final-exam items whose content had been on a unit exam only.
+    size:
+      value: 15
+      unit: items
+    elements:
+    - term: unit exam
+  - id: neither
+    description: Final-exam items whose content had been in lectures or readings but on neither a daily
+      review nor a unit exam.
+    size:
+      value: 16
+      unit: items
+comparisons:
+- id: condition-omnibus
+  kind: other
+  index_arm:
+  - review-and-exam
+  - review-only
+  - exam-only
+  reference_arm: neither
+  description: Within-subject omnibus test across the four item conditions; it asks only whether they
+    differ.
+- id: both-vs-review-only
+  kind: other
+  index_arm: review-and-exam
+  reference_arm: review-only
+  description: 'Within-subject: content on both a daily review and a unit exam against content on a daily
+    review only.'
+- id: both-vs-exam-only
+  kind: other
+  index_arm: review-and-exam
+  reference_arm: exam-only
+  description: 'Within-subject: content on both against content on a unit exam only.'
+- id: both-vs-neither
+  kind: other
+  index_arm: review-and-exam
+  reference_arm: neither
+  description: 'Within-subject: content on both against content on neither.'
+- id: review-only-vs-neither
+  kind: other
+  index_arm: review-only
+  reference_arm: neither
+  description: 'Within-subject: content on a daily review only against content on neither.'
+observations:
+- id: final-exam-omnibus
+  sample:
+    value: 45
+    unit: participants
+  comparison_ref: condition-omnibus
+  outcome:
+    construct: Performance on a cumulative final exam
+    source_language: final exam performance
+    measure: 52-item cumulative final exam (34 multiple-choice, 18 short answer); no item repeated an
+      earlier question exactly
+    scale: percent earned on the items of the condition
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end-of-semester final exam, about 2 weeks to 3.5 months after initial learning
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.24
+    statistic: F(3, 132) = 13.89
+    p_value: <.001
+    model: One-way repeated-measures ANOVA, Bonferroni-corrected post hoc tests
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: We found a significant effect of question condition on final exam performance, F(3, 132)
+    = 13.89, p < .001, partial η2 = .24.
+  source_location: Results, Final Exam Performance
+- id: final-exam-both-vs-review-only
+  sample:
+    value: 45
+    unit: participants
+  comparison_ref: both-vs-review-only
+  outcome:
+    construct: Performance on a cumulative final exam
+    source_language: final exam performance
+    measure: 52-item cumulative final exam (34 multiple-choice, 18 short answer); no item repeated an
+      earlier question exactly
+    scale: percent earned on the items of the condition
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end-of-semester final exam, about 2 weeks to 3.5 months after initial learning
+  result:
+    measure_type: other
+    model: One-way repeated-measures ANOVA, Bonferroni-corrected post hoc tests
+    descriptives: both 80.90 (SD 9.99), daily review only 68.11 (SD 15.52)
+    interpretation: Significantly higher after Bonferroni correction; no test statistic, p-value or effect
+      size printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: performance was significantly higher for Daily Review + Exam ... (M = 80.90, SD = 9.99)
+    compared to Daily Review Only (M = 68.11, SD = 15.52), E (M = 69.81, SD = 14.45), and None (M = 68.81,
+    SD = 15.29).
+  source_location: Results, Final Exam Performance
+- id: final-exam-both-vs-exam-only
+  sample:
+    value: 45
+    unit: participants
+  comparison_ref: both-vs-exam-only
+  outcome:
+    construct: Performance on a cumulative final exam
+    source_language: final exam performance
+    measure: 52-item cumulative final exam (34 multiple-choice, 18 short answer); no item repeated an
+      earlier question exactly
+    scale: percent earned on the items of the condition
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end-of-semester final exam, about 2 weeks to 3.5 months after initial learning
+  result:
+    measure_type: other
+    model: One-way repeated-measures ANOVA, Bonferroni-corrected post hoc tests
+    descriptives: both 80.90 (SD 9.99), exam only 69.81 (SD 14.45)
+    interpretation: Significantly higher after Bonferroni correction; no test statistic, p-value or effect
+      size printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: performance was significantly higher for Daily Review + Exam ... (M = 80.90, SD = 9.99)
+    compared to Daily Review Only (M = 68.11, SD = 15.52), E (M = 69.81, SD = 14.45), and None (M = 68.81,
+    SD = 15.29).
+  source_location: Results, Final Exam Performance
+- id: final-exam-both-vs-neither
+  sample:
+    value: 45
+    unit: participants
+  comparison_ref: both-vs-neither
+  outcome:
+    construct: Performance on a cumulative final exam
+    source_language: final exam performance
+    measure: 52-item cumulative final exam (34 multiple-choice, 18 short answer); no item repeated an
+      earlier question exactly
+    scale: percent earned on the items of the condition
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end-of-semester final exam, about 2 weeks to 3.5 months after initial learning
+  result:
+    measure_type: other
+    model: One-way repeated-measures ANOVA, Bonferroni-corrected post hoc tests
+    descriptives: both 80.90 (SD 9.99), neither 68.81 (SD 15.29)
+    interpretation: Significantly higher after Bonferroni correction; no test statistic, p-value or effect
+      size printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: performance was significantly higher for Daily Review + Exam ... (M = 80.90, SD = 9.99)
+    compared to Daily Review Only (M = 68.11, SD = 15.52), E (M = 69.81, SD = 14.45), and None (M = 68.81,
+    SD = 15.29).
+  source_location: Results, Final Exam Performance
+- id: final-exam-review-only-vs-neither
+  sample:
+    value: 45
+    unit: participants
+  comparison_ref: review-only-vs-neither
+  outcome:
+    construct: Performance on a cumulative final exam
+    source_language: final exam performance
+    measure: 52-item cumulative final exam (34 multiple-choice, 18 short answer); no item repeated an
+      earlier question exactly
+    scale: percent earned on the items of the condition
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end-of-semester final exam, about 2 weeks to 3.5 months after initial learning
+  result:
+    measure_type: other
+    model: One-way repeated-measures ANOVA, Bonferroni-corrected post hoc tests
+    descriptives: daily review only 68.11 (SD 15.52), neither 68.81 (SD 15.29)
+    interpretation: 'No significant difference: a single daily review showed no benefit on the final exam.'
+    note: The same sentence covers exam only against neither and daily review only against exam only.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: No significant differences between any other conditions were detected.
+  source_location: Results, Final Exam Performance
+- id: mean-exam-both
+  sample:
+    value: 45
+    unit: participants
+  arm_ref: review-and-exam
+  outcome:
+    construct: Performance on a cumulative final exam
+    source_language: final exam performance
+    measure: 52-item cumulative final exam (34 multiple-choice, 18 short answer); no item repeated an
+      earlier question exactly
+    scale: percent earned on the items of the condition
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end-of-semester final exam, about 2 weeks to 3.5 months after initial learning
+  result:
+    measure_type: mean
+    estimate: 80.9
+    sd: 9.99
+    unit: percent earned on the items of this condition
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: performance was significantly higher for Daily Review + Exam ... (M = 80.90, SD = 9.99)
+    compared to Daily Review Only (M = 68.11, SD = 15.52), E (M = 69.81, SD = 14.45), and None (M = 68.81,
+    SD = 15.29).
+  source_location: Results, Final Exam Performance
+- id: mean-exam-review-only
+  sample:
+    value: 45
+    unit: participants
+  arm_ref: review-only
+  outcome:
+    construct: Performance on a cumulative final exam
+    source_language: final exam performance
+    measure: 52-item cumulative final exam (34 multiple-choice, 18 short answer); no item repeated an
+      earlier question exactly
+    scale: percent earned on the items of the condition
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end-of-semester final exam, about 2 weeks to 3.5 months after initial learning
+  result:
+    measure_type: mean
+    estimate: 68.11
+    sd: 15.52
+    unit: percent earned on the items of this condition
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: performance was significantly higher for Daily Review + Exam ... (M = 80.90, SD = 9.99)
+    compared to Daily Review Only (M = 68.11, SD = 15.52), E (M = 69.81, SD = 14.45), and None (M = 68.81,
+    SD = 15.29).
+  source_location: Results, Final Exam Performance
+- id: mean-exam-exam-only
+  sample:
+    value: 45
+    unit: participants
+  arm_ref: exam-only
+  outcome:
+    construct: Performance on a cumulative final exam
+    source_language: final exam performance
+    measure: 52-item cumulative final exam (34 multiple-choice, 18 short answer); no item repeated an
+      earlier question exactly
+    scale: percent earned on the items of the condition
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end-of-semester final exam, about 2 weeks to 3.5 months after initial learning
+  result:
+    measure_type: mean
+    estimate: 69.81
+    sd: 14.45
+    unit: percent earned on the items of this condition
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: performance was significantly higher for Daily Review + Exam ... (M = 80.90, SD = 9.99)
+    compared to Daily Review Only (M = 68.11, SD = 15.52), E (M = 69.81, SD = 14.45), and None (M = 68.81,
+    SD = 15.29).
+  source_location: Results, Final Exam Performance
+- id: mean-exam-neither
+  sample:
+    value: 45
+    unit: participants
+  arm_ref: neither
+  outcome:
+    construct: Performance on a cumulative final exam
+    source_language: final exam performance
+    measure: 52-item cumulative final exam (34 multiple-choice, 18 short answer); no item repeated an
+      earlier question exactly
+    scale: percent earned on the items of the condition
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end-of-semester final exam, about 2 weeks to 3.5 months after initial learning
+  result:
+    measure_type: mean
+    estimate: 68.81
+    sd: 15.29
+    unit: percent earned on the items of this condition
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: performance was significantly higher for Daily Review + Exam ... (M = 80.90, SD = 9.99)
+    compared to Daily Review Only (M = 68.11, SD = 15.52), E (M = 69.81, SD = 14.45), and None (M = 68.81,
+    SD = 15.29).
+  source_location: Results, Final Exam Performance
+- id: confidence-magnitude-omnibus
+  sample:
+    value: 44
+    unit: participants
+  comparison_ref: condition-omnibus
+  outcome:
+    construct: Confidence in final-exam answers
+    source_language: confidence ratings magnitude
+    measure: Rating of each answer after the exam was finished
+    scale: 0 to 100
+    direction: contextual
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: directly after the final exam
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.23
+    statistic: F(3, 129) = 12.89
+    p_value: <.001
+    model: One-way repeated-measures ANOVA, Bonferroni-corrected post hoc tests
+    descriptives: both 84.48 (SD 7.50), daily review only 76.44 (SD 13.78), exam only 80.78 (SD 10.30),
+      neither 78.74 (SD 9.69); both significantly higher than each other condition
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: confidence ratings differed significantly based on question condition, F(3, 129) = 12.89,
+    p < .001, partial η2 = .23.
+  source_location: Results, Confidence Ratings Magnitude
+- id: confidence-accuracy-omnibus
+  sample:
+    value: 44
+    unit: participants
+  comparison_ref: condition-omnibus
+  outcome:
+    construct: Overconfidence on the final exam
+    source_language: confidence rating accuracy
+    measure: Confidence rating minus percentage of points earned on the item
+    scale: difference in points; 0 is accurate, positive is overconfident
+    direction: contextual
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: directly after the final exam
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.08
+    statistic: F(3, 129) = 3.68
+    p_value: '.014'
+    model: One-way repeated-measures ANOVA, Bonferroni-corrected post hoc tests
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: confidence rating accuracy significantly differed by question condition, F(3, 129) = 3.68,
+    p = .014, partial η2 = .08.
+  source_location: Results, Confidence Ratings Accuracy
+- id: confidence-accuracy-both-vs-exam-only
+  sample:
+    value: 44
+    unit: participants
+  comparison_ref: both-vs-exam-only
+  outcome:
+    construct: Overconfidence on the final exam
+    source_language: confidence rating accuracy
+    measure: Confidence rating minus percentage of points earned on the item
+    scale: difference in points; 0 is accurate, positive is overconfident
+    direction: contextual
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: directly after the final exam
+  result:
+    measure_type: other
+    model: One-way repeated-measures ANOVA, Bonferroni-corrected post hoc tests
+    descriptives: both 2.23 (SD 10.33), exam only 9.99 (SD 14.73)
+    interpretation: Significantly less overconfident on content covered by both; no other pair of conditions
+      differed, including both against neither.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Daily Review + Exam (M = 2.23, SD = 10.33) compared to Exam Only (M = 9.99, SD = 14.73),
+    but we detected no other differences between question conditions [Daily Review Only (M = 7.33, SD
+    = 18.54); None (M = 7.59, SD = 13.57)]
+  source_location: Results, Confidence Ratings Accuracy
+- id: mean-overconfidence-both
+  sample:
+    value: 44
+    unit: participants
+  arm_ref: review-and-exam
+  outcome:
+    construct: Overconfidence on the final exam
+    source_language: confidence rating accuracy
+    measure: Confidence rating minus percentage of points earned on the item
+    scale: difference in points; 0 is accurate, positive is overconfident
+    direction: contextual
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: directly after the final exam
+  result:
+    measure_type: mean
+    estimate: 2.23
+    sd: 10.33
+    unit: confidence rating minus percent earned
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Daily Review + Exam (M = 2.23, SD = 10.33) compared to Exam Only (M = 9.99, SD = 14.73),
+    but we detected no other differences between question conditions [Daily Review Only (M = 7.33, SD
+    = 18.54); None (M = 7.59, SD = 13.57)]
+  source_location: Results, Confidence Ratings Accuracy
+- id: mean-overconfidence-review-only
+  sample:
+    value: 44
+    unit: participants
+  arm_ref: review-only
+  outcome:
+    construct: Overconfidence on the final exam
+    source_language: confidence rating accuracy
+    measure: Confidence rating minus percentage of points earned on the item
+    scale: difference in points; 0 is accurate, positive is overconfident
+    direction: contextual
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: directly after the final exam
+  result:
+    measure_type: mean
+    estimate: 7.33
+    sd: 18.54
+    unit: confidence rating minus percent earned
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Daily Review + Exam (M = 2.23, SD = 10.33) compared to Exam Only (M = 9.99, SD = 14.73),
+    but we detected no other differences between question conditions [Daily Review Only (M = 7.33, SD
+    = 18.54); None (M = 7.59, SD = 13.57)]
+  source_location: Results, Confidence Ratings Accuracy
+- id: mean-overconfidence-exam-only
+  sample:
+    value: 44
+    unit: participants
+  arm_ref: exam-only
+  outcome:
+    construct: Overconfidence on the final exam
+    source_language: confidence rating accuracy
+    measure: Confidence rating minus percentage of points earned on the item
+    scale: difference in points; 0 is accurate, positive is overconfident
+    direction: contextual
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: directly after the final exam
+  result:
+    measure_type: mean
+    estimate: 9.99
+    sd: 14.73
+    unit: confidence rating minus percent earned
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Daily Review + Exam (M = 2.23, SD = 10.33) compared to Exam Only (M = 9.99, SD = 14.73),
+    but we detected no other differences between question conditions [Daily Review Only (M = 7.33, SD
+    = 18.54); None (M = 7.59, SD = 13.57)]
+  source_location: Results, Confidence Ratings Accuracy
+- id: mean-overconfidence-neither
+  sample:
+    value: 44
+    unit: participants
+  arm_ref: neither
+  outcome:
+    construct: Overconfidence on the final exam
+    source_language: confidence rating accuracy
+    measure: Confidence rating minus percentage of points earned on the item
+    scale: difference in points; 0 is accurate, positive is overconfident
+    direction: contextual
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: directly after the final exam
+  result:
+    measure_type: mean
+    estimate: 7.59
+    sd: 13.57
+    unit: confidence rating minus percent earned
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Daily Review + Exam (M = 2.23, SD = 10.33) compared to Exam Only (M = 9.99, SD = 14.73),
+    but we detected no other differences between question conditions [Daily Review Only (M = 7.33, SD
+    = 18.54); None (M = 7.59, SD = 13.57)]
+  source_location: Results, Confidence Ratings Accuracy
+not_yet_extracted:
+- Overall final exam mean 81.08% (SD 10.41) and overall confidence 81.0 (SD 23.0).
+- Confidence magnitude means per condition, kept in the descriptives of the omnibus result.

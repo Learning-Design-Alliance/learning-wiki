@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Metacognitive Strategies Improve Learning
+title: "Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement"
 status: review
 generated:
   by: claude/unspecified
@@ -29,7 +29,7 @@ sources:
     rigour: "?"
 ---
 
-# Metacognitive Strategies Improve Learning
+# Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 quant-synthesis `r?` · `q3`–`q4` · `i1`–`i2`
@@ -64,7 +64,7 @@ Two meta-analyses of elementary and secondary school students related achievemen
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does teaching learners to plan, monitor and evaluate their own learning improve their achievement?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **9 distinct studies** (4 quant-synthesis, 2 causal, 2 associational, 1 review), `q2`–`q4`, 6 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does teaching learners to plan, monitor and evaluate their own learning improve their achievement?* This table gathers the studies behind this claim and the 15 narrower claims that bear on it: **18 distinct studies** (11 causal, 4 quant-synthesis, 2 associational, 1 review), `q2`–`q4`, 8 of 18 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -77,6 +77,15 @@ Two meta-analyses of elementary and secondary school students related achievemen
 | [Thao M. T. Nguyen and Lap Q. Trinh 2011](https://doi.org/10.26634/jelt.1.1.1348) | q2 · associational · r2 | i3 | [Metacognitive strategy use correlates positively with EFL reading comprehension achievemen](metacognitive-strategy-use-reading-achievement-correlation.md) (supports) |
 | [Tanya Chichekian 2026](https://doi.org/10.18608/jla.2026.9077) | q2 · associational · r1 | i3; i2 | [Metacognitive strategies correlate strongly with problem-solving skills, and behavioural m](metacognition-problem-solving-correlation.md) (supports) |
 | [Maksum 2022](https://doi.org/10.36681/tused.2022.161) | q2 · causal · r1 | i? | [Students taught with the TEFA-T model rated their own metacognitive skills higher than a c](tefa-t-improves-metacognitive-skills.md) (qualifies) |
+| [Zepeda 2015](https://doi.org/10.1037/edu0000022) | q3 · causal · r2 | i2 | [Metacognitive instruction improved eighth graders' near-transfer problem solving across bo](metacognitive-instruction-near-transfer-packet-problems.md) (supports) |
+| [Sadykova A 2024](https://doi.org/10.3389/feduc.2024.1460496) | q2 · causal · r2 | i? | [Eighth-graders in classes using metacognitive questioning scored higher on a post-interven](metacognitive-questioning-biology-comprehension-gains.md) (supports) |
+| Nwafor Chika E 2015 | q2 · causal · r2 | i? | [Junior secondary students taught Basic Science with a self-regulated learning approach ach](srl-approach-higher-basic-science-achievement.md) (supports) |
+| [Winarti. 2022](https://doi.org/10.29333/iji.2022.1528a) | q2 · causal · r1 | i? | [Tenth graders in a class taught simple harmonic motion with problem-solving based self-reg](srl-problem-solving-metacognitive-effect.md) (supports) |
+| [Vula et al. 2017](https://doi.org/10.26822/iejee.2017131886) | q2 · causal · r1 | i? | [Fifth graders receiving metacognitive instruction significantly outperformed control peers](metacognitive-instruction-fifth-grade-posttest-advantage.md) (supports) |
+| Zhao 2009 | q2 · causal · r1 | i? | [Chinese college students taught metacognitive as well as cognitive vocabulary strategies s](metacognitive-training-vocabulary-posttest-gain.md) (supports) |
+| [Tuero E 2022](https://doi.org/10.3389/fpsyg.2022.889201) | q3 · causal · r2 | i?; i1 | [Subject-level effects of the SRL training were significant only at follow-up, for science,](srl-training-subject-level-followup-effects.md) (qualifies) |
+| Whitehead 2019 | q2 · causal · r1 | i? | [EFL student-teachers taught metacognitive listening strategies for a semester scored highe](metacognitive-strategy-instruction-improves-listening-comprehension.md) (supports) |
+| [Aminah 2018](https://doi.org/10.12973/iji.2018.1134a) | q2 · causal · r1 | i? | [Metacognitive and conventional teaching did not differ on mathematical logical thinking ov](no-overall-mlta-difference-mtl-conventional.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -104,9 +113,9 @@ Two meta-analyses of elementary and secondary school students related achievemen
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — possibly the same claim (merge candidate)
 - [Strategy Instruction Improves Learning](strategy-instruction-improves-learning.md) — possibly the same claim (merge candidate)
 - [Scaffolded Close Reading Improves Comprehension For Struggling Readers](scaffolded-close-reading-improves-comprehension-for-struggling-readers.md) — related
-- [Self Assessment Accuracy Is Low Without Training](self-assessment-accuracy-is-low-without-training.md) — a narrower finding that bears on this claim
+- [Students' self-assessments vary widely in accuracy, and studying modeled examples of self-assessment makes them more accurate](self-assessment-accuracy-is-low-without-training.md) — a narrower finding that bears on this claim
 - [Metacognitive strategy instruction, which includes comprehension monitoring, improves academic performance by a medium amount, and in one non-randomised study comprehension-monitoring training raised low achievers' reading scores](self-monitoring-comprehension-improves-learning.md) — a narrower finding that bears on this claim
-- [Strategy Instruction Improves Academic Performance](strategy-instruction-improves-academic-performance.md) — related
+- [Training school students in self-regulated learning has a medium average effect across performance, strategy use and motivation combined](strategy-instruction-improves-academic-performance.md) — related
 - [Unpressured within-task planning improves accuracy only when attention is guided to form](unpressured-within-task-planning-form-focused-accuracy.md) — related
 - [Metacognitive activity alone does not equate to effective regulation; unaccompanied metacognitive processes may be counterproductive](metacognitive-alone-not-effective-regulation.md) — related
 - [School survey report information is intended to help schools assess their progress and plan for the future](survey-reports-support-school-progress-assessment.md) — related
@@ -121,7 +130,7 @@ Two meta-analyses of elementary and secondary school students related achievemen
 - [Self-questioning improves comprehension](self-questioning-improves-comprehension.md) — a narrower finding that bears on this claim
 - [Self Regulated Learning Predicts Achievement](self-regulated-learning-predicts-achievement.md) — possibly the same claim (merge candidate)
 - [SRSD raised planning time less for students with poor working memory, whom the authors judged less likely to master the planning strategies](poor-working-memory-hinders-srsd-planning-implementation.md) — a narrower finding that bears on this claim
-- [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — a narrower finding that bears on this claim
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](metacognitive-prompts-improve-learning.md) — a narrower finding that bears on this claim
 - [Video modeling training of self-assessment and task-selection skills improves secondary students' problem-solving performance after a self-regulated learning phase](video-modeling-srl-training-improves-posttest-performance.md) — a narrower finding that bears on this claim
 - [The pooled effect of self-regulated learning does not differ significantly by school level](srl-effect-no-school-level-difference.md) — related
 - [The pooled effect of self-regulated learning does not differ significantly by strategy type (cognitive, metacognitive, resource management, motivational)](srl-effect-no-strategy-type-difference.md) — related

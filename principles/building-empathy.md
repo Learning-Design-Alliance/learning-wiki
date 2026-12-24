@@ -22,7 +22,7 @@ sources:
 # Building Empathy
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 28 claims (21 for, 6 mixed, 1 against) · 38 studies (13 causal, 10 quant-synthesis, 8 review, 3 qualitative, 2 design, 1 associational, 1 theoretical), `q1`–`q4` · 9 of 38 report an effect size · 21 claims rest on one study
+> **Evidence** · 31 claims (24 for, 6 mixed, 1 against) · 40 studies (13 causal, 12 quant-synthesis, 8 review, 3 qualitative, 2 design, 1 associational, 1 theoretical), `q1`–`q4` · 12 of 40 report an effect size · 24 claims rest on one study
 
 ## Conditional relationship
 
@@ -76,9 +76,14 @@ Keep learners, the exact activity and comparator, the outcome instrument and the
 
 Each question below links a general claim that gathers the studies behind it into one table, one row per distinct study, with each study's design and effect as recorded and no averaged verdict (`eval/synthesis/building-empathy.json`, `scripts/synthesize_claim.py`). The count is of distinct studies across the claim and the narrower claims that bear on it.
 
-- Does structured perspective-taking or contact improve learners' attitudes towards another person or group, and does it reach behaviour? [Building Empathy Improves Intergroup Attitudes](../claims/building-empathy-improves-intergroup-attitudes.md) [~S]: 9 distinct studies.
+- Does structured perspective-taking or contact improve learners' attitudes towards another person or group, and does it reach behaviour? [Inducing empathy or teaching perspective-taking improves self-reported attitudes toward outgroups in several experiments, though publication bias and mostly light-touch tests leave the usual size of the effect uncertain](../claims/building-empathy-improves-intergroup-attitudes.md) [~S]: 9 distinct studies.
 - Do sustained, structured programmes produce social-emotional gains, and do they last? [SEL programs improve social emotional skills](../claims/sel-programs-improve-social-emotional-skills.md) [~S]: 8 distinct studies.
 - When the learners are adults who act on others (teachers), does an empathy exercise change their conduct? [A brief online empathic-discipline exercise for teachers halved suspensions in one randomized field experiment, while its preregistered replication found a small, marginal overall effect but narrowed group disparities](../claims/brief-intervention-empathic-discipline-cuts-suspensions.md) [~S]: 3 distinct studies.
+- *Does training designed to build empathy raise empathy scores compared with no such training?* [Behavioural empathy interventions for physicians and medical students improve empathy skills with a moderate pooled effect (d = 0.50)](../claims/empathy-interventions-physicians-moderate-effect.md) [+M]
+- *Does living through another person's situation in a simulation or virtual reality raise empathy?* [Simulation and immersive technology interventions show a moderate, statistically significant positive effect on self-reported empathy in healthcare learners (pooled SMD = 0.43)](../claims/simulation-immersive-tech-moderate-empathy-effect.md) [+M]
+- *Does narrative or reflective writing and reading about patients raise health learners' empathy?* [Narrative medicine education improves residents' empathy ability compared with lecture-based learning, though with publication bias detected](../claims/narrative-medicine-improves-empathy.md) [+M]
+- *Does reading fiction make readers better at understanding or sharing other people's feelings?* [Reading fiction gives at most a very small gain on theory-of-mind and social-cognition tasks, and the single-passage literary-fiction effect did not replicate](../claims/reading-literary-fiction-improves-theory-of-mind.md) [~M]
+- *Do disability simulation, information or contact programmes improve school pupils' attitudes towards people with disabilities?* [Korean elementary students' perceptions, attitudes and behavior toward people with disabilities improved after disability simulation programs, with a pooled d of .80 drawn mostly from pre-post comparisons without a control group](../claims/disability-simulation-elementary-korea-overall-effect-d-080.md) [+W]
 
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-02: claims this page cited before the 2026-10-02 rewrite. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->

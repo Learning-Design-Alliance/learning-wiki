@@ -51,6 +51,8 @@ A short conference paper that uses simulated students to compare how equitably d
 For an adaptive course that uses [mastery-based progression](../elements/adaptive-mastery-learning.md), the design consequence is that a single set of knowledge-tracing parameters fitted to all students can give some groups too little or too much practice, even though it does better than fixed practice. The finding comes from simulation, so it shows the mechanism can occur, not how large the gap is with real learners.
 
 ## Related Claims
+
+- [With simulated learners in a fraction tutor, Bayesian Knowledge Tracing assigns the fewest problems but sometimes stops too early, while three correct in a row assigns somewhat more than needed](simulated-students-evaluate-online-knowledge-tracing.md) — the general claim this finding bears on, with the studies behind it
 - [BKT is the most efficient knowledge tracing approach overall in simulated online mastery learning, though DKT is more efficient for AS and M problems](bkt-most-efficient-online-mastery-learning.md) — another simulation comparison of knowledge-tracing approaches for mastery decisions
 - [Optimal AI allocation concentrates resources on components above a common residual-gap threshold, yielding over 14% greater gain than proportional allocation](optimal-ai-allocation-exceeds-proportional.md) — related
 - [Fitting knowledge-tracing parameters per KC indicated 58% of practices and 31% of exercise questions occurred after students had reached mastery](post-mastery-practice-58-percent-of-practices.md) — related

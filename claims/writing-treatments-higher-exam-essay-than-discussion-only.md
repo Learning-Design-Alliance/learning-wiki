@@ -44,8 +44,9 @@ GLMM analysis of exam essay data from 346 consenting students in three sections,
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Writing about content during instruction gives a small gain in achievement over conventional teaching](writing-to-learn-improves-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [No significant difference between writing-only and discussion+writing treatments on in-class activity writing](no-wo-dw-difference-in-class-writing.md) — related
 - [No significant treatment effect on clicker-question improvement from pre- to postactivity](no-treatment-effect-clicker-improvement.md) — related
 - [The informal letter-writing assignment significantly improved scores on a midterm exam containing both multiple-choice and essay components](letter-writing-improves-mc-essay-midterm.md) — related

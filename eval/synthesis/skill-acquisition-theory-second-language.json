@@ -93,6 +93,10 @@
         [
           "grammar-as-skill-is-a-conflation",
           "-"
+        ],
+        [
+          "instructed-learners-outperform-others-simple-rules",
+          "+"
         ]
       ]
     },
@@ -123,6 +127,14 @@
         [
           "automatization-requires-practice-consistent-environment",
           "+"
+        ],
+        [
+          "traditional-instruction-gains-production-only",
+          "+"
+        ],
+        [
+          "processing-instruction-gains-comprehension-and-production",
+          "-"
         ]
       ]
     },

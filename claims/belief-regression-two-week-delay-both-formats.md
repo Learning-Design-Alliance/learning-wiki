@@ -47,5 +47,5 @@ Experiment 2 compared immediate and two-week delayed retention groups: "belief i
 ## Related Claims
 - [In Experiment 2 the effect of correction condition on belief varied across immediate and two-week delay retention groups](correction-effect-varies-by-retention-group-exp2.md) — related
 - [No belief difference between truth sandwich and bottom-loaded refutation immediately or after a two-week delay](no-format-difference-belief-after-delay.md) — related
-- [Truth sandwich and bottom-loaded refutation produced equivalent belief reduction immediately after correction](no-belief-difference-truth-sandwich-vs-refutation-immediate.md) — related
+- [Belief immediately after correction did not differ between truth sandwiches and bottom-loaded refutations, with Bayesian evidence supporting no difference](no-belief-difference-truth-sandwich-vs-refutation-immediate.md) — related
 - [Both truth sandwich and bottom-loaded refutation corrections reduced belief in cancer misinformation relative to no correction](corrections-reduce-belief-in-cancer-misinformation.md) — related

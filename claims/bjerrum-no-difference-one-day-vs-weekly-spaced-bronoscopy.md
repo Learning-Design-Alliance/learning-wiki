@@ -86,9 +86,9 @@ Randomised study of 20 PGY 1–3 residents assigned via closed envelopes to one-
 
 ## Discussion
 
-
-
 ## Related Claims
+
+- [Distributed (spaced) practice retains surgical skills better than massed practice, though no optimal gap has been identified](distributed-practice-retains-surgical-skills-better-than-massed.md) — the general claim this finding bears on, with the studies behind it
 
 - [Daily training on consecutive days appears more effective than weekly or massed schedules for VR-based psychomotor skill acquisition](daily-consecutive-days-optimal-vr-spacing-interval.md) — reports the opposite
 - [The optimal spacing interval is bounded by reactive inhibition at short intervals and skill deterioration at long intervals](spacing-interval-inverted-u-reactive-inhibition-forgetting.md) — a broader claim this one bears on

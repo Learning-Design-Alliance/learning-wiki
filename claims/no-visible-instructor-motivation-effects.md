@@ -43,10 +43,10 @@ The abstract states positive effects occurred on some affective measures "but no
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students in reviewed studies report positive feelings towards videos that show the instructor, though less positive than towards face-to-face instruction](instructor-presence-positive-affective-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [No effects of visible instructor on extraneous processing across three field studies](no-visible-instructor-extraneous-processing.md) — related
 - [No effects of visible instructor on learning outcomes across three field studies](no-visible-instructor-learning-effects.md) — related
-- [No effects of visible instructor on social presence in Studies 2 and 3](no-visible-instructor-social-presence-studies23.md) — related
-- [Students randomly given a lecture video with a visible instructor rated social presence higher in a small exploratory field experiment (n = 18, d = 0.85), but two follow-up experiments found no significant difference](visible-instructor-social-presence-study1.md) — related
+- [No effects of visible instructor on social presence in Studies 2 and 3](visible-instructor-social-presence-study1.md) — related
 - [Students randomly given a lecture video with a visible instructor rated their well-being higher in one of three field experiments (d = 1.01), with no difference in learning](visible-instructor-wellbeing-study3.md) — related

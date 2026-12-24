@@ -14,7 +14,7 @@ grain_size: unit
 # Text-Set Reading
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 26 claims (15 for, 10 mixed, 1 against) · 18 studies (12 causal, 4 quant-synthesis, 1 review, 1 qualitative), `q1`–`q4` · 7 of 18 report an effect size · 24 claims rest on one study
+> **Evidence** · 29 claims (16 for, 12 mixed, 1 against) · 22 studies (13 causal, 7 quant-synthesis, 1 review, 1 qualitative), `q1`–`q4` · 10 of 22 report an effect size · 26 claims rest on one study
 
 ## Description and scope
 
@@ -85,6 +85,17 @@ Ask for three facts when the brief omits them: **what dimension should vary** (g
 | Learners read in a second language | Add explicit reading-strategy teaching alongside the set; shortening texts or avoiding idiom-dependent genre contrasts is an untested proposal | [Reading strategy instruction improves comprehension](../claims/reading-strategy-instruction-improves-comprehension.md) [~M] |
 | Topic is contentious and learners hold strong positions | Record prior beliefs first; require evidence from each text before any stance is stated | [Prior beliefs and genre interact](../claims/prior-beliefs-moderate-genre-integration-link.md) [~M] |
 | Time allows only one or two sessions | Use two or three short texts and one comparison; do not promise integration across a set | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do prompts that tell readers to connect several texts improve how well they integrate them?* [Relevance instructions and guiding questions both improve pre-service teachers' first-order knowledge integration in a reading- and writing-based learning setting with three domain-specific texts](../claims/prompts-improve-first-order-knowledge-integration.md) [+M]
+- *Does building content knowledge through literacy lessons on science and social studies texts improve reading comprehension?* [Integrated literacy and content-area instruction significantly improves comprehension, including on standardized measures (g = 0.40 overall; g = 0.25 standardized)](../claims/integrated-instruction-comprehension-g-040.md) [+M]
+- *Does teaching the structure of informational texts improve comprehension of them, and how far does the gain reach?* [Text structure instruction improves students' expository reading comprehension on proximal measures (average weighted g = 0.57)](../claims/tsi-improves-proximal-expository-comprehension.md) [~M]
+- *Do readers understand and remember narrative texts better than informational ones?* [Narrative texts are better recalled and comprehended than expository texts, with an average advantage of just over half a standard deviation](../claims/narrative-advantage-over-expository-meta-analysis.md) [~M]
+- *Does teaching reading through text genres improve reading comprehension over usual instruction?* [Prior studies report positive relationships between genre awareness or genre-based instruction and reading comprehension](../claims/prior-gbi-reading-studies-positive-findings.md) [+W]
+- *Which discussion structures and facilitation make open discussion produce learning, rather than just more talk?* [Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them](../claims/structured-discussion-methods-improve-comprehension.md) [~M]
 
 ## Elements and limits
 

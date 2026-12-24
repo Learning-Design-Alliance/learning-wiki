@@ -1,0 +1,779 @@
+# Lim, Jung & Kalyuga (2023): inventing an index first against studying it as a
+# worked example first, for gifted and non-gifted seventh graders in Sydney.
+# A 2 x 2 x 2 design: instruction and contrast materials were randomly allocated,
+# giftedness (self-reported identification) was not. The four instructional groups
+# are recorded as the two factors' levels, so a mean names the instruction arm and
+# says in `model` which students it is for; cell sizes for those means are not printed.
+# 
+# Oddities in the article, left as printed:
+# - Tables 1-10 head their columns n = 58 and n = 51 (109 in all) for a sample of
+#   199, so no cell size is recorded; the discussion says groups ranged from 17 to 30.
+# - The calculation main effect is printed "F (1, 199) = 754" with p = .386.
+# - Table 6 (surface recall) repeats the cells of Table 5 (deep recall).
+# - The calculation mean for gifted invention-first students with low contrast is
+#   1.33 (SD .55) in Table 4 and 1.00 (SD .75) in the text; not recorded.
+# - The curiosity F values for contrast and giftedness repeat those for load.
+# "η2 p" in the text layer is partial eta squared.
+
+schema_version: 2
+
+study:
+  key: lim-2023
+  citation: Lim, S., Jung, J. Y., & Kalyuga, S. (2023). Effectiveness of invention tasks and explicit
+    instruction in preparing intellectually gifted adolescents for learning. Instructional Science,
+    51(6), 921-952.
+  doi: 10.1007/s11251-023-09616-w
+  design:
+    family: randomized-controlled-trial
+    design_detail: A 2 (invention-first vs example-first) x 2 (high vs low contrast materials) x 2
+      (gifted vs non-gifted) design. The article says participants "were randomly allocated into four
+      instructional conditions" and does not itself use the term randomised controlled trial; giftedness
+      is a participant characteristic. No pre-test was given, because it might have activated prior
+      knowledge. Analysed by multivariate and univariate ANOVAs.
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: giftedness-instruction-interaction-significant
+    bearing: supports
+    anchor: lim-2023
+  - claim: icc-greater-ratio-transfer
+    bearing: qualifies
+    anchor: lim-et-al-2023
+  - claim: initial-guidance-does-not-improve-learning-from-instruction
+    bearing: supports
+    anchor: lim-et-al-2023
+
+evidence_base:
+  unit: participants
+  size:
+    value: 199
+    unit: participants
+  additional_sizes:
+    - value: 99
+      unit: participants
+      note: 'students classified as gifted: self-identified, and able to confirm identification by
+        a psychologist or their school'
+    - value: 3
+      unit: schools
+      note: two partially academically selective government schools and one Independent school
+  population:
+    description: Seventh-grade students at three high schools in Sydney, New South Wales; the article
+      prints 92 female and 102 male.
+    age_or_stage: Grade 7
+    age: unreported
+  context:
+    setting: 'Individual paper-based work on density and ratio in physics, in five stages: pre-instruction,
+      problem-solving and worked example, recall, consolidation handout, post-instruction tests.'
+    country: Australia
+  arms:
+    - id: invention-first
+      description: Invent a "crowdedness" index for clowns in buses, alone, for 15 minutes, before
+        the common stages (a further problem and worked example, recall, an explanatory handout).
+      elements:
+        - term: invention task before instruction
+          anchors:
+            - elements/invention
+            - principles/productive-failure
+      dose:
+        amount: 15
+        unit: minutes
+        detail: pre-instruction stage only; later stages were the same in every condition
+      delivery:
+        grouping: individual
+        basis: stated
+    - id: example-first
+      description: Study the same task as a worked example, presented as a fictional student's solution
+        with thought bubbles, for 15 minutes, before the same common stages.
+      elements:
+        - term: worked example before instruction
+          anchors:
+            - elements/worked-examples
+      dose:
+        amount: 15
+        unit: minutes
+        detail: pre-instruction stage only
+      delivery:
+        grouping: individual
+        basis: stated
+    - id: high-contrast
+      description: Worksheets that grouped the buses by company side by side, so the constant ratio
+        within a company stood out; crossed with both instruction arms.
+      elements:
+        - term: contrasting cases
+          anchors:
+            - strategies/contrasting-cases
+    - id: low-contrast
+      description: Worksheets that showed all the buses in a single box, not separated by company;
+        crossed with both instruction arms.
+
+comparisons:
+  - id: invention-first-vs-example-first
+    kind: between-groups
+    index_arm: invention-first
+    reference_arm: example-first
+    description: Inventing the index first against studying it as a worked example first, pooled over
+      contrast materials.
+  - id: high-vs-low-contrast
+    kind: between-groups
+    index_arm: high-contrast
+    reference_arm: low-contrast
+    description: High against low contrast materials, across the two instruction arms. The authors
+      say the low contrast version was not a direct equivalent for the invention-first group.
+
+observations:
+  - id: far-transfer-instruction
+    sample:
+      value: 199
+      unit: participants
+    comparison_ref: invention-first-vs-example-first
+    outcome:
+      construct: Far transfer of ratio to a new topic (spring constant)
+      source_language: far transfer
+      measure: Invent an index for the stiffness of four trampolines
+      scale: 0 to 9 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Post-instruction stage, after the consolidation handout; the article gives no interval
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.03
+      statistic: F(1, 199) = 5.94
+      p_value: '.016'
+      model: 2 (invention-first vs example-first) x 2 (high vs low contrast materials) x 2 (gifted
+        vs non-gifted) univariate ANOVA
+      descriptives: 'Totals in Table 2: inventing 2.56 (SD 3.05), worked example 1.43 (SD 2.82)'
+      interpretation: Inventing first scored higher; qualified by the interaction with giftedness.
+      note: The discussion gives d = .35 for this effect but labels it Hypothesis 1a (near transfer),
+        which was not significant.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: A main effect of instruction was found for far transfer (F (1, 199) = 5.94, p =
+      .016, η2 p = .030; Hypothesis 1b).
+    source_location: Results, univariate analyses
+  - id: near-transfer-instruction
+    sample:
+      value: 199
+      unit: participants
+    comparison_ref: invention-first-vs-example-first
+    outcome:
+      construct: Near transfer of ratio to a new cover story
+      source_language: near transfer
+      measure: Crowdedness of chickens in coops, structurally identical to the invention task
+      scale: 0 to 7 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Post-instruction stage, after the consolidation handout; the article gives no interval
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.009
+      statistic: F(1, 199) = 1.79
+      p_value: '.183'
+      model: 2 (invention-first vs example-first) x 2 (high vs low contrast materials) x 2 (gifted
+        vs non-gifted) univariate ANOVA
+      descriptives: 'Totals in Table 3: inventing 4.65 (SD 2.51), worked example 4.08 (SD 2.74)'
+      interpretation: Not significant.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: near transfer (F (1, 199) = 1.79, p = .183, η2 p = .009)
+    source_location: Results, univariate analyses
+  - id: calculation-instruction
+    sample:
+      value: 199
+      unit: participants
+    comparison_ref: invention-first-vs-example-first
+    outcome:
+      construct: Procedural knowledge of the ratio formula
+      source_language: calculation
+      measure: Two calculation questions solved with a formula and given values
+      scale: 0 to 2 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Post-instruction stage, after the consolidation handout; the article gives no interval
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.004
+      statistic: F(1, 199) = 754, as printed (a decimal point appears to be missing)
+      p_value: '.386'
+      model: 2 (invention-first vs example-first) x 2 (high vs low contrast materials) x 2 (gifted
+        vs non-gifted) univariate ANOVA
+      descriptives: 'Totals in Table 4: inventing 1.11 (SD .77), worked example .98 (SD .78)'
+      interpretation: Not significant.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: calculation tasks (F (1, 199) = 754, p = .386, η2 p = .004), they did not reach
+      statistical significance
+    source_location: Results, univariate analyses
+  - id: deep-feature-recall-instruction
+    sample:
+      value: 199
+      unit: participants
+    comparison_ref: invention-first-vs-example-first
+    outcome:
+      construct: Recall of the deep structure (ratio) of the task
+      source_language: deep feature recall
+      measure: Redraw the clowns-and-buses worksheet from memory in five minutes; distinct ratios
+        drawn
+      scale: 0 to 3 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Recall stage, after the additional problem and worked example
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.001
+      statistic: F(1, 199) = .17
+      p_value: '.680'
+      model: 2 (invention-first vs example-first) x 2 (high vs low contrast materials) x 2 (gifted
+        vs non-gifted) univariate ANOVA
+      descriptives: 'Totals in Table 5: inventing 1.90 (SD 2.01), worked example 1.78 (SD 2.00)'
+      interpretation: Not significant.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: no significant main effect of instruction was found for deep feature recall (F (1,
+      199) = .17, p = .680, η2 p = .001; Hypothesis 1d).
+    source_location: Results, univariate analyses
+  - id: multivariate-giftedness-by-instruction
+    sample:
+      value: 199
+      unit: participants
+    comparison_ref: invention-first-vs-example-first
+    outcome:
+      construct: Learning outcomes taken together
+      source_language: the dependent variables collectively
+      measure: Near transfer, far transfer, calculation, deep and surface feature recall
+      scale: multivariate composite
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Post-instruction stage, after the consolidation handout; the article gives no interval
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.077
+      statistic: Wilks' lambda = .923, F(5, 186) = 3.12
+      p_value: '.010'
+      model: Multivariate ANOVA, instruction x contrast x giftedness, five dependent variables
+    moderators:
+      reported:
+        - variable: giftedness (self-reported identification by a psychologist or school)
+          relationship: The gain from inventing first appears for gifted students only.
+          source_quote: a sig- nificant interaction between giftedness and instruction (Wilks’ λ =
+            .923, F (5, 186) = 3.12, p = .010, η2 p = .077)
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: a sig- nificant interaction between giftedness and instruction (Wilks’ λ = .923,
+      F (5, 186) = 3.12, p = .010, η2 p = .077)
+    source_location: Results
+  - id: far-transfer-instruction-by-giftedness
+    sample:
+      value: 199
+      unit: participants
+    comparison_ref: invention-first-vs-example-first
+    outcome:
+      construct: Far transfer of ratio to a new topic (spring constant)
+      source_language: far transfer
+      measure: Invent an index for the stiffness of four trampolines
+      scale: 0 to 9 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Post-instruction stage, after the consolidation handout; the article gives no interval
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.035
+      statistic: F(1, 199) = 6.99
+      p_value: '.009'
+      model: 2 (invention-first vs example-first) x 2 (high vs low contrast materials) x 2 (gifted
+        vs non-gifted) univariate ANOVA
+      descriptives: 'Gifted: 3.74 (SD 3.79) vs 1.48 (SD 2.90); non-gifted: 1.32 (SD 2.69) vs 1.40
+        (SD 2.77)'
+    moderators:
+      reported:
+        - variable: giftedness (self-reported identification by a psychologist or school)
+          relationship: The gain from inventing first appears for gifted students only.
+          source_quote: 'gifted stu- dents in the invention-first conditions (M = 3.74, SD = 3.79)
+            performed better in far transfer tasks than those in the example-first conditions (M =
+            1.48, SD = 2.90) ... there was no significant difference in performance for non-gifted
+            students (invention-first: M = 1.32, SD = 2.69; example-first: M = 1.40, SD = 2.77)'
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: a significant instruction by giftedness interaction was found for the far transfer
+      task (F (1, 199) = 6.99, p = .009, η2 p = .035; Hypothesis 2b)
+    source_location: Results, univariate analyses
+  - id: calculation-instruction-by-giftedness
+    sample:
+      value: 199
+      unit: participants
+    comparison_ref: invention-first-vs-example-first
+    outcome:
+      construct: Procedural knowledge of the ratio formula
+      source_language: calculation
+      measure: Two calculation questions solved with a formula and given values
+      scale: 0 to 2 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Post-instruction stage, after the consolidation handout; the article gives no interval
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.057
+      statistic: F(1, 199) = 11.45
+      p_value: '.001'
+      model: 2 (invention-first vs example-first) x 2 (high vs low contrast materials) x 2 (gifted
+        vs non-gifted) univariate ANOVA
+      descriptives: 'Gifted: 1.54 (SD .53) vs 1.10 (SD .70); non-gifted: .65 (SD .73) vs .88 (SD .84)'
+    moderators:
+      reported:
+        - variable: giftedness (self-reported identification by a psychologist or school)
+          relationship: The gain from inventing first appears for gifted students only.
+          source_quote: a significant difference only for gifted students in invention-first conditions
+            (M = 1.54, SD = .53) who outperformed gifted students in the example-first conditions
+            (M = 1.10, SD = .70)
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: the calculation task (F (1, 199) = 11.45, p = .001, η2 p = .057; Hypothesis 2c)
+    source_location: Results, univariate analyses
+  - id: near-transfer-instruction-by-giftedness
+    sample:
+      value: 199
+      unit: participants
+    comparison_ref: invention-first-vs-example-first
+    outcome:
+      construct: Near transfer of ratio to a new cover story
+      source_language: near transfer
+      measure: Crowdedness of chickens in coops, structurally identical to the invention task
+      scale: 0 to 7 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Post-instruction stage, after the consolidation handout; the article gives no interval
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.007
+      statistic: F(1, 199) = 1.30
+      p_value: '.255'
+      model: 2 (invention-first vs example-first) x 2 (high vs low contrast materials) x 2 (gifted
+        vs non-gifted) univariate ANOVA
+      interpretation: Not significant.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: The instruction × giftedness interaction was not significant for near transfer (F
+      (1, 199) = 1.30, p = .255, η2 p = .007; Hypothesis 2a).
+    source_location: Results, univariate analyses
+  - id: far-transfer-gifted-only
+    sample:
+      value: 99
+      unit: participants
+    comparison_ref: invention-first-vs-example-first
+    outcome:
+      construct: Far transfer of ratio to a new topic (spring constant)
+      source_language: far transfer
+      measure: Invent an index for the stiffness of four trampolines
+      scale: 0 to 9 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Post-instruction stage, after the consolidation handout; the article gives no interval
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.098
+      statistic: F(1, 98) = 10.31
+      p_value: '.002'
+      model: 2 (instruction) x 2 (contrast) ANOVA, gifted students only
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: main effects of instruction on far transfer (F (1, 98) = 10.31, p = .002, η2 p =
+      .098; Hypothesis 2b)
+    source_location: Results, univariate analyses
+  - id: calculation-gifted-only
+    sample:
+      value: 99
+      unit: participants
+    comparison_ref: invention-first-vs-example-first
+    outcome:
+      construct: Procedural knowledge of the ratio formula
+      source_language: calculation
+      measure: Two calculation questions solved with a formula and given values
+      scale: 0 to 2 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Post-instruction stage, after the consolidation handout; the article gives no interval
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.106
+      statistic: F(1, 98) = 11.58
+      p_value: '.001'
+      model: 2 (instruction) x 2 (contrast) ANOVA, gifted students only
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: calculation (F (1, 98) = 11.58, p = .001, η2 p = .106;
+    source_location: Results, univariate analyses
+  - id: far-transfer-mean-gifted-invention
+    arm_ref: invention-first
+    outcome:
+      construct: Far transfer of ratio to a new topic (spring constant)
+      source_language: far transfer
+      measure: Invent an index for the stiffness of four trampolines
+      scale: 0 to 9 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Post-instruction stage, after the consolidation handout; the article gives no interval
+    result:
+      measure_type: mean
+      estimate: 3.74
+      sd: 3.79
+      unit: points out of 9
+      model: Gifted students, both contrast conditions
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    source_quote: gifted stu- dents in the invention-first conditions (M = 3.74, SD = 3.79) performed
+      better in far transfer tasks than those in the example-first conditions (M = 1.48, SD = 2.90)
+    source_location: Results, Hypothesis 2
+  - id: far-transfer-mean-gifted-example
+    arm_ref: example-first
+    outcome:
+      construct: Far transfer of ratio to a new topic (spring constant)
+      source_language: far transfer
+      measure: Invent an index for the stiffness of four trampolines
+      scale: 0 to 9 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Post-instruction stage, after the consolidation handout; the article gives no interval
+    result:
+      measure_type: mean
+      estimate: 1.48
+      sd: 2.9
+      unit: points out of 9
+      model: Gifted students, both contrast conditions
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    source_quote: gifted stu- dents in the invention-first conditions (M = 3.74, SD = 3.79) performed
+      better in far transfer tasks than those in the example-first conditions (M = 1.48, SD = 2.90)
+    source_location: Results, Hypothesis 2
+  - id: far-transfer-mean-nongifted-invention
+    arm_ref: invention-first
+    outcome:
+      construct: Far transfer of ratio to a new topic (spring constant)
+      source_language: far transfer
+      measure: Invent an index for the stiffness of four trampolines
+      scale: 0 to 9 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Post-instruction stage, after the consolidation handout; the article gives no interval
+    result:
+      measure_type: mean
+      estimate: 1.32
+      sd: 2.69
+      unit: points out of 9
+      model: Non-gifted students, both contrast conditions
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    source_quote: 'there was no significant difference in performance for non-gifted students (invention-first:
+      M = 1.32, SD = 2.69; example-first: M = 1.40, SD = 2.77)'
+    source_location: Results, Hypothesis 2
+  - id: far-transfer-mean-nongifted-example
+    arm_ref: example-first
+    outcome:
+      construct: Far transfer of ratio to a new topic (spring constant)
+      source_language: far transfer
+      measure: Invent an index for the stiffness of four trampolines
+      scale: 0 to 9 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Post-instruction stage, after the consolidation handout; the article gives no interval
+    result:
+      measure_type: mean
+      estimate: 1.4
+      sd: 2.77
+      unit: points out of 9
+      model: Non-gifted students, both contrast conditions
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    source_quote: 'there was no significant difference in performance for non-gifted students (invention-first:
+      M = 1.32, SD = 2.69; example-first: M = 1.40, SD = 2.77)'
+    source_location: Results, Hypothesis 2
+  - id: calculation-instruction-by-contrast
+    sample:
+      value: 199
+      unit: participants
+    comparison_ref: high-vs-low-contrast
+    outcome:
+      construct: Procedural knowledge of the ratio formula
+      source_language: calculation
+      measure: Two calculation questions solved with a formula and given values
+      scale: 0 to 2 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Post-instruction stage, after the consolidation handout; the article gives no interval
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.026
+      statistic: F(1, 199) = 5.09
+      p_value: '.025'
+      model: 2 (invention-first vs example-first) x 2 (high vs low contrast materials) x 2 (gifted
+        vs non-gifted) univariate ANOVA
+      descriptives: 'Invention-first: high contrast 1.23 (SD .82), low contrast .98 (SD .71); example-first:
+        high .93 (SD .81), low 1.04 (SD .76)'
+      note: No main effect of contrast materials was identified on the learning outcomes; the article
+        prints no statistics for it. The low contrast invention-first group may have lacked some of
+        the information needed to solve the task.
+    moderators:
+      reported:
+        - variable: instruction (invention-first or example-first)
+          relationship: High contrast materials helped calculation only when students invented first.
+          source_quote: students in the invention-first condition performed better on the calculation
+            task when they were exposed to high contrast materi- als (M = 1.23, SD = .82) in comparison
+            to low contrast materials (M = .98, SD = .71
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: a significant instruction by contrast interaction was found for calculation performance
+      (F (1, 199) = 5.09, p = .025, η2 p = .026; Hypothesis 4c)
+    source_location: Results, univariate analyses
+  - id: knowledge-gaps-instruction
+    sample:
+      value: 199
+      unit: participants
+    comparison_ref: invention-first-vs-example-first
+    outcome:
+      construct: Awareness of knowledge gaps
+      source_language: perceived knowledge gaps
+      measure: Questionnaire scale, alpha .80 in this sample
+      scale: 7-point scale, 1 (not at all true of me) to 7 (very true of me)
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: End of the pre-instruction stage, straight after the 15-minute invention or worked-example
+        task
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.017
+      statistic: F(1, 199) = 3.273
+      p_value: '.072'
+      model: 2 (invention-first vs example-first) x 2 (high vs low contrast materials) x 2 (gifted
+        vs non-gifted) univariate ANOVA
+      descriptives: 'Totals in Table 7: inventing 4.26 (SD 1.63), worked example 3.87 (SD 1.49)'
+      interpretation: Not significant.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: did not find a significant main effect of instruction (F (1, 199) = 3.273, p = .072,
+      η2 p = .017; Hypothesis 3a)
+    source_location: Results, univariate analyses
+  - id: extraneous-load-instruction
+    sample:
+      value: 199
+      unit: participants
+    comparison_ref: invention-first-vs-example-first
+    outcome:
+      construct: Extraneous cognitive load
+      source_language: extraneous cognitive load
+      measure: Questionnaire scale, alpha .72 in this sample
+      scale: 7-point scale, 1 (not at all true of me) to 7 (very true of me)
+      direction: lower-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: End of the pre-instruction stage, straight after the 15-minute invention or worked-example
+        task
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.01
+      statistic: F(1, 199) = 1.99
+      p_value: '.160'
+      model: 2 (invention-first vs example-first) x 2 (high vs low contrast materials) x 2 (gifted
+        vs non-gifted) univariate ANOVA
+      descriptives: 'Totals in Table 8: inventing 3.45 (SD 1.15), worked example 3.67 (SD 1.10)'
+      interpretation: Not significant.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: 'extraneous cognitive load (α = .72; instruction: F (1, 199) = 1.99, p = .160, η2
+      p = .010;'
+    source_location: Results, univariate analyses
+  - id: self-efficacy-instruction
+    sample:
+      value: 199
+      unit: participants
+    comparison_ref: invention-first-vs-example-first
+    outcome:
+      construct: Self-efficacy for the task
+      source_language: self-efficacy
+      measure: Questionnaire scale, alpha .92 in this sample
+      scale: 7-point scale, 1 (not at all true of me) to 7 (very true of me)
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: End of the pre-instruction stage, straight after the 15-minute invention or worked-example
+        task
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.02
+      statistic: F(1, 199) = 3.91
+      p_value: '.049'
+      model: 2 (invention-first vs example-first) x 2 (high vs low contrast materials) x 2 (gifted
+        vs non-gifted) univariate ANOVA
+      descriptives: 'Totals in Table 10: inventing 3.17 (SD 1.77), worked example 3.58 (SD 1.52)'
+      interpretation: Favours the example-first condition. The abstract and discussion nonetheless
+        say instruction had no significant effect on the non-performance variables.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    source_quote: a significant main effect of instruction (F (1, 199) = 3.91, p = .049, η2 p = .020)
+      was found favouring the example-first condition
+    source_location: Results, univariate analyses
+
+not_yet_extracted:
+  - 'Main effect of giftedness on all outcomes together: Wilks lambda .822, partial eta squared .178.'
+  - Contrast effect on perceived knowledge gaps (partial eta squared .035, more gaps with low contrast)
+    and the instruction by contrast interaction on deep feature recall (.021).
+  - Gifted-only near transfer effect (partial eta squared .037, p = .061) and the gifted-only instruction
+    by contrast interaction on calculation (.075).
+  - Curiosity (no effect of instruction, p = .579) and surface feature recall.

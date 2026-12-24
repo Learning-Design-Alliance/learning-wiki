@@ -1,0 +1,790 @@
+# Beal, Kinnear, Anderson, Martin, Wamboldt & Hooper (2017): a systematic review
+# and meta-analysis of randomised trials of simulation for teaching critical care
+# medicine to medical students.
+#
+# Read from the accepted manuscript in the University of East Anglia repository.
+# Its line numbers run into the text at line ends, so the quotes skip over them
+# with " ... ". Tables 1 to 3 and the forest plots are not in the text, only their
+# captions; the numbers of studies behind the skill and knowledge subgroups are
+# therefore marked unreported here, and may be in Table 2.
+#
+# Trials the review reports but left out of its pools (medians only, or unclear
+# numbers) are recorded as their own observations, because they point the other way.
+
+schema_version: 2
+
+study:
+  key: beal-2017
+  citation: 'Beal, M. D., Kinnear, J., Anderson, C. R., Martin, T. D., Wamboldt, R., & Hooper, L.
+    (2017). The effectiveness of medical simulation in teaching medical students critical care medicine:
+    A systematic review and meta-analysis. Simulation in Healthcare, 12(2), 104–116.'
+  doi: 10.1097/sih.0000000000000189
+  design:
+    family: meta-analysis
+    design_detail: Systematic review and random-effects meta-analysis of randomised controlled trials
+      comparing simulation with other teaching, no teaching, or another type of simulation.
+    preregistration:
+      status: preregistered
+      registry: PROSPERO
+      id: CRD42013005105
+      source_quote: published on the PROSPERO database (CRD42013005105)
+  synthesis:
+    model: Inverse-variance random-effects meta-analysis (DerSimonian and Laird), Review Manager
+      5.2
+    heterogeneity_statistic: I2
+    heterogeneity_thresholds: I2 above 75% taken as considerable inconsistency
+    quality_tool: 'Cochrane risk of bias tool: high in seven studies, unclear in 15'
+    certainty_framework: GRADE
+    search:
+      databases:
+        - AMED
+        - EMBASE
+        - MEDLINE
+        - ERIC
+        - British Education Index
+        - Australian Education Index
+      date_range: Up to July 2013, plus reference lists and citations of included studies
+      records_included: 22
+    inclusion:
+      - Randomised controlled trials with medical students
+      - Teaching in critical care, intensive care, anaesthetics, emergency medicine, trauma or pre-hospital
+        care
+      - 'Simulation-based teaching: mannequins, standardised patients, screen-based simulators or
+        cadavers'
+      - Knowledge or skill-based performance in the care of a critically ill patient
+      - 'Comparator: another type of simulation, another teaching method, or no teaching'
+    exclusion:
+      - Participants already graduated from medical school or other health professionals
+      - Non-randomised designs
+      - Non-acute specialities
+    data_handling:
+      - Screening and data extraction in duplicate
+      - One outcome per study chosen by a pre-set hierarchy, set by an author blinded to the data
+      - Two intervention arms combined into one for the main analysis; missing standard deviations
+        imputed from p-values or confidence intervals
+    attempted_but_precluded:
+      - analysis: Funnel plot assessment of small-study bias
+        reason: All studies were small and grouped together on the plot, which the authors say made
+          it ineffective
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-author-manuscript
+  verification: unverified
+
+appears_in:
+  - claim: high-authenticity-simulations-higher-effects
+    bearing: supports
+    anchor: beal-et-al-2017
+  - claim: simulation-based-education-improves-outcomes
+    bearing: supports
+    anchor: beal-et-al-2017
+
+evidence_base:
+  unit: studies
+  size:
+    value: 22
+    unit: studies
+  additional_sizes:
+    - value: 1325
+      unit: participants
+      note: medical students across the 22 trials; 28 to 144 per study, median 45
+  population:
+    description: Medical students in their second year and above, mainly at European or North American
+      medical schools.
+    age_or_stage: Undergraduate medical students, second year onwards; no ages printed.
+    age: unreported
+  context:
+    setting: Medical school teaching of critical care medicine; median intervention session 2 hours
+      (range 5 minutes to 3 days)
+  variation:
+    - dimension: Type of simulation (a study may use several)
+      distribution: high fidelity 15 studies, low fidelity 5, screen-based 3, standardised patients
+        2, voice advisory mannequin 1
+    - dimension: Follow-up
+      distribution: 19 studies assessed within one week; three followed participants up after three
+        months
+    - dimension: Outcome type
+      distribution: 11 studies used knowledge assessments, 15 skill or performance measures; none
+        measured transfer to clinical practice or patient benefit
+  arms:
+    - id: simulation
+      description: Simulation-based teaching of any included type.
+      elements:
+        - term: simulation based teaching
+          anchors:
+            - elements/simulation
+    - id: high-fidelity
+      description: Teaching with high fidelity patient simulators.
+    - id: low-fidelity
+      description: Teaching with low fidelity simulators.
+    - id: standardised-patients
+      description: Teaching with standardised patients.
+    - id: screen-based
+      description: Teaching with screen-based computer simulators.
+    - id: other-teaching
+      description: 'Other teaching: problem-based learning, case-based discussion, guided self-study,
+        lecture, video, seminar or clinical shadowing.'
+    - id: no-teaching
+      description: No teaching.
+
+comparisons:
+  - id: sim-vs-teaching
+    kind: between-groups
+    index_arm: simulation
+    reference_arm: other-teaching
+    description: Simulation against other teaching, students randomised.
+  - id: sim-vs-none
+    kind: between-groups
+    index_arm: simulation
+    reference_arm: no-teaching
+    description: Simulation against no teaching.
+  - id: high-vs-low
+    kind: between-groups
+    index_arm: high-fidelity
+    reference_arm: low-fidelity
+    description: Trials directly comparing high with low fidelity simulation.
+  - id: high-vs-sp
+    kind: between-groups
+    index_arm: high-fidelity
+    reference_arm: standardised-patients
+    description: One trial comparing high fidelity simulation with standardised patients.
+  - id: low-vs-screen
+    kind: between-groups
+    index_arm: low-fidelity
+    reference_arm: screen-based
+    description: One trial comparing low fidelity simulation with screen-based simulators.
+  - id: high-vs-teaching
+    kind: between-groups
+    index_arm: high-fidelity
+    reference_arm: other-teaching
+    description: Subgroup of trials using high fidelity simulators against other teaching.
+  - id: screen-vs-teaching
+    kind: between-groups
+    index_arm: screen-based
+    reference_arm: other-teaching
+    description: Subgroup of trials using screen-based simulators against other teaching.
+  - id: low-vs-teaching
+    kind: between-groups
+    index_arm: low-fidelity
+    reference_arm: other-teaching
+    description: Subgroup of trials using low fidelity simulators against other teaching.
+  - id: sp-vs-teaching
+    kind: between-groups
+    index_arm: standardised-patients
+    reference_arm: other-teaching
+    description: One trial using standardised patients against other teaching.
+
+observations:
+
+  - id: simulation-vs-other-teaching
+    sample:
+      value: 1000
+      unit: participants
+    comparison_ref: sim-vs-teaching
+    outcome:
+      construct: Knowledge or skill in critical care medicine
+      source_language: knowledge- or skill-based performance measures after the teaching session
+      measure: 'One outcome per study, chosen by a hierarchy set blind to the data: performance measures
+        (OSCE, checklists, time to action) or knowledge tests (MCQ, SAQ, SBA)'
+      scale: standardized mean difference (Hedges g); positive favours simulation
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the teaching; 19 of the 22 included studies assessed within one week
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.84
+      ci_lower: 0.43
+      ci_upper: 1.24
+      interval_type: confidence
+      p_value: <0.001
+      statistic: Z = 4.02
+      k:
+        value: 15
+        unit: studies
+      heterogeneity:
+        statistic: I2
+        value: 89
+        unit: '%'
+        interpretation: Considerable (above the 75% threshold the review uses)
+      certainty:
+        rating: moderate
+        framework: GRADE
+      publication_bias:
+        method: Funnel plot
+        finding: 'Some suggestion of asymmetry: smaller, high-risk studies were more positive; the
+          plot was symmetrical without the high-risk studies. All studies were small, which the authors
+          say makes the plot ineffective for small-study bias'
+      model: Inverse-variance random effects (DerSimonian and Laird), Review Manager 5.2
+      interpretation: Described by the authors as large; GRADE downgraded twice (risk of bias, inconsistency)
+        and upgraded once (size)
+      note: Remained significant when studies at high risk of bias, with imputed SDs, industry funded
+        or of crossover design were excluded.
+    moderators:
+      reported:
+        - variable: Type of outcome
+          relationship: Effective on performance outcomes, no evidence of effect on knowledge outcomes
+          source_quote: shows that simulation was effective in performance ... based outcomes but
+            no evidence in knowledge based outcomes
+        - variable: Time to outcome assessment
+          relationship: More effective when assessed within 72 hours
+          source_quote: shows that simulation was more effective ... when assessed at less than 72
+            hours
+        - variable: Duration of simulation
+          relationship: More effective when used for over 8 hours
+          source_quote: simulation was more effective when used for over 8 hours
+        - variable: Year of study
+          relationship: Effective beyond year four of medical school, no evidence before
+          source_quote: shows that simulation was effective beyond year four ... of medical school,
+            but no evidence prior to this
+        - variable: Type of control group
+          relationship: More effective than dependent and independent teaching techniques; no significant
+            effect against self-study
+          source_quote: shows that simulation was more effective than ... dependent and independent
+            teaching techniques, but no significant effect compared to self- ... study
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: the 15 remaining studies (1000 participants) were included in the analyses. ...
+      effect size of 0.84 (95% CI = 0.43 to 1.24; p=<0.001; Z=4.02, I2=89%)
+    source_location: Results, Is simulation effective compared to other teaching methods?, p. 11
+
+  - id: simulation-skill
+    comparison_ref: sim-vs-teaching
+    outcome:
+      construct: Clinical skill in critical care medicine
+      source_language: skill acquisition
+      measure: 'Skill- and performance-based measures: OSCE scores, simulation checklists, time to
+        action (Kirkpatrick level 2b)'
+      scale: standardized mean difference (Hedges g); positive favours simulation
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the teaching; 19 of the 22 included studies assessed within one week
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 1.01
+      ci_lower: 0.49
+      ci_upper: 1.53
+      interval_type: confidence
+      model: Inverse-variance random effects (DerSimonian and Laird), Review Manager 5.2
+      note: Subgroup of the simulation versus other teaching analysis; the number of studies is in
+        Table 2, which the text read does not contain.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: unreported
+    source_quote: acquisition (SMD 1.01, 95% CI 0.49 to 1.53)
+    source_location: Summary, p. 2
+
+  - id: simulation-knowledge
+    comparison_ref: sim-vs-teaching
+    outcome:
+      construct: Knowledge of critical care medicine
+      source_language: knowledge acquisition
+      measure: 'Knowledge tests: multiple choice, short answer and single best answer questions (Kirkpatrick
+        level 2a)'
+      scale: standardized mean difference (Hedges g); positive favours simulation
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the teaching; 19 of the 22 included studies assessed within one week
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.41
+      ci_lower: -0.09
+      ci_upper: 0.91
+      interval_type: confidence
+      model: Inverse-variance random effects (DerSimonian and Laird), Review Manager 5.2
+      interpretation: No better than other teaching; the authors state power above 0.99 for this
+        comparison
+      note: Subgroup of the simulation versus other teaching analysis; the number of studies is in
+        Table 2, which the text read does not contain.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: unreported
+    source_quote: knowledge acquisition (SMD 0.41, 95% CI -0.09 to 0.91)
+    source_location: Summary, p. 2
+
+  - id: simulation-vs-no-teaching
+    sample:
+      value: 78
+      unit: participants
+    comparison_ref: sim-vs-none
+    outcome:
+      construct: Knowledge or skill in critical care medicine
+      source_language: knowledge- or skill-based performance measures after the teaching session
+      measure: 'One outcome per study, chosen by a hierarchy set blind to the data: performance measures
+        (OSCE, checklists, time to action) or knowledge tests (MCQ, SAQ, SBA)'
+      scale: standardized mean difference (Hedges g); positive favours simulation
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the teaching; 19 of the 22 included studies assessed within one week
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 3.41
+      ci_lower: -2.57
+      ci_upper: 9.4
+      interval_type: confidence
+      p_value: '0.26'
+      statistic: Z = 1.12
+      k:
+        value: 2
+        unit: studies
+      heterogeneity:
+        statistic: I2
+        value: 98
+        unit: '%'
+        interpretation: Considerable (above the 75% threshold the review uses)
+      model: Inverse-variance random effects (DerSimonian and Laird), Review Manager 5.2
+      interpretation: Not significant; one trial showed a large effect, the other none
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Two studies (78 participants) compared simulation to no teaching. The effect size
+      was 3.41 ... (95% CI = -2.57 to 9.40; p=0.26, Z=1.12)
+    source_location: Results, p. 12
+
+  - id: high-vs-low-fidelity
+    sample:
+      value: 130
+      unit: participants
+    comparison_ref: high-vs-low
+    outcome:
+      construct: Knowledge or skill in critical care medicine
+      source_language: knowledge- or skill-based performance measures after the teaching session
+      measure: 'One outcome per study, chosen by a hierarchy set blind to the data: performance measures
+        (OSCE, checklists, time to action) or knowledge tests (MCQ, SAQ, SBA)'
+      scale: standardized mean difference (Hedges g); positive favours high fidelity
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the teaching; 19 of the 22 included studies assessed within one week
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 1.0
+      ci_lower: 0.63
+      ci_upper: 1.37
+      interval_type: confidence
+      p_value: <0.001
+      k:
+        value: 2
+        unit: studies
+      model: Inverse-variance random effects (DerSimonian and Laird), Review Manager 5.2
+      note: A third trial (43 participants) reported medians only and favoured low fidelity; see
+        high-vs-low-fidelity-medians.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: the remaining two studies (130 ... participants) that were included in meta-analysis
+      favoured high fidelity simulation, with an ... effect size of 1.00 (95% CI 0.63 to 1.37; p<0.001)
+    source_location: Results, Which type of simulation is most effective?, p. 13
+
+  - id: high-vs-low-fidelity-medians
+    sample:
+      value: 43
+      unit: participants
+    comparison_ref: high-vs-low
+    outcome:
+      construct: Knowledge or skill in critical care medicine
+      source_language: knowledge- or skill-based performance measures after the teaching session
+      measure: 'One outcome per study, chosen by a hierarchy set blind to the data: performance measures
+        (OSCE, checklists, time to action) or knowledge tests (MCQ, SAQ, SBA)'
+      scale: study score, median (interquartile range); scale not stated
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the teaching; 19 of the 22 included studies assessed within one week
+    result:
+      measure_type: other
+      p_value: '0.03'
+      descriptives: low fidelity median 29 (IQR 29 to 30); high fidelity median 26 (IQR 25 to 28)
+      interpretation: Favours low fidelity, against the two pooled trials
+      note: Single trial left out of the meta-analysis because it did not present means.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: partial
+    source_quote: favoured low fidelity simulation over high fidelity simulation, with a median (Interquartile
+      ... Range) of 29 (29 to 30) and 26 (25 to 28) respectively (p=0.03)
+    source_location: Results, Which type of simulation is most effective?, p. 13
+
+  - id: high-fidelity-vs-standardised-patients
+    sample:
+      value: 48
+      unit: participants
+    comparison_ref: high-vs-sp
+    outcome:
+      construct: Knowledge or skill in critical care medicine
+      source_language: knowledge- or skill-based performance measures after the teaching session
+      measure: 'One outcome per study, chosen by a hierarchy set blind to the data: performance measures
+        (OSCE, checklists, time to action) or knowledge tests (MCQ, SAQ, SBA)'
+      scale: standardized mean difference (Hedges g); the text does not say which side a positive
+        value favours
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the teaching; 19 of the 22 included studies assessed within one week
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.43
+      ci_lower: -0.14
+      ci_upper: 1.01
+      interval_type: confidence
+      p_value: '>0.05'
+      k:
+        value: 1
+        unit: studies
+      model: Single study, not pooled
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: compared high fidelity simulation with standardised patients and found no evidence
+      of a ... difference with an effect size of 0.43 (95% CI -0.14 to 1.01, p=>0.05)
+    source_location: Results, Which type of simulation is most effective?, p. 13
+
+  - id: low-fidelity-vs-screen
+    sample:
+      value: 28
+      unit: participants
+    comparison_ref: low-vs-screen
+    outcome:
+      construct: Knowledge or skill in critical care medicine
+      source_language: knowledge- or skill-based performance measures after the teaching session
+      measure: 'One outcome per study, chosen by a hierarchy set blind to the data: performance measures
+        (OSCE, checklists, time to action) or knowledge tests (MCQ, SAQ, SBA)'
+      scale: standardized mean difference (Hedges g); the text does not say which side a positive
+        value favours
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the teaching; 19 of the 22 included studies assessed within one week
+    result:
+      measure_type: standardized_mean_difference
+      estimate: -0.11
+      ci_lower: -0.85
+      ci_upper: 0.63
+      interval_type: confidence
+      p_value: '0.77'
+      k:
+        value: 1
+        unit: studies
+      model: Single study, not pooled
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: found no evidence of a difference, with an effect size of -0.11 (95% CI -0.85 to
+      0.63, p=0.77)
+    source_location: Results, Which type of simulation is most effective?, p. 13
+
+  - id: high-fidelity-vs-other-teaching
+    sample:
+      value: 797
+      unit: participants
+    comparison_ref: high-vs-teaching
+    outcome:
+      construct: Knowledge or skill in critical care medicine
+      source_language: knowledge- or skill-based performance measures after the teaching session
+      measure: 'One outcome per study, chosen by a hierarchy set blind to the data: performance measures
+        (OSCE, checklists, time to action) or knowledge tests (MCQ, SAQ, SBA)'
+      scale: standardized mean difference (Hedges g); positive favours simulation
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the teaching; 19 of the 22 included studies assessed within one week
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.9
+      ci_lower: 0.48
+      ci_upper: 1.31
+      interval_type: confidence
+      p_value: <0.001
+      statistic: Z = 4.25
+      k:
+        value: 12
+        unit: studies
+      heterogeneity:
+        statistic: I2
+        value: 86
+        unit: '%'
+        interpretation: Considerable (above the 75% threshold the review uses)
+      model: Inverse-variance random effects (DerSimonian and Laird), Review Manager 5.2
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Twelve studies (797 participants) ... reported the use of high fidelity patient
+      simulators [effect size 0.90 (95% CI 0.48 to 1.31
+    source_location: Results, Which type of simulation is most effective?, p. 13
+
+  - id: screen-vs-other-teaching
+    sample:
+      value: 121
+      unit: participants
+    comparison_ref: screen-vs-teaching
+    outcome:
+      construct: Knowledge or skill in critical care medicine
+      source_language: knowledge- or skill-based performance measures after the teaching session
+      measure: 'One outcome per study, chosen by a hierarchy set blind to the data: performance measures
+        (OSCE, checklists, time to action) or knowledge tests (MCQ, SAQ, SBA)'
+      scale: standardized mean difference (Hedges g); positive favours simulation
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the teaching; 19 of the 22 included studies assessed within one week
+    result:
+      measure_type: standardized_mean_difference
+      estimate: -0.07
+      ci_lower: -1.17
+      ci_upper: 1.04
+      interval_type: confidence
+      p_value: '0.91'
+      statistic: Z = 0.12
+      k:
+        value: 2
+        unit: studies
+      model: Inverse-variance random effects (DerSimonian and Laird), Review Manager 5.2
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: reported the use of screen-based computer simulators, with no evidence of an ...
+      effect [effect size -0.07 (-1.17 to 1.04; p=0.91; Z=0.12)]
+    source_location: Results, Which type of simulation is most effective?, p. 13
+
+  - id: low-fidelity-vs-other-teaching
+    sample:
+      value: 87
+      unit: participants
+    comparison_ref: low-vs-teaching
+    outcome:
+      construct: Knowledge or skill in critical care medicine
+      source_language: knowledge- or skill-based performance measures after the teaching session
+      measure: 'One outcome per study, chosen by a hierarchy set blind to the data: performance measures
+        (OSCE, checklists, time to action) or knowledge tests (MCQ, SAQ, SBA)'
+      scale: standardized mean difference (Hedges g); positive favours simulation
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the teaching; 19 of the 22 included studies assessed within one week
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 1.39
+      ci_lower: -0.95
+      ci_upper: 3.74
+      interval_type: confidence
+      p_value: '0.24'
+      statistic: Z = 1.17
+      k:
+        value: 2
+        unit: studies
+      model: Inverse-variance random effects (DerSimonian and Laird), Review Manager 5.2
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: the use of low fidelity simulators, with no evidence of an effect [effect size
+      1.39 (-0.95 to 3.74
+    source_location: Results, Which type of simulation is most effective?, p. 13
+
+  - id: standardised-patients-vs-other-teaching
+    sample:
+      value: 46
+      unit: participants
+    comparison_ref: sp-vs-teaching
+    outcome:
+      construct: Knowledge or skill in critical care medicine
+      source_language: knowledge- or skill-based performance measures after the teaching session
+      measure: 'One outcome per study, chosen by a hierarchy set blind to the data: performance measures
+        (OSCE, checklists, time to action) or knowledge tests (MCQ, SAQ, SBA)'
+      scale: standardized mean difference (Hedges g); positive favours simulation
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the teaching; 19 of the 22 included studies assessed within one week
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 1.94
+      ci_lower: 1.23
+      ci_upper: 2.65
+      interval_type: confidence
+      p_value: <0.001
+      statistic: Z = 5.34
+      k:
+        value: 1
+        unit: studies
+      model: Single study, not pooled
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: One study (46 participants) reported the use of standardised patients [effect ...
+      size 1.94 (95% CI 1.23 to 2.65; p<0.001; Z=5.34)]
+    source_location: Results, Which type of simulation is most effective?, p. 13
+
+  - id: unpooled-study-unclear-n
+    comparison_ref: sim-vs-teaching
+    outcome:
+      construct: Knowledge or skill in critical care medicine
+      source_language: knowledge- or skill-based performance measures after the teaching session
+      measure: 'One outcome per study, chosen by a hierarchy set blind to the data: performance measures
+        (OSCE, checklists, time to action) or knowledge tests (MCQ, SAQ, SBA)'
+      scale: standardized mean difference (Hedges g); positive favours simulation
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the teaching; 19 of the 22 included studies assessed within one week
+    result:
+      measure_type: standardized_mean_difference
+      estimate: -0.13
+      ci_lower: -0.72
+      ci_upper: 0.47
+      interval_type: confidence
+      p_value: '0.47'
+      k:
+        value: 1
+        unit: studies
+      model: Single study, not pooled
+      note: Left out of the pooled estimate because its participant numbers were unclear.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: evidence of improved effectiveness of simulation over other teaching methods; SMD
+      -0.13 ... (95% CI -0.72 to 0.47; p=0.47)
+    source_location: Results, Is simulation effective compared to other teaching methods?, p. 11
+
+  - id: unpooled-study-medians
+    comparison_ref: sim-vs-teaching
+    outcome:
+      construct: Knowledge or skill in critical care medicine
+      source_language: knowledge- or skill-based performance measures after the teaching session
+      measure: 'One outcome per study, chosen by a hierarchy set blind to the data: performance measures
+        (OSCE, checklists, time to action) or knowledge tests (MCQ, SAQ, SBA)'
+      scale: 0 to 50, medians
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the teaching; 19 of the 22 included studies assessed within one week
+    result:
+      measure_type: other
+      p_value: '0.263'
+      descriptives: medians 37 (simulation) vs 38 (other teaching)
+      interpretation: No evidence that simulation was more effective
+      note: Left out of the pooled estimate because only medians were reported.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: partial
+    source_quote: effectiveness of simulation over other teaching methods; medians 37 vs. 38 (Scale
+      0 to 50
+    source_location: Results, Is simulation effective compared to other teaching methods?, p. 11
+
+not_yet_extracted:
+  - 'Table 2: subgroup and sensitivity estimates (time to assessment, duration, year of study, control
+    type), not in the text read'
+  - Percentile gains derived from z-scores (e.g. 49.9 percentiles for the main effect)

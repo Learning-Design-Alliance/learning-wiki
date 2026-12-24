@@ -9,6 +9,26 @@
         [
           "strategy-instruction-improves-writing-quality",
           "~"
+        ],
+        [
+          "self-talk-improves-golf-putting-novices",
+          "+"
+        ],
+        [
+          "self-talk-improves-tennis-strokes-rally",
+          "+"
+        ],
+        [
+          "effort-self-talk-main-effect-math-performance",
+          "+"
+        ],
+        [
+          "effort-self-talk-benefits-negative-competence-beliefs-math",
+          "~"
+        ],
+        [
+          "ability-self-talk-no-math-benefit",
+          "-"
         ]
       ]
     }

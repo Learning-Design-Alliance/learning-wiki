@@ -43,11 +43,12 @@ The classroom experiment found that the effect of practice schedules on learning
 
 ## Discussion
 
-
 ## Learner Variables
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [In one experiment, an exploratory correlation suggests that learners with lower prior knowledge benefit more from interleaved practice](prior-knowledge-moderates-interleaving.md) — the general claim this finding bears on, with the studies behind it
 - [The effect of practice schedules depends on the type of target knowledge, with increasingly interleaved practice most effective for area models.](schedule-effect-depends-target-knowledge.md) — related
 - [Instructional approach interacts with prior knowledge for lasting learning, with benefits concentrated among stronger students](aptitude-treatment-interaction-prior-knowledge-lasting-learning.md) — reports the opposite
 - [In the few studies that split by ability, learning techniques helped low-ability students and not high-ability students](learning-techniques-benefit-low-ability-not-high-ability-students.md) — related

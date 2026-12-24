@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Chess masters show a small recall advantage over novices even for random positions when studies are pooled
-description: Chess masters show a small recall advantage over novices even for random positions when studies are pooled
+title: "A computer model of chess memory (CHREST) showed a small but robust increase in recall of random chess positions as its chunks grew in number and size"
+description: "A computer model of chess memory (CHREST) showed a small but robust increase in recall of random chess positions as its chunks grew in number and size"
 id: chess-random-positions-masters-slight-advantage
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Chess masters show a small recall advantage over novices even for random positions when studies are pooled
+# A computer model of chess memory (CHREST) showed a small but robust increase in recall of random chess positions as its chunks grew in number and size
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q1`

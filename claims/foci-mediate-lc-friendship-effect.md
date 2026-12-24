@@ -62,8 +62,9 @@ Marginal-effect mediation tests across the ERGM series indicate "foci mediated a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Longer face-to-face contact at a scientific event is associated with a higher likelihood that a researcher names the other as a new potential collaboration partner](contact-duration-predicts-new-collaboration-partner-selection.md) — the general claim this finding bears on, with the studies behind it
 - [ERGMs show LC participants had higher odds of friendship overall and far higher odds of befriending other LC students](lc-ergm-base-friendship-odds.md) — related
 - [LC participation marginally increased friendship network size and significantly increased segmentation (share of friends in the LC) among first-year biological sciences majors](lc-size-composition-rd-effects.md) — related
 - [Cooperative learning is associated with greater peer acceptance and cross-group friendships and has been shown to reduce bullying and perceived stress among marginalized students](cooperative-learning-promotes-inclusion.md) — a broader claim this one bears on

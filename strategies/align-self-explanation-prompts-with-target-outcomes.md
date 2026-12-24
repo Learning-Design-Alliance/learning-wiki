@@ -45,7 +45,7 @@ The article recommends that educators prompt self-explanation of content known t
 
 - [Explaining one's own potentially incorrect ideas can reduce learning, while explaining known-correct content supports it](../claims/explaining-own-incorrect-ideas-reduces-learning.md) [+M]
 - [Explanation prompts direct attention to targeted information and can reduce attention to other important information](../claims/explanation-prompts-redirect-attention-with-hidden-costs.md) [~M]
-- [Self-explanation beats unguided studying for equal time, but instructional explanations, problem solving and retrieval practice can be equally or more effective](../claims/instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) [~M]
+- [Self-explanation prompts beat unguided studying for equal time, but show no overall advantage over instructional explanations and can be weaker than repeated testing](../claims/instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) [~M]
 - [Self-explanation promotes transfer of general patterns but can reduce recall of details and cause overgeneralization](../claims/self-explanation-improves-transfer-reduces-detail-recall.md) [~M]
 - [Students who self-explain worked examples learn more effectively than those who do not, and the quality of self-explanations relates to explaining deep structure](../claims/self-explanation-effect-worked-examples.md) [+W]
 

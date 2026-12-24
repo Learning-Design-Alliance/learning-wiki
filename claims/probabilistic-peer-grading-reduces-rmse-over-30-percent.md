@@ -44,8 +44,9 @@ Simulation-based evaluation on two Coursera HCI offerings (63,199 peer grades to
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Peer marks and grades show acceptably high reliability with teachers' marks in most comparison studies, but a substantial minority report low reliability](peer-assessment-adequate-reliability-most-studies.md) — the general claim this finding bears on, with the studies behind it
 - [In MOOC peer grading with four grades per submission, correcting for each grader's bias gave 95% of the gain in accuracy, and modelling grader reliability added little](grader-bias-estimation-dominates-accuracy-gains.md) — related
 - [Adding a MOOC student's bias and reliability as a peer grader to their assignment grade improved prediction of who would take part in the next assignment, from an AUC of 0.93 to 0.98](grader-bias-reliability-predict-future-participation.md) — related
 - [Consensus-based reviewer weighting reduces peer-grading errors and tolerates bias in noisy environments](consensus-weighting-improves-peer-grading-accuracy.md) — related

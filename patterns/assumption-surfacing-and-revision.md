@@ -14,7 +14,7 @@ grain_size: unit
 # Assumption Surfacing and Revision
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (15 for, 11 mixed, 2 against) · 26 studies (13 qualitative, 7 design, 3 causal, 2 theoretical, 1 associational), `q1`–`q3` · 2 of 26 report an effect size · 28 claims rest on one study
+> **Evidence** · 31 claims (18 for, 11 mixed, 2 against) · 31 studies (13 qualitative, 7 design, 4 causal, 3 theoretical, 2 quant-synthesis, 1 review, 1 associational), `q1`–`q4` · 4 of 31 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 
@@ -84,6 +84,14 @@ Ask for three facts when the brief omits them: **which assumptions are the targe
 | Time is one session only | Do phases 1 and 2 in the first part, phase 3 as an individual written statement, and defer the phase 4 artifact to a later session | untested proposal |
 | Stakes are high (graded unit) | Grade the quality of reasoning in the revision and the fit between statement and artifact, not the initial belief or whether it changed | untested proposal |
 | The goal is a `procedure` or `skill` with no belief at issue | Use another pattern; there are no assumptions to surface | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does conflict-based instruction improve conceptual learning more than standard exposition?* [Conflict-based instruction improves science conceptual learning, though staged contradictions helped only learners who reported being confused, and no study isolates disequilibrium as the mechanism](../claims/cognitive-disequilibrium-motivates-conceptual-change.md) [+M]
+- *Can a teaching programme aimed at beliefs about knowledge change those beliefs?* [Quasi-experimental and experimental interventions can positively change epistemic cognition, but the theory-of-change remains unidentified](../claims/interventions-change-epistemic-cognition.md) [+W]
+- *Does training that confronts people's assumptions about other groups change their bias and their behaviour?* [Experimental DEI interventions produce modest but statistically significant decreases in implicit and explicit bias and positive changes in behavior](../claims/dei-interventions-modest-significant-bias-reductions.md) [+M]
 
 ## Elements and limits
 

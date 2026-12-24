@@ -21,6 +21,10 @@
         [
           "cft-hypertext-design-more-perfect-scores",
           "~"
+        ],
+        [
+          "variation-theory-transfer-novel-issues",
+          "+"
         ]
       ]
     },
@@ -58,6 +62,246 @@
         ],
         [
           "diverse-explanations-no-perceived-information-overload",
+          "+"
+        ],
+        [
+          "multiple-representations-improve-conceptual-understanding",
+          "+"
+        ],
+        [
+          "mgr-condition-delayed-posttest-association",
+          "+"
+        ],
+        [
+          "competence-moderates-diverse-representation-benefit",
+          "~"
+        ],
+        [
+          "redundant-mer-no-posttest-accuracy-gain",
+          "-"
+        ],
+        [
+          "mer-benefits-depend-on-instructional-support",
+          "~"
+        ],
+        [
+          "more-than-two-representations-negative-effects-low-prior-knowledge",
+          "-"
+        ],
+        [
+          "cost-of-multiple-concrete-representations",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "comparing-contrasting-cases-improves-learning",
+      "question": "Does comparing analogous cases improve transfer more than studying cases one at a time?",
+      "members": [
+        [
+          "cognitive-flexibility-theory-multiple-cases",
+          "~"
+        ],
+        [
+          "method-approach-effect-sizes-vary-analogy-largest",
+          "+"
+        ],
+        [
+          "encoding-variability-decontextualization-transfer",
+          "+"
+        ],
+        [
+          "multiple-examples-per-problem-type",
+          "+"
+        ],
+        [
+          "example-variability-interaction-with-cognitive-load",
+          "~"
+        ],
+        [
+          "comparison-beats-separate-case-study",
+          "+"
+        ],
+        [
+          "schema-induction-facilitates-remote-transfer",
+          "+"
+        ],
+        [
+          "schema-aids-beneficial-with-two-analogs",
+          "+"
+        ],
+        [
+          "comparison-support-dose-response-transfer",
+          "+"
+        ],
+        [
+          "two-models-comparison-far-across-domain-transfer",
+          "+"
+        ],
+        [
+          "self-explanation-analogy-conceptual-gains-classroom-physics",
+          "~"
+        ],
+        [
+          "joint-presentation-alone-partial-effect",
+          "~"
+        ],
+        [
+          "mixed-problem-solving-transfer-worked-example-conditions",
+          "~"
+        ],
+        [
+          "unguided-contrasting-cases-no-learning-effect",
+          "-"
+        ],
+        [
+          "case-comparisons-higher-learning-gain-low-prior-knowledge",
+          "~"
+        ],
+        [
+          "comparison-no-procedural-knowledge-gain-estimation",
+          "-"
+        ],
+        [
+          "simultaneous-improves-interleaved-low-similarity",
+          "~"
+        ],
+        [
+          "contrasting-cases-alone-no-fraction-division-benefit",
+          "-"
+        ],
+        [
+          "comparison-greater-flexibility-estimation",
+          "+"
+        ],
+        [
+          "general-rule-beats-case-by-case-magnitude-midtest",
+          "~"
+        ],
+        [
+          "gr-advantage-persists-after-direct-instruction",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "encoding-variability-decontextualization-transfer",
+      "question": "Does learning across varied contexts or varied tasks of a type, rather than repeating one, produce transfer to new cases?",
+      "members": [
+        [
+          "comparing-contrasting-cases-improves-learning",
+          "+"
+        ],
+        [
+          "cognitive-flexibility-theory-multiple-cases",
+          "+"
+        ],
+        [
+          "task-variety-enables-transfer-same-task-type",
+          "+"
+        ],
+        [
+          "multiple-contexts-generalization-transfer",
+          "+"
+        ],
+        [
+          "task-repetition-fluency-complexity-same-task-only",
+          "+"
+        ],
+        [
+          "interleaving-transfer-benefit-meta-analysis",
+          "+"
+        ],
+        [
+          "example-variability-interaction-with-cognitive-load",
+          "~"
+        ],
+        [
+          "variability-effect-format-interaction",
+          "~"
+        ],
+        [
+          "environmental-context-variability-improves-recall",
+          "+"
+        ],
+        [
+          "variable-practice-higher-transfer-procedural-task",
+          "+"
+        ],
+        [
+          "variable-practice-learning-performance-dissociation",
+          "+"
+        ],
+        [
+          "high-variability-germane-load-post-hoc",
+          "+"
+        ],
+        [
+          "learning-conditions-that-promote-transfer",
+          "+"
+        ],
+        [
+          "variability-no-main-effect-on-generalization",
+          "-"
+        ],
+        [
+          "unique-questions-better-generalization-than-repeated",
+          "+"
+        ],
+        [
+          "structure-emphasizing-cover-stories-categorization",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "alternative-strategies-most-effective-for-procedural-flexibility",
+      "question": "Does working with several solution methods make students more flexible and accurate in mathematics?",
+      "members": [
+        [
+          "comparison-greater-flexibility-estimation",
+          "+"
+        ],
+        [
+          "comparison-no-procedural-knowledge-gain-estimation",
+          "~"
+        ],
+        [
+          "strategy-teaching-increases-strategy-use-reduces-errors",
+          "~"
+        ],
+        [
+          "comparing-contrasting-cases-improves-learning",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "mer-benefits-depend-on-instructional-support",
+      "question": "Do learners need help connecting several representations before the extra ones pay off?",
+      "members": [
+        [
+          "explicit-comparison-questions-link-representations",
+          "+"
+        ],
+        [
+          "sense-making-support-first-prerequisite",
+          "~"
+        ],
+        [
+          "connections-only-when-prompted",
+          "+"
+        ],
+        [
+          "students-need-prompting-connect-mers",
+          "+"
+        ],
+        [
+          "multiple-graphical-representations-benefit-with-self-explanation-prompts",
+          "+"
+        ],
+        [
+          "active-integration-improves-learning-exp2",
           "+"
         ]
       ]

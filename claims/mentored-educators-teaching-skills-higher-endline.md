@@ -43,8 +43,9 @@ Structured direct observation of teaching sessions at baseline and endline in bo
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher coaching programs improve teachers' instructional practice by a pooled 0.49 SD across 43 causal studies](coaching-pooled-instruction-effect-0-49-sd.md) — the general claim this finding bears on, with the studies behind it
 - [Final-year midwifery students taught by trained and mentored educators scored significantly higher in EmONC knowledge than students taught by trained-only educators](mentored-educators-students-emonc-knowledge-higher.md) — related
 - [Endline skill scores for managing a non-breathing baby were 2.89 points higher in the intervention arm, the largest between-arm difference among the skill subtests](eenc-non-breathing-baby-skill-2-89-points-higher.md) — a narrower finding that bears on this claim
 - [Providers completed about two self-practise sessions per month over three months, fewer than the expected fortnightly schedule, with a median of 30 minutes spent practising](eenc-self-practise-two-sessions-per-month-fidelity.md) — related

@@ -61,6 +61,8 @@ Problems in the article itself, found on checking this page against it: The text
 
 ## Related Claims
 
+- [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](pbl-overall-effect-modest-large-heterogeneity.md) — the general claim this finding bears on, with the studies behind it
+
 - [Network constraint predicted physics grades positively in Traditional and Treatment sections but negatively in the Mixed section](constraint-section-interaction-physics-grades.md) — related
 - [Treatment-group students were almost twice as likely as control students to earn a B- or better on the final exam](treatment-nearly-twice-likely-b-or-better.md) — related
 - [A participatory teaching strategy combined with ill-structured problems predicts higher classroom network connectivity (betweenness centrality) than a lecture-based strategy with well-structured problems](participatory-strategy-ill-structured-problems-higher-betweenness.md) — related

@@ -72,7 +72,7 @@ Same matched two-semester comparison on the SRBCI: the CURE group's larger Pre-t
 - [E-EDAT experimental design improvements were significantly greater for CURE students in Fall 2017 and the combined semesters but not in Spring 2018](cure-eedat-experimental-design-gains.md) — related
 - [Most students in CURE laboratory sections met course learning objectives for experimental design and statistical reasoning on lab reports and exams](cure-lab-report-exam-proficiency.md) — related
 - [CURE students reported greater Pre-to-Post gains in research confidence across 14 skills than matched traditional students](cure-research-confidence-gains.md) — related
-- [Content knowledge increased significantly across the semester in both classroom types, with the Traditional section showing greater gains](content-knowledge-gains-both-sections.md) — related
+- [Content knowledge rose significantly across the semester in both a traditional and a SCALE-UP active-learning classroom, with no significant difference in gains between them](content-knowledge-gains-both-sections.md) — related
 - [In end-of-semester reflections, CURE students reported increased understanding of the process of science, named statistics, lab reports, and designing experiments as difficult, and expressed more positive views of labs than traditional students](cure-reflections-engagement-difficulty.md) — related
 - [Students in the Pathways over Time CURE showed large content-knowledge gains (d = 1.85) over the semester.](pathways-over-time-content-knowledge-gain.md) — related
 - [Within both lab conditions, scores rose from pre-test to post-test on all five constructs, with the largest Cohen's d for self-efficacy (d > 0.8)](prepost-gains-all-constructs-both-labs.md) — related

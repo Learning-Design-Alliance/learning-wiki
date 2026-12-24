@@ -107,6 +107,8 @@ In three Dutch schools, 132 pupils (average age 10.6 years) were randomly assign
 The three parts of this claim do not have equal support. Signalling has independent support as a small average gain (Xie et al., 2017). For integrated pictures and words, Beege et al. (2019) found no reliable gain over a separated layout and the best transfer at a medium distance. For pedagogical agents, Xu et al. (2026) found no reliable gain with a short video and an agent that did not gesture; the overview by Oxman et al. (2024) credits agents overall as well as gesturing and emotion in agents, which this study did not test.
 
 ## Related Claims
+
+- [Split Attention Effect Degrades Learning](split-attention-effect-degrades-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Specific pointing by pedagogical agents was more effective than nonspecific pointing, which beat non-pointing gestures (review attributes this to Li et al., 2019)](specific-pointing-signaling-more-effective.md) — a narrower finding that bears on this claim
 - [Pointing and tracing gestures improved retention and comprehension over no gesturing (review attributes this to Macken & Ginns, 2014)](pointing-tracing-gestures-improve-retention-comprehension.md) — a narrower finding that bears on this claim
 - [APA presentations tend to overload the visual channel, especially with high element interactivity content](apa-visual-channel-overload.md) — related
@@ -116,4 +118,4 @@ The three parts of this claim do not have equal support. Signalling has independ
 - [Mimicking tracing and pointing gestures on a touchscreen during timed multimedia worked examples hindered adolescent learners' geometry learning](touchscreen-tracing-hinders-timed-worked-examples.md) — reports the opposite
 - [A 2024 vendor white paper cites research that avatars provide social presence and that realistic avatars in intelligent tutoring systems can increase student-tutor engagement](avatar-social-presence-increases-tutor-engagement.md) — related
 - [Embedding a parsimonious non-interactive animated pedagogical agent in an instructional video does not significantly improve primary school pupils' retention or transfer performance](pa-no-learning-effect-primary.md) — reports the opposite
-- [Signaling Improves Learning](signaling-improves-learning.md) — the general claim for signalling, with further syntheses
+- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](signaling-improves-learning.md) — the general claim for signalling, with further syntheses

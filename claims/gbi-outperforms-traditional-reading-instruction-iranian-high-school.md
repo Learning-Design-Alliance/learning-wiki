@@ -45,6 +45,8 @@ Quasi-experimental comparison of 40 experimental and 40 control participants aft
 Problems in the article itself, found on checking this page against it: Table 4 prints a mean paired difference of -1.53750 with a 95% interval of -20.99 to -9.75; the means (52.12, 67.50) give -15.375, so this looks like a misplaced decimal. The text also reports the posttest significance as .000 where Table 6 prints .027.
 
 ## Related Claims
+
+- [Prior studies report positive relationships between genre awareness or genre-based instruction and reading comprehension](prior-gbi-reading-studies-positive-findings.md) — the general claim this finding bears on, with the studies behind it
 - [Instruction through Telegram groups produces significantly higher intermediate EFL reading comprehension post-test scores than traditional classroom instruction](telegram-group-instruction-improves-reading-comprehension-posttest.md) — related
 - [Teacher-student interactive semantic mapping produced higher EFL reading comprehension posttest scores than teacher-initiated and student-mediated semantic mapping](interactive-semantic-mapping-outperforms-teacher-initiated-and-student-mediated.md) — related
 - [Telegram-group instruction yields significantly larger reading comprehension gain scores than traditional classroom instruction, with a printed effect size of .50](telegram-group-instruction-larger-reading-gain-scores.md) — related

@@ -43,8 +43,9 @@ After feedback, the effectiveness difference between strategies was no longer st
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A refutation-plus-metacognitive-prompt intervention significantly increases students' use of interleaved practice in self-organized study tasks, including after a delay](refutation-prompt-intervention-increases-self-organized-interleaving.md) — the general claim this finding bears on, with the studies behind it
 - [In Experiment 1, mental effort was negatively related to perceived effectiveness and (via perceived effectiveness) willingness to use interleaved studying, with a more influential role for interleaved than blocked studying](effort-cue-study-considerations-exp1.md) — related
 - [In an exploratory Experiment 1 subgroup analysis, the preference for blocked studying after feedback disappeared among students who actually performed better with interleaved studying](feedback-subgroup-better-interleaved-learners.md) — related
 - [Learners Misjudge Spacing Benefits](learners-misjudge-spacing-benefits.md) — a broader claim this one bears on

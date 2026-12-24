@@ -43,8 +43,9 @@ In the framework analysis of 15 narrative interviews, all trainees reported expe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback valence affects post-task self-efficacy, challenge, and threat: negative feedback lowers self-efficacy and challenge and raises threat (Experiments 1 and 2)](feedback-valence-affects-self-efficacy-challenge-threat.md) — the general claim this finding bears on, with the studies behind it
 - [Surgical hierarchy and autocratic working culture were seen as major reasons negative feedback persists unchallenged in the operating theatre](hierarchy-perpetuates-negative-feedback.md) — related
 - [Negative feedback in the operating theatre took more varied forms than positive feedback, ranging from criticism and condescending remarks to swearing and physical abuse](varied-negative-feedback-forms-theatre.md) — related
 - [Negative feedback was easier for trainees to recall than positive feedback, which they described as a rare occurrence](negative-feedback-easier-recall.md) — related

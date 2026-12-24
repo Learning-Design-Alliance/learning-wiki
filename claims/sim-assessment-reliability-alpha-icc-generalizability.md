@@ -65,6 +65,8 @@ Generalizability theory variance-component analysis of the same assessment score
 Problems in the article itself, found on checking this page against it: The text gives G = 0.7 for eight stations, but Table 3 and the discussion say six stations already reach G > 0.8; the printed variance components also give more than 0.8 for eight stations. The article is internally inconsistent on this coefficient.
 
 ## Related Claims
+
+- [Performance assessments need a relatively large number of tasks to meet traditional generalizability standards](many-tasks-needed-performance-assessment-generalizability.md) — the general claim this finding bears on, with the studies behind it
 - [Simulation-based assessment scoring shows strong inter-rater reliability (ICC 0.77–0.84) and internal consistency (Cronbach's alpha 0.83) across raters and scenarios](hfscoring-reliability-icc-alpha.md) — related
 - [More OSCE stations are needed to reach a target reliability with the extended scale than with the generic scale](decision-study-stations-to-target-reliability.md) — related
 - [Inter-station generalizability was unchanged at 0.3 across modalities, while the index of dependability varied across administrations (0.65 to 0.83)](generalizability-indices-across-modality-studies.md) — related

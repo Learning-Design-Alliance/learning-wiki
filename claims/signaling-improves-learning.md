@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Signaling Improves Learning
+title: "Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge"
 status: review
 generated:
   by: claude/unspecified
@@ -39,7 +39,7 @@ sources:
     rigour: "?"
 ---
 
-# Signaling Improves Learning
+# Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 quant-synthesis `r?`, 1 causal `r?` · `q2`–`q4` · `i1`–`i2`
@@ -114,24 +114,36 @@ Eighth graders learned from a digital multimedia textbook in one of two versions
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do cues that highlight the essential material and its organisation improve learning, and by how much?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **14 distinct studies** (8 causal, 3 quant-synthesis, 3 review), `q2`–`q4`, 8 of 14 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do cues that highlight the essential material and its organisation improve learning, and by how much?* This table gathers the studies behind this claim and the 20 narrower claims that bear on it: **26 distinct studies** (17 causal, 5 review, 4 quant-synthesis), `q2`–`q4`, 13 of 26 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Noetel et al. 2022](https://doi.org/10.3102/00346543211052329) | q4 · quant-synthesis · r? | i2 · medium effect, g=0.43 for signaling | this claim |
-| [Alpizar et al. 2020](https://doi.org/10.1007/s11423-020-09748-7) | q4 · quant-synthesis · r? | i1 · small-to-moderate effect, d=0.38; i1 · small effect, d=0.38 | this claim; [Clear Structure Improves Learning](clear-structure-improves-learning.md) (supports) |
+| [Alpizar et al. 2020](https://doi.org/10.1007/s11423-020-09748-7) | q4 · quant-synthesis · r? | i1 · small-to-moderate effect, d=0.38; i1 · small effect, d=0.38 | this claim; [Signals that mark how a material is organised give a small average learning gain in multim](clear-structure-improves-learning.md) (supports) |
 | [Richter et al. 2018](https://doi.org/10.1037/edu0000220) | q2 · causal · r? | i? | this claim |
 | [Richard E. Mayer 2008](https://doi.org/10.1037/0003-066x.63.8.760) | q3 · review · r2 | i2 | [Signaling principle: highlighting essential words improves transfer from multimedia lesson](signaling-principle-mayer-2008.md) (supports) |
 | [Beege et al. 2021](https://doi.org/10.1007/s10339-020-01002-5) | q3 · causal · r2 | i1 · small effect on transfer, partial η2 = .05 | [Signaling principle: highlighting essential words improves transfer from multimedia lesson](signaling-principle-mayer-2008.md) (supports) |
-| [Xie et al. 2017](https://doi.org/10.1371/journal.pone.0183884) | q4 · quant-synthesis · r3 | i1 · small effect on transfer, d = 0.34; i1 · small effect, d = 0.27 for retention and d = 0.34 for transfer | [Signaling principle: highlighting essential words improves transfer from multimedia lesson](signaling-principle-mayer-2008.md) (supports); [In one middle-school quasi-experiment, signaling written text went with higher achievement](signaling-effect-abstract-only.md) (qualifies) |
+| [Xie et al. 2017](https://doi.org/10.1371/journal.pone.0183884) | q3 / q4 · quant-synthesis · r3 | i1 · small effect on transfer, d = 0.34; i1 · small effect, d = 0.27 for retention and d = 0.34 for transfer | [Signaling principle: highlighting essential words improves transfer from multimedia lesson](signaling-principle-mayer-2008.md) (supports); [In one middle-school quasi-experiment, signaling written text went with higher achievement](signaling-effect-abstract-only.md) (qualifies); [Signalling, integrated pictures and words, and pedagogical agents probably improve learnin](signalling-integrated-pictures-and-pedagogical-agents-probably-improve-learning.md) (supports) |
 | [Désiron et al. 2021](https://doi.org/10.3389/fpsyg.2020.592509) | q3 · causal · r2 | i2 · medium effect on global inference questions in Experiment 1, partial η2 = 0.065 | [Signaling principle: highlighting essential words improves transfer from multimedia lesson](signaling-principle-mayer-2008.md) (supports) |
 | Ceballos & Nutta 2022 | q2 · review · r1 | i? | [A practice-oriented article reports that the signaling studies it cites found higher learn](signaling-principle-increased-learning-outcomes.md) (supports) |
-| [Lorch & Lorch 1996](https://doi.org/10.1037/0022-0663.88.1.38) | q3 · causal · r? | i? | [Clear Structure Improves Learning](clear-structure-improves-learning.md) (supports) |
+| [Lorch & Lorch 1996](https://doi.org/10.1037/0022-0663.88.1.38) | q3 · causal · r? | i? | [Signals that mark how a material is organised give a small average learning gain in multim](clear-structure-improves-learning.md) (supports) |
 | [Kutbay 2020](https://doi.org/10.46328/ijemst.v8i2.710) | q2 · causal · r2 | i1; i? | [In one middle-school quasi-experiment, signaling written text went with higher achievement](signaling-effect-abstract-only.md) (qualifies); [In one middle-school quasi-experiment, spoken text did not differ reliably from signaled w](spoken-versus-signaled-written-null.md) (qualifies) |
 | [She et al. 2024](https://doi.org/10.3390/bs14070560) | q3 · causal · r2 | i? | [In one middle-school quasi-experiment, signaling written text went with higher achievement](signaling-effect-abstract-only.md) (qualifies) |
 | [Stiller et al. 2009](https://doi.org/10.14742/ajet.1149) | q3 · causal · r2 | i1 · small effect, partial eta squared = .05 for the pacing by modality interaction on picture labelling | [In one middle-school quasi-experiment, spoken text did not differ reliably from signaled w](spoken-versus-signaled-written-null.md) (qualifies) |
 | [Brame Cynthia J 2016](https://doi.org/10.1187/cbe.16-03-0125) | q2 · review · r2 | i? | [Signaling with on-screen text, color, contrast, or symbols improves retention and transfer](signaling-improves-retention-transfer-video.md) (supports) |
 | Mutlu-Bayraktar 2018 | q2 · causal · r1 | i? | [Among two objects with the same signalling, participants focused more on the arrow-cued ob](cueing-outcompetes-signalling-alone-for-attention.md) (qualifies); [In a multimedia animation, participants focused more on signalled objects and detected few](signalling-focuses-attention-reduces-change-detection-elsewhere.md) (qualifies); [The change on the object being verbally described was the most detected change, seen by 10](signalled-and-cued-object-change-most-detected.md) (supports) |
+| [Clinton 2016](https://doi.org/10.1002/acp.3223) | q3 · causal · r2 | i2; i? | [Labeling improves undergraduates' learning about posterior probability from a text-and-tab](labeling-improves-posterior-probability-learning.md) (supports); [Color coding does not improve learning about posterior probability from a simple table, an](color-coding-no-learning-benefit-simple-table.md) (counts against) |
+| [Oxman 2024](https://doi.org/10.12688/f1000research.158087.1) | q3 · quant-synthesis · r2 | i? | [Signalling, integrated pictures and words, and pedagogical agents probably improve learnin](signalling-integrated-pictures-and-pedagogical-agents-probably-improve-learning.md) (supports) |
+| [Beege et al. 2019](https://doi.org/10.3389/feduc.2019.00086) | q3 · causal · r2 | i1 · small effect, r = 0.15 (transfer, integrated against separated, not significant) | [Signalling, integrated pictures and words, and pedagogical agents probably improve learnin](signalling-integrated-pictures-and-pedagogical-agents-probably-improve-learning.md) (supports) |
+| [Xu et al. 2026](https://doi.org/10.1111/bjet.70006) | q3 · causal · r2 | i0 · negligible effect, d = 0.08 for retention and d = 0.03 for transfer | [Signalling, integrated pictures and words, and pedagogical agents probably improve learnin](signalling-integrated-pictures-and-pedagogical-agents-probably-improve-learning.md) (supports) |
+| [Çeken 2022](https://doi.org/10.1186/s40561-022-00200-2) | q2 · review · r2 | i? | [Signaling and segmenting principles positively affected learning in roughly two-thirds or ](signaling-segmenting-positive-effects.md) (supports) |
+| [Neslihan Yondemir Çalişkan 2025](https://doi.org/10.1007/s11423-024-10414-5) | q3 · causal · r1 | i3 | [Novices who watched EMME videos guided by cumulative expert eye movements earned higher de](emme-guided-videos-improve-design-performance.md) (supports) |
+| [Rekik 2023](https://doi.org/10.1038/s41598-023-45278-x) | q3 · causal · r2 | i3 | [Static pictures enriched with numbered motion-indicating arrows outperform plain static pi](cl-enriched-static-arrows-better-than-static.md) (supports) |
+| [Jang D and Ha J 2025](https://doi.org/10.3389/fpsyg.2024.1439528) | q3 · causal · r2 | i? | [Text and graphic cue-based action observation improve novices' working-memory accuracy for](cued-action-observation-improves-working-memory-accuracy-novices.md) (supports) |
+| [Reuter 2025](https://doi.org/10.1007/s11423-025-10572-0) | q3 · causal · r2 | i? | [Instructor signaling enhanced knowledge acquisition as perceived difficulty increased for ](instructor-signaling-knowledge-high-difficulty.md) (qualifies) |
+| [Mary H. Sawyer 1991](https://doi.org/10.1080/10862969109547744) | q2 · review · r3 | i? | [Structural signals show no consistent recall benefits but can aid deeper understanding mea](structural-signals-aid-problem-solving-not-recall.md) (qualifies) |
+| [Han J 2023](https://doi.org/10.3389/fpsyg.2023.1118174) | q3 · causal · r1 | i? | [Signaling has no significant main effect on cognitive load, intrinsic motivation, or learn](ivr-signaling-no-main-effect.md) (counts against) |
+| [Niehorster 2026](https://doi.org/10.14786/flr.v13i4.1499) | q3 · causal · r? | i? | [Showing the teacher's eye movements in real time did not significantly change students' kn](real-time-emme-no-learning-impact.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

@@ -9,7 +9,6 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-22
 sources:
   - id: chen-tu-2024
     resource: "https://doi.org/10.1371/journal.pone.0314017"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` On a self-report questionnaire, PBL students rated their problem-solving significantly higher (8.43±1.56) than LBL students (7.02±1.72), p = 0.002. [→ Chen Tu 2024](#chen-tu-2024)
@@ -41,7 +40,7 @@ Chen Tu, Zhao Yi-Jing, Huang Feng-Qing, Liu Qun, Li Ying, Alolga Raphael N., Zha
 
 Randomized controlled trial: 57 third-year pharmacy students at China Pharmaceutical University randomly assigned to PBL (n = 28) or LBL (n = 29) for a 17-week course. The article reports "significantly higher mean problem-solving scores" and self-directed learning scores with the printed means and p-values; no effect size is printed.
 
-These four outcomes (problem-solving, self-directed learning, communication skills and critical thinking) come from a standard questionnaire the students completed at the end of the 17-week course, so they are students' self-ratings, not observed or tested skills. The trial's only performance measure was a theoretical examination.
+These four outcomes (problem-solving, self-directed learning, communication skills and critical thinking) come from a standard questionnaire the students completed at the end of the 17-week course, so they are students' self-ratings, not observed or tested skills. The trial's only performance measure was the final exam score, which the authors say also included a mark for performance in class.
 
 > "the PBL group had significantly higher mean problem-solving scores (8.43 ± 1.56) compared to the LBL group (7.02 ± 1.72) (p = 0.002). The PBL group also had significantly higher self-directed learning scores (7.39 ± 1.19) compared to the LBL group (6.41 ± 1.28) (p = 0.004)."
 
@@ -52,6 +51,8 @@ Problems in the article itself, found on checking this page against it: Table 2'
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [A scoping review reports that PBL and active learning support self-directed learning while lectures and tests do not, though evidence is inconsistent](pbl-promotes-sdl-lectures-deter.md) — the general claim this finding bears on, with the studies behind it
 - [In the RCT, PBL students rated their own communication skills and critical thinking significantly higher on a questionnaire than LBL students did](pbl-rct-higher-communication-critical-thinking.md) — related
 - [In one 2024 article on pharmacy students, the problem-based learning group scored higher on the final exam than the lecture group in its trial, but its meta-analysis found no significant final-exam difference](pbl-final-exam-rct-vs-meta-analysis-discrepancy.md) — related
 - [PBL students reported significantly higher satisfaction and interest in the course than LBL students](pbl-higher-satisfaction-interest.md) — related

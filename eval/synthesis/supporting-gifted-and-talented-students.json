@@ -21,6 +21,184 @@
         [
           "test-scores-gate-gifted-program-entry",
           "+"
+        ],
+        [
+          "iq-threshold-under-identify-twice-exceptional",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "gift-combined-experimental-vs-control",
+      "question": "Does a programme or teaching adapted for gifted students raise their achievement over the usual teaching?",
+      "members": [
+        [
+          "differentiation-approach-beats-national-curriculum-gifted",
+          "+"
+        ],
+        [
+          "six-hats-training-improves-arabic-achievement-gifted",
+          "+"
+        ],
+        [
+          "differentiated-instruction-improves-outcomes-review",
+          "+"
+        ],
+        [
+          "enrichment-program-high-ability-no-significant-grade-change-sakonduz",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "pd-differentiation-year1-positive-growth-effect",
+      "question": "Does teaching that is differentiated to learners' needs raise achievement over the same teaching for everyone?",
+      "members": [
+        [
+          "pd-differentiation-no-year2-effects",
+          "-"
+        ],
+        [
+          "di-significant-posttest-difference-jordan-grade8",
+          "+"
+        ],
+        [
+          "differentiated-instruction-improves-calculus-achievement-college",
+          "~"
+        ],
+        [
+          "sctm-post-test-overall-performance",
+          "+"
+        ],
+        [
+          "sbdi-algebra-ancova-effect",
+          "+"
+        ],
+        [
+          "differentiation-approach-benefits-non-gifted-students",
+          "+"
+        ],
+        [
+          "differentiation-approach-beats-national-curriculum-gifted",
+          "+"
+        ],
+        [
+          "di-medium-positive-effect-academic-achievement",
+          "~"
+        ],
+        [
+          "heterogeneity-null-differentiated-instruction-german-interaction",
+          "~"
+        ],
+        [
+          "differentiating-above-grade-level-second-grade-achievement",
+          "~"
+        ],
+        [
+          "layered-curriculum-posttest-group-difference",
+          "+"
+        ],
+        [
+          "tiered-differentiated-teaching-algebra-posttest-advantage",
+          "+"
+        ],
+        [
+          "differentiation-within-broader-program-positive-effects",
+          "+"
+        ],
+        [
+          "grade-effect-driven-by-dependent-independent-groups",
+          "~"
+        ],
+        [
+          "di-quiz-no-significant-first-year",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "bflpe-lower-asc-high-average-ability-schools",
+      "question": "Do learners think less of their own ability when they are grouped with higher-achieving classmates?",
+      "members": [
+        [
+          "bflpe-school-average-achievement-negative-msc",
+          "+"
+        ],
+        [
+          "bflpe-generalized-and-specific-others-unique-effects",
+          "+"
+        ],
+        [
+          "big-fish-little-pond-only-self-concepts-end-of-schooling",
+          "~"
+        ],
+        [
+          "bflpe-negative-school-average-achievement-26-countries",
+          "+"
+        ],
+        [
+          "bflpe-negative-significant-all-countries",
+          "+"
+        ],
+        [
+          "bflpe-lower-asc-high-achieving-classrooms",
+          "+"
+        ],
+        [
+          "bflpe-negative-class-average-ability-effect",
+          "+"
+        ],
+        [
+          "clique-achievement-negative-bflpe-asc-change",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "deliberate-practice-improves-performance",
+      "question": "How much of performance does accumulated deliberate practice account for, and in which domains?",
+      "members": [
+        [
+          "deliberate-practice-hours-differentiate-musicians",
+          "+"
+        ],
+        [
+          "deliberate-practice-correlational-limits",
+          "~"
+        ],
+        [
+          "deliberate-practice-raises-licensing-pass-rate",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "feedback-praise-reduces-learning",
+      "question": "Does crediting a learner's success to the person, rather than to what they did, change how they respond to later difficulty?",
+      "members": [
+        [
+          "proximal-goals-feedback-peer-models-build-learning-efficacy",
+          "~"
+        ],
+        [
+          "reading-failure-fixed-ability-attribution",
+          "+"
+        ],
+        [
+          "person-praise-indirect-performance-via-motivation",
+          "~"
+        ],
+        [
+          "feedback-manner-main-effect-motivation-gap-closes-with-praise",
+          "~"
+        ],
+        [
+          "process-praise-toddlers-predicts-achievement-via-incremental-frameworks",
+          "+"
+        ],
+        [
+          "person-praise-induces-fixed-mindset",
+          "+"
         ]
       ]
     }

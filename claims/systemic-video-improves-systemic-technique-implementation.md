@@ -43,8 +43,11 @@ Randomised-controlled study of undergraduate psychology students preparing for a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Observational learning is more effective than no observational learning for students' motor skill learning in physical education (strong evidence)](observational-learning-improves-pe-motor-skills.md) — the general claim this finding bears on, with the studies behind it
+
+- [Pre-class videos, whether filmed from a first-person or side view, raise pre-training checklist scores in ultrasound-guided CVC compared with no video](pre-class-video-higher-pre-training-checklist-cvc.md) — the general claim this finding bears on, with the studies behind it
 - [Watching a psychodynamic-techniques demonstration video did not improve undergraduate students' implementation of psychodynamic techniques relative to re-reading the instructional text](psychodynamic-video-no-implementation-benefit.md) — reports the opposite
 - [Nursing students who watched a refresher video performed better on a technique assessment than students who received written information](video-refresher-beats-written-refresher-nursing-technique.md) — a broader claim this one bears on
 - [Medical students who watched the bag mask ventilation demonstration video before class achieved higher BMV performance scores than those who did not](pre-class-video-higher-bmv-performance.md) — a broader claim this one bears on

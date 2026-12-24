@@ -25,7 +25,7 @@ Creating visual representations is the element in which learners externalize und
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Multiple representations improve learning](../claims/multiple-representations-improve-learning.md) [+M]
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](../claims/multiple-representations-improve-learning.md) [+M]
 - [Content-specific external representations increase appropriate resource use without increasing shared knowledge after collaboration](../claims/content-specific-representation-more-appropriate-resources-no-more-sharing.md) [~W] — attached 2026-10-18 from Frank Fischer (2005), which proposed "External representation tools (content-specific vs. content-independent graphical representations) as collaboration supports".
 - [Triads with access to each other's concept maps were more efficient in collaborative problem solving](../claims/shared-concept-maps-improve-triad-efficiency.md) [+W]
 - [In a pre-registered experiment, visualization type significantly affected education practitioners' accuracy in interpreting meta-analytic evidence, with the MARC plot outperforming bar plots, forest plots, and rainforest plots](../claims/marc-plot-improves-practitioner-interpretation-accuracy.md) [+W] — attached 2026-10-31 from Kaitlyn G. Fitzgerald et al. (2022), which proposed "Meta-Analytic Rain Cloud (MARC) Plot"; tests this page's relationship.

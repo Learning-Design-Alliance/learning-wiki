@@ -62,7 +62,8 @@ The review cites the Kulik, Kulik, and Bangert-Drowns (1990) meta-analysis of le
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one meta-analysis, mastery learning gains persisted about eight weeks after instruction, while a review of group-based mastery teaching in schools found a median retention effect of essentially zero](mastery-learning-gains-persist-at-follow-up.md) — the general claim this finding bears on, with the studies behind it
 - [Higher degree of original learning differentially improves retention, with the rate of forgetting decreasing as original learning increases](original-learning-degree-retention-interaction.md) — a narrower finding that bears on this claim
 - [Mastery students retain more after four days than nonmastery students, but use more learning time to do so](mastery-learning-higher-retention-more-time-four-days.md) — related

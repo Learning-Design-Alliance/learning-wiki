@@ -43,8 +43,9 @@ One-way between-groups ANCOVA comparing the treatment group (n = 12) and control
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Parent-delivered interventions improve outcomes for children with autism spectrum disorder, by small amounts in the early years and more in group studies at school age](parent-implemented-intervention-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [The treatment group also significantly outperformed a matched control group created to control for parental education](parent-home-numeracy-intervention-gains-vs-matched-control.md) — related
 - [Parent Involvement Improves Early Reading](parent-involvement-improves-early-reading.md) — related
 - [Brainstorming-taught students significantly outperformed conventionally taught controls on geometry posttest scores](brainstorming-outperforms-conventional-geometry-posttest.md) — related

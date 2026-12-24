@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Clear Structure Improves Learning
+title: "Signals that mark how a material is organised give a small average learning gain in multimedia lessons, while in text they mainly change what is recalled and not how much"
 status: review
 generated:
   by: claude/unspecified
@@ -29,7 +29,7 @@ sources:
     rigour: "?"
 ---
 
-# Clear Structure Improves Learning
+# Signals that mark how a material is organised give a small average learning gain in multimedia lessons, while in text they mainly change what is recalled and not how much
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r?`, 1 quant-synthesis `r?` · `q3`–`q4` · `i1` small
@@ -64,14 +64,14 @@ College students read expository text with or without organizational signaling d
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does making the material's organization explicit with signals improve learning?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **15 distinct studies** (8 causal, 4 review, 3 quant-synthesis), `q2`–`q4`, 7 of 15 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does making the material's organization explicit with signals improve learning?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **16 distinct studies** (8 causal, 5 review, 3 quant-synthesis), `q2`–`q4`, 7 of 16 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Alpizar et al. 2020](https://doi.org/10.1007/s11423-020-09748-7) | q4 · quant-synthesis · r? | i1 · small effect, d=0.38; i1 · small-to-moderate effect, d=0.38 | this claim; [Signaling Improves Learning](signaling-improves-learning.md) (supports) |
+| [Alpizar et al. 2020](https://doi.org/10.1007/s11423-020-09748-7) | q4 · quant-synthesis · r? | i1 · small effect, d=0.38; i1 · small-to-moderate effect, d=0.38 | this claim; [Signaling cues in multimedia lessons improve learning by a small to medium amount on avera](signaling-improves-learning.md) (supports) |
 | [Lorch & Lorch 1996](https://doi.org/10.1037/0022-0663.88.1.38) | q3 · causal · r? | i? | this claim |
-| [Noetel et al. 2022](https://doi.org/10.3102/00346543211052329) | q4 · quant-synthesis · r? | i2 · medium effect, g=0.43 for signaling | [Signaling Improves Learning](signaling-improves-learning.md) (supports) |
-| [Richter et al. 2018](https://doi.org/10.1037/edu0000220) | q2 · causal · r? | i? | [Signaling Improves Learning](signaling-improves-learning.md) (supports) |
+| [Noetel et al. 2022](https://doi.org/10.3102/00346543211052329) | q4 · quant-synthesis · r? | i2 · medium effect, g=0.43 for signaling | [Signaling cues in multimedia lessons improve learning by a small to medium amount on avera](signaling-improves-learning.md) (supports) |
+| [Richter et al. 2018](https://doi.org/10.1037/edu0000220) | q2 · causal · r? | i? | [Signaling cues in multimedia lessons improve learning by a small to medium amount on avera](signaling-improves-learning.md) (supports) |
 | [Richard E. Mayer 2008](https://doi.org/10.1037/0003-066x.63.8.760) | q3 · review · r2 | i2 | [Signaling principle: highlighting essential words improves transfer from multimedia lesson](signaling-principle-mayer-2008.md) (supports) |
 | [Beege et al. 2021](https://doi.org/10.1007/s10339-020-01002-5) | q3 · causal · r2 | i1 · small effect on transfer, partial η2 = .05 | [Signaling principle: highlighting essential words improves transfer from multimedia lesson](signaling-principle-mayer-2008.md) (supports) |
 | [Xie et al. 2017](https://doi.org/10.1371/journal.pone.0183884) | q4 · quant-synthesis · r3 | i1 · small effect on transfer, d = 0.34; i1 · small effect, d = 0.27 for retention and d = 0.34 for transfer | [Signaling principle: highlighting essential words improves transfer from multimedia lesson](signaling-principle-mayer-2008.md) (supports); [In one middle-school quasi-experiment, signaling written text went with higher achievement](signaling-effect-abstract-only.md) (qualifies) |
@@ -83,6 +83,7 @@ College students read expository text with or without organizational signaling d
 | [Miller 1956](https://doi.org/10.1037/h0043158) | q2 · review · r? | i? | [Chunking reduces working memory load by grouping information into fewer, more meaningful u](chunking-reduces-working-memory-load.md) (supports) |
 | [Cowan 2001](https://doi.org/10.1017/s0140525x01003922) | q2 · review · r? | i? | [Chunking reduces working memory load by grouping information into fewer, more meaningful u](chunking-reduces-working-memory-load.md) (supports) |
 | [Thalmann et al. 2019](https://doi.org/10.1037/xlm0000578) | q3 · causal · r? | i? | [Chunking reduces working memory load by grouping information into fewer, more meaningful u](chunking-reduces-working-memory-load.md) (supports) |
+| [Mary H. Sawyer 1991](https://doi.org/10.1080/10862969109547744) | q2 · review · r3 | i? | [Structural signals show no consistent recall benefits but can aid deeper understanding mea](structural-signals-aid-problem-solving-not-recall.md) (qualifies); [Adjunct aids such as learning objectives and embedded questions show limited effects and m](adjunct-aids-limited-effects-interference.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -100,7 +101,7 @@ College students read expository text with or without organizational signaling d
 - [Cognitive load reduction improves learning](cognitive-load-reduction-improves-learning.md) — the broader family of extraneous-load reductions
 - [Clear structure and presentation](../principles/clear-structure.md) — the design principle this claim underwrites
 - [Cognitive load theory](../theories/cognitive-load-theory.md) — the theoretical framework explaining why structure reduces extraneous load
-- [Signaling Improves Learning](signaling-improves-learning.md) — possibly the same claim (merge candidate)
+- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](signaling-improves-learning.md) — possibly the same claim (merge candidate)
 - [Cognitive Overload Degrades Learning](cognitive-overload-degrades-learning.md) — related
 - [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](learner-paced-beats-system-paced-complex-material.md) — related
 - [Segmenting Improves Multimedia Learning](segmenting-improves-multimedia-learning.md) — related

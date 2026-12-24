@@ -43,8 +43,9 @@ Randomized prospective study of 47 medical students trained to insert a nasogast
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback timing and frequency do not significantly affect CPR skill retention: overall follow-up scores did not differ among concurrent-100%, concurrent-50%, terminal-100%, and terminal-50% groups](feedback-timing-frequency-no-effect-cpr-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Learners self-rated trainers' feedback as more valuable after repeated practice than after the first independent performance, in pre-post assessments within each group](feedback-valued-more-after-repeated-practice.md) — related
 - [Students' nasogastric tube checklist scores rose from the first to the sixth practice repetition under both high- and low-frequency feedback](repetitive-practice-intermittent-feedback-improves-procedural-skills.md) — related
 - [Feedback frequency effects are mixed: higher-frequency intermittent feedback aided procedural skill acquisition, but overly intensive feedback can be inconducive early in learning](feedback-frequency-mixed-effects.md) — related

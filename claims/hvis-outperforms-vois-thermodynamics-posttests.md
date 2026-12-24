@@ -47,6 +47,8 @@ Quasi-experimental comparison of two matched Grade 12 STEM sections (65 students
 Problems in the article itself, found on checking this page against it: The path coefficients do not match the group statistics: modality to embodied learning is β = 0.78, but the printed t(128) = 9.10 implies a correlation of about 0.63. The MANOVA and ANCOVA announced in the methods are not reported.
 
 ## Related Claims
+
+- [Haptic simulator trials more frequently show superior accuracy outcomes when force-feedback and structured guidance are included](haptic-simulator-force-feedback-accuracy-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Self-rated embodied learning statistically accounted for part of the link between haptic simulations and retention of thermodynamics concepts](embodied-learning-partially-mediates-modality-retention.md) — related
 - [The haptic-immersive group scored higher on the Embodied Thermodynamics Scale and reported lower cognitive load on the Paas scale than the visual-only group](hvis-higher-embodiment-lower-cognitive-load.md) — related
 - [Thermodynamics scores changed over time in favour of students whose immersive simulations included vibration feedback (time-by-group interaction, partial η² = 0.09)](rmanova-time-group-interaction-hvis.md) — possibly the same claim (merge candidate)

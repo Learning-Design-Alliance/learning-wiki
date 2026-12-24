@@ -50,7 +50,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies (4 entries) · 2 causal `r2`, 1 theoretical `r3` · `q3` · `i1`–`i3`
-> **Currency** · newest study 2023 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2023 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In Kapur (2011), guided problem-solving students achieved problem-solving success, yet productive failure students outperformed both guided-generation and direct instruction conditions on posttest measures. [→ Manu Kapur 2016](#manu-kapur-2016)
@@ -96,7 +96,7 @@ Lim, S., Jung, J. Y., & Kalyuga, S. (2023). Effectiveness of invention tasks and
 
 `q3 · randomised experiment` · `i1 · partial eta squared = .030 for far transfer, favouring inventing first` · `n=199 seventh graders` · `causal · r2`
 
-Seventh graders (199) were randomly assigned to begin with an invention task on crowdedness or with the same task as a worked example, for 15 minutes; the later practice and study stages were alike. On a far-transfer problem in the same session the group that began without guidance did better, p = .016, partial eta squared = .030. This held for students identified as gifted and not for the others. Near transfer and calculation did not differ reliably overall.
+Seventh graders (199) were randomly assigned to begin with an invention task on crowdedness or with the same task as a worked example, for 15 minutes; the later practice and study stages were alike. On a far-transfer problem the group that began without guidance did better, p = .016, partial eta squared = .030. This held for students identified as gifted and not for the others. Near transfer and calculation did not differ reliably overall.
 
 > "students in the invention-first condition performed significantly better than students in the example-first condition on the far transfer task"
 
@@ -105,6 +105,8 @@ Seventh graders (199) were randomly assigned to begin with an invention task on 
 The two studies reported by Kapur added hints or prompts while students solved the problem. The independent studies found here instead gave one group the full solution, which is a stronger kind of guidance, and they point in opposite directions. They differ in learners (student teachers and seventh graders) and in topic, and both tested straight after. An article whose full text could not be read (Holmes et al. 2014) reports in its abstract that guided invention led to better conceptual understanding of some features two months later, so the general statement should be read with care.
 
 ## Related Claims
+
+- [In one experiment with 18 class sections (256 undergraduates), computer-based lesson versions that included practice with feedback produced significantly higher posttest scores than versions without practice](practice-presence-raises-cbi-posttest-achievement.md) — the general claim this finding bears on, with the studies behind it
 
 - [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) — the general claim this finding bears on, with the studies behind it
 

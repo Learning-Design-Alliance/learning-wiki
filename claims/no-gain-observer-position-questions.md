@@ -45,6 +45,7 @@ Question-level pretest-posttest results (Figure 6) for the two-treatment study. 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [One article, citing earlier literature, names frames of reference as a main cause of students' difficulty interpreting motions in astronomy](referential-change-difficulty-astronomy-students.md) — the general claim this finding bears on, with the studies behind it
 - [Students taught with a school module and students taught with a school-plus-planetarium sequence showed similarly limited overall gains on the AMoSS test](taste-similar-limited-learning-gains-both-treatments.md) — possibly the same claim (merge candidate)

@@ -45,4 +45,6 @@ One-group pretest–posttest study in which 43 nurses completed the T-TAQ before
 Problems in the article itself, found on checking this page against it: One printed statistic cannot be right: the post-training T-TAQ total is 149.77 ± 8.90 on a scale whose maximum is 150 (30 items scored 1 to 5), and the five post-training dimension scores add up to only about 144.
 
 ## Related Claims
+
+- [Nursing students who played the escape room rated their cooperative learning higher than lecture-taught classes on every dimension except group processing, with small-to-medium effects](escape-room-cooperative-learning-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Intensive care knowledge scores rose from pre-test to post-test after escape room training among ICU new nurses, in one uncontrolled pre-post study](escape-room-intensive-care-knowledge-gains.md) — related

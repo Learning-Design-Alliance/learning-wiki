@@ -41,10 +41,26 @@ Between-group comparison drawn from the Wilcoxon results in Table 4 of the 60-le
 
 > "Further, it is evident from ta ble 4 that subjects in the exp licit group surpassed those in implicit group in pragmatic performance."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching requests, refusals and apologies explicitly work better than teaching them implicitly or not at all?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (6 causal), `q2`–`q3`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Farrokhi and Atashian 2012](https://doi.org/10.5430/wje.v2n4p85) | q3 · causal · r1 | i? | this claim |
+| Üstünbaş 2017 | q2 · causal · r1 | i2; i? | [English learners taught pragmatic routines explicitly scored higher at post-test than lear](explicit-teaching-beats-implicit-for-pragmatic-routines.md) (qualifies) |
+| [Masouleh et al. 2014](https://doi.org/10.13189/ujer.2014.020702) | q2 · causal · r2 | i? | [Explicit metapragmatic instruction on requests raises request speech act awareness of inte](explicit-metapragmatic-instruction-improves-request-awareness.md) (supports) |
+| [Rajabi et al. 2015](https://doi.org/10.7575/aiac.alls.v.6n.4p.53) | q2 · causal · r2 | i? | [Iranian EFL classes given extra explicit instruction in apologies wrote more appropriate a](explicit-apology-instruction-improves-pragmatic-appropriateness.md) (supports) |
+| [Takimoto 2014](https://doi.org/10.22492/ijll.1.1.01) | q2 · causal · r1 | i? | [Two input-based ways of teaching English request hedges both beat no pragmatics teaching a](both-treatments-beat-control-ajt.md) (qualifies) |
+| Ebadi and Pourzandi 2015 | q2 · causal · r1 | i? | [The study could not determine which instruction type was better; per Figure 2 the implicit](instruction-type-comparison-inconclusive-implicit-slight-edge.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [English learners taught pragmatic routines explicitly scored higher at post-test than learners taught them implicitly, though they had also started ahead](explicit-teaching-beats-implicit-for-pragmatic-routines.md) — the general claim this finding bears on, with the studies behind it
 - [Control-group exposure to dialogs without pragmatic instruction produces no significant change in refusal performance](control-group-no-significant-refusal-change.md) — related
 - [Explicit instruction of refusals significantly improves Iranian EFL learners' pragmatic performance of refusals](explicit-refusal-instruction-improves-pragmatic-performance.md) — related
 - [Explicit metapragmatic instruction on requests raises request speech act awareness of intermediate EFL learners relative to regular institute instruction](explicit-metapragmatic-instruction-improves-request-awareness.md) — a broader claim this one bears on

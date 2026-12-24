@@ -46,5 +46,4 @@ Video-based re-assessment of 218 recorded examinations by three independent obse
 
 ## Related Claims
 - [Brief frame-of-reference rater training made raters grade more stringently, closer to observers' overall level, but did not improve rating accuracy](rater-training-increases-stringency-toward-observers.md) — related
-- [Frame-of-reference rater training has no measurable effect on individual rating accuracy in a real-life standardized physical examination assessment](rater-training-no-accuracy-effect-real-exams.md) — related
 - [Less experienced OSCE raters judge more stringently and adhere rigidly to instructions, while experienced raters deviate and rely on gestalt](rater-experience-stringency-and-deviation.md) — related

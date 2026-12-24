@@ -43,8 +43,11 @@ In the same cluster-randomized field trial path models, the intervention group s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Sixth graders given formative self- or peer-assessment reported better self-regulation at posttest, and the gains persisted after the transition to secondary education](formative-assessment-self-regulation-gains-persist-transition.md) — the general claim this finding bears on, with the studies behind it
+
+- [A review chapter reports, citing a few studies, that formative assessment can raise students' self-efficacy and motivation](formative-assessment-self-efficacy-low-achievers.md) — the general claim this finding bears on, with the studies behind it
 - [A formative assessment intervention made students perceive their teacher's feedback as more useful than in the control condition](fa-intervention-increases-perceived-usefulness-of-feedback.md) — related
 - [The 45-minute prompting lesson significantly increased prompting self-efficacy relative to a business-as-usual control lesson](prompting-lesson-raises-self-efficacy.md) — related
 - [The brief gatekeeper training produces significantly greater improvement in suicide-prevention self-efficacy than an attention control](brief-gatekeeper-training-self-efficacy-gains.md) — related

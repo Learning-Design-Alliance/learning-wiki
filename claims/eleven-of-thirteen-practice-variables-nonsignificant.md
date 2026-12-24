@@ -47,5 +47,5 @@ Moderator analyses within the meta-analysis testing 13 online learning practices
 
 ## Related Claims
 - [Extra time on task and task motivation are proposed, but untested, explanations for part of the effect of self-regulated learning interventions on achievement](task-motivation-time-on-task-moderators-hypothesis.md) — related
-- [Blended Learning Improves Outcomes](blended-learning-improves-outcomes.md) — related
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](blended-learning-improves-outcomes.md) — related
 - [Most included asynchronous e-learning studies used pure online delivery rather than blended learning](pure-online-delivery-dominates-nurse-elearning.md) — related

@@ -83,6 +83,234 @@
         [
           "microblogging-promotes-interaction-community-language-learners",
           "+"
+        ],
+        [
+          "no-task-courses-low-posting-activity",
+          "+"
+        ],
+        [
+          "identity-presence-deeper-discussion-threads",
+          "~"
+        ],
+        [
+          "online-forum-implementation-no-interaction-assessment-centered",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "instructor-presence-cognitive-outcomes-inconclusive",
+      "question": "Does showing the instructor on screen help learners learn from a video?",
+      "members": [
+        [
+          "presenters-face-no-reliable-pattern",
+          "+"
+        ],
+        [
+          "temporary-instructor-presence-no-learning-benefit",
+          "+"
+        ],
+        [
+          "no-visible-instructor-learning-effects",
+          "+"
+        ],
+        [
+          "instructor-presence-no-retention-transfer-effect",
+          "+"
+        ],
+        [
+          "instructor-presence-no-retention-effect-vocabulary-video",
+          "+"
+        ],
+        [
+          "no-ip-ia-difference-jol-comprehension",
+          "+"
+        ],
+        [
+          "instructor-visuals-impair-lecture-comprehension",
+          "+"
+        ],
+        [
+          "human-embodiment-video-presence-effects",
+          "~"
+        ],
+        [
+          "instructor-presence-effect-liking-learning-dissociation",
+          "+"
+        ],
+        [
+          "instructor-comprehension-cost-replication",
+          "+"
+        ],
+        [
+          "talking-head-mixed-evidence",
+          "+"
+        ],
+        [
+          "video-feedback-outperforms-written-academic-achievement",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "instructor-presence-positive-affective-outcomes",
+      "question": "Do learners feel more connected, comfortable or satisfied when they can see the instructor in a teaching video?",
+      "members": [
+        [
+          "instructor-presence-perception-performance-gap",
+          "+"
+        ],
+        [
+          "instructor-presence-effect-liking-learning-dissociation",
+          "+"
+        ],
+        [
+          "visible-instructor-wellbeing-study3",
+          "~"
+        ],
+        [
+          "visible-instructor-social-presence-study1",
+          "~"
+        ],
+        [
+          "no-visible-instructor-motivation-effects",
+          "-"
+        ],
+        [
+          "instructor-presence-no-social-presence-effect",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "social-presence-learning-correlates",
+      "question": "Does feeling that other people are present in an online course go with satisfaction and learning?",
+      "members": [
+        [
+          "social-presence-positive-e-learning-satisfaction",
+          "+"
+        ],
+        [
+          "presences-correlations-satisfaction",
+          "+"
+        ],
+        [
+          "cognitive-presence-strongest-perceived-learning",
+          "~"
+        ],
+        [
+          "three-presences-predict-performance-blended",
+          "+"
+        ],
+        [
+          "human-embodiment-video-presence-effects",
+          "~"
+        ],
+        [
+          "cognitive-social-presence-small-correlation-actual-learning",
+          "+"
+        ],
+        [
+          "prior-meta-analyses-social-teaching-presence-outcomes",
+          "+"
+        ],
+        [
+          "social-presence-learning-outcomes-mixed",
+          "~"
+        ],
+        [
+          "social-presence-mediation-fidelity-communication-satisfaction",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "interaction-quantity-correlates-posttest-online-groups",
+      "question": "Do learners who post and interact more in an online course's discussions get better grades?",
+      "members": [
+        [
+          "message-frequency-correlates-grades",
+          "+"
+        ],
+        [
+          "exam-correlations-discussion-and-other-activities",
+          "+"
+        ],
+        [
+          "sna-centrality-correlates-with-pbl-performance",
+          "+"
+        ],
+        [
+          "forum-node-degree-positive-gpa-effect",
+          "+"
+        ],
+        [
+          "in-degree-centrality-moderately-correlated-final-grade",
+          "~"
+        ],
+        [
+          "post-count-grade-correlation-only-semester3",
+          "~"
+        ],
+        [
+          "interaction-assumed-important-online-course-questions-remain",
+          "~"
+        ],
+        [
+          "reputation-system-responses-not-grades",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "remote-physics-reduced-social-connection",
+      "question": "Do students taught remotely say they feel cut off from classmates and teachers?",
+      "members": [
+        [
+          "lost-interaction-community-lockdown",
+          "+"
+        ],
+        [
+          "motivation-and-lost-interaction-challenges-remote",
+          "+"
+        ],
+        [
+          "prolonged-remote-learning-fatigue-isolation",
+          "+"
+        ],
+        [
+          "online-learning-engagement-barriers-survey-percentages",
+          "+"
+        ],
+        [
+          "hybrid-student-social-isolation",
+          "+"
+        ],
+        [
+          "hybrid-pa-survey-connection-engagement",
+          "~"
+        ],
+        [
+          "mental-wellbeing-online-term-positive-with-isolation-barrier",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "human-pairing-highest-collaboration-social-presence",
+      "question": "Does an AI partner or companion give learners the sense of company that a human partner does?",
+      "members": [
+        [
+          "learning-pal-did-not-increase-social-presence",
+          "~"
+        ],
+        [
+          "ai-cannot-capture-social-emotional-dynamics",
+          "+"
+        ],
+        [
+          "chatgpt-perceived-relatedness-support",
+          "~"
         ]
       ]
     }

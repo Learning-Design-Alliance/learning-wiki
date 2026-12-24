@@ -62,8 +62,9 @@ Secondary analysis of the same randomized trial: "71% of CVC placements" by simu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — the general claim this finding bears on, with the studies behind it
 - [Adding simulation-based mastery training to standard training does not significantly improve first-attempt or overall cannulation success, needle passes, or global assessment scores during CVC placement](cvc-simulation-no-cannulation-success-difference.md) — related
 - [Adding simulation-based mastery training to standard training does not significantly reduce central venous catheter complication rates](cvc-simulation-no-complication-rate-difference.md) — related
 - [Simulation training's effect on sterile technique adherence during CVC placement approaches but does not achieve statistical significance](cvc-simulation-sterile-technique-marginal.md) — related

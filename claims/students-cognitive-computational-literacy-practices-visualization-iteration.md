@@ -52,7 +52,7 @@ Analysis of the collected computational essays found "All students in the presen
 - [The authors argue that the computational nature of P3 tasks — translating physics into code that must logically flow plus immediate visual display — produced learning opportunities that might otherwise have been missed in an analytic task](computational-translation-affords-learning-opportunities.md) — related
 - [In a qualitative case study of two student pairs, creating computational literature was associated with computational literacy development even when code modification was minor](creating-computational-literature-develops-computational-literacy.md) — related
 - [Students implemented abstraction, pattern recognition and automation in new data- and system-related forms not captured by programming-centred CT frameworks](new-forms-ct-practices-simulation-game.md) — related
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — related
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — related
 - [The collected essay corpus (69 essays) showed varied coding approaches and near-universal use of plots, with most essays following a lab-report narrative structure](essay-corpus-coding-and-narrative-features.md) — related
 - [Glowscript's dynamic plotting gives students immediate visual feedback while a simulation runs](glowscript-dynamic-plotting-immediate-feedback.md) — related
 - [Teachers perceive digital simulations as easier to implement than real experiments, valuing repeatability and visualization of abstract phenomena](simulations-perceived-easier-repeatable.md) — related

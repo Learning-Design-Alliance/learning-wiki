@@ -43,8 +43,9 @@ Survey of 17 open-project and 21 focused-lab students using open-ended questions
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students in courses using open-ended lab activities score significantly higher on postinstruction E-CLASS than students in guided-lab-only courses](open-ended-labs-higher-post-eclass.md) — the general claim this finding bears on, with the studies behind it
 - [Open-project students more often cited teamwork and work organization, but less often cited autonomy, as personal impact](open-project-teamwork-cited-autonomy-underacknowledged.md) — related
 - [Open-project students more often mentioned interactions with teachers despite equal teacher time in both lab formats](open-project-students-mention-teacher-interactions-more.md) — related
 - [Skills-focused courses differed observationally from concepts-focused courses: fewer verification labs, more student agency, more uncertainty quantification and lab notebooks](skills-focused-courses-activity-profile.md) — related

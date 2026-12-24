@@ -56,6 +56,25 @@ Subgroup analysis within the three-level meta-analysis of the achievement-to-mot
 
 > "the effects were larger (F1,162 ¼ 31.305, p < . 001) in the subgroup of self-belief construct studies (b ¼ 0.227, 95% CI [0.178, 0.277]) than in those using non-self-belief motivation constructs (b ¼ 0.091, 95% CI [0.036, 0.146])"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does motivation lead to later achievement, or only learners' beliefs about their own ability?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **10 distinct studies** (6 associational, 2 causal, 1 quant-synthesis, 1 review), `q2`–`q4`, 4 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Vu et al. 2024](https://doi.org/10.1080/01443410.2024.2307960) | q4 · quant-synthesis · r3 | i1 | this claim |
+| [Garon‐Carrier 2016](https://doi.org/10.1111/cdev.12458) | q3 · associational · r3 | i? | [Intrinsic motivation in mathematics did not predict later mathematics achievement at any t](math-intrinsic-motivation-does-not-predict-achievement.md) (supports) |
+| [Vu 2025](https://doi.org/10.1111/bjep.12731) | q3 · causal · r2 | i? | [In a short-timeframe vocabulary-learning experiment, achievement shows a unilateral effect](unilateral-achievement-to-motivation-no-reciprocity-short-timeframe.md) (supports) |
+| [Lavrijsen 2022](https://doi.org/10.1037/edu0000666) | q3 · associational · r2 | i? | [Academic self-concept relates most strongly to achievement, with achievement goals, achiev](academic-self-concept-strongest-motivational-predictor.md) (qualifies) |
+| [Lehikoinen 2025](https://doi.org/10.1007/s11251-024-09678-4) | q2 · causal · r2 | i? | [Changes in mathematics self-concept and interest are independent of prior achievement and ](motivation-changes-independent-of-achievement.md) (qualifies) |
+| [Santana‐Monagas 2025](https://doi.org/10.1111/bjep.12736) | q2 · associational · r2 | i? | [Changes in students' autonomous motivation predict later mathematics achievement over scho](autonomous-motivation-predicts-later-math-achievement-ri-clpm.md) (counts against) |
+| [Mouratidis 2021](https://doi.org/10.1016/j.learninstruc.2020.101433) | q3 · associational · r2 | i1 | [Autonomous motivation positively predicts subsequent school grades in both middle and high](autonomous-motivation-predicts-higher-grades.md) (counts against) |
+| [Detlef Urhahne · Lisette Wijnia 2023](https://doi.org/10.1007/s10648-023-09767-9) | q3 · review · r2 | i1; i0; i? | [Autonomous motivation types positively relate to school achievement while controlled types](autonomous-vs-controlled-motivation-achievement.md) (counts against) |
+| [Gyeonggeon “Boaz” Lee 2025](https://doi.org/10.48550/arxiv.2508.12083) | q2 · associational · r2 | i? | [High school science interest positively predicted later science achievement (β = .349, p <](science-interest-predicts-achievement-longitudinal.md) (counts against) |
+| [Isik U. 2018](https://doi.org/10.1007/s10459-018-9840-3) | q2 · associational · r2 | i0 | [Among Dutch medical students, autonomous motivation is related to GPA only indirectly, thr](autonomous-motivation-achieving-strategy-gpa-path.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

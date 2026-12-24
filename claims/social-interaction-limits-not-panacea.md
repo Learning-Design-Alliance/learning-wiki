@@ -46,7 +46,7 @@ Authors' discussion-section caution, citing prior work (Mehall, 2021; Kreijns et
 
 ## Related Claims
 - [Correlationally, more opportunities for social interaction during class were associated with more engagement and, in 2021 only, with more self-directed study time](interaction-correlations-engagement-self-study.md) — related
-- [Student engagement in online courses is associated with satisfaction, motivation, reduced isolation, and improved performance](engagement-benefits-satisfaction-motivation-isolation-performance.md) — related
+- [An article on engagement strategies asserts, without giving data for it, that student engagement in online courses raises satisfaction, motivation and performance and reduces isolation](engagement-benefits-satisfaction-motivation-isolation-performance.md) — related
 - [Post size is not a reliable tie weight for centrality measures; receiving interactions better indicates the value of a contribution.](post-size-unreliable-tie-weight.md) — related
 - [Opportunities for social interaction during online classes significantly predicted emotional engagement with online learning at both time points](social-interaction-predicts-emotional-engagement.md) — related
 - [COVID-19 pandemic restrictions on collaborative learning may have contributed to unrealistic self-assessment by removing opportunities for social comparison](covid-collaborative-learning-restriction-self-assessment.md) — related

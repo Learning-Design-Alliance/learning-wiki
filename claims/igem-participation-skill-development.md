@@ -41,8 +41,9 @@ Narrative review attribution: the review reports, citing Mitchell et al. (2011),
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students and teachers report that PRiSE research projects developed student skills, most often teamwork, research, data analysis, programming and presentation](prise-student-skills-development.md) — the general claim this finding bears on, with the studies behind it
 - [Project-based learning is widely used in SynBio course designs and is associated with improved achievement, motivation, conceptual understanding, and collaboration skills](pbl-synbio-course-effectiveness.md) — a broader claim this one bears on
 - [Interviews with industry and students identified required competencies and shaped three guiding principles for a QIS undergraduate program](qis-program-interviews-competencies.md) — related
 - [ACBL participants reported increased collaboration and communication skills](acbl-collaboration-communication-gains.md) — related

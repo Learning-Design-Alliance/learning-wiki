@@ -42,6 +42,21 @@ Review category 1: eighteen studies (samples where reported ranging from 12 to 2
 
 > "Eighteen studies conducted ISS as a method of assessment (Table 2). Studies were conducted in the US, Canada, Denmark, Sweden, UK, Germany, Switzerland. Most studies were observational (n = 17), with one study reporting a quasi-experimental design"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does running a simulation in the real workplace bring hidden safety hazards to light?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (3 design, 2 review, 1 qualitative), `q2`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Evans Kerry 2022](https://doi.org/10.1186/s12909-022-03401-y) | q2 · review · r3 | i? | this claim |
+| [Vernon-Elliot Jake 2026](https://doi.org/10.1016/j.bja.2026.07.027) | q3 · review · r3 | i? | [In anaesthesia, translational simulation is used predominantly to identify latent safety t](ts-anaesthesia-lst-identification.md) (supports) |
+| [Long Jennifer A. 2022](https://doi.org/10.1097/sih.0000000000000547) | q2 · qualitative · r3 | i? | [In situ simulation postcourse reports in operating theaters frequently record latent safet](insitu-sim-reports-frequently-record-lsts.md) (supports) |
+| [Warshafsky C 2026](https://doi.org/10.15766/mep_2374-8265.11604) | q2 · design · r2 | i? | [In-situ simulation identified latent safety threats in all categories, leading to changes ](in-situ-simulation-identifies-latent-safety-threats.md) (supports) |
+| [D'Arienzo D. 2026](https://doi.org/10.1111/tct.70301) | q2 · design · r3 | i? | [In situ simulations identified latent safety threats on the unit, which were reviewed with](in-situ-simulation-latent-safety-threats.md) (supports) |
+| [Meshel Alexander MD 2023](https://doi.org/10.5811/westjem.2022.12.57735) | q2 · design · r3 | i? | [The PDSA ramp simulations identified knowledge gaps, performance deficiencies and training](pdsa-simulations-identified-gaps-and-lsts.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

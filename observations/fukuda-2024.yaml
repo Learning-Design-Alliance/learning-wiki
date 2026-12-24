@@ -1,0 +1,756 @@
+# Fukuda, Nesbit & Winne (2024): just-in-time inquiry prompts and principle-based self-explanation guidance in
+# simulation-based inquiry on electric circuits. A 2 x 2 between-subjects experiment, 20 students per group.
+# The main effects come from an ANCOVA that adjusts for time in the simulation only: the pretest was not used as a
+# covariate because it interacted with group, so that interaction is recorded from the separate moderation analysis.
+# In Tables 3 to 6, G1 is prompts only, G2 self-explanation only and G3 both, each against control.
+# 83 took part and three pretest outliers were removed; the pretest had low reliability (alpha 0.42).
+
+schema_version: 2
+study:
+  key: fukuda-2024
+  citation: Fukuda, M., Nesbit, J. C., & Winne, P. H. (2024). Effects of just-in-time inquiry prompts
+    and principle-based self-explanation guidance on learning and use of domain texts in simulation-based
+    inquiry learning. Frontiers in Education, 9, 1446941.
+  doi: 10.3389/feduc.2024.1446941
+  design:
+    family: randomized-controlled-trial
+    design_detail: Participants randomly assigned to one of four groups in a 2 x 2 between-subjects factorial
+      experiment (inquiry prompts by principle-based self-explanation guidance), with pretest and immediate
+      posttest. The article calls it an experiment, not a randomized controlled trial.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: guidance-improves-inquiry-learning-outcomes
+  bearing: qualifies
+  anchor: fukuda-et-al-2024
+evidence_base:
+  unit: participants
+  size:
+    value: 80
+    unit: participants
+  additional_sizes:
+  - value: 83
+    unit: participants
+    note: recruited; three pretest outliers were excluded from analyses
+  population:
+    description: Volunteers from nine universities in Japan and the Japanese community at a university
+      in Canada, in faculties such as education, social science and economics; science students and experienced
+      science tutors were not eligible. 52 of 83 were women.
+    age:
+      unit: years
+      min: 18
+      max: 24
+      mean: 19.73
+      sd: 1.4
+      note: of the 83 recruited
+  context:
+    setting: Individual sessions over Zoom on a website with a PhET direct-current circuit simulation,
+      hyperlinked physics texts, note templates and an answer tab; participants thought aloud. An experimenter
+      watched and triggered the prompts.
+  arms:
+  - id: inquiry-prompts
+    description: Pre-recorded spoken prompts, triggered by the experimenter from a decision map to fit
+      what the learner was doing, for variables, predictions, planning, testing and rule generation; general
+      "Explain your rules" prompt at the end.
+    size:
+      value: 20
+      unit: participants
+    elements:
+    - term: just-in-time inquiry prompts
+      anchors:
+      - elements/scaffolded-inquiry
+    dose:
+      amount: 2
+      unit: hours
+      detail: one individual online session designed to span 2 h; actual time varied
+    delivery:
+      grouping: individual
+      basis: stated
+    implementation_notes:
+    - Not every participant got every prompt; those with lower pretest scores were prompted more often
+      (r = −0.36)
+  - id: self-explanation-guidance
+    description: Before the inquiry, explained each basic term without the text, read about it and explained
+      it again (about 20 minutes); after it, explained the discovered rules using the laws and principles
+      in the texts. No inquiry prompts.
+    size:
+      value: 20
+      unit: participants
+    elements:
+    - term: principle-based self-explanation guidance
+      anchors:
+      - elements/self-explanation
+    dose:
+      amount: 2
+      unit: hours
+      detail: one individual online session designed to span 2 h; actual time varied
+    delivery:
+      grouping: individual
+      basis: stated
+  - id: prompts-plus-self-explanation
+    description: Both the just-in-time inquiry prompts and the principle-based self-explanation guidance.
+    size:
+      value: 20
+      unit: participants
+    elements:
+    - term: inquiry prompts and principle-based self-explanation guidance
+      anchors:
+      - elements/scaffolded-inquiry
+      - elements/self-explanation
+    dose:
+      amount: 2
+      unit: hours
+      detail: one individual online session designed to span 2 h; actual time varied
+    delivery:
+      grouping: individual
+      basis: stated
+  - id: control
+    description: The same simulation, texts, tasks and strategy descriptions with no inquiry prompts,
+      and only the general "Explain your rules" prompt.
+    size:
+      value: 20
+      unit: participants
+    dose:
+      amount: 2
+      unit: hours
+      detail: one individual online session designed to span 2 h; actual time varied
+    delivery:
+      grouping: individual
+      basis: stated
+comparisons:
+- id: prompts-main
+  kind: between-groups
+  index_arm:
+  - inquiry-prompts
+  - prompts-plus-self-explanation
+  reference_arm:
+  - self-explanation-guidance
+  - control
+  description: Main effect of inquiry prompts, over self-explanation guidance.
+- id: self-explanation-main
+  kind: between-groups
+  index_arm:
+  - self-explanation-guidance
+  - prompts-plus-self-explanation
+  reference_arm:
+  - inquiry-prompts
+  - control
+  description: Main effect of principle-based self-explanation guidance, over inquiry prompts.
+- id: factorial-interaction
+  kind: other
+  index_arm: prompts-plus-self-explanation
+  reference_arm:
+  - inquiry-prompts
+  - self-explanation-guidance
+  - control
+  description: Interaction of the two factors in the 2 x 2 design.
+- id: four-groups
+  kind: other
+  index_arm:
+  - inquiry-prompts
+  - self-explanation-guidance
+  - prompts-plus-self-explanation
+  reference_arm: control
+  description: Omnibus comparison of the four groups.
+- id: inq-vs-control
+  kind: between-groups
+  index_arm: inquiry-prompts
+  reference_arm: control
+  description: Inquiry prompts only against control.
+- id: se-vs-control
+  kind: between-groups
+  index_arm: self-explanation-guidance
+  reference_arm: control
+  description: Self-explanation guidance only against control.
+- id: both-vs-control
+  kind: between-groups
+  index_arm: prompts-plus-self-explanation
+  reference_arm: control
+  description: Both supports against control.
+observations:
+- id: inquiry-prompts-main-effect
+  sample:
+    value: 80
+    unit: participants
+  comparison_ref: prompts-main
+  outcome:
+    construct: Application of electric circuit rules
+    source_language: rule application
+    measure: Nine 4-option multiple-choice items with a written reason for each answer; same test before
+      and after
+    scale: 0 to 27
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the inquiry session
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.07
+    statistic: F(1, 75) = 5.614
+    p_value: '0.02'
+    model: Two-way ANCOVA with time in the simulation tab as covariate; pretest left out because it interacted
+      with group
+  moderators:
+    reported:
+    - variable: prior knowledge (pretest score)
+      relationship: Prompts alone, against control, helped students with medium and high pretest scores
+        and made no detectable difference for those with low scores.
+      source_quote: It suggests that prompts were not eﬀective for participants without some degree of
+        prior knowledge.
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: main eﬀect of inquiry prompts [F(1, 75) = 5.614, p = 0.02, partial η2 = 0.07]
+  source_location: Results 3.2
+- id: self-explanation-main-effect
+  sample:
+    value: 80
+    unit: participants
+  comparison_ref: self-explanation-main
+  outcome:
+    construct: Application of electric circuit rules
+    source_language: rule application
+    measure: Nine 4-option multiple-choice items with a written reason for each answer; same test before
+      and after
+    scale: 0 to 27
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the inquiry session
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.02
+    statistic: F(1, 75) = 1.451
+    p_value: '0.23'
+    model: Two-way ANCOVA with time in the simulation tab as covariate; pretest left out because it interacted
+      with group
+    interpretation: Not statistically detectable.
+  moderators:
+    reported: []
+    candidate:
+    - Cognitive load of integrating the texts with the simulation (authors' interpretation)
+    - Explaining rules that were wrongly discovered (authors' interpretation)
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: main eﬀect of principle-based self-explanation guidance [F(1, 75) = 1.451, p = 0.23, partial
+    η2 = 0.02]
+  source_location: Results 3.2
+- id: prompts-by-self-explanation-interaction
+  sample:
+    value: 80
+    unit: participants
+  comparison_ref: factorial-interaction
+  outcome:
+    construct: Application of electric circuit rules
+    source_language: rule application
+    measure: Nine 4-option multiple-choice items with a written reason for each answer; same test before
+      and after
+    scale: 0 to 27
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the inquiry session
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.003
+    statistic: F(1, 75) = 0.19
+    p_value: '0.66'
+    model: Two-way ANCOVA with time in the simulation tab as covariate; pretest left out because it interacted
+      with group
+    interpretation: No interaction detected.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: an interaction involving both interventions [F(1, 75) = 0.19, p = 0.66, partial η2 = 0.003]
+  source_location: Results 3.2
+- id: prompts-by-pretest-interaction
+  sample:
+    value: 80
+    unit: participants
+  comparison_ref: inq-vs-control
+  outcome:
+    construct: Application of electric circuit rules
+    source_language: rule application
+    measure: Nine 4-option multiple-choice items with a written reason for each answer; same test before
+      and after
+    scale: 0 to 27
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the inquiry session
+  result:
+    measure_type: regression_coefficient
+    estimate: 1.93
+    unit: posttest points per pretest point
+    standard_error: 0.9
+    statistic: t = 2.16
+    p_value: '0.034'
+    model: Moderation analysis (PROCESS macro), three group dummies against control, pretest as moderator;
+      R2 = 0.29
+  moderators:
+    reported:
+    - variable: prior knowledge (pretest score)
+      relationship: The advantage of prompts alone over control grew with pretest score.
+      source_quote: Only the interaction for the vector identifying Inq by pretest score was statistically
+        detectable
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: G1 dummy × pretest (D1W) b5 1.93 0.90 2.16 0.034
+  source_location: Table 3
+- id: prompts-vs-control-low-pretest
+  sample:
+    value: 80
+    unit: participants
+  comparison_ref: inq-vs-control
+  outcome:
+    construct: Application of electric circuit rules
+    source_language: rule application
+    measure: Nine 4-option multiple-choice items with a written reason for each answer; same test before
+      and after
+    scale: 0 to 27
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the inquiry session
+  result:
+    measure_type: regression_coefficient
+    estimate: 4.12
+    unit: posttest points (0-27)
+    standard_error: 2.8
+    statistic: t = 1.47
+    p_value: '0.145'
+    model: Moderation analysis (PROCESS macro), three group dummies against control, pretest as moderator;
+      R2 = 0.29
+    note: Conditional effect at a pretest score of 3 points.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: G1 dummy (D1) Low 4.12 2.80 1.47 0.145
+  source_location: Table 4
+- id: prompts-vs-control-medium-pretest
+  sample:
+    value: 80
+    unit: participants
+  comparison_ref: inq-vs-control
+  outcome:
+    construct: Application of electric circuit rules
+    source_language: rule application
+    measure: Nine 4-option multiple-choice items with a written reason for each answer; same test before
+      and after
+    scale: 0 to 27
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the inquiry session
+  result:
+    measure_type: regression_coefficient
+    estimate: 7.99
+    unit: posttest points (0-27)
+    standard_error: 2.1
+    statistic: t = 3.80
+    p_value: 0.000 (as printed)
+    model: Moderation analysis (PROCESS macro), three group dummies against control, pretest as moderator;
+      R2 = 0.29
+    note: Conditional effect at a pretest score of 5 points.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Medium 7.99 2.10 3.80 0.000
+  source_location: Table 4
+- id: prompts-vs-control-high-pretest
+  sample:
+    value: 80
+    unit: participants
+  comparison_ref: inq-vs-control
+  outcome:
+    construct: Application of electric circuit rules
+    source_language: rule application
+    measure: Nine 4-option multiple-choice items with a written reason for each answer; same test before
+      and after
+    scale: 0 to 27
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the inquiry session
+  result:
+    measure_type: regression_coefficient
+    estimate: 13.79
+    unit: posttest points (0-27)
+    standard_error: 3.36
+    statistic: t = 4.10
+    p_value: 0.000 (as printed)
+    model: Moderation analysis (PROCESS macro), three group dummies against control, pretest as moderator;
+      R2 = 0.29
+    note: Conditional effect at a pretest score of 8 points.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: High 13.79 3.36 4.10 0.000
+  source_location: Table 4
+- id: self-explanation-by-pretest-interaction
+  sample:
+    value: 80
+    unit: participants
+  comparison_ref: se-vs-control
+  outcome:
+    construct: Application of electric circuit rules
+    source_language: rule application
+    measure: Nine 4-option multiple-choice items with a written reason for each answer; same test before
+      and after
+    scale: 0 to 27
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the inquiry session
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.03
+    unit: posttest points per pretest point
+    standard_error: 0.77
+    statistic: t = −0.04
+    p_value: '0.965'
+    model: Moderation analysis (PROCESS macro), three group dummies against control, pretest as moderator;
+      R2 = 0.29
+    interpretation: No moderation detected.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: G2 dummy × pretest (D2W) b6 −0.03 0.77 −0.04 0.965
+  source_location: Table 3
+- id: combined-by-pretest-interaction
+  sample:
+    value: 80
+    unit: participants
+  comparison_ref: both-vs-control
+  outcome:
+    construct: Application of electric circuit rules
+    source_language: rule application
+    measure: Nine 4-option multiple-choice items with a written reason for each answer; same test before
+      and after
+    scale: 0 to 27
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the inquiry session
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.07
+    unit: posttest points per pretest point
+    standard_error: 0.71
+    statistic: t = −0.11
+    p_value: '0.917'
+    model: Moderation analysis (PROCESS macro), three group dummies against control, pretest as moderator;
+      R2 = 0.29
+    interpretation: No moderation detected.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: G3 dummy × pretest (D3W) b7 −0.07 0.71 −0.11 0.917
+  source_location: Table 3
+- id: self-explanation-on-reading-time
+  sample:
+    value: 80
+    unit: participants
+  comparison_ref: se-vs-control
+  outcome:
+    construct: Time spent reading domain information
+    source_language: time spent in the information text tab
+    measure: Logged time in the information tab
+    scale: logged duration; the unit is not stated in the table
+    direction: contextual
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the session
+  result:
+    measure_type: regression_coefficient
+    estimate: 13.9
+    standard_error: 2.0
+    statistic: t = 6.97
+    p_value: < 0.001
+    model: Mediation analysis (PROCESS macro) with pretest and time in the simulation tab as covariates
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The table prints no unit; the discussion speaks of minutes when describing time
+    on the text.
+  source_quote: G2 dummy (D2) −0.31 2.04 −0.15 0.879 13.90 2.00 6.97 < 0.001
+  source_location: Table 5
+- id: self-explanation-indirect-effect
+  sample:
+    value: 80
+    unit: participants
+  comparison_ref: se-vs-control
+  outcome:
+    construct: Application of electric circuit rules
+    source_language: rule application
+    measure: Nine 4-option multiple-choice items with a written reason for each answer; same test before
+      and after
+    scale: 0 to 27
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the inquiry session
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.07
+    standard_error: 1.8
+    ci_lower: -3.57
+    ci_upper: 3.57
+    interval_type: confidence
+    unit: posttest points (0-27)
+    model: Mediation analysis (PROCESS macro) with pretest and time in the simulation tab as covariates;
+      bootstrap interval
+    interpretation: Extra reading time did not carry over into higher posttest scores. The confidence
+      level of the interval is not stated.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: G2 dummy (D2) −0.07 1.80 −3.57 3.57
+  source_location: Table 6
+- id: mean-posttest-ctl
+  sample:
+    value: 20
+    unit: participants
+  arm_ref: control
+  outcome:
+    construct: Application of electric circuit rules
+    source_language: rule application
+    measure: Nine 4-option multiple-choice items with a written reason for each answer; same test before
+      and after
+    scale: 0 to 27
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the inquiry session
+  result:
+    measure_type: mean
+    estimate: 10.95
+    sd: 6.37
+    unit: points (0-27), unadjusted
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Posttest (0-27) 10.95 6.37 16.65 6.57 9.75 6.25 14.20 6.50
+  source_location: 'Table 2 (columns: Control, Inq, SE, Inq+SE)'
+- id: mean-posttest-inq
+  sample:
+    value: 20
+    unit: participants
+  arm_ref: inquiry-prompts
+  outcome:
+    construct: Application of electric circuit rules
+    source_language: rule application
+    measure: Nine 4-option multiple-choice items with a written reason for each answer; same test before
+      and after
+    scale: 0 to 27
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the inquiry session
+  result:
+    measure_type: mean
+    estimate: 16.65
+    sd: 6.57
+    unit: points (0-27), unadjusted
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Posttest (0-27) 10.95 6.37 16.65 6.57 9.75 6.25 14.20 6.50
+  source_location: 'Table 2 (columns: Control, Inq, SE, Inq+SE)'
+- id: mean-posttest-se
+  sample:
+    value: 20
+    unit: participants
+  arm_ref: self-explanation-guidance
+  outcome:
+    construct: Application of electric circuit rules
+    source_language: rule application
+    measure: Nine 4-option multiple-choice items with a written reason for each answer; same test before
+      and after
+    scale: 0 to 27
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the inquiry session
+  result:
+    measure_type: mean
+    estimate: 9.75
+    sd: 6.25
+    unit: points (0-27), unadjusted
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Posttest (0-27) 10.95 6.37 16.65 6.57 9.75 6.25 14.20 6.50
+  source_location: 'Table 2 (columns: Control, Inq, SE, Inq+SE)'
+- id: mean-posttest-both
+  sample:
+    value: 20
+    unit: participants
+  arm_ref: prompts-plus-self-explanation
+  outcome:
+    construct: Application of electric circuit rules
+    source_language: rule application
+    measure: Nine 4-option multiple-choice items with a written reason for each answer; same test before
+      and after
+    scale: 0 to 27
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the inquiry session
+  result:
+    measure_type: mean
+    estimate: 14.2
+    sd: 6.5
+    unit: points (0-27), unadjusted
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Posttest (0-27) 10.95 6.37 16.65 6.57 9.75 6.25 14.20 6.50
+  source_location: 'Table 2 (columns: Control, Inq, SE, Inq+SE)'
+- id: pretest-equivalence
+  sample:
+    value: 80
+    unit: participants
+  comparison_ref: four-groups
+  outcome:
+    construct: Application of electric circuit rules
+    source_language: rule application
+    measure: Nine 4-option multiple-choice items with a written reason for each answer; same test before
+      and after
+    scale: 0 to 27
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: pretest, within a week before the session
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.074
+    statistic: F(3, 76) = 2.03
+    p_value: '0.12'
+    descriptives: Control 6.30 (2.49), Inq 4.30 (1.98), SE 5.15 (2.60), Inq+SE 5.50 (3.19)
+    model: One-way ANOVA over the four groups
+    interpretation: No detectable difference in pretest scores among groups.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: '[F(3, 76) = 2.03, p = 0.12, partial η2 = 0.074, Table 2]'
+  source_location: Results 3.1.1
+not_yet_extracted:
+- Conditional effects of self-explanation guidance and of both supports at low, medium and high pretest
+  (Table 4), none detectable.
+- 'Mediation: total and direct effects of prompts (6.88 each, p = 0.006 and 0.007) and the effect of both
+  supports on reading time (13.98, SE 2.23).'
+- 'Reliability: Cronbach''s alpha 0.42 (pretest) and 0.83 (posttest); score agreement 93.6% and 85.9%.'

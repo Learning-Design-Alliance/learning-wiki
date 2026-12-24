@@ -43,8 +43,9 @@ Foucauldian analysis of time-based observation records from the case studies, id
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teachers viewed district pacing calendars and standardized assessments as impediments when they pressured rushing through material regardless of mastery](pacing-calendars-standardized-assessments-impediments.md) — the general claim this finding bears on, with the studies behind it
 - [Prescribed EGRS literacy activities were routinely enacted, and the quantity of learners' writing surpassed that reported in the NEEDU report](egrs-writing-quantity-surpassed-needu.md) — related
 - [Teachers in the EGRS case-study schools taught Home Language lessons longer than the CAPS-prescribed minimum of 7 hours per week](egrs-teachers-exceeded-caps-time-minimum.md) — related
 - [A design flaw in the EGRS lesson plans is that independent learner tasks stay the same for the whole year, so growing learner proficiency is not factored in and classroom disruptions increase](egrs-lesson-plan-independent-task-design-flaw.md) — reports the opposite

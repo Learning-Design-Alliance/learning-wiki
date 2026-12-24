@@ -43,8 +43,9 @@ Mixed ANOVA of pre-test and post-test: "the phase × group interaction (F (1, 45
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Goal setting improves performance](goal-setting-improves-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Smart Goal Setting Groups Differ From Control Retention Soccer Pass Novices](smart-goal-setting-groups-differ-from-control-retention-soccer-pass-novices.md)
 - [Smart Goal Setting Groups Differ From Control Transfer Soccer Pass Novices](smart-goal-setting-groups-differ-from-control-transfer-soccer-pass-novices.md)
 - [Combining process and outcome goals did not significantly outperform any single goal type when novices learned a soccer pass](multiple-goals-not-significantly-better-than-single-goal-types-soccer-pass-novices.md) — related

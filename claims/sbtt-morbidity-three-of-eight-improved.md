@@ -43,8 +43,9 @@ Narrative synthesis of the eight included studies assessing morbidity outcomes, 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Simulation-based CRM training may translate to improved patient outcomes, including decreased mortality, based on a small number of studies](simulation-crm-training-patient-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Simulation-based team training improved clinical performance in 6 of 12 controlled studies, with improvements in secondary outcomes in three more](sbtt-clinical-performance-six-of-twelve.md) — related
 - [The effect of obstetric team training on severe postpartum hemorrhage and transfusion remains unclear, with conflicting RCT and cohort results](obstetric-team-training-postpartum-hemorrhage-unclear.md) — related
 - [PRONTO training showed no statistically significant impact on the incidence of maternal complications](pronto-no-significant-impact-maternal-complications.md) — related

@@ -44,11 +44,12 @@ A quasi-experimental comparison with non-gifted 6th graders in a public school (
 
 ## Discussion
 
-
 ## Learner Variables
 - [General Cognitive Ability](../learner-variables/general-cognitive-ability.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Teacher PD on differentiated instruction produced a small significant positive effect on mathematics achievement growth in Year 1 (β = 0.15, p = .007)](pd-differentiation-year1-positive-growth-effect.md) — the general claim this finding bears on, with the studies behind it
 - [The differentiation approach significantly increased mathematics achievement of gifted students compared with the Ministry of National Education curriculum.](differentiation-approach-beats-national-curriculum-gifted.md) — related
 - [Gifted 6th graders taught with a new differentiation approach outscored a small comparison group taught with the Program for Noticing Individual Skills in mathematics](differentiation-approach-beats-pnis-gifted-achievement.md) — related
 - [Gifted 5th graders taught with a new differentiation approach outscored a comparison group taught with the Purdue model on a ratio and proportion test](differentiation-approach-beats-purdue-model-gifted.md) — related

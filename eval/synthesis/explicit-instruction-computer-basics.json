@@ -141,6 +141,10 @@
         [
           "agent-enacted-conflict-shifts-design-thinking",
           "-"
+        ],
+        [
+          "diy-digital-learning-hits-wall",
+          "+"
         ]
       ]
     },
@@ -235,6 +239,26 @@
         [
           "genai-compresses-sysadmin-expertise-pathways",
           "~"
+        ],
+        [
+          "unsupervised-practice-slower-improvement-than-feedback-studies",
+          "+"
+        ],
+        [
+          "unsupported-training-pfl-inconclusive",
+          "~"
+        ],
+        [
+          "initial-guidance-does-not-improve-learning-from-instruction",
+          "-"
+        ],
+        [
+          "cadaver-practice-improves-sai-accuracy",
+          "+"
+        ],
+        [
+          "practice-based-vad-training-superior-retention",
+          "+"
         ]
       ]
     }

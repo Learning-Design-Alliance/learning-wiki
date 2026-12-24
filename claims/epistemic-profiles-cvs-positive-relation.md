@@ -43,11 +43,12 @@ Descriptive analysis of CVS covariate means across profiles in four samples (Fig
 
 ## Discussion
 
-
 ## Learner Variables
 - [Epistemic Beliefs](../learner-variables/epistemic-beliefs.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Students who see scientific knowledge as evolving score higher on science knowledge tests in grades 5, 8 and 11](development-epistemic-beliefs-predict-science-knowledge.md) — the general claim this finding bears on, with the studies behind it
 - [Relations between epistemic belief profiles and cognitive abilities are inconsistent across profiles and samples, though results point to above-average cognitive abilities in sophisticated profiles](epistemic-profiles-cognitive-abilities-inconsistent.md) — related
 - [A positive relation exists between the level of sophistication of epistemic belief profiles and socioeconomic status, with profile z-score ranges from -0.25 to 0.45](epistemic-profile-sophistication-ses-relation.md) — related
 - [Nonlinear epistemic belief profiles show a diverging pattern for science self-concept: multiplistic profiles score similarly or lower than absolutistic, while evidence-based profiles score similarly or higher than sophisticated](nonlinear-profiles-diverge-self-concept.md) — related

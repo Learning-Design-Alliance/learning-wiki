@@ -1,0 +1,722 @@
+# Guttormsen Schär & Zimmermann (2007): animation + voice, pictures + voice and pictures + text for
+# learning about the immune response. 36 adults, one 15-minute session, eight knowledge tasks.
+#
+# The article prints test statistics and p-values but no effect sizes, and never says how many
+# participants were in each group; per-group samples are therefore left out rather than taken as 12 each.
+# "Normalised values" were analysed and the scale of the printed means is not stated. The scores by
+# knowledge category overlap: each category regroups the same eight tasks.
+#
+# A Spearman r of 0.464 is printed for a relation the article calls "no correlation"; both are recorded.
+# In the text layer Tables 3 to 5 lose their column layout; the values used are legible there.
+
+schema_version: 2
+study:
+  key: guttormsen-schar-2007
+  citation: 'Guttormsen Schär, S., & Zimmermann, P. G. (2007). Investigating means to reduce cognitive
+    load from animations: Applying differentiated measures of knowledge representation. Journal of Research
+    on Technology in Education, 40(1), 64–78.'
+  doi: 10.1080/15391523.2007.10782497
+  design:
+    family: randomized-controlled-trial
+    design_detail: 'Experiment with a 3 × 8 mixed design: media setting between groups (animation + voice,
+      picture + voice, picture + text) and eight knowledge tasks within. That participants were randomised
+      is said only in the Discussion ("The randomisation resulted in a homogenous distribution of the
+      participants to the groups"); the procedure and the group sizes are not given.'
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+  - claim: voice-media-outperform-picture-text-overall
+    bearing: supports
+    anchor: guttormsen-schär-2007
+  - claim: animations-pacify-learners-navigation-imbalance
+    bearing: supports
+    anchor: guttormsen-schär-2007
+  - claim: flow-control-unused-no-learning-correlation
+    bearing: supports
+    anchor: guttormsen-schär-2007
+evidence_base:
+  unit: participants
+  size:
+    value: 36
+    unit: participants
+  additional_sizes:
+    - value: 8
+      unit: items
+      note: knowledge test tasks per participant
+  population:
+    description: Paid adults (20 male, 16 female) of varied educational background, mostly students; life-science
+      students with interfering knowledge were excluded.
+    age:
+      unit: years
+      min: 20
+      max: 35
+  context:
+    setting: Fully computerised experiment, 25 to 45 minutes; the tests had no time limit.
+    content: The human immune response, from a virus entering the body to the reactions of T-cells and
+      B-cells, pitched for novices.
+  arms:
+    - id: animation-voice
+      description: Animation with synchronised narration (AV); learners could start, stop and repeat sections.
+      elements:
+        - term: animation
+        - term: flow control
+      dose:
+        amount: 15
+        unit: minutes
+        detail: fixed learning time, one session
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+      implementation_notes:
+        - Participants rarely used the flow control and tended to repeat the full animation sequence.
+    - id: picture-voice
+      description: Nine still pictures taken from the animation, each with the same narration (PV); learners
+        moved with next and previous buttons.
+      dose:
+        amount: 15
+        unit: minutes
+        detail: fixed learning time, one session
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+    - id: picture-text
+      description: The same nine pictures with the same words as written text beside them (PT), meant
+        as the control; next and previous buttons.
+      dose:
+        amount: 15
+        unit: minutes
+        detail: fixed learning time, one session
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+comparisons:
+  - id: av-vs-pt
+    kind: between-groups
+    index_arm: animation-voice
+    reference_arm: picture-text
+    description: Animation with voice against pictures with written text.
+  - id: pv-vs-pt
+    kind: between-groups
+    index_arm: picture-voice
+    reference_arm: picture-text
+    description: 'Pictures with voice against the same pictures with written text: spoken against written
+      words.'
+  - id: av-vs-pv
+    kind: between-groups
+    index_arm: animation-voice
+    reference_arm: picture-voice
+    description: Animation against still pictures, both with voice.
+  - id: three-media
+    kind: between-groups
+    index_arm:
+      - animation-voice
+      - picture-voice
+    reference_arm: picture-text
+    description: Effect of media over the three settings, for one knowledge category.
+  - id: within-av
+    kind: none
+    index_arm: animation-voice
+    description: Association within the animation + voice group; no contrast.
+observations:
+  - id: overall-av-vs-pt
+    comparison_ref: av-vs-pt
+    outcome:
+      construct: Knowledge of the immune response, all tasks
+      source_language: learning performance
+      measure: Eight computerised knowledge tasks (facts or process, visual or verbal, passive or active)
+      scale: normalised score; the scale is not stated
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the 15-minute learning session
+    result:
+      measure_type: other
+      statistic: Mann-Whitney Z = -2.85
+      p_value: '0.004'
+      note: Table 3 column is headed Chi2/Z; its footnote marks this value as Mann-Whitney.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: How many of the 36 participants were in each group is not reported, so no sample
+      is given for this result.
+    source_quote: AV > PT -2.85 * 0.004
+    source_location: Table 3
+  - id: overall-pv-vs-pt
+    comparison_ref: pv-vs-pt
+    outcome:
+      construct: Knowledge of the immune response, all tasks
+      source_language: learning performance
+      measure: Eight computerised knowledge tasks (facts or process, visual or verbal, passive or active)
+      scale: normalised score; the scale is not stated
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the 15-minute learning session
+    result:
+      measure_type: other
+      statistic: Mann-Whitney Z = -2.90
+      p_value: '0.004'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: How many of the 36 participants were in each group is not reported, so no sample
+      is given for this result.
+    source_quote: PV > PT -2.90 * 0.004
+    source_location: Table 3
+  - id: overall-av-vs-pv
+    comparison_ref: av-vs-pv
+    outcome:
+      construct: Knowledge of the immune response, all tasks
+      source_language: learning performance
+      measure: Eight computerised knowledge tasks (facts or process, visual or verbal, passive or active)
+      scale: normalised score; the scale is not stated
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the 15-minute learning session
+    result:
+      measure_type: other
+      interpretation: No advantage of animation over still pictures; Hypothesis 1 was not supported.
+      note: No test statistic or p-value is printed for this contrast.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: How many of the 36 participants were in each group is not reported, so no sample
+      is given for this result.
+    source_quote: The animated presentation did not result in a better learning performance than when
+      the visual information was presented statically.
+    source_location: Discussion; Table 3
+  - id: mean-knowledge-picture-text
+    arm_ref: picture-text
+    outcome:
+      construct: Knowledge of the immune response, all tasks
+      source_language: learning performance
+      measure: Eight computerised knowledge tasks (facts or process, visual or verbal, passive or active)
+      scale: normalised score; the scale is not stated
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the 15-minute learning session
+    result:
+      measure_type: mean
+      estimate: 1.5
+      sd: 1.39
+      unit: mean knowledge-test score, scale not stated
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: How many of the 36 participants were in each group is not reported, so no sample
+      is given for this result.
+    source_quote: Picture + Text (PT) 1.50 1.39
+    source_location: Table 3
+  - id: mean-knowledge-picture-voice
+    arm_ref: picture-voice
+    outcome:
+      construct: Knowledge of the immune response, all tasks
+      source_language: learning performance
+      measure: Eight computerised knowledge tasks (facts or process, visual or verbal, passive or active)
+      scale: normalised score; the scale is not stated
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the 15-minute learning session
+    result:
+      measure_type: mean
+      estimate: 2.18
+      sd: 1.64
+      unit: mean knowledge-test score, scale not stated
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: How many of the 36 participants were in each group is not reported, so no sample
+      is given for this result.
+    source_quote: Picture + Voice (PV) 2.18 1.64
+    source_location: Table 3
+  - id: mean-knowledge-animation-voice
+    arm_ref: animation-voice
+    outcome:
+      construct: Knowledge of the immune response, all tasks
+      source_language: learning performance
+      measure: Eight computerised knowledge tasks (facts or process, visual or verbal, passive or active)
+      scale: normalised score; the scale is not stated
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the 15-minute learning session
+    result:
+      measure_type: mean
+      estimate: 2.15
+      sd: 1.61
+      unit: mean knowledge-test score, scale not stated
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: How many of the 36 participants were in each group is not reported, so no sample
+      is given for this result.
+    source_quote: Animation + Voice (AV) 2.15 1.61
+    source_location: Table 3
+  - id: fact-av-vs-pt
+    comparison_ref: av-vs-pt
+    outcome:
+      construct: Fact knowledge of the immune response
+      source_language: fact knowledge
+      measure: The four facts tasks
+      scale: normalised score; the scale is not stated
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the 15-minute learning session
+    result:
+      measure_type: other
+      statistic: Chi2 = 8.590
+      p_value: '0.003'
+      descriptives: PT 4.93 (SD 2.85), PV 8.21 (SD 1.59), AV 8.42 (SD 1.77)
+      note: Chi2 as printed; the test behind it is not named.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: How many of the 36 participants were in each group is not reported, so no sample
+      is given for this result.
+    source_quote: 4.93 8.21 8.42 ... 8.590 8.923 0.003 0.003
+    source_location: Table 5
+  - id: fact-pv-vs-pt
+    comparison_ref: pv-vs-pt
+    outcome:
+      construct: Fact knowledge of the immune response
+      source_language: fact knowledge
+      measure: The four facts tasks
+      scale: normalised score; the scale is not stated
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the 15-minute learning session
+    result:
+      measure_type: other
+      statistic: Chi2 = 8.923
+      p_value: '0.003'
+      descriptives: PT 4.93 (SD 2.85), PV 8.21 (SD 1.59), AV 8.42 (SD 1.77)
+      note: Chi2 as printed; the test behind it is not named.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: How many of the 36 participants were in each group is not reported, so no sample
+      is given for this result.
+    source_quote: 4.93 8.21 8.42 ... 8.590 8.923 0.003 0.003
+    source_location: Table 5
+  - id: active-av-vs-pt
+    comparison_ref: av-vs-pt
+    outcome:
+      construct: Active knowledge of the immune response
+      source_language: active knowledge
+      measure: The four active tasks (reconstructing knowledge)
+      scale: normalised score; the scale is not stated
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the 15-minute learning session
+    result:
+      measure_type: other
+      statistic: Chi2 = 6.063
+      p_value: '0.014'
+      descriptives: PT 7.09 (SD 3.03), PV 11.81 (SD 1.82), AV 10.38 (SD 2.75)
+      note: Chi2 as printed; the test behind it is not named.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: How many of the 36 participants were in each group is not reported, so no sample
+      is given for this result.
+    source_quote: 7.09 11.81 10.38 ... 6.063 11.88 0.014 0.001
+    source_location: Table 5
+  - id: active-pv-vs-pt
+    comparison_ref: pv-vs-pt
+    outcome:
+      construct: Active knowledge of the immune response
+      source_language: active knowledge
+      measure: The four active tasks (reconstructing knowledge)
+      scale: normalised score; the scale is not stated
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the 15-minute learning session
+    result:
+      measure_type: other
+      statistic: Chi2 = 11.88
+      p_value: '0.001'
+      descriptives: PT 7.09 (SD 3.03), PV 11.81 (SD 1.82), AV 10.38 (SD 2.75)
+      note: Chi2 as printed; the test behind it is not named.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: How many of the 36 participants were in each group is not reported, so no sample
+      is given for this result.
+    source_quote: 7.09 11.81 10.38 ... 6.063 11.88 0.014 0.001
+    source_location: Table 5
+  - id: visual-av-vs-pt
+    comparison_ref: av-vs-pt
+    outcome:
+      construct: Visual knowledge of the immune response
+      source_language: visual knowledge
+      measure: The four visual tasks
+      scale: normalised score; the scale is not stated
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the 15-minute learning session
+    result:
+      measure_type: other
+      statistic: Chi2 = 5.258
+      p_value: '0.022'
+      descriptives: PT 6.79 (SD 3.16), PV 9.94 (SD 1.86), AV 10.18 (SD 3.19)
+      note: Chi2 as printed; the test behind it is not named.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: How many of the 36 participants were in each group is not reported, so no sample
+      is given for this result.
+    source_quote: 6.79 9.94 10.18 ... 5.258 4.781 0.022 0.029
+    source_location: Table 5
+  - id: visual-pv-vs-pt
+    comparison_ref: pv-vs-pt
+    outcome:
+      construct: Visual knowledge of the immune response
+      source_language: visual knowledge
+      measure: The four visual tasks
+      scale: normalised score; the scale is not stated
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the 15-minute learning session
+    result:
+      measure_type: other
+      statistic: Chi2 = 4.781
+      p_value: '0.029'
+      descriptives: PT 6.79 (SD 3.16), PV 9.94 (SD 1.86), AV 10.18 (SD 3.19)
+      note: Chi2 as printed; the test behind it is not named.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: How many of the 36 participants were in each group is not reported, so no sample
+      is given for this result.
+    source_quote: 6.79 9.94 10.18 ... 5.258 4.781 0.022 0.029
+    source_location: Table 5
+  - id: process-three-media
+    sample:
+      value: 36
+      unit: participants
+    comparison_ref: three-media
+    outcome:
+      construct: Process knowledge of the immune response
+      source_language: process knowledge
+      measure: The four process tasks
+      scale: normalised score; the scale is not stated
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the 15-minute learning session
+    result:
+      measure_type: other
+      descriptives: PT 7.07 (SD 2.67), PV 9.27 (SD 1.80), AV 8.76 (SD 3.23)
+      interpretation: No effect of media reported.
+      note: No statistic or p-value is printed for this null.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: 7.07 9.27 8.76 ... No effect
+    source_location: Table 5
+  - id: passive-three-media
+    sample:
+      value: 36
+      unit: participants
+    comparison_ref: three-media
+    outcome:
+      construct: Passive knowledge of the immune response
+      source_language: passive knowledge
+      measure: The four passive tasks (recognising information)
+      scale: normalised score; the scale is not stated
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the 15-minute learning session
+    result:
+      measure_type: other
+      descriptives: PT 4.91 (SD 2.72), PV 5.67 (SD 1.55), AV 6.80 (SD 3.26)
+      interpretation: No effect of media reported.
+      note: No statistic or p-value is printed for this null.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: 4.91 5.67 6.80 ... No effect
+    source_location: Table 5
+  - id: verbal-three-media
+    sample:
+      value: 36
+      unit: participants
+    comparison_ref: three-media
+    outcome:
+      construct: Verbal knowledge of the immune response
+      source_language: verbal knowledge
+      measure: The four verbal tasks
+      scale: normalised score; the scale is not stated
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the 15-minute learning session
+    result:
+      measure_type: other
+      descriptives: PT 5.21 (SD 3.41), PV 7.54 (SD 1.76), AV 7.00 (SD 3.18)
+      interpretation: No effect of media reported.
+      note: No statistic or p-value is printed for this null.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: 5.21 7.54 7.00 ... No effect
+    source_location: Table 5
+  - id: mean-navigation-animation-voice
+    arm_ref: animation-voice
+    outcome:
+      construct: Use of navigation controls
+      source_language: navigation activities
+      measure: Logged clicks on the navigation elements during learning
+      scale: count of actions
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the 15-minute learning session
+    result:
+      measure_type: mean
+      estimate: 8.54
+      unit: navigation actions
+      note: No SD is printed and the groups were not tested against each other. The picture groups had
+        to click to reach each next picture (nine clicks needed), so the counts are not directly comparable.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: How many of the 36 participants were in each group is not reported, so no sample
+      is given for this result.
+    source_quote: The mean number of navigation activities for the AV group was 8.54, 34.11 for PV and
+      34.92 for PT.
+    source_location: Results, Navigation activity
+  - id: mean-navigation-picture-voice
+    arm_ref: picture-voice
+    outcome:
+      construct: Use of navigation controls
+      source_language: navigation activities
+      measure: Logged clicks on the navigation elements during learning
+      scale: count of actions
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the 15-minute learning session
+    result:
+      measure_type: mean
+      estimate: 34.11
+      unit: navigation actions
+      note: No SD is printed and the groups were not tested against each other. The picture groups had
+        to click to reach each next picture (nine clicks needed), so the counts are not directly comparable.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: How many of the 36 participants were in each group is not reported, so no sample
+      is given for this result.
+    source_quote: The mean number of navigation activities for the AV group was 8.54, 34.11 for PV and
+      34.92 for PT.
+    source_location: Results, Navigation activity
+  - id: mean-navigation-picture-text
+    arm_ref: picture-text
+    outcome:
+      construct: Use of navigation controls
+      source_language: navigation activities
+      measure: Logged clicks on the navigation elements during learning
+      scale: count of actions
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the 15-minute learning session
+    result:
+      measure_type: mean
+      estimate: 34.92
+      unit: navigation actions
+      note: No SD is printed and the groups were not tested against each other. The picture groups had
+        to click to reach each next picture (nine clicks needed), so the counts are not directly comparable.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: How many of the 36 participants were in each group is not reported, so no sample
+      is given for this result.
+    source_quote: The mean number of navigation activities for the AV group was 8.54, 34.11 for PV and
+      34.92 for PT.
+    source_location: Results, Navigation activity
+  - id: r-navigation-knowledge-av
+    comparison_ref: within-av
+    outcome:
+      construct: Knowledge of the immune response, all tasks
+      source_language: learning performance
+      measure: Eight computerised knowledge tasks (facts or process, visual or verbal, passive or active)
+      scale: normalised score; the scale is not stated
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the 15-minute learning session
+    result:
+      measure_type: correlation
+      estimate: 0.464
+      statistic: Spearman rank correlation
+      interpretation: The article reports this as no correlation.
+      note: No p-value or group size is printed. The authors also doubt the analysis is valid, because
+        the flow control was rarely used.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: How many of the 36 participants were in each group is not reported, so no sample
+      is given for this result.
+    source_quote: There was no correlation between the navigation activities in the AV setting and the
+      knowledge tests (Spearmans Rank Korrelation, r=0.464).
+    source_location: Results, Navigation activity
+not_yet_extracted:
+  - 'Main effects of knowledge category within participants (Table 4): process over facts t = 2.94, p
+    = 0.006; active over passive t = 7.12; visual over verbal t = 3.90.'
+  - Regressions of knowledge on education level (process p = 0.042, active p = 0.016) and on prior knowledge
+    (process 0.011, passive 0.021, active 0.014, visual 0.043); no coefficients printed.
+  - 'Media preference: no significant differences between the groups, no figures printed.'

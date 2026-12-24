@@ -46,6 +46,8 @@ Post-intervention ANOVA on Engagement Inventory scores in the same three-group p
 Problems in the article itself, found on checking this page against it: Article is internally inconsistent: the text says the two game groups did not differ on any variable, but Table 5 lists Exp1-Exp2 differences on affective motivation and motivation behavior; the disengagement row (F = 5.365, partial eta squared 0.069) does not fit its own F; Table 3 labels the cooperative-only group 'Competitive'.
 
 ## Related Claims
+
+- [Game-based learning in primary and early secondary STEM education shows moderate positive effects on cognition, motivation, and behaviour compared to traditional classrooms](games-stem-moderate-positive-effects-cognition-motivation-behaviour.md) — the general claim this finding bears on, with the studies behind it
 - [Cooperative-only and mixed cooperative-and-competitive games did not differ significantly on classroom climate; the article's results for engagement are inconsistent](game-mechanics-no-differential-effect.md) — related
 - [A 12-session game-based learning program improves secondary students' perception of classroom climate in socially deprived communities, with post-test differences favoring both experimental groups over the control group](gbl-improves-classroom-climate-znts.md) — related
 - [Disengagement decreased after playful service-learning and increased after the traditional methodology](playful-sl-reduced-disengagement-versus-traditional.md) — related

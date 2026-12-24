@@ -45,6 +45,8 @@ N-gain comparison of two groups of 65 students each (SMM and PK), made up of exi
 Problems in the article itself, found on checking this page against it: The article reads its school-rank interaction as the high-ranked school benefiting most, but its own Table 5 shows the larger gap between methods in the medium-ranked school (0.48 vs 0.32, against 0.50 vs 0.45).
 
 ## Related Claims
+
+- [Concept mapping has a moderate overall positive effect on science achievement for elementary and secondary students (g = 0.776)](concept-maps-moderate-overall-science-achievement-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Descriptively, SMM students scored higher on pretest, posttest, and N-gain of mathematical reasoning ability than PK students overall](descriptive-kpm-means-smm-pk.md) — possibly the same claim (merge candidate)
 - [Grade 8 classes taught with a mind mapping strategy scored higher on a mathematical reasoning post-test than conventionally taught classes, but they also started higher](mind-mapping-higher-kpm-achievement.md) — related
 - [There is no interaction between learning (SMM vs PK) and early mathematical ability (KAM) in increasing mathematical reasoning ability](no-learning-kam-interaction-kpm.md) — related

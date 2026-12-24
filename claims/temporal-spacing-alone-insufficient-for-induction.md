@@ -43,8 +43,9 @@ In the same 88-subject Experiment 1, the Temporal Spaced condition matched the I
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The interleaving benefit is not caused by spacing, and the benefit extends to delayed tests](interleaving-not-spacing-persists-over-delay.md) — the general claim this finding bears on, with the studies behind it
 - [Interleaving Improves Discrimination](interleaving-improves-discrimination.md) — related
 - [When exemplars are already interleaved, larger temporal spacing between same-category exemplars yields better inductive learning than smaller spacing](larger-spacing-better-interleaved-induction.md) — related
 - [Interleaving category examples improves inductive category learning for visual and mathematical materials, but not for expository texts or word categories](interleaving-improves-inductive-learning.md) — related

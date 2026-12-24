@@ -1,0 +1,70 @@
+{
+  "principle": "patterns/real-time-data-representation",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "immediate-own-motion-most-effective-graphing-motion",
+      "question": "Does linking a graph live to a real or simulated motion improve learners' understanding of motion graphs?",
+      "members": [
+        [
+          "both-technologies-significant-gains-lidar-larger",
+          "+"
+        ],
+        [
+          "tracker-lessons-large-kinematics-gains",
+          "~"
+        ],
+        [
+          "robot-kinematic-activity-no-tug-k-effect",
+          "-"
+        ],
+        [
+          "predict-then-explore-air-track-improves-understanding",
+          "+"
+        ],
+        [
+          "lab-discourse-differs-by-instrumentation",
+          "+"
+        ],
+        [
+          "embodied-graph-interaction-asymmetry",
+          "~"
+        ],
+        [
+          "manual-graphing-outperformed-computer-constructed-graphs",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "mer-benefits-depend-on-instructional-support",
+      "question": "Do learners need help connecting several representations before the extra ones pay off?",
+      "members": [
+        [
+          "explicit-comparison-questions-link-representations",
+          "+"
+        ],
+        [
+          "sense-making-support-first-prerequisite",
+          "~"
+        ],
+        [
+          "connections-only-when-prompted",
+          "+"
+        ],
+        [
+          "students-need-prompting-connect-mers",
+          "+"
+        ],
+        [
+          "multiple-graphical-representations-benefit-with-self-explanation-prompts",
+          "+"
+        ],
+        [
+          "active-integration-improves-learning-exp2",
+          "+"
+        ]
+      ]
+    }
+  ]
+}

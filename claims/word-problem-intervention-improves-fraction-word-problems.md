@@ -44,11 +44,12 @@ Analysis of covariance on the word-problem outcome in the RCT, controlling prete
 
 ## Discussion
 
-
 ## Learner Variables
 - [Proportional Reasoning](../learner-variables/proportional-reasoning.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Schema-based instruction significantly improves seventh-grade students' proportional problem solving at posttest compared with business-as-usual instruction](sbi-improves-proportional-problem-solving-posttest.md) — the general claim this finding bears on, with the studies behind it
 - [Reasoning moderates the word-problem intervention's advantage, and the intervention did not compensate for low reasoning](reasoning-moderator-word-problem-intervention.md) — related
 - [Supported self-explaining produces higher-quality explanations of fraction magnitude differences than a word-problem component](supported-self-explaining-improves-explanation-quality.md) — related
 - [Supported self-explaining improves accuracy of fraction magnitude comparisons more than a word-problem intervention component in at-risk fourth graders](supported-self-explaining-improves-magnitude-comparison-accuracy.md) — related
@@ -58,5 +59,5 @@ Analysis of covariance on the word-problem outcome in the RCT, controlling prete
 - [Schema-based multiplicative word-problem instruction transfers to additive word problems, but additive instruction does not transfer to multiplicative problems](multiplicative-word-problem-instruction-superior.md) — related
 - [Schema-based multiplicative word-problem instruction produces broader transfer to fraction word problems than additive word-problem instruction in fourth graders at risk](multiplicative-word-problem-broader-transfer.md) — related
 - [The word-problem intervention outperformed the explaining condition on fraction word problems (ES = 1.48), closing at-risk learners' gap to not-at-risk peers](wp-outscored-exp-word-problems-es-148.md) — possibly the same claim (merge candidate)
-- [Schema-based instruction outperformed general-strategy instruction on word-problem measures](schema-based-instruction-outperforms-general-strategy.md) — related
+- [Schema-based instruction beats general-strategy instruction on third graders' word problems in one randomised trial and does not differ from it in another](schema-based-instruction-outperforms-general-strategy.md) — related
 - [Schema-broadening tutoring with mathematical equations improves word-problem outcomes for students at-risk for or with LD](schema-broadening-equations-tutoring.md) — related

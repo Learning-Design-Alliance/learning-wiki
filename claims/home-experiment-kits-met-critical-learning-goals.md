@@ -63,8 +63,9 @@ Authors' interpretive statement in the remote implementation section: at-home ex
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](physical-experience-enhances-science-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Free-response survey responses: 14 of 23 students reported improved troubleshooting of experimental setups and 9 reported enjoyment of the hands-on experience](kit-free-response-benefits-troubleshooting-enjoyment.md) — a narrower finding that bears on this claim
 - [Student engagement and satisfaction were maintained in the remote kit-based labs: no tuning out was observed and a majority felt the remote labs were equal to in-person labs](remote-kit-labs-engagement-and-satisfaction-maintained.md) — related
 - [Remote labs were roughly as instructive as, and slightly more interesting than, in-person labs in an introductory physics course](claim-remote-labs-at-least-as-effective-as-in-person.md) — related

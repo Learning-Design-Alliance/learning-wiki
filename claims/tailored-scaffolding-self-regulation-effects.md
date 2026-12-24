@@ -69,11 +69,10 @@ Post hoc multilevel model with self-monitoring as criterion: self-monitoring was
 - [Self-Regulation](../learner-variables/self-regulation.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Adaptive scaffolding did not significantly predict gameplay learning performance, cognitive load, or self-regulation compared with nonadaptive scaffolding in a medical emergency game](adaptive-scaffolding-no-gameplay-differences-yoked-rct.md) — related
+- [Adaptive scaffolding did not significantly predict gameplay learning performance, cognitive load, or self-regulation compared with nonadaptive scaffolding in a medical emergency game](adaptive-vs-nonadaptive-scaffolding-no-differences-gbl.md) — related
 - [Coincidental tailored scaffolding occurred in 64.9% of nonadaptive-group scenarios, attenuating the yoked-control comparison](coincidental-tailored-scaffolding-64-9-percent.md) — related
 - [Exploratory analyses suggest tailored scaffolding shortened scenario completion time and time to vital interventions, with mixed effects by scaffolding type](tailored-scaffolding-speed-exploratory.md) — related
 - [Tailored supportive information significantly lowered cognitive load in exploratory analyses within the nonadaptive group](tailored-supportive-information-lowered-cognitive-load.md) — related
-- [Adaptive scaffolding did not significantly change accuracy, scenario completion time, systematicity, cognitive load, self-monitoring, or help-seeking during gameplay](adaptive-vs-nonadaptive-scaffolding-no-differences-gbl.md) — related
 - [The presence of the extended checklist increased self-monitoring regardless of whether it was tailored (post hoc)](extended-checklist-presence-increased-self-monitoring.md) — related
 - [Tailored scaffolding lowered cognitive load in the nonadaptive group (exploratory)](tailored-scaffolding-lowered-cognitive-load-abcdesim.md) — related
 - [Tailored supportive information reduced self-monitoring and tailored procedural information reduced help-seeking, rather than increasing them (exploratory)](tailored-scaffolding-reduced-self-monitoring-help-seeking.md) — possibly the same claim (merge candidate)

@@ -46,5 +46,5 @@ The author's design argument in the model section: a two-dimensional simulation 
 
 ## Related Claims
 - [Interactive Lennard-Jones simulations can demonstrate equilibrium phases, nonequilibrium evolution, and the arrow of time to students](md-simulations-demonstrate-equilibrium-nonequilibrium.md) — related
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — related
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — related
 - [Split Attention Effect Degrades Learning](split-attention-effect-degrades-learning.md) — related

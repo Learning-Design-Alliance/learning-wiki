@@ -41,8 +41,9 @@ Structural equation modeling of self-report data from 632 Chinese university EFL
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Both mastery-approach and performance-approach goals positively predict agentic engagement in EFL learning](approach-goals-positively-predict-agentic-engagement.md) — related
 - [Perceived controlling teaching negatively predicts university EFL students' agentic engagement despite a positive indirect path through performance-approach goals](controlling-teaching-negatively-predicts-agentic-engagement.md) — related
 - [The relationship of perceived social relatedness to agentic engagement is fully mediated by both mastery-approach and performance-approach goals](social-relatedness-fully-mediated-agentic-engagement.md) — related

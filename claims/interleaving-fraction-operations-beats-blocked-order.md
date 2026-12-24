@@ -62,8 +62,11 @@ Experiment 2: 118 sixth-grade students in interleaved and blocked conditions wit
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A greater dose of interleaved mathematics practice produces higher final-test scores than blocked practice across more than a dozen randomized controlled studies](interleaved-practice-higher-delayed-test-scores-rcts.md) — the general claim this finding bears on, with the studies behind it
+
+- [Interleaving category examples improves inductive category learning for visual and mathematical materials, but not for expository texts or word categories](interleaving-improves-inductive-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Blocked practice on one fraction operation improves that operation but produces interference-based decline on the other operation](interference-between-fraction-operations-blocked-practice.md) — related
 - [Interleaved practice improves transfer to fraction division, an advantage the authors attribute to interference in the blocked addition-to-multiplication condition](interleaving-transfer-fraction-division.md) — possibly the same claim (merge candidate)
 - [Blocked practice in the reversed order (fraction multiplication before fraction addition) outperforms the standard blocked addition-to-multiplication order and matches interleaving](reversed-blocked-order-multiplication-before-addition.md) — related

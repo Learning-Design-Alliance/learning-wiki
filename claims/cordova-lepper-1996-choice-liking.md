@@ -43,8 +43,9 @@ In the same randomized experiment, choice-condition students selected icons, nam
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Providing meaningful choice during a lesson increases perceived autonomy and triggered situational interest in undergraduates learning statistics](choice-increases-autonomy-triggered-situational-interest.md) — the general claim this finding bears on, with the studies behind it
 - [Offering incidental choice increased children's willingness to give up free time to keep playing the game](cordova-lepper-1996-choice-willingness-free-time.md) — related
 - [Free choice of activities increases performance, task interest, and persistence across ages and settings](montessori-free-choice-benefits-learning.md) — a broader claim this one bears on
 - [Personalizing the fantasy context with individually relevant details increased children's liking of the activity](cordova-lepper-1996-personalization-liking.md) — related

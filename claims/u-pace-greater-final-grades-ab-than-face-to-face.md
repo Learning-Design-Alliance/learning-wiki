@@ -62,8 +62,9 @@ Same logistic regression model. Both single-component online conditions had high
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [At-risk students earned fewer A or B grades and lower cumulative exam scores than students not at risk, but at-risk U-Pace students outperformed at-risk students in all other conditions](at-risk-students-lower-outcomes-u-pace-benefits.md) — a narrower finding that bears on this claim
 - [Neither concept mastery alone nor amplified assistance alone produced greater learning than face-to-face instruction](single-components-no-learning-advantage-over-face-to-face.md) — related
 - [Final grades of A or B did not differ between U-Pace and either single-component condition (concept mastery or amplified assistance)](u-pace-grades-no-difference-single-components.md) — related

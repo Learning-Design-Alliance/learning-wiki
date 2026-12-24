@@ -45,7 +45,7 @@ Linear mixed models of parent and teacher BASC-2 externalizing scores in the ran
 
 
 ## Related Claims
-- [Behavioral parent training yields its strongest proximal effect on parenting behaviors (SMD = 0.70, parent rater) among ADHD psychosocial treatments](behavioral-parent-training-parenting-behaviors-smd-070.md) — related
+- [Behavioral parent training improves parenting behaviors, by more in parents' own ratings (SMD 0.70) than in observations (0.41)](behavioral-parent-training-parenting-behaviors-smd-070.md) — related
 - [FSN showed similar effects for students with or at risk of comorbid ADHD, ASD, or anxiety disorders](fsn-subsample-comorbid-conditions.md) — related
 - [NAT significantly reduced homeroom teacher-rated inattention and hyperactivity/impulsivity relative to control](nat-teacher-rated-symptoms-improvement.md) — reports the opposite
 - [NAT significantly reduced parent-rated inattention in children with ADHD relative to control (η²p = 0.46)](nat-parent-rated-inattention-improvement.md) — reports the opposite

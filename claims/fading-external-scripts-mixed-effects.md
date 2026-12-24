@@ -81,8 +81,9 @@ Small adaptive-fading study: "The authors compared processes and outcomes of thr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Fading worked steps improves near transfer over fixed example-problem pairs, while the idea that fading hands responsibility to the learner is a concept that studies have not isolated](fading-support-promotes-transfer-of-responsibility.md) — the general claim this finding bears on, with the studies behind it
 - [Adaptive fading adjusted to discourse quality is reported as more effective than fixed fading regimes for developing internal script components, but long-term evidence is lacking](adaptive-fading-beats-fixed-regimes-short-term.md) — related
 - [Fading of instructional support in collaborative argumentation has produced mixed results, with effectiveness depending on the fading criterion used](fading-collaborative-argumentation-mixed-results.md) — a broader claim this one bears on
 - [External scripts targeted at too low a hierarchical level can impede knowledge acquisition (overscripting)](optimal-external-scripting-level-overscripting.md) — related

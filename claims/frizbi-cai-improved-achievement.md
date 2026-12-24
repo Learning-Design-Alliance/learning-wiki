@@ -43,7 +43,8 @@ Quasi-experimental study of 55 fourth-grade students in Gazimagusa, North Cyprus
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Computer-based teaching has a large, positive, significant effect on students' academic success compared with traditional teaching methods in Turkish studies from 2006-2014](cbt-large-positive-effect-academic-success-turkey-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
 - [Computer-assisted instruction improved attitudes toward mathematics and toward computer-assisted learning](frizbi-improved-attitudes.md) — related
 - [Retention gains from computer-assisted instruction held for multiplication and division units but not for fractions](frizbi-retention-multiplication-division-not-fractions.md) — related

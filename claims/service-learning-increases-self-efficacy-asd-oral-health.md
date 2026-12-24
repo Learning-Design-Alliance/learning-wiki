@@ -43,6 +43,9 @@ Paired t-tests on a 6-item 0–100 self-efficacy scale (Cronbach's α = 0.88) in
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Perceived professional learning scores rose significantly from pre-test to post-test in four of six IMAPS-AFD-FI dimensions in the experimental group after service learning](sl-improves-professional-learning-pete.md) — the general claim this finding bears on, with the studies behind it
+
+- [Service-learning is reported to improve students' self-efficacy, self-esteem and social responsibility, but controlled school studies give mixed and often unreliable results](service-learning-improves-civic-and-personal-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Dental students' self-rated understanding of oral health and willingness to practise it were higher after a service learning programme](service-learning-improves-attitudes-willingness.md) — related

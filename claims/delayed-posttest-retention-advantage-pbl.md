@@ -43,8 +43,11 @@ ANOVA on delayed posttest administered 8 weeks after the experiment to the same 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL is superior to conventional instruction for long-term retention, according to a meta-synthesis of meta-analyses](pbl-superior-long-term-retention.md) — the general claim this finding bears on, with the studies behind it
+
+- [Combining PBL with lectures has not been shown to work better than PBL alone for medical and nursing students](pbl-lbl-combination-not-superior-to-exclusive-pbl.md) — the general claim this finding bears on, with the studies behind it
 - [Pure PBL and Hybrid PBL groups outperformed the lecturing group on overall and higher-order performance at posttest in pediatric nursing](pbl-higher-overall-higher-order-performance-posttest.md) — related
 - [Performance declined from posttest to delayed posttest in all groups, but the decline was greater for the lecturing group, whose instructional efficiency fell while PBL groups' rose](time-by-strategy-interaction-retention.md) — related
 - [PBL groups invested less mental effort and achieved higher instructional efficiency than the lecturing group](pbl-lower-mental-effort-higher-efficiency.md) — related

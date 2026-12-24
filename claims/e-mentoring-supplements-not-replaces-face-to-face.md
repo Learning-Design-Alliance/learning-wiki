@@ -43,8 +43,9 @@ Survey of 18 CNEP mentees; open-ended responses on e-mentoring's role. Ten mente
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Coaching effects do not differ significantly across school levels, and in-person versus virtual delivery shows no significant difference](coaching-no-school-level-or-mode-differences.md) — the general claim this finding bears on, with the studies behind it
 - [Mentee experiences in the CNEP program are similar to those in the PMI's novice mentoring program](cnep-experiences-similar-to-novice-mentoring.md) — related
 - [The review concludes that low-cost simulation methods' ability to fully replace high-fidelity methods remains uncertain, as some critical psychomotor or situational skills may require more immersive training](low-cost-simulation-cannot-fully-replace-high-fidelity-uncertain.md) — related
 - [Students judged that videos cannot replace bedside tutorials but could supplement them, citing flexible access, better audio-visual features, better organisation, and provision of theory](students-videos-supplement-not-replace-bedside.md) — related

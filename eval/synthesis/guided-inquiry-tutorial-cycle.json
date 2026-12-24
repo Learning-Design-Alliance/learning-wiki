@@ -1,0 +1,102 @@
+{
+  "principle": "patterns/guided-inquiry-tutorial-cycle",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "tutorials-beat-traditional-recitations",
+      "question": "Do students who work through guided-inquiry tutorials understand physics better than students taught by lecture or ordinary recitation?",
+      "members": [
+        [
+          "tutorial-outperformed-lecture-post-test",
+          "+"
+        ],
+        [
+          "tutorials-improve-conductor-insulator-posttest-performance",
+          "+"
+        ],
+        [
+          "superposition-gauss-law-tutorial-improves-post-test",
+          "+"
+        ],
+        [
+          "tutorials-85-percent-seismologist-question-correct",
+          "+"
+        ],
+        [
+          "quilt-concept-tests-improve-quantum-measurement-performance",
+          "+"
+        ],
+        [
+          "qilt-concept-tests-higher-qms-scores",
+          "+"
+        ],
+        [
+          "tutorial-group-outperforms-solution-and-textbook-aids-transfer",
+          "+"
+        ],
+        [
+          "engineering-tutorial-reduces-engineering-errors",
+          "+"
+        ],
+        [
+          "modified-tutorials-exam-performance",
+          "~"
+        ],
+        [
+          "pretest-posttest-gains-moi-tutorial",
+          "~"
+        ],
+        [
+          "tutorials-improve-quantitative-problem-performance",
+          "~"
+        ],
+        [
+          "workbook-gains-comparable-to-tutorials",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "electrostatics-tutorials-pre-post-gains",
+      "question": "Do scores rise from before to after a tutorial, in classes with no comparison group?",
+      "members": [
+        [
+          "tutorials-help-low-pretest-scorers",
+          "+"
+        ],
+        [
+          "student-tutorials-hake-gain-0-8",
+          "+"
+        ],
+        [
+          "lockin-tutorial-predicting-output-gains",
+          "+"
+        ],
+        [
+          "lockin-tutorial-predicting-input-gains",
+          "+"
+        ],
+        [
+          "quilt-time-development-pre-post-gain",
+          "+"
+        ],
+        [
+          "quantum-eraser-quilt-normalized-gain-0-72",
+          "+"
+        ],
+        [
+          "laplace-tutorial-improves-recognition-and-solving",
+          "+"
+        ],
+        [
+          "on-ramp-modules-improve-transfer-tutorial-sequence",
+          "~"
+        ],
+        [
+          "tutorial-methodology-hypothesis-falsified-deaf",
+          "-"
+        ]
+      ]
+    }
+  ]
+}

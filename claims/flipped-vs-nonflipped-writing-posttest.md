@@ -45,6 +45,8 @@ Independent t-test comparing paragraph writing posttest scores of the flipped an
 Problems in the article itself, found on checking this page against it: Prints statistics that cannot be right: eta squared = 1.21 for the grammar posttest; a pre-post grammar test said to cover the 26 non-flipped learners uses all 53 (t (52), M = 89.23); the non-flipped writing gain has t (25) = -186.87, which needs almost identical gains from every learner. Allocation called random was odd/even on an alphabetical list.
 
 ## Related Claims
+
+- [Flipped language classrooms show a large overall positive effect on language learning outcomes in higher education compared with non-flipped instruction](flipped-language-classrooms-large-overall-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Flipped instruction produced higher grammar posttest scores than lecture-based instruction among low-achieving adult basic users of English](flipped-vs-nonflipped-grammar-posttest.md) — related
 - [Flipped classroom instruction produces higher functional writing skills than traditional teaching among third-year ESP business majors](flipped-classroom-improves-functional-writing-esp-business-majors.md) — related
 - [Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class](fci-improves-iraqi-efl-writing-posttest.md) — related

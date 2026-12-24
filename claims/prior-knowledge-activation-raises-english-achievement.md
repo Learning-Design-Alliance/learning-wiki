@@ -43,8 +43,9 @@ Quasi-experimental pre-test/post-test control group study of 260 junior secondar
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Advance organizers aided learning in a 1980 meta-analysis, but activating prior topic knowledge did not improve primary pupils' text comprehension in one experiment](activation-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Activating prior knowledge raises Mathematics achievement in junior secondary students](prior-knowledge-activation-raises-mathematics-achievement.md) — related
 - [EFL preparatory students explicitly taught four reading comprehension strategies with short stories scored higher on a reading comprehension post-test than a non-randomised group following the regular syllabus, in a study with no pre-test](explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) — related
 - [Six weeks of Joint Productive Activity instruction significantly improved Nigerian Junior Secondary II students' reading comprehension performance from pre-test to post-test](jpa-improves-reading-comprehension-pre-post.md) — related

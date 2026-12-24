@@ -44,8 +44,9 @@ Task-trainer performance evaluation after the lecture in the randomized trial: C
 
 ## Discussion
 
-
 ## Related Claims
+
+- [VR-based training significantly improves procedural/technical performance compared with traditional teaching methods in health professions education (SMD = 0.90), with considerable heterogeneity](vr-procedural-outcomes-meta-analysis-smd-090.md) — the general claim this finding bears on, with the studies behind it
 - [Medical students rate VR lectures as more fun than slideshow lectures for learning ultrasound-guided lumbar puncture](vr-lecture-more-fun-than-slideshow-usg-lp.md) — related
 - [VR lecture rated more enjoyable, more effective, and less boring than slideshow lecture](vr-lecture-enjoyment-effectiveness-boredom.md) — related
 - [Distraction during lecture was reported only by slideshow participants, suggesting VR is more engaging](vr-more-engaging-fewer-distractions.md) — related

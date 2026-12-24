@@ -41,10 +41,23 @@ Follow-up electronic surveys administered to all facilitator training attendees 
 
 > "Of the 195 attendees who participated in FT since Fall 2010, 44% reported scheduled and actual implementations (58% reporting)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*After a train-the-trainer workshop, how many of those trained go on to train or lead others?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (4 design), `q1`–`q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Pfund Christine 2015](https://doi.org/10.1187/cbe.14-10-0184) | q2 · design · r3 | i? | this claim |
+| [Lord Kathryn 2017](https://doi.org/10.1136/bmjopen-2017-017759) | q1 / q2 · design · r2 | i? | [After train-the-trainer workshops in START for 173 clinicians, 40 answered the one-year fo](start-train-the-trainer-cascade-reach.md) (supports); [Admiral nurses, who do not usually supervise other staff, were unable to cascade START and](admiral-nurses-unable-to-cascade-start.md) (qualifies) |
+| [Mayrhofer A 2016](https://doi.org/10.1186/s12904-016-0081-z) | q2 · design · r2 | i? | [A train-the-trainer peer education model feasibly trained 28 trainers and 114 care home st](ttt-trained-114-learners-56-percent-of-target.md) (qualifies) |
+| [Corcoran 2003](https://doi.org/10.1037/e383112004-001) | q2 · design · r3 | i? | [Leader Teachers’ practice changed dramatically over three years of intensive professional ](leader-teacher-diffusion-uneven.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
 ## Related Claims
 - [Trained facilitators report that institutional support is essential to implementing research mentor training](institutional-support-barrier-rmt-implementation.md) — related
 - [Attendees at train-the-trainer workshops for research mentor training retrospectively rated their facilitation confidence higher after the workshop than before it](train-the-trainer-confidence-gains-rmt.md) — related
-- [Trainees feel more ready to cascade MECC training when delivery fulfils their role and goals they helped set, and many attendees are not prepared to become trainers](preparedness-role-goals-mecc-cascade.md) — related
+- [People trained to pass on MECC training feel readier to deliver it when it fits their role and strategic goals, and are less motivated by goals imposed on them](preparedness-role-goals-mecc-cascade.md) — related

@@ -43,5 +43,6 @@ Didactic experiment reported in Section 3.4, in which the Quantum TiqTaqToe vide
 
 ## Discussion
 
-
 ## Related Claims
+
+- [All scaffolding conditions show significant pre-to-post learning gains in quantum technology concepts in the serious game Qookies](qookies-significant-learning-gains-all-groups.md) — the general claim this finding bears on, with the studies behind it

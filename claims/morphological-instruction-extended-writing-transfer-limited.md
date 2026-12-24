@@ -63,12 +63,15 @@ Multilevel models of average text length (a proxy for writing fluency) and perce
 
 ## Discussion
 
-
 ## Learner Variables
 - [Morphological Awareness](../learner-variables/morphological-awareness.md) — outcome: measured as an outcome of the instruction studied
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Morphological Instruction Improves Vocabulary](morphological-instruction-improves-vocabulary.md) — the general claim this finding bears on, with the studies behind it
+
+- [Vocabulary instruction increases knowledge of taught words but shows limited transfer to untaught words or general reading comprehension](vocabulary-instruction-limited-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Morphological instruction increased correctly spelled morphologically complex words in sentence combining](morphological-instruction-correct-spelling-gains.md) — related
 - [Enhanced extensive reading yields small-to-large effect sizes across writing subscales, with the largest effects in spelling/mechanics and fluency](er-writing-effect-sizes-small-to-large.md) — related
 - [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](morphological-instruction-improves-literacy.md) — a broader claim this one bears on

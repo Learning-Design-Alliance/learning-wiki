@@ -1,0 +1,100 @@
+{
+  "principle": "principles/considering-the-opposite",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "brief-bias-education-reduces-bias-for-months-review",
+      "question": "Does teaching people to spot and counter their own biases reduce biased judgement, and does it carry over?",
+      "members": [
+        [
+          "single-session-debiasing-boosts-intuitive-accuracy",
+          "+"
+        ],
+        [
+          "ct-instruction-practice-improves-unbiased-reasoning",
+          "+"
+        ],
+        [
+          "no-cb-reduction-in-context",
+          "~"
+        ],
+        [
+          "fae-training-no-transfer",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "prior-belief-bias-aet",
+      "question": "Do people judge evidence in favour of what they already believe?",
+      "members": [
+        [
+          "my-side-bias-written-summaries-controversial-history",
+          "+"
+        ],
+        [
+          "belief-consistent-facts-better-recognized",
+          "~"
+        ],
+        [
+          "more-evaluative-comments-post-intervention-still-biased",
+          "+"
+        ],
+        [
+          "confirmation-bias-in-chatgpt-evaluation",
+          "+"
+        ],
+        [
+          "wikipedia-contributors-confirmation-bias-editing",
+          "+"
+        ],
+        [
+          "debate-moves-toward-preexisting-bias",
+          "~"
+        ],
+        [
+          "more-other-side-support-reading-other-side-text",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "im-dialogue-raises-counterargument-usage-both-domains",
+      "question": "Does practising argument with peers get learners to deal with the opposing view?",
+      "members": [
+        [
+          "counter-critique-strategy-increases-with-practice",
+          "+"
+        ],
+        [
+          "rebuttal-production-increases-after-intervention",
+          "+"
+        ],
+        [
+          "argumentation-improves-reasoning",
+          "+"
+        ],
+        [
+          "dialogic-practice-social-to-individual-gains",
+          "+"
+        ],
+        [
+          "reflection-boosts-weakening-other-argument-skill",
+          "~"
+        ],
+        [
+          "integration-learning-gains-dd-ei-highest",
+          "~"
+        ],
+        [
+          "shift-to-two-sided-reasoning-after-intervention",
+          "~"
+        ],
+        [
+          "more-evaluative-comments-post-intervention-still-biased",
+          "~"
+        ]
+      ]
+    }
+  ]
+}

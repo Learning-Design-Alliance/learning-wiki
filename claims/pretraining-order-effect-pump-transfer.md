@@ -63,8 +63,9 @@ Pairwise comparison of the pre-training and post-training groups in Experiment 3
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Pretraining learners on a system's key parts and terms before the main lesson improved knowledge and real-world transfer in one VR experiment, and is reported second-hand to improve learning in multimedia studies](pretraining-improves-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Pretraining Retention Benefit Mixed Across Experiments](pretraining-retention-benefit-mixed-across-experiments.md)
 - [All narration or animation treatments exceeded a no-instruction control on retention in the pump lesson, with only one difference among the treatments](mayer-anderson-1992-retention-pumps.md) — related
 - [Pretraining principle: in a review of five experiments, pre-lessons on names, locations, and characteristics of key components improved transfer](pretraining-principle-mayer-2008.md) — a broader claim this one bears on

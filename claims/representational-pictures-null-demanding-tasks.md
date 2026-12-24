@@ -43,8 +43,9 @@ Systematic review synthesis of studies of representational pictures with demandi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](multimedia-principle-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [One review reports that low math performers did better without representational pictures and low reading-comprehension students better with them; another found that ability slightly more often did not change picture effects](cognitive-skills-moderate-picture-effects.md) — related
 - [Representational pictures relate to better word problem-solving performance only with relatively simple tasks, with the largest effects for first-position-of-the-unknown problems](representational-pictures-help-simple-word-problems.md) — related
 - [Decorative pictures show consistently null effects on elementary schoolers' word problem-solving performance regardless of task characteristics](decorative-pictures-null-effects.md) — related

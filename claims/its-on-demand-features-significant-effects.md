@@ -86,6 +86,10 @@ In a classroom experiment with 200 middle school students, an equation-solving t
 The meta-analysis shows that tutors with these features beat classroom teaching; it does not isolate the features. Three experiments that did isolate worked examples found no extra learning over tutored problems, only a saving of time. One classroom experiment found a small benefit of letting students choose practice levels, but the choice came with coaching and the benefit did not carry over to the next unit.
 
 ## Related Claims
+
+- [Worked examples benefit learning even compared to tutored problem solving with on-demand guidance, indicating the effect is not an artefact of weak control conditions](worked-examples-beat-tutored-problem-solving.md) — the general claim this finding bears on, with the studies behind it
+
+- [Learners receiving ChatGPT-generated hints showed statistically significant learning gains compared to a no-hint control in an online mathematics tutoring experiment](chatgpt-hints-significant-gains-versus-control.md) — the general claim this finding bears on, with the studies behind it
 - [Students rarely request on-demand hints in this tutor, with no significant differences between conditions or proficiency groups](on-demand-hint-requests-rare-and-equivalent.md) — related
 - [Not requesting any hints in at least one problem is related to greater wheel-spinning, consistent with help avoidance](hint-avoidance-related-greater-wheel-spinning.md) — related
 - [Time spent with bottom-out hints correlates positively with learning, consistent with spontaneous self-explanation](bottom-out-hint-time-positive-learning-relation.md) — related

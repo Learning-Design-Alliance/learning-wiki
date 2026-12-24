@@ -45,6 +45,8 @@ Quasi-experiment with 58 third graders (29 per group) in an eight-day soil unit 
 Problems in the article itself, found on checking this page against it: The article's text says the treatment group did not drop significantly on any of the four delayed tests, but its Table 3 prints p = .002 (relational vocabulary) and p = .008 (multiple choice).
 
 ## Related Claims
+
+- [Concept mapping has a moderate overall positive effect on science achievement for elementary and secondary students (g = 0.776)](concept-maps-moderate-overall-science-achievement-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Delayed post-test performance of feedback recipients still exceeds control group post-test performance](wcf-delayed-still-exceeds-control.md) — a broader claim this one bears on
 - [Both groups improved greatly from pretest to posttest and maintained performance from posttest to delayed posttest](both-groups-gained-and-maintained-over-time.md) — a broader claim this one bears on
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — related

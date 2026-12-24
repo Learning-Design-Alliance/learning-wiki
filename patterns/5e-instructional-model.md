@@ -14,7 +14,7 @@ grain_size: lesson
 # 5E Instructional Model
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 33 claims (20 for, 11 mixed, 2 against) · 21 studies (13 causal, 2 quant-synthesis, 2 review, 2 qualitative, 1 associational, 1 design), `q1`–`q3` · 5 of 21 report an effect size · 32 claims rest on one study
+> **Evidence** · 35 claims (20 for, 13 mixed, 2 against) · 25 studies (14 causal, 3 quant-synthesis, 2 review, 2 qualitative, 2 theoretical, 1 associational, 1 design), `q1`–`q4` · 7 of 25 report an effect size · 33 claims rest on one study
 
 ## Description and scope
 
@@ -83,6 +83,14 @@ Ask for three facts when the brief omits them: **what a learner can already say 
 | `online-instructor-led` | Collect predictions in a poll or chat, run Explore in a simulation or breakout rooms with a timed task, and keep Evaluate individual | untested proposal |
 | `online-self-paced` | Require a committed prediction before the exploration unlocks, and make the explanation follow the attempt, with an individual check at the end | untested proposal |
 
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does teaching with the 5E or learning-cycle sequence raise achievement over the usual teaching?* [The 5E and related instructional models significantly improve pre-K–12 science achievement (g = 0.82)](../claims/5e-model-improves-science-achievement.md) [+M]
+- *Does the 5E or learning-cycle sequence raise interest, motivation and attitudes over the usual teaching?* [The 5E and related models significantly improve student motivation outcomes (g = 0.24)](../claims/5e-model-improves-motivation.md) [~M]
+- *Should learners attempt a problem before the idea is taught, and what must the teaching afterwards do?* [Productive Failure Improves Conceptual Learning](../claims/productive-failure-improves-conceptual-learning.md) [~M]
+
 ## Elements and limits
 
 [Prediction](../elements/prediction.md), [Inquiry-Based Exploration](../elements/inquiry-based-exploration.md), [Conceptual Overviews](../elements/conceptual-overviews.md), [Guided Practice](../elements/guided-practice.md) and [Formative Assessment](../elements/formative-assessment.md) carry the five phases. Elements that can sit inside a phase: [Structured Questioning](../elements/structured-questioning.md), [Explicit Teaching](../elements/explicit-teaching.md), [Model Revision](../elements/model-revision.md), [Peer Teaching](../elements/peer-teaching.md) and [Elaboration](../elements/elaboration.md). Principles the cycle draws on: [Inquiry-based Learning](../principles/inquiry-based-learning.md), [Understanding must be cultivated through exploration, not described or told](../principles/understanding-cultivated-not-described.md), [Active Learning](../principles/active-learning.md), [Educators should act as mediators and facilitators of learning rather than content disseminators](../principles/teacher-as-mediator-not-content-disseminator.md), [Prompted Self-Explanation](../principles/prompted-self-explanation.md) and [Formative Assessment](../principles/formative-assessment.md).
@@ -106,7 +114,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Model analysis of the explore all paths concept showed instruction was ineffective in shifting students from the incorrect single path model towards the correct model](../claims/model-analysis-explore-all-paths-ineffective.md) [~W]
 - [Grade 7 students' scores on a one-dimensional-motion problem-solving test rose from pre-test to post-test around 5E lessons, in one group with no comparison group](../claims/grade-7-motion-problem-solving-scores-rose-pre-post-5e-one-group.md) [+W] — attached 2026-12-23 from Sagario et al. (2026), which proposed "5E lesson for one-dimensional motion problem solving".
 - [Final exam scores in a remote sensing course were higher in semesters taught with an AI-supported 5E blended model than in earlier traditional semesters](../claims/ai-supported-5e-blended-course-higher-exam-scores-than-earlier-semesters-remote-sensing.md) [+M] — attached 2026-12-23 from Zhan et al. (2025), which proposed "Blended 5E unit with online preview, in-class inquiry and analytics feedback".
-- [In a single-group pre-post study with no comparison group in a remote sensing course, the failure rate fell and the excellent rate rose from before to after an AI-supported 5E blended model](../claims/ai-supported-5e-blended-course-lower-failure-rate-than-earlier-semesters-remote-sensing.md) [+W] — attached 2026-12-23 from Zhan et al. (2025), which proposed "Blended 5E unit with online preview, in-class inquiry and analytics feedback".
+- [In a remote sensing course, the failure rate was lower and the share of excellent grades higher in semesters taught with an AI-supported 5E blended model than in semesters without it](../claims/ai-supported-5e-blended-course-lower-failure-rate-than-earlier-semesters-remote-sensing.md) [+W] — attached 2026-12-23 from Zhan et al. (2025), which proposed "Blended 5E unit with online preview, in-class inquiry and analytics feedback".
 - [Primary school teacher candidates taught with conceptual change texts within the 5E model scored higher after four weeks than before on a concept test, attitude toward the texts, and self-rated science teaching self-efficacy](../claims/cct-instruction-improves-achievement-attitude-selfefficacy.md) [+W] — attached 2026-12-24 from Barış Çaycı (2018), which proposed "Conceptual change texts structured in four sections mapped onto the 5E model's stages".
 
 ## Claims

@@ -83,6 +83,10 @@
         [
           "workflow-condition-self-assessment-confidence-effect",
           "~"
+        ],
+        [
+          "self-assessment-feedback-reduced-learning-phase-task-selection",
+          "~"
         ]
       ]
     },
@@ -112,6 +116,94 @@
         ],
         [
           "personal-connection-to-data-supports-critical-data-literacy-stance-taking",
+          "~"
+        ],
+        [
+          "writing-scores-differ-by-audience",
+          "+"
+        ],
+        [
+          "blogging-improved-writing-skills-writer-identities",
+          "~"
+        ],
+        [
+          "blogging-pen-paper-no-posttest-overall-difference",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "high-authenticity-simulations-higher-effects",
+      "question": "Do learners learn more when a task, model or setting is more like the real thing?",
+      "members": [
+        [
+          "exp1-authentic-setting-retention-benefit",
+          "~"
+        ],
+        [
+          "exp2-setting-retention-nonreplication-no-context-effects",
+          "-"
+        ],
+        [
+          "osl-authenticity-studies-inconsistent-effects",
+          "~"
+        ],
+        [
+          "functional-correspondence-predicts-outcomes",
+          "~"
+        ],
+        [
+          "authenticity-correlates-with-molecular-biology-gain",
+          "~"
+        ],
+        [
+          "presence-authenticity-correlate-outcomes",
+          "+"
+        ],
+        [
+          "perceived-authenticity-correlates-interest-not-knowledge",
+          "-"
+        ],
+        [
+          "model-authenticity-no-effect-knowledge-acquisition",
+          "-"
+        ],
+        [
+          "vr-realism-no-learning-gain-difference",
+          "-"
+        ],
+        [
+          "iss-higher-authenticity-rating-no-outcome-effect",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "claim-score-reliability-lower-than-rater-reliability",
+      "question": "Do scores from performance tasks hold up from one task or occasion to the next, and not only between raters?",
+      "members": [
+        [
+          "many-tasks-needed-performance-assessment-generalizability",
+          "+"
+        ],
+        [
+          "performance-assessment-moderate-occasion-generalizability",
+          "+"
+        ],
+        [
+          "pt-osce-station-station-correlation-weak",
+          "+"
+        ],
+        [
+          "osce-mean-alpha-across-stations-0-66",
+          "+"
+        ],
+        [
+          "osce-reliability-increases-with-station-count",
+          "~"
+        ],
+        [
+          "osce-5-10-stations-optimal-reliability",
           "~"
         ]
       ]

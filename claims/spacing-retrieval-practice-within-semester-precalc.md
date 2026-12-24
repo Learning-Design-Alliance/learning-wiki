@@ -43,8 +43,9 @@ Within-subjects ANOVA of final-exam proportion correct in a precalculus course f
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Spaced Retrieval Improves Retention](spaced-retrieval-improves-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Among students who went on to calculus, extra retrieval practice improved within-semester but not across-semester retention of precalculus knowledge](practice-amount-effect-time-limited-precalc.md) — related
 - [Precalculus knowledge declines substantially between the end of a precalculus course and the start of a calculus course four weeks later](precalc-knowledge-loss-across-semester-break.md) — related
 - [Increasing the spacing of retrieval practice improves retention of precalculus knowledge across the final exam and a test at the start of a calculus course four weeks later](spacing-retrieval-practice-across-semester-precalc.md) — related

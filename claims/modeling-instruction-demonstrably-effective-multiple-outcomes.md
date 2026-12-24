@@ -41,6 +41,20 @@ A narrative review's summary assertion, attributing effectiveness in four outcom
 
 > "The Modeling Instruction curriculum is demonstrably effective in teaching physics concepts (Hestenes 2000), in developing students' self-efficacy (Sawtelle et al. 2010), in enriching their notions about the nature of science (Brewe et al. 2009), and in improving students' traditional problem-solving competence (Malone 2008)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching physics through building and testing models teach concepts better than ordinary teaching?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (3 causal, 1 review, 1 design), `q2`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Hoskinson 2013](https://doi.org/10.1187/cbe.12-09-0149) | q2 · review · r2 | i? | this claim |
+| [Brant E. Hinrichs 2005](https://doi.org/10.1063/1.2084715) | q2 · causal · r1 | i? | [Students taught with modeling, discourse management, and system schema scored significantl](system-schema-fci-third-law-posttest-gain.md) (supports) |
+| [Kusairi 2019](https://doi.org/10.29333/iji.2019.12423a) | q2 · causal · r1 | i? | [Learning with Formative E-Assessment integrated in Modeling Instruction significantly impr](formative-e-assessment-modeling-instruction-improved-motion-concepts.md) (qualifies) |
+| [Rui Gomes Neves 2010](https://doi.org/10.1007/978-94-007-0910-2_33) | q2 · design · r2 | i? | [The general physics course with the computational modelling component achieved an average ](fci-gain-22-percent-traditional-instruction.md) (qualifies) |
+| [Michael J. O'Brien and John R. Thompson 2008](https://doi.org/10.1119/1.3098211) | q2 · causal · r1 | i? | [Among honors 9th graders, Modeling and traditional instruction produced no significant dif](honors-modeling-vs-traditional-no-significant-difference.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

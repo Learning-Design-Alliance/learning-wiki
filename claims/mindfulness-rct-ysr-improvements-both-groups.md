@@ -63,8 +63,9 @@ Group-by-Time tests in the same ANOVA, contrary to the prediction of greater imp
 
 ## Discussion
 
-
 ## Related Claims
+
+- [School mindfulness programmes share common practices but vary a lot in how they are carried out, for example in length](mbi-evidence-base-variability-limitation.md) — the general claim this finding bears on, with the studies behind it
 - [Sixth-grade meditators were significantly less likely than active controls to develop suicidal ideation or self-harm over the 6-week trial](mindfulness-rct-reduced-suicidal-ideation-incidence.md) — related
 - [School meditation programmes foster small improvements in well-being, more consistently reducing negative outcomes than promoting positive ones](meditation-small-wellbeing-gains-negative-outcomes.md) — a broader claim this one bears on
 - [Across all RCTs, mindfulness-based interventions significantly improve mindfulness, executive functioning, attention, depression, anxiety/stress and negative behaviours in youth, with small effect sizes](mbis-small-positive-effects-all-rcts-youth.md) — a broader claim this one bears on

@@ -43,6 +43,26 @@ The review's Device Usability theme examined physical, technical, and functional
 
 > "Reports of problems attributed to hardware and software were seen in a range of studies, with some participants noting that screens were too small for reading documents [37,40,61] or that they lost information owing to system crashes [12,27,38]."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do interface and technical problems stop learners from using a tool or learning from it?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **11 distinct studies** (4 qualitative, 3 review, 3 causal, 1 design), `q1`–`q3`, 0 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Lall P 2019](https://doi.org/10.2196/12895) | q3 · review · r3 | i? | this claim |
+| [Scheiter 2007](https://doi.org/10.1007/s10648-007-9046-3) | q2 · review · r? | i? | [Usability problems — disorientation, distraction, and cognitive overload — hinder demonstr](hypermedia-usability-problems-hinder-effectiveness.md) (supports) |
+| Li 2019 | q1 · causal · r1 | i? | [Technical issues (login scanning, internet connectivity, projector setup, and glitches) fr](technical-issues-barrier-playlist-implementation.md) (supports) |
+| [Archibald D 2014](https://doi.org/10.1186/1472-6920-14-174) | q2 · qualitative · r2 | i? | [The electronic field note for formative assessment was rarely used through the iPad, with ](electronic-field-note-underused-problematic-access.md) (supports) |
+| [Zając-Lamparska Ludmiła 2019](https://doi.org/10.1186/s13104-019-4810-2) | q2 · causal · r1 | i? | [A significant dropout of participants with mild dementia occurred mainly due to difficulti](dementia-participant-dropout-due-to-game-control-difficulties.md) (supports) |
+| Li 2022 | q1 · qualitative · r2 | i? | [Second-grade teachers reported that students engaged less with a digital science notebook ](notebook-ebook-engagement-dropped-distance-learning.md) (supports) |
+| [Lin Joseph 2026](https://doi.org/10.1186/s12909-026-09881-6) | q1 · qualitative · r3 | i? | [Students perceived the educational value of HoloLens as dependent on usability, learner co](hololens-value-depends-on-implementation.md) (supports) |
+| [Long Zhang 2026](https://doi.org/10.1007/s11423-026-10618-x) | q3 · review · r2 | i? | [Recommender systems meant to support self-regulated learning face user experience challeng](user-experience-challenges-srl-recommenders.md) (supports) |
+| [Demir 2018](https://doi.org/10.2458/azu_itet_v6i2_demir) | q2 · design · r2 | i? | [Library website users who took long on tasks or quit them were hindered, in the authors' a](design-complexity-increases-task-time-and-quit.md) (supports) |
+| [Tzirides 2025](https://doi.org/10.35542/osf.io/s8hqe_v1) | q1 · qualitative · r2 | i? | [Students encountered usability obstacles: text-recognition errors, feedback-generation del](ai-helper-usability-obstacles.md) (supports) |
+| Li 2020 | q1 · causal · r2 | i? | [Teachers reported that a science game was slow to load but that second graders navigated i](hero-elementary-game-loading-time-navigation-issues.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -47,6 +47,8 @@ Two-way ANCOVAs in a retrospective quasi-experimental study of nursing students 
 Problems in the article itself, found on checking this page against it: The ADHD/learning-difficulty multiple-choice means disagree within the article (text: 93.33 vs 70.00; Table 2: 92.46 vs 72.73), and the printed interval for d = 0.68 [0.17, 1.18] is too narrow for groups of 21 and 11.
 
 ## Related Claims
+
+- [Students reviewing software modeling through an educational escape room outperform students given a traditional review lecture on a knowledge test (ANCOVA-adjusted post-test, r = 0.25)](escape-room-outperforms-lecture-software-modeling.md) — the general claim this finding bears on, with the studies behind it
 - [Students with ADHD/learning difficulties scored higher on multiple-choice questions under escape room instruction (exploratory)](er-adhd-mc-advantage-exploratory.md) — a narrower finding that bears on this claim
 - [Lower escape room performance appeared on lower-order Bloom's CR items (Levels 1–2) but not at other cognitive levels](er-bloom-levels-cr-lower-order.md) — related
 - [Students with language difficulties scored significantly lower on constructed-response and total scores under escape room instruction](er-language-difficulties-cr-total-disadvantage.md) — related

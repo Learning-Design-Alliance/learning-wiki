@@ -61,6 +61,20 @@ Delayed post-test gains in the same RCT maintained the monotonic ordering across
 
 > "The same graded pattern persisted at the six-week delayed post-test (mean delayed gains 6, 15, 17, and 24 percentage points in Conditions 1–4; Table 1)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching people to prompt improve the prompts they write, and does active practice beat a reminder?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **5 distinct studies** (3 design, 2 causal), `q1`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Xiao 2026](https://doi.org/10.48550/arxiv.2602.16033) | q3 · causal · r? | i? | this claim; [Component-level prompting gains were selective: components rarely specified before instruc](component-level-selective-gains.md) (qualifies) |
+| [Ruiwei Xiao 2025](https://doi.org/10.48550/arxiv.2506.19107) | q1 · design · r2 | i? | [CS novices' pedagogical prompt writing improved significantly on all six prompt components](pedagogical-prompting-intervention-improves-prompt-writing.md) (supports) |
+| [Rohit Mehra 2026](https://doi.org/10.48550/arxiv.2607.06074) | q2 · design · r2 | i? | [A 60-minute session with Prompt Coach significantly improved professional developers' prom](prompt-coach-significant-overall-prompt-quality-gain.md) (supports) |
+| [Daniel M. Oppenheimer 2025](https://doi.org/10.1007/s40593-025-00521-6) | q2 · design · r2 | i? | [Students in a scaffolded LLM-collaboration course improved significantly on initial argume](argumentative-writing-gains-scaffolded-llm-assignments.md) (supports) |
+| [Mohammad Amanlou 2026](https://doi.org/10.48550/arxiv.2606.01375) | q2 · causal · r2 | i3 | [Prompt-literacy guidance was associated with higher transcript-coded rule-following compli](guided-llm-training-raises-rule-following-compliance.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

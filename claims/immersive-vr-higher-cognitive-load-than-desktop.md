@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Immersive VR imposes slightly higher global cognitive load than desktop VR, though both remain low-to-moderate
-description: Immersive VR imposes slightly higher global cognitive load than desktop VR, though both remain low-to-moderate
+title: "One study reports higher cognitive load in immersive than in desktop VR, but its printed means are almost equal (4.36 and 4.27 out of 10) and do not fit its test statistic"
+description: "One study reports higher cognitive load in immersive than in desktop VR, but its printed means are almost equal (4.36 and 4.27 out of 10) and do not fit its test statistic"
 id: immersive-vr-higher-cognitive-load-than-desktop
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Immersive VR imposes slightly higher global cognitive load than desktop VR, though both remain low-to-moderate
+# One study reports higher cognitive load in immersive than in desktop VR, but its printed means are almost equal (4.36 and 4.27 out of 10) and do not fit its test statistic
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`

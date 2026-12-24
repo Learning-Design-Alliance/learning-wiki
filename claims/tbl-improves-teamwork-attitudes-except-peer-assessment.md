@@ -62,12 +62,13 @@ Null result from the same ATL pre-post comparison in the results section: satisf
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In focus groups, medical students described peer evaluation as the most challenging aspect of TBL, citing difficulty of honest review and relationship-dependent fairness](tbl-peer-evaluation-challenge.md) — the general claim this finding bears on, with the studies behind it
 - [Junior (third to fifth grade) students showed significantly lower satisfaction with TBL than sixth-grade and postgraduate students](junior-students-lower-tbl-satisfaction.md) — related
 - [In Chinese neurology education, TBL alone or combined with other methods is associated with improved self-study ability, communication skills, and teamwork ability versus LBL](tbl-improves-self-study-communication-teamwork.md) — related
 - [TBL is associated with improved teamwork measures, including higher team emotional intelligence after clerkship and improved perceived value of team work](tbl-clinical-teamwork-emotional-intelligence-gains.md) — related
-- [TBL is associated with higher satisfaction, positive attitudes and motivation versus lecture, but preferences are mixed](tbl-feeling-of-learning-satisfaction-mixed.md) — related
+- [Reviews mostly report positive attitudes to team-based learning compared with lectures, but preferences are mixed and some students object to the workload](tbl-feeling-of-learning-satisfaction-mixed.md) — related
 - [Non-technical skill outcomes of TBL are mixed, with positive findings for communication, decision-making, self-study and emotional intelligence](tbl-non-technical-skills-mixed.md) — related
 - [Nursing students' self-reported classroom engagement scores rose from before to after a TBL course, in one uncontrolled pre-post study](tbl-increases-classroom-engagement-nursing.md) — related
 - [Self-assessed clinical reasoning competency was significantly higher on all six measured items after team-based learning, in one uncontrolled pre-post study](self-assessed-clinical-reasoning-competency-improves-tbl.md) — related

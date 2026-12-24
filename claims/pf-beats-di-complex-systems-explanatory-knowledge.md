@@ -44,8 +44,9 @@ Two-way ANCOVA on post-test complex systems explanatory knowledge with treatment
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — the general claim this finding bears on, with the studies behind it
 - [PF and DI groups showed no significant difference in climate declarative knowledge gains](no-group-difference-climate-declarative-knowledge.md) — related
 - [PF students scored significantly higher than DI students on climate explanatory knowledge](pf-beats-di-climate-explanatory-knowledge.md) — related
 - [PF students outperformed direct-instruction students on conceptual understanding and transfer without compromising procedural fluency](pf-outperformed-di-variance-conceptual-transfer.md) — a broader claim this one bears on

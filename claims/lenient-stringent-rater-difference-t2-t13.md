@@ -43,7 +43,8 @@ Analysis of individual tutor mean ratings (T1-T18) in the same 14-group PBL coho
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Raters differed significantly in severity/leniency in the MFRM analysis](raters-differed-severity-mfrm.md) — the general claim this finding bears on, with the studies behind it
 - [PBL tutors rating the same student group gave significantly different scores in both the highest- and the lowest-rated group, which the authors attribute to lenient and stringent tutors](leniency-stringency-dilute-pbl-group-scores.md) — related
 - [Inter-rater agreement among PBL tutors is low for most groups, with only three groups reaching moderate agreement](low-icc-agreement-pbl-tutor-ratings.md) — related

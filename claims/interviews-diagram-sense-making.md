@@ -43,8 +43,9 @@ Think-aloud interviews with eight students using Ericsson and Simon's protocol, 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A higher level of relevant detail in a student's diagram corresponds to better problem-solving performance, but the detail gradient differs between the one-dimensional and two-dimensional problems](relevant-diagram-detail-corresponds-to-better-performance.md) — the general claim this finding bears on, with the studies behind it
 - [A student began interacting with the sim within 10 seconds and verbalized sense-making without explicit guidance](implicit-scaffolding-supports-immediate-exploration.md) — related
 - [Co-construction of shared understanding needed to be accompanied by students' personal construction and sense making for conceptual change to be stable over time](personal-construction-required-stable-conceptual-change.md) — related
 - [Among students using a primarily mathematical approach, those who also drew a productive diagram scored better than those who did not, in both quiz and midterm](productive-diagram-helps-math-approach.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Aligning instructional modality with learner-stated VARK preference does not significantly improve short-term learning gains
-description: Aligning instructional modality with learner-stated VARK preference does not significantly improve short-term learning gains
+title: "In 37 graduate students taught in several modalities, knowledge did not change reliably from pre-test to post-test, and alignment with stated VARK preference did not reliably predict gains"
+description: "In 37 graduate students taught in several modalities, knowledge did not change reliably from pre-test to post-test, and alignment with stated VARK preference did not reliably predict gains"
 id: preference-alignment-no-significant-learning-gains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Aligning instructional modality with learner-stated VARK preference does not significantly improve short-term learning gains
+# In 37 graduate students taught in several modalities, knowledge did not change reliably from pre-test to post-test, and alignment with stated VARK preference did not reliably predict gains
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`

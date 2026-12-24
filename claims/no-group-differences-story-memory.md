@@ -43,6 +43,7 @@ Linear model (lm) of posttest story memory with group as fixed effect and PPVT a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Repeated read-aloud combined with vocabulary teaching and embedded Q&A or EF activities improved preschoolers' oral comprehension more than repeated read-aloud alone](embedded-read-aloud-improves-oral-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [All three experimental groups made comparable pre-to-posttest gains on receptive and expressive target vocabulary, with no group-by-time interactions](comparable-vocabulary-gains-across-storytelling-conditions.md) — related

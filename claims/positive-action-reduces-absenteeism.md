@@ -43,12 +43,13 @@ School-level archival attendance data from two trials that randomly assigned mat
 
 ## Discussion
 
-
 ## Learner Variables
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [School test scores rose more with Positive Action than in control schools on Hawai'i's state tests, but no reliable overall difference was detected in Chicago](positive-action-effects-replicated-across-contexts.md) — a broader claim this one bears on
+
+- [Positive Action has positive effects on elementary school students' behavior, with a WWC domain average effect size of 0.51 and an improvement index of +19 percentile points](positive-action-positive-effects-behavior.md) — the general claim this finding bears on, with the studies behind it
+- [School test scores rose more with Positive Action than in control schools on Hawai'i's state tests, but no reliable overall difference was detected in Chicago](positive-action-improves-academic-outcomes.md) — a broader claim this one bears on
 - [Students in schools randomly assigned to Positive Action reported less substance use and serious violence than control students in both Hawai'i and Chicago](positive-action-reduces-negative-behaviors.md) — related
 - [Ratings of school quality in Hawai'i and students' reported attachment to school and teachers in Chicago were higher with the Positive Action program than in control schools](positive-action-improves-school-quality-climate.md) — related
 - [Positive Action schools showed significantly lower absenteeism than control schools at posttest and one-year post trial](pa-school-absenteeism-reduction.md) — possibly the same claim (merge candidate)

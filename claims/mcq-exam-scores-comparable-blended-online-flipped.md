@@ -61,6 +61,8 @@ Restricted to CEQ36 survey responders, the comparison of final exam MCQ scores "
 Problems in the article itself, found on checking this page against it: On the Good Teaching scale the text says only Q33 survived Bonferroni correction, but Table 3 prints corrected p values of 0.004 for Q4 and 0.019 for Q20 as well as 0.033 for Q33.
 
 ## Related Claims
+
+- [Blended learning shows an upper-medium positive effect on student performance compared to online learning (SMD = 0.611)](bl-outperforms-ol-meta-analytic-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Fourth-year ophthalmology students reported significantly greater satisfaction with Good Teaching items under blended learning than under a fully remote online flipped classroom, with the course trying to get the best out of its students remaining significant after Bonferroni correction](good-teaching-satisfaction-higher-blended-ophthalmology.md) — related
 - [No statistical differences in final MCQ exam scores between the TD and OFC groups](mcq-no-difference-td-ofc-ophthalmology.md) — related
 - [No evidence of a difference between blended learning and online flipped classroom students in perceptions of workload, syllabus coverage or time given to learn](appropriate-workload-no-difference-blended-vs-ofc.md) — related

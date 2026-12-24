@@ -43,8 +43,9 @@ In the same pilot randomized trial, safety was graded by identification of five 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review of simulation-based laparoscopic training argues it has the potential to increase patient safety, citing fewer operating-room errors by trained residents](simulation-training-contributes-to-patient-safety.md) — the general claim this finding bears on, with the studies behind it
 - [Conventionally trained students showed higher proportions of each individual procedural safety red flag than simulation-trained students, though one red-flag item did not reach significance](individual-red-flags-conventional-higher.md) — related
 - [Simulation-trained students more often achieved right and left coronary artery cannulation than conventionally trained students](simulation-group-higher-cannulation-rates.md) — related
 - [Mentored simulation training with a 3D-printed coronary simulator produced higher procedural efficacy scores than conventional video training in final-year medical students](simulation-training-higher-ica-efficacy-score.md) — related

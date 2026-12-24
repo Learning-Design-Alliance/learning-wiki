@@ -189,6 +189,34 @@
         [
           "no-condition-difference-state-ma",
           "-"
+        ],
+        [
+          "mbis-small-positive-effects-all-rcts-youth",
+          "+"
+        ],
+        [
+          "school-mindfulness-mixed-results",
+          "+"
+        ],
+        [
+          "mindfulness-yoga-interventions-improved-sr-4-of-8",
+          "+"
+        ],
+        [
+          "meditation-improves-cognitive-functioning-measures",
+          "+"
+        ],
+        [
+          "meditation-small-wellbeing-gains-negative-outcomes",
+          "+"
+        ],
+        [
+          "mindfulness-rct-ysr-improvements-both-groups",
+          "~"
+        ],
+        [
+          "no-condition-difference-math-learning",
+          "~"
         ]
       ]
     },

@@ -48,7 +48,7 @@ Per-student comparison of GCT vs ICT performance averaged across all comparison 
 ## Related Claims
 - [In one upper-level quantum mechanics class, students answered more clicker questions correctly after discussing them with peers (85%) than on their own beforehand (69%)](qm-clicker-gct-improvement-over-ict.md) — related
 - [Descriptive patterns trend toward the Clicker Group, with higher score variability suggesting clickers may benefit some learners more than others](clicker-group-descriptive-trend-individual-differences.md) — related
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — a broader claim this one bears on
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — a broader claim this one bears on
 - [Students with lower baseline performance (below the 50th percentile) showed significantly greater math achievement gains with ASSISTments than matched virtual peers](assistments-low-performers-significant-gains.md) — related
 - [Students improved on most questions after peer interaction but did not improve on a synthesis question about electron probability, and reached ceiling on simple-application questions](qm-clicker-no-improvement-synthesis-question.md) — related
 - [Clicker non-response rates started at or above 15% in the first two weeks, declined thereafter, and were cumulatively higher on the GCT than the ICT](qm-clicker-non-response-declined-after-two-weeks.md) — related

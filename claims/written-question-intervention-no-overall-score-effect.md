@@ -43,8 +43,9 @@ Randomized controlled trial during a bachelor General Pathology course; 444 stud
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student-generated MCQ writing shows mostly positive effects on medical students' learning in terms of both perception and performance, with some countervailing results](mcq-writing-positive-learning-medical-students.md) — the general claim this finding bears on, with the studies behind it
 - [The effect of the written-question intervention cannot be attributed to question writing versus plenary prioritization because the intervention was dual in nature](dual-intervention-attribution-unknown.md) — related
 - [Female students outperform male students on tumour pathology in the control group, but the gender gap is much smaller in the intervention group](gender-gap-closed-by-written-question-intervention.md) — a narrower finding that bears on this claim
 - [The written-question intervention is associated with a 0.5-point higher tumour pathology subscore in male students, at borderline significance (d = 0.35)](written-question-intervention-male-students-effect.md) — related

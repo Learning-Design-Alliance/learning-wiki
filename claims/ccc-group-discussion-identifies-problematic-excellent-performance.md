@@ -43,8 +43,9 @@ Qualitative interviews with all members of a paediatric CCC after two meetings a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Group settings and guidelines each promoted calibration accuracy and achievement in a high school biology factorial experiment](group-settings-and-guidelines-promote-calibration.md) — the general claim this finding bears on, with the studies behind it
 - [The CCC did not evaluate whether residents had addressed feedback provided after the previous meeting, leaving the feedback loop open](ccc-did-not-close-feedback-loop.md) — related
 - [A shared mental model about assessment criteria developed in the CCC over time, with fewer discussions about how to assess residents in the second meeting](ccc-shared-mental-model-developed-over-time.md) — related
 - [Discussing 24 residents in one meeting caused time pressure; changing to four meetings of 12 residents per year ensured adequate discussion time](ccc-meeting-frequency-modification-removed-time-pressure.md) — related

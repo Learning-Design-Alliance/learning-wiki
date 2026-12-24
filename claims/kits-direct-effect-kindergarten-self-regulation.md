@@ -44,9 +44,10 @@ SEM analysis of the randomized trial (107 KITS vs 102 services-as-usual families
 
 ## Discussion
 
-
 ## Learner Variables
 - [Self-Regulation](../learner-variables/self-regulation.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Parent-delivered interventions improve outcomes for children with autism spectrum disorder, by small amounts in the early years and more in group studies at school age](parent-implemented-intervention-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [The KITS intervention shows no statistically significant effect on children's self-regulation immediately before kindergarten entry](kits-no-effect-t2-self-regulation.md) — related

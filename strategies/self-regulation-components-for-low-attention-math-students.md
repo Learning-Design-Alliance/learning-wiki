@@ -41,7 +41,7 @@ Based on the finding that even low-attentive students with average or better six
 - [In-class attention and complex spatial ability (MRT) predict seventh-grade mathematics achievement above and beyond prior mathematical knowledge](../claims/attention-and-mrt-predict-seventh-grade-math-above-prior-achievement.md) [+W]
 - [Mathematics anxiety for learning is indirectly related to seventh-grade mathematics achievement through reduced in-class attention](../claims/math-anxiety-indirect-effect-through-attention.md) [+W]
 - [Prior mathematical competence by in-class attention interaction: attention benefits were strongest among students with stronger prior knowledge](../claims/prior-competence-by-attention-interaction-math-gains.md) [+W]
-- [Self Monitoring Improves On Task Behavior](../claims/self-monitoring-improves-on-task-behavior.md) [+M]
+- [In small single-case studies, self-monitoring prompted by an app or vibrating device improves the on-task behaviour of school students, many of them with or at risk for disabilities](../claims/self-monitoring-improves-on-task-behavior.md) [+M]
 
 ## Related Strategies
 

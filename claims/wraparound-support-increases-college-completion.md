@@ -43,7 +43,7 @@ In its wraparound supports section, the scan reports, citing MDRC research publi
 
 
 ## Related Claims
-- [Belonging Interventions Improve Outcomes](belonging-interventions-improve-outcomes.md) — related
+- [Brief belonging interventions raise grades or first-year completion among college students from groups that have historically progressed at lower rates, where the college gives them opportunities to belong](belonging-interventions-improve-outcomes.md) — related
 - [No published research describes colleges using segmentation to improve student success, though authors and experts see promise in the approach](no-published-segmentation-application-example.md) — related
 - [Participation in the Math Corps summer program had a large and statistically significant impact on college enrollment](math-corps-large-significant-impact-college-enrollment.md) — related
 - [Attending both a KIPP middle school and a KIPP high school had large positive impacts on college enrollment and persistence](kipp-middle-plus-high-large-enrollment-persistence-impacts.md) — related

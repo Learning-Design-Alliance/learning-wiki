@@ -45,7 +45,7 @@ The article recommends using graphs within problems that embed toy models in mor
 
 - [Life-science students resist toy models whose simplification and validity are not made explicit (case-study evidence)](../claims/life-science-students-resist-unexplained-toy-models.md) [+W]
 - [Life-science students bring epistemological resources ('life is complex'; 'structure determines function') that make them dismissive of toy models, and engineering students may reject them as impractical](../claims/disciplinary-epistemological-resistance-to-toy-models.md) [+W]
-- [Life science students accept and engage enthusiastically with physics and mathematical modeling when applications are perceived as biologically authentic, and resist when they perceive them as irrelevant to biology.](../claims/authentic-relevance-drives-life-science-student-engagement.md) [+W]
+- [Interviewed biology students at one university welcomed physics and mathematics applications when they saw them as relevant to biology, and some resisted when they did not](../claims/authentic-relevance-drives-life-science-student-engagement.md) [+W]
 
 ## Related Strategies
 

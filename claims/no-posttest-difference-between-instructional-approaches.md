@@ -43,8 +43,9 @@ One-way ANOVA comparing post-test achievement scores across the four groups (N=1
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Cooperative learning, systematic teaching, and constructivist approaches each significantly raise 4th-grade social studies achievement from pre-test to post-test](cooperative-systematic-constructivist-raise-social-studies-achievement.md) — related
 - [Cooperative learning, systematic teaching, and constructivist teaching in control group 1 secured knowledge retention, but the constructivist approach failed in control group 2](retention-secured-except-control2-constructivist.md) — related
 - [Retention scores four weeks after treatment significantly favored both experiment groups over control group 2](retention-favors-experiment-groups-over-control2.md) — related

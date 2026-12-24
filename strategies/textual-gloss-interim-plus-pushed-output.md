@@ -42,7 +42,7 @@ The article recommends treating textual glossing as an interim solution: glossin
 - [Students of different proficiency levels use computer textual glosses in a similar pattern, with no statistically significant difference in number of clicks](../claims/gloss-use-no-proficiency-difference-clicks.md) [+W]
 - [High-proficiency students made the largest vocabulary gains from gloss use, followed by mid and low proficiency students, in both productive and receptive knowledge](../claims/high-proficiency-largest-gloss-gains.md) [+W]
 - [Tasks with higher involvement load, involving search and evaluation, are conducive to better word retention, with marginal glosses efficient for incidental learning](../claims/involvement-load-tasks-improve-word-retention.md) [+W]
-- [Reading with marginal glosses is the most beneficial task condition for incidental vocabulary acquisition gains](../claims/marginal-glosses-most-beneficial-task.md) [+W]
+- [In one study of 125 ESL freshmen, as reported in a review, reading with marginal glosses gave the largest incidental vocabulary gains of four reading tasks](../claims/marginal-glosses-most-beneficial-task.md) [+W]
 
 ## Related Strategies
 

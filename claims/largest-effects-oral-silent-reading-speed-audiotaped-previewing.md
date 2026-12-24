@@ -48,4 +48,4 @@ The review reports Conte and Humphreys' (1989) study with an "audiotaped preview
 - [Reading Fluency](../learner-variables/reading-fluency.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Fluency outcomes consistently improved following interventions with listening passage previewing](fluency-outcomes-improved-listening-passage-previewing.md) — a broader claim this one bears on
+- [Interventions that include listening passage previewing are followed by improved fluency in secondary struggling readers (grades 6-12)](fluency-outcomes-improved-listening-passage-previewing.md) — a broader claim this one bears on

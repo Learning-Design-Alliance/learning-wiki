@@ -85,6 +85,42 @@
         [
           "distributed-practice-limits-l2",
           "~"
+        ],
+        [
+          "spacing-effect-free-recall-dp-beats-mp",
+          "+"
+        ],
+        [
+          "distributed-beats-clustered-and-massed",
+          "+"
+        ],
+        [
+          "preschoolers-no-spacing-effect-free-recall",
+          "~"
+        ],
+        [
+          "distributed-vs-massed-practice-boundary-1921",
+          "~"
+        ],
+        [
+          "smart-spaces-significant-benefit-over-no-spaces-control-g019",
+          "~"
+        ],
+        [
+          "longer-lags-improve-delayed-final-test-recall",
+          "+"
+        ],
+        [
+          "spaced-lecture-higher-outcome-retention-anesthesia",
+          "+"
+        ],
+        [
+          "spaced-massed-anatomy-retention-null-dpt",
+          "-"
+        ],
+        [
+          "spacing-no-advantage-collocations",
+          "-"
         ]
       ]
     },

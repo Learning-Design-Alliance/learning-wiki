@@ -43,8 +43,9 @@ Welch t-test comparing self-reported lecture percentage between instructors in g
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flexible-seating classrooms are more likely to be student-centered, yet about half of flexible-seating classes remain didactic](flexible-seating-half-still-didactic.md) — the general claim this finding bears on, with the studies behind it
 - [Students who report more lecture time in a course report less engagement, while those who report more class discussion and group work report more](lecture-decreases-discussion-groupwork-increase-engagement.md) — related
 - [Faculty report spending significantly more time on lecture than any other classroom practice in their largest courses, though average lecture time is below 50%.](lecture-dominates-classroom-time.md) — related
 - [Greater emphasis on student evaluations of teaching is associated with more lecturing, especially where teaching assessment matters for review decisions](set-emphasis-associated-with-more-lecture.md) — related

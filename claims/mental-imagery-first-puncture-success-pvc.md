@@ -43,8 +43,9 @@ Randomized controlled open-label simulation trial in 64 fifth-year medical stude
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Preoperative mental practice and mental imagery enhance MIS surgical performance](mental-practice-enhances-mis-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Mental imagery benefit on first-puncture success persists after adjustment for prior PVC experience, with no significant interaction by experience level](mental-imagery-adjusted-experience-pvc.md) — related
 - [Mental imagery reduces procedural complications and the number of skin punctures in simulated PVC insertion](mental-imagery-complications-punctures-pvc.md) — related
 - [Mental imagery produces a greater improvement in adapted Mental Imagery Questionnaire score than workshop participation alone](mental-imagery-miq-score-improvement.md) — related

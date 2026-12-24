@@ -1,0 +1,746 @@
+# Gu, Peng, Nastase, Mayer & Li (2024): four short video lectures with a human instructor, an animated
+# instructor or no instructor on screen, watched in an fMRI scanner with eye tracking. Four groups, 73 students analysed.
+# 
+# The article never says that students were assigned to the four groups at random (only the order of the
+# videos was randomised), so the family is `other`. "Instructor present" is the neutral and smiling human
+# groups together; "human against animated" uses the smiling human group only. Group means appear only in a
+# figure. The gender counts for the 81 recruited (43 women, 39 men) do not add up to 81.
+# The claim it is listed under says that showing the instructor's face makes no significant difference to
+# learning; this study found a difference, hence `contradicts`. It did not measure presence ratings.
+
+schema_version: 2
+study:
+  key: gu-2024
+  citation: Gu, C., Peng, Y., Nastase, S. A., Mayer, R. E., & Li, P. (2024). Onscreen presence of instructors in
+    video lectures affects learners’ neural synchrony and visual attention during multimedia learning. Proceedings
+    of the National Academy of Sciences, 121(12), e2309054121.
+  doi: 10.1073/pnas.2309054121
+  design:
+    family: other
+    design_detail: 'Laboratory experiment with a mixed design: topic (four lectures) within subject and learning
+      condition (four groups) between subjects. The article does not state how participants were allocated to groups.
+      Group contrasts are ANCOVAs.'
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: human-embodiment-video-presence-effects
+  bearing: contradicts
+  anchor: gu-et-al-2024
+evidence_base:
+  unit: participants
+  size:
+    value: 73
+    unit: participants
+  additional_sizes:
+  - value: 81
+    unit: participants
+    note: recruited; eight were excluded for nausea, extreme sleepiness or head movement
+  - value: 38
+    unit: participants
+    note: instructor-present group in the image-principle contrast (neutral and smiling human groups together)
+  population:
+    description: Students at the Hong Kong Polytechnic University, native speakers of Mandarin, none majoring in
+      biology or meteorology; 39 women and 34 men in the final sample.
+    age:
+      unit: years
+      mean: 24.6
+      min: 19
+      max: 31
+  context:
+    setting: 'Laboratory: videos and comprehension questions in an MRI scanner with eye tracking (about 40 minutes),
+      recall and transfer tests outside it. Slides on the right, a podium on the left.'
+  arms:
+  - id: instructor-absent
+    description: Slides (images and text) with recorded narration; no instructor on screen.
+    size:
+      value: 19
+      unit: participants
+    dose:
+      amount: 4
+      unit: video lectures
+      detail: 'About 150 s each: lightning, memory, infectious disease, the respiratory system; order randomised'
+    delivery:
+      grouping: individual
+      role: other
+      basis: stated
+  - id: neutral-human
+    description: The same slides and narration with a human instructor standing behind the podium, neutral expression,
+      no gestures.
+    size:
+      value: 20
+      unit: participants
+    dose:
+      amount: 4
+      unit: video lectures
+      detail: 'About 150 s each: lightning, memory, infectious disease, the respiratory system; order randomised'
+    delivery:
+      grouping: individual
+      role: other
+      basis: stated
+  - id: smiling-human
+    description: The same with the human instructor smiling.
+    size:
+      value: 18
+      unit: participants
+    dose:
+      amount: 4
+      unit: video lectures
+      detail: 'About 150 s each: lightning, memory, infectious disease, the respiratory system; order randomised'
+    delivery:
+      grouping: individual
+      role: other
+      basis: stated
+  - id: animated
+    description: The same with a smiling animated instructor.
+    size:
+      value: 16
+      unit: participants
+    dose:
+      amount: 4
+      unit: video lectures
+      detail: 'About 150 s each: lightning, memory, infectious disease, the respiratory system; order randomised'
+    delivery:
+      grouping: individual
+      role: other
+      basis: stated
+comparisons:
+- id: instructor-present-vs-absent
+  kind: between-groups
+  index_arm:
+  - neutral-human
+  - smiling-human
+  reference_arm: instructor-absent
+  description: 'Image principle: the two human-instructor groups together (N = 38) against no instructor (N = 19).'
+- id: human-vs-animated
+  kind: between-groups
+  index_arm: smiling-human
+  reference_arm: animated
+  description: 'Embodiment principle: smiling human instructor (N = 18) against smiling animated instructor (N =
+    16).'
+observations:
+- id: comprehension-present-vs-absent
+  comparison_ref: instructor-present-vs-absent
+  outcome:
+    construct: Comprehension of the video lectures
+    source_language: comprehension
+    measure: True/false comprehension questions after each video, answered in the scanner
+    scale: comprehension score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: in the scanner, straight after each 150 s video
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.27
+    statistic: F(1,50) = 18.78
+    p_value: <.001
+    model: ANCOVA
+    interpretation: Higher with an instructor on screen.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Means are shown only in Figure 2 and are not read off it.
+  source_quote: learners under the instructor-present condition obtained significantly higher comprehension (F1,50
+    = 18.78, P < 0.001, ηp2 = 0.27), recall (F1,50 = 4.99, P = 0.030, ηp2 = 0.09), and transfer scores (F1,50 =
+    6.83, P = 0.012, ηp2 = 0.12) than learners under the instructor-absent condition
+  source_location: Results, Students Learned Better with an Onscreen Instructor
+- id: recall-present-vs-absent
+  comparison_ref: instructor-present-vs-absent
+  outcome:
+    construct: Recall of the video lectures
+    source_language: recall
+    measure: Recall test scored by two raters
+    scale: recall score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, after leaving the scanner
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.09
+    statistic: F(1,50) = 4.99
+    p_value: '.030'
+    model: ANCOVA
+    interpretation: Higher with an instructor on screen.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Means are shown only in Figure 2 and are not read off it.
+  source_quote: learners under the instructor-present condition obtained significantly higher comprehension (F1,50
+    = 18.78, P < 0.001, ηp2 = 0.27), recall (F1,50 = 4.99, P = 0.030, ηp2 = 0.09), and transfer scores (F1,50 =
+    6.83, P = 0.012, ηp2 = 0.12) than learners under the instructor-absent condition
+  source_location: Results, Students Learned Better with an Onscreen Instructor
+- id: transfer-present-vs-absent
+  comparison_ref: instructor-present-vs-absent
+  outcome:
+    construct: Transfer from the video lectures
+    source_language: transfer
+    measure: Transfer test scored by two raters
+    scale: transfer score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, after leaving the scanner
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.12
+    statistic: F(1,50) = 6.83
+    p_value: '.012'
+    model: ANCOVA
+    interpretation: Higher with an instructor on screen.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Means are shown only in Figure 2 and are not read off it.
+  source_quote: learners under the instructor-present condition obtained significantly higher comprehension (F1,50
+    = 18.78, P < 0.001, ηp2 = 0.27), recall (F1,50 = 4.99, P = 0.030, ηp2 = 0.09), and transfer scores (F1,50 =
+    6.83, P = 0.012, ηp2 = 0.12) than learners under the instructor-absent condition
+  source_location: Results, Students Learned Better with an Onscreen Instructor
+- id: comprehension-human-vs-animated
+  comparison_ref: human-vs-animated
+  outcome:
+    construct: Comprehension of the video lectures
+    source_language: comprehension
+    measure: True/false comprehension questions after each video, answered in the scanner
+    scale: comprehension score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: in the scanner, straight after each 150 s video
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.001
+    statistic: F(1,27) = 0.03
+    p_value: '.87'
+    model: ANCOVA
+    interpretation: No significant difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Means are shown only in Figure 2 and are not read off it.
+  source_quote: no significant differences between the conditions in comprehension (F1,27 = 0.03, P = 0.87, ηp2
+    = 0.001), recall (F1,27 = 0.87, P = 0.36, ηp2 = 0.03), or transfer test scores (F1,27 = 2.16, P = 0.15, ηp2
+    = 0.07)
+  source_location: Results, Students Learned Better with an Onscreen Instructor
+- id: recall-human-vs-animated
+  comparison_ref: human-vs-animated
+  outcome:
+    construct: Recall of the video lectures
+    source_language: recall
+    measure: Recall test scored by two raters
+    scale: recall score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, after leaving the scanner
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.03
+    statistic: F(1,27) = 0.87
+    p_value: '.36'
+    model: ANCOVA
+    interpretation: No significant difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Means are shown only in Figure 2 and are not read off it.
+  source_quote: no significant differences between the conditions in comprehension (F1,27 = 0.03, P = 0.87, ηp2
+    = 0.001), recall (F1,27 = 0.87, P = 0.36, ηp2 = 0.03), or transfer test scores (F1,27 = 2.16, P = 0.15, ηp2
+    = 0.07)
+  source_location: Results, Students Learned Better with an Onscreen Instructor
+- id: transfer-human-vs-animated
+  comparison_ref: human-vs-animated
+  outcome:
+    construct: Transfer from the video lectures
+    source_language: transfer
+    measure: Transfer test scored by two raters
+    scale: transfer score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, after leaving the scanner
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.07
+    statistic: F(1,27) = 2.16
+    p_value: '.15'
+    model: ANCOVA
+    interpretation: No significant difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Means are shown only in Figure 2 and are not read off it.
+  source_quote: no significant differences between the conditions in comprehension (F1,27 = 0.03, P = 0.87, ηp2
+    = 0.001), recall (F1,27 = 0.87, P = 0.36, ηp2 = 0.03), or transfer test scores (F1,27 = 2.16, P = 0.15, ηp2
+    = 0.07)
+  source_location: Results, Students Learned Better with an Onscreen Instructor
+- id: slide-dwell-share-present-vs-absent
+  comparison_ref: instructor-present-vs-absent
+  outcome:
+    construct: Share of looking time on the slides
+    source_language: dwell time percentage on the slides
+    measure: 'Eye tracking: dwell time in the slide area as a percentage of all fixation time'
+    scale: percent of dwell time
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the four 150 s videos
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.36
+    statistic: F(1,50) = 27.92
+    p_value: <.001
+    model: ANCOVA
+    interpretation: A smaller share of looking time went to the slides with an instructor on screen.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: dwell time percentage (F1,50 = 27.92, P < 0.001, ηp2 = 0.36; see Fig. 2C) and fixation count percentage
+    on the slides (F1,50 = 16.32, P < 0.001, ηp2 = 0.25) were both larger under the instructor-absent condition
+    than the instructor-present condition.
+  source_location: Results, Students Attended More to the Slides
+- id: slide-dwell-share-human-vs-animated
+  comparison_ref: human-vs-animated
+  outcome:
+    construct: Share of looking time on the slides
+    source_language: dwell time percentage on the slides
+    measure: 'Eye tracking: dwell time in the slide area as a percentage of all fixation time'
+    scale: percent of dwell time
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the four 150 s videos
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.25
+    statistic: F(1,27) = 9.10
+    p_value: '.006'
+    model: ANCOVA
+    interpretation: A smaller share of looking time went to the slides with the human instructor.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: spent a significantly larger portion of dwell time on the learning content (F1,27 = 9.10, P = 0.006,
+    ηp2 = 0.25)
+  source_location: Results, Students Attended More to the Slides
+- id: instructor-dwell-share-human-vs-animated
+  comparison_ref: human-vs-animated
+  outcome:
+    construct: Share of looking time on the instructor
+    source_language: dwell time percentage on the instructor
+    measure: 'Eye tracking: dwell time in the instructor area as a percentage of all fixation time'
+    scale: percent of dwell time
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the four 150 s videos
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.29
+    statistic: F(1,27) = 11.14
+    p_value: '.002'
+    model: ANCOVA
+    interpretation: Learners looked more at the human than at the animated instructor.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Learners also devoted significantly lower dwell time percentage (F1,27 = 11.14, P = 0.002, ηp2 =
+    0.29)
+  source_location: Results, Students Attended More to the Slides
+- id: gaze-synchrony-present-vs-absent
+  comparison_ref: instructor-present-vs-absent
+  outcome:
+    construct: Synchrony of eye movements between learners
+    source_language: eye-movement ISC scores
+    measure: Intersubject correlation of gaze position, leave-one-out
+    scale: correlation
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the four 150 s videos
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.53
+    statistic: F(1,47) = 59.59
+    p_value: <.001
+    model: ANCOVA
+    interpretation: More alike with an instructor on screen.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: learners under the instructor-present condition showed significantly higher eye-movement ISC scores
+    than learners under the instructor-absent condition (F1,47 = 59.59, P < 0.001, ηp2 = 0.53; Fig. 2D).
+  source_location: Results, More Synchronized Eye Movements
+- id: gaze-synchrony-human-vs-animated
+  comparison_ref: human-vs-animated
+  outcome:
+    construct: Synchrony of eye movements between learners
+    source_language: eye-movement ISC scores
+    measure: Intersubject correlation of gaze position, leave-one-out
+    scale: correlation
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the four 150 s videos
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.43
+    statistic: F(1,27) = 27.88
+    p_value: <.001
+    model: ANCOVA
+    interpretation: More alike with the animated instructor.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Learners under the animated instructor condition also showed significantly higher ISC scores than
+    those under the human instructor condition (F1,27 = 27.88, P < 0.001, ηp2 = 0.43).
+  source_location: Results, More Synchronized Eye Movements
+- id: gaze-synchrony-recall
+  arm_ref:
+  - instructor-absent
+  - neutral-human
+  - smiling-human
+  - animated
+  outcome:
+    construct: Relation of eye-movement synchrony to recall of the video lectures
+    source_language: recall
+    measure: Recall test scored by two raters
+    scale: recall score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, after leaving the scanner
+  result:
+    measure_type: correlation
+    estimate: 0.37
+    p_value: <.001
+    model: Pearson correlation, one-tailed, conditions merged
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: '(recall: r = 0.37, P < 0.001; transfer: r = 0.44, P < 0.001; comprehension: r = 0.30, P = 0.007)'
+  source_location: Results, More Synchronized Eye Movements
+- id: gaze-synchrony-transfer
+  arm_ref:
+  - instructor-absent
+  - neutral-human
+  - smiling-human
+  - animated
+  outcome:
+    construct: Relation of eye-movement synchrony to transfer from the video lectures
+    source_language: transfer
+    measure: Transfer test scored by two raters
+    scale: transfer score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, after leaving the scanner
+  result:
+    measure_type: correlation
+    estimate: 0.44
+    p_value: <.001
+    model: Pearson correlation, one-tailed, conditions merged
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: '(recall: r = 0.37, P < 0.001; transfer: r = 0.44, P < 0.001; comprehension: r = 0.30, P = 0.007)'
+  source_location: Results, More Synchronized Eye Movements
+- id: gaze-synchrony-comprehension
+  arm_ref:
+  - instructor-absent
+  - neutral-human
+  - smiling-human
+  - animated
+  outcome:
+    construct: Relation of eye-movement synchrony to comprehension of the video lectures
+    source_language: comprehension
+    measure: True/false comprehension questions after each video, answered in the scanner
+    scale: comprehension score
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: in the scanner, straight after each 150 s video
+  result:
+    measure_type: correlation
+    estimate: 0.3
+    p_value: '.007'
+    model: Pearson correlation, one-tailed, conditions merged
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: '(recall: r = 0.37, P < 0.001; transfer: r = 0.44, P < 0.001; comprehension: r = 0.30, P = 0.007)'
+  source_location: Results, More Synchronized Eye Movements
+- id: looking-at-animated-instructor-by-achievement
+  arm_ref: animated
+  outcome:
+    construct: Looking time on the animated instructor, higher against lower achievers
+    source_language: dwell time
+    measure: 'Eye tracking: dwell time in the instructor area'
+    scale: dwell time
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the four 150 s videos
+  result:
+    measure_type: cohens_d
+    estimate: 1.29
+    statistic: t(14) = 2.59
+    p_value: <.05
+    interpretation: Higher achievers looked longer at the animated instructor.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Learners were split at the median of the overall learning score within the condition; an
+    observed difference, not an assigned one.
+  source_quote: 'those with higher learning performance fixated significantly more on the animated instructor (dwell
+    time: t(14) = 2.59, P < 0.05, d = 1.29;'
+  source_location: Results, Neural Synchrony ... Was Associated with Learning Performance
+- id: looking-at-human-instructor-by-achievement
+  arm_ref: smiling-human
+  outcome:
+    construct: Looking time on the human instructor, higher against lower achievers
+    source_language: dwell time
+    measure: 'Eye tracking: dwell time in the instructor area'
+    scale: dwell time
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the four 150 s videos
+  result:
+    measure_type: cohens_d
+    estimate: 0.31
+    statistic: t(16) = -0.66
+    p_value: '.52'
+    interpretation: No significant difference. The article prints a negative t and an unsigned d.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Learners were split at the median of the overall learning score within the condition; an
+    observed difference, not an assigned one.
+  source_quote: 'did not allocate significantly more visual attention to the human instructor (dwell time: t(16)
+    = −0.66, P = 0.52, d = 0.31;'
+  source_location: Results, Neural Synchrony ... Was Associated with Learning Performance
+- id: neural-synchrony-present-vs-absent
+  comparison_ref: instructor-present-vs-absent
+  outcome:
+    construct: Synchrony of brain activity between learners
+    source_language: neural synchronizations
+    measure: Intersubject correlation of fMRI signal, whole brain, two-sample t tests
+    scale: Fisher-transformed correlation
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the four 150 s videos
+  result:
+    measure_type: other
+    interpretation: Greater with an instructor on screen in the left fusiform gyrus and anterior cingulate cortex
+      and in right prefrontal and temporal regions. The statistics are in the article's supplement.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the instructor-present condition evoked significantly greater neural synchronizations in the left
+    fusiform gyrus (FG) and anterior cingulate cortex (ACC), the right mPFC, STG, MTG, and superior frontal gyrus
+  source_location: Results, Greater Neural Synchronizations
+- id: recall-scoring-agreement
+  arm_ref:
+  - instructor-absent
+  - neutral-human
+  - smiling-human
+  - animated
+  outcome:
+    construct: Agreement between raters scoring the recall test
+    source_language: recall
+    measure: Recall test scored by two raters
+    scale: recall score
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, after leaving the scanner
+  result:
+    measure_type: reliability
+    estimate: 0.92
+    reliability:
+      statistic: other
+      over: raters
+      form: inter-rater reliability, r
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Two groups with two raters in each group scored the recall and transfer tests (SI Appendix, S5),
+    with inter-rater reliabilities of r = 0.92 and r = 0.85, respectively.
+  source_location: Materials and Methods, Behavioral data processing
+- id: transfer-scoring-agreement
+  arm_ref:
+  - instructor-absent
+  - neutral-human
+  - smiling-human
+  - animated
+  outcome:
+    construct: Agreement between raters scoring the transfer test
+    source_language: transfer
+    measure: Transfer test scored by two raters
+    scale: transfer score
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, after leaving the scanner
+  result:
+    measure_type: reliability
+    estimate: 0.85
+    reliability:
+      statistic: other
+      over: raters
+      form: inter-rater reliability, r
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Two groups with two raters in each group scored the recall and transfer tests (SI Appendix, S5),
+    with inter-rater reliabilities of r = 0.92 and r = 0.85, respectively.
+  source_location: Materials and Methods, Behavioral data processing
+not_yet_extracted:
+- Fixation count, fixation count percentage and absolute dwell time on slides and instructor, both contrasts.
+- 'Correlations of eye-movement synchrony with comprehension within conditions: r = 0.33 (instructor present), r
+  = 0.42 (human instructor).'
+- Intersubject representational similarity analyses linking brain synchrony to attention, emotionality, working
+  memory and test scores (Figs. 3 and 4).
+- 'Human against animated instructor: brain regions with greater synchrony for the animated instructor.'
+- Hierarchical regressions of learning on brain and eye-movement synchrony (supplement).

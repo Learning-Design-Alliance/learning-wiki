@@ -67,6 +67,6 @@ Homogeneity analysis of the manipulation check across teachers in the same trial
 - [Mindset](../learner-variables/mindset.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [The growth mindset intervention reduced fixed-mindset beliefs among lower-achieving adolescents, with no significant variation in this effect detected across schools](growth-mindset-reduces-fixed-mindset-beliefs.md) — related
+- [A two-session growth mindset intervention reduced students' self-reported fixed-mindset beliefs in a national randomized experiment (0.33 SD)](growth-mindset-reduces-fixed-mindset-beliefs.md) — related
 - [Growth mindset interventions improve math outcomes, particularly for disadvantaged and high-risk students, but effects depend on a supportive teacher-mindset context](growth-mindset-interventions-conditional-teacher-context.md) — related
 - [Beliefs-only condition produced higher self-reported growth mindset and lower fixed mindset than all other conditions, and higher responsibility for motivation than the approaches-only and control conditions](beliefs-only-condition-improves-motivation-beliefs.md) — related

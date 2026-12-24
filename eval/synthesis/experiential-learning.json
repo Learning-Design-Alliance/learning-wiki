@@ -29,6 +29,98 @@
         [
           "physical-experience-enhances-science-learning",
           "~"
+        ],
+        [
+          "ela-higher-mathematical-creativity-than-ctm",
+          "+"
+        ],
+        [
+          "experiential-learning-beats-direct-instruction-problem-solving",
+          "+"
+        ],
+        [
+          "vr-experiential-simulation-improves-dka-problem-solving",
+          "+"
+        ],
+        [
+          "pacs-experiential-higher-diagnosis-scores",
+          "~"
+        ],
+        [
+          "ltc-training-no-clinical-skills-difference",
+          "-"
+        ],
+        [
+          "experiential-vs-direct-instruction-no-motivation-difference",
+          "-"
+        ],
+        [
+          "gram-stain-workshop-higher-quiz-score",
+          "+"
+        ],
+        [
+          "inguinal-model-mean-errors-lower",
+          "+"
+        ],
+        [
+          "interactive-conditions-outperform-lecture-only",
+          "+"
+        ],
+        [
+          "intensive-practical-work-beats-conventional-physics-teaching",
+          "+"
+        ],
+        [
+          "demonstration-more-effective-than-lecture-economics-borno",
+          "+"
+        ],
+        [
+          "daa-transfer-variant-design-controlled-prior-knowledge",
+          "+"
+        ],
+        [
+          "daa-camera-doctor-description-advantage",
+          "~"
+        ],
+        [
+          "vr-no-medium-knowledge-gain",
+          "-"
+        ],
+        [
+          "ivr-elm-higher-retention-creativity-engagement",
+          "+"
+        ],
+        [
+          "operational-exercise-program-increased-disaster-competence",
+          "+"
+        ],
+        [
+          "four-stage-model-final-exam-advantage",
+          "+"
+        ],
+        [
+          "rcr-experiential-emphasis-best-predictor",
+          "+"
+        ],
+        [
+          "field-trips-small-positive-science-score-effects",
+          "+"
+        ],
+        [
+          "el-better-hygiene-than-tl-at-6-months",
+          "~"
+        ],
+        [
+          "thesis-gain-only-with-practice-component",
+          "~"
+        ],
+        [
+          "both-el-and-tl-improved-knowledge",
+          "-"
+        ],
+        [
+          "one-exposure-didactic-outperformed-flipped-rotation",
+          "-"
         ]
       ]
     },
@@ -99,6 +191,136 @@
         [
           "combined-srl-training-with-app-diaries-improved-more",
           "~"
+        ],
+        [
+          "quiz-reflection-vs-extended-quiz-unit-exam-no-difference",
+          "-"
+        ],
+        [
+          "critical-reflection-peer-evaluation-no-quiz-gain",
+          "-"
+        ],
+        [
+          "journal-writing-wtl-improves-fourth-grade-science-achievement",
+          "+"
+        ],
+        [
+          "journal-keeping-no-achievement-effect",
+          "-"
+        ],
+        [
+          "retention-very-large-effect-sizes-meta-analysis",
+          "+"
+        ],
+        [
+          "learning-journals-reflection-type-moderates-benefit",
+          "~"
+        ],
+        [
+          "reflective-writing-significant-posttest-gain-chemistry-lab",
+          "+"
+        ],
+        [
+          "blogging-fosters-reflective-practice-learning",
+          "~"
+        ],
+        [
+          "peer-reflection-larger-midterm-to-final-gain",
+          "~"
+        ],
+        [
+          "llm-reflection-exam-no-significant-gain-study1",
+          "-"
+        ],
+        [
+          "no-academic-performance-effect",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "ece-competency-domain-effects",
+      "question": "Does meeting real patients or practice settings early make trainees more competent than classroom and laboratory training alone?",
+      "members": [
+        [
+          "ece-dental-effectiveness-cognitive-psychomotor-affective",
+          "+"
+        ],
+        [
+          "ece-improves-clinical-skills",
+          "+"
+        ],
+        [
+          "ece-improves-knowledge-motivation",
+          "+"
+        ],
+        [
+          "ece-phc-better-prepared-first-clerkships",
+          "+"
+        ],
+        [
+          "npt-more-clerkship-difficulties-than-pt",
+          "+"
+        ],
+        [
+          "ece-geographic-subgroup-effects",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "experiential-learning-improves-children-healthy-eating-outcomes",
+      "question": "Do hands-on food activities (gardening, cooking, tasting) change what children know about food and what they eat?",
+      "members": [
+        [
+          "experiential-learning-fv-consumption-md-0-68",
+          "+"
+        ],
+        [
+          "experiential-learning-largest-effect-food-consumption-energy-intake",
+          "+"
+        ],
+        [
+          "tx-sprouts-improved-diet-quality-components",
+          "+"
+        ],
+        [
+          "taste-testing-large-behavioral-effects-usually-combined",
+          "~"
+        ],
+        [
+          "constructivist-nutrition-education-behavior-changes",
+          "~"
+        ],
+        [
+          "school-gardening-fv-intake-mixed-implementation-dose",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "experiential-learning-improves-dementia-attitudes",
+      "question": "Do experiential programmes shift learners' attitudes, and does the change last?",
+      "members": [
+        [
+          "outdoor-education-posttest-advantage-attitudes-uses-concern",
+          "+"
+        ],
+        [
+          "promotion-academic-competencies-increased-only-ig2",
+          "+"
+        ],
+        [
+          "virtual-dementia-learning-inconsistent-outcomes",
+          "~"
+        ],
+        [
+          "service-learning-reduces-negative-attitudes-short-term",
+          "~"
+        ],
+        [
+          "service-learning-null-effects-subscale",
+          "-"
         ]
       ]
     }

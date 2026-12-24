@@ -46,7 +46,7 @@ Qualitative analysis of written solutions from the 2021 cohort, in which some st
 
 ## Related Claims
 - [In group think-aloud interviews, students collaboratively solved conceptual spherical-unit-vector problems that previous students had found difficult to solve individually](groups-solve-difficult-spherical-unit-vector-problems.md) — possibly the same claim (merge candidate)
-- [Collaborative situations often fail to be productive in practice, so orchestrating collaboration is not simple](collaborative-situations-often-fail-productive.md) — a broader claim this one bears on
+- [One presentation asserts, without data, that collaborative situations often fail to be productive](collaborative-situations-often-fail-productive.md) — a broader claim this one bears on
 - [In the GR conceptual problem-solving activity, successful solutions never used fewer than three epistemic frames, suggesting greater frame flexibility supports better outcomes](successful-gr-solutions-use-at-least-three-frames.md) — related
 - [Less successful GR problem-solving strategies lacked integration between mathematical reasoning and physical visualization, with minimal or absent conceptualization and computation](unsuccessful-strategies-lack-math-physics-integration.md) — related
 - [Less successful GR solutions were marked by misunderstandings of fundamental physical concepts such as geodesic motion](geodesic-motion-misconceptions-less-successful-solutions.md) — related

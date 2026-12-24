@@ -62,8 +62,9 @@ Random-effects pooling of three studies (579 participants) with dichotomous lear
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Chinese medical students taught with blended BOPPPS rate their autonomous learning, teamwork and problem-solving higher than students in lecture-based classes](blended-boppps-favorable-subjective-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Classroom interaction was higher with BOPPPS than with traditional teaching on continuous measures, with a non-significant trend on dichotomous measures, in a review of mostly non-randomised studies](boppps-improves-classroom-interaction.md) — related
 - [BOPPPS teaching significantly improves final examination scores compared with traditional teaching in undergraduate clinical and health education](boppps-improves-final-examination-scores.md) — related
 - [Learning retention skills were higher with BOPPPS than with traditional teaching in two pooled studies, in a review of mostly non-randomised studies](boppps-improves-learning-retention.md) — related

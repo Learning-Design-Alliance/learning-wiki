@@ -44,11 +44,12 @@ Randomized controlled study of 162 second-year medical students randomized to vi
 
 ## Discussion
 
-
 ## Learner Variables
 - [Learning-Style Preferences](../learner-variables/learning-style-preferences.md) — moderator: an effect differed by reported style in this study; matching to style is not supported overall
 
 ## Related Claims
+
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](learning-styles-matching-does-not-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Half of students required more than one instructional style to successfully place an IV, suggesting a single style alone was often insufficient](half-students-needed-multiple-instructional-styles.md) — related
 - [Self-reported kinesthetic learners tended to need fewer IV placement attempts, though not significantly](kinesthetic-learners-fewer-attempts-trend.md) — related
 - [Matched self-perceived kinesthetic learners showed a non-significant trend toward higher IV placement success than unmatched kinesthetic learners](kinesthetic-matched-success-trend.md) — a narrower finding that bears on this claim

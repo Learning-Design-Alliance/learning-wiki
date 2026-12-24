@@ -43,11 +43,12 @@ Longitudinal field experiment with 97 students in six classes: a graded versus n
 
 ## Discussion
 
-
 ## Learner Variables
 - [Achievement Goal Orientation](../learner-variables/achievement-goal-orientation.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [A review reports one experiment with 161 girls in grades 7 to 9 in which intrinsic motivation rose with comments only, and grades alone gave less favourable motivational outcomes than comments](grades-versus-comments-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Perceived competence does not moderate the effect of grading on performance-avoidance goals](perceived-competence-no-moderation-grading-avoidance.md) — related
 - [Expecting a grade for a task increases students' pretask performance-avoidance goals compared with no grade](grade-expectation-increases-performance-avoidance-goals.md) — related
 - [The grade effect on performance-avoidance goals persists when grading is accompanied by a formative comment, and comment-only feedback yields lower performance-avoidance than graded conditions](grade-with-comment-still-raises-performance-avoidance.md) — related

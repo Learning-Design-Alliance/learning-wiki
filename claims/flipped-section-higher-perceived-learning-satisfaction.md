@@ -62,8 +62,9 @@ IOTA360 institutional course evaluation in the randomized trial. Flipped-section
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Undergraduate health professional students report more positive satisfaction with flipped class learning than with traditional class learning (SMD = 0.48), at low certainty](flipped-classroom-student-satisfaction-positive.md) — the general claim this finding bears on, with the studies behind it
 - [Perceived learning and course ratings were similar between cohorts despite a large exam-score gap](cohort-perceptions-similar-despite-score-gap.md) — related
 - [Students in flipped college algebra rated 'Overall, the instructor effectively facilitated my learning' significantly lower despite higher exam achievement (p = .04)](flipped-lower-facilitation-rating-despite-higher-achievement.md) — reports the opposite
 - [The difference in ratings of 'The instructor created an environment conducive to the learning process' between flipped and traditional sections was not statistically significant (p = .09)](environment-item-no-significant-difference.md) — related

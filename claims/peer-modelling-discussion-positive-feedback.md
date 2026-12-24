@@ -80,6 +80,7 @@ Post-hoc pairwise comparisons found "no significant differences in positive eval
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Coached peer review improves the specificity of reviewer comments and receivers' uptake of feedback](coached-peer-review-improves-comment-quality-and-uptake.md) — the general claim this finding bears on, with the studies behind it
 - [Critical constructive feedback is neglected at multiple, independently measurable processing stages](critical-constructive-feedback-is-neglected-at-multiple-stages.md) — related

@@ -42,6 +42,27 @@ Random effects meta-analysis of 29 journal articles from Web of Science (2004–
 
 > "The overall weighted effect size was 0.438 for 29 articles with a total sample size of 2648 subjects. The meta-analysis results revealed that SRL scaffolds had a medium but signiﬁcantly positive effect on academic performance."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do self-regulation supports built into an online course or learning software improve performance?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **12 distinct studies** (7 causal, 3 quant-synthesis, 2 review), `q2`–`q4`, 6 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Lanqin Zheng 2016](https://doi.org/10.1007/s12564-016-9426-9) | q3 · quant-synthesis · r2 | i2 | this claim |
+| [Psathas 2023](https://doi.org/10.1007/s11412-023-09394-0) | q3 · causal · r2 | i2 | [Both SRL intervention modes produced higher course exit quiz scores than control in a prog](srl-interventions-raised-exit-quiz-scores-mooc.md) (supports) |
+| Lee 2008 | q3 · causal · r2 | i? | [Generative learning strategy prompts with metacognitive feedback yield higher self-regulat](prompts-metacognitive-feedback-beat-tools-alone-generative-learning.md) (supports) |
+| [Wiesner P 2026](https://doi.org/10.3389/feduc.2026.1741733) | q3 · causal · r2 | i? | [Explicit self-regulation support for watching instructional videos significantly improved ](fcs-vs-fcn-significant-learning-gain.md) (qualifies) |
+| [Guntur 2024](https://doi.org/10.24059/olj.v28i3.4025) | q3 · quant-synthesis · r2 | i2 | [In a meta-analysis of 15 intervention and association studies, self-regulated learning had](srl-interventions-moderate-effect-online-blended.md) (supports) |
+| [Shao et al. 2023](https://doi.org/10.3389/fpsyg.2023.1110086) | q3 · quant-synthesis · r2 | i2 · medium effect on academic performance, g = 0.500 | [In a meta-analysis of 15 intervention and association studies, self-regulated learning had](srl-interventions-moderate-effect-online-blended.md) (supports) |
+| [Kizilcec et al. 2020](https://doi.org/10.1073/pnas.1921417117) | q4 · causal · r3 | i? | [In a meta-analysis of 15 intervention and association studies, self-regulated learning had](srl-interventions-moderate-effect-online-blended.md) (supports) |
+| [Athavale et al. 2026](https://doi.org/10.1007/s11409-026-09500-1) | q2 · causal · r2 | i1 · learning gain d = 0.37 and essay score d = 0.08, neither significant | [In a meta-analysis of 15 intervention and association studies, self-regulated learning had](srl-interventions-moderate-effect-online-blended.md) (supports) |
+| [Joep van der Graaf 2023](https://doi.org/10.1007/s11409-023-09364-9) | q2 · review · r2 | i? | [Rule-triggered pedagogical agents increased SRL activities and learning outcomes relative ](rule-triggered-pedagogical-agents-srl.md) (supports) |
+| [Rebecka Rundquist 2024](https://doi.org/10.18608/jla.2024.8299) | q2 · review · r2 | i? | [In one three-class study, the class using a digital learning system with multiple scaffold](multiple-scaffolds-dls-achievement-srl.md) (supports) |
+| [Yen-Fen Lee 2025](https://doi.org/10.1007/s11423-025-10478-x) | q2 · causal · r2 | i2 | [University students in a class using self-regulated learning with chatbot-guided feedback ](srl-cgf-improves-multimedia-knowledge-performance.md) (supports) |
+| [Martins van Jaarsveld 2025](https://doi.org/10.1016/j.compedu.2025.105441) | q3 · causal · r2 | i? | [The monitoring and reflection intervention had no significant effect on post-intervention ](no-academic-performance-effect.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
@@ -53,7 +74,7 @@ Random effects meta-analysis of 29 journal articles from Web of Science (2004–
 - [Effects of SRL scaffolds did not differ significantly by treatment duration, though 2–4 week studies had the largest mean effect](treatment-duration-moderates-scaffold-effects.md) — related
 - [In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning outcomes in online and blended environments](srl-interventions-moderate-effect-online-blended.md) — related
 - [Creativity-based learning applications show a large, positive pooled effect on students' academic achievement (ES = 0.850)](cbl-large-positive-effect-academic-achievement.md) — related
-- [Scaffolding improves learning](scaffolding-improves-learning.md) — a broader claim this one bears on
+- [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](scaffolding-improves-learning.md) — a broader claim this one bears on
 - [In a meta-analysis, studies using multiple kinds of SRL scaffolds showed larger effects on academic performance than studies using a single scaffold](multiple-scaffolds-outperform-unique.md) — a narrower finding that bears on this claim
 - [Thesis Writer, a domain-specific online scaffolding environment for academic writing, was used and deemed supportive by first-year business administration students](thesis-writer-used-and-deemed-supportive-by-students.md) — a narrower finding that bears on this claim
 - [Evidence-based learning, blended learning and computer-based learning combined with STEM showed large significant effects on learning achievement](seitla-evidence-blended-computer-large-effects.md) — related

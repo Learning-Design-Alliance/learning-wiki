@@ -63,8 +63,9 @@ PLS-SEM structural model for the NSRL group; f² values were 0.329 for high-leve
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Higher extraneous cognitive load predicted lower post-test scores after controlling for prior knowledge](extraneous-load-predicts-lower-post-test.md) — the general claim this finding bears on, with the studies behind it
 - [Students' control and active learning positively predicted germane cognitive load in both SRL and NSRL IVR conditions](control-active-learning-predicts-germane-load-ivr.md) — related
 - [Presence showed a dual role in the SRL IVR condition, negatively predicting both extraneous cognitive load interaction and germane cognitive load](presence-dual-role-srl-ivr-cognitive-load.md) — related
 - [Fifth-graders learning science in IVR with embedded SRL support outperformed the non-SRL group on posttest water-concept knowledge](srl-ivr-posttest-outperformed-nsrl.md) — related

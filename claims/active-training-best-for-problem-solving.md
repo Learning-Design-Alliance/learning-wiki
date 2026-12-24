@@ -64,6 +64,8 @@ Tukey's post-hoc test (Table 8, Fig. 1): active group mean 13.8 (n = 34), tradit
 Problems in the article itself, found on checking this page against it: Table 7 (ANOVA) cannot be right as printed: degrees of freedom 439 and 450 for 81 students in three groups, and F = 4.76 does not equal its mean squares ratio (324.043/13.982 = 23.2).
 
 ## Related Claims
+
+- [Teaching problem-solving strategies shows positive effects, with larger ranges for reflection on problem solving than for multiple-strategy instruction](problem-solving-strategies-positive-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Cognitive apprenticeship instruction produced no significant differences from traditional instruction on post-treatment problem-solving, final, and standardized mathematics exams in community college technical mathematics](cognitive-apprenticeship-no-significant-exam-differences-technical-math.md) — related
 - [Modern teaching methods significantly improve nursing students' problem-solving abilities (SMD = 1.05)](modern-methods-improve-nursing-problem-solving-meta.md) — a broader claim this one bears on
 - [Sidak post hoc tests showed blended learning and e-learning each significantly outperformed traditional teaching, but did not differ significantly from each other](sidak-posthoc-blended-elearning-traditional.md) — related

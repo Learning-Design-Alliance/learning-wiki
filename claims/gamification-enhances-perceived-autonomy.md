@@ -42,6 +42,21 @@ Random-effects meta-analysis of the 11 independent interventions reporting auton
 
 > "Eleven independent studies reported statistical data on autonomy, and the results showed that gamification contributed to the students' perceived autonomy (Hedges' g = 0.638, 95% CI [0.139, 1.136], p = 0.012)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners feel more autonomy in a gamified course?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (5 causal, 1 quant-synthesis), `q1`–`q3`, 3 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Liuyufeng Li 2024](https://doi.org/10.1007/s11423-023-10337-7) | q3 · quant-synthesis · r2 | i2 | this claim |
+| [Latre-Navarro 2023](https://doi.org/10.1002/ase.2358) | q2 · causal · r1 | i2 | [Students in a gamified ORDER (drawing-based) anatomy program reported higher autonomy sati](gamified-order-raises-autonomy-satisfaction.md) (supports) |
+| [Gómez-García 2020](https://doi.org/10.3390/nu12082210) | q2 · causal · r1 | i? | [Flipped Classroom and badge-based gamification in a nutrition didactic unit were followed ](flipped-gamification-nutrition-unit-post-test-gains.md) (supports) |
+| [Michael Sailer 2017](https://doi.org/10.1016/j.chb.2016.12.033) | q3 · causal · r2 | i0 | [No game design element group affected perceived decision freedom; the avatar-based manipul](decision-freedom-not-affected-gamification.md) (counts against) |
+| [Ortiz-Rojas 2025](https://doi.org/10.1186/s40594-024-00521-3) | q2 · causal · r2 | i? | [Students perceived the leaderboard as a source of controlled motivation and self-competiti](students-perceive-leaderboard-controlled-motivation-self-competition.md) (counts against) |
+| [Tangkiengsirisin 2026](https://doi.org/10.70730/ufrc4620) | q1 · causal · r1 | i? | [Perceived choice and enjoying catching Mangomon were the lowest-rated motivation items, wh](rpg-mechanics-not-yet-serve-autonomy.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

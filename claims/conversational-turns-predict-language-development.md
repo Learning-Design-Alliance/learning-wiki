@@ -79,6 +79,24 @@ The report cites cognitive scientists at MIT and Harvard who found that conversa
 
 > "The researchers found that the number of “conversational turns” was more important than the quantity of words in accounting for differences in brain physiology and language skills among children."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Is it how much adults talk to young children, or how they talk with them, that goes with language growth?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **9 distinct studies** (6 associational, 2 review, 1 causal), `q2`–`q3`, 2 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Gabrieli, MIT McGovern Institute | q2 · associational · r? | i? | this claim |
+| Hart and Risley 1995 | q2 · associational · r? | i? | this claim |
+| [Darling-Hammond 2018](https://doi.org/10.54300/145.655) | q2 · review · r2 | i? | this claim |
+| [Schwab Jessica F. 2016](https://doi.org/10.1002/wcs.1393) | q2 · review · r3 | i? | [Within low-SES samples, quality of mother–child communication predicts children's later ex](within-ses-quality-over-quantity.md) (supports) |
+| [Ferjan Ramírez N. 2020](https://doi.org/10.1073/pnas.1921653117) | q3 · causal · r2 | i3; i2 | [Growth in parentese and conversational turns correlates with children's vocalization growt](parent-language-growth-correlates-child-language.md) (supports) |
+| [McLeod et al. 2019](https://doi.org/10.1177/0271121418812675) | q2 · associational · r2 | i? | [Teacher vocabulary used in related turns (following the child's lead) is more strongly rel](related-turns-stronger-vocabulary-relation.md) (qualifies) |
+| [Rowe Meredith L 2012](https://doi.org/10.1111/j.1467-8624.2012.01805.x) | q2 · associational · r2 | i? | [Parent rare word use at 30 months predicts child PPVT at 42 months with quantity, SES, and](rare-word-use-30-months-predicts-vocabulary-42-months.md) (supports) |
+| [Weisleder Adriana 2013](https://doi.org/10.1177/0956797613488145) | q3 · associational · r2 | i3 | [Amount of child-directed speech at 19 months predicts expressive vocabulary size at 24 mon](child-directed-speech-predicts-vocabulary-low-ses.md) (qualifies) |
+| Hurtado Nereyda 2008 | q2 · associational · r2 | i? | [Maternal talk quantity at 18 months predicts Spanish-learning children's vocabulary size a](maternal-input-quantity-predicts-vocabulary-gains-spanish-learners.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 The primary study behind the Gabrieli entry is most likely Romeo, R. R., Leonard, J. A., Robinson, S. T., West, M. R., Mackey, A. P., Rowe, M. L., & Gabrieli, J. D. E. (2018). Beyond the 30-million-word gap: Children's conversational exposure is associated with language-related brain function. *Psychological Science, 29*(5), 700–710. [doi:10.1177/0956797617742725](https://doi.org/10.1177/0956797617742725) (title and authors confirmed on Crossref, 2026-10-15). It has not been read for that entry, so its codes still rest on the textbook's account.
@@ -94,7 +112,7 @@ The shift from "word count" to "conversational turns" as the operative mechanism
 
 - [School test score averages are strongly related to the income of the families a school serves](school-test-scores-strongly-related-to-family-income.md) — the general claim this finding bears on, with the studies behind it
 
-- [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md)
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](contingent-scaffolding-improves-learning.md)
 - [Joint Book Reading Predicts Literacy Success](joint-book-reading-predicts-literacy-success.md) — related
 - [Dialogic Reading Improves Language Outcomes](dialogic-reading-improves-language-outcomes.md) — related
 - [Research in language classes suggested cooperative learning was better than whole-class instruction for language skills and produced more student turns than teacher-centered classes](cooperative-learning-language-class-outcomes.md) — related

@@ -43,8 +43,11 @@ Quantitative analysis in §3.4.2 of the review's own synthesis: independent samp
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Online training and taught lectures showed no significant difference in knowledge or practical skills among licensed health professionals, on very low quality evidence](online-vs-lecture-no-difference-hcp.md) — the general claim this finding bears on, with the studies behind it
+
+- [For college students who can choose between online and in-person sections, taking a course online lowers grades both in that course and in future courses](online-course-lower-grades-current-and-future.md) — the general claim this finding bears on, with the studies behind it
 - [Medical students report greater satisfaction with face-to-face than online anatomy teaching](face-to-face-anatomy-greater-satisfaction.md) — related
 - [Qualitative evidence on academic performance is split, with equal proportions of medical schools showing higher performance online and face-to-face](qualitative-performance-split-online-f2f.md) — related
 - [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related

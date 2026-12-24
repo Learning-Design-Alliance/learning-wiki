@@ -42,6 +42,21 @@ Quasi-experimental pretest-treatment-posttest study of 65 female translation stu
 
 > "The independent t-test was run to compare the mean scores of the experimental and the control groups. As shown, the difference between the two groups was statistically significant (T=5.225, P=0.000<0.05)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners assessed by portfolio achieve more than learners taught and assessed in other ways?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (6 causal), `q2`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Hosna Hosseini & Zargham Ghabanchi 2014](https://doi.org/10.5539/elt.v7n5p110) | q2 · causal · r2 | i? | this claim |
+| [Behzad Nezakatgoo 2011](https://doi.org/10.5539/elt.v4n2p231) | q2 · causal · r1 | i? | [EFL students whose writing was assessed by portfolio, with feedback and revision, scored h](portfolio-assessment-higher-efl-writing-exam-scores.md) (supports) |
+| [Abdorreza Tahriri 2014](https://doi.org/10.7575/aiac.ijels.v.2n.2p.53) | q2 · causal · r1 | i? | [Portfolio assessment is followed by a statistically significant posttest difference in idi](portfolio-assessment-improves-idiom-knowledge-efl.md) (supports) |
+| [Nastaran Najaffard 2024](https://doi.org/10.1186/s12909-024-05092-z) | q2 · causal · r2 | i? | [Practitioner nurses who used an e-portfolio alongside clinical governance training scored ](eportfolio-cg-training-higher-posttest-knowledge.md) (supports); [Overall performance post-test scores did not differ significantly between groups unadjuste](eportfolio-performance-posttest-ns-ancova-significant.md) (qualifies) |
+| [Sanjaya 2022](https://doi.org/10.29333/iji.2022.15127a) | q2 · causal · r2 | i? | [No significant difference in civic education learning outcomes between portfolio-assessed ](portfolio-vs-objective-assessment-no-difference-civic.md) (counts against) |
+| [Motefakker S 2022](https://doi.org/10.1186/s12909-022-03667-2) | q2 · causal · r2 | i? | [Mini-CEX evaluation produced significantly higher post-intervention clinical competency sc](mini-cex-higher-clinical-competency-than-portfolio.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

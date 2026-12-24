@@ -41,6 +41,24 @@ Weighted descriptive analysis of the mentoring survey reported in figure 1 and t
 
 > "For example, 21 percent of teachers reported never having been observed by their mentors, and 25 percent reported having been observed for an hour or more a month."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do the people meant to be mentored or coached get regular time with a mentor?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **9 distinct studies** (3 qualitative, 3 causal, 2 associational, 1 review), `q1`–`q3`, 0 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Brodersen 2025 | q2 · associational · r2 | i? | this claim |
+| [Carver-Thomas 2025](https://doi.org/10.54300/216.666) | q2 · associational · r2 | i? | [Few teachers receive regular mentoring, and early-career teachers of color report less acc](limited-mentoring-access-early-career-teachers-of-color.md) (supports) |
+| Sutcher 2017 | q2 · review · r2 | i? | [Principals often report coaching and mentoring as their most valuable learning opportunity](principal-internships-expert-coaching-value.md) (supports) |
+| Nathan Kriha 2025 | q1 · qualitative · r2 | i? | [Mentorship was important to teacher apprentices of color, but mentor quality and time with](rtap-mentorship-value-and-variability.md) (supports) |
+| [Setyoningrum Retno Asih 2026](https://doi.org/10.3946/kjme.2025.130) | q2 · causal · r2 | i? | [In a preceptorship trial, most residents met their preceptor less than the planned twice a](preceptorship-suboptimal-implementation-short-infrequent-sessions.md) (supports) |
+| Carol Lopez 2021 | q1 · qualitative · r2 | i? | [Colleagues, not coaches, were Puerto Rico teachers' main source of technology support, and](pr-colleagues-main-support-coaches-rare.md) (supports) |
+| [Schachner 2024](https://doi.org/10.54300/984.909) | q1 · qualitative · r? | i? | [In five scaled early learning coaching systems, coach-to-site ratios averaged about 1 coac](scaled-coaching-systems-case-study-findings.md) (supports) |
+| Lord 2015 | q2 · causal · r2 | i? | [Delivery of the coaching programme varied considerably across the four schools in format, ](perry-beeches-coaching-delivery-variation-across-schools.md) (supports) |
+| Hong 2013 | q3 · causal · r2 | i? | [Teachers in comprehensive induction reported more classroom observations by their mentor a](cti-more-mentor-observations-feedback.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

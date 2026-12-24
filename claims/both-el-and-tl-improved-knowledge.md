@@ -43,8 +43,9 @@ Within-group Mann Whitney U-test or Kruskal-Wallis comparisons of questionnaire 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [Oral health behavior and attitude rose from baseline to 6 months and fell by 18 months in both groups; within-group changes were not statistically significant](behavior-attitude-gains-not-sustained.md) — related
 - [Children whose teachers ran a three-month experiential oral health program after a dentist's lecture had better oral hygiene at 6 months than children given only the lecture, but not at 18 months](el-better-hygiene-than-tl-at-6-months.md) — related
 - [Gingival health and caries did not differ between the EL and TL groups; caries increased significantly in both groups at 18 months](gingivitis-caries-no-group-differences.md) — related

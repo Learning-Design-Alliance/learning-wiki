@@ -42,7 +42,7 @@ The article's third contribution is a design guideline for AI-driven educational
 
 ## Claims
 
-- [Learners perform best when supplementary material format matches their stated text or image preference](../claims/preference-congruent-supplements-raise-scores.md) [+W]
+- [In one small set of comparisons without statistical tests, readers who preferred text averaged highest with text summaries and readers who preferred images averaged highest with image summaries](../claims/preference-congruent-supplements-raise-scores.md) [+W]
 - [AI-generated inline images yield only a slight average improvement over baseline and add performance variability](../claims/genai-inline-images-slight-gain-high-variability.md) [+W]
 - [Eye-tracking AOI ratios reveal substantial individual differences in engagement with GenAI materials](../claims/aoi-ratio-individual-differences-genai.md) [+W]
 - [Verbal vs. visual preference learners show distinct gaze patterns, though no statistical correlation is claimed](../claims/verbal-visual-preference-gaze-patterns.md) [+W]

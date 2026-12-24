@@ -82,8 +82,11 @@ The article's summary of the B2 First listening results: only the flipped group 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped language classrooms show a large overall positive effect on language learning outcomes in higher education compared with non-flipped instruction](flipped-language-classrooms-large-overall-effect.md) — the general claim this finding bears on, with the studies behind it
+
+- [When both versions of a biology course use active learning, a flipped class gives no higher learning gains than a nonflipped one](active-learning-not-flipping-drives-gains.md) — the general claim this finding bears on, with the studies behind it
 - [English grammar scores rose significantly in both the flipped and the active-learning groups, with no significant difference in gains](flipped-efl-grammar-both-strategies-improve.md) — related
 - [Pre-service teachers' scores on an Oxford listening test of pronunciation perception rose after a flipped classroom course (no control result reported)](flipped-efl-pronunciation-perception-gain.md) — related
 - [Egyptian EFL students' listening comprehension scores rose from pre-test to post-test in a one-group pre-posttest study of the flipped classroom model](flipped-classroom-improves-efl-listening-comprehension.md) — related

@@ -48,5 +48,5 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [Guided notes produce a moderate positive effect on post-secondary student achievement overall](guided-notes-moderate-overall-effect.md) — a broader claim this one bears on
 - [Guided notes increase achievement and participation compared with lecture outlines, lecture only, or lecture plus slides](guided-notes-increase-achievement-participation.md) — related
 - [Guided Notes Improve Note Accuracy](guided-notes-improve-note-accuracy.md) — related
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — a broader claim this one bears on
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — a broader claim this one bears on
 - [Students in courses with guided note-taking and other active learning activities reported less difficulty with motivation and engagement after the shift online](guided-note-taking-supported-remote-engagement.md) — related

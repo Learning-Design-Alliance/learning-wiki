@@ -81,7 +81,8 @@ Same survey, cascaded delivery: respondents reported that "a total of 136 carers
 
 ## Discussion
 
-
 ## Related Claims
+
+- [After train-the-trainer workshops, 44% of attendees reported scheduled or actual implementation of research mentor training at their institutions (58% responding)](rmt-implementation-forty-four-percent.md) — the general claim this finding bears on, with the studies behind it
 - [Admiral nurses, who do not usually supervise other staff, were unable to cascade START and found it fitted their service model less well](admiral-nurses-unable-to-cascade-start.md) — related
 - [In three areas where attendees had trained colleagues no carers received START, with set-up time, staffing shortfalls and competing service priorities cited as barriers](start-implementation-barriers-time-and-resources.md) — related
