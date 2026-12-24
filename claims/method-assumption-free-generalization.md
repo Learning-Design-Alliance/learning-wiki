@@ -13,7 +13,7 @@ recheck_by: 2015
 sources:
   - id: bakman-2012
     resource: "https://doi.org/10.48550/arXiv.1205.3380"
-    title: "Bakman, Y. (2012). Identifying Unfair Items in Educational Measurement. Originally published 2007. [doi:10.48550/arXiv.1205.3380](https://doi.org/10.48550/arXiv.1205.3380)"
+    title: "Bakman, Y. (2012). Identifying Unfair Items in Educational Measurement. [doi:10.48550/arXiv.1205.3380](https://doi.org/10.48550/arXiv.1205.3380)"
     author: Bakman, Y.
     q: 1
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Bakman 2012
 
-Bakman, Y. (2012). Identifying Unfair Items in Educational Measurement. Originally published 2007. [doi:10.48550/arXiv.1205.3380](https://doi.org/10.48550/arXiv.1205.3380)
+Bakman, Y. (2012). Identifying Unfair Items in Educational Measurement. [doi:10.48550/arXiv.1205.3380](https://doi.org/10.48550/arXiv.1205.3380)
 
 `q1 · i?` · `theoretical · r2`
 

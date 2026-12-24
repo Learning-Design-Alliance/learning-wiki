@@ -13,7 +13,7 @@ recheck_by: 2028
 sources:
   - id: marina-babayeva-2025
     resource: "https://doi.org/10.48550/arXiv.2506.16193"
-    title: "Marina Babayeva. (2025). Enhancing Physics Hand-on Lab through Online Educational Tools. Originally published 2023. [doi:10.48550/arXiv.2506.16193](https://doi.org/10.48550/arXiv.2506.16193)"
+    title: "Marina Babayeva. (2025). Enhancing Physics Hand-on Lab through Online Educational Tools. [doi:10.48550/arXiv.2506.16193](https://doi.org/10.48550/arXiv.2506.16193)"
     author: Marina Babayeva
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Marina Babayeva 2025
 
-Marina Babayeva. (2025). Enhancing Physics Hand-on Lab through Online Educational Tools. Originally published 2023. [doi:10.48550/arXiv.2506.16193](https://doi.org/10.48550/arXiv.2506.16193)
+Marina Babayeva. (2025). Enhancing Physics Hand-on Lab through Online Educational Tools. [doi:10.48550/arXiv.2506.16193](https://doi.org/10.48550/arXiv.2506.16193)
 
 `q2 · i?` · `design · r2`
 
