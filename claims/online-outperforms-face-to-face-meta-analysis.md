@@ -13,7 +13,7 @@ newest_evidence: 2012
 sources:
   - id: means-2009
     resource: "https://www.ed.gov/about/offices/list/opepd/ppss/reports.html"
-    title: "Means, Toyama, Murphy, Bakia, & Jones. (2009). Evaluation of Evidence-Based Practices in Online Learning: A Meta-Analysis and Review of Online Learning Studies. U.S. Department of Education. https://www.ed.gov/about/offices/list/opepd/ppss/reports.html"
+    title: "Means, Toyama, Murphy, Bakia, & Jones. (2009). Evaluation of Evidence-Based Practices in Online Learning: A Meta-Analysis and Review of Online Learning Studies. U.S. Department of Education. https://eric.ed.gov/?id=ED505824"
     author: "Means, Toyama, Murphy, Bakia, & Jones"
     q: 3
     i: 1
@@ -21,7 +21,7 @@ sources:
     rigour: 2
   - id: means-2009-2
     resource: "https://www.ed.gov/about/offices/list/opepd/ppss/reports.html"
-    title: "Means, Toyama, Murphy, Bakia, & Jones. (2009). Evaluation of Evidence-Based Practices in Online Learning: A Meta-Analysis and Review of Online Learning Studies. U.S. Department of Education. https://www.ed.gov/about/offices/list/opepd/ppss/reports.html"
+    title: "Means, Toyama, Murphy, Bakia, & Jones. (2009). Evaluation of Evidence-Based Practices in Online Learning: A Meta-Analysis and Review of Online Learning Studies. U.S. Department of Education. https://eric.ed.gov/?id=ED505824"
     author: "Means, Toyama, Murphy, Bakia, & Jones"
     q: 3
     i: "?"
@@ -53,7 +53,7 @@ sources:
 
 ### Means 2009
 
-Means, Toyama, Murphy, Bakia, & Jones. (2009). Evaluation of Evidence-Based Practices in Online Learning: A Meta-Analysis and Review of Online Learning Studies. U.S. Department of Education. https://www.ed.gov/about/offices/list/opepd/ppss/reports.html
+Means, Toyama, Murphy, Bakia, & Jones. (2009). Evaluation of Evidence-Based Practices in Online Learning: A Meta-Analysis and Review of Online Learning Studies. U.S. Department of Education. https://eric.ed.gov/?id=ED505824
 
 `q3 · i1` · `quant-synthesis · r2`
 
@@ -63,7 +63,7 @@ Meta-analysis of 51 independent effect sizes from studies with random-assignment
 
 ### Means 2009 (2)
 
-Means, Toyama, Murphy, Bakia, & Jones. (2009). Evaluation of Evidence-Based Practices in Online Learning: A Meta-Analysis and Review of Online Learning Studies. U.S. Department of Education. https://www.ed.gov/about/offices/list/opepd/ppss/reports.html
+Means, Toyama, Murphy, Bakia, & Jones. (2009). Evaluation of Evidence-Based Practices in Online Learning: A Meta-Analysis and Review of Online Learning Studies. U.S. Department of Education. https://eric.ed.gov/?id=ED505824
 
 `q3 · i?` · `quant-synthesis · r2`
 

@@ -13,7 +13,7 @@ source_checked: 2026-11-05
 sources:
   - id: murni-2013
     resource: "https://jurnal.unila.ac.id/index.php/jme"
-    title: "Murni, A., Sabandar, J., Kusumah, Y. S., & Kartasamita, B. G. (2013). The Enhancement of Junior High School Students' Abilities in Mathematical Problem Solving Using Soft Skill-Based Metacognitive Learning. IndoMS-JME, Volume 4, No. 2, July 2013, pp. 194-203. https://jurnal.unila.ac.id/index.php/jme"
+    title: "Murni, A., Sabandar, J., Kusumah, Y. S., & Kartasamita, B. G. (2013). The Enhancement of Junior High School Students' Abilities in Mathematical Problem Solving Using Soft Skill-Based Metacognitive Learning. IndoMS-JME, Volume 4, No. 2, July 2013, pp. 194-203. https://eric.ed.gov/?id=EJ1078950"
     author: "Murni, A., Sabandar, J., Kusumah, Y. S., & Kartasamita, B. G."
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Murni 2013
 
-Murni, A., Sabandar, J., Kusumah, Y. S., & Kartasamita, B. G. (2013). The Enhancement of Junior High School Students' Abilities in Mathematical Problem Solving Using Soft Skill-Based Metacognitive Learning. IndoMS-JME, Volume 4, No. 2, July 2013, pp. 194-203. https://jurnal.unila.ac.id/index.php/jme
+Murni, A., Sabandar, J., Kusumah, Y. S., & Kartasamita, B. G. (2013). The Enhancement of Junior High School Students' Abilities in Mathematical Problem Solving Using Soft Skill-Based Metacognitive Learning. IndoMS-JME, Volume 4, No. 2, July 2013, pp. 194-203. https://eric.ed.gov/?id=EJ1078950
 
 `q2 · i?` · `causal · r2`
 

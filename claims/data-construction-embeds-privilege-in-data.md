@@ -13,7 +13,7 @@ recheck_by: 2024
 sources:
   - id: haarman-2021
     resource: "https://www.ovpes.org/"
-    title: "Haarman, Susan. (2021). The Data Should Not Speak for Itself: Epistemic Injustice and Data as Rhetoric. Philosophical Studies in Education 52. https://www.ovpes.org/"
+    title: "Haarman, Susan. (2021). The Data Should Not Speak for Itself: Epistemic Injustice and Data as Rhetoric. Philosophical Studies in Education 52. https://eric.ed.gov/?id=EJ1344748"
     author: Haarman, Susan
     q: 1
     i: "?"
@@ -21,7 +21,7 @@ sources:
     rigour: 2
   - id: haarman-2021-2
     resource: "https://www.ovpes.org/"
-    title: "Haarman, Susan. (2021). The Data Should Not Speak for Itself: Epistemic Injustice and Data as Rhetoric. Philosophical Studies in Education 52. https://www.ovpes.org/"
+    title: "Haarman, Susan. (2021). The Data Should Not Speak for Itself: Epistemic Injustice and Data as Rhetoric. Philosophical Studies in Education 52. https://eric.ed.gov/?id=EJ1344748"
     author: Haarman, Susan
     q: 1
     i: "?"
@@ -44,7 +44,7 @@ sources:
 
 ### Haarman 2021
 
-Haarman, Susan. (2021). The Data Should Not Speak for Itself: Epistemic Injustice and Data as Rhetoric. Philosophical Studies in Education 52. https://www.ovpes.org/
+Haarman, Susan. (2021). The Data Should Not Speak for Itself: Epistemic Injustice and Data as Rhetoric. Philosophical Studies in Education 52. https://eric.ed.gov/?id=EJ1344748
 
 `q1 · i?` · `theoretical · r2`
 
@@ -54,7 +54,7 @@ Theoretical argument on exclusivity: certain testimonies are left out of data by
 
 ### Haarman 2021 (2)
 
-Haarman, Susan. (2021). The Data Should Not Speak for Itself: Epistemic Injustice and Data as Rhetoric. Philosophical Studies in Education 52. https://www.ovpes.org/
+Haarman, Susan. (2021). The Data Should Not Speak for Itself: Epistemic Injustice and Data as Rhetoric. Philosophical Studies in Education 52. https://eric.ed.gov/?id=EJ1344748
 
 `q1 · i?` · `theoretical · r3`
 

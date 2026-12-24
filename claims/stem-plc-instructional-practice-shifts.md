@@ -13,7 +13,7 @@ source_checked: 2026-10-13
 sources:
   - id: fulton-2010
     resource: "https://www.nctaf.org/resources/events/STEMWingspreadConference.htm"
-    title: "Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://www.nctaf.org/resources/events/STEMWingspreadConference.htm"
+    title: "Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://eric.ed.gov/?id=ED521325"
     author: "Fulton, K., Doerr, H., & Britton, T."
     q: 2
     i: "?"
@@ -21,7 +21,7 @@ sources:
     rigour: 3
   - id: fulton-2010-2
     resource: "https://www.nctaf.org/resources/events/STEMWingspreadConference.htm"
-    title: "Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://www.nctaf.org/resources/events/STEMWingspreadConference.htm"
+    title: "Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://eric.ed.gov/?id=ED521325"
     author: "Fulton, K., Doerr, H., & Britton, T."
     q: 2
     i: "?"
@@ -43,7 +43,7 @@ sources:
 
 ### Fulton 2010
 
-Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://www.nctaf.org/resources/events/STEMWingspreadConference.htm
+Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://eric.ed.gov/?id=ED521325
 
 `q2 · i?` · `review · r3`
 
@@ -53,7 +53,7 @@ Knowledge synthesis finding under positive changes in STEM teachers, aggregated 
 
 ### Fulton 2010 (2)
 
-Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://www.nctaf.org/resources/events/STEMWingspreadConference.htm
+Fulton, K., Doerr, H., & Britton, T. (2010). STEM Teachers in Professional Learning Communities: A Knowledge Synthesis. National Commission on Teaching & America's Future / WestEd. https://eric.ed.gov/?id=ED521325
 
 `q2 · i?` · `review · r2`
 

@@ -13,7 +13,7 @@ newest_evidence: 2018
 sources:
   - id: apthorp-2016
     resource: "https://www.relcentral.org/news-and-events/the-essence-of-formative-assessment-creating-a-common-understanding-of-the-formative-assessment-process/"
-    title: "Apthorp, H., Klute, M., Petrites, T., Harlacher, J., & Reale, M. (2016). Valuing a more rigorous review of formative assessment's effectiveness. SREE Spring 2016 Conference Proposal. https://www.relcentral.org/news-and-events/the-essence-of-formative-assessment-creating-a-common-understanding-of-the-formative-assessment-process/"
+    title: "Apthorp, H., Klute, M., Petrites, T., Harlacher, J., & Reale, M. (2016). Valuing a more rigorous review of formative assessment's effectiveness. SREE Spring 2016 Conference Proposal. https://eric.ed.gov/?id=ED567511"
     author: "Apthorp, H., Klute, M., Petrites, T., Harlacher, J., & Reale, M."
     q: 2
     i: "?"
@@ -45,7 +45,7 @@ sources:
 
 ### Apthorp 2016
 
-Apthorp, H., Klute, M., Petrites, T., Harlacher, J., & Reale, M. (2016). Valuing a more rigorous review of formative assessment's effectiveness. SREE Spring 2016 Conference Proposal. https://www.relcentral.org/news-and-events/the-essence-of-formative-assessment-creating-a-common-understanding-of-the-formative-assessment-process/
+Apthorp, H., Klute, M., Petrites, T., Harlacher, J., & Reale, M. (2016). Valuing a more rigorous review of formative assessment's effectiveness. SREE Spring 2016 Conference Proposal. https://eric.ed.gov/?id=ED567511
 
 `q2 · i?` · `review · r?`
 

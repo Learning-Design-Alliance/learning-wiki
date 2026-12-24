@@ -13,7 +13,7 @@ source_checked: 2026-10-20
 sources:
   - id: what-works-clearinghouse-2012
     resource: "http://kc.vanderbilt.edu/pals/"
-    title: "What Works Clearinghouse, U.S. Department of Education. (2012). Peer-Assisted Learning Strategies. WWC Intervention Report, Students with Learning Disabilities. http://kc.vanderbilt.edu/pals/"
+    title: "What Works Clearinghouse, U.S. Department of Education. (2012). Peer-Assisted Learning Strategies. WWC Intervention Report, Students with Learning Disabilities. https://eric.ed.gov/?id=ED507452"
     author: What Works Clearinghouse, U.S. Department of Education
     q: 3
     i: "?"
@@ -21,7 +21,7 @@ sources:
     rigour: 3
   - id: what-works-clearinghouse-2012-2
     resource: "http://kc.vanderbilt.edu/pals/"
-    title: "What Works Clearinghouse, U.S. Department of Education. (2012). Peer-Assisted Learning Strategies. WWC Intervention Report, Students with Learning Disabilities. http://kc.vanderbilt.edu/pals/"
+    title: "What Works Clearinghouse, U.S. Department of Education. (2012). Peer-Assisted Learning Strategies. WWC Intervention Report, Students with Learning Disabilities. https://eric.ed.gov/?id=ED507452"
     author: What Works Clearinghouse, U.S. Department of Education
     q: 3
     i: "?"
@@ -43,7 +43,7 @@ sources:
 
 ### What Works Clearinghouse 2012
 
-What Works Clearinghouse, U.S. Department of Education. (2012). Peer-Assisted Learning Strategies. WWC Intervention Report, Students with Learning Disabilities. http://kc.vanderbilt.edu/pals/
+What Works Clearinghouse, U.S. Department of Education. (2012). Peer-Assisted Learning Strategies. WWC Intervention Report, Students with Learning Disabilities. https://eric.ed.gov/?id=ED507452
 
 `q3 · i?` · `review · r3`
 
@@ -53,7 +53,7 @@ WWC table note on Fuchs et al. (1997), a study across three student types in whi
 
 ### What Works Clearinghouse 2012 (2)
 
-What Works Clearinghouse, U.S. Department of Education. (2012). Peer-Assisted Learning Strategies. WWC Intervention Report, Students with Learning Disabilities. http://kc.vanderbilt.edu/pals/
+What Works Clearinghouse, U.S. Department of Education. (2012). Peer-Assisted Learning Strategies. WWC Intervention Report, Students with Learning Disabilities. https://eric.ed.gov/?id=ED507452
 
 `q3 · i?` · `review · r3`
 

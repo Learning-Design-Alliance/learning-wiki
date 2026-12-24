@@ -21,7 +21,7 @@ sources:
     rigour: 2
   - id: wanzek-2015
     resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5007082/"
-    title: "Wanzek, J., Vaughn, S., Scammacca, N., Gatlin, B., Walker, M. A., & Capin, P. (2015). Meta-Analyses of the Effects of Tier 2 Type Reading Interventions in Grades K-3. Educational Psychology Review. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5007082/"
+    title: "Wanzek, J., Vaughn, S., Scammacca, N., Gatlin, B., Walker, M. A., & Capin, P. (2015). Meta-Analyses of the Effects of Tier 2 Type Reading Interventions in Grades K-3. Educational Psychology Review. https://eric.ed.gov/?id=ED579894"
     author: "Wanzek, J., Vaughn, S., Scammacca, N., Gatlin, B., Walker, M. A., & Capin, P."
     q: 4
     i: 2
@@ -55,7 +55,7 @@ Random-effects meta-analysis of 63 studies of Tier 2 type interventions (15–99
 
 ### Wanzek 2015
 
-Wanzek, J., Vaughn, S., Scammacca, N., Gatlin, B., Walker, M. A., & Capin, P. (2015). Meta-Analyses of the Effects of Tier 2 Type Reading Interventions in Grades K-3. Educational Psychology Review. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5007082/
+Wanzek, J., Vaughn, S., Scammacca, N., Gatlin, B., Walker, M. A., & Capin, P. (2015). Meta-Analyses of the Effects of Tier 2 Type Reading Interventions in Grades K-3. Educational Psychology Review. https://eric.ed.gov/?id=ED579894
 
 `q4 · i2` · `quant-synthesis · r3`
 

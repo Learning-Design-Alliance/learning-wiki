@@ -12,7 +12,7 @@ newest_evidence: 2018
 sources:
   - id: allensworth-2018
     resource: "https://consortium.uchicago.edu/page/presentations"
-    title: "Allensworth, E.M., Farrington, C.A., Gordon, M.F., Johnson, D.W., Klein, K., McDaniel, B., & Nagaoka, J. (2018). Supporting social, emotional, & academic development: Research implications for educators. Chicago, IL: University of Chicago Consortium on School Research. https://consortium.uchicago.edu/page/presentations"
+    title: "Allensworth, E.M., Farrington, C.A., Gordon, M.F., Johnson, D.W., Klein, K., McDaniel, B., & Nagaoka, J. (2018). Supporting social, emotional, & academic development: Research implications for educators. Chicago, IL: University of Chicago Consortium on School Research. https://eric.ed.gov/?id=ED593604"
     author: "Allensworth, E.M., Farrington, C.A., Gordon, M.F., Johnson, D.W., Klein, K., McDaniel, B., & Nagaoka, J."
     q: 2
     i: "?"
@@ -20,7 +20,7 @@ sources:
     rigour: "?"
   - id: allensworth-2018-2
     resource: "https://consortium.uchicago.edu/page/presentations"
-    title: "Allensworth, E.M., Farrington, C.A., Gordon, M.F., Johnson, D.W., Klein, K., McDaniel, B., & Nagaoka, J. (2018). Supporting social, emotional, & academic development: Research implications for educators. Chicago, IL: University of Chicago Consortium on School Research. https://consortium.uchicago.edu/page/presentations"
+    title: "Allensworth, E.M., Farrington, C.A., Gordon, M.F., Johnson, D.W., Klein, K., McDaniel, B., & Nagaoka, J. (2018). Supporting social, emotional, & academic development: Research implications for educators. Chicago, IL: University of Chicago Consortium on School Research. https://eric.ed.gov/?id=ED593604"
     author: "Allensworth, E.M., Farrington, C.A., Gordon, M.F., Johnson, D.W., Klein, K., McDaniel, B., & Nagaoka, J."
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Allensworth 2018
 
-Allensworth, E.M., Farrington, C.A., Gordon, M.F., Johnson, D.W., Klein, K., McDaniel, B., & Nagaoka, J. (2018). Supporting social, emotional, & academic development: Research implications for educators. Chicago, IL: University of Chicago Consortium on School Research. https://consortium.uchicago.edu/page/presentations
+Allensworth, E.M., Farrington, C.A., Gordon, M.F., Johnson, D.W., Klein, K., McDaniel, B., & Nagaoka, J. (2018). Supporting social, emotional, & academic development: Research implications for educators. Chicago, IL: University of Chicago Consortium on School Research. https://eric.ed.gov/?id=ED593604
 
 `q2 · i?` · `review · r?`
 
@@ -52,7 +52,7 @@ The review reports, citing Allensworth, Gwynne, Pareja, Sebastian, & Stevens (20
 
 ### Allensworth 2018 (2)
 
-Allensworth, E.M., Farrington, C.A., Gordon, M.F., Johnson, D.W., Klein, K., McDaniel, B., & Nagaoka, J. (2018). Supporting social, emotional, & academic development: Research implications for educators. Chicago, IL: University of Chicago Consortium on School Research. https://consortium.uchicago.edu/page/presentations
+Allensworth, E.M., Farrington, C.A., Gordon, M.F., Johnson, D.W., Klein, K., McDaniel, B., & Nagaoka, J. (2018). Supporting social, emotional, & academic development: Research implications for educators. Chicago, IL: University of Chicago Consortium on School Research. https://eric.ed.gov/?id=ED593604
 
 `q2 · i?` · `review · r2`
 

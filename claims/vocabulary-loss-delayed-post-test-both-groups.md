@@ -12,7 +12,7 @@ newest_evidence: 2012
 sources:
   - id: nor-fadzlinda-ishak-and-paul-seedhouse-2012
     resource: "https://digitalinstitute.ncl.ac.uk/ilablearn/kitchen"
-    title: "Nor Fadzlinda Ishak and Paul Seedhouse. (2012). Interactive Digital Kitchen: The impact on Language learning. EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://digitalinstitute.ncl.ac.uk/ilablearn/kitchen"
+    title: "Nor Fadzlinda Ishak and Paul Seedhouse. (2012). Interactive Digital Kitchen: The impact on Language learning. EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://eric.ed.gov/?id=ED574910"
     author: Nor Fadzlinda Ishak and Paul Seedhouse
     q: 2
     i: "?"
@@ -20,7 +20,7 @@ sources:
     rigour: 1
   - id: nor-fadzlinda-ishak-and-paul-seedhouse-2012-2
     resource: "https://digitalinstitute.ncl.ac.uk/ilablearn/kitchen"
-    title: "Nor Fadzlinda Ishak and Paul Seedhouse. (2012). Interactive Digital Kitchen: The impact on Language learning. EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://digitalinstitute.ncl.ac.uk/ilablearn/kitchen"
+    title: "Nor Fadzlinda Ishak and Paul Seedhouse. (2012). Interactive Digital Kitchen: The impact on Language learning. EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://eric.ed.gov/?id=ED574910"
     author: Nor Fadzlinda Ishak and Paul Seedhouse
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Nor Fadzlinda Ishak and Paul Seedhouse 2012
 
-Nor Fadzlinda Ishak and Paul Seedhouse. (2012). Interactive Digital Kitchen: The impact on Language learning. EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://digitalinstitute.ncl.ac.uk/ilablearn/kitchen
+Nor Fadzlinda Ishak and Paul Seedhouse. (2012). Interactive Digital Kitchen: The impact on Language learning. EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://eric.ed.gov/?id=ED574910
 
 `q2 · i?` · `causal · r1`
 
@@ -52,7 +52,7 @@ Paired sample t-test comparing post- and delayed-test results for the group labe
 
 ### Nor Fadzlinda Ishak and Paul Seedhouse 2012 (2)
 
-Nor Fadzlinda Ishak and Paul Seedhouse. (2012). Interactive Digital Kitchen: The impact on Language learning. EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://digitalinstitute.ncl.ac.uk/ilablearn/kitchen
+Nor Fadzlinda Ishak and Paul Seedhouse. (2012). Interactive Digital Kitchen: The impact on Language learning. EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://eric.ed.gov/?id=ED574910
 
 `q2 · i?` · `causal · r1`
 

@@ -12,7 +12,7 @@ newest_evidence: 2015
 sources:
   - id: andrew-howard-nichols-2015
     resource: "https://www.edtrust.org/resource/pellgradrates"
-    title: "Andrew Howard Nichols. (2015). The Pell Partnership: Ensuring a Shared Responsibility for Low-Income Student Success. The Education Trust. https://www.edtrust.org/resource/pellgradrates"
+    title: "Andrew Howard Nichols. (2015). The Pell Partnership: Ensuring a Shared Responsibility for Low-Income Student Success. The Education Trust. https://eric.ed.gov/?id=ED566658"
     author: Andrew Howard Nichols
     q: 1
     i: "?"
@@ -20,7 +20,7 @@ sources:
     rigour: 2
   - id: andrew-howard-nichols-2015-2
     resource: "https://www.edtrust.org/resource/pellgradrates"
-    title: "Andrew Howard Nichols. (2015). The Pell Partnership: Ensuring a Shared Responsibility for Low-Income Student Success. The Education Trust. https://www.edtrust.org/resource/pellgradrates"
+    title: "Andrew Howard Nichols. (2015). The Pell Partnership: Ensuring a Shared Responsibility for Low-Income Student Success. The Education Trust. https://eric.ed.gov/?id=ED566658"
     author: Andrew Howard Nichols
     q: 1
     i: "?"
@@ -43,7 +43,7 @@ sources:
 
 ### Andrew Howard Nichols 2015
 
-Andrew Howard Nichols. (2015). The Pell Partnership: Ensuring a Shared Responsibility for Low-Income Student Success. The Education Trust. https://www.edtrust.org/resource/pellgradrates
+Andrew Howard Nichols. (2015). The Pell Partnership: Ensuring a Shared Responsibility for Low-Income Student Success. The Education Trust. https://eric.ed.gov/?id=ED566658
 
 `q1 · i?` · `associational · r2`
 
@@ -53,7 +53,7 @@ Case-study profile of Smith College's AEMES program, which pairs upperclassman m
 
 ### Andrew Howard Nichols 2015 (2)
 
-Andrew Howard Nichols. (2015). The Pell Partnership: Ensuring a Shared Responsibility for Low-Income Student Success. The Education Trust. https://www.edtrust.org/resource/pellgradrates
+Andrew Howard Nichols. (2015). The Pell Partnership: Ensuring a Shared Responsibility for Low-Income Student Success. The Education Trust. https://eric.ed.gov/?id=ED566658
 
 `q1 · i?` · `associational · r2`
 

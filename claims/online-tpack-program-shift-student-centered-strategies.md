@@ -13,7 +13,7 @@ source_checked: 2026-10-09
 sources:
   - id: niess-2018
     resource: "https://www.pmena.org/proceedings/"
-    title: "Niess, M. L., & Roschelle, J. (2018). Transforming Teachers' Knowledge for Teaching Mathematics with Technologies through Online Knowledge-Building Communities. Proceedings of the 40th annual meeting of the North American Chapter of the International Group for the Psychology of Mathematics Education, Greenville, SC. https://www.pmena.org/proceedings/"
+    title: "Niess, M. L., & Roschelle, J. (2018). Transforming Teachers' Knowledge for Teaching Mathematics with Technologies through Online Knowledge-Building Communities. Proceedings of the 40th annual meeting of the North American Chapter of the International Group for the Psychology of Mathematics Education, Greenville, SC. https://eric.ed.gov/?id=ED606569"
     author: "Niess, M. L., & Roschelle, J."
     q: 1
     i: "?"
@@ -35,7 +35,7 @@ sources:
 
 ### Niess 2018
 
-Niess, M. L., & Roschelle, J. (2018). Transforming Teachers' Knowledge for Teaching Mathematics with Technologies through Online Knowledge-Building Communities. Proceedings of the 40th annual meeting of the North American Chapter of the International Group for the Psychology of Mathematics Education, Greenville, SC. https://www.pmena.org/proceedings/
+Niess, M. L., & Roschelle, J. (2018). Transforming Teachers' Knowledge for Teaching Mathematics with Technologies through Online Knowledge-Building Communities. Proceedings of the 40th annual meeting of the North American Chapter of the International Group for the Psychology of Mathematics Education, Greenville, SC. https://eric.ed.gov/?id=ED606569
 
 `q1 · i?` · `qualitative · r1`
 

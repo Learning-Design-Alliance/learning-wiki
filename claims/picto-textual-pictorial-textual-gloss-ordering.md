@@ -12,7 +12,7 @@ newest_evidence: 2010
 sources:
   - id: babaie-shalmani-2010
     resource: "https://www.ccsenet.org/elt"
-    title: "Babaie Shalmani, H. & Khalili Sabet, M. (2010). Pictorial, Textual, and Picto-Textual Glosses in E-Reading: A Comparative Study. English Language Teaching, 3(4). https://www.ccsenet.org/elt"
+    title: "Babaie Shalmani, H. & Khalili Sabet, M. (2010). Pictorial, Textual, and Picto-Textual Glosses in E-Reading: A Comparative Study. English Language Teaching, 3(4). https://eric.ed.gov/?id=EJ1081980"
     author: "Babaie Shalmani, H. & Khalili Sabet, M."
     q: 3
     i: "?"
@@ -20,7 +20,7 @@ sources:
     rigour: 2
   - id: babaie-shalmani-2010-2
     resource: "https://www.ccsenet.org/elt"
-    title: "Babaie Shalmani, H. & Khalili Sabet, M. (2010). Pictorial, Textual, and Picto-Textual Glosses in E-Reading: A Comparative Study. English Language Teaching, 3(4). https://www.ccsenet.org/elt"
+    title: "Babaie Shalmani, H. & Khalili Sabet, M. (2010). Pictorial, Textual, and Picto-Textual Glosses in E-Reading: A Comparative Study. English Language Teaching, 3(4). https://eric.ed.gov/?id=EJ1081980"
     author: "Babaie Shalmani, H. & Khalili Sabet, M."
     q: 3
     i: "?"
@@ -28,7 +28,7 @@ sources:
     rigour: 2
   - id: babaie-shalmani-2010-3
     resource: "https://www.ccsenet.org/elt"
-    title: "Babaie Shalmani, H. & Khalili Sabet, M. (2010). Pictorial, Textual, and Picto-Textual Glosses in E-Reading: A Comparative Study. English Language Teaching, 3(4). https://www.ccsenet.org/elt"
+    title: "Babaie Shalmani, H. & Khalili Sabet, M. (2010). Pictorial, Textual, and Picto-Textual Glosses in E-Reading: A Comparative Study. English Language Teaching, 3(4). https://eric.ed.gov/?id=EJ1081980"
     author: "Babaie Shalmani, H. & Khalili Sabet, M."
     q: 3
     i: "?"
@@ -51,7 +51,7 @@ sources:
 
 ### Babaie Shalmani 2010
 
-Babaie Shalmani, H. & Khalili Sabet, M. (2010). Pictorial, Textual, and Picto-Textual Glosses in E-Reading: A Comparative Study. English Language Teaching, 3(4). https://www.ccsenet.org/elt
+Babaie Shalmani, H. & Khalili Sabet, M. (2010). Pictorial, Textual, and Picto-Textual Glosses in E-Reading: A Comparative Study. English Language Teaching, 3(4). https://eric.ed.gov/?id=EJ1081980
 
 `q3 · i?` · `causal · r2`
 
@@ -61,7 +61,7 @@ Post hoc Scheffé comparisons and homogeneous-subsets analysis of the three grou
 
 ### Babaie Shalmani 2010 (2)
 
-Babaie Shalmani, H. & Khalili Sabet, M. (2010). Pictorial, Textual, and Picto-Textual Glosses in E-Reading: A Comparative Study. English Language Teaching, 3(4). https://www.ccsenet.org/elt
+Babaie Shalmani, H. & Khalili Sabet, M. (2010). Pictorial, Textual, and Picto-Textual Glosses in E-Reading: A Comparative Study. English Language Teaching, 3(4). https://eric.ed.gov/?id=EJ1081980
 
 `q3 · i?` · `causal · r2`
 
@@ -71,7 +71,7 @@ Headline ordering result stated in the Results section: "the experimental group 
 
 ### Babaie Shalmani 2010 (3)
 
-Babaie Shalmani, H. & Khalili Sabet, M. (2010). Pictorial, Textual, and Picto-Textual Glosses in E-Reading: A Comparative Study. English Language Teaching, 3(4). https://www.ccsenet.org/elt
+Babaie Shalmani, H. & Khalili Sabet, M. (2010). Pictorial, Textual, and Picto-Textual Glosses in E-Reading: A Comparative Study. English Language Teaching, 3(4). https://eric.ed.gov/?id=EJ1081980
 
 `q3 · i?` · `causal · r2`
 

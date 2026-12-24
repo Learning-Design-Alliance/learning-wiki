@@ -13,7 +13,7 @@ source_checked: 2026-11-05
 sources:
   - id: bergen-2002
     resource: "http://ecrp.uiuc.edu/v4n1/bergen.htm"
-    title: "Bergen, Doris. (2002). The Role of Pretend Play in Children's Cognitive Development. Early Childhood Research & Practice, v4 n1. http://ecrp.uiuc.edu/v4n1/bergen.htm"
+    title: "Bergen, Doris. (2002). The Role of Pretend Play in Children's Cognitive Development. Early Childhood Research & Practice, v4 n1. https://eric.ed.gov/?id=ED464763"
     author: Bergen, Doris
     q: 2
     i: "?"
@@ -21,7 +21,7 @@ sources:
     rigour: 2
   - id: bergen-2002-2
     resource: "http://ecrp.uiuc.edu/v4n1/bergen.htm"
-    title: "Bergen, Doris. (2002). The Role of Pretend Play in Children's Cognitive Development. Early Childhood Research & Practice, v4 n1. http://ecrp.uiuc.edu/v4n1/bergen.htm"
+    title: "Bergen, Doris. (2002). The Role of Pretend Play in Children's Cognitive Development. Early Childhood Research & Practice, v4 n1. https://eric.ed.gov/?id=ED464763"
     author: Bergen, Doris
     q: 2
     i: "?"
@@ -43,7 +43,7 @@ sources:
 
 ### Bergen 2002
 
-Bergen, Doris. (2002). The Role of Pretend Play in Children's Cognitive Development. Early Childhood Research & Practice, v4 n1. http://ecrp.uiuc.edu/v4n1/bergen.htm
+Bergen, Doris. (2002). The Role of Pretend Play in Children's Cognitive Development. Early Childhood Research & Practice, v4 n1. https://eric.ed.gov/?id=ED464763
 
 `q2 · i? · the article prints no effect size for this finding` · `review · r2`
 
@@ -53,7 +53,7 @@ The review's synthesis of theory-of-mind and pretense research (false-belief stu
 
 ### Bergen 2002 (2)
 
-Bergen, Doris. (2002). The Role of Pretend Play in Children's Cognitive Development. Early Childhood Research & Practice, v4 n1. http://ecrp.uiuc.edu/v4n1/bergen.htm
+Bergen, Doris. (2002). The Role of Pretend Play in Children's Cognitive Development. Early Childhood Research & Practice, v4 n1. https://eric.ed.gov/?id=ED464763
 
 `q2 · i? · the article prints no effect size for this finding` · `review · r3`
 

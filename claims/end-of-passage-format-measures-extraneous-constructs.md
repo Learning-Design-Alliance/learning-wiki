@@ -12,7 +12,7 @@ newest_evidence: 2022
 sources:
   - id: guerreiro-2022
     resource: "https://www.nwea.org/research/publication/measuring-student-reading-comprehension-performance-considerations-of-accuracy-equity-and-engagement-by-embedding-comprehension-items-within-reading-passages/"
-    title: "Guerreiro, M., & Johnson, J. (2022). Measuring student reading comprehension performance: Considerations of accuracy, equity, and engagement by embedding comprehension items within reading passages. Practical Assessment, Research, and Evaluation, 27. https://www.nwea.org/research/publication/measuring-student-reading-comprehension-performance-considerations-of-accuracy-equity-and-engagement-by-embedding-comprehension-items-within-reading-passages/"
+    title: "Guerreiro, M., & Johnson, J. (2022). Measuring student reading comprehension performance: Considerations of accuracy, equity, and engagement by embedding comprehension items within reading passages. Practical Assessment, Research, and Evaluation, 27. https://eric.ed.gov/?id=EJ1348591"
     author: "Guerreiro, M., & Johnson, J."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Guerreiro 2022
 
-Guerreiro, M., & Johnson, J. (2022). Measuring student reading comprehension performance: Considerations of accuracy, equity, and engagement by embedding comprehension items within reading passages. Practical Assessment, Research, and Evaluation, 27. https://www.nwea.org/research/publication/measuring-student-reading-comprehension-performance-considerations-of-accuracy-equity-and-engagement-by-embedding-comprehension-items-within-reading-passages/
+Guerreiro, M., & Johnson, J. (2022). Measuring student reading comprehension performance: Considerations of accuracy, equity, and engagement by embedding comprehension items within reading passages. Practical Assessment, Research, and Evaluation, 27. https://eric.ed.gov/?id=EJ1348591
 
 `q2 · i?` · `causal · r?`
 

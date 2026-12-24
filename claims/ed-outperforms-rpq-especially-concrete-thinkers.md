@@ -12,7 +12,7 @@ newest_evidence: 2014
 sources:
   - id: marušić-and-sliško-2014
     resource: "https://doi.org/10.20308/ejpe.15333"
-    title: "Mirko Marušić & Josip Sliško. (2014). High-School Students Believe School Physics Helps in Developing Logical But not Creative Thinking: Active Learning Can Change This Idea. European J of Physics Education, Volume 5 Issue 4. http://www.edpsycinteractive.org/topics/affect/humed.html [doi:10.20308/ejpe.15333](https://doi.org/10.20308/ejpe.15333)"
+    title: "Mirko Marušić & Josip Sliško. (2014). High-School Students Believe School Physics Helps in Developing Logical But not Creative Thinking: Active Learning Can Change This Idea. European J of Physics Education, Volume 5 Issue 4. https://eric.ed.gov/?id=EJ1068156 [doi:10.20308/ejpe.15333](https://doi.org/10.20308/ejpe.15333)"
     author: "Mirko Marušić & Josip Sliško"
     q: 2
     i: "?"
@@ -20,7 +20,7 @@ sources:
     rigour: 1
   - id: marušić-and-sliško-2014-2
     resource: "http://www.edpsycinteractive.org/topics/affect/humed.html"
-    title: "Mirko Marušić & Josip Sliško. (2014). High-School Students Believe School Physics Helps in Developing Logical But not Creative Thinking: Active Learning Can Change This Idea. European J of Physics Education, Volume 5 Issue 4. http://www.edpsycinteractive.org/topics/affect/humed.html"
+    title: "Mirko Marušić & Josip Sliško. (2014). High-School Students Believe School Physics Helps in Developing Logical But not Creative Thinking: Active Learning Can Change This Idea. European J of Physics Education, Volume 5 Issue 4. https://eric.ed.gov/?id=EJ1068156"
     author: "Mirko Marušić & Josip Sliško"
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Marušić and Sliško 2014
 
-Mirko Marušić & Josip Sliško. (2014). High-School Students Believe School Physics Helps in Developing Logical But not Creative Thinking: Active Learning Can Change This Idea. European J of Physics Education, Volume 5 Issue 4. http://www.edpsycinteractive.org/topics/affect/humed.html [doi:10.20308/ejpe.15333](https://doi.org/10.20308/ejpe.15333)
+Mirko Marušić & Josip Sliško. (2014). High-School Students Believe School Physics Helps in Developing Logical But not Creative Thinking: Active Learning Can Change This Idea. European J of Physics Education, Volume 5 Issue 4. https://eric.ed.gov/?id=EJ1068156 [doi:10.20308/ejpe.15333](https://doi.org/10.20308/ejpe.15333)
 
 `q2 · i?` · `causal · r1`
 
@@ -52,7 +52,7 @@ Two attitude questions answered before and after one semester by 91 RPQ and 85 E
 
 ### Marušić and Sliško 2014 (2)
 
-Mirko Marušić & Josip Sliško. (2014). High-School Students Believe School Physics Helps in Developing Logical But not Creative Thinking: Active Learning Can Change This Idea. European J of Physics Education, Volume 5 Issue 4. http://www.edpsycinteractive.org/topics/affect/humed.html
+Mirko Marušić & Josip Sliško. (2014). High-School Students Believe School Physics Helps in Developing Logical But not Creative Thinking: Active Learning Can Change This Idea. European J of Physics Education, Volume 5 Issue 4. https://eric.ed.gov/?id=EJ1068156
 
 `q2 · i?` · `causal · r1`
 

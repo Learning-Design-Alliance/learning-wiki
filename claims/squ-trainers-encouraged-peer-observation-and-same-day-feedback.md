@@ -12,7 +12,7 @@ newest_evidence: 2010
 sources:
   - id: ali-al-issa-ali-al-bulushi-2010
     resource: "https://ro.ecu.edu.au/ajtec/vol35/iss4/4/"
-    title: "Ali Al-Issa & Ali Al-Bulushi. (2010). Training English Language Student Teachers to Become Reflective Teachers. Australian Journal of Teacher Education, Vol 35, 4. https://ro.ecu.edu.au/ajtec/vol35/iss4/4/"
+    title: "Ali Al-Issa & Ali Al-Bulushi. (2010). Training English Language Student Teachers to Become Reflective Teachers. Australian Journal of Teacher Education, Vol 35, 4. https://eric.ed.gov/?id=EJ910392"
     author: "Ali Al-Issa & Ali Al-Bulushi"
     q: 1
     i: "?"
@@ -20,7 +20,7 @@ sources:
     rigour: 1
   - id: ali-al-issa-ali-al-bulushi-2010-2
     resource: "https://ro.ecu.edu.au/ajtec/vol35/iss4/4/"
-    title: "Ali Al-Issa & Ali Al-Bulushi. (2010). Training English Language Student Teachers to Become Reflective Teachers. Australian Journal of Teacher Education, Vol 35, 4. https://ro.ecu.edu.au/ajtec/vol35/iss4/4/"
+    title: "Ali Al-Issa & Ali Al-Bulushi. (2010). Training English Language Student Teachers to Become Reflective Teachers. Australian Journal of Teacher Education, Vol 35, 4. https://eric.ed.gov/?id=EJ910392"
     author: "Ali Al-Issa & Ali Al-Bulushi"
     q: 1
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Ali Al-Issa & Ali Al-Bulushi 2010
 
-Ali Al-Issa & Ali Al-Bulushi. (2010). Training English Language Student Teachers to Become Reflective Teachers. Australian Journal of Teacher Education, Vol 35, 4. https://ro.ecu.edu.au/ajtec/vol35/iss4/4/
+Ali Al-Issa & Ali Al-Bulushi. (2010). Training English Language Student Teachers to Become Reflective Teachers. Australian Journal of Teacher Education, Vol 35, 4. https://eric.ed.gov/?id=EJ910392
 
 `q1 · i?` · `associational · r1`
 
@@ -52,7 +52,7 @@ Online survey answered by 90 final-year ELT student teachers at Sultan Qaboos Un
 
 ### Ali Al-Issa & Ali Al-Bulushi 2010 (2)
 
-Ali Al-Issa & Ali Al-Bulushi. (2010). Training English Language Student Teachers to Become Reflective Teachers. Australian Journal of Teacher Education, Vol 35, 4. https://ro.ecu.edu.au/ajtec/vol35/iss4/4/
+Ali Al-Issa & Ali Al-Bulushi. (2010). Training English Language Student Teachers to Become Reflective Teachers. Australian Journal of Teacher Education, Vol 35, 4. https://eric.ed.gov/?id=EJ910392
 
 `q1 · i?` · `associational · r1`
 

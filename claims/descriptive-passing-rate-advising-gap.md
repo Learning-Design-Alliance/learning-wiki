@@ -12,7 +12,7 @@ newest_evidence: 2014
 sources:
   - id: zhang-et-al-2014
     resource: "http://www.aabri.com/copyright.html"
-    title: "Yi Zhang, Qiang Fei, Munir Quddus, Carolyn Davis. (2014). An examination of the impact of early intervention on learning outcomes of at-risk students. Research in Higher Education Journal, Volume 26. http://www.aabri.com/copyright.html"
+    title: "Yi Zhang, Qiang Fei, Munir Quddus, Carolyn Davis. (2014). An examination of the impact of early intervention on learning outcomes of at-risk students. Research in Higher Education Journal, Volume 26. https://eric.ed.gov/?id=EJ1055303"
     author: Yi Zhang, Qiang Fei, Munir Quddus, Carolyn Davis
     q: 2
     i: "?"
@@ -20,7 +20,7 @@ sources:
     rigour: 1
   - id: zhang-et-al-2014-2
     resource: "http://www.aabri.com/copyright.html"
-    title: "Yi Zhang, Qiang Fei, Munir Quddus, Carolyn Davis. (2014). An examination of the impact of early intervention on learning outcomes of at-risk students. Research in Higher Education Journal, Volume 26. http://www.aabri.com/copyright.html"
+    title: "Yi Zhang, Qiang Fei, Munir Quddus, Carolyn Davis. (2014). An examination of the impact of early intervention on learning outcomes of at-risk students. Research in Higher Education Journal, Volume 26. https://eric.ed.gov/?id=EJ1055303"
     author: Yi Zhang, Qiang Fei, Munir Quddus, Carolyn Davis
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Zhang et al. 2014
 
-Yi Zhang, Qiang Fei, Munir Quddus, Carolyn Davis. (2014). An examination of the impact of early intervention on learning outcomes of at-risk students. Research in Higher Education Journal, Volume 26. http://www.aabri.com/copyright.html
+Yi Zhang, Qiang Fei, Munir Quddus, Carolyn Davis. (2014). An examination of the impact of early intervention on learning outcomes of at-risk students. Research in Higher Education Journal, Volume 26. https://eric.ed.gov/?id=EJ1055303
 
 `q2 · i?` · `causal · r1`
 
@@ -52,7 +52,7 @@ Summary statistics (Table 1) from a study of 128 at-risk students in multi-secti
 
 ### Zhang et al. 2014 (2)
 
-Yi Zhang, Qiang Fei, Munir Quddus, Carolyn Davis. (2014). An examination of the impact of early intervention on learning outcomes of at-risk students. Research in Higher Education Journal, Volume 26. http://www.aabri.com/copyright.html
+Yi Zhang, Qiang Fei, Munir Quddus, Carolyn Davis. (2014). An examination of the impact of early intervention on learning outcomes of at-risk students. Research in Higher Education Journal, Volume 26. https://eric.ed.gov/?id=EJ1055303
 
 `q2 · i?` · `associational · r2`
 

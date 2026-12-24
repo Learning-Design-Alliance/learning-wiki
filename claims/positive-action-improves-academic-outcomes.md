@@ -12,7 +12,7 @@ newest_evidence: 2014
 sources:
   - id: brian-r-flay-2014
     resource: "https://clinicaltrials.gov/ct2/show/NCT01025674"
-    title: "Brian R. Flay, D.Phil. (2014). Replication of effects of the Positive Action program in randomized trials in Hawai'i and Chicago schools. SREE Spring 2014 Conference Abstract. https://clinicaltrials.gov/ct2/show/NCT01025674"
+    title: "Brian R. Flay, D.Phil. (2014). Replication of effects of the Positive Action program in randomized trials in Hawai'i and Chicago schools. SREE Spring 2014 Conference Abstract. https://eric.ed.gov/?id=ED562840"
     author: Brian R. Flay, D.Phil
     q: 3
     i: 2
@@ -20,7 +20,7 @@ sources:
     rigour: 2
   - id: brian-r-flay-2014-2
     resource: "https://clinicaltrials.gov/ct2/show/NCT01025674"
-    title: "Brian R. Flay, D.Phil. (2014). Replication of effects of the Positive Action program in randomized trials in Hawai'i and Chicago schools. SREE Spring 2014 Conference Abstract. https://clinicaltrials.gov/ct2/show/NCT01025674"
+    title: "Brian R. Flay, D.Phil. (2014). Replication of effects of the Positive Action program in randomized trials in Hawai'i and Chicago schools. SREE Spring 2014 Conference Abstract. https://eric.ed.gov/?id=ED562840"
     author: Brian R. Flay, D.Phil
     q: 3
     i: 1
@@ -28,7 +28,7 @@ sources:
     rigour: 2
   - id: brian-r-flay-2014-3
     resource: "https://clinicaltrials.gov/ct2/show/NCT01025674"
-    title: "Brian R. Flay, D.Phil. (2014). Replication of effects of the Positive Action program in randomized trials in Hawai'i and Chicago schools. SREE Spring 2014 Conference Abstract. https://clinicaltrials.gov/ct2/show/NCT01025674"
+    title: "Brian R. Flay, D.Phil. (2014). Replication of effects of the Positive Action program in randomized trials in Hawai'i and Chicago schools. SREE Spring 2014 Conference Abstract. https://eric.ed.gov/?id=ED562840"
     author: Brian R. Flay, D.Phil
     q: 3
     i: 1
@@ -51,7 +51,7 @@ sources:
 
 ### Brian R. Flay 2014
 
-Brian R. Flay, D.Phil. (2014). Replication of effects of the Positive Action program in randomized trials in Hawai'i and Chicago schools. SREE Spring 2014 Conference Abstract. https://clinicaltrials.gov/ct2/show/NCT01025674
+Brian R. Flay, D.Phil. (2014). Replication of effects of the Positive Action program in randomized trials in Hawai'i and Chicago schools. SREE Spring 2014 Conference Abstract. https://eric.ed.gov/?id=ED562840
 
 `q3 · i2` · `causal · r2`
 
@@ -61,7 +61,7 @@ School-level standardized test score archival data in the Hawai'i matched-pair c
 
 ### Brian R. Flay 2014 (2)
 
-Brian R. Flay, D.Phil. (2014). Replication of effects of the Positive Action program in randomized trials in Hawai'i and Chicago schools. SREE Spring 2014 Conference Abstract. https://clinicaltrials.gov/ct2/show/NCT01025674
+Brian R. Flay, D.Phil. (2014). Replication of effects of the Positive Action program in randomized trials in Hawai'i and Chicago schools. SREE Spring 2014 Conference Abstract. https://eric.ed.gov/?id=ED562840
 
 `q3 · i1` · `causal · r2`
 
@@ -71,7 +71,7 @@ School-level academic outcomes in the Chicago trial were weaker than in Hawai'i,
 
 ### Brian R. Flay 2014 (3)
 
-Brian R. Flay, D.Phil. (2014). Replication of effects of the Positive Action program in randomized trials in Hawai'i and Chicago schools. SREE Spring 2014 Conference Abstract. https://clinicaltrials.gov/ct2/show/NCT01025674
+Brian R. Flay, D.Phil. (2014). Replication of effects of the Positive Action program in randomized trials in Hawai'i and Chicago schools. SREE Spring 2014 Conference Abstract. https://eric.ed.gov/?id=ED562840
 
 `q3 · i1` · `causal · r2`
 

@@ -12,7 +12,7 @@ newest_evidence: 2012
 sources:
   - id: nor-fadzlinda-ishak-and-paul-seedhouse-2012
     resource: "https://doi.org/10.14705/rpnet.2012.000041"
-    title: "Nor Fadzlinda Ishak and Paul Seedhouse. (2012). Interactive Digital Kitchen: The impact on Language learning. EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://digitalinstitute.ncl.ac.uk/ilablearn/kitchen [doi:10.14705/rpnet.2012.000041](https://doi.org/10.14705/rpnet.2012.000041)"
+    title: "Nor Fadzlinda Ishak and Paul Seedhouse. (2012). Interactive Digital Kitchen: The impact on Language learning. EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://eric.ed.gov/?id=ED574910 [doi:10.14705/rpnet.2012.000041](https://doi.org/10.14705/rpnet.2012.000041)"
     author: Nor Fadzlinda Ishak and Paul Seedhouse
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Nor Fadzlinda Ishak and Paul Seedhouse 2012
 
-Nor Fadzlinda Ishak and Paul Seedhouse. (2012). Interactive Digital Kitchen: The impact on Language learning. EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://digitalinstitute.ncl.ac.uk/ilablearn/kitchen [doi:10.14705/rpnet.2012.000041](https://doi.org/10.14705/rpnet.2012.000041)
+Nor Fadzlinda Ishak and Paul Seedhouse. (2012). Interactive Digital Kitchen: The impact on Language learning. EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://eric.ed.gov/?id=ED574910 [doi:10.14705/rpnet.2012.000041](https://doi.org/10.14705/rpnet.2012.000041)
 
 `q3 · i?` · `causal · r1`
 

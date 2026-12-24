@@ -13,7 +13,7 @@ source_checked: 2026-11-05
 sources:
   - id: tanrıkulu-and-baysal-2022
     resource: "https://orcid.org/0000-0001-6713-1396"
-    title: "Derya Duygu Tanrıkulu, Z. Nurdan Baysal. (2022). The effect of cartoon-supported problem-based learning method in primary school, fourth-grade social studies course on students' perceptions of their problem-solving skills and their level of achievement. International Journal of Curriculum and Instruction 15(1). https://orcid.org/0000-0001-6713-1396"
+    title: "Derya Duygu Tanrıkulu, Z. Nurdan Baysal. (2022). The effect of cartoon-supported problem-based learning method in primary school, fourth-grade social studies course on students' perceptions of their problem-solving skills and their level of achievement. International Journal of Curriculum and Instruction 15(1). https://eric.ed.gov/?id=EJ1383112"
     author: Derya Duygu Tanrıkulu, Z. Nurdan Baysal
     q: 2
     i: "?"
@@ -21,7 +21,7 @@ sources:
     rigour: 1
   - id: tanrıkulu-and-baysal-2022-2
     resource: "https://orcid.org/0000-0001-6713-1396"
-    title: "Derya Duygu Tanrıkulu, Z. Nurdan Baysal. (2022). The effect of cartoon-supported problem-based learning method in primary school, fourth-grade social studies course on students' perceptions of their problem-solving skills and their level of achievement. International Journal of Curriculum and Instruction 15(1). https://orcid.org/0000-0001-6713-1396"
+    title: "Derya Duygu Tanrıkulu, Z. Nurdan Baysal. (2022). The effect of cartoon-supported problem-based learning method in primary school, fourth-grade social studies course on students' perceptions of their problem-solving skills and their level of achievement. International Journal of Curriculum and Instruction 15(1). https://eric.ed.gov/?id=EJ1383112"
     author: Derya Duygu Tanrıkulu, Z. Nurdan Baysal
     q: 2
     i: "?"
@@ -43,7 +43,7 @@ sources:
 
 ### Tanrıkulu and Baysal 2022
 
-Derya Duygu Tanrıkulu, Z. Nurdan Baysal. (2022). The effect of cartoon-supported problem-based learning method in primary school, fourth-grade social studies course on students' perceptions of their problem-solving skills and their level of achievement. International Journal of Curriculum and Instruction 15(1). https://orcid.org/0000-0001-6713-1396
+Derya Duygu Tanrıkulu, Z. Nurdan Baysal. (2022). The effect of cartoon-supported problem-based learning method in primary school, fourth-grade social studies course on students' perceptions of their problem-solving skills and their level of achievement. International Journal of Curriculum and Instruction 15(1). https://eric.ed.gov/?id=EJ1383112
 
 `q2 · i?` · `causal · r1`
 
@@ -53,7 +53,7 @@ Wilcoxon signed-rank test for the experimental group (n=28) comparing pre-test a
 
 ### Tanrıkulu and Baysal 2022 (2)
 
-Derya Duygu Tanrıkulu, Z. Nurdan Baysal. (2022). The effect of cartoon-supported problem-based learning method in primary school, fourth-grade social studies course on students' perceptions of their problem-solving skills and their level of achievement. International Journal of Curriculum and Instruction 15(1). https://orcid.org/0000-0001-6713-1396
+Derya Duygu Tanrıkulu, Z. Nurdan Baysal. (2022). The effect of cartoon-supported problem-based learning method in primary school, fourth-grade social studies course on students' perceptions of their problem-solving skills and their level of achievement. International Journal of Curriculum and Instruction 15(1). https://eric.ed.gov/?id=EJ1383112
 
 `q2 · i?` · `causal · r1`
 

@@ -12,7 +12,7 @@ newest_evidence: 2015
 sources:
   - id: nicoleta-laura-popa-2015
     resource: "https://portal.issn.org/resource/ISSN-2065-1430"
-    title: "Nicoleta Laura Popa, Ramona Loredana Păuc. (2015). Dynamic Assessment, Potential Giftedness and Mathematics Achievement in Elementary School. Acta Didactica Napocensia, Volume 8, Number 2. https://portal.issn.org/resource/ISSN-2065-1430"
+    title: "Nicoleta Laura Popa, Ramona Loredana Păuc. (2015). Dynamic Assessment, Potential Giftedness and Mathematics Achievement in Elementary School. Acta Didactica Napocensia, Volume 8, Number 2. https://eric.ed.gov/?id=EJ1073270"
     author: Nicoleta Laura Popa, Ramona Loredana Păuc
     q: 2
     i: "?"
@@ -20,7 +20,7 @@ sources:
     rigour: 1
   - id: nicoleta-laura-popa-2015-2
     resource: "https://portal.issn.org/resource/ISSN-2065-1430"
-    title: "Nicoleta Laura Popa, Ramona Loredana Păuc. (2015). Dynamic Assessment, Potential Giftedness and Mathematics Achievement in Elementary School. Acta Didactica Napocensia, Volume 8, Number 2. https://portal.issn.org/resource/ISSN-2065-1430"
+    title: "Nicoleta Laura Popa, Ramona Loredana Păuc. (2015). Dynamic Assessment, Potential Giftedness and Mathematics Achievement in Elementary School. Acta Didactica Napocensia, Volume 8, Number 2. https://eric.ed.gov/?id=EJ1073270"
     author: Nicoleta Laura Popa, Ramona Loredana Păuc
     q: 2
     i: 3
@@ -42,7 +42,7 @@ sources:
 
 ### Nicoleta Laura Popa 2015
 
-Nicoleta Laura Popa, Ramona Loredana Păuc. (2015). Dynamic Assessment, Potential Giftedness and Mathematics Achievement in Elementary School. Acta Didactica Napocensia, Volume 8, Number 2. https://portal.issn.org/resource/ISSN-2065-1430
+Nicoleta Laura Popa, Ramona Loredana Păuc. (2015). Dynamic Assessment, Potential Giftedness and Mathematics Achievement in Elementary School. Acta Didactica Napocensia, Volume 8, Number 2. https://eric.ed.gov/?id=EJ1073270
 
 `q2 · i?` · `causal · r1`
 
@@ -52,7 +52,7 @@ Hierarchical regression in the quasi-experiment (N=50, non-random assignment to 
 
 ### Nicoleta Laura Popa 2015 (2)
 
-Nicoleta Laura Popa, Ramona Loredana Păuc. (2015). Dynamic Assessment, Potential Giftedness and Mathematics Achievement in Elementary School. Acta Didactica Napocensia, Volume 8, Number 2. https://portal.issn.org/resource/ISSN-2065-1430
+Nicoleta Laura Popa, Ramona Loredana Păuc. (2015). Dynamic Assessment, Potential Giftedness and Mathematics Achievement in Elementary School. Acta Didactica Napocensia, Volume 8, Number 2. https://eric.ed.gov/?id=EJ1073270
 
 `q2 · i3` · `causal · r1`
 

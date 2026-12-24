@@ -12,7 +12,7 @@ newest_evidence: 2017
 sources:
   - id: üstünbaş-2017
     resource: "https://dergipark.org.tr/en/pub/novitasroyal"
-    title: "Üstünbaş, Ü. (2017). Language Learners' Feelings about Pragmatics in Action. Novitas-ROYAL (Research on Youth and Language), 11(2), 155-168. https://dergipark.org.tr/en/pub/novitasroyal"
+    title: "Üstünbaş, Ü. (2017). Language Learners' Feelings about Pragmatics in Action. Novitas-ROYAL (Research on Youth and Language), 11(2), 155-168. https://eric.ed.gov/?id=EJ1171091"
     author: Üstünbaş, Ü
     q: 2
     i: 2
@@ -20,7 +20,7 @@ sources:
     rigour: 1
   - id: üstünbaş-2017-2
     resource: "https://dergipark.org.tr/en/pub/novitasroyal"
-    title: "Üstünbaş, Ü. (2017). Language Learners' Feelings about Pragmatics in Action. Novitas-ROYAL (Research on Youth and Language), 11(2), 155-168. https://dergipark.org.tr/en/pub/novitasroyal"
+    title: "Üstünbaş, Ü. (2017). Language Learners' Feelings about Pragmatics in Action. Novitas-ROYAL (Research on Youth and Language), 11(2), 155-168. https://eric.ed.gov/?id=EJ1171091"
     author: Üstünbaş, Ü
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Üstünbaş 2017
 
-Üstünbaş, Ü. (2017). Language Learners' Feelings about Pragmatics in Action. Novitas-ROYAL (Research on Youth and Language), 11(2), 155-168. https://dergipark.org.tr/en/pub/novitasroyal
+Üstünbaş, Ü. (2017). Language Learners' Feelings about Pragmatics in Action. Novitas-ROYAL (Research on Youth and Language), 11(2), 155-168. https://eric.ed.gov/?id=EJ1171091
 
 `q2 · i2` · `causal · r1`
 
@@ -52,7 +52,7 @@ Quasi-experiment with A2-level English learners at a Turkish university; random 
 
 ### Üstünbaş 2017 (2)
 
-Üstünbaş, Ü. (2017). Language Learners' Feelings about Pragmatics in Action. Novitas-ROYAL (Research on Youth and Language), 11(2), 155-168. https://dergipark.org.tr/en/pub/novitasroyal
+Üstünbaş, Ü. (2017). Language Learners' Feelings about Pragmatics in Action. Novitas-ROYAL (Research on Youth and Language), 11(2), 155-168. https://eric.ed.gov/?id=EJ1171091
 
 `q2 · i?` · `causal · r1`
 

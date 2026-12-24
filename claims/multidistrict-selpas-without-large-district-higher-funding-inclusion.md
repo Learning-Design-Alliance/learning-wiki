@@ -12,7 +12,7 @@ newest_evidence: 2021
 sources:
   - id: doutre-2021
     resource: "https://ies.ed.gov/ncee/edlabs"
-    title: "Doutre, S. M., Barrett, T., & Rice, J. (2021). California's Special Education Local Plan Areas: Funding patterns, inclusion rates, and student outcomes. Regional Educational Laboratory West at WestEd. https://ies.ed.gov/ncee/edlabs"
+    title: "Doutre, S. M., Barrett, T., & Rice, J. (2021). California's Special Education Local Plan Areas: Funding patterns, inclusion rates, and student outcomes. Regional Educational Laboratory West at WestEd. https://eric.ed.gov/?id=ED616506"
     author: "Doutre, S. M., Barrett, T., & Rice, J."
     q: 2
     i: "?"
@@ -20,7 +20,7 @@ sources:
     rigour: 2
   - id: doutre-2021-2
     resource: "https://ies.ed.gov/ncee/edlabs"
-    title: "Doutre, S. M., Barrett, T., & Rice, J. (2021). California's Special Education Local Plan Areas: Funding patterns, inclusion rates, and student outcomes. Regional Educational Laboratory West at WestEd. https://ies.ed.gov/ncee/edlabs"
+    title: "Doutre, S. M., Barrett, T., & Rice, J. (2021). California's Special Education Local Plan Areas: Funding patterns, inclusion rates, and student outcomes. Regional Educational Laboratory West at WestEd. https://eric.ed.gov/?id=ED616506"
     author: "Doutre, S. M., Barrett, T., & Rice, J."
     q: 2
     i: "?"
@@ -28,7 +28,7 @@ sources:
     rigour: 2
   - id: doutre-2021-3
     resource: "https://ies.ed.gov/ncee/edlabs"
-    title: "Doutre, S. M., Barrett, T., & Rice, J. (2021). California's Special Education Local Plan Areas: Funding patterns, inclusion rates, and student outcomes. Regional Educational Laboratory West at WestEd. https://ies.ed.gov/ncee/edlabs"
+    title: "Doutre, S. M., Barrett, T., & Rice, J. (2021). California's Special Education Local Plan Areas: Funding patterns, inclusion rates, and student outcomes. Regional Educational Laboratory West at WestEd. https://eric.ed.gov/?id=ED616506"
     author: "Doutre, S. M., Barrett, T., & Rice, J."
     q: 2
     i: "?"
@@ -51,7 +51,7 @@ sources:
 
 ### Doutre 2021
 
-Doutre, S. M., Barrett, T., & Rice, J. (2021). California's Special Education Local Plan Areas: Funding patterns, inclusion rates, and student outcomes. Regional Educational Laboratory West at WestEd. https://ies.ed.gov/ncee/edlabs
+Doutre, S. M., Barrett, T., & Rice, J. (2021). California's Special Education Local Plan Areas: Funding patterns, inclusion rates, and student outcomes. Regional Educational Laboratory West at WestEd. https://eric.ed.gov/?id=ED616506
 
 `q2 · i?` · `associational · r2`
 
@@ -61,7 +61,7 @@ Descriptive comparison of 24 versus 59 multidistrict SELPAs; table 3 reports per
 
 ### Doutre 2021 (2)
 
-Doutre, S. M., Barrett, T., & Rice, J. (2021). California's Special Education Local Plan Areas: Funding patterns, inclusion rates, and student outcomes. Regional Educational Laboratory West at WestEd. https://ies.ed.gov/ncee/edlabs
+Doutre, S. M., Barrett, T., & Rice, J. (2021). California's Special Education Local Plan Areas: Funding patterns, inclusion rates, and student outcomes. Regional Educational Laboratory West at WestEd. https://eric.ed.gov/?id=ED616506
 
 `q2 · i?` · `associational · r2`
 
@@ -72,7 +72,7 @@ regular early childhood program  50 (19–86) 63 (8–100) 0.70*"
 
 ### Doutre 2021 (3)
 
-Doutre, S. M., Barrett, T., & Rice, J. (2021). California's Special Education Local Plan Areas: Funding patterns, inclusion rates, and student outcomes. Regional Educational Laboratory West at WestEd. https://ies.ed.gov/ncee/edlabs
+Doutre, S. M., Barrett, T., & Rice, J. (2021). California's Special Education Local Plan Areas: Funding patterns, inclusion rates, and student outcomes. Regional Educational Laboratory West at WestEd. https://eric.ed.gov/?id=ED616506
 
 `q2 · i?` · `associational · r2`
 

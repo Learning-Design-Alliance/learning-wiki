@@ -14,7 +14,7 @@ recheck_by: 2029
 sources:
   - id: megan-kuhfeld-2026
     resource: "https://www.nwea.org/research/publication/behind-at-the-starting-line-what-kindergarten-test-scores-tell-us-about-reaching-proficiency-in-3rd-grade/"
-    title: "Megan Kuhfeld, Karyn Lewis, Emily Morton. (2026). Behind at the starting line: What Kindergarten test scores tell us about reaching proficiency in 3rd grade. NWEA Research brief. https://www.nwea.org/research/publication/behind-at-the-starting-line-what-kindergarten-test-scores-tell-us-about-reaching-proficiency-in-3rd-grade/"
+    title: "Megan Kuhfeld, Karyn Lewis, Emily Morton. (2026). Behind at the starting line: What Kindergarten test scores tell us about reaching proficiency in 3rd grade. NWEA Research brief. https://eric.ed.gov/?id=ED682805"
     author: Megan Kuhfeld, Karyn Lewis, Emily Morton
     q: 2
     i: "?"
@@ -35,7 +35,7 @@ sources:
 
 ### Megan Kuhfeld 2026
 
-Megan Kuhfeld, Karyn Lewis, Emily Morton. (2026). Behind at the starting line: What Kindergarten test scores tell us about reaching proficiency in 3rd grade. NWEA Research brief. https://www.nwea.org/research/publication/behind-at-the-starting-line-what-kindergarten-test-scores-tell-us-about-reaching-proficiency-in-3rd-grade/
+Megan Kuhfeld, Karyn Lewis, Emily Morton. (2026). Behind at the starting line: What Kindergarten test scores tell us about reaching proficiency in 3rd grade. NWEA Research brief. https://eric.ed.gov/?id=ED682805
 
 `q2 · i?` · `associational · r?`
 

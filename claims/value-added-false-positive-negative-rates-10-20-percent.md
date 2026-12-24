@@ -13,7 +13,7 @@ recheck_by: 2013
 sources:
   - id: peter-z-schochet-2010
     resource: "https://ies.ed.gov/ncee/"
-    title: "Peter Z. Schochet, Hanley S. Chiang. (2010). Error Rates in Measuring Teacher and School Performance Based on Student Test Score Gains. Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. https://ies.ed.gov/ncee/"
+    title: "Peter Z. Schochet, Hanley S. Chiang. (2010). Error Rates in Measuring Teacher and School Performance Based on Student Test Score Gains. Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. https://eric.ed.gov/?id=ED511026"
     author: Peter Z. Schochet, Hanley S. Chiang
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Peter Z. Schochet 2010
 
-Peter Z. Schochet, Hanley S. Chiang. (2010). Error Rates in Measuring Teacher and School Performance Based on Student Test Score Gains. Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. https://ies.ed.gov/ncee/
+Peter Z. Schochet, Hanley S. Chiang. (2010). Error Rates in Measuring Teacher and School Performance Based on Student Test Score Gains. Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. https://eric.ed.gov/?id=ED511026
 
 `q2 · i?` · `theoretical · r?`
 

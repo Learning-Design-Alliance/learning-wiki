@@ -12,7 +12,7 @@ newest_evidence: 2022
 sources:
   - id: hakan-ulum-2022
     resource: "https://ojs.unimal.ac.id/mjml/index"
-    title: "Hakan Ulum, Songül Tümkaya. (2022). The effect of student-centred methods and techniques on primary school students' mathematics achievement: A meta-analysis study. Malikussaleh Journal of Mathematics Learning (MJML). https://ojs.unimal.ac.id/mjml/index"
+    title: "Hakan Ulum, Songül Tümkaya. (2022). The effect of student-centred methods and techniques on primary school students' mathematics achievement: A meta-analysis study. Malikussaleh Journal of Mathematics Learning (MJML). https://eric.ed.gov/?id=EJ1364923"
     author: Hakan Ulum, Songül Tümkaya
     q: 3
     i: "?"
@@ -20,7 +20,7 @@ sources:
     rigour: 3
   - id: hakan-ulum-2022-2
     resource: "https://ojs.unimal.ac.id/mjml/index"
-    title: "Hakan Ulum, Songül Tümkaya. (2022). The effect of student-centred methods and techniques on primary school students' mathematics achievement: A meta-analysis study. Malikussaleh Journal of Mathematics Learning (MJML). https://ojs.unimal.ac.id/mjml/index"
+    title: "Hakan Ulum, Songül Tümkaya. (2022). The effect of student-centred methods and techniques on primary school students' mathematics achievement: A meta-analysis study. Malikussaleh Journal of Mathematics Learning (MJML). https://eric.ed.gov/?id=EJ1364923"
     author: Hakan Ulum, Songül Tümkaya
     q: 3
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Hakan Ulum 2022
 
-Hakan Ulum, Songül Tümkaya. (2022). The effect of student-centred methods and techniques on primary school students' mathematics achievement: A meta-analysis study. Malikussaleh Journal of Mathematics Learning (MJML). https://ojs.unimal.ac.id/mjml/index
+Hakan Ulum, Songül Tümkaya. (2022). The effect of student-centred methods and techniques on primary school students' mathematics achievement: A meta-analysis study. Malikussaleh Journal of Mathematics Learning (MJML). https://eric.ed.gov/?id=EJ1364923
 
 `q3 · i?` · `quant-synthesis · r3`
 
@@ -52,7 +52,7 @@ Analog ANOVA moderator analysis across nine application approaches (CAI, CAI/CL,
 
 ### Hakan Ulum 2022 (2)
 
-Hakan Ulum, Songül Tümkaya. (2022). The effect of student-centred methods and techniques on primary school students' mathematics achievement: A meta-analysis study. Malikussaleh Journal of Mathematics Learning (MJML). https://ojs.unimal.ac.id/mjml/index
+Hakan Ulum, Songül Tümkaya. (2022). The effect of student-centred methods and techniques on primary school students' mathematics achievement: A meta-analysis study. Malikussaleh Journal of Mathematics Learning (MJML). https://eric.ed.gov/?id=EJ1364923
 
 `q3 · i?` · `quant-synthesis · r3`
 

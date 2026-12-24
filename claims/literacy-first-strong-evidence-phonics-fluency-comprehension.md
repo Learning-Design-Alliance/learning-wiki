@@ -13,7 +13,7 @@ source_checked: 2026-10-20
 sources:
   - id: porowski-2024
     resource: "https://ies.ed.gov/use-work/resource-library/reports/"
-    title: "Porowski, A., Tamang, S., Westall, J., Brown, K., & Bogia, M. (2024). Evidence and gap map of Tier 2 literacy interventions for grades K–3 in the Commonwealth of the Northern Mariana Islands (REL 2025–007). U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Pacific. https://ies.ed.gov/use-work/resource-library/reports/"
+    title: "Porowski, A., Tamang, S., Westall, J., Brown, K., & Bogia, M. (2024). Evidence and gap map of Tier 2 literacy interventions for grades K–3 in the Commonwealth of the Northern Mariana Islands (REL 2025–007). U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Pacific. https://eric.ed.gov/?id=ED661914"
     author: "Porowski, A., Tamang, S., Westall, J., Brown, K., & Bogia, M."
     q: 3
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Porowski 2024
 
-Porowski, A., Tamang, S., Westall, J., Brown, K., & Bogia, M. (2024). Evidence and gap map of Tier 2 literacy interventions for grades K–3 in the Commonwealth of the Northern Mariana Islands (REL 2025–007). U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Pacific. https://ies.ed.gov/use-work/resource-library/reports/
+Porowski, A., Tamang, S., Westall, J., Brown, K., & Bogia, M. (2024). Evidence and gap map of Tier 2 literacy interventions for grades K–3 in the Commonwealth of the Northern Mariana Islands (REL 2025–007). U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Pacific. https://eric.ed.gov/?id=ED661914
 
 `q3 · i?` · `review · r2`
 
